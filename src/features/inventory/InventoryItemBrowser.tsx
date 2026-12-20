@@ -44,11 +44,11 @@ export function InventoryItemBrowser({
             setSortOrder(event.target.value as InventorySortOrder)
           }
         >
-          <option value="newest">SORT: NEWEST ⌄</option>
-          <option value="oldest">SORT: OLDEST ⌄</option>
-          <option value="rarity">SORT: RARITY ⌄</option>
-          <option value="value">SORT: VALUE ⌄</option>
-          <option value="name">SORT: NAME ⌄</option>
+          <option value="newest">SORT: NEWEST</option>
+          <option value="oldest">SORT: OLDEST</option>
+          <option value="rarity">SORT: RARITY</option>
+          <option value="value">SORT: VALUE</option>
+          <option value="name">SORT: NAME</option>
         </select>
       </div>
       {visibleItems.length > 0 ? (
@@ -58,6 +58,7 @@ export function InventoryItemBrowser({
             const rarityClass = styles[item.rarity as keyof typeof styles] ?? "";
             return (
               <button
+                type="button"
                 className={`${styles.item} ${rarityClass} ${
                   selectedInstanceId === item.instanceId ? styles.selected : ""
                 }`}

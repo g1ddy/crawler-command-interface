@@ -22,7 +22,7 @@ export function EquippedGearSummary({
           <span>No equipped gear is sourced at this sequence.</span>
         )}
       </div>
-      <button className="link" onClick={() => setFilter("EQUIPMENT")}>
+      <button type="button" className="link" onClick={() => setFilter("EQUIPMENT")}>
         Open equipment slot matrix →
       </button>
     </Panel>

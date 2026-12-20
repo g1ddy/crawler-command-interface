@@ -45,7 +45,7 @@ export function StatInspectorModal({
         )}
         {breakdown.gearContributions.length > 0 ? (
           <div className="breakdown-section">
-            <h3>Equipped Gear Contributions</h3>
+            <h2>Equipped Gear Contributions</h2>
             {breakdown.gearContributions.map((gear, index) => (
               <div key={index} className="breakdown-item">
                 <span>
@@ -63,7 +63,7 @@ export function StatInspectorModal({
         )}
         {breakdown.activeEffectContributions.length > 0 ? (
           <div className="breakdown-section">
-            <h3>Active Status Effect Modifiers</h3>
+            <h2>Active Status Effect Modifiers</h2>
             {breakdown.activeEffectContributions.map((effect, index) => (
               <div key={index} className="breakdown-item">
                 <span>

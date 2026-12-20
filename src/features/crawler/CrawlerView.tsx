@@ -18,10 +18,10 @@ export function CrawlerView(props: {
   return (
     <section className={styles.viewContent}>
       <div className={styles.subnav}>
-        <button className={mode === "stats" ? styles.on : ""} onClick={() => setMode("stats")}>
+        <button type="button" className={mode === "stats" ? styles.on : ""} onClick={() => setMode("stats")}>
           STATS
         </button>
-        <button className={mode === "health" ? styles.on : ""} onClick={() => setMode("health")}>
+        <button type="button" className={mode === "health" ? styles.on : ""} onClick={() => setMode("health")}>
           HEALTH / CONDITIONS
         </button>
       </div>

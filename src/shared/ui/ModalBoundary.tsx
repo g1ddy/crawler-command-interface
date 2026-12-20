@@ -113,6 +113,9 @@ export function ModalBoundary({
       onClose={(event) => {
         event.stopPropagation();
         const dialog = event.currentTarget;
+        // Ignore stale queued "close" events that arrive after the dialog has reopened
+        // (e.g. React StrictMode double-effect or rapid close()/showModal()).
+        if (dialog.open) return;
         dialog.returnValue = "";
         requestDismiss();
       }}

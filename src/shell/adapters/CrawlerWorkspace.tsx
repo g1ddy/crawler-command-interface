@@ -315,6 +315,8 @@ export function CrawlerWorkspace({
           capabilities={capabilities}
           onOpenTimeline={() => setShowTimelinePanel(true)}
           onOpenTools={openTools}
+          isTimelineOpen={showTimelinePanel}
+          timelinePanelId="timeline-controls-panel"
           contract={navigationContract.primaryNavigation}
         />
       }
@@ -326,7 +328,7 @@ export function CrawlerWorkspace({
       }
       feedback={
         <LiveAnnouncer
-          politeMessage={toastMessage}
+          politeMessage={null}
           toastMessage={toastMessage}
           onDismissToast={() => setToastMessage(null)}
         />

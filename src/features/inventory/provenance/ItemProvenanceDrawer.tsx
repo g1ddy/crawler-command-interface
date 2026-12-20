@@ -67,7 +67,7 @@ export function ItemProvenanceDrawer({
         )}
       </div>
       <div className="provenance-timeline">
-        <h3>PERSONAL ITEM TIMELINE</h3>
+        <h2>PERSONAL ITEM TIMELINE</h2>
         {presentation.entries.length > 0 ? (
           <div className="timeline-list">
             {presentation.entries.map((event) => (

@@ -21,5 +21,4 @@
 .dialog::backdrop {
   overflow: hidden;
   overscroll-behavior: contain;
-  background: var(--dialog-backdrop);
 }

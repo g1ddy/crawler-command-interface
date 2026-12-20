@@ -50,10 +50,33 @@ test("native <dialog> supports closedby='any' light-dismiss and nested double-Es
   await expect(parent).toHaveCount(0);
 });
 
-test("timeline navigation panel uses native [popover='auto'] and syncs light-dismiss/Esc state", async ({ page }) => {
-  await openReplayContext(page);
+test("native <dialog> ignores stale queued close events from rapid close()/showModal()", async ({ page }) => {
+  await page.getByRole("button", { name: "Open data tools" }).click();
+  const dialog = page.locator('dialog[open][aria-label="System tools"]');
+  await expect(dialog).toBeVisible();
 
+  // Trigger async native close event immediately followed by synchronous reopen
+  await dialog.evaluate((el) => {
+    const d = el as HTMLDialogElement;
+    d.close();
+    d.showModal();
+  });
+
+  await page.waitForTimeout(250);
+  await expect(dialog).toBeVisible();
+  expect(await dialog.evaluate((el) => el.matches(":modal"))).toBe(true);
+});
+
+test("timeline navigation panel uses native [popover='auto'] and syncs light-dismiss/Esc state and trigger ARIA", async ({ page }) => {
+  const trigger = page.getByRole("button", { name: "Open timeline utility" });
   const panel = page.locator('[popover="auto"][aria-label="Timeline navigation panel"]');
+
+  await expect(trigger).toHaveAttribute("aria-expanded", "false");
+  await expect(trigger).toHaveAttribute("aria-controls", "timeline-controls-panel");
+  await expect(panel).toHaveAttribute("id", "timeline-controls-panel");
+
+  await openReplayContext(page);
+  await expect(trigger).toHaveAttribute("aria-expanded", "true");
   await expect(panel).toBeVisible();
   await expect(panel).toHaveAttribute("role", "region");
   expect(await panel.evaluate((el) => el.matches(":popover-open"))).toBe(true);
@@ -61,20 +84,25 @@ test("timeline navigation panel uses native [popover='auto'] and syncs light-dis
   // Dismiss via Escape
   await page.keyboard.press("Escape");
   await expect(panel).not.toBeVisible();
+  await expect(trigger).toHaveAttribute("aria-expanded", "false");
 
   // Reopen cleanly (verifies React toggle state stayed synced after native Esc dismiss)
   await openReplayContext(page);
   await expect(panel).toBeVisible();
+  await expect(trigger).toHaveAttribute("aria-expanded", "true");
 
   // Light-dismiss by clicking outside the popover
   await page.mouse.click(8, 8);
   await expect(panel).not.toBeVisible();
+  await expect(trigger).toHaveAttribute("aria-expanded", "false");
 
   // Reopen cleanly again (verifies React toggle state stayed synced after light-dismiss)
   await openReplayContext(page);
   await expect(panel).toBeVisible();
+  await expect(trigger).toHaveAttribute("aria-expanded", "true");
   await page.getByRole("button", { name: "Close timeline controls" }).click();
   await expect(panel).not.toBeVisible();
+  await expect(trigger).toHaveAttribute("aria-expanded", "false");
 });
 
 test("permanent polite and assertive live regions exist outside <main> and lack inert attribute during modal dialog", async ({ page }) => {
@@ -117,15 +145,21 @@ test("permanent polite and assertive live regions exist outside <main> and lack 
   expect(duringModal.assertiveInertAttr).toBe(false);
 });
 
-test("[popover='manual'] toast pauses auto-dismiss while focused and dismisses via close button", async ({ page }) => {
+test("[popover='manual'] toast avoids duplicate live announcements and resets pause state on hovered/focused dismiss", async ({ page }) => {
   await page.getByRole("button", { name: "INVENTORY", exact: true }).click();
   const firstItem = page.getByRole("button", { name: /\(/ }).first();
   await firstItem.click();
-  await page.getByRole("button", { name: /^LOCK/ }).click();
+  const lockBtn = page.getByRole("button", { name: /^LOCK/ });
+  await lockBtn.click();
 
   const toast = page.locator('[popover="manual"][role="status"]');
   await expect(toast).toBeVisible();
+  await expect(toast).toHaveAttribute("aria-atomic", "true");
   expect(await toast.evaluate((el) => el.matches(":popover-open"))).toBe(true);
+
+  // Toast announces via role="status" only; hidden polite region must not duplicate toast text
+  const hiddenPolite = page.locator('[data-live-region="polite"]');
+  await expect(hiddenPolite).toHaveText("");
 
   const dismissBtn = toast.getByRole("button", { name: "Dismiss notification" });
   await expect(dismissBtn).toBeVisible();
@@ -135,54 +169,75 @@ test("[popover='manual'] toast pauses auto-dismiss while focused and dismisses v
   await page.waitForTimeout(3900);
   await expect(toast).toBeVisible();
 
-  // Dismiss explicitly via the accessible close button
+  // 1. Dismiss while FOCUSED via Enter -> next toast MUST auto-dismiss cleanly
+  await dismissBtn.press("Enter");
+  await expect(toast).not.toBeVisible();
+
+  const unlockBtn = page.getByRole("button", { name: /^UNLOCK/ });
+  await unlockBtn.click();
+  await expect(toast).toBeVisible();
+  await expect(toast).not.toBeVisible({ timeout: 5000 });
+
+  // 2. Dismiss while HOVERED via click -> next toast MUST auto-dismiss cleanly
+  await lockBtn.click();
+  await expect(toast).toBeVisible();
+  await dismissBtn.hover();
   await dismissBtn.click();
   await expect(toast).not.toBeVisible();
+
+  // Move pointer away and trigger next toast
+  await page.mouse.move(10, 10);
+  await unlockBtn.click();
+  await expect(toast).toBeVisible();
+  await expect(toast).not.toBeVisible({ timeout: 5000 });
 });
 
 test("Equipment tab provenance opens hoisted drawer and respects Replay selectedSequence", async ({ page }) => {
-  // First verify Equipment tab opens ItemProvenanceDrawer in Live mode
+  // Verify Equipment tab opens hoisted ItemProvenanceDrawer in Live mode (FEET slot has Enchanted Toe Ring)
   await page.getByRole("button", { name: "INVENTORY", exact: true }).click();
   await page.getByRole("button", { name: /^EQUIPMENT\b/ }).click();
 
-  // Pick a slot that has candidate gear if TORSO doesn't
-  let provenanceBtn = page.getByRole("button", { name: "PROVENANCE 🔍" });
-  if ((await provenanceBtn.count()) === 0) {
-    const slots = page.locator('button:has(small)').filter({ hasNotText: "— Empty Slot" });
-    const slotCount = await slots.count();
-    for (let i = 0; i < slotCount; i++) {
-      await slots.nth(i).click();
-      const candidate = page.locator("button").filter({ hasText: /EQUIPPED|LOCKED|COMMON|UNCOMMON|RARE|EPIC|LEGENDARY/i }).first();
-      if ((await candidate.count()) > 0) {
-        await candidate.click();
-        if ((await provenanceBtn.count()) > 0) break;
-      }
-    }
-  }
+  await page.getByRole("button", { name: /^FEET\b/ }).click();
+  const toeRingCard = page
+    .getByRole("button", { name: /Enchanted Toe Ring of the Splatter Skunk/i })
+    .filter({ hasText: /EQUIPPED|LOCKED|UNKNOWN|COMMON|UNCOMMON|RARE|EPIC|LEGENDARY/i });
+  await expect(toeRingCard).toBeVisible();
+  await toeRingCard.click();
 
+  const provenanceBtn = page.getByRole("button", { name: "PROVENANCE 🔍" });
   await expect(provenanceBtn).toBeVisible();
   await provenanceBtn.click();
 
   const drawer = page.locator('dialog[open][aria-label="Item provenance"]');
   await expect(drawer).toBeVisible();
+  // Live mode shows both acquisition (SEQ #40) and equip (SEQ #41)
+  const liveSeqs = await drawer.locator(".timeline-entry .seq").allTextContents();
+  expect(liveSeqs).toContain("SEQ #40");
+  expect(liveSeqs).toContain("SEQ #41");
 
-  // Close drawer, scrub to an early sequence, and ensure no future sequence appears inside provenance timeline
   await page.keyboard.press("Escape");
   await expect(drawer).toHaveCount(0);
 
+  // Scrub to sequence 40: Toe Ring is acquired at #40, equipped at #41 (future event MUST be excluded)
   await enterReplayByScrubbing(page);
   const slider = page.getByRole("slider", { name: "Selected timeline sequence" });
-  await slider.fill("30");
+  await slider.fill("40");
 
-  provenanceBtn = page.getByRole("button", { name: "PROVENANCE 🔍" });
-  if ((await provenanceBtn.count()) > 0) {
-    await provenanceBtn.click();
-    await expect(drawer).toBeVisible();
-    const seqTexts = await drawer.locator(".timeline-entry .seq").allTextContents();
-    for (const text of seqTexts) {
-      const seqNum = Number(text.replace(/[^0-9]/g, ""));
-      expect(seqNum).toBeLessThanOrEqual(30);
-    }
+  await page.getByRole("button", { name: /^FEET\b/ }).click();
+  await expect(toeRingCard).toBeVisible();
+  await toeRingCard.click();
+
+  await expect(provenanceBtn).toBeVisible();
+  await provenanceBtn.click();
+  await expect(drawer).toBeVisible();
+
+  const replaySeqs = await drawer.locator(".timeline-entry .seq").allTextContents();
+  expect(replaySeqs.length).toBeGreaterThan(0);
+  expect(replaySeqs).toContain("SEQ #40");
+  expect(replaySeqs).not.toContain("SEQ #41");
+  for (const text of replaySeqs) {
+    const seqNum = Number(text.replace(/[^0-9]/g, ""));
+    expect(seqNum).toBeLessThanOrEqual(40);
   }
 });
 
@@ -200,21 +255,19 @@ test("TimelineHistory and ItemProvenanceDrawer entries are native keyboard-activ
   await firstEntryBtn.press("Enter");
   await expect(historyDialog).toHaveCount(0);
 
-  // Also verify ItemProvenanceDrawer timeline entries are native <button> elements
-  await page.getByRole("slider", { name: "Selected timeline sequence" }).fill(
-    String(await page.getByRole("slider", { name: "Selected timeline sequence" }).getAttribute("max")),
-  );
+  // Verify ItemProvenanceDrawer timeline entries are native keyboard-activatable <button> elements unconditionally
+  const slider = page.getByRole("slider", { name: "Selected timeline sequence" });
+  await slider.fill(String(await slider.getAttribute("max")));
   await page.getByRole("button", { name: "INVENTORY", exact: true }).click();
   await page.getByRole("button", { name: "PROVENANCE LIFECYCLE 🔍" }).click();
 
   const drawer = page.locator('dialog[open][aria-label="Item provenance"]');
   await expect(drawer).toBeVisible();
   const timelineBtn = drawer.locator("button.timeline-entry").first();
-  if ((await timelineBtn.count()) > 0) {
-    await timelineBtn.focus();
-    await expect(timelineBtn).toBeFocused();
-    await timelineBtn.press("Enter");
-  }
+  await expect(timelineBtn).toBeVisible();
+  await timelineBtn.focus();
+  await expect(timelineBtn).toBeFocused();
+  await timelineBtn.press("Enter");
   await page.keyboard.press("Escape");
   await expect(drawer).toHaveCount(0);
 });

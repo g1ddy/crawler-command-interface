@@ -34,6 +34,8 @@ export function TimelineEvidence({
     [observations],
   );
 
+  const SectionHeading = isModal ? "h2" : "h3";
+
   const body = (
     <>
       <p className="muted-note">
@@ -43,7 +45,7 @@ export function TimelineEvidence({
         {presentation ? (
           <>
             <section className="modal-section">
-              <h3>CRAWLER CONDITION &amp; ATTRIBUTES</h3>
+              <SectionHeading>CRAWLER CONDITION &amp; ATTRIBUTES</SectionHeading>
               {presentation.conditionAndAttributes.length === 0 ? (
                 <p className="empty-notice">No condition or attribute observations at this sequence.</p>
               ) : (
@@ -64,7 +66,7 @@ export function TimelineEvidence({
               )}
             </section>
             <section className="modal-section">
-              <h3>XP PROGRESS &amp; BROADCAST METRICS</h3>
+              <SectionHeading>XP PROGRESS &amp; BROADCAST METRICS</SectionHeading>
               {presentation.xpAndBroadcast.length === 0 ? (
                 <p className="empty-notice">No XP or broadcast observations at this sequence.</p>
               ) : (
@@ -85,7 +87,7 @@ export function TimelineEvidence({
               )}
             </section>
             <section className="modal-section evidence-grid-span">
-              <h3>FLOOR METRICS</h3>
+              <SectionHeading>FLOOR METRICS</SectionHeading>
               {presentation.floorMetrics.length === 0 ? (
                 <p className="empty-notice">No floor metrics sourced at this sequence.</p>
               ) : (
@@ -106,7 +108,7 @@ export function TimelineEvidence({
               )}
             </section>
             <section className="modal-section evidence-grid-span">
-              <h3>OBSERVED INVENTORY &amp; EQUIPMENT</h3>
+              <SectionHeading>OBSERVED INVENTORY &amp; EQUIPMENT</SectionHeading>
               {presentation.inventoryAndEquipment.length === 0 ? (
                 <p className="empty-notice">No inventory or equipment observations at this sequence.</p>
               ) : (

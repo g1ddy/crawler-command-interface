@@ -95,6 +95,16 @@ test("System Tools traps focus, blocks navigation shortcuts, and restores its tr
       return !active || active === document.body || Boolean(active.closest("dialog[open]"));
     }),
   ).toBe(true);
+  // Symmetric check: Tab from last control never focuses any element in the inert background document
+  const last = dialog.getByRole("button").last();
+  await last.focus();
+  await last.press("Tab");
+  expect(
+    await page.evaluate(() => {
+      const active = document.activeElement;
+      return !active || active === document.body || Boolean(active.closest("dialog[open]"));
+    }),
+  ).toBe(true);
   await first.focus();
   await first.press("2");
   await expect(dialog).toBeVisible();

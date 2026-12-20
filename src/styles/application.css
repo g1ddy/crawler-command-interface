@@ -454,6 +454,7 @@
     border-radius: var(--hud-radius-sm);
   }
 
+  .modal-section h2,
   .modal-section h3 {
     font-family: var(--hud-font-mono);
     font-size: var(--text-xs);
@@ -591,6 +592,7 @@
     gap: var(--hud-space-xs);
   }
 
+  .breakdown-section h2,
   .breakdown-section h3 {
     font-family: var(--hud-font-mono);
     font-size: var(--text-xs);
@@ -625,7 +627,7 @@
 
   /* Item Provenance Drawer */
   .item-provenance-drawer {
-    inline-size: min(100%, 38rem);
+    inline-size: min(92dvw, 38rem);
   }
 
   .drawer-header {
@@ -665,6 +667,7 @@
     gap: var(--hud-space-sm);
   }
 
+  .provenance-timeline h2,
   .provenance-timeline h3 {
     font-family: var(--hud-font-mono);
     font-size: var(--text-xs);

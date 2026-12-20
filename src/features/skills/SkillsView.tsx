@@ -56,6 +56,7 @@ export function SkillsView({
           <div className={styles.categories}>
             {categoryFilters.map((cat) => (
               <button
+                type="button"
                 className={filter === cat.id ? styles.on : ""}
                 onClick={() => setFilter(cat.id)}
                 key={cat.id}
@@ -71,6 +72,7 @@ export function SkillsView({
           <div className={styles.skillList}>
             {filteredSkills.map((x) => (
               <button
+                type="button"
                 className={`${styles.skillItem} ${selectedSkill?.skillId === x.skillId ? styles.selected : ""}`}
                 key={x.skillId}
                 onClick={() => setSelectedSkillId(x.skillId)}
@@ -137,6 +139,7 @@ export function SkillsView({
               <div className={styles.slotButtons}>
                 {hotlistSlots.map((slot) => (
                   <button
+                    type="button"
                     key={slot.slotIndex}
                     className={`${styles.slotBtn} ${slot.isAssignedToSelectedSkill ? styles.assigned : ""}`}
                     disabled={!isLive || !canAssignSelectedSkill}

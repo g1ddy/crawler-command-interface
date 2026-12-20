@@ -123,7 +123,7 @@ export function deriveCrawlerPresentation(
 
   const xpPercent =
     xp != null && maxXp != null && Number(maxXp) > 0
-      ? Math.min(100, Math.round((Number(xp) / Number(maxXp)) * 100))
+      ? Math.max(0, Math.min(100, Math.round((Number(xp) / Number(maxXp)) * 100)))
       : undefined;
 
   const attributesMap = crawler.attributes || {};
@@ -137,7 +137,7 @@ export function deriveCrawlerPresentation(
       color,
       tone,
       value: val,
-      meterPercent: val != null ? Math.min(100, Number(val) * 2) : null,
+      meterPercent: val != null ? Math.max(0, Math.min(100, Number(val) * 2)) : null,
       causalValue: attributesMap[name],
       observation: obs,
       displayAuthority: auth,

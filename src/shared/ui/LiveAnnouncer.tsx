@@ -20,8 +20,14 @@ export function LiveAnnouncer({
   onDismissToast: () => void;
 }) {
   const popoverRef = useRef<HTMLDivElement | null>(null);
+  const [prevToast, setPrevToast] = useState<string | null>(toastMessage);
   const [isPaused, setIsPaused] = useState(false);
   const dismissRef = useRef(onDismissToast);
+
+  if (toastMessage !== prevToast) {
+    setPrevToast(toastMessage);
+    setIsPaused(false);
+  }
 
   useEffect(() => {
     dismissRef.current = onDismissToast;
@@ -89,6 +95,7 @@ export function LiveAnnouncer({
           ref={popoverRef}
           className={styles.toastPopover}
           role="status"
+          aria-atomic="true"
           data-toast-open={toastMessage ? "true" : "false"}
           onPointerEnter={() => setIsPaused(true)}
           onPointerLeave={() => setIsPaused(false)}
@@ -106,7 +113,10 @@ export function LiveAnnouncer({
               <button
                 type="button"
                 className={styles.toastDismiss}
-                onClick={onDismissToast}
+                onClick={() => {
+                  setIsPaused(false);
+                  onDismissToast();
+                }}
                 aria-label="Dismiss notification"
               >
                 ✕

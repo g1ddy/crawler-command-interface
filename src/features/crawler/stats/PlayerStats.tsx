@@ -105,7 +105,7 @@ export function PlayerStats({
             return (
               <div key={attrName} className={styles.statRow} data-tone={tone}>
                 <div className={styles.statClickable}>
-                  <button className={styles.statNameBtn} onClick={() => onInspectStat(attrName)}>
+                  <button type="button" className={styles.statNameBtn} onClick={() => onInspectStat(attrName)}>
                     <span>{attrName} 🔍</span>
                     <b>{value ?? "—"}</b>
                   </button>
@@ -129,6 +129,7 @@ export function PlayerStats({
                 </div>
                 <div className={styles.attrActions}>
                   <button
+                    type="button"
                     className={styles.attrBtn}
                     disabled={!(isLive && canAllocatePoints)}
                     onClick={() => isLive && canAllocatePoints && actions.allocateAttribute(attrName as AttributeName)}

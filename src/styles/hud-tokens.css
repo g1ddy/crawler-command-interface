@@ -241,11 +241,16 @@
 
   /* Mode-scoped overrides: unmistakable Replay vs. Live cueing */
   [data-mode="replay"] {
+    --color-surface-sunken: #110e0a;
     --hud-canvas-bg: #12100d;
     --hud-panel-bg: var(--color-surface-replay);
     --hud-panel-raised-bg: var(--color-surface-replay-raised);
+    --hud-panel-sunken-bg: #110e0a;
+    --meter-track-bg: #110e0a;
     --hud-border-subtle: #30281e;
+    --hud-border-quiet: #30281e;
     --hud-border-color: #4a3d2b;
+    --hud-border-default: #4a3d2b;
     --panel-bg: var(--color-surface-replay);
     --panel-border: #4a3d2b;
     --dialog-bg: var(--color-surface-replay);

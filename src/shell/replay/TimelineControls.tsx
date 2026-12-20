@@ -9,6 +9,7 @@ import { firstCountdownEvidenceSummary } from "../../features/timeline/public.ts
 import styles from "./TimelineControls.module.css";
 
 export interface TimelineControlsProps {
+  id?: string;
   open: boolean;
   model: ReplayPresentation;
   commands: ReplayCommandCallbacks;
@@ -16,6 +17,7 @@ export interface TimelineControlsProps {
 }
 
 export function TimelineControls({
+  id = "timeline-controls-panel",
   open,
   model,
   commands,
@@ -68,6 +70,7 @@ export function TimelineControls({
 
   return (
     <div
+      id={id}
       ref={popoverRef}
       className={styles.panel}
       role="region"
