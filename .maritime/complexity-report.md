@@ -2,11 +2,11 @@
 
 **Last Updated:** 2026-12-20
 
-### 🏥 Repository Health Score: **43.0 / 100**
+### 🏥 Repository Health Score: **47.0 / 100**
 
 *   **Formula**: 100 - Penalties for Files exceeding thresholds (LOC > 300, Complexity > 10, Fan-Out > 15).
-*   **Total Graph Files**: 132
-*   **Measured Files**: 132
+*   **Total Graph Files**: 119
+*   **Measured Files**: 119
 *   **Unmeasured Files**: 0
 
 ### 🔥 Top 10 High-Complexity Files (Compound Score)
@@ -21,9 +21,9 @@ _Score = (LOC/10) + (Complexity*2) + (FanOut*2) + (Instability*20)_
 | `src/features/inventory/ItemInspector.tsx` | **148.1** | 246 | 46 | 7 | 0.88 |
 | `src/features/inventory/equipment/EquipmentView.tsx` | **143.5** | 360 | 38 | 7 | 0.88 |
 | `src/application/crawler-actions.ts` | **138.9** | 129 | 51 | 4 | 0.8 |
-| `src/shell/adapters/CrawlerWorkspace.tsx` | **135.5** | 424 | 15 | 22 | 0.96 |
-| `src/presentation/authority-arwes/ArwesAuthorityComposition.ts` | **133.5** | 595 | 19 | 9 | 0.9 |
 | `src/features/crawler/crawler-presentation.ts` | **124.6** | 240 | 43 | 3 | 0.43 |
+| `src/shell/adapters/CrawlerWorkspace.tsx` | **123.8** | 389 | 15 | 18 | 0.95 |
+| `app/domain/compiler.ts` | **122.2** | 349 | 35 | 2 | 0.67 |
 
 ### 🧠 Top 10 Logic-Heavy Files (Cyclomatic Complexity)
 | File | Max Complexity | LOC |
