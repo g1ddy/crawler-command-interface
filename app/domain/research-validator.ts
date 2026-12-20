@@ -208,9 +208,6 @@ export function validateSemanticModelingDecisions(
         if (!decision.observationMapping) {
           errors.push(`MODELING_DECISION_MISSING_MAPPING: Promoted observation claim "${claim.id}" requires an observationMapping.`);
         }
-        if (decision.target) {
-          errors.push(`MODELING_DECISION_INVALID_TARGET: Promoted observation claim "${claim.id}" must not have a target.`);
-        }
       } else {
         if (decision.observationMapping) {
           errors.push(`MODELING_DECISION_INVALID_MAPPING: Claim "${claim.id}" is not an observation, but its modeling decision contains an observationMapping.`);

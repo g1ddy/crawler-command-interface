@@ -1,3 +1,5 @@
+import type { RawObservation } from './observations.ts';
+
 export type ResearchSourceKind =
   | 'official-text'
   | 'official-audio'
@@ -86,13 +88,26 @@ export type ObservationMappingAnchor =
   | { kind: 'event-id'; eventId: string }
   | { kind: 'claim-id'; claimId: string };
 
-export type ObservationMappingPayload = Record<string, unknown>;
+export type CompilerOwnedObservationField = 'id' | 'kind' | 'eventId' | 'evidence';
 
-export interface ObservationMapping {
-  kind: 'countdown-remaining' | 'crawler-condition' | 'crawler-attributes' | 'xp-progress' | 'broadcast-metrics' | 'floor-metrics' | 'inventory-state' | 'equipment-state';
-  anchor: ObservationMappingAnchor;
-  payload: ObservationMappingPayload;
-}
+export type ObservationMappingKind = RawObservation['kind'];
+
+export type ObservationMappingPayloadFor<K extends ObservationMappingKind> = Omit<
+  Extract<RawObservation, { kind: K }>,
+  CompilerOwnedObservationField
+>;
+
+export type ObservationMappingPayload = {
+  [K in ObservationMappingKind]: ObservationMappingPayloadFor<K>;
+}[ObservationMappingKind];
+
+export type ObservationMapping = {
+  [K in ObservationMappingKind]: {
+    kind: K;
+    anchor: ObservationMappingAnchor;
+    payload: ObservationMappingPayloadFor<K>;
+  };
+}[ObservationMappingKind];
 
 export interface ModelingDecision {
   claimId: string;
