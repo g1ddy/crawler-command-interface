@@ -15,6 +15,7 @@ import {
   validateImportReport,
 } from '../../app/domain/research-compiler.ts';
 import { validateRawCrawlerFloor } from '../../app/domain/validation.ts';
+import { loadRawFloorDocument } from '../../app/domain/raw-loader.ts';
 import { compileRawFloorFiles } from '../../app/domain/raw-compiler.ts';
 import { projectObservations } from '../../app/domain/projection.ts';
 
@@ -1678,4 +1679,359 @@ test('R5.2 / R5.3: end-to-end compiled observations pass raw validation, timelin
   const scrubbedBack = projectObservations(timeline, 1);
   assert.equal(scrubbedBack.xpProgress.level, undefined);
   assert.equal(scrubbedBack.attributes.Intelligence, undefined);
+});
+
+// ---- ISSUE #318 REQUIRED TESTS #1, #7, #9 ADDITIONAL COVERAGE ----
+
+test('Issue #318 Test #1: promoted observation supports optional target alongside observationMapping and rejects missing mapping, unsupported kind, and unknown payload fields', () => {
+  const research = loadResearchClaimDocument(PET_RESEARCH_FIXTURE);
+  const doc = deepClone(research);
+  const srcId = doc.sources[0].id;
+
+  doc.claims = [
+    {
+      id: 'F3-LEVEL-001',
+      domain: 'crawler',
+      kind: 'event',
+      claim: { summary: 'Carl reaches level 27.' },
+      evidence: [{ sourceId: srcId, confidence: 'confirmed' }],
+    },
+    {
+      id: 'F3-PROG-001',
+      domain: 'crawler',
+      kind: 'observation',
+      claim: { summary: 'Carl level readout shows 27.' },
+      evidence: [{ sourceId: srcId, confidence: 'confirmed' }],
+    },
+  ];
+
+  // 1a. Canonical Issue #318 §1 shape: promoted observation WITH both `target` and `observationMapping`
+  const canonicalModeling = {
+    schemaVersion: 'crawler-modeling/v1',
+    decisions: [
+      {
+        claimId: 'F3-LEVEL-001',
+        disposition: 'promote',
+        target: { domain: 'crawler', concept: 'NarrativeEvent' },
+        rationale: 'Event anchor',
+      },
+      {
+        claimId: 'F3-PROG-001',
+        disposition: 'promote',
+        target: { domain: 'crawler', concept: 'XPProgress' },
+        rationale: 'The reported level is supported by the cited evidence.',
+        observationMapping: {
+          kind: 'xp-progress',
+          anchor: { kind: 'claim-id', claimId: 'F3-LEVEL-001' },
+          payload: { level: 27 },
+        },
+      },
+    ],
+  };
+
+  assert.equal(validateModelingDecisionDocument(canonicalModeling).valid, true);
+  assert.equal(validateSemanticModelingDecisions(doc, canonicalModeling).valid, true);
+  const compiled = compileRawFloor(doc, undefined, canonicalModeling);
+  assert.equal(compiled.observations.length, 1);
+  assert.equal(compiled.observations[0].kind, 'xp-progress');
+  assert.equal(compiled.observations[0].level, 27);
+  assertReportReconciles(compiled.report);
+
+  // 1b. Promoted observation missing observationMapping (even when target is present)
+  const missingObsMapping = {
+    schemaVersion: 'crawler-modeling/v1',
+    decisions: [
+      {
+        claimId: 'F3-PROG-001',
+        disposition: 'promote',
+        target: { domain: 'crawler', concept: 'XPProgress' },
+        rationale: 'Missing observationMapping',
+      },
+    ],
+  };
+  const missingVal = validateSemanticModelingDecisions(doc, missingObsMapping);
+  assert.equal(missingVal.valid, false);
+  assert.ok(missingVal.errors.some((e) => e.includes('MODELING_DECISION_MISSING_MAPPING')));
+
+  // 1c. Unsupported observation kind
+  const unsupportedKind = {
+    schemaVersion: 'crawler-modeling/v1',
+    decisions: [
+      {
+        claimId: 'F3-PROG-001',
+        disposition: 'promote',
+        observationMapping: {
+          kind: 'unsupported-made-up-kind',
+          anchor: { kind: 'claim-id', claimId: 'F3-LEVEL-001' },
+          payload: { level: 27 },
+        },
+        rationale: 'Unsupported kind test',
+      },
+    ],
+  };
+  assert.equal(validateModelingDecisionDocument(unsupportedKind).valid, false);
+
+  // 1d. Unsupported (unknown, non-reserved) payload field fails authoritative raw schema check
+  const unsupportedPayloadField = deepClone(canonicalModeling);
+  unsupportedPayloadField.decisions[1].observationMapping.payload = { level: 27, bogusField: 123 };
+  const rejectedCompiled = compileRawFloor(doc, undefined, unsupportedPayloadField);
+  assert.equal(rejectedCompiled.observations.length, 0);
+  assert.equal(rejectedCompiled.report.summary.outcomes.rejected, 1);
+  assert.equal(rejectedCompiled.report.summary.diagnostics.byCode.INVALID_PAYLOAD, 1);
+  assertReportReconciles(rejectedCompiled.report);
+});
+
+test('Issue #318 Test #7: mixed fixture reconciles actual matched curated event types without inferring from target.concept alongside multiple observation kinds and unresolved claims', () => {
+  const research = loadResearchClaimDocument(PET_RESEARCH_FIXTURE);
+  const doc = deepClone(research);
+  const srcId = doc.sources[0].id;
+
+  doc.claims = [
+    {
+      id: 'F3-EVT-CURATED',
+      domain: 'inventory',
+      kind: 'event',
+      claim: { summary: 'Party acquires Magical Pet Carrier.' },
+      evidence: [{ sourceId: srcId, confidence: 'confirmed' }],
+      unknowns: ['Exact chapter page number'],
+    },
+    {
+      id: 'F3-EVT-STUB',
+      domain: 'pet',
+      kind: 'event',
+      claim: { summary: 'Mongo gains a level.' },
+      evidence: [{ sourceId: srcId, confidence: 'confirmed' }],
+      unknowns: ['Exact chapter page number'],
+    },
+    {
+      id: 'F3-OBS-XP',
+      domain: 'crawler',
+      kind: 'observation',
+      claim: { summary: 'Carl is level 27.' },
+      evidence: [{ sourceId: srcId, confidence: 'confirmed' }],
+    },
+    {
+      id: 'F3-OBS-ATTR',
+      domain: 'crawler',
+      kind: 'observation',
+      claim: { summary: 'Carl Intelligence is 18.' },
+      evidence: [{ sourceId: srcId, confidence: 'confirmed' }],
+    },
+    {
+      id: 'F3-OBS-BROKEN',
+      domain: 'crawler',
+      kind: 'observation',
+      claim: { summary: 'Unanchored condition reading.' },
+      evidence: [{ sourceId: srcId, confidence: 'confirmed' }],
+    },
+    {
+      id: 'F3-EVT-MISSING-DECISION',
+      domain: 'crawler',
+      kind: 'event',
+      claim: { summary: 'Event without a modeling decision.' },
+      evidence: [{ sourceId: srcId, confidence: 'confirmed' }],
+    },
+  ];
+
+  // Existing curated event matching F3-EVT-CURATED deterministic ID with actual curated `type: 'ItemAcquired'`
+  const existingRaw = {
+    events: [
+      {
+        id: 'evt-f3-research-f3-evt-curated',
+        type: 'ItemAcquired',
+        position: { floor: 3, book: 2, chapter: 14 },
+        summary: 'Party acquires Magical Pet Carrier.',
+        evidence: [{ sourceId: srcId, confidence: 'confirmed' }],
+      },
+    ],
+  };
+
+  const modeling = {
+    schemaVersion: 'crawler-modeling/v1',
+    decisions: [
+      {
+        claimId: 'F3-EVT-CURATED',
+        disposition: 'promote',
+        target: { domain: 'inventory', concept: 'ItemAcquired' },
+        rationale: 'Matches curated event',
+      },
+      {
+        claimId: 'F3-EVT-STUB',
+        disposition: 'promote',
+        target: { domain: 'pet', concept: 'PetLevelChanged' },
+        rationale: 'New stub; target.concept must NOT be counted as manual event type',
+      },
+      {
+        claimId: 'F3-OBS-XP',
+        disposition: 'promote',
+        target: { domain: 'crawler', concept: 'XPProgress' },
+        observationMapping: {
+          kind: 'xp-progress',
+          anchor: { kind: 'claim-id', claimId: 'F3-EVT-CURATED' },
+          payload: { level: 27 },
+        },
+        rationale: 'XP reading',
+      },
+      {
+        claimId: 'F3-OBS-ATTR',
+        disposition: 'promote',
+        observationMapping: {
+          kind: 'crawler-attributes',
+          anchor: { kind: 'claim-id', claimId: 'F3-EVT-STUB' },
+          payload: { attributes: { Intelligence: 18 } },
+        },
+        rationale: 'Attribute reading',
+      },
+      {
+        claimId: 'F3-OBS-BROKEN',
+        disposition: 'promote',
+        observationMapping: {
+          kind: 'crawler-condition',
+          anchor: { kind: 'event-id', eventId: 'evt-f3-nonexistent' },
+          payload: { currentHealth: 100 },
+        },
+        rationale: 'Missing anchor',
+      },
+    ],
+  };
+
+  const compiled = compileRawFloor(doc, existingRaw, modeling);
+  const { report } = compiled;
+
+  assertReportReconciles(report);
+  assert.equal(report.summary.unknowns.total, 2, 'Duplicate unknown text on two claims counts twice');
+  assert.equal(report.summary.generatedStubs.events, 1);
+  assert.equal(report.summary.reusedRecords.events, 1);
+  assert.equal(report.summary.manualMappings.events, 1);
+  assert.deepEqual(report.summary.manualMappings.eventsByType, { ItemAcquired: 1 });
+  assert.equal(report.summary.manualMappings.eventsByType.PetLevelChanged, undefined, 'Must never infer manual event type from target.concept on a stub');
+  assert.equal(report.summary.manualMappings.observations, 2);
+  assert.deepEqual(report.summary.manualMappings.observationsByKind, {
+    'crawler-attributes': 1,
+    'xp-progress': 1,
+  });
+  assert.deepEqual(report.summary.manualMappings.observationOutcomes, {
+    success: 2,
+    unresolved: 1,
+  });
+  assert.equal(report.summary.outcomes.unresolved, 1);
+  assert.equal(report.summary.outcomes.rejected, 1);
+  assert.equal(report.summary.diagnostics.byCode.INVALID_ANCHOR, 1);
+  assert.equal(report.summary.diagnostics.byCode.MODELING_DECISION_MISSING, 1);
+});
+
+test('Issue #318 Test #9: compiled raw files round-trip through raw-loader, raw validation, timeline compiler, and replay projection', () => {
+  const research = loadResearchClaimDocument(PET_RESEARCH_FIXTURE);
+  const doc = deepClone(research);
+  const srcId = doc.sources[0].id;
+
+  doc.claims = [
+    {
+      id: 'F3-OBS-DISK-XP',
+      domain: 'crawler',
+      kind: 'observation',
+      claim: { summary: 'Carl is level 27 at event 2.' },
+      evidence: [{ sourceId: srcId, locator: { book: 2, chapter: 14 }, confidence: 'confirmed', relationship: 'supports' }],
+      unknowns: ['Exact XP bar not stated.'],
+    },
+  ];
+
+  const existingRaw = {
+    sources: [
+      {
+        id: srcId,
+        kind: doc.sources[0].kind,
+        trust: doc.sources[0].trust,
+        title: doc.sources[0].title,
+        url: doc.sources[0].url,
+      },
+    ],
+    catalog: { items: [], achievements: [] },
+    events: [
+      {
+        id: 'evt-f3-disk-1',
+        type: 'NarrativeEvent',
+        kind: 'other',
+        position: { floor: 3, book: 2, chapter: 1, elapsedSeconds: 60 },
+        summary: 'First floor event.',
+        evidence: [{ sourceId: srcId, confidence: 'confirmed' }],
+      },
+      {
+        id: 'evt-f3-disk-2',
+        type: 'NarrativeEvent',
+        kind: 'other',
+        position: { floor: 3, book: 2, chapter: 14, elapsedSeconds: 3600 },
+        summary: 'Second floor event.',
+        evidence: [{ sourceId: srcId, confidence: 'confirmed' }],
+      },
+    ],
+  };
+
+  const modeling = {
+    schemaVersion: 'crawler-modeling/v1',
+    decisions: [
+      {
+        claimId: 'F3-OBS-DISK-XP',
+        disposition: 'promote',
+        target: { domain: 'crawler', concept: 'XPProgress' },
+        observationMapping: {
+          kind: 'xp-progress',
+          anchor: { kind: 'event-id', eventId: 'evt-f3-disk-2' },
+          payload: { level: 27 },
+        },
+        rationale: 'Disk round-trip observation',
+      },
+    ],
+  };
+
+  const compiled = compileRawFloor(doc, existingRaw, modeling);
+
+  const tmpRawRoot = path.resolve(process.cwd(), '.tmp/test-e2e-raw-loader');
+  const floorDir = path.join(tmpRawRoot, 'floors', 'floor-3');
+  fs.rmSync(tmpRawRoot, { recursive: true, force: true });
+  fs.mkdirSync(floorDir, { recursive: true });
+
+  fs.writeFileSync(
+    path.join(floorDir, 'floor.json'),
+    JSON.stringify({
+      authoringVersion: 'crawler-floor-raw/v1',
+      storyId: 'dcc',
+      floor: {
+        id: 'floor-3',
+        ordinal: 3,
+        title: 'The Over City',
+        book: 2,
+        continuity: 'canonical',
+        coverage: {
+          kind: 'curated-critical',
+          statement: 'Loader round-trip acceptance test',
+          completeness: 'partial',
+        },
+      },
+    }, null, 2),
+    'utf8'
+  );
+  fs.writeFileSync(path.join(floorDir, 'events.json'), JSON.stringify(compiled.events, null, 2), 'utf8');
+  fs.writeFileSync(path.join(floorDir, 'observations.json'), JSON.stringify(compiled.observations, null, 2), 'utf8');
+  fs.writeFileSync(path.join(floorDir, 'catalog.json'), JSON.stringify(compiled.catalog, null, 2), 'utf8');
+  fs.writeFileSync(path.join(floorDir, 'sources.json'), JSON.stringify(compiled.sources, null, 2), 'utf8');
+
+  try {
+    const loadedFloor = loadRawFloorDocument(floorDir);
+    const rawVal = validateRawCrawlerFloor(loadedFloor);
+    assert.equal(rawVal.valid, true, `Loaded raw floor failed validation: ${rawVal.errors.join('; ')}`);
+
+    const timeline = compileRawFloorFiles([loadedFloor]);
+    assert.equal(timeline.observations?.length, 1);
+
+    const before = projectObservations(timeline, 1);
+    assert.equal(before.xpProgress.level, undefined, 'Future observation must not affect earlier replay');
+
+    const atAnchor = projectObservations(timeline, 2);
+    assert.equal(atAnchor.xpProgress.level?.value, 27);
+    assert.equal(atAnchor.xpProgress.level?.sequence, 2);
+    assert.equal(atAnchor.xpProgress.xp, undefined);
+  } finally {
+    fs.rmSync(tmpRawRoot, { recursive: true, force: true });
+  }
 });
