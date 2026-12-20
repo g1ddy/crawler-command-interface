@@ -510,7 +510,8 @@
       "dependents": [
         "app/domain/types/index.ts",
         "app/domain/types/events.ts",
-        "app/domain/types/state.ts"
+        "app/domain/types/state.ts",
+        "app/domain/types/research.ts"
       ],
       "orphan": false
     },
@@ -617,7 +618,26 @@
     {
       "source": "app/domain/types/research.ts",
       "valid": true,
-      "dependencies": [],
+      "dependencies": [
+        {
+          "circular": false,
+          "coreModule": false,
+          "couldNotResolve": false,
+          "dependencyTypes": [
+            "local",
+            "type-only",
+            "import"
+          ],
+          "dynamic": false,
+          "exoticallyRequired": false,
+          "followable": true,
+          "moduleSystem": "es6",
+          "module": "./observations.ts",
+          "resolved": "app/domain/types/observations.ts",
+          "valid": true,
+          "matchesDoNotFollow": false
+        }
+      ],
       "dependents": [
         "app/domain/types/index.ts",
         "app/domain/research-compiler.ts",
@@ -2005,6 +2025,23 @@
           "couldNotResolve": false,
           "dependencyTypes": [
             "local",
+            "import"
+          ],
+          "dynamic": false,
+          "exoticallyRequired": false,
+          "followable": false,
+          "moduleSystem": "es6",
+          "module": "./schema/import-report.schema.json",
+          "resolved": "app/domain/schema/import-report.schema.json",
+          "valid": true,
+          "matchesDoNotFollow": false
+        },
+        {
+          "circular": false,
+          "coreModule": false,
+          "couldNotResolve": false,
+          "dependencyTypes": [
+            "local",
             "type-only",
             "import"
           ],
@@ -2071,6 +2108,23 @@
       ],
       "dependents": [],
       "orphan": false
+    },
+    {
+      "source": "app/domain/schema/import-report.schema.json",
+      "valid": true,
+      "dependencies": [],
+      "dependents": [
+        "app/domain/research-compiler.ts"
+      ],
+      "coreModule": false,
+      "couldNotResolve": false,
+      "orphan": false,
+      "followable": false,
+      "matchesDoNotFollow": false,
+      "dependencyTypes": [
+        "local",
+        "import"
+      ]
     },
     {
       "source": "app/domain/research-validator.ts",
@@ -10298,12 +10352,12 @@
     "error": 0,
     "ignore": 0,
     "info": 0,
-    "totalCruised": 174,
-    "totalDependenciesCruised": 459,
+    "totalCruised": 175,
+    "totalDependenciesCruised": 461,
     "violations": [],
     "warn": 0,
     "optionsUsed": {
-      "baseDir": "/app",
+      "baseDir": "/home/runner/work/crawler-command-interface/crawler-command-interface",
       "combinedDependencies": false,
       "detectJSDocImports": false,
       "detectProcessBuiltinModuleCalls": false,
