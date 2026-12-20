@@ -46,3 +46,6 @@ next-env.d.ts
 /outputs/
 /work/
 /.tmp/
+
+# agent coordination metadata
+.agents/teamwork/

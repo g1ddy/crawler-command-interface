@@ -1,4 +1,5 @@
 #!/bin/bash
 set -euo pipefail
 
-exec bash scripts/maintenance.sh --clean
+script_dir="$(cd "$(dirname "${BASH_SOURCE[0]}")" && pwd)"
+exec bash "${script_dir}/maintenance.sh" --clean
