@@ -15,8 +15,7 @@
   min-height: 0;
 }
 
-.workspace,
-:global(.view) {
+.workspace {
   display: flex;
   flex-direction: column;
   flex: 1;

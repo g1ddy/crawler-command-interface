@@ -2,8 +2,6 @@
 import { useCallback, useEffect, useMemo, useRef, useState } from "react";
 import { ActiveFeatureView } from "../ActiveFeatureView";
 import { PersistentHud } from "../hud/PersistentHud";
-import { ConceptHud } from "../hud/ConceptHud";
-import { ArwesPresentation } from "../../presentation/authority-arwes/ArwesPresentation.ts";
 import { CountdownEvidenceModal } from "../../features/timeline/evidence/CountdownEvidenceModal";
 import { ModalBoundary } from "../../shared/ui/ModalBoundary";
 import { deriveHudComposition } from "../hud/public.ts";
@@ -19,7 +17,6 @@ import { RootNavigation } from "../navigation/RootNavigation";
 import { ReplaySurface } from "../replay/ReplaySurface";
 import { WorkspaceOverlays } from "../overlays/WorkspaceOverlays";
 import { ShellFrame } from "../ShellFrame";
-import { useHudPresentation } from "./useHudPresentation";
 import type { CrawlerSession } from "../../application/crawler-session";
 
 import type {
@@ -28,14 +25,12 @@ import type {
   ProjectedItemObservation,
   ProjectedObservationValue,
 } from "../../../app/domain/types";
-import type { HudPresentation } from "../hud/hud-presentation";
 import type { RootView } from "../navigation/public";
 import type { EquipmentSlot } from "../../application/crawler-action-contracts";
 
 /** Composition adapter for existing features; the replaceable frame only receives slots. */
 export function CrawlerWorkspace({
   session: { snapshot, commands },
-  hudPresentation,
   toastMessage,
   setToastMessage,
 }: {
@@ -67,7 +62,6 @@ export function CrawlerWorkspace({
       | "resetTimeline"
     >;
   };
-  hudPresentation: HudPresentation;
   toastMessage: string | null;
   setToastMessage: (message: string | null) => void;
 }) {
@@ -86,8 +80,6 @@ export function CrawlerWorkspace({
     floorHudTitle,
     floorHudOrdinal,
   } = snapshot;
-
-  const [presentationChoice, setPresentationChoice] = useHudPresentation(hudPresentation);
 
   const [view, setView] = useState<RootView>("crawler");
   const resolvedView = resolveRootView(view, capabilities);
@@ -153,8 +145,6 @@ export function CrawlerWorkspace({
     showTimelineEvidence,
     capabilities,
   ]);
-
-  const usesConceptHud = presentationChoice !== "production";
 
   const notificationsSummary = useMemo(() => {
     const raw = projectNotifications(events, currentSeq);
@@ -294,37 +284,16 @@ export function CrawlerWorkspace({
 
   return (
     <ShellFrame
-      presentation={presentationChoice}
       isLive={isLive}
-
       hud={
-        presentationChoice === "authority-arwes" ? (
-          <ArwesPresentation
-            model={composition}
-            onInspectCountdown={() => setShowCountdownEvidence(true)}
-            onOpenNotifications={() => setView("notifications")}
-          />
-        ) : usesConceptHud ? (
-          <ConceptHud
-            composition={composition}
-            state={projectedState}
-            countdown={activeCountdown}
-            floorTitle={floorHudTitle}
-
-            onInspectCountdown={() => setShowCountdownEvidence(true)}
-            onOpenNotifications={() => setView("notifications")}
-          />
-        ) : (
-          <PersistentHud
-            composition={composition}
-            state={projectedState}
-            countdown={activeCountdown}
-            floorTitle={floorHudTitle}
-
-            onInspectCountdown={() => setShowCountdownEvidence(true)}
-            onOpenNotifications={() => setView("notifications")}
-          />
-        )
+        <PersistentHud
+          composition={composition}
+          state={projectedState}
+          countdown={activeCountdown}
+          floorTitle={floorHudTitle}
+          onInspectCountdown={() => setShowCountdownEvidence(true)}
+          onOpenNotifications={() => setView("notifications")}
+        />
       }
       navigation={
         <RootNavigation
@@ -382,9 +351,7 @@ export function CrawlerWorkspace({
                 ? {
                     jsonText,
                     importError,
-                    presentationChoice,
                     onJsonTextChange: handleJsonTextChange,
-                    onSelectPresentation: setPresentationChoice,
                     onImport: handleImportJson,
                     onExport: handleExportJson,
                     onReset: handleReset,
@@ -396,28 +363,26 @@ export function CrawlerWorkspace({
         </>
       }
     >
-      {presentationChoice === "authority-arwes" && resolvedView === "pet" ? null : (
-        <ActiveFeatureView
-          view={resolvedView}
-          state={projectedState}
-          liveState={liveState}
-          observations={projectedObservations}
-          sources={sources}
-          events={events}
-          sequence={currentSeq}
-          isLive={isLive}
-          provenanceItem={provenanceItem}
-          setProvenanceItem={setProvenanceItem}
-          inventoryFilter={inventoryFilter}
-          setInventoryFilter={setInventoryFilter}
-          equipmentSlot={equipmentSlot}
-          setEquipmentSlot={setEquipmentSlot}
-          onNavigateToSequence={commands.selectSequence}
-          actions={commands.actions}
-          onInspectObservation={setInspectObservation}
-          onInspectStat={setInspectStat}
-        />
-      )}
+      <ActiveFeatureView
+        view={resolvedView}
+        state={projectedState}
+        liveState={liveState}
+        observations={projectedObservations}
+        sources={sources}
+        events={events}
+        sequence={currentSeq}
+        isLive={isLive}
+        provenanceItem={provenanceItem}
+        setProvenanceItem={setProvenanceItem}
+        inventoryFilter={inventoryFilter}
+        setInventoryFilter={setInventoryFilter}
+        equipmentSlot={equipmentSlot}
+        setEquipmentSlot={setEquipmentSlot}
+        onNavigateToSequence={commands.selectSequence}
+        actions={commands.actions}
+        onInspectObservation={setInspectObservation}
+        onInspectStat={setInspectStat}
+      />
     </ShellFrame>
   );
 }

@@ -86,51 +86,6 @@
   color: var(--hud-state-danger);
 }
 
-.presentationSection {
-  margin-bottom: var(--hud-space-md);
-  padding-top: var(--hud-space-xs);
-  padding-bottom: var(--hud-space-xs);
-  border-top: 1px solid var(--hud-border-subtle);
-}
-
-.presentationSectionLabel {
-  color: var(--hud-text-subdued);
-  margin-bottom: var(--hud-space-xs);
-  font-size: 9px;
-  letter-spacing: 0.12em;
-}
-
-.presentationGroup {
-  display: flex;
-  gap: var(--hud-space-xs);
-  flex-wrap: wrap;
-}
-
-.presentationOption {
-  min-height: var(--hud-touch-target-min);
-  padding: var(--hud-space-xs) var(--hud-space-sm);
-  font-size: 11px;
-  border: 1px solid var(--hud-border-subtle);
-  border-radius: var(--hud-radius-sm);
-  background: var(--hud-panel-raised-bg);
-  color: var(--hud-text-secondary);
-  cursor: pointer;
-  display: inline-flex;
-  align-items: center;
-}
-
-.presentationOption:focus-visible {
-  outline: var(--hud-focus-ring);
-  outline-offset: 2px;
-}
-
-.presentationOption[aria-pressed="true"] {
-  border-color: var(--hud-state-info);
-  color: var(--hud-text-primary);
-  background: var(--hud-evidence-current-bg);
-  font-weight: bold;
-}
-
 .errorBox {
   background: var(--hud-evidence-unknown-bg);
   border: 1px solid var(--hud-state-danger);
@@ -188,7 +143,6 @@
 
 @media (prefers-reduced-motion: reduce) {
   .actionButton,
-  .presentationOption,
   .outlineButton {
     transition: none !important;
   }

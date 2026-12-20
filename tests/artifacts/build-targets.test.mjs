@@ -83,24 +83,12 @@ test("GitHub Pages build is a self-contained static application", () => {
   assertProvenance(JSON.parse(readRequiredFile(provenancePath)), "pages");
 });
 
-test("GitHub Pages build includes the shareable concept laboratory", () => {
-  const conceptPath = path.join(pagesDirectory, "concepts.html");
-  const html = readRequiredFile(conceptPath);
-
-  assert.match(html, /<title>Crawler HUD · Concept lab<\/title>/);
-  assert.doesNotMatch(html, /src\/main\.concepts\.tsx/);
-
-  const localAssetUrls = [...html.matchAll(/(?:src|href)="([^"]+)"/g)]
-    .map((match) => match[1])
-    .filter((url) => url.startsWith(pagesBasePath));
-
-  assert.ok(localAssetUrls.length > 0, "Expected concept HTML to reference emitted assets");
-  for (const url of localAssetUrls) {
-    assert.ok(
-      fs.existsSync(path.join(pagesDirectory, url.slice(pagesBasePath.length))),
-      `Expected emitted concept asset: ${url}`,
-    );
-  }
+test("GitHub Pages build does not emit the retired concept laboratory", () => {
+  assert.equal(
+    fs.existsSync(path.join(pagesDirectory, "concepts.html")),
+    false,
+    "Retired concept laboratory entry point dist-pages/concepts.html must not exist",
+  );
 });
 
 test("both deployment targets capture the same build and source revisions", () => {

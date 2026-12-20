@@ -1,22 +1,9 @@
-import type { HudPresentation } from "../hud/hud-presentation";
 import styles from "./TimelineToolsModal.module.css";
-
-export type PresentationChoice = HudPresentation;
-
-const PRESENTATION_OPTIONS: { id: PresentationChoice; label: string }[] = [
-  { id: "production", label: "Production" },
-  { id: "authority", label: "Authority (HUD Preview)" },
-  { id: "authority-arwes", label: "Authority (Arwes POC)" },
-  { id: "tactical", label: "Tactical (HUD Preview)" },
-  { id: "theater", label: "Theater (HUD Preview)" },
-];
 
 export function TimelineToolsModal({
   jsonText,
   importError,
-  presentationChoice,
   onJsonTextChange,
-  onSelectPresentation,
   onImport,
   onExport,
   onReset,
@@ -24,9 +11,7 @@ export function TimelineToolsModal({
 }: {
   jsonText: string;
   importError: string | null;
-  presentationChoice?: PresentationChoice;
   onJsonTextChange: (value: string) => void;
-  onSelectPresentation?: (choice: PresentationChoice) => void;
   onImport: () => void;
   onExport: () => void;
   onReset: () => void;
@@ -55,25 +40,6 @@ export function TimelineToolsModal({
           </button>
         </div>
 
-        {onSelectPresentation && (
-          <div className={styles.presentationSection}>
-            <p className={`eyebrow ${styles.presentationSectionLabel}`}>
-              PRESENTATION PREVIEW SELECTOR (LIVE SESSION SWITCH)
-            </p>
-            <div role="group" aria-label="Presentation choices" className={styles.presentationGroup}>
-              {PRESENTATION_OPTIONS.map((option) => (
-                <button
-                  key={option.id}
-                  className={styles.presentationOption}
-                  aria-pressed={presentationChoice === option.id}
-                  onClick={() => onSelectPresentation(option.id)}
-                >
-                  {option.label}
-                </button>
-              ))}
-            </div>
-          </div>
-        )}
         {importError && (
           <div className={styles.errorBox}>
             <strong>VALIDATION FAILED:</strong>

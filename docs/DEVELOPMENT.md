@@ -175,17 +175,12 @@ The CI pipeline (`.github/workflows/ci.yml`) exercises the custom Pages base fir
 - **Verification**: Ensure `npm run verify` passes completely before submitting code.
 ## Documentation Ownership Matrix
 
-HUD design exploration is documented in [HUD_DESIGN.md](HUD_DESIGN.md). Its isolated
-`build:concepts` / `test:concepts` workflow does not replace production builds, E2E,
-or canonical screenshot publication. The normal Pages build also deploys the comparison
-lab at `/crawler-command-interface/concepts.html?concept=authority` and typed, URL-only
-previews at `/crawler-command-interface/?hud=authority` (also `tactical` and `theater`).
-The default URL and invalid `hud` values continue to render the current production HUD;
-none of these previews persists its selection or reads, writes, or clears the saved timeline.
-Presentation selection and persistence policy are independent typed `CrawlerApp` props. An
-approved future redesign requires an explicit production presentation change with normal
-persistence while the isolated comparison lab remains deployed. Set `PAGES_BASE_PATH=/` to
-use the same routes at a domain root.
+HUD design decisions are documented in [HUD_DESIGN.md](HUD_DESIGN.md). The standalone
+concept comparison lab, URL preview variants, and experimental Arwes proof-of-concept
+renderer were retired in #171 and #217; the application now builds and deploys a single
+production HUD shell (`dist-pages/index.html` for GitHub Pages and the Sites Worker
+live target). Set `PAGES_BASE_PATH=/` to build GitHub Pages assets for a domain root.
+Historical POC evaluation notes remain in `docs/research/arwes-authority-poc.md`.
 
 Every document in this repository owns a distinct, non-overlapping concern:
 
