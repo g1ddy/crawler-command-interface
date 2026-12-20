@@ -1,8 +1,10 @@
 "use client";
 import { useCallback, useEffect, useMemo, useRef, useState } from "react";
+import { flushSync } from "react-dom";
 import { ActiveFeatureView } from "../ActiveFeatureView";
 import { PersistentHud } from "../hud/PersistentHud";
 import { CountdownEvidenceModal } from "../../features/timeline/public.tsx";
+import { LiveAnnouncer } from "../../shared/ui/LiveAnnouncer";
 import { ModalBoundary } from "../../shared/ui/ModalBoundary";
 import { deriveHudComposition } from "../hud/public.ts";
 import { deriveNotificationsPresentation } from "../../features/notifications/public.ts";
@@ -104,11 +106,19 @@ export function CrawlerWorkspace({
   const [inventoryFilter, setInventoryFilter] = useState("ALL ITEMS");
   const [equipmentSlot, setEquipmentSlot] = useState<EquipmentSlot>("TORSO");
 
-  useEffect(() => {
-    if (!toastMessage) return;
-    const timer = setTimeout(() => setToastMessage(null), 3500);
-    return () => clearTimeout(timer);
-  }, [toastMessage, setToastMessage]);
+  const transitionView = useCallback((nextView: RootView) => {
+    const canTransition =
+      typeof document !== "undefined" &&
+      typeof document.startViewTransition === "function" &&
+      !window.matchMedia?.("(prefers-reduced-motion: reduce)").matches;
+    if (!canTransition) {
+      setView(nextView);
+      return;
+    }
+    document.startViewTransition(() => {
+      flushSync(() => setView(nextView));
+    });
+  }, []);
 
   useEffect(() => {
     const handleKeyDown = (event: KeyboardEvent) => {
@@ -118,7 +128,7 @@ export function CrawlerWorkspace({
         event.ctrlKey ||
         event.altKey ||
         event.metaKey ||
-        target?.closest('input, textarea, select, [contenteditable="true"], [role="dialog"]')
+        target?.closest('input, textarea, select, [contenteditable="true"], dialog, [role="dialog"]')
       )
         return;
       if (
@@ -128,11 +138,12 @@ export function CrawlerWorkspace({
         showJsonModal ||
         showFloorRules ||
         showTimelineHistory ||
-        showTimelineEvidence
+        showTimelineEvidence ||
+        showCountdownEvidence
       )
         return;
       const destination = availableRootViews(capabilities)[Number(event.key) - 1];
-      if (destination) setView(destination);
+      if (destination) transitionView(destination);
     };
     window.addEventListener("keydown", handleKeyDown);
     return () => window.removeEventListener("keydown", handleKeyDown);
@@ -144,7 +155,9 @@ export function CrawlerWorkspace({
     showFloorRules,
     showTimelineHistory,
     showTimelineEvidence,
+    showCountdownEvidence,
     capabilities,
+    transitionView,
   ]);
 
   const notificationsSummary = useMemo(() => {
@@ -292,13 +305,13 @@ export function CrawlerWorkspace({
           countdown={activeCountdown}
           floorTitle={floorHudTitle}
           onInspectCountdown={() => setShowCountdownEvidence(true)}
-          onOpenNotifications={() => setView("notifications")}
+          onOpenNotifications={() => transitionView("notifications")}
         />
       }
       navigation={
         <RootNavigation
           active={resolvedView}
-          set={setView}
+          set={transitionView}
           capabilities={capabilities}
           onOpenTimeline={() => setShowTimelinePanel(true)}
           onOpenTools={openTools}
@@ -312,11 +325,11 @@ export function CrawlerWorkspace({
         />
       }
       feedback={
-        toastMessage && (
-          <div className="toast-notification" role="status" aria-live="polite">
-            {toastMessage}
-          </div>
-        )
+        <LiveAnnouncer
+          politeMessage={toastMessage}
+          toastMessage={toastMessage}
+          onDismissToast={() => setToastMessage(null)}
+        />
       }
       overlays={
         <>
@@ -337,6 +350,8 @@ export function CrawlerWorkspace({
             inspectObservation={inspectObservation}
             closeObservation={() => setInspectObservation(null)}
             onInspectObservation={setInspectObservation}
+            provenanceItem={provenanceItem}
+            closeProvenance={() => setProvenanceItem(null)}
             showFloorRules={showFloorRules}
             closeFloorRules={() => setShowFloorRules(false)}
             showTimelineHistory={showTimelineHistory}

@@ -1,96 +1,118 @@
 .panel {
+  position: fixed;
+  inset: 4.5rem 1rem auto auto;
+  margin: 0;
+  inline-size: min(42rem, calc(100dvw - 2rem));
+  max-block-size: calc(100dvh - 6rem);
+  overflow-y: auto;
+  scrollbar-gutter: stable;
+  overscroll-behavior: contain;
   display: flex;
   flex-direction: column;
-  gap: var(--hud-space-md, 1rem);
-  padding: var(--hud-space-md, 1rem);
-  background: var(--hud-panel-bg, #0f172a);
-  border: 1px solid var(--hud-border-color, #1e293b);
-  border-radius: var(--hud-radius-md, 6px);
-  color: var(--hud-text-primary, #f8fafc);
-  max-width: 42rem;
-  width: 100%;
-  box-sizing: border-box;
+  gap: var(--hud-space-md);
+  padding: var(--hud-space-md);
+  background: var(--popover-bg);
+  border: 1px solid var(--popover-border);
+  border-radius: var(--hud-radius-md);
+  box-shadow: var(--ui-shadow-overlay);
+  color: var(--hud-text-primary);
+}
+
+.panel:not(:is(:popover-open, .\:popover-open)) {
+  display: none;
+  pointer-events: none;
 }
 
 .header {
   display: flex;
   align-items: center;
   justify-content: space-between;
-  border-bottom: 1px solid var(--hud-border-subtle, #334155);
-  padding-bottom: var(--hud-space-xs, 0.5rem);
+  gap: var(--hud-space-sm);
+  border-block-end: 1px solid var(--hud-border-subtle);
+  padding-block-end: var(--hud-space-xs);
 }
 
 .title {
   margin: 0;
-  font-family: var(--hud-font-mono, monospace);
-  font-size: 1rem;
+  font-family: var(--hud-font-mono);
+  font-size: var(--text-md);
   font-weight: 700;
-  color: var(--hud-text-author, #38bdf8);
-  letter-spacing: 0.05em;
+  color: var(--hud-text-author);
+  letter-spacing: 0.06em;
 }
 
 .closeBtn {
-  min-height: 36px;
-  min-width: 36px;
-  background: transparent;
-  border: 1px solid var(--hud-border-subtle, #334155);
-  border-radius: var(--hud-radius-sm, 4px);
-  color: var(--hud-text-secondary, #94a3b8);
-  cursor: pointer;
-  font-size: 1rem;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-block-size: var(--hud-touch-target-min);
+  min-inline-size: var(--hud-touch-target-min);
+  background: var(--hud-panel-bg);
+  border: 1px solid var(--hud-border-subtle);
+  border-radius: var(--hud-radius-sm);
+  color: var(--hud-text-secondary);
+  font-size: var(--text-md);
+  line-height: 1;
 }
 
 .closeBtn:hover {
-  color: var(--hud-text-primary, #f8fafc);
-  border-color: var(--hud-border-color, #64748b);
+  color: var(--hud-text-primary);
+  border-color: var(--hud-border-color);
 }
 
 .section {
   display: flex;
   flex-direction: column;
-  gap: var(--hud-space-xs, 0.5rem);
+  gap: var(--hud-space-xs);
 }
 
 .sectionTitle {
-  font-family: var(--hud-font-mono, monospace);
-  font-size: 0.75rem;
+  font-family: var(--hud-font-mono);
+  font-size: var(--text-xs);
   font-weight: 700;
-  color: var(--hud-text-secondary, #94a3b8);
+  color: var(--hud-text-subdued);
   text-transform: uppercase;
-  letter-spacing: 0.05em;
+  letter-spacing: 0.06em;
   margin: 0;
 }
 
 .row {
   display: flex;
   align-items: center;
-  gap: var(--hud-space-sm, 0.5rem);
+  gap: var(--hud-space-sm);
   flex-wrap: wrap;
 }
 
+.sequenceReadout {
+  font-family: var(--hud-font-mono);
+  font-variant-numeric: tabular-nums;
+  font-size: var(--text-sm);
+  color: var(--hud-text-secondary);
+}
+
 .select {
-  flex: 1;
-  min-width: 160px;
-  min-height: 44px;
-  background: var(--hud-panel-raised-bg, #1e293b);
-  border: 1px solid var(--hud-border-subtle, #334155);
-  border-radius: var(--hud-radius-sm, 4px);
-  color: var(--hud-text-primary, #f8fafc);
-  padding: 0 var(--hud-space-sm, 0.5rem);
-  font-size: 0.875rem;
+  flex: 1 1 12rem;
+  min-inline-size: 10rem;
+  min-block-size: var(--hud-touch-target-min);
+  background: var(--hud-panel-sunken-bg);
+  border: 1px solid var(--hud-border-default);
+  border-radius: var(--hud-radius-sm);
+  color: var(--hud-text-primary);
+  padding-inline: var(--hud-space-sm);
+  font-size: var(--text-base);
 }
 
 .button {
-  min-height: 44px;
-  min-width: 44px;
-  padding: 0.35rem 0.75rem;
-  background: var(--hud-panel-raised-bg, #1e293b);
-  border: 1px solid var(--hud-border-subtle, #334155);
-  border-radius: var(--hud-radius-sm, 4px);
-  color: var(--hud-text-primary, #f8fafc);
-  font-size: 0.875rem;
+  min-block-size: var(--hud-touch-target-min);
+  min-inline-size: var(--hud-touch-target-min);
+  padding: var(--hud-space-xs) var(--hud-space-sm);
+  background: var(--hud-panel-bg);
+  border: 1px solid var(--hud-border-default);
+  border-radius: var(--hud-radius-sm);
+  color: var(--hud-text-primary);
+  font-size: var(--text-xs);
   font-weight: 600;
-  cursor: pointer;
+  letter-spacing: 0.04em;
   display: inline-flex;
   align-items: center;
   justify-content: center;
@@ -98,57 +120,48 @@
 }
 
 .button:disabled {
-  opacity: 0.4;
-  cursor: not-allowed;
+  opacity: var(--hud-disabled-opacity);
 }
 
 .button:hover:not(:disabled) {
-  border-color: var(--hud-text-author, #38bdf8);
-  background: rgba(56, 189, 248, 0.1);
+  border-color: var(--hud-text-author);
+  background: var(--color-accent-surface);
 }
 
 .button:focus-visible,
 .select:focus-visible,
 .closeBtn:focus-visible {
-  outline: var(--hud-focus-ring, #38bdf8) solid 2px;
-  outline-offset: 2px;
+  outline: var(--hud-focus-ring);
+  outline-offset: var(--ui-focus-offset);
 }
 
 .secondaryCountdown {
   display: flex;
   flex-direction: column;
-  gap: 0.2rem;
-  padding: 0.5rem;
-  background: rgba(15, 23, 42, 0.6);
-  border: 1px solid var(--hud-border-subtle, #334155);
-  border-radius: 4px;
-  font-size: 0.8rem;
+  gap: var(--hud-space-2xs);
+  padding: var(--hud-space-sm);
+  background: var(--color-estimated-bg);
+  border: 1px solid var(--color-estimated-border);
+  border-inline-start: 3px solid var(--color-replay);
+  border-radius: var(--hud-radius-sm);
+  font-family: var(--hud-font-mono);
+  font-variant-numeric: tabular-nums;
+  font-size: var(--text-xs);
 }
 
 .secondaryCountdown span {
   font-weight: 700;
-  color: #38bdf8;
+  color: var(--color-estimated);
 }
 
 .secondaryCountdown small {
-  color: #94a3b8;
+  color: var(--hud-text-secondary);
 }
 
-
-.disclosure {
-  position: fixed;
-  top: 4.5rem;
-  right: 1rem;
-  z-index: 60;
-  width: min(42rem, calc(100vw - 2rem));
-  max-height: calc(100dvh - 6rem);
-  overflow: auto;
-}
 @media (max-width: 760px) {
-  .disclosure {
-    top: 4rem;
-    right: 0.5rem;
-    width: calc(100vw - 1rem);
-    max-height: calc(100dvh - 4.5rem);
+  .panel {
+    inset: 4rem 0.5rem auto auto;
+    inline-size: calc(100dvw - 1rem);
+    max-block-size: calc(100dvh - 4.5rem);
   }
 }

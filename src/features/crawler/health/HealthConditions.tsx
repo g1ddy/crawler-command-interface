@@ -83,7 +83,14 @@ export function HealthConditions({
     );
 
   return (
-    <div className={styles.twoCol}>
+    <>
+      <header className={styles.sectionHeader}>
+        <p className={styles.eyebrow}>
+          {presentation.crawlerNumber ? `CRAWLER #${presentation.crawlerNumber}` : "CRAWLER"}
+        </p>
+        <h1>{presentation.name} · HEALTH &amp; CONDITIONS</h1>
+      </header>
+      <div className={styles.twoCol}>
       <Panel title="VITALS">
         <div className={styles.meters}>
           {vitals.map((v) => (
@@ -111,6 +118,7 @@ export function HealthConditions({
           )}
         </div>
       </Panel>
-    </div>
+      </div>
+    </>
   );
 }

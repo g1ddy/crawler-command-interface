@@ -109,12 +109,31 @@ test("System Tools modal consumes token-backed styles and enforces 44px minimum 
   const modalCard = page.locator('div[class*="modalContent"]').first();
   await expect(modalCard).toBeVisible();
 
-  // Verify background uses token value #101820 (rgb(16, 24, 32)) and border uses #435562 (rgb(67, 85, 98))
-  const computedBg = await modalCard.evaluate((el) => getComputedStyle(el).backgroundColor);
-  const computedBorder = await modalCard.evaluate((el) => getComputedStyle(el).borderColor);
+  // Verify background and border resolve directly from Tactile Precision HUD design tokens
+  const styling = await modalCard.evaluate((el) => {
+    const cs = getComputedStyle(el);
+    const probe = document.createElement("div");
+    probe.style.backgroundColor = "var(--dialog-bg)";
+    probe.style.borderColor = "var(--dialog-border)";
+    probe.style.borderStyle = "solid";
+    probe.style.borderWidth = "1px";
+    document.body.appendChild(probe);
+    const expected = getComputedStyle(probe);
+    const result = {
+      bg: cs.backgroundColor,
+      border: cs.borderColor,
+      expectedBg: expected.backgroundColor,
+      expectedBorder: expected.borderColor,
+      borderWidth: parseFloat(cs.borderWidth),
+    };
+    probe.remove();
+    return result;
+  });
 
-  expect(computedBg).toBe("rgb(16, 24, 32)");
-  expect(computedBorder).toBe("rgb(67, 85, 98)");
+  expect(styling.bg).not.toBe("rgba(0, 0, 0, 0)");
+  expect(styling.bg).toBe(styling.expectedBg);
+  expect(styling.borderWidth).toBeGreaterThanOrEqual(1);
+  expect(styling.border).toBe(styling.expectedBorder);
 
   // Verify retired presentation selector is absent
   await expect(page.getByRole("group", { name: "Presentation choices" })).toHaveCount(0);
@@ -246,7 +265,7 @@ test("countdown presentation is compact, source-backed, and inspectable on the p
   await expect(page.getByText("COUNTDOWN ESTIMATE & PROVENANCE")).toBeVisible();
 
   // Close modal and verify it closes cleanly
-  await page.getByRole("button", { name: "CLOSE" }).click();
+  await page.getByRole("button", { name: "CLOSE", exact: true }).click();
   await expect(page.getByText("COUNTDOWN ESTIMATE & PROVENANCE")).not.toBeVisible();
 
   // --- B. Sequence before countdown establishment ---

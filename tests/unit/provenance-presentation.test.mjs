@@ -81,9 +81,36 @@ test("inventory, equipment, and award presentation helpers derive honest labels 
   );
 
   assert.equal(getAwardStatusLabel({ openedAtSequence: 40, isInInventory: false }), "OPENED");
+  assert.equal(getAwardStatusLabel({ openedAtSequence: 0, isInInventory: false }), "OPENED");
   assert.equal(getAwardStatusLabel({ isInInventory: true }), "IN INVENTORY");
   assert.equal(getAwardStatusLabel({ isInInventory: false }), "STATUS NOT SOURCED");
   assert.equal(getAwardLedgerDetail({ openedAtSequence: 40, isInInventory: false }), "Opened at SEQ #40");
+  assert.equal(getAwardLedgerDetail({ openedAtSequence: 0, isInInventory: false }), "Opened at SEQ #0");
   assert.equal(getAwardLedgerDetail({ isInInventory: true }), "Present in selected inventory state");
   assert.equal(getAwardLedgerDetail({ isInInventory: false }), "Later status is not sourced");
+});
+
+test("deriveItemProvenancePresentation bounds events to selectedSequence and handles edge-case formatting", () => {
+  const events = [
+    { sequence: 5, type: "ItemAcquired", summary: "Acquired", itemInstanceId: "inst-sword-1", occurred_at: "" },
+    { sequence: 12, type: "ItemEquipped", summary: "Equipped", itemInstanceId: "inst-sword-1", occurred_at: "Day 1" },
+    { sequence: 25, type: "ItemRepaired", summary: "Future repair", itemInstanceId: "inst-sword-1", occurred_at: "Day 2" },
+  ];
+
+  const bounded = deriveItemProvenancePresentation(
+    { ...sampleItem, stats: { Strength: 4, Luck: -2 } },
+    events,
+    { selectedSequence: 12 },
+  );
+  assert.equal(bounded.entries.length, 2);
+  assert.equal(bounded.entries[0].occurredAt, "exact time not sourced");
+  assert.equal(bounded.statsSummary, "+4 Strength, -2 Luck");
+
+  const emptyStats = deriveItemProvenancePresentation(
+    { ...sampleItem, stats: {} },
+    events,
+    { selectedSequence: 10 },
+  );
+  assert.equal(emptyStats.entries.length, 1);
+  assert.equal(emptyStats.statsSummary, undefined);
 });

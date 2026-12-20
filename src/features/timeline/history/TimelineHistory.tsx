@@ -1,5 +1,5 @@
 "use client";
-import React, { useMemo } from "react";
+import { useMemo } from "react";
 import type { CrawlerEvent, TimelineSource } from "../../../../app/domain/types";
 import { SequenceBadge } from "../SequenceBadge";
 import { Panel } from "../../../shared/ui/Panel";
@@ -41,9 +41,9 @@ export function TimelineHistory({
     [events, sequence, selectedFloorOrdinal, recentLogs, sources],
   );
 
-  const content = (
-    <Panel title="TIMELINE STORY & EVENT HISTORY">
-      <p style={{ fontSize: "11px", color: "#8fa1aa", marginBottom: "12px" }}>
+  const body = (
+    <>
+      <p className="muted-note">
         Browse reverse-chronological typed narrative events and system logs at or before Sequence #{sequence}.
       </p>
       <div className="log">
@@ -51,75 +51,82 @@ export function TimelineHistory({
           <article
             key={entry.sequence}
             className={`typed-log-entry ${entry.isTerminal ? "terminal" : ""}`}
-            tabIndex={0}
-            role="button"
-            onClick={() => {
-              onNavigateToSequence(entry.sequence);
-              if (onClose) onClose();
-            }}
-            onKeyDown={(key) => {
-              if (key.key === "Enter" || key.key === " ") {
-                onNavigateToSequence(entry.sequence);
-                if (onClose) onClose();
-              }
-            }}
           >
-            <header>
-              <SequenceBadge kind={entry.kind} />
-              <span>SEQ #{entry.sequence}</span>
-            </header>
-            <strong>{entry.summary}</strong>
-            {entry.entitiesLabel && <p>{entry.entitiesLabel}</p>}
-            <p>{entry.positionLabel}</p>
-            {entry.sources.map((source) => (
-              <small key={source.key}>{source.label}</small>
-            ))}
+            <button
+              type="button"
+              className="typed-log-button"
+              onClick={() => {
+                onNavigateToSequence(entry.sequence);
+                onClose?.();
+              }}
+            >
+              <header>
+                <SequenceBadge kind={entry.kind} />
+                <span className="tabular-nums">SEQ #{entry.sequence}</span>
+              </header>
+              <strong>{entry.summary}</strong>
+              {entry.entitiesLabel && <p>{entry.entitiesLabel}</p>}
+              <p>{entry.positionLabel}</p>
+              {entry.sources.map((source) => (
+                <small key={source.key}>{source.label}</small>
+              ))}
+            </button>
           </article>
         ))}
 
-        <details style={{ marginTop: "12px" }}>
-          <summary style={{ cursor: "pointer", fontSize: "11px", color: "#8ca8b3", fontWeight: "bold" }}>
+        <details className="generic-logs-details">
+          <summary className="generic-logs-summary">
             GENERIC SYSTEM EVENTS ({presentation.genericLogs.length})
           </summary>
-          <div style={{ marginTop: "8px", display: "flex", flexDirection: "column", gap: "6px" }}>
+          <div className="generic-logs-list">
             {presentation.genericLogs.map((log) => (
-              <p
+              <button
                 key={log.sequence}
-                style={{ cursor: "pointer", fontSize: "10px", margin: 0, color: "#8ca8b3" }}
+                type="button"
+                className="generic-log-btn"
                 onClick={() => {
                   onNavigateToSequence(log.sequence);
-                  if (onClose) onClose();
+                  onClose?.();
                 }}
               >
-                <span style={{ color: "#1bd9ff", fontWeight: "bold" }}>SEQ #{log.sequence}</span>{" "}
+                <span className="generic-log-seq">SEQ #{log.sequence}</span>{" "}
                 {log.timestamp ? `[${log.timestamp}] ` : ""}
                 {log.message}
-              </p>
+              </button>
             ))}
           </div>
         </details>
       </div>
-    </Panel>
+    </>
   );
 
   if (!isModal) {
-    return content;
+    return <Panel title="TIMELINE STORY & EVENT HISTORY">{body}</Panel>;
   }
 
   return (
-    <div className="modal-backdrop" onClick={onClose}>
-      <div className="modal-content" onClick={(e) => e.stopPropagation()} style={{ maxWidth: "720px", maxHeight: "85vh", overflowY: "auto" }}>
-        <div className="modal-header" style={{ marginBottom: "12px" }}>
-          <div>
-            <p className="eyebrow">TIMELINE HISTORY FEED</p>
-            <h2>EVENT & NARRATIVE LOG</h2>
-          </div>
-          {onClose && <button className="close-btn" onClick={onClose}>✕</button>}
+    <div className="modal-content modal-content--wide">
+      <div className="modal-header">
+        <div>
+          <p className="eyebrow">TIMELINE HISTORY FEED</p>
+          <h1>EVENT &amp; NARRATIVE LOG</h1>
         </div>
-        {content}
-        <div className="modal-footer" style={{ marginTop: "12px" }}>
-          <button className="outline" onClick={onClose}>CLOSE</button>
-        </div>
+        {onClose && (
+          <button
+            type="button"
+            className="close-btn"
+            onClick={onClose}
+            aria-label="Close timeline history"
+          >
+            ✕
+          </button>
+        )}
+      </div>
+      {body}
+      <div className="modal-footer">
+        <button type="button" className="outline" onClick={onClose}>
+          CLOSE
+        </button>
       </div>
     </div>
   );

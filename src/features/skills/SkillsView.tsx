@@ -92,7 +92,7 @@ export function SkillsView({
         {selectedSkillView && (
           <Panel title="SKILL INSPECTOR" className={styles.inspectorPanel}>
             <div className={styles.hero}>{selectedSkillView.icon}</div>
-            <h1 className={styles.inspectorTitle}>{selectedSkillView.titleUpper}</h1>
+            <h3 className={styles.inspectorTitle}>{selectedSkillView.titleUpper}</h3>
             <i className={styles.badge}>{selectedSkillView.rank}</i>
             <i className={`${styles.badge} ${styles.activeTag}`}>
               {selectedSkillView.categoryLabel}

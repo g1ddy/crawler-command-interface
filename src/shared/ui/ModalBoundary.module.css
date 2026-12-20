@@ -1,1 +1,25 @@
-.boundary { position: fixed; inset: 0; z-index: 100; }
+.dialog {
+  padding: 0;
+  border: 0;
+  margin: auto;
+  background: transparent;
+  color: var(--hud-text-primary);
+  inline-size: fit-content;
+  max-inline-size: min(94dvw, 54rem);
+  max-block-size: calc(100dvh - 1.5rem);
+  overflow: visible;
+}
+
+.dialog:not([open]) {
+  display: none;
+}
+
+.dialog:modal {
+  overscroll-behavior: contain;
+}
+
+.dialog::backdrop {
+  overflow: hidden;
+  overscroll-behavior: contain;
+  background: var(--dialog-backdrop);
+}

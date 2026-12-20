@@ -1,5 +1,5 @@
 "use client";
-import React, { useMemo } from "react";
+import { useMemo } from "react";
 import type { CrawlerEvent, TimelineSource } from "../../../app/domain/types";
 import { SequenceBadge } from "../timeline/public.tsx";
 import { Panel } from "../../shared/ui/Panel";
@@ -35,9 +35,9 @@ export function FloorRules({
     [events, sequence, selectedFloorOrdinal, sources],
   );
 
-  const content = (
-    <Panel title="FLOOR RULES & DIRECTIVES">
-      <p className="history-disclaimer" style={{ fontSize: "10px", color: "#8fa1aa", marginBottom: "12px" }}>
+  const body = (
+    <>
+      <p className="history-disclaimer">
         HISTORICAL CHANGE LOG · Entries are source-recorded changes only; current, superseded, or revoked status is not inferred.
       </p>
       <div className="log">
@@ -47,11 +47,12 @@ export function FloorRules({
               <header>
                 <SequenceBadge kind="rule-changed" />
                 <button
+                  type="button"
+                  className="seq-jump-btn"
                   onClick={() => {
                     onNavigateToSequence(entry.sequence);
-                    if (onClose) onClose();
+                    onClose?.();
                   }}
-                  title="Click to jump timeline sequence"
                 >
                   SEQ #{entry.sequence}
                 </button>
@@ -64,32 +65,39 @@ export function FloorRules({
             </article>
           ))
         ) : (
-          <p style={{ fontSize: "11px", color: "#8fa1aa" }}>
-            {presentation.emptyMessage}
-          </p>
+          <p className="muted-note">{presentation.emptyMessage}</p>
         )}
       </div>
-    </Panel>
+    </>
   );
 
   if (!isModal) {
-    return content;
+    return <Panel title="FLOOR RULES & DIRECTIVES">{body}</Panel>;
   }
 
   return (
-    <div className="modal-backdrop" onClick={onClose}>
-      <div className="modal-content" onClick={(e) => e.stopPropagation()} style={{ maxWidth: "680px", maxHeight: "85vh", overflowY: "auto" }}>
-        <div className="modal-header" style={{ marginBottom: "12px" }}>
-          <div>
-            <p className="eyebrow">FLOOR DIRECTIVES & CONSTRAINTS</p>
-            <h2>FLOOR RULES</h2>
-          </div>
-          {onClose && <button className="close-btn" onClick={onClose}>✕</button>}
+    <div className="modal-content modal-content--wide">
+      <div className="modal-header">
+        <div>
+          <p className="eyebrow">FLOOR DIRECTIVES &amp; CONSTRAINTS</p>
+          <h1>FLOOR RULES</h1>
         </div>
-        {content}
-        <div className="modal-footer" style={{ marginTop: "12px" }}>
-          <button className="outline" onClick={onClose}>CLOSE</button>
-        </div>
+        {onClose && (
+          <button
+            type="button"
+            className="close-btn"
+            onClick={onClose}
+            aria-label="Close floor rules"
+          >
+            ✕
+          </button>
+        )}
+      </div>
+      {body}
+      <div className="modal-footer">
+        <button type="button" className="outline" onClick={onClose}>
+          CLOSE
+        </button>
       </div>
     </div>
   );

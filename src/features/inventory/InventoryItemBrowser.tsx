@@ -68,14 +68,7 @@ export function InventoryItemBrowser({
                 <i>{item.icon}</i>
                 <b>{formatItemQuantityBadge(item)}</b>
                 {observation && (
-                  <span
-                    style={{
-                      position: "absolute",
-                      top: "2px",
-                      right: "2px",
-                      fontSize: "9px",
-                    }}
-                  >
+                  <span className={styles.observedMark} aria-label="observed">
                     📡
                   </span>
                 )}
@@ -85,7 +78,7 @@ export function InventoryItemBrowser({
           })}
         </div>
       ) : (
-        <p style={{ fontSize: "11px", color: "#8fa1aa" }}>
+        <p className={styles.emptyNotice}>
           No items match current filter.
         </p>
       )}

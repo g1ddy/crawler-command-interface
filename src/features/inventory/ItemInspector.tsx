@@ -51,23 +51,27 @@ export function ItemInspector({
 
   return (
     <Panel title="ITEM INSPECTOR">
-      <div className={`${styles.largeIcon} ${rarityClass}`}>
-        {selectedItem.icon}
+      <div className={styles.inspectorHeader}>
+        <div className={`${styles.largeIcon} ${rarityClass}`} aria-hidden="true">
+          {selectedItem.icon}
+        </div>
+        <div>
+          <h2 className={styles.inspectorName}>{selectedItem.name.toUpperCase()}</h2>
+          <p className="rarity">
+            {selectedItem.rarity} {selectedItem.isEquipped ? "· EQUIPPED" : ""}
+            {observation && (
+              <TelemetryBadge
+                observation={observation}
+                selectedSequence={selectedSequence}
+                onClick={() => onInspectObservation(observation)}
+              />
+            )}
+          </p>
+        </div>
       </div>
-      <h2>{selectedItem.name.toUpperCase()}</h2>
-      <p className="rarity">
-        {selectedItem.rarity} {selectedItem.isEquipped ? "· EQUIPPED" : ""}
-        {observation && (
-          <TelemetryBadge
-            observation={observation}
-            selectedSequence={selectedSequence}
-            onClick={() => onInspectObservation(observation)}
-          />
-        )}
-      </p>
-      <p>{selectedItem.description}</p>
+      <p className={styles.itemDesc}>{selectedItem.description}</p>
       {selectedItemObservationDetails.length > 0 && (
-        <p style={{ fontSize: "10px", color: "#7ee5ff" }}>
+        <p className={styles.observedState}>
           OBSERVED INVENTORY STATE: {selectedItemObservationDetails.join(" · ")}
         </p>
       )}
@@ -97,31 +101,22 @@ export function ItemInspector({
           </div>
         )}
       </dl>
-      {selectedItem.stats && (
-        <div
-          style={{
-            marginBottom: "12px",
-            fontSize: "10px",
-            color: "#6fe8f7",
-          }}
-        >
+      {selectedItem.stats && Object.keys(selectedItem.stats).length > 0 && (
+        <div className={styles.itemStats}>
           <strong>ITEM STATS:</strong>
           {Object.entries(selectedItem.stats).map(([key, value]) => (
-            <p key={key} style={{ margin: "2px 0" }}>
-              + {value} {key}
+            <p key={key}>
+              {Number(value) >= 0 ? `+${String(value)}` : String(value)} {key}
             </p>
           ))}
         </div>
       )}
-      <div className={styles.actions} style={{ flexWrap: "wrap", gap: "6px" }}>
+      <div className={styles.actions}>
         {isConsumable && (
           <button
-            style={{
-              background: actionCapabilities.canConsume ? "#0e3a24" : "#1a241e",
-              borderColor: actionCapabilities.canConsume ? "#2de079" : "#3b5e4c",
-              color: actionCapabilities.canConsume ? "#62ef98" : "#6c8c77",
-              cursor: actionCapabilities.canConsume ? "pointer" : "not-allowed",
-            }}
+            type="button"
+            className="tone-btn"
+            data-tone="positive"
             disabled={!actionCapabilities.canConsume}
             onClick={() =>
               actionCapabilities.canConsume && actions.consumeItem(selectedItem.instanceId)
@@ -132,28 +127,9 @@ export function ItemInspector({
         )}
         {isEquipment && (
           <button
-            style={
-              selectedItem.isEquipped
-                ? {
-                    background: actionCapabilities.canUnequip ? "#2a0e12" : "#1a1214",
-                    borderColor: actionCapabilities.canUnequip ? "#d5555e" : "#4a2226",
-                    color: actionCapabilities.canUnequip ? "#ff8a80" : "#7e5256",
-                    cursor: actionCapabilities.canUnequip ? "pointer" : "not-allowed",
-                  }
-                : actionCapabilities.canEquip
-                  ? {
-                      background: "#0e3a24",
-                      borderColor: "#2de079",
-                      color: "#62ef98",
-                      cursor: "pointer",
-                    }
-                  : {
-                      background: "#2a1818",
-                      borderColor: "#633030",
-                      color: "#8a5858",
-                      cursor: "not-allowed",
-                    }
-            }
+            type="button"
+            className="tone-btn"
+            data-tone={selectedItem.isEquipped ? "danger" : "positive"}
             disabled={
               selectedItem.isEquipped ? !actionCapabilities.canUnequip : !actionCapabilities.canEquip
             }
@@ -169,24 +145,12 @@ export function ItemInspector({
           </button>
         )}
         {unmetRequirementsSummary && (
-          <p
-            style={{
-              width: "100%",
-              margin: 0,
-              color: "#ff737d",
-              fontSize: "9px",
-            }}
-          >
-            {unmetRequirementsSummary}
-          </p>
+          <p className={styles.unmetReqs}>{unmetRequirementsSummary}</p>
         )}
         <button
-          style={{
-            background: actionCapabilities.canToggleLock ? "#0e2330" : "#131b24",
-            borderColor: actionCapabilities.canToggleLock ? "#30729e" : "#223d4f",
-            color: actionCapabilities.canToggleLock ? "#86cbff" : "#577794",
-            cursor: actionCapabilities.canToggleLock ? "pointer" : "not-allowed",
-          }}
+          type="button"
+          className="tone-btn"
+          data-tone="info"
           disabled={!actionCapabilities.canToggleLock}
           onClick={() =>
             actionCapabilities.canToggleLock && actions.toggleItemLock(selectedItem.instanceId)
@@ -194,17 +158,14 @@ export function ItemInspector({
         >
           {selectedItem.isLocked ? "UNLOCK 🔒" : "LOCK 🔓"}
         </button>
-        <button onClick={() => onOpenProvenance(selectedItem)}>
+        <button type="button" onClick={() => onOpenProvenance(selectedItem)}>
           PROVENANCE LIFECYCLE 🔍
         </button>
         {!selectedItem.isEquipped && (
           <button
-            style={{
-              background: actionCapabilities.canDiscard ? "#2e1215" : "#201214",
-              borderColor: actionCapabilities.canDiscard ? "#d14b54" : "#4d2226",
-              color: actionCapabilities.canDiscard ? "#ff8a90" : "#6e4246",
-              cursor: actionCapabilities.canDiscard ? "pointer" : "not-allowed",
-            }}
+            type="button"
+            className="tone-btn"
+            data-tone="danger"
             disabled={!actionCapabilities.canDiscard}
             onClick={() =>
               actionCapabilities.canDiscard && actions.discardItem(selectedItem.instanceId)

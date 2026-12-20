@@ -201,7 +201,7 @@ export function deriveCrawlerPresentation(
     const maximum = vitalVal(maxKey);
     const percent =
       maximum !== null && current !== null && maximum > 0
-        ? Math.min(100, Math.round((current / maximum) * 100))
+        ? Math.max(0, Math.min(100, Math.round((current / maximum) * 100)))
         : null;
     return {
       name,

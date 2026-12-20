@@ -88,13 +88,15 @@ export function deriveAwardHistory(
 }
 
 export function getAwardStatusLabel(award: Pick<AwardHistoryEntry, "openedAtSequence" | "isInInventory">): string {
-  if (award.openedAtSequence) return "OPENED";
+  if (award.openedAtSequence !== undefined && award.openedAtSequence !== null) return "OPENED";
   if (award.isInInventory) return "IN INVENTORY";
   return "STATUS NOT SOURCED";
 }
 
 export function getAwardLedgerDetail(award: Pick<AwardHistoryEntry, "openedAtSequence" | "isInInventory">): string {
-  if (award.openedAtSequence) return `Opened at SEQ #${award.openedAtSequence}`;
+  if (award.openedAtSequence !== undefined && award.openedAtSequence !== null) {
+    return `Opened at SEQ #${award.openedAtSequence}`;
+  }
   if (award.isInInventory) return "Present in selected inventory state";
   return "Later status is not sourced";
 }

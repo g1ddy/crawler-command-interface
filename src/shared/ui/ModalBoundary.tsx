@@ -1,61 +1,124 @@
 "use client";
-import { useEffect, useRef, useState, type ReactNode } from "react";
-import { createPortal } from "react-dom";
+import { useEffect, useRef, type ReactNode } from "react";
 import styles from "./ModalBoundary.module.css";
 
-const focusableSelector = 'button:not([disabled]), [href], input:not([disabled]), select:not([disabled]), textarea:not([disabled]), [tabindex]:not([tabindex="-1"])';
-
-/** Accessibility boundary for existing modal contents; no product state or styling. */
-export function ModalBoundary({ label, onClose, children }: {
+/** Native modal <dialog> boundary: browser-managed top layer, inert background, focus return, Esc, and closedby="any" light-dismiss. */
+export function ModalBoundary({
+  label,
+  onClose,
+  children,
+}: {
   label: string;
   onClose: () => void;
   children: ReactNode;
 }) {
-  const [host] = useState(() => typeof document === "undefined" ? null : document.createElement("div"));
-  const close = useRef(onClose);
-  useEffect(() => { close.current = onClose; }, [onClose]);
+  const dialogRef = useRef<HTMLDialogElement | null>(null);
+  const onCloseRef = useRef(onClose);
+  const dismissedRef = useRef(false);
+  const cleaningUpRef = useRef(false);
+
   useEffect(() => {
-    if (!host) return;
-    document.body.append(host);
-    return () => host.remove();
-  }, [host]);
+    onCloseRef.current = onClose;
+  }, [onClose]);
+
   useEffect(() => {
-    if (!host) return;
-    const previousFocus = document.activeElement as HTMLElement | null;
-    const siblings = Array.from(document.body.children)
-      .filter((el): el is HTMLElement => el instanceof HTMLElement && el !== host);
-    const previousInert = siblings.map(el => el.inert);
-    siblings.forEach(el => { el.inert = true; });
-    const overflow = document.body.style.overflow;
-    document.body.style.overflow = "hidden";
-    const targets = () => Array.from(host.querySelectorAll<HTMLElement>(focusableSelector))
-      .filter(el => el.getClientRects().length > 0 && !el.closest("[inert]"));
-    const dialog = host.querySelector<HTMLElement>('[role="dialog"]')!;
-    (targets()[0] ?? dialog).focus();
-    const onKeyDown = (event: KeyboardEvent) => {
-      if (host.inert) return; // A child inspector owns the topmost focus boundary.
-      if (event.key === "Escape") {
-        event.preventDefault();
-        event.stopImmediatePropagation();
-        close.current();
-      } else if (event.key === "Tab") {
-        const elements = targets();
-        const first = elements[0] ?? dialog;
-        const last = elements.at(-1) ?? dialog;
-        if (!elements.length || (event.shiftKey && document.activeElement === first) ||
-          (!event.shiftKey && document.activeElement === last) || !host.contains(document.activeElement)) {
-          event.preventDefault();
-          (event.shiftKey ? last : first).focus();
+    const dialog = dialogRef.current;
+    if (!dialog) return;
+
+    dismissedRef.current = false;
+    cleaningUpRef.current = false;
+    const previouslyFocused =
+      document.activeElement instanceof HTMLElement ? document.activeElement : null;
+
+    if (!dialog.open && typeof dialog.showModal === "function") {
+      dialog.showModal();
+    }
+
+    // Safari fallback for <dialog closedby="any"> (pointer press + release outside bounding box)
+    let cleanupFallback: (() => void) | undefined;
+    if (typeof HTMLDialogElement !== "undefined" && !("closedBy" in HTMLDialogElement.prototype)) {
+      let pressedOutside = false;
+      const isOutside = (event: PointerEvent) => {
+        const rect = dialog.getBoundingClientRect();
+        return (
+          event.clientX < rect.left ||
+          event.clientX > rect.right ||
+          event.clientY < rect.top ||
+          event.clientY > rect.bottom
+        );
+      };
+      const onPointerDown = (event: PointerEvent) => {
+        pressedOutside = isOutside(event);
+      };
+      const onPointerUp = (event: PointerEvent) => {
+        if (pressedOutside && isOutside(event) && !dismissedRef.current) {
+          dismissedRef.current = true;
+          if (dialog.open && typeof dialog.close === "function") {
+            dialog.returnValue = "";
+            dialog.close();
+          }
+          onCloseRef.current();
         }
+        pressedOutside = false;
+      };
+      dialog.addEventListener("pointerdown", onPointerDown);
+      dialog.addEventListener("pointerup", onPointerUp);
+      cleanupFallback = () => {
+        dialog.removeEventListener("pointerdown", onPointerDown);
+        dialog.removeEventListener("pointerup", onPointerUp);
+      };
+    }
+
+    return () => {
+      cleaningUpRef.current = true;
+      cleanupFallback?.();
+      if (dialog.open && typeof dialog.close === "function") {
+        dialog.returnValue = "";
+        dialog.close();
+      }
+      // React detaches the DOM node before running effect cleanup, which prevents native
+      // close() from restoring focus on parent-driven unmounts; restore only if focus fell to body.
+      if (
+        previouslyFocused?.isConnected &&
+        (!document.activeElement || document.activeElement === document.body)
+      ) {
+        previouslyFocused.focus();
       }
     };
-    document.addEventListener("keydown", onKeyDown, true);
-    return () => {
-      document.removeEventListener("keydown", onKeyDown, true);
-      siblings.forEach((el, index) => { el.inert = previousInert[index]; });
-      document.body.style.overflow = overflow;
-      if (previousFocus?.isConnected) previousFocus.focus();
-    };
-  }, [host]);
-  return host ? createPortal(<div className={styles.boundary} role="dialog" aria-modal="true" aria-label={label} tabIndex={-1}>{children}</div>, host) : null;
+  }, []);
+
+  const requestDismiss = () => {
+    if (cleaningUpRef.current || dismissedRef.current) return;
+    dismissedRef.current = true;
+    const dialog = dialogRef.current;
+    // Close natively while still connected in the live DOM so browser focus return runs cleanly.
+    if (dialog?.open && typeof dialog.close === "function") {
+      dialog.returnValue = "";
+      dialog.close();
+    }
+    onCloseRef.current();
+  };
+
+  return (
+    <dialog
+      ref={dialogRef}
+      className={styles.dialog}
+      aria-label={label}
+      onCancel={(event) => {
+        // Prevent bubbling to parent <dialog> in nested modal stacks and let React control unmount timing.
+        event.preventDefault();
+        event.stopPropagation();
+        requestDismiss();
+      }}
+      onClose={(event) => {
+        event.stopPropagation();
+        const dialog = event.currentTarget;
+        dialog.returnValue = "";
+        requestDismiss();
+      }}
+      {...({ closedby: "any" } as Record<string, string>)}
+    >
+      {children}
+    </dialog>
+  );
 }

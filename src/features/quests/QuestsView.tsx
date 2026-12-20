@@ -1,5 +1,5 @@
 "use client";
-import React, { useState, useMemo } from "react";
+import { useState, useMemo } from "react";
 import type { Quest } from "../../../app/domain/types";
 import { QuestCard } from "./QuestCard";
 import { deriveQuestsPresentation, type QuestFilter } from "./quests-presentation";
@@ -20,7 +20,7 @@ export function QuestsView({ quests }: QuestsViewProps) {
     <section className="view-content">
       <header className="title">
         <div>
-          <p className="eyebrow">OBJECTIVES & MISSIONS</p>
+          <p className="eyebrow">OBJECTIVES &amp; MISSIONS</p>
           <h1>QUESTS</h1>
         </div>
         <div className="subnav" aria-label="Quest status filters">
@@ -29,6 +29,7 @@ export function QuestsView({ quests }: QuestsViewProps) {
             .map((tab) => (
               <button
                 key={tab.id}
+                type="button"
                 className={presentation.effectiveFilter === tab.id ? "on" : ""}
                 onClick={() => setFilter(tab.id)}
               >
@@ -38,15 +39,13 @@ export function QuestsView({ quests }: QuestsViewProps) {
         </div>
       </header>
 
-      <div className="quests-container" style={{ display: "grid", gap: "12px", marginTop: "16px" }}>
+      <div className="quests-container">
         {presentation.displayedQuests.length > 0 ? (
           presentation.displayedQuests.map((quest) => (
             <QuestCard key={quest.questId} quest={quest} />
           ))
         ) : (
-          <p style={{ fontSize: "11px", color: "#8fa1aa", padding: "12px 0" }}>
-            {presentation.emptyMessage}
-          </p>
+          <p className="empty-notice">{presentation.emptyMessage}</p>
         )}
       </div>
     </section>
