@@ -510,7 +510,8 @@
       "dependents": [
         "app/domain/types/index.ts",
         "app/domain/types/events.ts",
-        "app/domain/types/state.ts"
+        "app/domain/types/state.ts",
+        "app/domain/types/research.ts"
       ],
       "orphan": false
     },
@@ -617,7 +618,26 @@
     {
       "source": "app/domain/types/research.ts",
       "valid": true,
-      "dependencies": [],
+      "dependencies": [
+        {
+          "circular": false,
+          "coreModule": false,
+          "couldNotResolve": false,
+          "dependencyTypes": [
+            "local",
+            "type-only",
+            "import"
+          ],
+          "dynamic": false,
+          "exoticallyRequired": false,
+          "followable": true,
+          "moduleSystem": "es6",
+          "module": "./observations.ts",
+          "resolved": "app/domain/types/observations.ts",
+          "valid": true,
+          "matchesDoNotFollow": false
+        }
+      ],
       "dependents": [
         "app/domain/types/index.ts",
         "app/domain/research-compiler.ts",
@@ -800,7 +820,8 @@
       "valid": true,
       "dependencies": [],
       "dependents": [
-        "app/domain/validation.ts"
+        "app/domain/validation.ts",
+        "app/domain/research-compiler.ts"
       ],
       "coreModule": false,
       "couldNotResolve": false,
@@ -852,6 +873,7 @@
       "dependencies": [],
       "dependents": [
         "app/domain/validation.ts",
+        "app/domain/research-compiler.ts",
         "app/domain/research-validator.ts"
       ],
       "coreModule": false,
@@ -871,6 +893,7 @@
       "dependencies": [],
       "dependents": [
         "app/domain/validation.ts",
+        "app/domain/research-compiler.ts",
         "app/domain/research-validator.ts"
       ],
       "coreModule": false,
@@ -889,6 +912,7 @@
       "dependencies": [],
       "dependents": [
         "app/domain/validation.ts",
+        "app/domain/research-compiler.ts",
         "app/domain/research-validator.ts"
       ],
       "coreModule": false,
@@ -1984,6 +2008,40 @@
           "couldNotResolve": false,
           "dependencyTypes": [
             "local",
+            "import"
+          ],
+          "dynamic": false,
+          "exoticallyRequired": false,
+          "followable": false,
+          "moduleSystem": "es6",
+          "module": "./schema/crawler-floor-raw.schema.json",
+          "resolved": "app/domain/schema/crawler-floor-raw.schema.json",
+          "valid": true,
+          "matchesDoNotFollow": false
+        },
+        {
+          "circular": false,
+          "coreModule": false,
+          "couldNotResolve": false,
+          "dependencyTypes": [
+            "local",
+            "import"
+          ],
+          "dynamic": false,
+          "exoticallyRequired": false,
+          "followable": false,
+          "moduleSystem": "es6",
+          "module": "./schema/import-report.schema.json",
+          "resolved": "app/domain/schema/import-report.schema.json",
+          "valid": true,
+          "matchesDoNotFollow": false
+        },
+        {
+          "circular": false,
+          "coreModule": false,
+          "couldNotResolve": false,
+          "dependencyTypes": [
+            "local",
             "type-only",
             "import"
           ],
@@ -1995,10 +2053,78 @@
           "resolved": "app/domain/types/research.ts",
           "valid": true,
           "matchesDoNotFollow": false
+        },
+        {
+          "circular": false,
+          "coreModule": false,
+          "couldNotResolve": false,
+          "dependencyTypes": [
+            "npm",
+            "type-import"
+          ],
+          "dynamic": false,
+          "exoticallyRequired": false,
+          "followable": false,
+          "moduleSystem": "es6",
+          "module": "ajv",
+          "resolved": "node_modules/ajv/dist/ajv.js",
+          "valid": true,
+          "matchesDoNotFollow": true
+        },
+        {
+          "circular": false,
+          "coreModule": false,
+          "couldNotResolve": false,
+          "dependencyTypes": [
+            "npm",
+            "import"
+          ],
+          "dynamic": false,
+          "exoticallyRequired": false,
+          "followable": false,
+          "moduleSystem": "es6",
+          "module": "ajv-formats",
+          "resolved": "node_modules/ajv-formats/dist/index.js",
+          "valid": true,
+          "matchesDoNotFollow": true
+        },
+        {
+          "circular": false,
+          "coreModule": false,
+          "couldNotResolve": false,
+          "dependencyTypes": [
+            "npm",
+            "import"
+          ],
+          "dynamic": false,
+          "exoticallyRequired": false,
+          "followable": false,
+          "moduleSystem": "es6",
+          "module": "ajv/dist/2020.js",
+          "resolved": "node_modules/ajv/dist/2020.js",
+          "valid": true,
+          "matchesDoNotFollow": true
         }
       ],
       "dependents": [],
       "orphan": false
+    },
+    {
+      "source": "app/domain/schema/import-report.schema.json",
+      "valid": true,
+      "dependencies": [],
+      "dependents": [
+        "app/domain/research-compiler.ts"
+      ],
+      "coreModule": false,
+      "couldNotResolve": false,
+      "orphan": false,
+      "followable": false,
+      "matchesDoNotFollow": false,
+      "dependencyTypes": [
+        "local",
+        "import"
+      ]
     },
     {
       "source": "app/domain/research-validator.ts",
@@ -2229,7 +2355,7 @@
           "coreModule": false,
           "couldNotResolve": false,
           "dependencyTypes": [
-            "npm-dev",
+            "npm",
             "import"
           ],
           "dynamic": false,
@@ -2276,7 +2402,7 @@
       "followable": false,
       "matchesDoNotFollow": true,
       "dependencyTypes": [
-        "npm-dev",
+        "npm",
         "import"
       ]
     },
@@ -10226,8 +10352,8 @@
     "error": 0,
     "ignore": 0,
     "info": 0,
-    "totalCruised": 174,
-    "totalDependenciesCruised": 455,
+    "totalCruised": 175,
+    "totalDependenciesCruised": 461,
     "violations": [],
     "warn": 0,
     "optionsUsed": {

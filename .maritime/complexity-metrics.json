@@ -58,8 +58,8 @@
   "app/domain/types/observations.ts": {
     "complexity": 1,
     "loc": 113,
-    "instability": 0.25,
-    "fanIn": 3,
+    "instability": 0.2,
+    "fanIn": 4,
     "fanOut": 1,
     "scanned": true
   },
@@ -73,10 +73,10 @@
   },
   "app/domain/types/research.ts": {
     "complexity": 1,
-    "loc": 108,
-    "instability": 0,
+    "loc": 137,
+    "instability": 0.2,
     "fanIn": 4,
-    "fanOut": 0,
+    "fanOut": 1,
     "scanned": true
   },
   "app/domain/validation.ts": {
@@ -264,16 +264,16 @@
     "scanned": true
   },
   "app/domain/research-compiler.ts": {
-    "complexity": 33,
-    "loc": 318,
+    "complexity": 98,
+    "loc": 1254,
     "instability": 1,
     "fanIn": 0,
-    "fanOut": 2,
+    "fanOut": 7,
     "scanned": true
   },
   "app/domain/research-validator.ts": {
     "complexity": 27,
-    "loc": 253,
+    "loc": 273,
     "instability": 0.78,
     "fanIn": 2,
     "fanOut": 7,

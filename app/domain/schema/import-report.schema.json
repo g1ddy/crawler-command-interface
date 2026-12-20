@@ -1,0 +1,364 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://g1ddy.github.io/crawler-command-interface/schema/import-report.v1.schema.json",
+  "title": "Crawler Import Report v1",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "schemaVersion",
+    "storyId",
+    "floor",
+    "summary",
+    "unknowns",
+    "eventStubs",
+    "observationStubs",
+    "manualMappings",
+    "dispositions",
+    "outcomes",
+    "diagnostics",
+    "claims"
+  ],
+  "$defs": {
+    "nonNegativeInteger": {
+      "type": "integer",
+      "minimum": 0
+    },
+    "countMap": {
+      "type": "object",
+      "additionalProperties": {
+        "$ref": "#/$defs/nonNegativeInteger"
+      }
+    },
+    "claimKind": {
+      "type": "string",
+      "enum": ["event", "observation", "state"]
+    },
+    "disposition": {
+      "type": "string",
+      "enum": ["promote", "review", "ledger_only", "missing", "invalid"]
+    },
+    "outcome": {
+      "type": "string",
+      "enum": ["compiled", "reused", "unresolved", "rejected", "not_applicable"]
+    },
+    "observationKind": {
+      "type": "string",
+      "enum": [
+        "countdown-remaining",
+        "crawler-condition",
+        "crawler-attributes",
+        "xp-progress",
+        "broadcast-metrics",
+        "floor-metrics",
+        "inventory-state",
+        "equipment-state"
+      ]
+    },
+    "diagnosticCode": {
+      "type": "string",
+      "enum": [
+        "MODELING_DECISION_MISSING",
+        "EVENT_MAPPING_UNRESOLVED",
+        "OBSERVATION_NOT_PROMOTED",
+        "OBSERVATION_MISSING_MAPPING",
+        "INVALID_ANCHOR",
+        "INVALID_PAYLOAD"
+      ]
+    },
+    "evidenceTrace": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["sourceId", "confidence"],
+      "properties": {
+        "sourceId": { "type": "string", "minLength": 1 },
+        "locator": {
+          "type": "object",
+          "additionalProperties": false,
+          "properties": {
+            "book": { "type": "integer", "minimum": 1 },
+            "chapter": { "type": "integer", "minimum": 1 },
+            "section": { "type": "string", "minLength": 1 },
+            "timestamp": { "type": "string", "minLength": 1 }
+          }
+        },
+        "confidence": {
+          "type": "string",
+          "enum": ["confirmed", "corroborated", "candidate", "disputed"]
+        },
+        "relationship": {
+          "type": "string",
+          "enum": ["supports", "corroborates", "contradicts", "context"]
+        },
+        "note": { "type": "string" }
+      }
+    }
+  },
+  "properties": {
+    "schemaVersion": {
+      "type": "string",
+      "const": "crawler-import-report/v1"
+    },
+    "storyId": {
+      "type": "string",
+      "minLength": 1
+    },
+    "floor": {
+      "$ref": "#/$defs/nonNegativeInteger"
+    },
+    "summary": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "inputClaims",
+        "unknowns",
+        "generatedStubs",
+        "reusedRecords",
+        "manualMappings",
+        "dispositions",
+        "outcomes",
+        "diagnostics"
+      ],
+      "properties": {
+        "inputClaims": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": ["total", "event", "observation", "state"],
+          "properties": {
+            "total": { "$ref": "#/$defs/nonNegativeInteger" },
+            "event": { "$ref": "#/$defs/nonNegativeInteger" },
+            "observation": { "$ref": "#/$defs/nonNegativeInteger" },
+            "state": { "$ref": "#/$defs/nonNegativeInteger" }
+          }
+        },
+        "unknowns": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": ["total", "event", "observation", "state", "unresolved"],
+          "properties": {
+            "total": { "$ref": "#/$defs/nonNegativeInteger" },
+            "event": { "$ref": "#/$defs/nonNegativeInteger" },
+            "observation": { "$ref": "#/$defs/nonNegativeInteger" },
+            "state": { "$ref": "#/$defs/nonNegativeInteger" },
+            "unresolved": { "$ref": "#/$defs/nonNegativeInteger" }
+          }
+        },
+        "generatedStubs": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": ["events", "observations", "eventsByType", "observationsByKind"],
+          "properties": {
+            "events": { "$ref": "#/$defs/nonNegativeInteger" },
+            "observations": { "$ref": "#/$defs/nonNegativeInteger" },
+            "eventsByType": { "$ref": "#/$defs/countMap" },
+            "observationsByKind": { "$ref": "#/$defs/countMap" }
+          }
+        },
+        "reusedRecords": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": ["events", "observations"],
+          "properties": {
+            "events": { "$ref": "#/$defs/nonNegativeInteger" },
+            "observations": { "$ref": "#/$defs/nonNegativeInteger" }
+          }
+        },
+        "manualMappings": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "events",
+            "observations",
+            "eventsByType",
+            "observationsByKind",
+            "observationOutcomes"
+          ],
+          "properties": {
+            "events": { "$ref": "#/$defs/nonNegativeInteger" },
+            "observations": { "$ref": "#/$defs/nonNegativeInteger" },
+            "eventsByType": { "$ref": "#/$defs/countMap" },
+            "observationsByKind": { "$ref": "#/$defs/countMap" },
+            "observationOutcomes": {
+              "type": "object",
+              "additionalProperties": false,
+              "required": ["success", "unresolved"],
+              "properties": {
+                "success": { "$ref": "#/$defs/nonNegativeInteger" },
+                "unresolved": { "$ref": "#/$defs/nonNegativeInteger" }
+              }
+            }
+          }
+        },
+        "dispositions": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": ["promote", "review", "ledger_only", "missing", "invalid"],
+          "properties": {
+            "promote": { "$ref": "#/$defs/nonNegativeInteger" },
+            "review": { "$ref": "#/$defs/nonNegativeInteger" },
+            "ledger_only": { "$ref": "#/$defs/nonNegativeInteger" },
+            "missing": { "$ref": "#/$defs/nonNegativeInteger" },
+            "invalid": { "$ref": "#/$defs/nonNegativeInteger" }
+          }
+        },
+        "outcomes": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": ["compiled", "reused", "unresolved", "rejected", "not_applicable"],
+          "properties": {
+            "compiled": { "$ref": "#/$defs/nonNegativeInteger" },
+            "reused": { "$ref": "#/$defs/nonNegativeInteger" },
+            "unresolved": { "$ref": "#/$defs/nonNegativeInteger" },
+            "rejected": { "$ref": "#/$defs/nonNegativeInteger" },
+            "not_applicable": { "$ref": "#/$defs/nonNegativeInteger" }
+          }
+        },
+        "diagnostics": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": ["total", "byCode"],
+          "properties": {
+            "total": { "$ref": "#/$defs/nonNegativeInteger" },
+            "byCode": { "$ref": "#/$defs/countMap" }
+          }
+        }
+      }
+    },
+    "unknowns": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": ["claimId", "claimKind", "index", "text", "status"],
+        "properties": {
+          "claimId": { "type": "string", "minLength": 1 },
+          "claimKind": { "$ref": "#/$defs/claimKind" },
+          "index": { "$ref": "#/$defs/nonNegativeInteger" },
+          "text": { "type": "string" },
+          "status": { "type": "string", "enum": ["unresolved"] }
+        }
+      }
+    },
+    "eventStubs": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": ["claimId", "recordId", "typePopulated"],
+        "properties": {
+          "claimId": { "type": "string", "minLength": 1 },
+          "recordId": { "type": "string", "minLength": 1 },
+          "typePopulated": { "type": "boolean" },
+          "eventType": { "type": "string", "minLength": 1 }
+        }
+      }
+    },
+    "observationStubs": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": ["claimId", "recordId", "kind", "eventId", "outcome"],
+        "properties": {
+          "claimId": { "type": "string", "minLength": 1 },
+          "recordId": { "type": "string", "minLength": 1 },
+          "kind": { "$ref": "#/$defs/observationKind" },
+          "eventId": { "type": "string", "minLength": 1 },
+          "outcome": { "type": "string", "enum": ["compiled"] }
+        }
+      }
+    },
+    "manualMappings": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["events", "observations"],
+      "properties": {
+        "events": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": ["claimId", "recordId", "mappedType"],
+            "properties": {
+              "claimId": { "type": "string", "minLength": 1 },
+              "recordId": { "type": "string", "minLength": 1 },
+              "mappedType": { "type": "string", "minLength": 1 }
+            }
+          }
+        },
+        "observations": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": ["claimId", "mappedKind", "outcome"],
+            "properties": {
+              "claimId": { "type": "string", "minLength": 1 },
+              "recordId": { "type": "string", "minLength": 1 },
+              "mappedKind": { "$ref": "#/$defs/observationKind" },
+              "outcome": { "type": "string", "enum": ["success", "unresolved"] }
+            }
+          }
+        }
+      }
+    },
+    "dispositions": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["promote", "review", "ledger_only", "missing", "invalid"],
+      "properties": {
+        "promote": { "type": "array", "items": { "type": "string" } },
+        "review": { "type": "array", "items": { "type": "string" } },
+        "ledger_only": { "type": "array", "items": { "type": "string" } },
+        "missing": { "type": "array", "items": { "type": "string" } },
+        "invalid": { "type": "array", "items": { "type": "string" } }
+      }
+    },
+    "outcomes": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["compiled", "reused", "unresolved", "rejected", "not_applicable"],
+      "properties": {
+        "compiled": { "type": "array", "items": { "type": "string" } },
+        "reused": { "type": "array", "items": { "type": "string" } },
+        "unresolved": { "type": "array", "items": { "type": "string" } },
+        "rejected": { "type": "array", "items": { "type": "string" } },
+        "not_applicable": { "type": "array", "items": { "type": "string" } }
+      }
+    },
+    "diagnostics": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": ["code", "message", "claimId"],
+        "properties": {
+          "code": { "$ref": "#/$defs/diagnosticCode" },
+          "message": { "type": "string", "minLength": 1 },
+          "claimId": { "type": "string", "minLength": 1 },
+          "recordId": { "type": "string", "minLength": 1 }
+        }
+      }
+    },
+    "claims": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": ["id", "kind", "disposition", "outcome", "evidence"],
+        "properties": {
+          "id": { "type": "string", "minLength": 1 },
+          "kind": { "$ref": "#/$defs/claimKind" },
+          "disposition": { "$ref": "#/$defs/disposition" },
+          "outcome": { "$ref": "#/$defs/outcome" },
+          "recordId": { "type": "string", "minLength": 1 },
+          "outputKind": { "type": "string", "minLength": 1 },
+          "evidence": {
+            "type": "array",
+            "minItems": 1,
+            "items": { "$ref": "#/$defs/evidenceTrace" }
+          }
+        }
+      }
+    }
+  }
+}
