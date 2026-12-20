@@ -1,5 +1,9 @@
 import { Panel } from "../../shared/ui/Panel.tsx";
-import type { AwardHistoryItem } from "./awardHistory.ts";
+import {
+  getAwardLedgerDetail,
+  getAwardStatusLabel,
+  type AwardHistoryItem,
+} from "./awardHistory.ts";
 import styles from "./InventoryView.module.css";
 
 export function InventoryAwardsView({
@@ -62,11 +66,7 @@ export function InventoryAwardsView({
                     marginTop: "4px",
                   }}
                 >
-                  {award.openedAtSequence
-                    ? "OPENED"
-                    : award.isInInventory
-                      ? "IN INVENTORY"
-                      : "STATUS NOT SOURCED"}
+                  {getAwardStatusLabel(award)}
                 </small>
               </article>
             ))}
@@ -87,11 +87,7 @@ export function InventoryAwardsView({
                 Awarded by {award.achievementTitle} · SEQ #
                 {award.awardedAtSequence}
                 <br />
-                {award.openedAtSequence
-                  ? `Opened at SEQ #${award.openedAtSequence}`
-                  : award.isInInventory
-                    ? "Present in selected inventory state"
-                    : "Later status is not sourced"}
+                {getAwardLedgerDetail(award)}
               </span>
             ))}
           </div>

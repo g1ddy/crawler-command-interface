@@ -50,6 +50,30 @@ export type PresentationMotionIntent =
   | "return-live"
   | "disclose";
 
+/**
+ * Renderer-neutral visual tone token for view-models to express semantic intent
+ * without referencing literal colors or CSS utility classes.
+ */
+export type PresentationTone =
+  | "neutral"
+  | "info"
+  | "positive"
+  | "warning"
+  | "danger"
+  | "accent"
+  | "muted";
+
+export type PresentationEmphasis =
+  | "subtle"
+  | "default"
+  | "strong";
+
+export type PresentationDisclosureKind =
+  | "modal"
+  | "drawer"
+  | "popover"
+  | "inline";
+
 export interface PresentationSemantics {
   status: PresentationStatus;
   temporal?: PresentationTemporal;

@@ -39,8 +39,8 @@
     },
     {
       "name": "shell-must-not-depend-on-feature-internals",
-      "from": "^src/shell/ActiveFeatureView\\.tsx$",
-      "to": "^src/features/[^/]+/[^/]+-presentation"
+      "from": "^src/shell/",
+      "to": "^src/features/[^/]+/(?!public\\.tsx?$)"
     },
     {
       "name": "features-must-not-depend-on-composition",
@@ -50,7 +50,7 @@
     {
       "name": "application-must-not-depend-on-ui",
       "from": "^src/application/",
-      "to": "^(src/(?!application/|features/timeline/replay-presentation)|app/(?!domain/))"
+      "to": "^(src/(?!application/)|app/(?!domain/))"
     },
     {
       "name": "application-must-not-depend-on-react",
@@ -71,6 +71,12 @@
       "name": "semantic-must-not-depend-on-features",
       "from": "^src/presentation/semantic/",
       "to": "^src/features/"
+    },
+    {
+      "name": "tsx-must-not-import-domain-runtime",
+      "from": "^src/.*\\.tsx$",
+      "to": "^app/domain/",
+      "runtimeOnly": true
     }
   ]
 }

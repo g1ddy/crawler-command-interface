@@ -1,5 +1,5 @@
 import type { DerivedRatingsPresentation } from "./public";
-import { TelemetryBadge } from "../timeline/public";
+import { TelemetryBadge } from "../timeline/public.tsx";
 import { Panel } from "../../shared/ui/Panel";
 import styles from "./RatingsView.module.css";
 

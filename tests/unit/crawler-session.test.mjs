@@ -149,3 +149,37 @@ test("hotlist command rejects Donut-owned skills while preserving Carl skill ass
     assert.equal(carlResult.event.skillId, "skill-cesta-punta");
   }
 });
+
+test("CrawlerSessionSnapshot exposes replay-bounded projectedNotifications matching capabilities.notifications", () => {
+  const controller = new CrawlerSessionController({
+    timelineDoc: compiledTimeline,
+    storageAdapter: null,
+  });
+
+  // Sequence 1: before any delivered notification
+  controller.selectSequence(1);
+  const snapEarly = controller.getSnapshot();
+  assert.ok(Array.isArray(snapEarly.projectedNotifications));
+  assert.strictEqual(
+    snapEarly.projectedNotifications.length > 0,
+    snapEarly.capabilities.notifications,
+  );
+  assert.ok(snapEarly.projectedNotifications.every((n) => n.sequence <= snapEarly.currentSeq));
+
+  // Sequence 18: delivered notification present
+  controller.selectSequence(18);
+  const snapSeq18 = controller.getSnapshot();
+  assert.ok(snapSeq18.projectedNotifications.length > 0);
+  assert.strictEqual(snapSeq18.capabilities.notifications, true);
+  assert.ok(snapSeq18.projectedNotifications.every((n) => n.sequence <= 18));
+
+  // Live mode: includes all delivered notifications through maxSeq
+  controller.returnToLive();
+  const snapLive = controller.getSnapshot();
+  assert.ok(snapLive.projectedNotifications.length >= snapSeq18.projectedNotifications.length);
+  assert.strictEqual(
+    snapLive.projectedNotifications.length > 0,
+    snapLive.capabilities.notifications,
+  );
+  assert.ok(snapLive.projectedNotifications.every((n) => n.sequence <= snapLive.maxSeq));
+});

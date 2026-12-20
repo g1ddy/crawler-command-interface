@@ -2,10 +2,9 @@
 import { useCallback, useEffect, useMemo, useRef, useState } from "react";
 import { ActiveFeatureView } from "../ActiveFeatureView";
 import { PersistentHud } from "../hud/PersistentHud";
-import { CountdownEvidenceModal } from "../../features/timeline/evidence/CountdownEvidenceModal";
+import { CountdownEvidenceModal } from "../../features/timeline/public.tsx";
 import { ModalBoundary } from "../../shared/ui/ModalBoundary";
 import { deriveHudComposition } from "../hud/public.ts";
-import { projectNotifications } from "../../../app/domain/notifications.ts";
 import { deriveNotificationsPresentation } from "../../features/notifications/public.ts";
 import { derivePetPresentationSummary } from "../../features/pet/public.ts";
 import {
@@ -44,6 +43,7 @@ export function CrawlerWorkspace({
       | "isLive"
       | "projectedState"
       | "projectedObservations"
+      | "projectedNotifications"
       | "liveState"
       | "capabilities"
       | "activeCountdown"
@@ -73,6 +73,7 @@ export function CrawlerWorkspace({
     isLive,
     projectedState,
     projectedObservations,
+    projectedNotifications,
     liveState,
     capabilities,
     activeCountdown,
@@ -147,9 +148,8 @@ export function CrawlerWorkspace({
   ]);
 
   const notificationsSummary = useMemo(() => {
-    const raw = projectNotifications(events, currentSeq);
     const presentation = deriveNotificationsPresentation({
-      notifications: raw,
+      notifications: projectedNotifications,
       sequence: currentSeq,
     });
     return {
@@ -159,7 +159,7 @@ export function CrawlerWorkspace({
       latestNotificationTitle: presentation.latestNotificationTitle,
       latestNotificationMessage: presentation.latestNotificationMessage,
     };
-  }, [events, currentSeq]);
+  }, [projectedNotifications, currentSeq]);
 
   const prevIsLiveRef = useRef(isLive);
   const prevSeqRef = useRef(currentSeq);
@@ -368,6 +368,7 @@ export function CrawlerWorkspace({
         state={projectedState}
         liveState={liveState}
         observations={projectedObservations}
+        projectedNotifications={projectedNotifications}
         sources={sources}
         events={events}
         sequence={currentSeq}

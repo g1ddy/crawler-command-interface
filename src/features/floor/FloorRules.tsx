@@ -1,9 +1,9 @@
 "use client";
 import React, { useMemo } from "react";
 import type { CrawlerEvent, TimelineSource } from "../../../app/domain/types";
-import { narrativeEventsAtOrBefore, formatSequencePosition } from "../../../app/domain/narrative-presentation";
-import { SequenceBadge } from "../timeline/public";
+import { SequenceBadge } from "../timeline/public.tsx";
 import { Panel } from "../../shared/ui/Panel";
+import { deriveFloorRulesPresentation } from "./floor-presentation";
 
 interface FloorRulesProps {
   events: CrawlerEvent[];
@@ -24,13 +24,16 @@ export function FloorRules({
   onClose,
   isModal = false,
 }: FloorRulesProps) {
-  const ruleHistory = useMemo(
-    () => narrativeEventsAtOrBefore(events, sequence, selectedFloorOrdinal, "rule-changed"),
-    [events, sequence, selectedFloorOrdinal]
+  const presentation = useMemo(
+    () =>
+      deriveFloorRulesPresentation({
+        events,
+        sequence,
+        selectedFloorOrdinal,
+        sources,
+      }),
+    [events, sequence, selectedFloorOrdinal, sources],
   );
-
-  const sourceTitle = (sourceId: string) =>
-    sources.find((source) => source.id === sourceId)?.title ?? sourceId;
 
   const content = (
     <Panel title="FLOOR RULES & DIRECTIVES">
@@ -38,35 +41,31 @@ export function FloorRules({
         HISTORICAL CHANGE LOG · Entries are source-recorded changes only; current, superseded, or revoked status is not inferred.
       </p>
       <div className="log">
-        {ruleHistory.length > 0 ? (
-          ruleHistory.map((event) => (
-            <article key={event.sequence} className="typed-log-entry">
+        {presentation.entries.length > 0 ? (
+          presentation.entries.map((entry) => (
+            <article key={entry.sequence} className="typed-log-entry">
               <header>
                 <SequenceBadge kind="rule-changed" />
                 <button
                   onClick={() => {
-                    onNavigateToSequence(event.sequence);
+                    onNavigateToSequence(entry.sequence);
                     if (onClose) onClose();
                   }}
                   title="Click to jump timeline sequence"
                 >
-                  SEQ #{event.sequence}
+                  SEQ #{entry.sequence}
                 </button>
               </header>
-              <strong>{event.summary}</strong>
-              <p>{formatSequencePosition(event.position, Array.isArray(event.evidence) ? event.evidence : [])}</p>
-              {Array.isArray(event.evidence) &&
-                event.evidence.map((evidence, index) => (
-                  <small key={`${evidence.sourceId}-${index}`}>
-                    SOURCE: {sourceTitle(evidence.sourceId)}
-                    {evidence.locator?.section ? ` · ${evidence.locator.section}` : ""}
-                  </small>
-                ))}
+              <strong>{entry.summary}</strong>
+              <p>{entry.positionLabel}</p>
+              {entry.sources.map((source) => (
+                <small key={source.key}>{source.label}</small>
+              ))}
             </article>
           ))
         ) : (
           <p style={{ fontSize: "11px", color: "#8fa1aa" }}>
-            No rule changes sourced in this floor scope at or before Sequence #{sequence}.
+            {presentation.emptyMessage}
           </p>
         )}
       </div>

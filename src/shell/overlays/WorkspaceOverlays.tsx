@@ -1,17 +1,19 @@
 import { useMemo, type ComponentProps } from "react";
-import { getStatBreakdown } from "../../../app/domain/stats";
 import type { ProjectedEquipmentObservation, ProjectedItemObservation, ProjectedObservationValue } from "../../../app/domain/types";
 import type { CrawlerSession } from "../../application/crawler-session";
-import { StatInspectorModal } from "../../features/crawler/stats/StatInspectorModal";
-import { FloorRules } from "../../features/floor/FloorRules";
-import { TimelineEvidence } from "../../features/timeline/evidence/TimelineEvidence";
-import { TelemetryInspectorModal } from "../../features/timeline/evidence/TelemetryInspectorModal";
-import { TimelineHistory } from "../../features/timeline/history/TimelineHistory";
+import type { ReplayCommandCallbacks } from "../../application/replay-presentation";
+import { deriveStatBreakdown } from "../../features/crawler/public.ts";
+import { StatInspectorModal } from "../../features/crawler/public.tsx";
+import { FloorRules } from "../../features/floor/public.tsx";
+import {
+  TelemetryInspectorModal,
+  TimelineEvidence,
+  TimelineHistory,
+} from "../../features/timeline/public.tsx";
 import { TimelineControls } from "../replay/TimelineControls";
 import { ModalBoundary } from "../../shared/ui/ModalBoundary";
 import timelineStyles from "../replay/TimelineControls.module.css";
 import { TimelineToolsModal } from "../tools/TimelineToolsModal";
-import type { ReplayCommandCallbacks } from "../../features/timeline/public";
 
 type Reading = ProjectedObservationValue | ProjectedItemObservation | ProjectedEquipmentObservation;
 
@@ -33,7 +35,7 @@ export function WorkspaceOverlays({ snapshot, commands, inspectStat, closeStat,
   tools: ComponentProps<typeof TimelineToolsModal> | null;
 }) {
   const { projectedState, events, sources, currentSeq, selectedFloorOrdinal, projectedObservations } = snapshot;
-  const breakdown = useMemo(() => inspectStat ? getStatBreakdown(projectedState, inspectStat) : null, [projectedState, inspectStat]);
+  const breakdown = useMemo(() => inspectStat ? deriveStatBreakdown(projectedState, inspectStat) : null, [projectedState, inspectStat]);
   const historyProps = { events, sources, sequence: currentSeq, selectedFloorOrdinal,
     onNavigateToSequence: commands.selectSequence, isModal: true };
   return <>

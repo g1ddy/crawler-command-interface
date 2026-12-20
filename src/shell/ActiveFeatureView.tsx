@@ -1,27 +1,29 @@
 import { useMemo } from "react";
+import type { CrawlerNotification } from "../../app/domain/notifications";
 import type { CrawlerEvent, CrawlerState, InventoryItem, ProjectedEquipmentObservation, ProjectedItemObservation, ProjectedObservationsState, ProjectedObservationValue, TimelineSource } from "../../app/domain/types";
-import { projectNotifications } from "../../app/domain/notifications";
-import { deriveNotificationsPresentation } from "../features/notifications/public";
-import { deriveRatingsPresentation } from "../features/ratings/public";
-import { CrawlerView } from "../features/crawler/CrawlerView";
-import { deriveAwardHistory } from "../features/inventory/public";
-import { InventoryView } from "../features/inventory/InventoryView";
-import { NotificationsView } from "../features/notifications/NotificationsView";
-import { PartyView } from "../features/party/PartyView";
-import { derivePartyPresentation } from "../features/party/public";
-import { derivePetPresentation } from "../features/pet/public";
-import { PetView } from "../features/pet/PetView";
-import { QuestsView } from "../features/quests/QuestsView";
-import { RatingsView } from "../features/ratings/RatingsView";
-import { SkillsView } from "../features/skills/SkillsView";
-import type { RootView } from "./navigation/navigation-model";
+import { deriveNotificationsPresentation } from "../features/notifications/public.ts";
+import { NotificationsView } from "../features/notifications/public.tsx";
+import { deriveRatingsPresentation } from "../features/ratings/public.ts";
+import { RatingsView } from "../features/ratings/public.tsx";
+import { deriveCrawlerPresentation } from "../features/crawler/public.ts";
+import { CrawlerView } from "../features/crawler/public.tsx";
+import { deriveAwardHistory } from "../features/inventory/public.ts";
+import { InventoryView } from "../features/inventory/public.tsx";
+import { derivePartyPresentation } from "../features/party/public.ts";
+import { PartyView } from "../features/party/public.tsx";
+import { derivePetPresentation } from "../features/pet/public.ts";
+import { PetView } from "../features/pet/public.tsx";
+import { QuestsView } from "../features/quests/public.tsx";
+import { SkillsView } from "../features/skills/public.tsx";
+import type { RootView } from "./navigation/public";
 import type { ApplicationActions, EquipmentSlot } from "../application/crawler-action-contracts";
 
-export function ActiveFeatureView({ view, state, observations, events, sequence, isLive, provenanceItem, setProvenanceItem, inventoryFilter, setInventoryFilter, equipmentSlot, setEquipmentSlot, onNavigateToSequence, actions, onInspectObservation, onInspectStat }: {
+export function ActiveFeatureView({ view, state, observations, projectedNotifications, events, sequence, isLive, provenanceItem, setProvenanceItem, inventoryFilter, setInventoryFilter, equipmentSlot, setEquipmentSlot, onNavigateToSequence, actions, onInspectObservation, onInspectStat }: {
   view: RootView;
   state: CrawlerState;
   liveState: CrawlerState;
   observations: ProjectedObservationsState;
+  projectedNotifications: CrawlerNotification[];
   sources: TimelineSource[];
   events: CrawlerEvent[];
   sequence: number;
@@ -37,6 +39,10 @@ export function ActiveFeatureView({ view, state, observations, events, sequence,
   onInspectObservation: (observation: ProjectedObservationValue | ProjectedItemObservation | ProjectedEquipmentObservation) => void;
   onInspectStat: (stat: string) => void;
 }) {
+  const crawler = useMemo(
+    () => deriveCrawlerPresentation(state, observations),
+    [state, observations],
+  );
   const awards = useMemo(
     () => deriveAwardHistory(events, sequence, state.inventory),
     [events, sequence, state.inventory],
@@ -48,12 +54,12 @@ export function ActiveFeatureView({ view, state, observations, events, sequence,
   const party = useMemo(() => derivePartyPresentation({ party: state.party }), [state.party]);
   const pet = useMemo(() => derivePetPresentation({ pets: state.pets }), [state.pets]);
   const notifications = useMemo(
-    () => deriveNotificationsPresentation({ notifications: projectNotifications(events, sequence), sequence }),
-    [events, sequence],
+    () => deriveNotificationsPresentation({ notifications: projectedNotifications, sequence }),
+    [projectedNotifications, sequence],
   );
 
   switch (view) {
-    case "crawler": return <CrawlerView state={state} observations={observations} isLive={isLive} onInspectStat={onInspectStat} onInspectObservation={onInspectObservation} actions={actions.crawler} />;
+    case "crawler": return <CrawlerView presentation={crawler} isLive={isLive} onInspectStat={onInspectStat} onInspectObservation={onInspectObservation} actions={actions.crawler} />;
     case "ratings": return <RatingsView presentation={ratings} selectedSequence={sequence} onInspectObservation={onInspectObservation} />;
     case "party": return <PartyView presentation={party} />;
     case "pet": return <PetView presentation={pet} />;
@@ -82,7 +88,7 @@ export function ActiveFeatureView({ view, state, observations, events, sequence,
         onInspectObservation={onInspectObservation}
       />
     );
-    case "skills": return <SkillsView state={state} isLive={isLive} actions={actions.skills} />;
+    case "skills": return <SkillsView skills={state.skills} hotlist={state.hotlist} isLive={isLive} actions={actions.skills} />;
     case "quests": return <QuestsView quests={state.quests} />;
   }
 }

@@ -1,5 +1,5 @@
 import type { AttributeName, ProjectedObservationValue } from "../../../../app/domain/types";
-import { TelemetryBadge } from "../../timeline/public";
+import { TelemetryBadge } from "../../timeline/public.tsx";
 import { Panel } from "../../../shared/ui/Panel";
 import type { CrawlerActions } from "../../../application/crawler-action-contracts";
 import type { DerivedCrawlerPresentation } from "../crawler-presentation";
@@ -100,10 +100,10 @@ export function PlayerStats({
       >
         <div className={styles.stats}>
           {attributes.map((attr) => {
-            const { name: attrName, color, value, causalValue, observation, displayAuthority } = attr;
+            const { name: attrName, color, tone, value, meterPercent, causalValue, observation, displayAuthority } = attr;
             const fillClass = COLOR_MAP[color] ?? styles.redFill;
             return (
-              <div key={attrName} className={styles.statRow}>
+              <div key={attrName} className={styles.statRow} data-tone={tone}>
                 <div className={styles.statClickable}>
                   <button className={styles.statNameBtn} onClick={() => onInspectStat(attrName)}>
                     <span>{attrName} 🔍</span>
@@ -119,10 +119,10 @@ export function PlayerStats({
                     />
                   )}
                   <em className={styles.meterTrack}>
-                    {value != null ? (
+                    {meterPercent != null ? (
                       <i
                         className={`${styles.meterFill} ${fillClass}`}
-                        style={{ width: `${Math.min(100, Number(value) * 2)}%` }}
+                        style={{ width: `${meterPercent}%` }}
                       />
                     ) : null}
                   </em>

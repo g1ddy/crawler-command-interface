@@ -11,6 +11,7 @@ import {
   type StatDelta,
 } from "../../../../app/domain/stats.ts";
 import type { EquipmentSlot } from "../../../application/crawler-action-contracts.ts";
+import type { PresentationTone } from "../../../presentation/semantic/public.ts";
 
 export const EQUIPMENT_SLOTS: readonly [EquipmentSlot, string, string][] = [
   ["HEAD", "◉", "Headgear"],
@@ -155,4 +156,27 @@ export function deriveEquipmentPresentation(
     candidateActions,
     canUnequipEquipped,
   };
+}
+
+export function formatEquipmentSlotLabel(
+  slot: Pick<DerivedEquipmentSlotPresentation, "observation" | "observedOccupant" | "occupant">,
+): string {
+  if (slot.observation) {
+    return slot.observedOccupant
+      ? slot.observedOccupant.name
+      : slot.observation.itemInstanceId || "— Empty Slot";
+  }
+  return slot.occupant ? slot.occupant.name : "— Empty Slot";
+}
+
+export function deriveStatDeltaTone(delta: number): PresentationTone {
+  if (delta > 0) return "positive";
+  if (delta < 0) return "danger";
+  return "muted";
+}
+
+export function formatUnmetRequirementLines(requirementResult: RequirementResult): string[] {
+  return requirementResult.details
+    .filter((detail) => !detail.met)
+    .map((detail) => `• Requires ${detail.key}: ${detail.required} (Current: ${detail.current})`);
 }

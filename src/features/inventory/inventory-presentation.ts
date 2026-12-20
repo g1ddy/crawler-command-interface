@@ -144,3 +144,72 @@ export function deriveInventoryPresentation(
     awards,
   };
 }
+
+export function isConsumableItem(item: Pick<InventoryItem, "category"> | undefined): boolean {
+  return item?.category === "CONSUMABLES" || item?.category === "consumable";
+}
+
+export function isEquipmentItem(item: Pick<InventoryItem, "category"> | undefined): boolean {
+  return item?.category === "EQUIPMENT" || item?.category === "equipment";
+}
+
+export function formatItemQuantityBadge(item: Pick<InventoryItem, "quantity" | "quantityObject">): string {
+  if (item.quantityObject && !item.quantityObject.known) {
+    return item.quantityObject.minimum ? `≥${item.quantityObject.minimum}` : "?";
+  }
+  return String(item.quantity);
+}
+
+export function deriveItemInspectorPresentation(
+  item: InventoryItem,
+  observation: ProjectedItemObservation | undefined,
+  requirementResult: RequirementResult,
+): {
+  isConsumable: boolean;
+  isEquipment: boolean;
+  observationDetails: string[];
+  valueLabel: string;
+  stackLabel: string;
+  unmetRequirementsSummary: string | null;
+} {
+  const observationDetails = observation
+    ? [
+        typeof observation.present === "boolean"
+          ? observation.present
+            ? "PRESENT"
+            : "ABSENT"
+          : null,
+        observation.quantity?.known ? `QTY ${observation.quantity.value}` : null,
+        typeof observation.isEquipped === "boolean"
+          ? observation.isEquipped
+            ? "EQUIPPED"
+            : "UNEQUIPPED"
+          : null,
+      ].filter((detail): detail is string => detail !== null)
+    : [];
+
+  const valueLabel = item.value > 0 ? `${item.value} ⊙` : "NOT SOURCED";
+  const stackLabel =
+    item.quantityObject && !item.quantityObject.known
+      ? item.quantityObject.minimum
+        ? `≥${item.quantityObject.minimum} / ${item.maxStack} (Unknown)`
+        : `Unknown / ${item.maxStack}`
+      : `${item.quantity} / ${item.maxStack}`;
+
+  const unmetDetails = requirementResult.details.filter((detail) => !detail.met);
+  const unmetRequirementsSummary =
+    !item.isEquipped && !requirementResult.met
+      ? `Requirements unmet: ${unmetDetails
+          .map((detail) => `${detail.key} ${detail.required} (current: ${detail.current})`)
+          .join(", ")}`
+      : null;
+
+  return {
+    isConsumable: isConsumableItem(item),
+    isEquipment: isEquipmentItem(item),
+    observationDetails,
+    valueLabel,
+    stackLabel,
+    unmetRequirementsSummary,
+  };
+}

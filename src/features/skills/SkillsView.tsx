@@ -1,16 +1,18 @@
 import { useState } from "react";
-import type { CrawlerState } from "../../../app/domain/types.ts";
+import type { Skill } from "../../../app/domain/types.ts";
 import { Panel } from "../../shared/ui/Panel.tsx";
 import type { SkillActions } from "../../application/crawler-action-contracts.ts";
-import { canAssignSkillToHotlist, deriveSkillsPresentation } from "./skills-presentation.ts";
+import { deriveSkillsPresentation } from "./skills-presentation.ts";
 import styles from "./SkillsView.module.css";
 
 export function SkillsView({
-  state,
+  skills: rawSkills,
+  hotlist,
   isLive = true,
   actions,
 }: {
-  state: CrawlerState;
+  skills: Skill[];
+  hotlist: string[];
   isLive?: boolean;
   actions: SkillActions;
 }) {
@@ -18,16 +20,24 @@ export function SkillsView({
   const [filter, setFilter] = useState<string>("ALL SKILLS");
 
   const presentation = deriveSkillsPresentation(
-    state.skills,
-    state.hotlist,
+    rawSkills,
+    hotlist,
     filter,
     selectedSkillId,
   );
 
-  const { skills, filteredSkills, categoryFilters, selectedSkill, hotlistSlots } = presentation;
+  const {
+    skills,
+    filteredSkills,
+    categoryFilters,
+    selectedSkill,
+    selectedSkillView,
+    canAssignSelectedSkill,
+    hotlistSlots,
+  } = presentation;
 
   const handleAssignHotlist = (hotlistIndex: number) => {
-    if (!isLive || !selectedSkill || !canAssignSkillToHotlist(selectedSkill)) return;
+    if (!isLive || !selectedSkill || !canAssignSelectedSkill) return;
     actions.assignHotlistSlot(hotlistIndex, selectedSkill.skillId);
   };
 
@@ -79,45 +89,45 @@ export function SkillsView({
           </div>
         </Panel>
 
-        {selectedSkill && (
+        {selectedSkillView && (
           <Panel title="SKILL INSPECTOR" className={styles.inspectorPanel}>
-            <div className={styles.hero}>{selectedSkill.icon || "✦"}</div>
-            <h1 className={styles.inspectorTitle}>{selectedSkill.name.toUpperCase()}</h1>
-            <i className={styles.badge}>{selectedSkill.rank || "—"}</i>
+            <div className={styles.hero}>{selectedSkillView.icon}</div>
+            <h1 className={styles.inspectorTitle}>{selectedSkillView.titleUpper}</h1>
+            <i className={styles.badge}>{selectedSkillView.rank}</i>
             <i className={`${styles.badge} ${styles.activeTag}`}>
-              {selectedSkill.category ? `${selectedSkill.category.toUpperCase()} ABILITY` : "UNSPECIFIED CATEGORY"}
+              {selectedSkillView.categoryLabel}
             </i>
             <dl className={styles.details}>
-              {selectedSkill.owner && (
+              {selectedSkillView.ownerLabel && (
                 <div>
                   <dt>OWNER</dt>
-                  <dd>{selectedSkill.owner.toUpperCase()}</dd>
+                  <dd>{selectedSkillView.ownerLabel}</dd>
                 </div>
               )}
               <div>
                 <dt>EFFECT</dt>
-                <dd>{selectedSkill.description || "—"}</dd>
+                <dd>{selectedSkillView.description}</dd>
               </div>
               <div>
                 <dt>COOLDOWN</dt>
-                <dd>{selectedSkill.cooldown || "—"}</dd>
+                <dd>{selectedSkillView.cooldown}</dd>
               </div>
-              {selectedSkill.modifier && (
+              {selectedSkillView.modifier && (
                 <div>
                   <dt>MODIFIER</dt>
-                  <dd>{selectedSkill.modifier}</dd>
+                  <dd>{selectedSkillView.modifier}</dd>
                 </div>
               )}
-              {typeof selectedSkill.levelsGained === "number" && (
+              {selectedSkillView.progressionLabel && (
                 <div>
                   <dt>PROGRESSION</dt>
-                  <dd>{selectedSkill.levelsGained} levels</dd>
+                  <dd>{selectedSkillView.progressionLabel}</dd>
                 </div>
               )}
-              {selectedSkill.cost && (
+              {selectedSkillView.cost && (
                 <div>
                   <dt>RESOURCE COST</dt>
-                  <dd>{selectedSkill.cost}</dd>
+                  <dd>{selectedSkillView.cost}</dd>
                 </div>
               )}
             </dl>
@@ -125,20 +135,17 @@ export function SkillsView({
             <div className={styles.assignSection}>
               <p className={styles.eyebrow}>ASSIGN TO HOTLIST SLOT</p>
               <div className={styles.slotButtons}>
-                {hotlistSlots.map((slot) => {
-                  const isAssignedToThisSkill = slot.skill?.skillId === selectedSkill.skillId;
-                  return (
-                    <button
-                      key={slot.slotIndex}
-                      className={`${styles.slotBtn} ${isAssignedToThisSkill ? styles.assigned : ""}`}
-                      disabled={!isLive || !canAssignSkillToHotlist(selectedSkill)}
-                      onClick={() => handleAssignHotlist(slot.slotIndex)}
-                      aria-label={`Assign to hotlist slot ${slot.slotNumber}`}
-                    >
-                      Slot #{slot.slotNumber}
-                    </button>
-                  );
-                })}
+                {hotlistSlots.map((slot) => (
+                  <button
+                    key={slot.slotIndex}
+                    className={`${styles.slotBtn} ${slot.isAssignedToSelectedSkill ? styles.assigned : ""}`}
+                    disabled={!isLive || !canAssignSelectedSkill}
+                    onClick={() => handleAssignHotlist(slot.slotIndex)}
+                    aria-label={`Assign to hotlist slot ${slot.slotNumber}`}
+                  >
+                    Slot #{slot.slotNumber}
+                  </button>
+                ))}
               </div>
             </div>
           </Panel>

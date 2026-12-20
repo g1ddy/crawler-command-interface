@@ -4,6 +4,7 @@ import type {
 } from "../../../app/domain/types.ts";
 import { Panel } from "../../shared/ui/Panel.tsx";
 import type { InventorySortOrder } from "./inventoryItemBrowserModel.ts";
+import { formatItemQuantityBadge } from "./inventory-presentation.ts";
 import styles from "./InventoryView.module.css";
 
 export function InventoryItemBrowser({
@@ -65,13 +66,7 @@ export function InventoryItemBrowser({
                 aria-label={`${item.name} (${item.rarity})`}
               >
                 <i>{item.icon}</i>
-                <b>
-                  {item.quantityObject && !item.quantityObject.known
-                    ? item.quantityObject.minimum
-                      ? `≥${item.quantityObject.minimum}`
-                      : "?"
-                    : item.quantity}
-                </b>
+                <b>{formatItemQuantityBadge(item)}</b>
                 {observation && (
                   <span
                     style={{

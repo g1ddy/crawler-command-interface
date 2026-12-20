@@ -1,21 +1,19 @@
 import { useState } from "react";
-import type { CrawlerState, ProjectedObservationsState, ProjectedObservationValue } from "../../../app/domain/types.ts";
+import type { ProjectedObservationValue } from "../../../app/domain/types.ts";
 import { PlayerStats } from "./stats/PlayerStats.tsx";
 import { HealthConditions } from "./health/HealthConditions.tsx";
 import type { CrawlerActions } from "../../application/crawler-action-contracts.ts";
-import { deriveCrawlerPresentation } from "./crawler-presentation.ts";
+import type { DerivedCrawlerPresentation } from "./crawler-presentation.ts";
 import styles from "./CrawlerView.module.css";
 
 export function CrawlerView(props: {
-  state: CrawlerState;
-  observations: ProjectedObservationsState;
+  presentation: DerivedCrawlerPresentation;
   isLive?: boolean;
   onInspectStat: (s: string) => void;
   onInspectObservation: (o: ProjectedObservationValue) => void;
   actions: CrawlerActions;
 }) {
   const [mode, setMode] = useState<"stats" | "health">("stats");
-  const presentation = deriveCrawlerPresentation(props.state, props.observations);
 
   return (
     <section className={styles.viewContent}>
@@ -29,14 +27,14 @@ export function CrawlerView(props: {
       </div>
       {mode === "stats" ? (
         <PlayerStats
-          presentation={presentation}
+          presentation={props.presentation}
           isLive={props.isLive}
           onInspectStat={props.onInspectStat}
           onInspectObservation={props.onInspectObservation}
           actions={props.actions}
         />
       ) : (
-        <HealthConditions presentation={presentation} onInspectObservation={props.onInspectObservation} />
+        <HealthConditions presentation={props.presentation} onInspectObservation={props.onInspectObservation} />
       )}
     </section>
   );

@@ -1,5 +1,9 @@
 export {
   deriveInventoryPresentation,
+  deriveItemInspectorPresentation,
+  formatItemQuantityBadge,
+  isConsumableItem,
+  isEquipmentItem,
   type DerivedInventoryPresentation,
   type DeriveInventoryPresentationInput,
   type InventoryCategoryPresentation,
@@ -8,6 +12,9 @@ export {
 } from "./inventory-presentation.ts";
 export {
   deriveEquipmentPresentation,
+  deriveStatDeltaTone,
+  formatEquipmentSlotLabel,
+  formatUnmetRequirementLines,
   type DerivedEquipmentPresentation,
   type DeriveEquipmentPresentationInput,
   type DerivedEquipmentSlotPresentation,
@@ -16,6 +23,12 @@ export {
 } from "./equipment/equipment-presentation.ts";
 export {
   deriveAwardHistory,
+  getAwardLedgerDetail,
+  getAwardStatusLabel,
   type AwardHistoryEntry,
   type AwardHistoryItem,
 } from "./awardHistory.ts";
+export {
+  deriveItemProvenancePresentation,
+  type DerivedItemProvenancePresentation,
+} from "./provenance/provenance-presentation.ts";

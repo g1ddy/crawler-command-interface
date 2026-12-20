@@ -61,9 +61,9 @@ test("crawler feature retains keyboard-accessible mana evidence inspection outsi
   await page.getByRole("button", { name: "HEALTH / CONDITIONS", exact: true }).click();
 
   // The persistent masthead stays compact; sourced vital evidence remains inspectable in its feature view.
-  const manaLabel = page.getByText("MANA", { exact: true });
+  const manaLabel = page.locator("span").filter({ hasText: /^MANA/ }).first();
   await expect(manaLabel).toBeVisible();
-  const manaEvidence = page.locator("span", { hasText: "MANA" }).locator("..").locator(".telemetry-pill");
+  const manaEvidence = manaLabel.locator(".telemetry-pill");
   await expect(manaEvidence).toHaveAttribute("role", "button");
   await expect(manaEvidence).toContainText("SOURCE");
 

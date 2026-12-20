@@ -5,10 +5,13 @@ import type {
   ProjectedObservationValue,
 } from "../../../app/domain/types.ts";
 import { Panel } from "../../shared/ui/Panel.tsx";
-import { TelemetryBadge } from "../timeline/public.ts";
+import { TelemetryBadge } from "../timeline/public.tsx";
 import type { InventoryActions } from "../../application/crawler-action-contracts.ts";
-import type { InventoryItemActionCapabilities } from "./inventory-presentation.ts";
-import type { RequirementDetail, RequirementResult } from "../../../app/domain/stats.ts";
+import {
+  deriveItemInspectorPresentation,
+  type InventoryItemActionCapabilities,
+} from "./inventory-presentation.ts";
+import type { RequirementResult } from "../../../app/domain/stats.ts";
 import styles from "./InventoryView.module.css";
 
 export function ItemInspector({
@@ -35,28 +38,14 @@ export function ItemInspector({
       | ProjectedEquipmentObservation,
   ) => void;
 }) {
-  const selectedItemObservationDetails = observation
-    ? [
-        typeof observation.present === "boolean"
-          ? observation.present
-            ? "PRESENT"
-            : "ABSENT"
-          : null,
-        observation.quantity?.known
-          ? `QTY ${observation.quantity.value}`
-          : null,
-        typeof observation.isEquipped === "boolean"
-          ? observation.isEquipped
-            ? "EQUIPPED"
-            : "UNEQUIPPED"
-          : null,
-      ].filter((detail): detail is string => detail !== null)
-    : [];
-
-  const isConsumable =
-    selectedItem.category === "CONSUMABLES" || selectedItem.category === "consumable";
-  const isEquipment =
-    selectedItem.category === "EQUIPMENT" || selectedItem.category === "equipment";
+  const {
+    isConsumable,
+    isEquipment,
+    observationDetails: selectedItemObservationDetails,
+    valueLabel,
+    stackLabel,
+    unmetRequirementsSummary,
+  } = deriveItemInspectorPresentation(selectedItem, observation, requirementResult);
 
   const rarityClass = styles[selectedItem.rarity as keyof typeof styles] ?? "";
 
@@ -85,19 +74,11 @@ export function ItemInspector({
       <dl>
         <div>
           <dt>VALUE</dt>
-          <dd>
-            {selectedItem.value > 0 ? `${selectedItem.value} ⊙` : "NOT SOURCED"}
-          </dd>
+          <dd>{valueLabel}</dd>
         </div>
         <div>
           <dt>STACK</dt>
-          <dd>
-            {selectedItem.quantityObject && !selectedItem.quantityObject.known
-              ? selectedItem.quantityObject.minimum
-                ? `≥${selectedItem.quantityObject.minimum} / ${selectedItem.maxStack} (Unknown)`
-                : `Unknown / ${selectedItem.maxStack}`
-              : `${selectedItem.quantity} / ${selectedItem.maxStack}`}
-          </dd>
+          <dd>{stackLabel}</dd>
         </div>
         <div>
           <dt>TYPE</dt>
@@ -187,7 +168,7 @@ export function ItemInspector({
             {selectedItem.isEquipped ? "UNEQUIP GEAR ✕" : "EQUIP GEAR ⚔"}
           </button>
         )}
-        {!selectedItem.isEquipped && !requirementResult.met && (
+        {unmetRequirementsSummary && (
           <p
             style={{
               width: "100%",
@@ -196,14 +177,7 @@ export function ItemInspector({
               fontSize: "9px",
             }}
           >
-            Requirements unmet:{" "}
-            {requirementResult.details
-              .filter((detail: RequirementDetail) => !detail.met)
-              .map(
-                (detail: RequirementDetail) =>
-                  `${detail.key} ${detail.required} (current: ${detail.current})`,
-              )
-              .join(", ")}
+            {unmetRequirementsSummary}
           </p>
         )}
         <button

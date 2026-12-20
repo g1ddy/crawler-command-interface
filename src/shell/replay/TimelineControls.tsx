@@ -3,8 +3,8 @@
 import type {
   ReplayCommandCallbacks,
   ReplayPresentation,
-} from "../../features/timeline/public";
-import { firstCountdownEvidenceSummary } from "../../features/timeline/evidence/evidencePresentation";
+} from "../../application/replay-presentation";
+import { firstCountdownEvidenceSummary } from "../../features/timeline/public.ts";
 import styles from "./TimelineControls.module.css";
 
 export interface TimelineControlsProps {

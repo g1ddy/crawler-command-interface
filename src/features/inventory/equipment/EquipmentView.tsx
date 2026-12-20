@@ -4,11 +4,16 @@ import type {
   ProjectedItemObservation,
   ProjectedObservationValue,
 } from "../../../../app/domain/types.ts";
-import { TelemetryBadge } from "../../timeline/public.ts";
+import { TelemetryBadge } from "../../timeline/public.tsx";
 import { Panel } from "../../../shared/ui/Panel.tsx";
 import type { EquipmentSlot, InventoryActions } from "../../../application/crawler-action-contracts.ts";
-import type { DerivedEquipmentPresentation } from "./equipment-presentation.ts";
-import type { RequirementDetail } from "../../../../app/domain/stats.ts";
+import {
+  deriveStatDeltaTone,
+  formatEquipmentSlotLabel,
+  formatUnmetRequirementLines,
+  type DerivedEquipmentPresentation,
+} from "./equipment-presentation.ts";
+import type { PresentationTone } from "../../../presentation/semantic/public.ts";
 import styles from "./EquipmentView.module.css";
 
 export function EquipmentView({
@@ -71,15 +76,7 @@ export function EquipmentView({
                     <span style={{ marginLeft: "4px", color: "#1bd9ff" }}>📡</span>
                   )}
                 </span>
-                <small>
-                  {s.observation
-                    ? s.observedOccupant
-                      ? s.observedOccupant.name
-                      : s.observation.itemInstanceId || "— Empty Slot"
-                    : s.occupant
-                      ? s.occupant.name
-                      : "— Empty Slot"}
-                </small>
+                <small>{formatEquipmentSlotLabel(s)}</small>
               </button>
             );
           })}
@@ -223,38 +220,34 @@ export function EquipmentView({
               <p className="eyebrow">STAT DELTA BREAKDOWN</p>
               {statDeltas.length > 0 ? (
                 <div style={{ display: "grid", gap: "6px", fontSize: "11px", marginTop: "8px" }}>
-                  {statDeltas.map((delta) => (
-                    <div
-                      key={delta.statName}
-                      style={{
-                        display: "flex",
-                        justifyContent: "space-between",
-                        padding: "4px 8px",
-                        background: "#0c1b26",
-                        borderLeft: `3px solid ${
-                          delta.delta > 0 ? "#4ee88a" : delta.delta < 0 ? "#ff5868" : "#3b5866"
-                        }`,
-                      }}
-                    >
-                      <span>{delta.statName}</span>
-                      <span>
-                        {delta.equippedValue} ➔ {delta.candidateValue}{" "}
-                        <strong
-                          style={{
-                            color:
-                              delta.delta > 0
-                                ? "#4ee88a"
-                                : delta.delta < 0
-                                  ? "#ff5868"
-                                  : "#8fa8b2",
-                            marginLeft: "6px",
-                          }}
-                        >
-                          ({delta.delta >= 0 ? `+${delta.delta}` : delta.delta})
-                        </strong>
-                      </span>
-                    </div>
-                  ))}
+                  {statDeltas.map((delta) => {
+                    const tone: PresentationTone = deriveStatDeltaTone(delta.delta);
+                    const accentColor =
+                      tone === "positive" ? "#4ee88a" : tone === "danger" ? "#ff5868" : "#8fa8b2";
+                    const borderColor =
+                      tone === "positive" ? "#4ee88a" : tone === "danger" ? "#ff5868" : "#3b5866";
+                    return (
+                      <div
+                        key={delta.statName}
+                        data-tone={tone}
+                        style={{
+                          display: "flex",
+                          justifyContent: "space-between",
+                          padding: "4px 8px",
+                          background: "#0c1b26",
+                          borderLeft: `3px solid ${borderColor}`,
+                        }}
+                      >
+                        <span>{delta.statName}</span>
+                        <span>
+                          {delta.equippedValue} ➔ {delta.candidateValue}{" "}
+                          <strong style={{ color: accentColor, marginLeft: "6px" }}>
+                            ({delta.delta >= 0 ? `+${delta.delta}` : delta.delta})
+                          </strong>
+                        </span>
+                      </div>
+                    );
+                  })}
                 </div>
               ) : (
                 <p style={{ fontSize: "10px", color: "#8fa8b2" }}>
@@ -269,13 +262,11 @@ export function EquipmentView({
               ) : (
                 <div style={{ color: "#ff737d" }}>
                   <p>❌ REQUIREMENTS UNMET:</p>
-                  {requirements.details
-                    .filter((detail: RequirementDetail) => !detail.met)
-                    .map((detail: RequirementDetail) => (
-                      <span key={detail.key} style={{ display: "block", marginLeft: "10px" }}>
-                        • Requires {detail.key}: {detail.required} (Current: {detail.current})
-                      </span>
-                    ))}
+                  {formatUnmetRequirementLines(requirements).map((line) => (
+                    <span key={line} style={{ display: "block", marginLeft: "10px" }}>
+                      {line}
+                    </span>
+                  ))}
                 </div>
               )}
             </div>

@@ -2,7 +2,7 @@
 import type {
   ReplayCommandCallbacks,
   ReplayPresentation,
-} from "../../features/timeline/public";
+} from "../../application/replay-presentation";
 import { ReplayControls } from "./ReplayControls";
 import styles from "./ReplaySurface.module.css";
 
