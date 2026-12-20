@@ -16,6 +16,7 @@ export function InventoryCategories({
       <div className={styles.categories}>
         {categories.map((category) => (
           <button
+            type="button"
             className={filter === category.id ? styles.on : ""}
             onClick={() => setFilter(category.id)}
             key={category.id}

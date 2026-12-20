@@ -9,6 +9,8 @@ export interface RootNavigationProps {
   capabilities: CanonCapabilities;
   onOpenTimeline: () => void;
   onOpenTools: () => void;
+  isTimelineOpen?: boolean;
+  timelinePanelId?: string;
   contract?: PrimaryNavigationContract;
 }
 
@@ -18,6 +20,8 @@ export function RootNavigation({
   capabilities,
   onOpenTimeline,
   onOpenTools,
+  isTimelineOpen = false,
+  timelinePanelId = "timeline-controls-panel",
   contract,
 }: RootNavigationProps) {
   const items = contract
@@ -39,6 +43,7 @@ export function RootNavigation({
           return (
             <button
               key={item.id}
+              type="button"
               className={styles.destination}
               aria-pressed={activeView === item.id}
               onClick={() => set(item.id)}
@@ -60,14 +65,18 @@ export function RootNavigation({
       </nav>
       <div className={styles.utilities} role="group" aria-label="Application tools">
         <button
+          type="button"
           className={styles.tools}
           onClick={onOpenTimeline}
           aria-label="Open timeline utility"
+          aria-expanded={isTimelineOpen}
+          aria-controls={timelinePanelId}
           title="Timeline floor navigation, stepping, and diagnostics"
         >
           TIMELINE
         </button>
         <button
+          type="button"
           className={styles.tools}
           onClick={onOpenTools}
           aria-label="Open data tools"

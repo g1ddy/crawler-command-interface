@@ -1,4 +1,4 @@
-import type { ReplayCommandCallbacks, ReplayPresentation } from "../../features/timeline/public";
+import type { ReplayCommandCallbacks, ReplayPresentation } from "../../application/replay-presentation";
 import styles from "./ReplaySurface.module.css";
 
 export interface ReplayControlsProps {

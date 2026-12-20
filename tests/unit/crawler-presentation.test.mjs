@@ -415,3 +415,56 @@ test("health conditions presentation distinguishes known-empty, established, and
   assert.equal(presEstablished.effects.injuries.length, 0);
   assert.equal(presEstablished.effects.other.length, 0);
 });
+
+test("deriveCrawlerPresentation clamps vital percentages to [0, 100]", () => {
+  const state = {
+    sequence: 1,
+    causalProvenance: { attributes: {}, condition: {} },
+    crawler: {
+      condition: {
+        currentHealth: -25,
+        maxHealth: 100,
+        currentMana: 150,
+        maxMana: 100,
+        currentStamina: 40,
+        maxStamina: 100,
+      },
+    },
+    effects: [],
+  };
+  const pres = deriveCrawlerPresentation(state, { xpProgress: {}, attributes: {}, condition: {} });
+  const hp = pres.vitals.find((v) => v.name === "HEALTH");
+  const mp = pres.vitals.find((v) => v.name === "MANA");
+  const sp = pres.vitals.find((v) => v.name === "STAMINA");
+  assert.equal(hp?.percent, 0);
+  assert.equal(mp?.percent, 100);
+  assert.equal(sp?.percent, 40);
+});
+
+test("deriveCrawlerPresentation clamps xpPercent and attribute meterPercent to [0, 100]", () => {
+  const negativeState = {
+    sequence: 1,
+    causalProvenance: { attributes: {}, condition: {} },
+    crawler: {
+      xp: -10,
+      maxXp: 100,
+      attributes: { Strength: -5, Dexterity: 80, Constitution: 15 },
+    },
+    effects: [],
+  };
+  const negPres = deriveCrawlerPresentation(negativeState, { xpProgress: {}, attributes: {}, condition: {} });
+  assert.equal(negPres.xpPercent, 0);
+  assert.equal(negPres.attributes.find((a) => a.name === "Strength")?.meterPercent, 0);
+  assert.equal(negPres.attributes.find((a) => a.name === "Dexterity")?.meterPercent, 100);
+  assert.equal(negPres.attributes.find((a) => a.name === "Constitution")?.meterPercent, 30);
+
+  const overflowState = {
+    sequence: 1,
+    causalProvenance: { attributes: {}, condition: {} },
+    crawler: { xp: 250, maxXp: 100 },
+    effects: [],
+  };
+  const overflowPres = deriveCrawlerPresentation(overflowState, { xpProgress: {}, attributes: {}, condition: {} });
+  assert.equal(overflowPres.xpPercent, 100);
+});
+

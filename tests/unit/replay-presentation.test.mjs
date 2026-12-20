@@ -1,6 +1,6 @@
 import assert from "node:assert/strict";
 import test from "node:test";
-import { deriveReplayPresentation } from "../../src/features/timeline/replay-presentation.ts";
+import { deriveReplayPresentation } from "../../src/application/replay-presentation.ts";
 
 const sampleEvents = [
   { sequence: 1, position: { floor: 1 }, type: "NarrativeEvent", summary: "Entered Floor 1", occurred_at: "2025-01-01T10:00:00Z" },

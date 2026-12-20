@@ -7,28 +7,29 @@
   display: flex;
   align-items: flex-end;
   justify-content: space-between;
-  margin-bottom: var(--hud-space-md);
   flex-wrap: wrap;
   gap: var(--hud-space-md);
 }
 
 .title h1 {
-  font-size: clamp(2rem, 3.5vw, 2.75rem);
-  color: var(--hud-text-author);
+  font-size: clamp(1.5rem, 4cqi, 2.25rem);
+  color: var(--hud-text-primary);
   margin: 0;
 }
 
 .eyebrow {
+  font-family: var(--hud-font-mono);
   font-size: var(--hud-label-compact);
-  letter-spacing: 0.14em;
+  letter-spacing: 0.1em;
   color: var(--hud-text-subdued);
-  margin: 0 0 var(--hud-space-xs);
+  margin: 0 0 var(--hud-space-2xs);
   text-transform: uppercase;
 }
 
 .countBadge {
   font-family: var(--hud-font-mono);
-  font-size: 0.875rem;
+  font-variant-numeric: tabular-nums;
+  font-size: var(--text-sm);
   color: var(--hud-text-secondary);
   background: var(--hud-panel-bg);
   border: 1px solid var(--hud-border-subtle);
@@ -47,38 +48,45 @@
   padding: var(--hud-space-md);
   background: var(--hud-panel-bg);
   border: 1px solid var(--hud-border-subtle);
-  border-radius: var(--hud-radius-sm);
-  transition: border-color var(--hud-transition-duration), background-color var(--hud-transition-duration);
+  border-radius: var(--hud-radius-md);
+  box-shadow: var(--ui-shadow-surface);
+  transition: border-color var(--hud-transition-duration) ease,
+    background-color var(--hud-transition-duration) ease;
+}
+
+.noticeCard:has(:focus-visible) {
+  border-color: var(--hud-border-active);
 }
 
 .noticeCard.currentDelivery {
   border-color: var(--hud-border-accent);
+  border-inline-start: 3px solid var(--hud-text-author);
   background: var(--hud-evidence-current-bg);
 }
 
 .noticeIcon {
-  font-size: 2.25rem;
+  font-size: 2rem;
   display: flex;
   align-items: flex-start;
   justify-content: center;
-  min-width: 44px;
+  min-inline-size: 2.75rem;
 }
 
 .noticeBody {
   display: grid;
   gap: var(--hud-space-xs);
-  flex: 1;
+  flex: 1 1 auto;
 }
 
-.noticeBody h1 {
+.noticeBody h2 {
   margin: 0;
-  font-size: 1.25rem;
+  font-size: var(--text-lg);
   color: var(--hud-text-primary);
 }
 
 .noticeBody p {
   margin: 0;
-  font-size: 0.875rem;
+  font-size: var(--text-sm);
   color: var(--hud-text-secondary);
   line-height: 1.5;
 }
@@ -87,17 +95,17 @@
   display: inline-flex;
   align-items: center;
   gap: var(--hud-space-2xs);
-  border: none;
+  border: 0;
   background: transparent;
   color: var(--hud-text-author);
   font-family: var(--hud-font-mono);
-  font-size: 0.75rem;
+  font-variant-numeric: tabular-nums;
+  font-size: var(--text-xs);
   padding: var(--hud-space-2xs) var(--hud-space-xs);
-  min-height: var(--hud-touch-target-min);
-  cursor: pointer;
+  min-block-size: var(--hud-touch-target-min);
   border-radius: var(--hud-radius-sm);
   text-decoration: underline;
-  transition: color var(--hud-transition-duration), background-color var(--hud-transition-duration);
+  text-underline-offset: 2px;
 }
 
 .sequenceLink:hover {
@@ -106,7 +114,7 @@
 
 .sequenceLink:focus-visible {
   outline: var(--hud-focus-ring);
-  outline-offset: 2px;
+  outline-offset: var(--ui-focus-offset);
 }
 
 .rewardsList {
@@ -115,12 +123,12 @@
   margin: var(--hud-space-xs) 0 0;
   display: grid;
   gap: var(--hud-space-2xs);
-  font-size: 0.8125rem;
+  font-size: var(--text-sm);
 }
 
 .rewardsList li {
   color: var(--hud-text-secondary);
-  background: var(--hud-panel-raised-bg);
+  background: var(--hud-panel-sunken-bg);
   border: 1px solid var(--hud-border-subtle);
   padding: var(--hud-space-xs) var(--hud-space-sm);
   border-radius: var(--hud-radius-sm);
@@ -128,17 +136,17 @@
 
 .rewardsList strong {
   color: var(--hud-text-author);
-  margin-right: var(--hud-space-xs);
+  margin-inline-end: var(--hud-space-xs);
 }
 
 .emptyText {
   color: var(--hud-text-secondary);
-  font-size: 0.875rem;
+  font-size: var(--text-sm);
   line-height: 1.5;
   margin: 0;
 }
 
-@media (max-width: 680px) {
+@container workspace (max-width: 680px) {
   .noticeCard {
     flex-direction: column;
     gap: var(--hud-space-sm);

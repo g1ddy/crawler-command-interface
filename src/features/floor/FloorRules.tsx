@@ -1,9 +1,9 @@
 "use client";
-import React, { useMemo } from "react";
+import { useMemo } from "react";
 import type { CrawlerEvent, TimelineSource } from "../../../app/domain/types";
-import { narrativeEventsAtOrBefore, formatSequencePosition } from "../../../app/domain/narrative-presentation";
-import { SequenceBadge } from "../timeline/public";
+import { SequenceBadge } from "../timeline/public.tsx";
 import { Panel } from "../../shared/ui/Panel";
+import { deriveFloorRulesPresentation } from "./floor-presentation";
 
 interface FloorRulesProps {
   events: CrawlerEvent[];
@@ -24,73 +24,80 @@ export function FloorRules({
   onClose,
   isModal = false,
 }: FloorRulesProps) {
-  const ruleHistory = useMemo(
-    () => narrativeEventsAtOrBefore(events, sequence, selectedFloorOrdinal, "rule-changed"),
-    [events, sequence, selectedFloorOrdinal]
+  const presentation = useMemo(
+    () =>
+      deriveFloorRulesPresentation({
+        events,
+        sequence,
+        selectedFloorOrdinal,
+        sources,
+      }),
+    [events, sequence, selectedFloorOrdinal, sources],
   );
 
-  const sourceTitle = (sourceId: string) =>
-    sources.find((source) => source.id === sourceId)?.title ?? sourceId;
-
-  const content = (
-    <Panel title="FLOOR RULES & DIRECTIVES">
-      <p className="history-disclaimer" style={{ fontSize: "10px", color: "#8fa1aa", marginBottom: "12px" }}>
+  const body = (
+    <>
+      <p className="history-disclaimer">
         HISTORICAL CHANGE LOG · Entries are source-recorded changes only; current, superseded, or revoked status is not inferred.
       </p>
       <div className="log">
-        {ruleHistory.length > 0 ? (
-          ruleHistory.map((event) => (
-            <article key={event.sequence} className="typed-log-entry">
+        {presentation.entries.length > 0 ? (
+          presentation.entries.map((entry) => (
+            <article key={entry.sequence} className="typed-log-entry">
               <header>
                 <SequenceBadge kind="rule-changed" />
                 <button
+                  type="button"
+                  className="seq-jump-btn"
                   onClick={() => {
-                    onNavigateToSequence(event.sequence);
-                    if (onClose) onClose();
+                    onNavigateToSequence(entry.sequence);
+                    onClose?.();
                   }}
-                  title="Click to jump timeline sequence"
                 >
-                  SEQ #{event.sequence}
+                  SEQ #{entry.sequence}
                 </button>
               </header>
-              <strong>{event.summary}</strong>
-              <p>{formatSequencePosition(event.position, Array.isArray(event.evidence) ? event.evidence : [])}</p>
-              {Array.isArray(event.evidence) &&
-                event.evidence.map((evidence, index) => (
-                  <small key={`${evidence.sourceId}-${index}`}>
-                    SOURCE: {sourceTitle(evidence.sourceId)}
-                    {evidence.locator?.section ? ` · ${evidence.locator.section}` : ""}
-                  </small>
-                ))}
+              <strong>{entry.summary}</strong>
+              <p>{entry.positionLabel}</p>
+              {entry.sources.map((source) => (
+                <small key={source.key}>{source.label}</small>
+              ))}
             </article>
           ))
         ) : (
-          <p style={{ fontSize: "11px", color: "#8fa1aa" }}>
-            No rule changes sourced in this floor scope at or before Sequence #{sequence}.
-          </p>
+          <p className="muted-note">{presentation.emptyMessage}</p>
         )}
       </div>
-    </Panel>
+    </>
   );
 
   if (!isModal) {
-    return content;
+    return <Panel title="FLOOR RULES & DIRECTIVES">{body}</Panel>;
   }
 
   return (
-    <div className="modal-backdrop" onClick={onClose}>
-      <div className="modal-content" onClick={(e) => e.stopPropagation()} style={{ maxWidth: "680px", maxHeight: "85vh", overflowY: "auto" }}>
-        <div className="modal-header" style={{ marginBottom: "12px" }}>
-          <div>
-            <p className="eyebrow">FLOOR DIRECTIVES & CONSTRAINTS</p>
-            <h2>FLOOR RULES</h2>
-          </div>
-          {onClose && <button className="close-btn" onClick={onClose}>✕</button>}
+    <div className="modal-content modal-content--wide">
+      <div className="modal-header">
+        <div>
+          <p className="eyebrow">FLOOR DIRECTIVES &amp; CONSTRAINTS</p>
+          <h1>FLOOR RULES</h1>
         </div>
-        {content}
-        <div className="modal-footer" style={{ marginTop: "12px" }}>
-          <button className="outline" onClick={onClose}>CLOSE</button>
-        </div>
+        {onClose && (
+          <button
+            type="button"
+            className="close-btn"
+            onClick={onClose}
+            aria-label="Close floor rules"
+          >
+            ✕
+          </button>
+        )}
+      </div>
+      {body}
+      <div className="modal-footer">
+        <button type="button" className="outline" onClick={onClose}>
+          CLOSE
+        </button>
       </div>
     </div>
   );

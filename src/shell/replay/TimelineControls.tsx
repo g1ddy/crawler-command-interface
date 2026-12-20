@@ -1,27 +1,83 @@
 "use client";
 
+import { useEffect, useRef } from "react";
 import type {
   ReplayCommandCallbacks,
   ReplayPresentation,
-} from "../../features/timeline/public";
-import { firstCountdownEvidenceSummary } from "../../features/timeline/evidence/evidencePresentation";
+} from "../../application/replay-presentation";
+import { firstCountdownEvidenceSummary } from "../../features/timeline/public.ts";
 import styles from "./TimelineControls.module.css";
 
 export interface TimelineControlsProps {
+  id?: string;
+  open: boolean;
   model: ReplayPresentation;
   commands: ReplayCommandCallbacks;
   onClose?: () => void;
 }
 
 export function TimelineControls({
+  id = "timeline-controls-panel",
+  open,
   model,
   commands,
   onClose,
 }: TimelineControlsProps) {
   const { scope, position } = model;
+  const popoverRef = useRef<HTMLDivElement | null>(null);
+  const onCloseRef = useRef(onClose);
+
+  useEffect(() => {
+    onCloseRef.current = onClose;
+  }, [onClose]);
+
+  // Synchronize native [popover="auto"] state with React `open` prop
+  useEffect(() => {
+    const el = popoverRef.current;
+    if (!el) return;
+
+    if (open) {
+      if (typeof el.showPopover === "function") {
+        try {
+          if (!el.matches(":popover-open")) el.showPopover();
+        } catch {
+          // Graceful fallback if already open
+        }
+      }
+    } else if (typeof el.hidePopover === "function") {
+      try {
+        if (el.matches(":popover-open")) el.hidePopover();
+      } catch {
+        // Ignore if already closed
+      }
+    }
+  }, [open]);
+
+  // Sync light-dismiss and Esc closures back into React state
+  useEffect(() => {
+    const el = popoverRef.current;
+    if (!el) return;
+    const handleToggle = (event: Event) => {
+      const toggleEvent = event as Event & { newState?: string };
+      // Ignore stale queued "closed" toggle events that arrive after the popover has reopened.
+      if (toggleEvent.newState === "closed" && !el.matches(":popover-open")) {
+        onCloseRef.current?.();
+      }
+    };
+    el.addEventListener("toggle", handleToggle);
+    return () => el.removeEventListener("toggle", handleToggle);
+  }, []);
 
   return (
-    <div className={styles.panel} role="region" aria-label="Timeline navigation panel">
+    <div
+      id={id}
+      ref={popoverRef}
+      className={styles.panel}
+      role="region"
+      aria-label="Timeline navigation panel"
+      data-popover-open={open ? "true" : "false"}
+      {...({ popover: "auto" } as Record<string, string>)}
+    >
       <div className={styles.header}>
         <h2 className={styles.title}>TIMELINE UTILITIES</h2>
         {onClose && (
@@ -48,7 +104,6 @@ export function TimelineControls({
               scope.previousFloorOrdinal !== null &&
               commands.selectFloor(scope.previousFloorOrdinal)
             }
-            title="Previous Floor Context"
           >
             ◄ PREV FLOOR
           </button>
@@ -78,7 +133,6 @@ export function TimelineControls({
               scope.nextFloorOrdinal !== null &&
               commands.selectFloor(scope.nextFloorOrdinal)
             }
-            title="Next Floor Context"
           >
             NEXT FLOOR ►
           </button>
@@ -94,11 +148,10 @@ export function TimelineControls({
             className={styles.button}
             disabled={!model.commands.canStepPrevious}
             onClick={commands.stepPrevious}
-            title="Previous Event in Sequence"
           >
             ◄ PREV EVENT
           </button>
-          <span style={{ fontSize: "0.85rem", color: "#94a3b8" }}>
+          <span className={styles.sequenceReadout}>
             SEQ #{position.selectedSequence}
           </span>
           <button
@@ -106,7 +159,6 @@ export function TimelineControls({
             className={styles.button}
             disabled={!model.commands.canStepNext}
             onClick={commands.stepNext}
-            title="Next Event in Sequence"
           >
             NEXT EVENT ►
           </button>
@@ -162,7 +214,9 @@ export function TimelineControls({
           <h3 className={styles.sectionTitle}>Secondary Countdowns</h3>
           {model.countdowns.secondaryCountdowns.map((countdown) => (
             <div className={styles.secondaryCountdown} key={countdown.id}>
-              <span>{countdown.title.toUpperCase()}: {countdown.formattedTime}</span>
+              <span>
+                {countdown.title.toUpperCase()}: {countdown.formattedTime}
+              </span>
               <small>{countdown.target.replaceAll("-", " ").toUpperCase()}</small>
               <small>
                 EVIDENCE: {firstCountdownEvidenceSummary(countdown.referencePoints)}

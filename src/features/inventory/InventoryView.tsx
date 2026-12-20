@@ -11,7 +11,6 @@ import type {
 import type { EquipmentSlot, InventoryActions } from "../../application/crawler-action-contracts.ts";
 import type { AwardHistoryEntry } from "./awardHistory.ts";
 import { EquipmentView } from "./equipment/EquipmentView.tsx";
-import { ItemProvenanceDrawer } from "./provenance/ItemProvenanceDrawer.tsx";
 import { InventoryCategories } from "./InventoryCategories.tsx";
 import { InventoryAwardsView } from "./InventoryAwardsView.tsx";
 import { InventoryItemBrowser } from "./InventoryItemBrowser.tsx";
@@ -27,17 +26,14 @@ export function InventoryView({
   equippedSlots,
   observations,
   awards,
-  events,
   selectedSequence,
   isLive = true,
   crawler,
-  provenanceItem,
   setProvenanceItem,
   filter,
   setFilter,
   slot,
   setSlot,
-  onNavigateToSequence,
   actions,
   onInspectObservation,
 }: {
@@ -146,15 +142,6 @@ export function InventoryView({
                   actions={actions}
                   onOpenProvenance={(item) => setProvenanceItem(item)}
                   onInspectObservation={onInspectObservation}
-                />
-              )}
-
-              {provenanceItem && events && (
-                <ItemProvenanceDrawer
-                  item={provenanceItem}
-                  events={events}
-                  onClose={() => setProvenanceItem(null)}
-                  onNavigateToSequence={onNavigateToSequence}
                 />
               )}
             </div>

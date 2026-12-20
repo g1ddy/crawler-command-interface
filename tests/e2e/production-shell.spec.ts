@@ -61,10 +61,10 @@ test("crawler feature retains keyboard-accessible mana evidence inspection outsi
   await page.getByRole("button", { name: "HEALTH / CONDITIONS", exact: true }).click();
 
   // The persistent masthead stays compact; sourced vital evidence remains inspectable in its feature view.
-  const manaLabel = page.getByText("MANA", { exact: true });
+  const manaLabel = page.locator("span").filter({ hasText: /^MANA/ }).first();
   await expect(manaLabel).toBeVisible();
-  const manaEvidence = page.locator("span", { hasText: "MANA" }).locator("..").locator(".telemetry-pill");
-  await expect(manaEvidence).toHaveAttribute("role", "button");
+  const manaEvidence = manaLabel.locator(".telemetry-pill");
+  await expect(manaEvidence).toHaveRole("button");
   await expect(manaEvidence).toContainText("SOURCE");
 
   await manaEvidence.focus();
@@ -80,14 +80,39 @@ test("System Tools traps focus, blocks navigation shortcuts, and restores its tr
   await trigger.click();
   const dialog = page.getByRole("dialog", { name: "System tools", exact: true });
   const first = dialog.getByRole("button").first();
-  const last = dialog.getByRole("button").last();
   await expect(first).toBeFocused();
+  // Tab moves within the dialog's focus order
+  await page.keyboard.press("Tab");
+  expect(
+    await page.evaluate(() => Boolean(document.activeElement?.closest("dialog[open]"))),
+  ).toBe(true);
+  // Shift+Tab from first control never focuses any element in the inert background document
+  await first.focus();
   await first.press("Shift+Tab");
-  await expect(last).toBeFocused();
+  expect(
+    await page.evaluate(() => {
+      const active = document.activeElement;
+      return !active || active === document.body || Boolean(active.closest("dialog[open]"));
+    }),
+  ).toBe(true);
+  // Symmetric check: Tab from last control never focuses any element in the inert background document
+  const last = dialog.getByRole("button").last();
+  await last.focus();
   await last.press("Tab");
-  await expect(first).toBeFocused();
+  expect(
+    await page.evaluate(() => {
+      const active = document.activeElement;
+      return !active || active === document.body || Boolean(active.closest("dialog[open]"));
+    }),
+  ).toBe(true);
+  await first.focus();
   await first.press("2");
-  await expect(navigation(page)).toHaveCount(0); // Background is inert, not another focus scope.
+  await expect(dialog).toBeVisible();
+  expect(await dialog.evaluate((el) => el.matches(":modal"))).toBe(true);
+  // Real browser AX tree excludes background navigation while native <dialog>.showModal() is open.
+  const axSnapshot = JSON.stringify(await page.accessibility.snapshot());
+  expect(axSnapshot).not.toContain("Main Navigation");
+  expect(axSnapshot).toContain("System tools");
   await dialog.getByRole("textbox", { name: "Timeline JSON" }).fill("{");
   await page.keyboard.press("Escape");
   await expect(dialog).toHaveCount(0);

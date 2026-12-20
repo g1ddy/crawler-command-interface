@@ -52,13 +52,36 @@ function resolveDependency(root, importer, specifier, options) {
   return { to: relative, external: false };
 }
 
+function isTypeOnlyImport(node) {
+  if (!node.importClause) return false; // side-effect import is runtime
+  if (node.importClause.isTypeOnly) return true;
+  if (node.importClause.name) return false; // default value import is runtime
+  const bindings = node.importClause.namedBindings;
+  if (!bindings) return false;
+  if (ts.isNamespaceImport(bindings)) return false;
+  return bindings.elements.length > 0 && bindings.elements.every((element) => element.isTypeOnly);
+}
+
+function isTypeOnlyExport(node) {
+  if (node.isTypeOnly) return true;
+  if (node.exportClause && ts.isNamedExports(node.exportClause)) {
+    return node.exportClause.elements.length > 0 && node.exportClause.elements.every((element) => element.isTypeOnly);
+  }
+  return false;
+}
+
 function importsFor(root, file) {
   const contents = fs.readFileSync(path.join(root, file), "utf8");
   const source = ts.createSourceFile(file, contents, ts.ScriptTarget.Latest, true);
   const imports = [];
   const visit = (node) => {
-    if ((ts.isImportDeclaration(node) || ts.isExportDeclaration(node)) && node.moduleSpecifier && ts.isStringLiteralLike(node.moduleSpecifier)) imports.push(node.moduleSpecifier.text);
-    if (ts.isCallExpression(node) && node.expression.kind === ts.SyntaxKind.ImportKeyword && node.arguments[0] && ts.isStringLiteralLike(node.arguments[0])) imports.push(node.arguments[0].text);
+    if (ts.isImportDeclaration(node) && node.moduleSpecifier && ts.isStringLiteralLike(node.moduleSpecifier)) {
+      imports.push({ specifier: node.moduleSpecifier.text, typeOnly: isTypeOnlyImport(node) });
+    } else if (ts.isExportDeclaration(node) && node.moduleSpecifier && ts.isStringLiteralLike(node.moduleSpecifier)) {
+      imports.push({ specifier: node.moduleSpecifier.text, typeOnly: isTypeOnlyExport(node) });
+    } else if (ts.isCallExpression(node) && node.expression.kind === ts.SyntaxKind.ImportKeyword && node.arguments[0] && ts.isStringLiteralLike(node.arguments[0])) {
+      imports.push({ specifier: node.arguments[0].text, typeOnly: false });
+    }
     ts.forEachChild(node, visit);
   };
   visit(source);
@@ -68,12 +91,20 @@ function importsFor(root, file) {
 export function analyzeArchitecture(root = ROOT, policy = JSON.parse(fs.readFileSync(path.join(root, "architecture-policy.json"), "utf8"))) {
   const files = sourceFiles(root);
   const options = compilerOptions(root);
-  const edges = files.flatMap((from) => importsFor(root, from).map((specifier) => ({ from, specifier, ...resolveDependency(root, from, specifier, options) })));
+  const edges = files.flatMap((from) =>
+    importsFor(root, from).map(({ specifier, typeOnly }) => ({
+      from,
+      specifier,
+      typeOnly,
+      ...resolveDependency(root, from, specifier, options),
+    })),
+  );
   const violations = [];
   const add = (rule, edge) => violations.push({ rule, ...edge });
 
   for (const edge of edges) {
     for (const rule of policy.rules) {
+      if (rule.runtimeOnly && edge.typeOnly) continue;
       if (!new RegExp(rule.from).test(edge.from)) continue;
       if (edge.to && rule.to && new RegExp(rule.to).test(edge.to)) add(rule.name, edge);
       if (edge.external && rule.external && new RegExp(rule.external).test(edge.specifier)) add(rule.name, edge);
@@ -81,7 +112,9 @@ export function analyzeArchitecture(root = ROOT, policy = JSON.parse(fs.readFile
 
     const sourceFeature = edge.from.match(/^src\/features\/([^/]+)\//)?.[1];
     const targetFeature = edge.to?.match(/^src\/features\/([^/]+)\//)?.[1];
-    if (sourceFeature && targetFeature && sourceFeature !== targetFeature && edge.to !== `src/features/${targetFeature}/public.ts`) add("features-must-use-public-contracts", edge);
+    const isPublicContract = edge.to === `src/features/${targetFeature}/public.ts`
+      || edge.to === `src/features/${targetFeature}/public.tsx`;
+    if (sourceFeature && targetFeature && sourceFeature !== targetFeature && !isPublicContract) add("features-must-use-public-contracts", edge);
     if (sourceFeature && edge.to?.startsWith("src/application/") && !policy.featureApplicationContracts.includes(edge.to)) add("features-must-use-action-contracts", edge);
   }
 

@@ -1,5 +1,6 @@
 import { compiledTimeline } from "../../app/domain/fixtures/compiled-timeline.ts";
 import { getFloorEndSequence } from "../../app/domain/floors.ts";
+import { projectNotifications } from "../../app/domain/notifications.ts";
 import { LocalDeviceStorageAdapter, type TimelinePersistenceAdapter } from "../../app/domain/persistence.ts";
 import {
   projectCountdownState,
@@ -25,7 +26,7 @@ import type {
 import {
   deriveReplayPresentation,
   type ReplayCommandCallbacks,
-} from "../features/timeline/replay-presentation.ts";
+} from "./replay-presentation.ts";
 
 export interface CreateCrawlerSessionOptions {
   timelineDoc?: CrawlerTimelineDocument;
@@ -227,6 +228,7 @@ export class CrawlerSessionController {
 
     const projectedState: CrawlerState = projectState(this.timelineDoc, currentSeq);
     const projectedObservations = projectObservations(this.timelineDoc, currentSeq);
+    const projectedNotifications = projectNotifications(events, currentSeq);
     const liveState: CrawlerState = projectState(this.timelineDoc, maxSeq);
 
     const capabilities = evaluateCanonCapabilities({
@@ -293,6 +295,7 @@ export class CrawlerSessionController {
       isLive: this.isLive,
       projectedState,
       projectedObservations,
+      projectedNotifications,
       liveState,
       capabilities,
       currentFloorSegment,

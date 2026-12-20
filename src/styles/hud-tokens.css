@@ -1,84 +1,311 @@
-/* Selected Direction (Authority) HUD Semantic Production Tokens */
-:root {
-  /* Surfaces & Borders */
-  --hud-canvas-bg: #090f15;
-  --hud-panel-bg: #101820;
-  --hud-panel-raised-bg: #17232c;
-  --hud-border-color: #435562;
-  --hud-border-subtle: #1f3e4d;
-  --hud-border-focus: #ffffff;
-  --hud-focus-ring: 3px solid #ffffff;
-
-  /* Text & Hierarchy */
-  --hud-text-primary: #eff5f6;
-  --hud-text-secondary: #b6c6cd;
-  --hud-text-subdued: #78929c;
-  --hud-text-author: #9ce8dc;
-  --hud-label-compact: 0.75rem;
-
-  /* State & Accent */
-  --hud-state-neutral: #b6c6cd;
-  --hud-state-info: #9ce8dc;
-  --hud-state-success: #4ee88a;
-  --hud-state-warning: #ffcd82;
-  --hud-state-danger: #ff8c91;
-  --hud-urgency-high: #ff8c91;
-
-  /* Evidence Freshness */
-  --hud-evidence-current-bg: #082a38;
-  --hud-evidence-current-border: #31515e;
-  --hud-evidence-current-text: #7895a0;
-
-  --hud-evidence-last-known-bg: #112638;
-  --hud-evidence-last-known-border: #2d5670;
-  --hud-evidence-last-known-text: #93cadb;
-
-  --hud-evidence-estimated-bg: #2a1e08;
-  --hud-evidence-estimated-border: #ffb74d;
-  --hud-evidence-estimated-text: #ffd052;
-
-  --hud-evidence-causal-bg: #221b38;
-  --hud-evidence-causal-border: #7564a8;
-  --hud-evidence-causal-text: #c4b5fd;
-
-  --hud-evidence-unknown-bg: #180a0c;
-  --hud-evidence-unknown-border: #4a1d22;
-  --hud-evidence-unknown-text: #a85c64;
-
-  /* Spacing, Radius & Typography */
-  --hud-space-xs: 0.25rem;
-  --hud-space-sm: 0.5rem;
-  --hud-space-md: 1rem;
-  --hud-space-lg: 1.5rem;
-
-  --hud-radius-sm: 0.25rem;
-  --hud-radius-md: 0.5rem;
-
-  --hud-font-sans: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
-  --hud-font-mono: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono", "Courier New", monospace;
-
-  /* Interaction & Density */
-  --hud-touch-target-min: 44px;
-  --hud-disabled-opacity: 0.4;
-}
-
-/* Arwes Authority Indicator Button Focus Ring */
-.arwes-indicator-button {
-  outline: none;
-}
-.arwes-indicator-button:focus-visible {
-  outline: 2px solid #38bdf8 !important;
-  outline-offset: 2px !important;
-  box-shadow: 0 0 8px rgba(56, 189, 248, 0.8) !important;
-}
-
-@media (prefers-reduced-motion: reduce) {
+/* Tactile Precision HUD — 4-Tier Design Tokens */
+@layer tokens {
   :root {
-    --hud-transition-duration: 0ms;
+    color-scheme: dark;
+
+    /* ── Tier 1: Literal Palette & Scales ────────────────────────────── */
+    /* Neutral charcoal-slate ramp (matte, high contrast, zero blue-neon wash) */
+    --slate-950: #0b0e11;
+    --slate-925: #0f1318;
+    --slate-900: #13181e;
+    --slate-850: #181f27;
+    --slate-800: #1e2630;
+    --slate-750: #252f3b;
+    --slate-700: #313d4b;
+    --slate-600: #435262;
+    --slate-500: #5c6e7f;
+    --slate-400: #8093a4;
+    --slate-300: #a4b5c3;
+    --slate-200: #cbd6df;
+    --slate-100: #e8eef2;
+    --slate-050: #f4f7f9;
+
+    /* Disciplined tactile accents (zero neon cyan #1ad9ff, zero purple-on-dark) */
+    --teal-950: #0f2423;
+    --teal-800: #23504d;
+    --teal-500: #3da396;
+    --teal-400: #5cc4b6;
+    --teal-300: #86d9ce;
+
+    --emerald-950: #102419;
+    --emerald-800: #24573b;
+    --emerald-500: #3ca36a;
+    --emerald-400: #5cc489;
+    --emerald-300: #85d9a8;
+
+    --amber-950: #261c0f;
+    --amber-900: #21180d;
+    --amber-800: #664a22;
+    --amber-500: #c78d35;
+    --amber-400: #e2a94d;
+    --amber-300: #efc67f;
+
+    --crimson-950: #281316;
+    --crimson-800: #6e2d35;
+    --crimson-500: #c9525e;
+    --crimson-400: #e37882;
+    --crimson-300: #f0a1a8;
+
+    --steel-950: #131f2b;
+    --steel-800: #2e4d69;
+    --steel-500: #4d80ad;
+    --steel-400: #72a6d4;
+    --steel-300: #9dc3e5;
+
+    /* Rarity tones (disciplined mineral ramp — zero purple) */
+    --rarity-common: #8093a4;
+    --rarity-uncommon: #5cc489;
+    --rarity-rare: #72a6d4;
+    --rarity-epic: #d99b52;
+    --rarity-legendary: #e8c366;
+
+    /* Typography stacks */
+    --font-sans: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+    --font-mono: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono", "Courier New", monospace;
+
+    /* Spacing scale */
+    --space-2xs: 0.125rem;
+    --space-xs: 0.25rem;
+    --space-sm: 0.5rem;
+    --space-md: 1rem;
+    --space-lg: 1.5rem;
+    --space-xl: 2rem;
+
+    /* Radius scale */
+    --radius-xs: 0.125rem;
+    --radius-sm: 0.25rem;
+    --radius-md: 0.375rem;
+
+    /* Type scale (rem-based, >= 0.75rem floor for readable UI labels) */
+    --text-xs: 0.75rem;
+    --text-sm: 0.8125rem;
+    --text-base: 0.875rem;
+    --text-md: 1rem;
+    --text-lg: 1.125rem;
+    --text-xl: 1.375rem;
+    --text-2xl: 1.75rem;
+
+    /* ── Tier 2: Semantic Tokens ─────────────────────────────────────── */
+    --color-canvas: var(--slate-950);
+    --color-surface: var(--slate-900);
+    --color-surface-raised: var(--slate-850);
+    --color-surface-sunken: var(--slate-925);
+    --color-surface-replay: #171410;
+    --color-surface-replay-raised: #201a13;
+
+    --color-ink-primary: var(--slate-100);
+    --color-ink-secondary: var(--slate-300);
+    --color-ink-muted: var(--slate-400);
+
+    --color-accent: var(--teal-400);
+    --color-accent-strong: var(--teal-300);
+    --color-accent-surface: var(--teal-950);
+    --color-accent-border: var(--teal-800);
+
+    --color-live: var(--emerald-400);
+    --color-live-surface: var(--emerald-950);
+    --color-live-border: var(--emerald-800);
+
+    --color-replay: var(--amber-400);
+    --color-replay-surface: var(--amber-950);
+    --color-replay-border: var(--amber-800);
+
+    --color-success: var(--emerald-400);
+    --color-warning: var(--amber-400);
+    --color-danger: var(--crimson-400);
+    --color-info: var(--steel-400);
+
+    /* Reading / evidence semantics (border-style + glyph + contrast + tint) */
+    --color-stated: var(--emerald-300);
+    --color-stated-bg: #111f1b;
+    --color-stated-border: var(--teal-800);
+
+    --color-last-known: var(--steel-300);
+    --color-last-known-bg: var(--steel-950);
+    --color-last-known-border: var(--steel-800);
+
+    --color-estimated: var(--amber-300);
+    --color-estimated-bg: var(--amber-950);
+    --color-estimated-border: var(--amber-500);
+
+    --color-causal: var(--steel-300);
+    --color-causal-bg: #141c24;
+    --color-causal-border: var(--steel-500);
+
+    --color-unknown: var(--slate-300);
+    --color-unknown-bg: var(--slate-925);
+    --color-unknown-border: var(--slate-600);
+
+    /* ── Tier 3: General UI Tokens ───────────────────────────────────── */
+    --ui-border-subtle: var(--slate-750);
+    --ui-border-default: var(--slate-700);
+    --ui-border-strong: var(--slate-500);
+
+    --ui-focus-color: var(--slate-050);
+    --ui-focus-width: 2px;
+    --ui-focus-offset: 2px;
+    --ui-touch-min: 44px;
+
+    --ui-shadow-surface: inset 0 1px 0 rgb(255 255 255 / 0.04);
+    --ui-shadow-overlay: inset 0 1px 0 rgb(255 255 255 / 0.06), 0 18px 48px rgb(0 0 0 / 0.65);
+
+    --ui-motion-fast: 0ms;
+    --ui-motion-base: 0ms;
+
+    /* ── Tier 4: Component Tokens & --hud-* Aliases ──────────────────── */
+    --dialog-bg: var(--color-surface);
+    --dialog-border: var(--ui-border-strong);
+    --dialog-backdrop: rgb(5 7 10 / 0.72);
+    --popover-bg: var(--color-surface-raised);
+    --popover-border: var(--ui-border-strong);
+    --panel-bg: var(--color-surface);
+    --panel-border: var(--ui-border-default);
+    --meter-track-bg: var(--color-surface-sunken);
+    --badge-radius: var(--radius-xs);
+    --toast-bg: var(--color-surface-raised);
+    --toast-border: var(--color-accent-border);
+    --toast-ink: var(--color-ink-primary);
+
+    /* Production --hud-* aliases (includes all 5 previously missing tokens) */
+    --hud-canvas-bg: var(--color-canvas);
+    --hud-panel-bg: var(--color-surface);
+    --hud-panel-raised-bg: var(--color-surface-raised);
+    --hud-panel-sunken-bg: var(--color-surface-sunken);
+    --hud-border-color: var(--ui-border-default);
+    --hud-border-default: var(--ui-border-default);
+    --hud-border-strong: var(--ui-border-strong);
+    --hud-border-subtle: var(--ui-border-subtle);
+    --hud-border-quiet: var(--ui-border-subtle);
+    --hud-border-active: var(--color-accent);
+    --hud-border-accent: var(--color-accent-border);
+    --hud-border-focus: var(--ui-focus-color);
+    --hud-focus-ring: var(--ui-focus-width) solid var(--ui-focus-color);
+
+    --hud-text-primary: var(--color-ink-primary);
+    --hud-text-secondary: var(--color-ink-secondary);
+    --hud-text-subdued: var(--color-ink-muted);
+    --hud-text-author: var(--color-accent);
+    --hud-label-compact: var(--text-xs);
+
+    --hud-state-neutral: var(--slate-300);
+    --hud-state-info: var(--color-info);
+    --hud-state-success: var(--color-success);
+    --hud-state-warning: var(--color-warning);
+    --hud-state-danger: var(--color-danger);
+    --hud-urgency-high: var(--crimson-400);
+    --hud-urgency-low: var(--teal-400);
+
+    --hud-evidence-current-bg: var(--color-stated-bg);
+    --hud-evidence-current-border: var(--color-stated-border);
+    --hud-evidence-current-text: var(--color-stated);
+
+    --hud-evidence-last-known-bg: var(--color-last-known-bg);
+    --hud-evidence-last-known-border: var(--color-last-known-border);
+    --hud-evidence-last-known-text: var(--color-last-known);
+
+    --hud-evidence-estimated-bg: var(--color-estimated-bg);
+    --hud-evidence-estimated-border: var(--color-estimated-border);
+    --hud-evidence-estimated-text: var(--color-estimated);
+
+    --hud-evidence-causal-bg: var(--color-causal-bg);
+    --hud-evidence-causal-border: var(--color-causal-border);
+    --hud-evidence-causal-text: var(--color-causal);
+
+    --hud-evidence-unknown-bg: var(--color-unknown-bg);
+    --hud-evidence-unknown-border: var(--color-unknown-border);
+    --hud-evidence-unknown-text: var(--color-unknown);
+
+    --hud-space-2xs: var(--space-2xs);
+    --hud-space-xs: var(--space-xs);
+    --hud-space-sm: var(--space-sm);
+    --hud-space-md: var(--space-md);
+    --hud-space-lg: var(--space-lg);
+    --hud-space-xl: var(--space-xl);
+
+    --hud-radius-xs: var(--radius-xs);
+    --hud-radius-sm: var(--radius-sm);
+    --hud-radius-md: var(--radius-md);
+
+    --hud-font-sans: var(--font-sans);
+    --hud-font-mono: var(--font-mono);
+
+    --hud-touch-target-min: var(--ui-touch-min);
+    --hud-disabled-opacity: 0.45;
+    --hud-transition-duration: var(--ui-motion-fast);
+
+    /* Semantic tone defaults */
+    --tone-bg: var(--color-surface-raised);
+    --tone-border: var(--ui-border-default);
+    --tone-ink: var(--color-ink-secondary);
   }
-}
-@media (prefers-reduced-motion: no-preference) {
-  :root {
-    --hud-transition-duration: 140ms;
+
+  /* Mode-scoped overrides: unmistakable Replay vs. Live cueing */
+  [data-mode="replay"] {
+    --color-surface-sunken: #110e0a;
+    --hud-canvas-bg: #12100d;
+    --hud-panel-bg: var(--color-surface-replay);
+    --hud-panel-raised-bg: var(--color-surface-replay-raised);
+    --hud-panel-sunken-bg: #110e0a;
+    --meter-track-bg: #110e0a;
+    --hud-border-subtle: #30281e;
+    --hud-border-quiet: #30281e;
+    --hud-border-color: #4a3d2b;
+    --hud-border-default: #4a3d2b;
+    --panel-bg: var(--color-surface-replay);
+    --panel-border: #4a3d2b;
+    --dialog-bg: var(--color-surface-replay);
+    --dialog-border: #5a4932;
+    --popover-bg: var(--color-surface-replay-raised);
+    --popover-border: #5a4932;
+  }
+
+  /* Semantic tone mappings shared across QuestCard, EquipmentView, TelemetryInspectorModal, etc. */
+  [data-tone="positive"] {
+    --tone-bg: var(--emerald-950);
+    --tone-border: var(--emerald-800);
+    --tone-ink: var(--emerald-300);
+  }
+  [data-tone="danger"] {
+    --tone-bg: var(--crimson-950);
+    --tone-border: var(--crimson-800);
+    --tone-ink: var(--crimson-300);
+  }
+  [data-tone="warning"] {
+    --tone-bg: var(--amber-950);
+    --tone-border: var(--amber-800);
+    --tone-ink: var(--amber-300);
+  }
+  [data-tone="info"] {
+    --tone-bg: var(--steel-950);
+    --tone-border: var(--steel-800);
+    --tone-ink: var(--steel-300);
+  }
+  [data-tone="accent"] {
+    --tone-bg: var(--teal-950);
+    --tone-border: var(--teal-800);
+    --tone-ink: var(--teal-300);
+  }
+  [data-tone="muted"],
+  [data-tone="neutral"] {
+    --tone-bg: var(--slate-850);
+    --tone-border: var(--slate-700);
+    --tone-ink: var(--slate-300);
+  }
+
+  /* Disclosure emphasis tokens */
+  [data-emphasis="strong"] {
+    font-weight: 700;
+    color: var(--hud-text-primary);
+  }
+  [data-emphasis="subtle"] {
+    color: var(--hud-text-subdued);
+  }
+
+  @media (prefers-reduced-motion: no-preference) {
+    :root {
+      --ui-motion-fast: 120ms;
+      --ui-motion-base: 180ms;
+      --hud-transition-duration: var(--ui-motion-fast);
+    }
   }
 }

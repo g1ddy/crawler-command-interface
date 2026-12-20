@@ -7,9 +7,9 @@ import type {
   ProjectedObservationValue,
   TimelineCountdown,
   TimelineObservation,
-} from "../../../app/domain/types.ts";
-import { getFloorEndSequence } from "../../../app/domain/floors.ts";
-import { projectCountdownState } from "../../../app/domain/countdowns.ts";
+} from "../../app/domain/types.ts";
+import { getFloorEndSequence } from "../../app/domain/floors.ts";
+import { projectCountdownState } from "../../app/domain/countdowns.ts";
 
 export type ReplayMode = "live" | "replay";
 

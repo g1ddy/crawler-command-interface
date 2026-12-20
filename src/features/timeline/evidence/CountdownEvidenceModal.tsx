@@ -1,7 +1,106 @@
+import { useMemo } from "react";
 import type { ProjectedCountdownState } from "../../../../app/domain/types";
-import { formatCountdownDuration } from "../../../../app/domain/countdowns";
-import { evidenceSummary } from "./evidencePresentation";
+import { deriveCountdownEvidenceModalPresentation } from "./evidencePresentation";
 
-export function CountdownEvidenceModal({ countdown, onClose, onNavigateToSequence }: { countdown: ProjectedCountdownState; onClose: () => void; onNavigateToSequence: (sequence: number) => void }) {
-  return <div className="modal-backdrop" onClick={onClose}><div className="modal-content" onClick={(event) => event.stopPropagation()} style={{ maxWidth: "600px" }}><div className="modal-header"><div><p className="eyebrow">COUNTDOWN ESTIMATE & PROVENANCE</p><h2>{countdown.title.toUpperCase()} (FLOOR {countdown.floor})</h2></div><button className="close-btn" onClick={onClose}>✕</button></div><div style={{ background: "#06131c", padding: "12px", border: "1px solid #1f4252", borderRadius: "4px", marginBottom: "12px" }}><p style={{ margin: "0 0 6px 0", fontSize: "14px", color: "#ffb74d" }}><strong>COUNTDOWN DISPLAY:</strong> {countdown.formattedLabel}</p><div style={{ display: "grid", gridTemplateColumns: "1fr 1fr", gap: "8px", fontSize: "11px", color: "#a4b7bf" }}><div>LIFECYCLE STATUS: <strong style={{ color: "#fff" }}>{countdown.lifecycleStatus.toUpperCase()}</strong></div><div>READING TYPE: <strong style={{ color: "#fff" }}>{countdown.status.toUpperCase()}</strong></div><div>CALCULATION BASIS: <strong style={{ color: "#fff" }}>{countdown.basis}</strong></div><div>CONFIDENCE LEVEL: <strong style={{ color: "#fff" }}>{countdown.confidence}</strong></div><div>RAW REMAINING SECONDS: <strong style={{ color: "#fff" }}>{countdown.remainingSeconds.toLocaleString()}s</strong></div><div>ACTIVATION OFFSET: <strong style={{ color: "#fff" }}>{countdown.activationOffset !== undefined ? `${countdown.activationOffset}s` : "N/A"}</strong></div></div>{countdown.note && <p style={{ margin: "8px 0 0 0", fontSize: "10px", color: "#88a3b0", fontStyle: "italic" }}>Note: {countdown.note}</p>}</div><p className="eyebrow" style={{ marginTop: "10px" }}>COUNTDOWN REFERENCE POINTS ({countdown.referencePoints.length})</p><div style={{ display: "flex", flexDirection: "column", gap: "8px", marginBottom: "12px" }}>{countdown.referencePoints.map((reference, index) => <div key={reference.sequence} style={{ background: "#091924", border: "1px solid #1d3e4e", borderRadius: "4px", padding: "8px 12px", fontSize: "11px" }}><div style={{ display: "flex", justifyContent: "space-between", alignItems: "center" }}><strong>Reference #{index + 1}: Sequence #{reference.sequence}</strong><button className="link" onClick={() => { onNavigateToSequence(reference.sequence); onClose(); }}>JUMP TO SEQ #{reference.sequence} ➔</button></div><p style={{ margin: "4px 0", color: "#68d4f0" }}>Stated Reading: {formatCountdownDuration(reference.remainingSeconds, reference.activationOffset, reference.activationOffset !== undefined && reference.activationOffset < 0 ? "scheduled" : "active")} ({reference.remainingSeconds.toLocaleString()}s remaining{reference.activationOffset !== undefined ? `, offset: ${reference.activationOffset}s` : ""})</p>{reference.note && <p style={{ margin: "2px 0", fontSize: "10px", color: "#9db8c7" }}>{reference.note}</p>}{reference.evidence.length > 0 && <div style={{ marginTop: "4px", display: "grid", gap: "2px", fontSize: "9px", color: "#6e8a99" }}>{reference.evidence.map((evidence, evidenceIndex) => <span key={`${evidence.sourceId}-${evidenceIndex}`}>Evidence: {evidenceSummary(evidence)}</span>)}</div>}</div>)}</div><div className="modal-footer"><button className="outline" onClick={onClose}>CLOSE</button></div></div></div>;
+export function CountdownEvidenceModal({
+  countdown,
+  onClose,
+  onNavigateToSequence,
+}: {
+  countdown: ProjectedCountdownState;
+  onClose: () => void;
+  onNavigateToSequence: (sequence: number) => void;
+}) {
+  const presentation = useMemo(
+    () => deriveCountdownEvidenceModalPresentation(countdown),
+    [countdown],
+  );
+
+  return (
+    <div className="modal-content">
+      <div className="modal-header">
+        <div>
+          <p className="eyebrow">COUNTDOWN ESTIMATE &amp; PROVENANCE</p>
+          <h1>{presentation.heading}</h1>
+        </div>
+        <button
+          type="button"
+          className="close-btn"
+          onClick={onClose}
+          aria-label="Close countdown evidence"
+        >
+          ✕
+        </button>
+      </div>
+
+      <section className="modal-section">
+        <p className="reference-reading">
+          <strong>COUNTDOWN DISPLAY:</strong> {presentation.formattedLabel}
+        </p>
+        <div className="modal-kv-grid">
+          <div>
+            LIFECYCLE STATUS: <strong>{presentation.lifecycleStatusUpper}</strong>
+          </div>
+          <div>
+            READING TYPE: <strong>{presentation.statusUpper}</strong>
+          </div>
+          <div>
+            CALCULATION BASIS: <strong>{presentation.basis}</strong>
+          </div>
+          <div>
+            CONFIDENCE LEVEL: <strong>{presentation.confidence}</strong>
+          </div>
+          <div>
+            RAW REMAINING SECONDS: <strong>{presentation.rawRemainingLabel}</strong>
+          </div>
+          <div>
+            ACTIVATION OFFSET: <strong>{presentation.activationOffsetLabel}</strong>
+          </div>
+        </div>
+        {presentation.note && (
+          <p className="reference-note">Note: {presentation.note}</p>
+        )}
+      </section>
+
+      <p className="eyebrow">
+        COUNTDOWN REFERENCE POINTS ({presentation.references.length})
+      </p>
+      <div className="reference-list">
+        {presentation.references.map((reference) => (
+          <div key={reference.sequence} className="reference-card">
+            <div className="reference-card-header">
+              <strong>{reference.headerLabel}</strong>
+              <button
+                type="button"
+                className="link"
+                onClick={() => {
+                  onNavigateToSequence(reference.sequence);
+                  onClose();
+                }}
+              >
+                JUMP TO SEQ #{reference.sequence} ➔
+              </button>
+            </div>
+            <p className="reference-reading">{reference.readingLabel}</p>
+            {reference.note && <p className="reference-note">{reference.note}</p>}
+            {reference.evidenceSummaries.length > 0 && (
+              <div className="reference-evidence">
+                {reference.evidenceSummaries.map((summary, evidenceIndex) => (
+                  <span key={`${reference.sequence}-${evidenceIndex}`}>
+                    Evidence: {summary}
+                  </span>
+                ))}
+              </div>
+            )}
+          </div>
+        ))}
+      </div>
+
+      <div className="modal-footer">
+        <button type="button" className="outline" onClick={onClose}>
+          CLOSE
+        </button>
+      </div>
+    </div>
+  );
 }

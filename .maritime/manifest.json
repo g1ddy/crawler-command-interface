@@ -1,7 +1,7 @@
 {
   "schemaVersion": "1.0.0",
   "toolVersion": "0.1.0-beta.4",
-  "generatedAt": "2026-12-20T14:21:10.318Z",
+  "generatedAt": "2026-12-20T21:52:32.320Z",
   "sourceRoots": [
     "app",
     "src"
@@ -12,9 +12,9 @@
     "report": "complexity-report.md"
   },
   "summary": {
-    "totalFiles": 132,
-    "healthScore": 43,
-    "scannedCount": 132,
+    "totalFiles": 136,
+    "healthScore": 52,
+    "scannedCount": 136,
     "skippedCount": 0
   }
 }

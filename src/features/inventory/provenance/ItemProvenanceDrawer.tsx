@@ -1,43 +1,100 @@
 "use client";
-import type { CrawlerEvent, InventoryItem, ItemHistoryEntry } from "../../../../app/domain/types";
-import { ModalBoundary } from "../../../shared/ui/ModalBoundary";
+import { useMemo } from "react";
+import type { CrawlerEvent, InventoryItem } from "../../../../app/domain/types";
+import { deriveItemProvenancePresentation } from "./provenance-presentation";
 
 interface ItemProvenanceDrawerProps {
   item: InventoryItem;
   events: CrawlerEvent[];
+  selectedSequence?: number;
   onClose: () => void;
   onNavigateToSequence?: (seq: number) => void;
 }
 
-export function ItemProvenanceDrawer({ item, events, onClose, onNavigateToSequence }: ItemProvenanceDrawerProps) {
-  const itemEvents: ItemHistoryEntry[] = events
-    .filter((event) => {
-      const payload = event as Record<string, unknown>;
-      const itemPayload = payload.item as Record<string, unknown> | undefined;
-      return payload.itemInstanceId === item.instanceId || itemPayload?.instanceId === item.instanceId || itemPayload?.itemInstanceId === item.instanceId || payload.instanceId === item.instanceId;
-    })
-    .map((event) => {
-      const position = event.position as { elapsedSeconds?: number } | undefined;
-      const occurredAt = typeof event.occurred_at === "string"
-        ? event.occurred_at
-        : position && typeof position.elapsedSeconds === "number"
-        ? `+${position.elapsedSeconds}s from floor start`
-        : "exact time not sourced";
-      return { sequence: event.sequence, occurredAt, eventType: event.type, description: event.summary };
-    });
+export function ItemProvenanceDrawer({
+  item,
+  events,
+  selectedSequence,
+  onClose,
+  onNavigateToSequence,
+}: ItemProvenanceDrawerProps) {
+  const presentation = useMemo(
+    () => deriveItemProvenancePresentation(item, events, { selectedSequence }),
+    [item, events, selectedSequence],
+  );
 
-  return <ModalBoundary label="Item provenance" onClose={onClose}><div className="modal-backdrop" onClick={onClose}><aside className="item-provenance-drawer modal-content" onClick={event => event.stopPropagation()}>
-    <div className="drawer-header"><div><p className="eyebrow">ITEM PROVENANCE & LIFECYCLE</p><h2>{item.name.toUpperCase()}</h2></div><button className="close-btn" onClick={onClose}>✕</button></div>
-    <div className="item-provenance-meta">
-      <p><strong>INSTANCE ID:</strong> {item.instanceId}</p>
-      <p><strong>ITEM ID:</strong> {item.itemId}</p>
-      <p><strong>CATEGORY / SLOT:</strong> {item.category} {item.slot ? `(${item.slot})` : ""}</p>
-      <p><strong>ACQUISITION SOURCE:</strong> {item.source} (Seq #{item.acquiredAtSequence})</p>
-      {item.durability && <p><strong>DURABILITY:</strong> {item.durability.current} / {item.durability.max}</p>}
-      <p><strong>STATUS:</strong> {item.isEquipped ? "EQUIPPED" : "IN STORAGE"} {item.isLocked ? "· 🔒 LOCKED" : ""}</p>
-      {item.stats && <p><strong>STATS:</strong> {Object.entries(item.stats).map(([key, value]) => `+${value} ${key}`).join(", ")}</p>}
-    </div>
-    <div className="provenance-timeline"><h3>PERSONAL ITEM TIMELINE</h3>{itemEvents.length > 0 ? <div className="timeline-list">{itemEvents.map((event) => <div key={event.sequence} className="timeline-entry" onClick={() => onNavigateToSequence?.(event.sequence)}><div className="entry-header"><span className="seq">SEQ #{event.sequence}</span><span className="time">{event.occurredAt}</span><span className="type-badge">{event.eventType}</span></div><p>{event.description}</p></div>)}</div> : <p className="empty-notice">No recorded historical state changes for this item instance.</p>}</div>
-    <button className="outline full-width" onClick={onClose}>CLOSE DRAWER</button>
-  </aside></div></ModalBoundary>;
+  return (
+    <aside className="item-provenance-drawer modal-content">
+      <div className="drawer-header">
+        <div>
+          <p className="eyebrow">ITEM PROVENANCE &amp; LIFECYCLE</p>
+          <h1>{presentation.titleUpper}</h1>
+        </div>
+        <button
+          type="button"
+          className="close-btn"
+          onClick={onClose}
+          aria-label="Close item provenance"
+        >
+          ✕
+        </button>
+      </div>
+      <div className="item-provenance-meta">
+        <p>
+          <strong>INSTANCE ID:</strong> {item.instanceId}
+        </p>
+        <p>
+          <strong>ITEM ID:</strong> {item.itemId}
+        </p>
+        <p>
+          <strong>CATEGORY / SLOT:</strong> {presentation.categorySlotLabel}
+        </p>
+        <p>
+          <strong>ACQUISITION SOURCE:</strong> {presentation.sourceLabel}
+        </p>
+        {presentation.durabilityLabel && (
+          <p>
+            <strong>DURABILITY:</strong> {presentation.durabilityLabel}
+          </p>
+        )}
+        <p>
+          <strong>STATUS:</strong> {presentation.statusLabel}
+        </p>
+        {presentation.statsSummary && (
+          <p>
+            <strong>STATS:</strong> {presentation.statsSummary}
+          </p>
+        )}
+      </div>
+      <div className="provenance-timeline">
+        <h2>PERSONAL ITEM TIMELINE</h2>
+        {presentation.entries.length > 0 ? (
+          <div className="timeline-list">
+            {presentation.entries.map((event) => (
+              <button
+                key={event.sequence}
+                type="button"
+                className="timeline-entry"
+                onClick={() => onNavigateToSequence?.(event.sequence)}
+              >
+                <div className="entry-header">
+                  <span className="seq">SEQ #{event.sequence}</span>
+                  <span className="time">{event.occurredAt}</span>
+                  <span className="type-badge">{event.eventType}</span>
+                </div>
+                <span>{event.description}</span>
+              </button>
+            ))}
+          </div>
+        ) : (
+          <p className="empty-notice">{presentation.emptyMessage}</p>
+        )}
+      </div>
+      <div className="modal-footer">
+        <button type="button" className="outline full-width" onClick={onClose}>
+          CLOSE DRAWER
+        </button>
+      </div>
+    </aside>
+  );
 }

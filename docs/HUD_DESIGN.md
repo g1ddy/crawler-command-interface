@@ -5,6 +5,12 @@ domain readiness, architecture, or the screenshot publication contract. Those re
 [CANON_READINESS.md](CANON_READINESS.md), [ARCHITECTURE.md](ARCHITECTURE.md),
 [SCREENSHOTS.md](SCREENSHOTS.md), and the floor-local evidence.
 
+> **Retirement note (#171 & #217):** The isolated concept comparison lab (`#171`) and
+> the experimental Arwes presentation adapter (`#217`) have been retired. The application
+> now ships a single production HUD shell while preserving the renderer-neutral semantic
+> vocabulary in `src/presentation/semantic/` and historical POC notes in
+> `docs/research/arwes-authority-poc.md`.
+
 ## Evidence into presentation
 
 This first brief uses the repository's existing authored evidence; no additional primary
@@ -26,23 +32,13 @@ notifications, an autonomous ticking clock, or a fictional map.
 
 ## Frontend implementation choices
 
-Keep React, Vite, existing host adapters and typed actions. Concepts are real frontend
-code reusing typed, independent `CrawlerApp` presentation and persistence boundaries,
-projections, feature navigation, actions, and inspectors—not generated screenshots or a
-separate simulated application.
-The normal Pages build emits both `dist-pages/index.html` and `dist-pages/concepts.html`; the default application entry uses the current persistent shell. Visual direction remains under evaluation.
+Keep React, Vite, existing host adapters and typed actions. Following the retirement of
+the concept comparison lab (#171) and Arwes proof-of-concept adapter (#217), the Pages
+build emits a single production entry point (`dist-pages/index.html`) backed by the
+persistent production shell and standard local device persistence.
 
-Direct preview URLs and concept-lab sessions are memory-only: no loading, saving, or
-clearing the normal device timeline. Reload restores the compiled timeline in those
-sessions. Changing presentation in an already-running normal session preserves its normal
-persistence policy, selected sequence, active domain, and typed actions. Presentation
-selection itself is URL/local UI state, never a timeline event or a persistence toggle.
-
-No new runtime dependency is needed for this comparison. React Aria Components remains
-the candidate for an accessible overlay migration, Motion for deliberate transitions,
-and Lucide for consistent icons. Their adoption belongs to the selected design's focused
-implementation PR, with lockfile and both-host validation. This phase does not claim
-those libraries have been installed or evaluated in the Worker bundle.
+No new runtime UI framework dependency is required; the renderer-neutral semantic layer
+in `src/presentation/semantic/` stays decoupled from React and feature modules.
 
 ## Competing concepts
 
@@ -73,34 +69,25 @@ not yet a complete domain-by-domain redesign.
 - Touch controls have a 44px minimum height; primary new labels use 14px or larger.
   Existing feature microtext still needs a complete accessibility pass after selection.
 
-## Comparison and acceptance
+## Comparison and acceptance (historical)
 
-The deployed comparison lab is `/crawler-command-interface/concepts.html`. A selection is
-shareable as `concepts.html?concept=authority`, `concepts.html?concept=tactical`, or
-`concepts.html?concept=theater`; missing and invalid values safely select Authority. The
-picker updates the URL without remounting `CrawlerApp`, so replay position and the active
-domain survive a comparison switch.
-
-The normal deployed application also provides non-persistent review URLs:
-`/crawler-command-interface/?hud=authority`, `?hud=tactical`, and `?hud=theater`.
-The default URL—and any invalid `hud` value—renders the current persistent shell. These are
-comparison previews, not Crawler Menu destinations. No visual direction is currently selected. Both
-entry points honor `PAGES_BASE_PATH=/` for custom-domain builds.
+The standalone concept comparison lab and URL preview switcher have been retired (#171)
+alongside the experimental Arwes adapter (#217). All builds now produce the single
+production application entry point (`dist-pages/index.html`), honoring
+`PAGES_BASE_PATH=/` for custom-domain builds.
 
 Run `npm run build:pages`, then serve with
-`npx vite preview --config vite.pages.config.ts` and open either deployed-style entry point.
-`npm run build:concepts` remains available as an isolated lab build for local review.
-Run `npm run test:concepts` for desktop/mobile replay checks and generated comparison PNGs
-under `test-results/concepts/`. These files are not canonical screenshots and must never
-be promoted by the canonical screenshot workflow.
+`npx vite preview --config vite.pages.config.ts` to preview the production static build,
+and run `npm run verify` + `npm run test:e2e` for verification.
 
-Review each concept on: early replay before Party formation; a sourced vital reading;
-live Floor 2; Inventory/Equipment; Notifications; Pet bond boundary; and open evidence inspectors. Quests remain a synthetic-only test subject.
+Acceptance reviews still check: early replay before Party formation; a sourced vital
+reading; live Floor 2/3; Inventory/Equipment; Notifications; Pet bond boundary; and open
+evidence inspectors. Quests remain a synthetic-only test subject.
 
-Selection must weigh canon identity, readability, information hierarchy, system personality,
-replay clarity, source honesty, responsive behavior, accessibility, and implementation
-cost. Source honesty and functional replay are gates, not tradeable aesthetic scores.
-No candidate is currently declared the production direction. Authority, Tactical, Theater, Arwes, and future candidates remain eligible for evidence-based comparison.
+Design evolution continues to weigh canon identity, readability, information hierarchy,
+system personality, replay clarity, source honesty, responsive behavior, accessibility,
+and implementation cost. Source honesty and functional replay are gates, not tradeable
+aesthetic scores.
 
 ## Production tokens and style ownership (#170)
 
@@ -126,11 +113,5 @@ The current persistent composition provides horizontal identity/clock/observed-t
 The shell frame is layout-only. A session-facing composition adapter supplies slots and
 retains existing feature views; it does not duplicate projection or action machinery.
 Overlays share keyboard focus trapping, Escape handling, and focus restoration. The
-comparison lab and System Tools presentation switching remain available against the same
-session; the retired production timer/mobile-strip/navigation path is removed.
-
-Next: #172 migrates feature interiors and narrows their presentation contracts one at a
-time, starting with Crawler. Legacy feature typography, dense item/stat presentation,
-and feature-owned CSS are not declared redesigned by shell integration. #171 completes
-retirement and final acceptance coverage after those migrations. Neither requires a
-second permanent production UI or another event-model refactor.
+concept comparison lab, System Tools presentation switcher, and retired Arwes adapter
+have been removed (#171, #217).

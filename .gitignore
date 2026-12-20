@@ -40,9 +40,11 @@ next-env.d.ts
 *.tsbuildinfo
 /dist/
 /dist-pages/
-/dist-concepts/
 /.wrangler/
 /.sites-runtime/
 /outputs/
 /work/
 /.tmp/
+
+# agent coordination metadata
+.agents/teamwork/

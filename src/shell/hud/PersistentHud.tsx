@@ -52,7 +52,7 @@ export function PersistentHud({
     >
       <div className={styles.masthead}>
         <div className={styles.row}>
-          <div className={styles.floorTitle} data-testid="arwes-location-info">
+          <div className={styles.floorTitle} data-testid="hud-location-info">
             {title}
           </div>
           <div className={styles.attention}>
@@ -111,7 +111,7 @@ export function PersistentHud({
               return (
                 <div
                   className={styles.countdownContainer}
-                  data-testid="arwes-countdown-timer"
+                  data-testid="hud-countdown-timer"
                   data-evidence={activeCountdown.isStale ? "stale" : activeCountdown.status}
                 >
                   <strong>{activeCountdown.formattedTime}</strong>
@@ -121,7 +121,7 @@ export function PersistentHud({
                       onClick={onInspectCountdown}
                       aria-label={evidenceLabel}
                       className={styles.evidenceButton}
-                      data-testid="arwes-countdown-badge"
+                      data-testid="hud-countdown-badge"
                     >
                       {marker}
                     </button>
@@ -130,7 +130,7 @@ export function PersistentHud({
                       role="img"
                       aria-label={evidenceLabel}
                       className={styles.evidenceMarker}
-                      data-testid="arwes-countdown-badge"
+                      data-testid="hud-countdown-badge"
                     >
                       {marker}
                     </span>

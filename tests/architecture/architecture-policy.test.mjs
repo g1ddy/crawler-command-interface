@@ -39,9 +39,12 @@ const forbidden = [
   ["application-must-not-depend-on-react", "src/application/actions.ts", "react", null],
   ["shared-browser-must-not-depend-on-host", "src/CrawlerApp.tsx", "../app/chatgpt-auth", "app/chatgpt-auth.ts"],
   ["features-must-use-public-contracts", "src/features/inventory/View.ts", "../timeline/private", "src/features/timeline/private.ts"],
-  ["semantic-must-not-depend-on-arwes", "src/presentation/semantic/public.ts", "../authority-arwes/AuthorityFrame", "src/presentation/authority-arwes/AuthorityFrame.tsx"],
   ["semantic-must-not-depend-on-react", "src/presentation/semantic/public.ts", "react", null],
   ["semantic-must-not-depend-on-features", "src/presentation/semantic/public.ts", "../../features/timeline/public", "src/features/timeline/public.ts"],
+  ["shell-must-not-depend-on-feature-internals", "src/shell/ActiveFeatureView.tsx", "../features/quests/QuestsView", "src/features/quests/QuestsView.tsx"],
+  ["shell-must-not-depend-on-feature-internals", "src/shell/overlays/WorkspaceOverlays.tsx", "../../features/timeline/history/TimelineHistory", "src/features/timeline/history/TimelineHistory.tsx"],
+  ["shell-must-not-depend-on-feature-internals", "src/shell/replay/TimelineControls.tsx", "../../features/timeline/evidence/evidencePresentation", "src/features/timeline/evidence/evidencePresentation.ts"],
+  ["application-must-not-depend-on-ui", "src/application/crawler-session-controller.ts", "../features/timeline/replay-presentation", "src/features/timeline/replay-presentation.ts"],
 ];
 
 for (const [rule, from, specifier, target] of forbidden) {
@@ -144,4 +147,59 @@ test("features may consume only focused application contracts", () => {
     "src/application/crawler-actions.ts": "export {};",
   });
   assert.ok(violations.some(({ rule }) => rule === "features-must-use-action-contracts"));
+});
+
+test("allows shell imports through feature public.ts and public.tsx barrels", () => {
+  assert.deepEqual(analyze({
+    "src/shell/ActiveFeatureView.tsx": [
+      'import { deriveQuestsPresentation } from "../features/quests/public.ts";',
+      'import { QuestsView } from "../features/quests/public.tsx";',
+      'void deriveQuestsPresentation; void QuestsView;',
+    ].join("\n"),
+    "src/features/quests/public.ts": "export const deriveQuestsPresentation = () => ({});",
+    "src/features/quests/public.tsx": "export const QuestsView = () => null;",
+  }), []);
+});
+
+test("enforces tsx-must-not-import-domain-runtime strictly on runtime edges while permitting type-only imports", () => {
+  const domainStub = "export interface Foo { id: string; } export const bar = () => 1;";
+
+  // Runtime value import -> rejected
+  const runtimeViolations = analyze({
+    "src/features/example/View.tsx": 'import { bar } from "../../../app/domain/mod"; void bar;',
+    "app/domain/mod.ts": domainStub,
+  });
+  assert.ok(runtimeViolations.some(({ rule }) => rule === "tsx-must-not-import-domain-runtime"));
+
+  // Mixed type + runtime named import -> rejected
+  const mixedViolations = analyze({
+    "src/features/example/View.tsx": 'import { type Foo, bar } from "../../../app/domain/mod"; void bar; export type { Foo };',
+    "app/domain/mod.ts": domainStub,
+  });
+  assert.ok(mixedViolations.some(({ rule }) => rule === "tsx-must-not-import-domain-runtime"));
+
+  // Dynamic import -> rejected
+  const dynamicViolations = analyze({
+    "src/features/example/View.tsx": 'export const load = () => import("../../../app/domain/mod");',
+    "app/domain/mod.ts": domainStub,
+  });
+  assert.ok(dynamicViolations.some(({ rule }) => rule === "tsx-must-not-import-domain-runtime"));
+
+  // import type -> allowed
+  assert.deepEqual(analyze({
+    "src/features/example/View.tsx": 'import type { Foo } from "../../../app/domain/mod"; export type Bar = Foo;',
+    "app/domain/mod.ts": domainStub,
+  }), []);
+
+  // All-inline-type named import -> allowed
+  assert.deepEqual(analyze({
+    "src/features/example/View.tsx": 'import { type Foo } from "../../../app/domain/mod"; export type Bar = Foo;',
+    "app/domain/mod.ts": domainStub,
+  }), []);
+
+  // export type re-export -> allowed
+  assert.deepEqual(analyze({
+    "src/features/example/View.tsx": 'export type { Foo } from "../../../app/domain/mod";',
+    "app/domain/mod.ts": domainStub,
+  }), []);
 });

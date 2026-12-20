@@ -4,6 +4,7 @@ import type {
 } from "../../../app/domain/types.ts";
 import { Panel } from "../../shared/ui/Panel.tsx";
 import type { InventorySortOrder } from "./inventoryItemBrowserModel.ts";
+import { formatItemQuantityBadge } from "./inventory-presentation.ts";
 import styles from "./InventoryView.module.css";
 
 export function InventoryItemBrowser({
@@ -43,11 +44,11 @@ export function InventoryItemBrowser({
             setSortOrder(event.target.value as InventorySortOrder)
           }
         >
-          <option value="newest">SORT: NEWEST ⌄</option>
-          <option value="oldest">SORT: OLDEST ⌄</option>
-          <option value="rarity">SORT: RARITY ⌄</option>
-          <option value="value">SORT: VALUE ⌄</option>
-          <option value="name">SORT: NAME ⌄</option>
+          <option value="newest">SORT: NEWEST</option>
+          <option value="oldest">SORT: OLDEST</option>
+          <option value="rarity">SORT: RARITY</option>
+          <option value="value">SORT: VALUE</option>
+          <option value="name">SORT: NAME</option>
         </select>
       </div>
       {visibleItems.length > 0 ? (
@@ -57,6 +58,7 @@ export function InventoryItemBrowser({
             const rarityClass = styles[item.rarity as keyof typeof styles] ?? "";
             return (
               <button
+                type="button"
                 className={`${styles.item} ${rarityClass} ${
                   selectedInstanceId === item.instanceId ? styles.selected : ""
                 }`}
@@ -65,22 +67,9 @@ export function InventoryItemBrowser({
                 aria-label={`${item.name} (${item.rarity})`}
               >
                 <i>{item.icon}</i>
-                <b>
-                  {item.quantityObject && !item.quantityObject.known
-                    ? item.quantityObject.minimum
-                      ? `≥${item.quantityObject.minimum}`
-                      : "?"
-                    : item.quantity}
-                </b>
+                <b>{formatItemQuantityBadge(item)}</b>
                 {observation && (
-                  <span
-                    style={{
-                      position: "absolute",
-                      top: "2px",
-                      right: "2px",
-                      fontSize: "9px",
-                    }}
-                  >
+                  <span className={styles.observedMark} aria-label="observed">
                     📡
                   </span>
                 )}
@@ -90,7 +79,7 @@ export function InventoryItemBrowser({
           })}
         </div>
       ) : (
-        <p style={{ fontSize: "11px", color: "#8fa1aa" }}>
+        <p className={styles.emptyNotice}>
           No items match current filter.
         </p>
       )}

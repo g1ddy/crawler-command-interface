@@ -2,11 +2,11 @@
 
 **Last Updated:** 2026-12-20
 
-### 🏥 Repository Health Score: **43.0 / 100**
+### 🏥 Repository Health Score: **52.0 / 100**
 
 *   **Formula**: 100 - Penalties for Files exceeding thresholds (LOC > 300, Complexity > 10, Fan-Out > 15).
-*   **Total Graph Files**: 132
-*   **Measured Files**: 132
+*   **Total Graph Files**: 136
+*   **Measured Files**: 136
 *   **Unmeasured Files**: 0
 
 ### 🔥 Top 10 High-Complexity Files (Compound Score)
@@ -18,12 +18,12 @@ _Score = (LOC/10) + (Complexity*2) + (FanOut*2) + (Instability*20)_
 | `app/domain/countdowns.ts` | **229.2** | 399 | 92 | 1 | 0.17 |
 | `app/domain/validation.ts` | **227.2** | 483 | 74 | 9 | 0.64 |
 | `app/domain/projection/helpers.ts` | **156.5** | 245 | 60 | 2 | 0.4 |
-| `src/features/inventory/ItemInspector.tsx` | **148.1** | 246 | 46 | 7 | 0.88 |
-| `src/features/inventory/equipment/EquipmentView.tsx` | **143.5** | 360 | 38 | 7 | 0.88 |
 | `src/application/crawler-actions.ts` | **138.9** | 129 | 51 | 4 | 0.8 |
-| `src/shell/adapters/CrawlerWorkspace.tsx` | **135.5** | 424 | 15 | 22 | 0.96 |
-| `src/presentation/authority-arwes/ArwesAuthorityComposition.ts` | **133.5** | 595 | 19 | 9 | 0.9 |
-| `src/features/crawler/crawler-presentation.ts` | **124.6** | 240 | 43 | 3 | 0.43 |
+| `src/shell/adapters/CrawlerWorkspace.tsx` | **129.7** | 407 | 16 | 19 | 0.95 |
+| `app/domain/compiler.ts` | **122.2** | 349 | 35 | 2 | 0.67 |
+| `src/features/crawler/crawler-presentation.ts` | **121.1** | 260 | 37 | 5 | 0.56 |
+| `src/application/crawler-session-controller.ts` | **118.7** | 362 | 20 | 12 | 0.92 |
+| `app/domain/research-validator.ts` | **110.9** | 273 | 27 | 7 | 0.78 |
 
 ### 🧠 Top 10 Logic-Heavy Files (Cyclomatic Complexity)
 | File | Max Complexity | LOC |
@@ -33,8 +33,8 @@ _Score = (LOC/10) + (Complexity*2) + (FanOut*2) + (Instability*20)_
 | `app/domain/validation.ts` | **74** | 483 |
 | `app/domain/projection/helpers.ts` | **60** | 245 |
 | `src/application/crawler-actions.ts` | **51** | 129 |
-| `src/features/inventory/ItemInspector.tsx` | **46** | 246 |
-| `src/features/crawler/crawler-presentation.ts` | **43** | 240 |
-| `src/features/inventory/equipment/EquipmentView.tsx` | **38** | 360 |
+| `src/features/crawler/crawler-presentation.ts` | **37** | 260 |
 | `app/domain/compiler.ts` | **35** | 349 |
-| `src/features/inventory/equipment/equipment-presentation.ts` | **33** | 159 |
+| `src/features/inventory/equipment/equipment-presentation.ts` | **33** | 183 |
+| `app/domain/observations.ts` | **29** | 325 |
+| `app/domain/research-validator.ts` | **27** | 273 |

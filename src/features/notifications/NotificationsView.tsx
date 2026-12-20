@@ -21,7 +21,7 @@ export function NotificationsView({ presentation, onNavigateToSequence }: { pres
                 <p className={styles.eyebrow}>{item.kind.toUpperCase()} · {item.severity.toUpperCase()} ·{" "}
                   <button type="button" className={styles.sequenceLink} onClick={() => onNavigateToSequence(item.sequence)} aria-label={`Jump to sequence #${item.sequence}`}>SEQ #{item.sequence}</button>
                 </p>
-                <h1>{item.title}</h1><p>{item.message}</p>
+                <h2>{item.title}</h2><p>{item.message}</p>
                 {item.formattedRewards && item.formattedRewards.length > 0 && <ul className={styles.rewardsList} aria-label="Achievement rewards">
                   {item.formattedRewards.map((reward, index) => <li key={`${reward.kind}-${index}`}><strong>{reward.kind}</strong>{reward.detail}</li>)}
                 </ul>}

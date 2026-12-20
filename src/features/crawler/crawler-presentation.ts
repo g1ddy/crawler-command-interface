@@ -5,6 +5,8 @@ import type {
   ProjectedObservationValue,
   ActiveEffect,
 } from "../../../app/domain/types";
+import { getStatBreakdown, type StatBreakdown } from "../../../app/domain/stats.ts";
+import type { PresentationTone } from "../../presentation/semantic/public.ts";
 import {
   displayedReadingAuthority,
   selectDisplayedReading,
@@ -12,10 +14,14 @@ import {
 } from "../timeline/public.ts";
 import { groupConditions } from "./health/condition-presentation.ts";
 
+export type { StatBreakdown };
+
 export interface DerivedAttributePresentation {
   name: AttributeName;
   color: "red" | "green" | "yellow" | "blue" | "purple";
+  tone: PresentationTone;
   value: number | undefined;
+  meterPercent: number | null;
   causalValue: number | undefined;
   observation?: ProjectedObservationValue;
   displayAuthority: DisplayAuthority;
@@ -25,10 +31,14 @@ export interface DerivedVitalPresentation {
   name: string;
   current: number | null;
   maximum: number | null;
+  formattedCurrent: string;
+  formattedMaximum: string;
+  percent: number | null;
   causalValue: number | null;
   observation?: ProjectedObservationValue;
   displayAuthority: DisplayAuthority;
   color: "red" | "blue" | "yellow";
+  tone: PresentationTone;
 }
 
 export interface DerivedCrawlerPresentation {
@@ -61,13 +71,17 @@ export interface DerivedCrawlerPresentation {
   };
 }
 
-const ATTRIBUTE_CONFIGS: Array<[AttributeName, "red" | "green" | "yellow" | "blue" | "purple"]> = [
-  ["Strength", "red"],
-  ["Dexterity", "green"],
-  ["Constitution", "yellow"],
-  ["Intelligence", "blue"],
-  ["Charisma", "purple"],
+const ATTRIBUTE_CONFIGS: Array<[AttributeName, "red" | "green" | "yellow" | "blue" | "purple", PresentationTone]> = [
+  ["Strength", "red", "danger"],
+  ["Dexterity", "green", "positive"],
+  ["Constitution", "yellow", "warning"],
+  ["Intelligence", "blue", "info"],
+  ["Charisma", "purple", "accent"],
 ];
+
+export function deriveStatBreakdown(state: CrawlerState, statName: string): StatBreakdown {
+  return getStatBreakdown(state, statName);
+}
 
 export function deriveCrawlerPresentation(
   state: Pick<CrawlerState, "crawler" | "effects" | "effectStateAuthority" | "sequence" | "causalProvenance">,
@@ -109,19 +123,21 @@ export function deriveCrawlerPresentation(
 
   const xpPercent =
     xp != null && maxXp != null && Number(maxXp) > 0
-      ? Math.min(100, Math.round((Number(xp) / Number(maxXp)) * 100))
+      ? Math.max(0, Math.min(100, Math.round((Number(xp) / Number(maxXp)) * 100)))
       : undefined;
 
   const attributesMap = crawler.attributes || {};
   const causalAttributesMap = state.causalProvenance?.attributes || {};
-  const attributes: DerivedAttributePresentation[] = ATTRIBUTE_CONFIGS.map(([name, color]) => {
+  const attributes: DerivedAttributePresentation[] = ATTRIBUTE_CONFIGS.map(([name, color, tone]) => {
     const obs = observations.attributes[name];
     const val = selectDisplayedReading(attributesMap[name], obs?.value, causalAttributesMap[name]);
     const auth = displayedReadingAuthority(attributesMap[name], obs?.value, causalAttributesMap[name]);
     return {
       name,
       color,
+      tone,
       value: val,
+      meterPercent: val != null ? Math.max(0, Math.min(100, Number(val) * 2)) : null,
       causalValue: attributesMap[name],
       observation: obs,
       displayAuthority: auth,
@@ -174,34 +190,38 @@ export function deriveCrawlerPresentation(
   const vitalAuth = (key: "currentHealth" | "currentMana" | "currentStamina") =>
     displayedReadingAuthority(condition[key], observations.condition[key]?.value, causalConditionMap[key]);
 
+  const buildVital = (
+    name: string,
+    currentKey: "currentHealth" | "currentMana" | "currentStamina",
+    maxKey: "maxHealth" | "maxMana" | "maxStamina",
+    color: "red" | "blue" | "yellow",
+    tone: PresentationTone,
+  ): DerivedVitalPresentation => {
+    const current = vitalVal(currentKey);
+    const maximum = vitalVal(maxKey);
+    const percent =
+      maximum !== null && current !== null && maximum > 0
+        ? Math.max(0, Math.min(100, Math.round((current / maximum) * 100)))
+        : null;
+    return {
+      name,
+      current,
+      maximum,
+      formattedCurrent: current !== null ? current.toLocaleString() : "—",
+      formattedMaximum: maximum !== null ? maximum.toLocaleString() : "—",
+      percent,
+      causalValue: condition[currentKey] ?? null,
+      observation: observations.condition[currentKey] || observations.condition[maxKey],
+      displayAuthority: vitalAuth(currentKey),
+      color,
+      tone,
+    };
+  };
+
   const vitals: DerivedVitalPresentation[] = [
-    {
-      name: "HEALTH",
-      current: vitalVal("currentHealth"),
-      maximum: vitalVal("maxHealth"),
-      causalValue: condition.currentHealth ?? null,
-      observation: observations.condition.currentHealth || observations.condition.maxHealth,
-      displayAuthority: vitalAuth("currentHealth"),
-      color: "red",
-    },
-    {
-      name: "MANA",
-      current: vitalVal("currentMana"),
-      maximum: vitalVal("maxMana"),
-      causalValue: condition.currentMana ?? null,
-      observation: observations.condition.currentMana || observations.condition.maxMana,
-      displayAuthority: vitalAuth("currentMana"),
-      color: "blue",
-    },
-    {
-      name: "STAMINA",
-      current: vitalVal("currentStamina"),
-      maximum: vitalVal("maxStamina"),
-      causalValue: condition.currentStamina ?? null,
-      observation: observations.condition.currentStamina || observations.condition.maxStamina,
-      displayAuthority: vitalAuth("currentStamina"),
-      color: "yellow",
-    },
+    buildVital("HEALTH", "currentHealth", "maxHealth", "red", "danger"),
+    buildVital("MANA", "currentMana", "maxMana", "blue", "info"),
+    buildVital("STAMINA", "currentStamina", "maxStamina", "yellow", "warning"),
   ];
 
   const groupedEffects = groupConditions(state.effects);

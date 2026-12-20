@@ -1,5 +1,5 @@
 import type { ProjectedObservationValue, ActiveEffect } from "../../../../app/domain/types.ts";
-import { TelemetryBadge } from "../../timeline/public.ts";
+import { TelemetryBadge } from "../../timeline/public.tsx";
 import { Panel } from "../../../shared/ui/Panel.tsx";
 import type { DerivedCrawlerPresentation, DerivedVitalPresentation } from "../crawler-presentation.ts";
 import styles from "../CrawlerView.module.css";
@@ -19,15 +19,22 @@ function Vital({
   sequence: number;
   inspect: (o: ProjectedObservationValue) => void;
 }) {
-  const { name, current, maximum, observation, causalValue, displayAuthority, color } = vital;
-  const percent =
-    maximum !== null && current !== null && maximum > 0
-      ? Math.min(100, Math.round((current / maximum) * 100))
-      : null;
+  const {
+    name,
+    current,
+    formattedCurrent,
+    formattedMaximum,
+    percent,
+    observation,
+    causalValue,
+    displayAuthority,
+    color,
+    tone,
+  } = vital;
   const fillClass = current !== null ? METER_COLOR_MAP[color] ?? styles.redFill : "";
 
   return (
-    <div className={styles.vitalRow}>
+    <div className={styles.vitalRow} data-tone={tone}>
       <span>
         {name}
         <TelemetryBadge
@@ -39,7 +46,7 @@ function Vital({
         />
       </span>
       <b>
-        {current !== null ? current.toLocaleString() : "—"} / {maximum !== null ? maximum.toLocaleString() : "—"}
+        {formattedCurrent} / {formattedMaximum}
       </b>
       <em className={styles.meterTrack}>
         {percent !== null ? (
@@ -76,7 +83,14 @@ export function HealthConditions({
     );
 
   return (
-    <div className={styles.twoCol}>
+    <>
+      <header className={styles.sectionHeader}>
+        <p className={styles.eyebrow}>
+          {presentation.crawlerNumber ? `CRAWLER #${presentation.crawlerNumber}` : "CRAWLER"}
+        </p>
+        <h1>{presentation.name} · HEALTH &amp; CONDITIONS</h1>
+      </header>
+      <div className={styles.twoCol}>
       <Panel title="VITALS">
         <div className={styles.meters}>
           {vitals.map((v) => (
@@ -104,6 +118,7 @@ export function HealthConditions({
           )}
         </div>
       </Panel>
-    </div>
+      </div>
+    </>
   );
 }

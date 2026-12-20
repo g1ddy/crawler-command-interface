@@ -7,9 +7,12 @@ import type {
   TimelineSource,
 } from "../../app/domain/types";
 import type { projectCountdownState } from "../../app/domain/countdowns";
-import type { ReplayPresentation, ReplayCommandCallbacks } from "../features/timeline/replay-presentation.ts";
+import type { CrawlerNotification } from "../../app/domain/notifications";
+import type { ReplayPresentation, ReplayCommandCallbacks } from "./replay-presentation.ts";
 import type { CanonCapabilities } from "./capabilities";
 import type { ApplicationActions } from "./crawler-action-contracts";
+
+export type { ReplayPresentation, ReplayCommandCallbacks };
 
 export interface CrawlerSessionSnapshot {
   timelineDoc: CrawlerTimelineDocument;
@@ -23,6 +26,7 @@ export interface CrawlerSessionSnapshot {
   isLive: boolean;
   projectedState: CrawlerState;
   projectedObservations: ProjectedObservationsState;
+  projectedNotifications: CrawlerNotification[];
   liveState: CrawlerState;
   capabilities: CanonCapabilities;
   currentFloorSegment: FloorSegment | null;
