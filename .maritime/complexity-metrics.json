@@ -19,7 +19,7 @@
     "complexity": 1,
     "loc": 2,
     "instability": 0.01,
-    "fanIn": 68,
+    "fanIn": 70,
     "fanOut": 1,
     "scanned": true
   },
@@ -138,8 +138,8 @@
   "app/domain/observations.ts": {
     "complexity": 29,
     "loc": 325,
-    "instability": 0.25,
-    "fanIn": 3,
+    "instability": 0.33,
+    "fanIn": 2,
     "fanOut": 1,
     "scanned": true
   },
@@ -234,16 +234,16 @@
   "app/domain/notifications.ts": {
     "complexity": 13,
     "loc": 34,
-    "instability": 0.25,
-    "fanIn": 3,
+    "instability": 0.2,
+    "fanIn": 4,
     "fanOut": 1,
     "scanned": true
   },
   "app/domain/persistence.ts": {
     "complexity": 8,
     "loc": 187,
-    "instability": 0.5,
-    "fanIn": 2,
+    "instability": 0.67,
+    "fanIn": 1,
     "fanOut": 2,
     "scanned": true
   },
@@ -290,17 +290,17 @@
   "app/domain/stats.ts": {
     "complexity": 19,
     "loc": 187,
-    "instability": 0.13,
-    "fanIn": 7,
+    "instability": 0.14,
+    "fanIn": 6,
     "fanOut": 1,
     "scanned": true
   },
   "app/layout.tsx": {
     "complexity": 1,
-    "loc": 17,
+    "loc": 16,
     "instability": 1,
     "fanIn": 0,
-    "fanOut": 3,
+    "fanOut": 2,
     "scanned": true
   },
   "app/page.tsx": {
@@ -312,11 +312,11 @@
     "scanned": true
   },
   "src/CrawlerApp.tsx": {
-    "complexity": 4,
-    "loc": 29,
+    "complexity": 3,
+    "loc": 23,
     "instability": 0.67,
-    "fanIn": 3,
-    "fanOut": 6,
+    "fanIn": 2,
+    "fanOut": 4,
     "scanned": true
   },
   "src/application/crawler-action-contracts.ts": {
@@ -328,27 +328,19 @@
     "scanned": true
   },
   "src/shell/adapters/CrawlerWorkspace.tsx": {
-    "complexity": 15,
-    "loc": 424,
-    "instability": 0.96,
+    "complexity": 16,
+    "loc": 407,
+    "instability": 0.95,
     "fanIn": 1,
-    "fanOut": 22,
+    "fanOut": 19,
     "scanned": true
   },
   "src/application/crawler-session.ts": {
     "complexity": 1,
-    "loc": 54,
-    "instability": 0.56,
+    "loc": 58,
+    "instability": 0.6,
     "fanIn": 4,
-    "fanOut": 5,
-    "scanned": true
-  },
-  "src/features/timeline/replay-presentation.ts": {
-    "complexity": 26,
-    "loc": 421,
-    "instability": 0.5,
-    "fanIn": 3,
-    "fanOut": 3,
+    "fanOut": 6,
     "scanned": true
   },
   "src/application/capabilities.ts": {
@@ -357,6 +349,14 @@
     "instability": 0.17,
     "fanIn": 5,
     "fanOut": 1,
+    "scanned": true
+  },
+  "src/application/replay-presentation.ts": {
+    "complexity": 26,
+    "loc": 421,
+    "instability": 0.33,
+    "fanIn": 6,
+    "fanOut": 3,
     "scanned": true
   },
   "src/features/notifications/public.ts": {
@@ -394,8 +394,8 @@
   "src/presentation/semantic/public.ts": {
     "complexity": 1,
     "loc": 3,
-    "instability": 0.29,
-    "fanIn": 5,
+    "instability": 0.2,
+    "fanIn": 8,
     "fanOut": 2,
     "scanned": true
   },
@@ -409,15 +409,23 @@
   },
   "src/presentation/semantic/types.ts": {
     "complexity": 1,
-    "loc": 64,
+    "loc": 88,
     "instability": 0,
     "fanIn": 2,
     "fanOut": 0,
     "scanned": true
   },
-  "src/features/timeline/evidence/CountdownEvidenceModal.tsx": {
-    "complexity": 6,
+  "src/features/timeline/public.tsx": {
+    "complexity": 1,
     "loc": 8,
+    "instability": 0.43,
+    "fanIn": 8,
+    "fanOut": 6,
+    "scanned": true
+  },
+  "src/features/timeline/evidence/CountdownEvidenceModal.tsx": {
+    "complexity": 3,
+    "loc": 107,
     "instability": 0.75,
     "fanIn": 1,
     "fanOut": 3,
@@ -425,159 +433,31 @@
   },
   "src/features/timeline/evidence/evidencePresentation.ts": {
     "complexity": 15,
-    "loc": 270,
-    "instability": 0.25,
-    "fanIn": 6,
-    "fanOut": 2,
-    "scanned": true
-  },
-  "src/presentation/authority-arwes/ArwesPresentation.ts": {
-    "complexity": 7,
-    "loc": 59,
-    "instability": 0.8,
-    "fanIn": 1,
-    "fanOut": 4,
-    "scanned": true
-  },
-  "src/shell/hud/public.ts": {
-    "complexity": 1,
-    "loc": 13,
-    "instability": 0.17,
+    "loc": 490,
+    "instability": 0.44,
     "fanIn": 5,
-    "fanOut": 1,
-    "scanned": true
-  },
-  "src/shell/hud/hud-composition.ts": {
-    "complexity": 12,
-    "loc": 182,
-    "instability": 0.5,
-    "fanIn": 4,
     "fanOut": 4,
-    "scanned": true
-  },
-  "src/shell/navigation/navigation-model.ts": {
-    "complexity": 1,
-    "loc": 15,
-    "instability": 0,
-    "fanIn": 6,
-    "fanOut": 0,
-    "scanned": true
-  },
-  "src/presentation/authority-arwes/ArwesAuthorityComposition.ts": {
-    "complexity": 19,
-    "loc": 595,
-    "instability": 0.9,
-    "fanIn": 1,
-    "fanOut": 9,
-    "scanned": true
-  },
-  "src/features/timeline/public.ts": {
-    "complexity": 1,
-    "loc": 40,
-    "instability": 0.33,
-    "fanIn": 14,
-    "fanOut": 7,
     "scanned": true
   },
   "src/features/timeline/evidence/TelemetryBadge.tsx": {
-    "complexity": 10,
-    "loc": 95,
-    "instability": 0.4,
-    "fanIn": 3,
-    "fanOut": 2,
-    "scanned": true
-  },
-  "src/features/timeline/SequenceBadge.tsx": {
-    "complexity": 2,
-    "loc": 10,
-    "instability": 0.43,
-    "fanIn": 4,
-    "fanOut": 3,
-    "scanned": true
-  },
-  "src/presentation/authority-arwes/primitives/AuthorityBackground.ts": {
-    "complexity": 5,
-    "loc": 43,
-    "instability": 0.6,
-    "fanIn": 2,
-    "fanOut": 3,
-    "scanned": true
-  },
-  "src/presentation/authority-arwes/primitives/AuthorityFrame.ts": {
     "complexity": 6,
-    "loc": 70,
-    "instability": 0.6,
+    "loc": 61,
+    "instability": 0.5,
     "fanIn": 2,
-    "fanOut": 3,
+    "fanOut": 2,
     "scanned": true
   },
-  "src/presentation/authority-arwes/primitives/AuthorityIndicator.ts": {
+  "src/features/timeline/evidence/TelemetryInspectorModal.tsx": {
     "complexity": 2,
-    "loc": 97,
-    "instability": 0.67,
+    "loc": 101,
+    "instability": 0.75,
     "fanIn": 1,
-    "fanOut": 2,
-    "scanned": true
-  },
-  "src/presentation/authority-arwes/primitives/AuthoritySurface.ts": {
-    "complexity": 1,
-    "loc": 36,
-    "instability": 0.5,
-    "fanIn": 2,
-    "fanOut": 2,
-    "scanned": true
-  },
-  "src/presentation/authority-arwes/primitives/AuthorityTransition.ts": {
-    "complexity": 13,
-    "loc": 99,
-    "instability": 0.56,
-    "fanIn": 4,
-    "fanOut": 5,
-    "scanned": true
-  },
-  "src/shared/ui/ModalBoundary.tsx": {
-    "complexity": 13,
-    "loc": 62,
-    "instability": 0.5,
-    "fanIn": 3,
     "fanOut": 3,
     "scanned": true
   },
-  "src/shell/ActiveFeatureView.tsx": {
-    "complexity": 9,
-    "loc": 89,
-    "instability": 0.95,
-    "fanIn": 1,
-    "fanOut": 18,
-    "scanned": true
-  },
-  "src/features/crawler/CrawlerView.tsx": {
-    "complexity": 4,
-    "loc": 44,
-    "instability": 0.88,
-    "fanIn": 1,
-    "fanOut": 7,
-    "scanned": true
-  },
-  "src/features/crawler/crawler-presentation.ts": {
-    "complexity": 43,
-    "loc": 240,
-    "instability": 0.43,
-    "fanIn": 4,
-    "fanOut": 3,
-    "scanned": true
-  },
-  "src/features/crawler/health/condition-presentation.ts": {
-    "complexity": 4,
-    "loc": 25,
-    "instability": 0.5,
-    "fanIn": 1,
-    "fanOut": 1,
-    "scanned": true
-  },
-  "src/features/crawler/health/HealthConditions.tsx": {
-    "complexity": 9,
-    "loc": 110,
+  "src/features/timeline/evidence/TimelineEvidence.tsx": {
+    "complexity": 10,
+    "loc": 170,
     "instability": 0.83,
     "fanIn": 1,
     "fanOut": 5,
@@ -591,25 +471,153 @@
     "fanOut": 2,
     "scanned": true
   },
+  "src/features/timeline/history/TimelineHistory.tsx": {
+    "complexity": 4,
+    "loc": 134,
+    "instability": 0.83,
+    "fanIn": 1,
+    "fanOut": 5,
+    "scanned": true
+  },
+  "src/features/timeline/SequenceBadge.tsx": {
+    "complexity": 1,
+    "loc": 18,
+    "instability": 0.6,
+    "fanIn": 2,
+    "fanOut": 3,
+    "scanned": true
+  },
+  "src/features/timeline/narrative-badge-presentation.ts": {
+    "complexity": 2,
+    "loc": 26,
+    "instability": 0.5,
+    "fanIn": 2,
+    "fanOut": 2,
+    "scanned": true
+  },
+  "src/features/timeline/history/history-presentation.ts": {
+    "complexity": 5,
+    "loc": 76,
+    "instability": 0.5,
+    "fanIn": 2,
+    "fanOut": 2,
+    "scanned": true
+  },
+  "src/shared/ui/LiveAnnouncer.tsx": {
+    "complexity": 9,
+    "loc": 131,
+    "instability": 0.67,
+    "fanIn": 1,
+    "fanOut": 2,
+    "scanned": true
+  },
+  "src/shared/ui/ModalBoundary.tsx": {
+    "complexity": 8,
+    "loc": 128,
+    "instability": 0.5,
+    "fanIn": 2,
+    "fanOut": 2,
+    "scanned": true
+  },
+  "src/shell/ActiveFeatureView.tsx": {
+    "complexity": 9,
+    "loc": 95,
+    "instability": 0.95,
+    "fanIn": 1,
+    "fanOut": 19,
+    "scanned": true
+  },
+  "src/features/crawler/public.ts": {
+    "complexity": 1,
+    "loc": 9,
+    "instability": 0.33,
+    "fanIn": 2,
+    "fanOut": 1,
+    "scanned": true
+  },
+  "src/features/crawler/crawler-presentation.ts": {
+    "complexity": 37,
+    "loc": 260,
+    "instability": 0.56,
+    "fanIn": 4,
+    "fanOut": 5,
+    "scanned": true
+  },
+  "src/features/timeline/public.ts": {
+    "complexity": 1,
+    "loc": 44,
+    "instability": 0.5,
+    "fanIn": 4,
+    "fanOut": 4,
+    "scanned": true
+  },
+  "src/features/timeline/diagnostics/diagnostics-presentation.ts": {
+    "complexity": 6,
+    "loc": 98,
+    "instability": 0.67,
+    "fanIn": 1,
+    "fanOut": 2,
+    "scanned": true
+  },
+  "src/features/crawler/health/condition-presentation.ts": {
+    "complexity": 4,
+    "loc": 25,
+    "instability": 0.5,
+    "fanIn": 1,
+    "fanOut": 1,
+    "scanned": true
+  },
+  "src/features/crawler/public.tsx": {
+    "complexity": 1,
+    "loc": 3,
+    "instability": 0.5,
+    "fanIn": 2,
+    "fanOut": 2,
+    "scanned": true
+  },
+  "src/features/crawler/CrawlerView.tsx": {
+    "complexity": 4,
+    "loc": 42,
+    "instability": 0.88,
+    "fanIn": 1,
+    "fanOut": 7,
+    "scanned": true
+  },
+  "src/features/crawler/health/HealthConditions.tsx": {
+    "complexity": 4,
+    "loc": 125,
+    "instability": 0.83,
+    "fanIn": 1,
+    "fanOut": 5,
+    "scanned": true
+  },
   "src/features/crawler/stats/PlayerStats.tsx": {
     "complexity": 12,
-    "loc": 158,
+    "loc": 159,
     "instability": 0.86,
     "fanIn": 1,
     "fanOut": 6,
     "scanned": true
   },
-  "src/features/inventory/InventoryView.tsx": {
-    "complexity": 10,
-    "loc": 178,
-    "instability": 0.94,
+  "src/features/crawler/stats/StatInspectorModal.tsx": {
+    "complexity": 6,
+    "loc": 91,
+    "instability": 0.5,
     "fanIn": 1,
-    "fanOut": 15,
+    "fanOut": 1,
+    "scanned": true
+  },
+  "src/features/inventory/public.ts": {
+    "complexity": 1,
+    "loc": 35,
+    "instability": 0.8,
+    "fanIn": 1,
+    "fanOut": 4,
     "scanned": true
   },
   "src/features/inventory/awardHistory.ts": {
     "complexity": 16,
-    "loc": 89,
+    "loc": 103,
     "instability": 0.2,
     "fanIn": 4,
     "fanOut": 1,
@@ -617,15 +625,55 @@
   },
   "src/features/inventory/equipment/equipment-presentation.ts": {
     "complexity": 33,
-    "loc": 159,
-    "instability": 0.5,
+    "loc": 183,
+    "instability": 0.57,
     "fanIn": 3,
-    "fanOut": 3,
+    "fanOut": 4,
+    "scanned": true
+  },
+  "src/features/inventory/inventory-presentation.ts": {
+    "complexity": 27,
+    "loc": 216,
+    "instability": 0.45,
+    "fanIn": 6,
+    "fanOut": 5,
+    "scanned": true
+  },
+  "src/features/inventory/inventoryItemBrowserModel.ts": {
+    "complexity": 10,
+    "loc": 84,
+    "instability": 0.25,
+    "fanIn": 3,
+    "fanOut": 1,
+    "scanned": true
+  },
+  "src/features/inventory/provenance/provenance-presentation.ts": {
+    "complexity": 8,
+    "loc": 80,
+    "instability": 0.33,
+    "fanIn": 2,
+    "fanOut": 1,
+    "scanned": true
+  },
+  "src/features/inventory/public.tsx": {
+    "complexity": 1,
+    "loc": 3,
+    "instability": 0.5,
+    "fanIn": 2,
+    "fanOut": 2,
+    "scanned": true
+  },
+  "src/features/inventory/InventoryView.tsx": {
+    "complexity": 8,
+    "loc": 165,
+    "instability": 0.93,
+    "fanIn": 1,
+    "fanOut": 14,
     "scanned": true
   },
   "src/features/inventory/equipment/EquipmentView.tsx": {
-    "complexity": 38,
-    "loc": 360,
+    "complexity": 18,
+    "loc": 301,
     "instability": 0.88,
     "fanIn": 1,
     "fanOut": 7,
@@ -639,25 +687,9 @@
     "fanOut": 3,
     "scanned": true
   },
-  "src/features/inventory/inventory-presentation.ts": {
-    "complexity": 27,
-    "loc": 147,
-    "instability": 0.5,
-    "fanIn": 5,
-    "fanOut": 5,
-    "scanned": true
-  },
-  "src/features/inventory/inventoryItemBrowserModel.ts": {
-    "complexity": 10,
-    "loc": 84,
-    "instability": 0.25,
-    "fanIn": 3,
-    "fanOut": 1,
-    "scanned": true
-  },
   "src/features/inventory/InventoryAwardsView.tsx": {
     "complexity": 3,
-    "loc": 108,
+    "loc": 63,
     "instability": 0.75,
     "fanIn": 1,
     "fanOut": 3,
@@ -665,42 +697,42 @@
   },
   "src/features/inventory/InventoryCategories.tsx": {
     "complexity": 2,
-    "loc": 31,
+    "loc": 32,
     "instability": 0.75,
     "fanIn": 1,
     "fanOut": 3,
     "scanned": true
   },
   "src/features/inventory/InventoryItemBrowser.tsx": {
-    "complexity": 7,
-    "loc": 100,
-    "instability": 0.8,
+    "complexity": 4,
+    "loc": 89,
+    "instability": 0.83,
     "fanIn": 1,
-    "fanOut": 4,
+    "fanOut": 5,
     "scanned": true
   },
   "src/features/inventory/ItemInspector.tsx": {
-    "complexity": 46,
-    "loc": 246,
+    "complexity": 16,
+    "loc": 181,
     "instability": 0.88,
     "fanIn": 1,
     "fanOut": 7,
     "scanned": true
   },
   "src/features/inventory/provenance/ItemProvenanceDrawer.tsx": {
-    "complexity": 7,
-    "loc": 44,
-    "instability": 0.67,
-    "fanIn": 1,
-    "fanOut": 2,
-    "scanned": true
-  },
-  "src/features/inventory/public.ts": {
-    "complexity": 1,
-    "loc": 22,
+    "complexity": 4,
+    "loc": 101,
     "instability": 0.75,
     "fanIn": 1,
     "fanOut": 3,
+    "scanned": true
+  },
+  "src/features/notifications/public.tsx": {
+    "complexity": 1,
+    "loc": 2,
+    "instability": 0.5,
+    "fanIn": 1,
+    "fanOut": 1,
     "scanned": true
   },
   "src/features/notifications/NotificationsView.tsx": {
@@ -709,14 +741,6 @@
     "instability": 0.75,
     "fanIn": 1,
     "fanOut": 3,
-    "scanned": true
-  },
-  "src/features/party/PartyView.tsx": {
-    "complexity": 5,
-    "loc": 12,
-    "instability": 0.8,
-    "fanIn": 1,
-    "fanOut": 4,
     "scanned": true
   },
   "src/features/party/public.ts": {
@@ -735,6 +759,30 @@
     "fanOut": 2,
     "scanned": true
   },
+  "src/features/party/public.tsx": {
+    "complexity": 1,
+    "loc": 2,
+    "instability": 0.5,
+    "fanIn": 1,
+    "fanOut": 1,
+    "scanned": true
+  },
+  "src/features/party/PartyView.tsx": {
+    "complexity": 5,
+    "loc": 12,
+    "instability": 0.8,
+    "fanIn": 1,
+    "fanOut": 4,
+    "scanned": true
+  },
+  "src/features/pet/public.tsx": {
+    "complexity": 1,
+    "loc": 2,
+    "instability": 0.5,
+    "fanIn": 1,
+    "fanOut": 1,
+    "scanned": true
+  },
   "src/features/pet/PetView.tsx": {
     "complexity": 6,
     "loc": 128,
@@ -743,19 +791,35 @@
     "fanOut": 4,
     "scanned": true
   },
-  "src/features/quests/QuestsView.tsx": {
-    "complexity": 15,
-    "loc": 118,
-    "instability": 0.75,
+  "src/features/quests/public.tsx": {
+    "complexity": 1,
+    "loc": 2,
+    "instability": 0.5,
     "fanIn": 1,
-    "fanOut": 3,
+    "fanOut": 1,
+    "scanned": true
+  },
+  "src/features/quests/QuestsView.tsx": {
+    "complexity": 2,
+    "loc": 54,
+    "instability": 0.8,
+    "fanIn": 1,
+    "fanOut": 4,
     "scanned": true
   },
   "src/features/quests/QuestCard.tsx": {
-    "complexity": 8,
-    "loc": 55,
-    "instability": 0.67,
+    "complexity": 1,
+    "loc": 31,
+    "instability": 0.5,
     "fanIn": 1,
+    "fanOut": 1,
+    "scanned": true
+  },
+  "src/features/quests/quests-presentation.ts": {
+    "complexity": 11,
+    "loc": 121,
+    "instability": 0.4,
+    "fanIn": 3,
     "fanOut": 2,
     "scanned": true
   },
@@ -775,6 +839,14 @@
     "fanOut": 2,
     "scanned": true
   },
+  "src/features/ratings/public.tsx": {
+    "complexity": 1,
+    "loc": 2,
+    "instability": 0.5,
+    "fanIn": 1,
+    "fanOut": 1,
+    "scanned": true
+  },
   "src/features/ratings/RatingsView.tsx": {
     "complexity": 2,
     "loc": 22,
@@ -783,67 +855,35 @@
     "fanOut": 4,
     "scanned": true
   },
+  "src/features/skills/public.tsx": {
+    "complexity": 1,
+    "loc": 2,
+    "instability": 0.5,
+    "fanIn": 1,
+    "fanOut": 1,
+    "scanned": true
+  },
   "src/features/skills/SkillsView.tsx": {
-    "complexity": 12,
-    "loc": 150,
+    "complexity": 7,
+    "loc": 160,
     "instability": 0.86,
     "fanIn": 1,
     "fanOut": 6,
     "scanned": true
   },
   "src/features/skills/skills-presentation.ts": {
-    "complexity": 5,
-    "loc": 88,
+    "complexity": 8,
+    "loc": 130,
     "instability": 0.33,
     "fanIn": 2,
     "fanOut": 1,
     "scanned": true
   },
-  "src/shell/hud/ConceptHud.tsx": {
-    "complexity": 25,
-    "loc": 111,
-    "instability": 0.83,
-    "fanIn": 1,
-    "fanOut": 5,
-    "scanned": true
-  },
-  "src/shell/hud/hotlist/Hotlist.tsx": {
-    "complexity": 6,
-    "loc": 35,
-    "instability": 0.6,
-    "fanIn": 2,
-    "fanOut": 3,
-    "scanned": true
-  },
-  "src/features/skills/public.ts": {
-    "complexity": 1,
-    "loc": 11,
-    "instability": 0.5,
-    "fanIn": 1,
-    "fanOut": 1,
-    "scanned": true
-  },
-  "src/shell/hud/hud-presentation.ts": {
-    "complexity": 2,
-    "loc": 14,
-    "instability": 0,
-    "fanIn": 7,
-    "fanOut": 0,
-    "scanned": true
-  },
-  "src/shell/hud/PersistentHud.tsx": {
-    "complexity": 17,
-    "loc": 151,
-    "instability": 0.86,
-    "fanIn": 1,
-    "fanOut": 6,
-    "scanned": true
-  },
   "src/shell/navigation/public.ts": {
     "complexity": 1,
     "loc": 20,
-    "instability": 0.8,
-    "fanIn": 1,
+    "instability": 0.67,
+    "fanIn": 2,
     "fanOut": 4,
     "scanned": true
   },
@@ -855,11 +895,27 @@
     "fanOut": 2,
     "scanned": true
   },
+  "src/shell/navigation/navigation-model.ts": {
+    "complexity": 1,
+    "loc": 15,
+    "instability": 0,
+    "fanIn": 5,
+    "fanOut": 0,
+    "scanned": true
+  },
   "src/shell/navigation/navigation-contract.ts": {
     "complexity": 11,
     "loc": 94,
     "instability": 0.67,
     "fanIn": 2,
+    "fanOut": 4,
+    "scanned": true
+  },
+  "src/shell/hud/hud-composition.ts": {
+    "complexity": 12,
+    "loc": 182,
+    "instability": 0.57,
+    "fanIn": 3,
     "fanOut": 4,
     "scanned": true
   },
@@ -871,9 +927,41 @@
     "fanOut": 0,
     "scanned": true
   },
+  "src/shell/hud/PersistentHud.tsx": {
+    "complexity": 17,
+    "loc": 151,
+    "instability": 0.86,
+    "fanIn": 1,
+    "fanOut": 6,
+    "scanned": true
+  },
+  "src/shell/hud/hotlist/Hotlist.tsx": {
+    "complexity": 6,
+    "loc": 35,
+    "instability": 0.75,
+    "fanIn": 1,
+    "fanOut": 3,
+    "scanned": true
+  },
+  "src/features/skills/public.ts": {
+    "complexity": 1,
+    "loc": 13,
+    "instability": 0.5,
+    "fanIn": 1,
+    "fanOut": 1,
+    "scanned": true
+  },
+  "src/shell/hud/public.ts": {
+    "complexity": 1,
+    "loc": 13,
+    "instability": 0.33,
+    "fanIn": 2,
+    "fanOut": 1,
+    "scanned": true
+  },
   "src/shell/navigation/RootNavigation.tsx": {
     "complexity": 9,
-    "loc": 82,
+    "loc": 91,
     "instability": 0.8,
     "fanIn": 1,
     "fanOut": 4,
@@ -881,15 +969,15 @@
   },
   "src/shell/overlays/WorkspaceOverlays.tsx": {
     "complexity": 8,
-    "loc": 66,
-    "instability": 0.93,
+    "loc": 148,
+    "instability": 0.92,
     "fanIn": 1,
-    "fanOut": 14,
+    "fanOut": 12,
     "scanned": true
   },
-  "src/features/crawler/stats/StatInspectorModal.tsx": {
-    "complexity": 4,
-    "loc": 7,
+  "src/features/floor/public.tsx": {
+    "complexity": 1,
+    "loc": 2,
     "instability": 0.5,
     "fanIn": 1,
     "fanOut": 1,
@@ -897,50 +985,34 @@
   },
   "src/features/floor/FloorRules.tsx": {
     "complexity": 5,
-    "loc": 98,
+    "loc": 105,
     "instability": 0.83,
     "fanIn": 1,
     "fanOut": 5,
     "scanned": true
   },
-  "src/features/timeline/evidence/TelemetryInspectorModal.tsx": {
-    "complexity": 14,
-    "loc": 14,
-    "instability": 0.75,
-    "fanIn": 1,
-    "fanOut": 3,
+  "src/features/floor/floor-presentation.ts": {
+    "complexity": 4,
+    "loc": 67,
+    "instability": 0.5,
+    "fanIn": 2,
+    "fanOut": 2,
     "scanned": true
   },
-  "src/features/timeline/evidence/TimelineEvidence.tsx": {
-    "complexity": 12,
-    "loc": 41,
+  "src/shell/replay/TimelineControls.tsx": {
+    "complexity": 10,
+    "loc": 231,
     "instability": 0.8,
     "fanIn": 1,
     "fanOut": 4,
     "scanned": true
   },
-  "src/features/timeline/history/TimelineHistory.tsx": {
-    "complexity": 6,
-    "loc": 126,
-    "instability": 0.83,
-    "fanIn": 1,
-    "fanOut": 5,
-    "scanned": true
-  },
-  "src/shell/replay/TimelineControls.tsx": {
-    "complexity": 8,
-    "loc": 177,
-    "instability": 0.75,
-    "fanIn": 1,
-    "fanOut": 3,
-    "scanned": true
-  },
   "src/shell/tools/TimelineToolsModal.tsx": {
-    "complexity": 3,
-    "loc": 103,
-    "instability": 0.67,
+    "complexity": 2,
+    "loc": 78,
+    "instability": 0.5,
     "fanIn": 1,
-    "fanOut": 2,
+    "fanOut": 1,
     "scanned": true
   },
   "src/shell/replay/ReplaySurface.tsx": {
@@ -960,16 +1032,8 @@
     "scanned": true
   },
   "src/shell/ShellFrame.tsx": {
-    "complexity": 6,
+    "complexity": 2,
     "loc": 44,
-    "instability": 0.75,
-    "fanIn": 1,
-    "fanOut": 3,
-    "scanned": true
-  },
-  "src/shell/adapters/useHudPresentation.ts": {
-    "complexity": 3,
-    "loc": 20,
     "instability": 0.67,
     "fanIn": 1,
     "fanOut": 2,
@@ -985,10 +1049,10 @@
   },
   "src/application/crawler-session-controller.ts": {
     "complexity": 20,
-    "loc": 359,
+    "loc": 362,
     "instability": 0.92,
     "fanIn": 1,
-    "fanOut": 11,
+    "fanOut": 12,
     "scanned": true
   },
   "src/application/crawler-actions.ts": {
@@ -999,7 +1063,7 @@
     "fanOut": 4,
     "scanned": true
   },
-  "src/features/crawler/public.ts": {
+  "src/features/floor/public.ts": {
     "complexity": 1,
     "loc": 7,
     "instability": 1,
@@ -1007,51 +1071,19 @@
     "fanOut": 1,
     "scanned": true
   },
-  "src/features/timeline/diagnostics/SequenceInspector.tsx": {
-    "complexity": 25,
-    "loc": 50,
-    "instability": 0.75,
-    "fanIn": 1,
-    "fanOut": 3,
-    "scanned": true
-  },
-  "src/features/timeline/diagnostics/TimelineDiagnostics.tsx": {
-    "complexity": 21,
-    "loc": 48,
+  "src/features/quests/public.ts": {
+    "complexity": 1,
+    "loc": 9,
     "instability": 1,
     "fanIn": 0,
-    "fanOut": 5,
-    "scanned": true
-  },
-  "src/main.concepts.tsx": {
-    "complexity": 2,
-    "loc": 41,
-    "instability": 1,
-    "fanIn": 0,
-    "fanOut": 6,
+    "fanOut": 1,
     "scanned": true
   },
   "src/main.pages.tsx": {
     "complexity": 1,
-    "loc": 19,
+    "loc": 13,
     "instability": 1,
     "fanIn": 0,
-    "fanOut": 6,
-    "scanned": true
-  },
-  "src/presentation/authority-arwes/compatibility/ArwesCompatibilityProbe.ts": {
-    "complexity": 9,
-    "loc": 230,
-    "instability": 1,
-    "fanIn": 0,
-    "fanOut": 6,
-    "scanned": true
-  },
-  "src/presentation/authority-arwes/primitives/AuthorityText.ts": {
-    "complexity": 9,
-    "loc": 56,
-    "instability": 0.8,
-    "fanIn": 1,
     "fanOut": 4,
     "scanned": true
   }

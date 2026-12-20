@@ -1,5 +1,5 @@
 {
-  "publicFeatureContract": "src/features/<feature>/public.ts",
+  "publicFeatureContract": "src/features/<feature>/public.{ts,tsx}",
   "featureApplicationContracts": [
     "src/application/crawler-action-contracts.ts",
     "src/application/crawler-session.ts"
