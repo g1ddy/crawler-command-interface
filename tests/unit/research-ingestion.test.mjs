@@ -2,7 +2,7 @@ import assert from 'node:assert/strict';
 import test from 'node:test';
 import path from 'node:path';
 import fs from 'node:fs';
-import { execFileSync } from 'node:child_process';
+import { execFileSync, spawnSync } from 'node:child_process';
 import {
   loadResearchClaimDocument,
   parseResearchClaimDocument,
@@ -12,10 +12,14 @@ import { validateResearchClaimDocument, validateModelingDecisionDocument, valida
 import {
   compileResearchTrace,
   compileRawFloor,
+  validateImportReport,
 } from '../../app/domain/research-compiler.ts';
 import { validateRawCrawlerFloor } from '../../app/domain/validation.ts';
+import { compileRawFloorFiles } from '../../app/domain/raw-compiler.ts';
+import { projectObservations } from '../../app/domain/projection.ts';
 
 const PET_RESEARCH_FIXTURE = 'data/raw/research/floor-3/pet-research.yaml';
+const PET_MODELING_FIXTURE = 'data/raw/research/floor-3/pet-modeling-decisions.yaml';
 const GENERAL_RESEARCH_FIXTURE = 'data/raw/research/floor-3/research.yaml';
 const GENERAL_MODELING_FIXTURE = 'data/raw/research/floor-3/modeling-decisions.yaml';
 
@@ -134,7 +138,7 @@ test('Research Compiler: uncurated raw records fail existing CCI raw floor schem
   );
 });
 
-test('Research Compiler: CLI script generates raw artifacts in target directory', () => {
+test('Research Compiler: CLI script generates raw artifacts and coverage report with explicit flags', () => {
   const doc = loadResearchClaimDocument(PET_RESEARCH_FIXTURE);
   const tmpDir = path.resolve(process.cwd(), '.tmp/test-research-compile');
   fs.rmSync(tmpDir, { recursive: true, force: true });
@@ -143,19 +147,26 @@ test('Research Compiler: CLI script generates raw artifacts in target directory'
   const output = execFileSync('node', [
     '--experimental-strip-types',
     scriptPath,
-    PET_RESEARCH_FIXTURE,
-    tmpDir
+    '--research', PET_RESEARCH_FIXTURE,
+    '--modeling', PET_MODELING_FIXTURE,
+    '--out', tmpDir,
   ], { encoding: 'utf8' });
 
   assert.ok(output.includes('[Research Raw Compiler Success]'));
+  assert.ok(output.includes('[Coverage Report]'));
 
   const eventsContent = JSON.parse(fs.readFileSync(path.join(tmpDir, 'events.json'), 'utf8'));
+  const observationsContent = JSON.parse(fs.readFileSync(path.join(tmpDir, 'observations.json'), 'utf8'));
   const catalogContent = JSON.parse(fs.readFileSync(path.join(tmpDir, 'catalog.json'), 'utf8'));
   const sourcesContent = JSON.parse(fs.readFileSync(path.join(tmpDir, 'sources.json'), 'utf8'));
+  const reportContent = JSON.parse(fs.readFileSync(path.join(tmpDir, 'research-import-report.json'), 'utf8'));
 
-  assert.equal(eventsContent.length, 6);
+  assert.equal(eventsContent.length, 5);
+  assert.equal(observationsContent.length, 0);
   assert.ok(Array.isArray(catalogContent.items));
   assert.equal(sourcesContent.length, doc.sources.length);
+  assert.equal(reportContent.schemaVersion, 'crawler-import-report/v1');
+  assert.equal(validateImportReport(reportContent).valid, true);
 
   fs.rmSync(tmpDir, { recursive: true, force: true });
 });
@@ -192,6 +203,7 @@ test('Research Ingestion Contract: trace compilation executes cleanly when model
 
 test('Research Compiler: reconciles existing raw floor records without creating duplicates', () => {
   const doc = loadResearchClaimDocument(PET_RESEARCH_FIXTURE);
+  const modeling = loadModelingDecisionDocument(PET_MODELING_FIXTURE);
 
   const existingRaw = {
     events: [
@@ -216,7 +228,7 @@ test('Research Compiler: reconciles existing raw floor records without creating 
     ]
   };
 
-  const compiled = compileRawFloor(doc, existingRaw);
+  const compiled = compileRawFloor(doc, existingRaw, modeling);
 
   const matchingEvents = compiled.events.filter(
     (e) => String(e.id) === 'evt-f3-magical-pet-carrier-acquired'
@@ -229,6 +241,7 @@ test('Research Compiler: reconciles existing raw floor records without creating 
 
 test('Research Compiler: changing research wording does not alter an established event ID during reconciliation', () => {
   const doc = loadResearchClaimDocument(PET_RESEARCH_FIXTURE);
+  const modeling = loadModelingDecisionDocument(PET_MODELING_FIXTURE);
 
   const existingRaw = {
     events: [
@@ -248,7 +261,7 @@ test('Research Compiler: changing research wording does not alter an established
     ]
   };
 
-  const compiled = compileRawFloor(doc, existingRaw);
+  const compiled = compileRawFloor(doc, existingRaw, modeling);
   const matchedEvent = compiled.events.find((e) => String(e.id) === 'evt-f3-magical-pet-carrier-acquired');
 
   assert.ok(matchedEvent);
@@ -257,19 +270,21 @@ test('Research Compiler: changing research wording does not alter an established
 
 test('Research Compiler: claims with identical summaries represent separate occurrences and are not merged', () => {
   const doc = loadResearchClaimDocument(PET_RESEARCH_FIXTURE);
+  const modeling = loadModelingDecisionDocument(PET_MODELING_FIXTURE);
   const testDoc = deepClone(doc);
 
   testDoc.claims[1].claim.summary = 'The party acquires an item.';
   testDoc.claims[3].claim.summary = 'The party acquires an item.';
 
-  const compiled = compileRawFloor(testDoc);
-  assert.equal(compiled.events.length, 6);
+  const compiled = compileRawFloor(testDoc, undefined, modeling);
+  assert.equal(compiled.events.length, 5);
   const matchingSummaries = compiled.events.filter((e) => String(e.summary) === 'The party acquires an item.');
   assert.equal(matchingSummaries.length, 2, 'Claims with identical summaries must be compiled as distinct occurrences');
 });
 
 test('Research Compiler: existing authored fields absent from research survive compilation unchanged', () => {
   const doc = loadResearchClaimDocument(PET_RESEARCH_FIXTURE);
+  const modeling = loadModelingDecisionDocument(PET_MODELING_FIXTURE);
 
   const existingRaw = {
     events: [
@@ -296,7 +311,7 @@ test('Research Compiler: existing authored fields absent from research survive c
     ]
   };
 
-  const compiled = compileRawFloor(doc, existingRaw);
+  const compiled = compileRawFloor(doc, existingRaw, modeling);
   const matchedEvent = compiled.events.find((e) => String(e.id) === 'evt-f3-magical-pet-carrier-acquired');
 
   assert.ok(matchedEvent);
@@ -313,7 +328,8 @@ test('Research Compiler: existing authored fields absent from research survive c
 
 test('Research Compiler: P3-PET-010 carrier behavior observation is not emitted as an event', () => {
   const doc = loadResearchClaimDocument(PET_RESEARCH_FIXTURE);
-  const compiled = compileRawFloor(doc);
+  const modeling = loadModelingDecisionDocument(PET_MODELING_FIXTURE);
+  const compiled = compileRawFloor(doc, undefined, modeling);
 
   const p10Claim = doc.claims.find((c) => c.id === 'P3-PET-010');
   assert.ok(p10Claim);
@@ -324,8 +340,9 @@ test('Research Compiler: P3-PET-010 carrier behavior observation is not emitted 
 
 test('Research Compiler: generates collision-safe deterministic domain event IDs', () => {
   const doc = loadResearchClaimDocument(PET_RESEARCH_FIXTURE);
-  const compiled1 = compileRawFloor(doc);
-  const compiled2 = compileRawFloor(doc);
+  const modeling = loadModelingDecisionDocument(PET_MODELING_FIXTURE);
+  const compiled1 = compileRawFloor(doc, undefined, modeling);
+  const compiled2 = compileRawFloor(doc, undefined, modeling);
 
   assert.deepEqual(compiled1.events.map((e) => e.id), compiled2.events.map((e) => e.id));
 
@@ -468,6 +485,7 @@ test('Research Compiler: shared source locators do not imply record identity', (
 
 test('Research Compiler: repeated compilation is idempotent', () => {
   const doc = loadResearchClaimDocument(PET_RESEARCH_FIXTURE);
+  const modeling = loadModelingDecisionDocument(PET_MODELING_FIXTURE);
   const initial = {
     events: [
       {
@@ -485,10 +503,12 @@ test('Research Compiler: repeated compilation is idempotent', () => {
     ]
   };
 
-  const once = compileRawFloor(doc, initial);
-  const twice = compileRawFloor(doc, once);
+  const once = compileRawFloor(doc, initial, modeling);
+  const twice = compileRawFloor(doc, once, modeling);
   assert.deepEqual(twice.events, once.events);
   assert.deepEqual(twice.observations, once.observations);
+  assert.equal(twice.report.summary.generatedStubs.events, 0);
+  assert.equal(twice.report.summary.reusedRecords.events, 5);
 });
 
 
@@ -799,4 +819,863 @@ test('Research Compiler: Unresolvable claim-id anchor causes rejection and diagn
   assert.equal(report.summary.outcomes.rejected, 1);
   assert.equal(report.summary.diagnostics.total, 1);
   assert.ok(report.diagnostics[0].message.includes('does not exist'));
+});
+
+// ---- R0 / R2 / R3 / R4 / R5 COMPREHENSIVE CONTRACT TESTS ----
+
+function assertReportReconciles(report) {
+  const validation = validateImportReport(report);
+  assert.equal(validation.valid, true, `Report failed schema validation: ${validation.errors.join('; ')}`);
+
+  // Input claims reconcile to claims[]
+  assert.equal(report.summary.inputClaims.total, report.claims.length);
+  assert.equal(
+    report.summary.inputClaims.total,
+    report.summary.inputClaims.event + report.summary.inputClaims.observation + report.summary.inputClaims.state
+  );
+  for (const kind of ['event', 'observation', 'state']) {
+    assert.equal(
+      report.summary.inputClaims[kind],
+      report.claims.filter((c) => c.kind === kind).length,
+      `inputClaims.${kind} mismatch`
+    );
+  }
+
+  // Dispositions reconcile to dispositions[] and claims[]
+  for (const disp of ['promote', 'review', 'ledger_only', 'missing', 'invalid']) {
+    assert.equal(report.summary.dispositions[disp], report.dispositions[disp].length);
+    assert.equal(
+      report.summary.dispositions[disp],
+      report.claims.filter((c) => c.disposition === disp).length,
+      `dispositions.${disp} mismatch`
+    );
+  }
+  assert.equal(
+    report.summary.inputClaims.total,
+    report.summary.dispositions.promote +
+      report.summary.dispositions.review +
+      report.summary.dispositions.ledger_only +
+      report.summary.dispositions.missing +
+      report.summary.dispositions.invalid
+  );
+
+  // Outcomes reconcile to outcomes[] and claims[]
+  for (const outcome of ['compiled', 'reused', 'unresolved', 'rejected', 'not_applicable']) {
+    assert.equal(report.summary.outcomes[outcome], report.outcomes[outcome].length);
+    assert.equal(
+      report.summary.outcomes[outcome],
+      report.claims.filter((c) => c.outcome === outcome).length,
+      `outcomes.${outcome} mismatch`
+    );
+  }
+  assert.equal(
+    report.summary.inputClaims.total,
+    report.summary.outcomes.compiled +
+      report.summary.outcomes.reused +
+      report.summary.outcomes.unresolved +
+      report.summary.outcomes.rejected +
+      report.summary.outcomes.not_applicable
+  );
+
+  // Unknowns reconcile
+  assert.equal(report.summary.unknowns.total, report.unknowns.length);
+  assert.equal(
+    report.summary.unknowns.total,
+    report.summary.unknowns.event + report.summary.unknowns.observation + report.summary.unknowns.state
+  );
+  assert.equal(
+    report.summary.unknowns.unresolved,
+    report.unknowns.filter((u) => u.status === 'unresolved').length
+  );
+
+  // Generated stubs reconcile
+  assert.equal(report.summary.generatedStubs.events, report.eventStubs.length);
+  assert.equal(report.summary.generatedStubs.observations, report.observationStubs.length);
+  assert.equal(
+    Object.values(report.summary.generatedStubs.eventsByType).reduce((a, b) => a + b, 0),
+    report.eventStubs.length
+  );
+  assert.equal(
+    Object.values(report.summary.generatedStubs.observationsByKind).reduce((a, b) => a + b, 0),
+    report.observationStubs.length
+  );
+
+  // Reused records reconcile
+  assert.equal(
+    report.summary.reusedRecords.events,
+    report.claims.filter((c) => c.kind === 'event' && c.outcome === 'reused').length
+  );
+  assert.equal(
+    report.summary.reusedRecords.observations,
+    report.claims.filter((c) => c.kind === 'observation' && c.outcome === 'reused').length
+  );
+
+  // Manual mappings reconcile
+  assert.equal(report.summary.manualMappings.events, report.manualMappings.events.length);
+  assert.equal(
+    Object.values(report.summary.manualMappings.eventsByType).reduce((a, b) => a + b, 0),
+    report.manualMappings.events.length
+  );
+  assert.equal(
+    report.summary.manualMappings.observations,
+    report.summary.manualMappings.observationOutcomes.success
+  );
+  assert.equal(
+    report.summary.manualMappings.observationOutcomes.success +
+      report.summary.manualMappings.observationOutcomes.unresolved,
+    report.manualMappings.observations.length
+  );
+  assert.equal(
+    Object.values(report.summary.manualMappings.observationsByKind).reduce((a, b) => a + b, 0),
+    report.summary.manualMappings.observations
+  );
+
+  // Diagnostics reconcile
+  assert.equal(report.summary.diagnostics.total, report.diagnostics.length);
+  assert.equal(
+    Object.values(report.summary.diagnostics.byCode).reduce((a, b) => a + b, 0),
+    report.diagnostics.length
+  );
+}
+
+test('R0.1 CLI: fails non-zero before writing when --modeling is missing, unreadable, malformed, or positional args are passed', () => {
+  const scriptPath = path.resolve(process.cwd(), 'scripts/compile-research-raw.mjs');
+  const tmpDir = path.resolve(process.cwd(), '.tmp/test-cli-r01');
+  fs.rmSync(tmpDir, { recursive: true, force: true });
+
+  const runCli = (args) =>
+    spawnSync('node', ['--experimental-strip-types', scriptPath, ...args], { encoding: 'utf8' });
+
+  // 1. Missing --modeling flag
+  const missingFlag = runCli(['--research', PET_RESEARCH_FIXTURE, '--out', tmpDir]);
+  assert.notEqual(missingFlag.status, 0);
+  assert.match(missingFlag.stderr, /Missing required --modeling/);
+  assert.equal(fs.existsSync(tmpDir), false, 'Must not create output dir when --modeling is missing');
+
+  // 2. Positional argument rejected
+  const positional = runCli([PET_RESEARCH_FIXTURE, tmpDir]);
+  assert.notEqual(positional.status, 0);
+  assert.match(positional.stderr, /Positional arguments are not supported/);
+  assert.equal(fs.existsSync(tmpDir), false);
+
+  // 3. Missing modeling file
+  const missingFile = runCli([
+    '--research', PET_RESEARCH_FIXTURE,
+    '--modeling', 'data/raw/research/floor-3/does-not-exist.yaml',
+    '--out', tmpDir,
+  ]);
+  assert.notEqual(missingFile.status, 0);
+  assert.match(missingFile.stderr, /Modeling decisions file not found/);
+  assert.equal(fs.existsSync(tmpDir), false);
+
+  // 4. Malformed modeling document
+  const badModelingPath = path.resolve(process.cwd(), '.tmp/test-bad-modeling.yaml');
+  fs.mkdirSync(path.dirname(badModelingPath), { recursive: true });
+  fs.writeFileSync(badModelingPath, 'schemaVersion: crawler-modeling/v1\ndecisions: "not-an-array"\n', 'utf8');
+  const malformed = runCli([
+    '--research', PET_RESEARCH_FIXTURE,
+    '--modeling', badModelingPath,
+    '--out', tmpDir,
+  ]);
+  assert.notEqual(malformed.status, 0);
+  assert.match(malformed.stderr, /Modeling decision document validation failed/);
+  assert.equal(fs.existsSync(tmpDir), false);
+
+  fs.rmSync(badModelingPath, { force: true });
+  fs.rmSync(tmpDir, { recursive: true, force: true });
+});
+
+test('R0.2: missing modeling document or missing claim decisions never implicitly promote claims', () => {
+  const doc = loadResearchClaimDocument(PET_RESEARCH_FIXTURE);
+
+  // No modelingDoc passed at all
+  const withoutModeling = compileRawFloor(doc);
+  assert.equal(withoutModeling.events.length, 0, 'Must emit zero events without modeling decisions');
+  assert.equal(withoutModeling.observations.length, 0, 'Must emit zero observations without modeling decisions');
+  assert.equal(withoutModeling.report.summary.dispositions.promote, 0);
+  assert.equal(withoutModeling.report.summary.dispositions.missing, doc.claims.length);
+  assert.equal(withoutModeling.report.summary.outcomes.unresolved, doc.claims.length);
+  assert.equal(withoutModeling.report.summary.diagnostics.byCode.MODELING_DECISION_MISSING, doc.claims.length);
+  assert.ok(withoutModeling.report.claims.every((c) => c.disposition === 'missing' && c.outcome === 'unresolved'));
+  assertReportReconciles(withoutModeling.report);
+
+  // Partial modelingDoc (only 1 promoted event claim)
+  const partialModeling = {
+    schemaVersion: 'crawler-modeling/v1',
+    decisions: [
+      {
+        claimId: 'P3-PET-002',
+        disposition: 'promote',
+        target: { domain: 'pet', concept: 'PetLevelChanged' },
+        rationale: 'Explicit single promotion',
+      },
+    ],
+  };
+  const partial = compileRawFloor(doc, undefined, partialModeling);
+  assert.equal(partial.events.length, 1);
+  assert.equal(partial.observations.length, 0);
+  assert.equal(partial.report.summary.dispositions.promote, 1);
+  assert.equal(partial.report.summary.dispositions.missing, doc.claims.length - 1);
+  assertReportReconciles(partial.report);
+});
+
+test('R0.2 / R1.3: semantic validation catches duplicate and unknown claim decisions without masking valid ones', () => {
+  const doc = loadResearchClaimDocument(PET_RESEARCH_FIXTURE);
+
+  const duplicateAndUnknown = {
+    schemaVersion: 'crawler-modeling/v1',
+    decisions: [
+      {
+        claimId: 'P3-PET-002',
+        disposition: 'promote',
+        target: { domain: 'pet', concept: 'PetLevelChanged' },
+        rationale: 'Valid decision',
+      },
+      {
+        claimId: 'P3-PET-002',
+        disposition: 'ledger_only',
+        rationale: 'Duplicate decision for same claim',
+      },
+      {
+        claimId: 'P3-UNKNOWN-999',
+        disposition: 'ledger_only',
+        rationale: 'Decision for unknown claim',
+      },
+    ],
+  };
+
+  const val = validateSemanticModelingDecisions(doc, duplicateAndUnknown);
+  assert.equal(val.valid, false);
+  assert.ok(val.errors.some((e) => e.includes('MODELING_DECISION_DUPLICATE')));
+  assert.ok(val.errors.some((e) => e.includes('MODELING_DECISION_UNKNOWN_CLAIM')));
+});
+
+test('R0.4: rejects all compiler-owned reserved observation payload keys including falsy values', () => {
+  const research = loadResearchClaimDocument(PET_RESEARCH_FIXTURE);
+  const baseDoc = deepClone(research);
+  baseDoc.claims = [
+    {
+      id: 'F3-EVT-R04',
+      domain: 'crawler',
+      kind: 'event',
+      claim: { summary: 'Anchor event for R0.4 tests.' },
+      evidence: [{ sourceId: baseDoc.sources[0].id, confidence: 'confirmed' }],
+    },
+    {
+      id: 'F3-OBS-R04',
+      domain: 'crawler',
+      kind: 'observation',
+      claim: { summary: 'Carl is level 27.' },
+      evidence: [{ sourceId: baseDoc.sources[0].id, confidence: 'confirmed' }],
+    },
+  ];
+
+  const reservedKeys = ['id', 'kind', 'eventId', 'evidence', 'unknowns'];
+  const testValues = ['spoofed-value', '', 0, false, null];
+
+  for (const key of reservedKeys) {
+    for (const val of testValues) {
+      const modeling = {
+        schemaVersion: 'crawler-modeling/v1',
+        decisions: [
+          {
+            claimId: 'F3-EVT-R04',
+            disposition: 'promote',
+            target: { domain: 'crawler', concept: 'NarrativeEvent' },
+            rationale: 'Anchor event',
+          },
+          {
+            claimId: 'F3-OBS-R04',
+            disposition: 'promote',
+            observationMapping: {
+              kind: 'xp-progress',
+              anchor: { kind: 'claim-id', claimId: 'F3-EVT-R04' },
+              payload: { level: 27, [key]: val },
+            },
+            rationale: `Attempt to supply reserved key ${key}=${JSON.stringify(val)}`,
+          },
+        ],
+      };
+
+      const compiled = compileRawFloor(baseDoc, undefined, modeling);
+      assert.equal(compiled.observations.length, 0, `Reserved key "${key}" with value ${JSON.stringify(val)} must be rejected`);
+      assert.equal(compiled.report.summary.outcomes.rejected, 1);
+      assert.equal(compiled.report.summary.diagnostics.byCode.INVALID_PAYLOAD, 1);
+      assertReportReconciles(compiled.report);
+    }
+  }
+});
+
+test('R0.5: CLI failure leaves pre-existing curated raw files completely unchanged and leaves no temp artifacts', () => {
+  const scriptPath = path.resolve(process.cwd(), 'scripts/compile-research-raw.mjs');
+  const tmpDir = path.resolve(process.cwd(), '.tmp/test-cli-atomic-r05');
+  fs.rmSync(tmpDir, { recursive: true, force: true });
+  fs.mkdirSync(tmpDir, { recursive: true });
+
+  const originalEvents = JSON.stringify([{ id: 'evt-f3-curated', type: 'NarrativeEvent', summary: 'Keep me' }], null, 2);
+  const originalObs = JSON.stringify([{ id: 'obs-f3-curated', kind: 'xp-progress', eventId: 'evt-f3-curated', level: 12, evidence: [{ sourceId: 'src-1', confidence: 'confirmed' }] }], null, 2);
+  const originalCatalog = JSON.stringify({ items: ['item-keep'], achievements: [] }, null, 2);
+  const originalSources = JSON.stringify([{ id: 'src-1', kind: 'official-text', trust: 'primary', title: 'Book', url: 'https://example.com' }], null, 2);
+
+  fs.writeFileSync(path.join(tmpDir, 'events.json'), originalEvents, 'utf8');
+  fs.writeFileSync(path.join(tmpDir, 'observations.json'), originalObs, 'utf8');
+  fs.writeFileSync(path.join(tmpDir, 'catalog.json'), originalCatalog, 'utf8');
+  fs.writeFileSync(path.join(tmpDir, 'sources.json'), originalSources, 'utf8');
+
+  // Create a modeling file with an unknown claim ID to force a semantic validation failure
+  const badModelingPath = path.join(tmpDir, 'bad-modeling.yaml');
+  fs.writeFileSync(
+    badModelingPath,
+    'schemaVersion: crawler-modeling/v1\ndecisions:\n  - claimId: DOES-NOT-EXIST\n    disposition: ledger_only\n    rationale: force failure\n',
+    'utf8'
+  );
+
+  const res = spawnSync('node', [
+    '--experimental-strip-types',
+    scriptPath,
+    '--research', PET_RESEARCH_FIXTURE,
+    '--modeling', badModelingPath,
+    '--out', tmpDir,
+  ], { encoding: 'utf8' });
+
+  assert.notEqual(res.status, 0);
+  assert.equal(fs.readFileSync(path.join(tmpDir, 'events.json'), 'utf8'), originalEvents);
+  assert.equal(fs.readFileSync(path.join(tmpDir, 'observations.json'), 'utf8'), originalObs);
+  assert.equal(fs.readFileSync(path.join(tmpDir, 'catalog.json'), 'utf8'), originalCatalog);
+  assert.equal(fs.readFileSync(path.join(tmpDir, 'sources.json'), 'utf8'), originalSources);
+  assert.equal(fs.existsSync(path.join(tmpDir, 'research-import-report.json')), false);
+
+  const leftoverTmp = fs.readdirSync(tmpDir).filter((f) => f.endsWith('.tmp') || f.endsWith('.bak'));
+  assert.deepEqual(leftoverTmp, [], 'No stray .tmp or .bak files may remain');
+
+  // Also test byte-equivalent report determinism on repeated valid CLI runs
+  const cleanDir = path.resolve(process.cwd(), '.tmp/test-cli-determinism');
+  fs.rmSync(cleanDir, { recursive: true, force: true });
+  const run1 = spawnSync('node', [
+    '--experimental-strip-types',
+    scriptPath,
+    '--research', PET_RESEARCH_FIXTURE,
+    '--modeling', PET_MODELING_FIXTURE,
+    '--out', cleanDir,
+  ], { encoding: 'utf8' });
+  assert.equal(run1.status, 0, run1.stderr);
+  const report1 = fs.readFileSync(path.join(cleanDir, 'research-import-report.json'), 'utf8');
+
+  const cleanDir2 = path.resolve(process.cwd(), '.tmp/test-cli-determinism-2');
+  fs.rmSync(cleanDir2, { recursive: true, force: true });
+  const run2 = spawnSync('node', [
+    '--experimental-strip-types',
+    scriptPath,
+    '--research', PET_RESEARCH_FIXTURE,
+    '--modeling', PET_MODELING_FIXTURE,
+    '--out', cleanDir2,
+  ], { encoding: 'utf8' });
+  assert.equal(run2.status, 0, run2.stderr);
+  const report2 = fs.readFileSync(path.join(cleanDir2, 'research-import-report.json'), 'utf8');
+  assert.equal(report1, report2, 'Identical CLI imports must produce byte-equivalent reports');
+
+  fs.rmSync(tmpDir, { recursive: true, force: true });
+  fs.rmSync(cleanDir, { recursive: true, force: true });
+  fs.rmSync(cleanDir2, { recursive: true, force: true });
+});
+
+test('R2.4 / R2.5 / R5.1: compiles multiple partial observation families, projects raw evidence safely, and preserves full provenance + unknowns in report', () => {
+  const research = loadResearchClaimDocument(PET_RESEARCH_FIXTURE);
+  const doc = deepClone(research);
+  const srcId = doc.sources[0].id;
+
+  doc.claims = [
+    {
+      id: 'F3-EVT-BASE',
+      domain: 'crawler',
+      kind: 'event',
+      claim: { summary: 'Party enters Over City plaza.' },
+      evidence: [{ sourceId: srcId, locator: { book: 2, chapter: 5 }, confidence: 'confirmed', relationship: 'supports' }],
+    },
+    {
+      id: 'F3-OBS-XP',
+      domain: 'crawler',
+      kind: 'observation',
+      claim: { summary: 'Carl is level 27 (XP unstated).' },
+      evidence: [{ sourceId: srcId, locator: { book: 2, chapter: 5 }, confidence: 'confirmed', relationship: 'supports', note: 'Explicit level callout' }],
+      unknowns: ['Exact XP and maxXp are not stated in this scene.'],
+    },
+    {
+      id: 'F3-OBS-ATTR',
+      domain: 'crawler',
+      kind: 'observation',
+      claim: { summary: 'Carl Intelligence is 18.' },
+      evidence: [{ sourceId: srcId, locator: { book: 2, chapter: 5 }, confidence: 'corroborated', relationship: 'corroborates' }],
+      unknowns: ['Other attributes not stated.'],
+    },
+    {
+      id: 'F3-OBS-COND',
+      domain: 'crawler',
+      kind: 'observation',
+      claim: { summary: 'Carl current health is 140.' },
+      evidence: [{ sourceId: srcId, locator: { book: 2, chapter: 5 }, confidence: 'confirmed' }],
+    },
+    {
+      id: 'F3-OBS-CD',
+      domain: 'floor-system',
+      kind: 'observation',
+      claim: { summary: 'Floor collapse timer has 7200 seconds remaining.' },
+      evidence: [{ sourceId: srcId, locator: { book: 2, chapter: 5 }, confidence: 'confirmed' }],
+    },
+    {
+      id: 'F3-OBS-REVIEW',
+      domain: 'crawler',
+      kind: 'observation',
+      claim: { summary: 'Unverified mana estimate.' },
+      evidence: [{ sourceId: srcId, confidence: 'candidate' }],
+    },
+  ];
+
+  const existingRaw = {
+    events: [
+      {
+        id: 'evt-f3-curated-anchor',
+        type: 'NarrativeEvent',
+        kind: 'other',
+        position: { floor: 3, book: 2, chapter: 4 },
+        summary: 'Existing curated Floor 3 anchor.',
+        evidence: [{ sourceId: srcId, confidence: 'confirmed' }],
+      },
+    ],
+  };
+
+  const modeling = {
+    schemaVersion: 'crawler-modeling/v1',
+    decisions: [
+      { claimId: 'F3-EVT-BASE', disposition: 'promote', target: { domain: 'crawler', concept: 'NarrativeEvent' }, rationale: 'Event anchor' },
+      {
+        claimId: 'F3-OBS-XP',
+        disposition: 'promote',
+        observationMapping: { kind: 'xp-progress', anchor: { kind: 'claim-id', claimId: 'F3-EVT-BASE' }, payload: { level: 27 } },
+        rationale: 'Partial XP observation',
+      },
+      {
+        claimId: 'F3-OBS-ATTR',
+        disposition: 'promote',
+        observationMapping: { kind: 'crawler-attributes', anchor: { kind: 'event-id', eventId: 'evt-f3-curated-anchor' }, payload: { attributes: { Intelligence: 18 } } },
+        rationale: 'Partial attributes observation',
+      },
+      {
+        claimId: 'F3-OBS-COND',
+        disposition: 'promote',
+        observationMapping: { kind: 'crawler-condition', anchor: { kind: 'event-id', eventId: 'evt-f3-curated-anchor' }, payload: { currentHealth: 140 } },
+        rationale: 'Partial condition observation',
+      },
+      {
+        claimId: 'F3-OBS-CD',
+        disposition: 'promote',
+        observationMapping: { kind: 'countdown-remaining', anchor: { kind: 'claim-id', claimId: 'F3-EVT-BASE' }, payload: { countdownId: 'floor-collapse', remainingSeconds: 7200 } },
+        rationale: 'Countdown observation',
+      },
+      { claimId: 'F3-OBS-REVIEW', disposition: 'review', rationale: 'Requires further verification' },
+    ],
+  };
+
+  const compiled = compileRawFloor(doc, existingRaw, modeling);
+  assert.equal(compiled.observations.length, 4, 'All 4 promoted observations must compile while review observation is excluded');
+
+  // Verify partial payloads stay partial and raw evidence stripped `relationship` and `unknowns`
+  const xpObs = compiled.observations.find((o) => o.kind === 'xp-progress');
+  assert.ok(xpObs);
+  assert.equal(xpObs.level, 27);
+  assert.equal(Object.hasOwn(xpObs, 'xp'), false);
+  assert.equal(Object.hasOwn(xpObs, 'maxXp'), false);
+  assert.equal(Object.hasOwn(xpObs, 'unknowns'), false, 'Raw observation must not carry non-schema unknowns property');
+  assert.equal(Object.hasOwn(xpObs.evidence[0], 'relationship'), false, 'Raw evidence must project to raw-supported fields only');
+  assert.equal(xpObs.evidence[0].note, 'Explicit level callout');
+
+  const attrObs = compiled.observations.find((o) => o.kind === 'crawler-attributes');
+  assert.deepEqual(attrObs.attributes, { Intelligence: 18 });
+
+  const condObs = compiled.observations.find((o) => o.kind === 'crawler-condition');
+  assert.equal(condObs.currentHealth, 140);
+  assert.equal(Object.hasOwn(condObs, 'maxHealth'), false);
+
+  const cdObs = compiled.observations.find((o) => o.kind === 'countdown-remaining');
+  assert.equal(cdObs.countdownId, 'floor-collapse');
+  assert.equal(cdObs.remainingSeconds, 7200);
+
+  // Full provenance (relationship + unknowns) must remain intact in report
+  const xpClaimReport = compiled.report.claims.find((c) => c.id === 'F3-OBS-XP');
+  assert.equal(xpClaimReport.evidence[0].relationship, 'supports');
+  assert.equal(compiled.report.unknowns.length, 2);
+  assert.equal(compiled.report.summary.generatedStubs.observationsByKind['xp-progress'], 1);
+  assert.equal(compiled.report.summary.generatedStubs.observationsByKind['crawler-attributes'], 1);
+  assert.equal(compiled.report.summary.generatedStubs.observationsByKind['crawler-condition'], 1);
+  assert.equal(compiled.report.summary.generatedStubs.observationsByKind['countdown-remaining'], 1);
+  assertReportReconciles(compiled.report);
+});
+
+test('R1.4 / R2.4: rejects cross-floor event-id, wrong-kind claim-id, and non-promoted claim-id anchors', () => {
+  const research = loadResearchClaimDocument(PET_RESEARCH_FIXTURE);
+  const doc = deepClone(research);
+  const srcId = doc.sources[0].id;
+
+  doc.claims = [
+    {
+      id: 'F3-EVT-LEDGER',
+      domain: 'crawler',
+      kind: 'event',
+      claim: { summary: 'Unpromoted event.' },
+      evidence: [{ sourceId: srcId, confidence: 'confirmed' }],
+    },
+    {
+      id: 'F3-STATE-001',
+      domain: 'crawler',
+      kind: 'state',
+      claim: { summary: 'A state claim.' },
+      evidence: [{ sourceId: srcId, confidence: 'confirmed' }],
+    },
+    {
+      id: 'F3-OBS-CROSS',
+      domain: 'crawler',
+      kind: 'observation',
+      claim: { summary: 'Cross-floor anchor attempt.' },
+      evidence: [{ sourceId: srcId, confidence: 'confirmed' }],
+    },
+    {
+      id: 'F3-OBS-WRONG-KIND',
+      domain: 'crawler',
+      kind: 'observation',
+      claim: { summary: 'Anchor pointing to state claim.' },
+      evidence: [{ sourceId: srcId, confidence: 'confirmed' }],
+    },
+    {
+      id: 'F3-OBS-UNPROMOTED',
+      domain: 'crawler',
+      kind: 'observation',
+      claim: { summary: 'Anchor pointing to ledger_only event claim.' },
+      evidence: [{ sourceId: srcId, confidence: 'confirmed' }],
+    },
+  ];
+
+  const existingRaw = {
+    events: [
+      {
+        id: 'evt-f2-other-floor',
+        type: 'NarrativeEvent',
+        position: { floor: 2, book: 1, chapter: 10 },
+        summary: 'Event on Floor 2',
+        evidence: [{ sourceId: srcId, confidence: 'confirmed' }],
+      },
+    ],
+  };
+
+  const modeling = {
+    schemaVersion: 'crawler-modeling/v1',
+    decisions: [
+      { claimId: 'F3-EVT-LEDGER', disposition: 'ledger_only', rationale: 'Not promoted' },
+      { claimId: 'F3-STATE-001', disposition: 'ledger_only', rationale: 'State only' },
+      {
+        claimId: 'F3-OBS-CROSS',
+        disposition: 'promote',
+        observationMapping: { kind: 'xp-progress', anchor: { kind: 'event-id', eventId: 'evt-f2-other-floor' }, payload: { level: 27 } },
+        rationale: 'Cross-floor test',
+      },
+      {
+        claimId: 'F3-OBS-WRONG-KIND',
+        disposition: 'promote',
+        observationMapping: { kind: 'xp-progress', anchor: { kind: 'claim-id', claimId: 'F3-STATE-001' }, payload: { level: 27 } },
+        rationale: 'Wrong kind test',
+      },
+      {
+        claimId: 'F3-OBS-UNPROMOTED',
+        disposition: 'promote',
+        observationMapping: { kind: 'xp-progress', anchor: { kind: 'claim-id', claimId: 'F3-EVT-LEDGER' }, payload: { level: 27 } },
+        rationale: 'Unpromoted event test',
+      },
+    ],
+  };
+
+  const compiled = compileRawFloor(doc, existingRaw, modeling);
+  assert.equal(compiled.observations.length, 0);
+  assert.equal(compiled.report.summary.outcomes.rejected, 3);
+  assert.equal(compiled.report.summary.diagnostics.byCode.INVALID_ANCHOR, 3);
+  assertReportReconciles(compiled.report);
+});
+
+test('R3.3 / R3.4: two-pass idempotency for events + observations preserves unrelated authored records and detects conflicts', () => {
+  const research = loadResearchClaimDocument(PET_RESEARCH_FIXTURE);
+  const doc = deepClone(research);
+  const srcId = doc.sources[0].id;
+
+  doc.claims = [
+    {
+      id: 'F3-EVT-IDEM',
+      domain: 'crawler',
+      kind: 'event',
+      claim: { summary: 'Idempotent event.' },
+      evidence: [{ sourceId: srcId, confidence: 'confirmed' }],
+      unknowns: ['Shared unknown wording'],
+    },
+    {
+      id: 'F3-OBS-IDEM',
+      domain: 'crawler',
+      kind: 'observation',
+      claim: { summary: 'Carl is level 27.' },
+      evidence: [{ sourceId: srcId, confidence: 'confirmed', relationship: 'supports' }],
+      unknowns: ['Shared unknown wording'],
+    },
+  ];
+
+  const modeling = {
+    schemaVersion: 'crawler-modeling/v1',
+    decisions: [
+      { claimId: 'F3-EVT-IDEM', disposition: 'promote', target: { domain: 'crawler', concept: 'NarrativeEvent' }, rationale: 'Event' },
+      {
+        claimId: 'F3-OBS-IDEM',
+        disposition: 'promote',
+        observationMapping: { kind: 'xp-progress', anchor: { kind: 'claim-id', claimId: 'F3-EVT-IDEM' }, payload: { level: 27 } },
+        rationale: 'Obs',
+      },
+    ],
+  };
+
+  const unrelatedCuratedEvent = {
+    id: 'evt-f3-curated-keep',
+    type: 'NarrativeEvent',
+    position: { floor: 3 },
+    summary: 'Unrelated curated event',
+    evidence: [{ sourceId: srcId, confidence: 'confirmed' }],
+  };
+  const unrelatedCuratedObs = {
+    id: 'obs-f3-curated-keep',
+    kind: 'crawler-condition',
+    eventId: 'evt-f3-curated-keep',
+    currentHealth: 99,
+    evidence: [{ sourceId: srcId, confidence: 'confirmed' }],
+  };
+
+  const pass1 = compileRawFloor(doc, { events: [unrelatedCuratedEvent], observations: [unrelatedCuratedObs] }, modeling);
+  assert.equal(pass1.events.length, 2);
+  assert.equal(pass1.observations.length, 2);
+  assert.equal(pass1.report.summary.generatedStubs.events, 1);
+  assert.equal(pass1.report.summary.generatedStubs.observations, 1);
+  assert.equal(pass1.report.summary.reusedRecords.events, 0);
+  assert.equal(pass1.report.summary.reusedRecords.observations, 0);
+  // Identical unknown text across two claims must count twice (per claim)
+  assert.equal(pass1.report.summary.unknowns.total, 2);
+  assertReportReconciles(pass1.report);
+
+  const pass2 = compileRawFloor(doc, pass1, modeling);
+  assert.deepEqual(pass2.events, pass1.events);
+  assert.deepEqual(pass2.observations, pass1.observations);
+  assert.deepEqual(pass2.events[0], unrelatedCuratedEvent);
+  assert.deepEqual(pass2.observations[0], unrelatedCuratedObs);
+  assert.equal(pass2.report.summary.generatedStubs.events, 0);
+  assert.equal(pass2.report.summary.generatedStubs.observations, 0);
+  assert.equal(pass2.report.summary.reusedRecords.events, 1);
+  assert.equal(pass2.report.summary.reusedRecords.observations, 1);
+  assertReportReconciles(pass2.report);
+
+  // Conflicting existing observation kind fails visibly
+  const badKindRaw = deepClone(pass1);
+  badKindRaw.observations[1].kind = 'crawler-condition';
+  assert.throws(
+    () => compileRawFloor(doc, badKindRaw, modeling),
+    /conflicting kind/
+  );
+
+  // Conflicting existing observation anchor fails visibly
+  const badAnchorRaw = deepClone(pass1);
+  badAnchorRaw.observations[1].eventId = 'evt-f3-curated-keep';
+  assert.throws(
+    () => compileRawFloor(doc, badAnchorRaw, modeling),
+    /conflicting anchor/
+  );
+
+  // Observation normalized-ID collision fails visibly
+  const obsCollisionDoc = deepClone(doc);
+  obsCollisionDoc.claims.push({
+    id: 'f3-obs-idem',
+    domain: 'crawler',
+    kind: 'observation',
+    claim: { summary: 'Duplicate normalized obs ID.' },
+    evidence: [{ sourceId: srcId, confidence: 'confirmed' }],
+  });
+  const obsCollisionModeling = deepClone(modeling);
+  obsCollisionModeling.decisions.push({
+    claimId: 'f3-obs-idem',
+    disposition: 'promote',
+    observationMapping: { kind: 'xp-progress', anchor: { kind: 'claim-id', claimId: 'F3-EVT-IDEM' }, payload: { level: 27 } },
+    rationale: 'Collision test',
+  });
+  assert.throws(
+    () => compileRawFloor(obsCollisionDoc, undefined, obsCollisionModeling),
+    /Normalization collision detected/
+  );
+
+  // Malformed existing raw file fails visibly
+  assert.throws(
+    () => compileRawFloor(doc, { observations: [{ id: '', kind: 'xp-progress', eventId: 'e1' }] }, modeling),
+    /Malformed existing raw observation/
+  );
+});
+
+test('R4.1: import-report.schema.json rejects missing required fields, bad enums, negative counts, and extra properties', () => {
+  const doc = loadResearchClaimDocument(PET_RESEARCH_FIXTURE);
+  const modeling = loadModelingDecisionDocument(PET_MODELING_FIXTURE);
+  const validReport = compileRawFloor(doc, undefined, modeling).report;
+
+  assert.equal(validateImportReport(validReport).valid, true);
+
+  // Missing required top-level field
+  const missingStory = deepClone(validReport);
+  delete missingStory.storyId;
+  assert.equal(validateImportReport(missingStory).valid, false);
+
+  // Invalid enum in claims[].disposition
+  const badDisposition = deepClone(validReport);
+  badDisposition.claims[0].disposition = 'auto_guessed';
+  assert.equal(validateImportReport(badDisposition).valid, false);
+
+  // Negative summary count
+  const negativeCount = deepClone(validReport);
+  negativeCount.summary.inputClaims.total = -1;
+  assert.equal(validateImportReport(negativeCount).valid, false);
+
+  // Unexpected top-level property
+  const extraProp = deepClone(validReport);
+  extraProp.unexpectedField = 'should fail';
+  assert.equal(validateImportReport(extraProp).valid, false);
+});
+
+test('R5.2 / R5.3: end-to-end compiled observations pass raw validation, timeline compilation, and replay invariants without backward leakage', () => {
+  const research = loadResearchClaimDocument(PET_RESEARCH_FIXTURE);
+  const doc = deepClone(research);
+  const srcId = doc.sources[0].id;
+
+  doc.claims = [
+    {
+      id: 'F3-OBS-REPLAY-XP',
+      domain: 'crawler',
+      kind: 'observation',
+      claim: { summary: 'Carl is confirmed at level 27 at the second event.' },
+      evidence: [{ sourceId: srcId, locator: { book: 2, chapter: 14 }, confidence: 'confirmed', relationship: 'supports' }],
+      unknowns: ['Exact XP bar value is not given.'],
+    },
+    {
+      id: 'F3-OBS-REPLAY-ATTR',
+      domain: 'crawler',
+      kind: 'observation',
+      claim: { summary: 'Carl Intelligence is 18 at the second event.' },
+      evidence: [{ sourceId: srcId, locator: { book: 2, chapter: 14 }, confidence: 'confirmed' }],
+    },
+  ];
+
+  const existingRaw = {
+    sources: [
+      {
+        id: srcId,
+        kind: doc.sources[0].kind,
+        trust: doc.sources[0].trust,
+        title: doc.sources[0].title,
+        url: doc.sources[0].url,
+      },
+    ],
+    events: [
+      {
+        id: 'evt-f3-step-1',
+        type: 'NarrativeEvent',
+        kind: 'other',
+        position: { floor: 3, book: 2, chapter: 1, elapsedSeconds: 60 },
+        summary: 'Floor 3 arrival.',
+        evidence: [{ sourceId: srcId, confidence: 'confirmed' }],
+      },
+      {
+        id: 'evt-f3-step-2',
+        type: 'NarrativeEvent',
+        kind: 'other',
+        position: { floor: 3, book: 2, chapter: 14, elapsedSeconds: 3600 },
+        summary: 'Floor 3 mid-floor milestone.',
+        evidence: [{ sourceId: srcId, confidence: 'confirmed' }],
+      },
+    ],
+  };
+
+  const modeling = {
+    schemaVersion: 'crawler-modeling/v1',
+    decisions: [
+      {
+        claimId: 'F3-OBS-REPLAY-XP',
+        disposition: 'promote',
+        observationMapping: {
+          kind: 'xp-progress',
+          anchor: { kind: 'event-id', eventId: 'evt-f3-step-2' },
+          payload: { level: 27 },
+        },
+        rationale: 'Anchored XP observation',
+      },
+      {
+        claimId: 'F3-OBS-REPLAY-ATTR',
+        disposition: 'promote',
+        observationMapping: {
+          kind: 'crawler-attributes',
+          anchor: { kind: 'event-id', eventId: 'evt-f3-step-2' },
+          payload: { attributes: { Intelligence: 18 } },
+        },
+        rationale: 'Anchored attribute observation',
+      },
+    ],
+  };
+
+  const compiled = compileRawFloor(doc, existingRaw, modeling);
+  assert.equal(compiled.observations.length, 2);
+  assertReportReconciles(compiled.report);
+
+  const rawFloorDoc = {
+    authoringVersion: 'crawler-floor-raw/v1',
+    storyId: 'dcc',
+    floor: {
+      id: 'floor-3',
+      ordinal: 3,
+      title: 'The Over City',
+      book: 2,
+      continuity: 'canonical',
+      coverage: {
+        kind: 'curated-critical',
+        statement: 'End-to-end observation import acceptance test',
+        completeness: 'partial',
+      },
+    },
+    sources: compiled.sources,
+    catalog: compiled.catalog,
+    events: compiled.events,
+    observations: compiled.observations,
+  };
+
+  // 1. Validate against authoritative raw floor schema + domain invariants
+  const rawValidation = validateRawCrawlerFloor(rawFloorDoc);
+  assert.equal(rawValidation.valid, true, `Raw floor validation failed: ${rawValidation.errors.join('; ')}`);
+
+  // 2. Compile through authoritative raw-to-timeline compiler
+  const timeline = compileRawFloorFiles([rawFloorDoc]);
+  assert.equal(timeline.observations?.length, 2);
+
+  // 3. Before anchor (sequence 1): observations must NOT leak backward
+  const beforeAnchor = projectObservations(timeline, 1);
+  assert.equal(beforeAnchor.xpProgress.level, undefined);
+  assert.equal(beforeAnchor.attributes.Intelligence, undefined);
+
+  // 4. At anchor (sequence 2): sourced partial fields appear; omitted fields remain unknown/absent
+  const atAnchor = projectObservations(timeline, 2);
+  assert.equal(atAnchor.xpProgress.level?.status, 'stated');
+  assert.equal(atAnchor.xpProgress.level?.basis, 'exact-observation');
+  assert.equal(atAnchor.xpProgress.level?.value, 27);
+  assert.equal(atAnchor.xpProgress.level?.sequence, 2);
+  assert.equal(atAnchor.xpProgress.xp, undefined, 'Partial XP observation must not fabricate xp');
+  assert.equal(atAnchor.xpProgress.maxXp, undefined, 'Partial XP observation must not fabricate maxXp');
+  assert.equal(atAnchor.attributes.Intelligence?.status, 'stated');
+  assert.equal(atAnchor.attributes.Intelligence?.value, 18);
+  assert.equal(atAnchor.attributes.Strength, undefined, 'Partial attributes observation must not fabricate other attributes');
+
+  // 5. Scrubbing backward to sequence 1 removes later readings
+  const scrubbedBack = projectObservations(timeline, 1);
+  assert.equal(scrubbedBack.xpProgress.level, undefined);
+  assert.equal(scrubbedBack.attributes.Intelligence, undefined);
 });

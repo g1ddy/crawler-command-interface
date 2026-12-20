@@ -44,12 +44,12 @@ The current baseline compiler has historically emitted sources/catalog/events wi
 
 | ID | Workstream | Status | Completion outcome |
 | --- | --- | --- | --- |
-| R0 | Establish safe promotion and reconciliation behavior | Not started | No implicit promotion; decisions and output reconciliation are safe |
-| R1 | Complete typed observation modeling contract | Not started | Modeling schema/types/validation express explicit observation mapping |
-| R2 | Compile observations into existing raw-floor files | Not started | Valid promoted observations compile to `observations.json` with explicit anchors |
-| R3 | Make compilation deterministic, idempotent, and non-destructive | Not started | Repeated imports are stable; collisions fail; authored records survive |
-| R4 | Deliver a strict, reconciled import coverage report | Not started | Versioned report schema, complete per-claim trace, consistent metrics |
-| R5 | Verify the full runtime/replay path | Not started | Imported observations pass raw validation and behave correctly in replay |
+| R0 | Establish safe promotion and reconciliation behavior | In progress | No implicit promotion; decisions and output reconciliation are safe |
+| R1 | Complete typed observation modeling contract | In progress | Modeling schema/types/validation express explicit observation mapping |
+| R2 | Compile observations into existing raw-floor files | In progress | Valid promoted observations compile to `observations.json` with explicit anchors |
+| R3 | Make compilation deterministic, idempotent, and non-destructive | In progress | Repeated imports are stable; collisions fail; authored records survive |
+| R4 | Deliver a strict, reconciled import coverage report | In progress | Versioned report schema, complete per-claim trace, consistent metrics |
+| R5 | Verify the full runtime/replay path | In progress | Imported observations pass raw validation and behave correctly in replay |
 | R6 | Apply the pipeline to source-backed data gaps | Not started | Research/curation uses the pipeline; gaps are explicit and replay-verified |
 
 Update this table when work moves to `In progress` or `Complete`. Do not mark a workstream complete until all its task checkboxes and exit criteria are satisfied.
