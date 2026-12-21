@@ -12,7 +12,7 @@
       }
     },
     "createdAt": "2026-09-28T00:55:16.404Z",
-    "updatedAt": "2026-10-12T04:18:26.373Z"
+    "updatedAt": "2026-12-21T03:27:00.015Z"
   },
   "floors": [
     {
@@ -40,7 +40,7 @@
       "book": 2,
       "bookTitle": "Carl's Doomsday Scenario",
       "startSequence": 124,
-      "endSequence": 188
+      "endSequence": 190
     }
   ],
   "sources": [
@@ -311,6 +311,20 @@
       "trust": "corroborating",
       "title": "Backfire Skill - Dungeon Crawler Carl Wiki",
       "url": "https://dungeon-crawler-carl.fandom.com/wiki/Backfire_Skill"
+    },
+    {
+      "id": "src-wiki-sex-workers-quest",
+      "kind": "wiki",
+      "trust": "corroborating",
+      "title": "The Sex Workers Who Fell from the Heavens - Dungeon Crawler Carl Wiki",
+      "url": "https://dungeon-crawler-carl.fandom.com/wiki/Sex_Workers_Who_Fell_from_the_Heavens_Quest"
+    },
+    {
+      "id": "src-wiki-fools-quest",
+      "kind": "wiki",
+      "trust": "corroborating",
+      "title": "Fools Who Broke the Glass Quest - Dungeon Crawler Carl Wiki",
+      "url": "https://dungeon-crawler-carl.fandom.com/wiki/Fools_Who_Broke_the_Glass_Quest"
     }
   ],
   "initialState": {
@@ -5153,8 +5167,39 @@
       }
     },
     {
-      "id": "evt-f3-fools-who-broke-the-glass",
+      "id": "evt-f3-sex-workers-quest-completed",
       "sequence": 175,
+      "type": "QuestUpdated",
+      "position": {
+        "floor": 3,
+        "book": 2,
+        "chapter": 24
+      },
+      "summary": "Sex Workers Who Fell from the Heavens completes after Remex explains Miss Quill's Final War plot.",
+      "evidence": [
+        {
+          "sourceId": "src-book-2",
+          "locator": {
+            "chapter": 24
+          },
+          "confidence": "confirmed"
+        },
+        {
+          "sourceId": "src-wiki-sex-workers-quest",
+          "locator": {
+            "section": "Remex"
+          },
+          "confidence": "corroborated"
+        }
+      ],
+      "questId": "quest-sex-workers-from-heavens",
+      "title": "Sex Workers Who Fell from the Heavens",
+      "urgency": "COMPLETED",
+      "status": "completed"
+    },
+    {
+      "id": "evt-f3-fools-who-broke-the-glass",
+      "sequence": 176,
       "type": "QuestUpdated",
       "position": {
         "floor": 3,
@@ -5178,7 +5223,7 @@
     },
     {
       "id": "evt-f3-sepsis-crown-unequipped",
-      "sequence": 176,
+      "sequence": 177,
       "type": "NarrativeEvent",
       "position": {
         "floor": 3,
@@ -5196,7 +5241,7 @@
     },
     {
       "id": "evt-f3-doomsday-scenario-created",
-      "sequence": 177,
+      "sequence": 178,
       "type": "ItemCrafted",
       "position": {
         "floor": 3,
@@ -5233,7 +5278,7 @@
     },
     {
       "id": "evt-f3-wild-magic-potions-autodrunk",
-      "sequence": 178,
+      "sequence": 179,
       "type": "NarrativeEvent",
       "position": {
         "floor": 3,
@@ -5251,7 +5296,7 @@
     },
     {
       "id": "evt-f3-remote-detonator-transferred-katia",
-      "sequence": 179,
+      "sequence": 180,
       "type": "NarrativeEvent",
       "position": {
         "floor": 3,
@@ -5269,7 +5314,7 @@
     },
     {
       "id": "evt-f3-floor-4-transition",
-      "sequence": 180,
+      "sequence": 181,
       "type": "NarrativeEvent",
       "position": {
         "floor": 3,
@@ -5290,7 +5335,7 @@
     },
     {
       "id": "evt-f3-odette-epilogue",
-      "sequence": 181,
+      "sequence": 182,
       "type": "NarrativeEvent",
       "position": {
         "floor": 3,
@@ -5310,8 +5355,40 @@
       "kind": "dialogue"
     },
     {
+      "id": "evt-f3-fools-who-broke-the-glass-completed",
+      "sequence": 183,
+      "type": "QuestUpdated",
+      "position": {
+        "floor": 3,
+        "book": 2,
+        "chapter": 26
+      },
+      "summary": "Fools Who Broke the Glass completes for the surviving crawlers following containment of the overloading Soul Crystal.",
+      "causationId": "evt-f3-doomsday-scenario-created",
+      "evidence": [
+        {
+          "sourceId": "src-book-2",
+          "locator": {
+            "chapter": 26
+          },
+          "confidence": "confirmed"
+        },
+        {
+          "sourceId": "src-wiki-fools-quest",
+          "locator": {
+            "section": "Aftermath"
+          },
+          "confidence": "corroborated"
+        }
+      ],
+      "questId": "quest-fools-who-broke-the-glass",
+      "title": "Fools Who Broke the Glass",
+      "urgency": "COMPLETED",
+      "status": "completed"
+    },
+    {
       "id": "evt-f3-achievement-bandit",
-      "sequence": 182,
+      "sequence": 184,
       "type": "AchievementUnlocked",
       "position": {
         "floor": 3,
@@ -5343,7 +5420,7 @@
     },
     {
       "id": "evt-f3-quest-boxes-upgraded-celestial",
-      "sequence": 183,
+      "sequence": 185,
       "type": "NarrativeEvent",
       "position": {
         "floor": 3,
@@ -5365,7 +5442,7 @@
     },
     {
       "id": "evt-f3-celestial-box-carl-acquired",
-      "sequence": 184,
+      "sequence": 186,
       "type": "ItemAcquired",
       "position": {
         "floor": 3,
@@ -5395,7 +5472,7 @@
     },
     {
       "id": "evt-f3-celestial-box-quan-ch-acquired",
-      "sequence": 185,
+      "sequence": 187,
       "type": "NarrativeEvent",
       "position": {
         "floor": 3,
@@ -5413,7 +5490,7 @@
     },
     {
       "id": "evt-f3-celestial-box-quan-ch-opened",
-      "sequence": 186,
+      "sequence": 188,
       "type": "NarrativeEvent",
       "position": {
         "floor": 3,
@@ -5431,7 +5508,7 @@
     },
     {
       "id": "evt-f3-celestial-boxes-vetoed",
-      "sequence": 187,
+      "sequence": 189,
       "type": "NarrativeEvent",
       "position": {
         "floor": 3,
@@ -5449,7 +5526,7 @@
     },
     {
       "id": "evt-f3-carl-level-27",
-      "sequence": 188,
+      "sequence": 190,
       "type": "LevelChanged",
       "position": {
         "floor": 3,

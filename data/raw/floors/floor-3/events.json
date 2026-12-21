@@ -1091,6 +1091,36 @@
     }
   },
   {
+    "id": "evt-f3-sex-workers-quest-completed",
+    "type": "QuestUpdated",
+    "questId": "quest-sex-workers-from-heavens",
+    "title": "Sex Workers Who Fell from the Heavens",
+    "urgency": "COMPLETED",
+    "status": "completed",
+    "position": {
+      "floor": 3,
+      "book": 2,
+      "chapter": 24
+    },
+    "summary": "Sex Workers Who Fell from the Heavens completes after Remex explains Miss Quill's Final War plot.",
+    "evidence": [
+      {
+        "sourceId": "src-book-2",
+        "locator": {
+          "chapter": 24
+        },
+        "confidence": "confirmed"
+      },
+      {
+        "sourceId": "src-wiki-sex-workers-quest",
+        "locator": {
+          "section": "Remex"
+        },
+        "confidence": "corroborated"
+      }
+    ]
+  },
+  {
     "id": "evt-f3-fools-who-broke-the-glass",
     "type": "QuestUpdated",
     "questId": "quest-fools-who-broke-the-glass",
@@ -1230,6 +1260,37 @@
         "sourceId": "src-wiki-third-floor",
         "locator": {
           "chapter": 26
+        },
+        "confidence": "corroborated"
+      }
+    ]
+  },
+  {
+    "id": "evt-f3-fools-who-broke-the-glass-completed",
+    "type": "QuestUpdated",
+    "questId": "quest-fools-who-broke-the-glass",
+    "title": "Fools Who Broke the Glass",
+    "urgency": "COMPLETED",
+    "status": "completed",
+    "position": {
+      "floor": 3,
+      "book": 2,
+      "chapter": 26
+    },
+    "causationId": "evt-f3-doomsday-scenario-created",
+    "summary": "Fools Who Broke the Glass completes for the surviving crawlers following containment of the overloading Soul Crystal.",
+    "evidence": [
+      {
+        "sourceId": "src-book-2",
+        "locator": {
+          "chapter": 26
+        },
+        "confidence": "confirmed"
+      },
+      {
+        "sourceId": "src-wiki-fools-quest",
+        "locator": {
+          "section": "Aftermath"
         },
         "confidence": "corroborated"
       }
