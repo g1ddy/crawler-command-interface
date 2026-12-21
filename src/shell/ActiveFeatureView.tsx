@@ -14,6 +14,7 @@ import { PartyView } from "../features/party/public.tsx";
 import { derivePetPresentation } from "../features/pet/public.ts";
 import { PetView } from "../features/pet/public.tsx";
 import { QuestsView } from "../features/quests/public.tsx";
+import { MagicView } from "../features/magic/public.tsx";
 import { SkillsView } from "../features/skills/public.tsx";
 import type { RootView } from "./navigation/public";
 import type { ApplicationActions, EquipmentSlot } from "../application/crawler-action-contracts";
@@ -89,6 +90,7 @@ export function ActiveFeatureView({ view, state, observations, projectedNotifica
       />
     );
     case "skills": return <SkillsView skills={state.skills} hotlist={state.hotlist} isLive={isLive} actions={actions.skills} />;
+    case "magic": return <MagicView spells={state.spells} />;
     case "quests": return <QuestsView quests={state.quests} />;
   }
 }

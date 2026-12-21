@@ -200,6 +200,8 @@
         "src/features/inventory/InventoryItemBrowser.tsx",
         "src/features/inventory/ItemInspector.tsx",
         "src/features/inventory/provenance/ItemProvenanceDrawer.tsx",
+        "src/features/magic/MagicView.tsx",
+        "src/features/magic/magic-presentation.ts",
         "src/features/party/party-presentation.ts",
         "src/features/quests/QuestsView.tsx",
         "src/features/quests/quests-presentation.ts",
@@ -2643,6 +2645,7 @@
         "src/features/crawler/CrawlerView.tsx",
         "src/features/inventory/InventoryView.tsx",
         "src/features/inventory/provenance/ItemProvenanceDrawer.tsx",
+        "src/features/magic/MagicView.tsx",
         "src/features/party/PartyView.tsx",
         "src/features/pet/PetView.tsx",
         "src/features/quests/QuestsView.tsx",
@@ -3494,6 +3497,7 @@
         "src/features/crawler/crawler-presentation.ts",
         "src/features/inventory/equipment/equipment-presentation.ts",
         "src/features/inventory/equipment/EquipmentView.tsx",
+        "src/features/magic/magic-presentation.ts",
         "src/features/party/party-presentation.ts",
         "src/features/quests/quests-presentation.ts",
         "src/shell/hud/hud-composition.ts"
@@ -4581,6 +4585,23 @@
           "moduleSystem": "es6",
           "module": "../features/inventory/public.tsx",
           "resolved": "src/features/inventory/public.tsx",
+          "valid": true,
+          "matchesDoNotFollow": false
+        },
+        {
+          "circular": false,
+          "coreModule": false,
+          "couldNotResolve": false,
+          "dependencyTypes": [
+            "local",
+            "import"
+          ],
+          "dynamic": false,
+          "exoticallyRequired": false,
+          "followable": true,
+          "moduleSystem": "es6",
+          "module": "../features/magic/public.tsx",
+          "resolved": "src/features/magic/public.tsx",
           "valid": true,
           "matchesDoNotFollow": false
         },
@@ -6808,6 +6829,176 @@
       ],
       "dependents": [
         "src/features/inventory/public.tsx"
+      ],
+      "orphan": false
+    },
+    {
+      "source": "src/features/magic/public.tsx",
+      "valid": true,
+      "dependencies": [
+        {
+          "circular": false,
+          "coreModule": false,
+          "couldNotResolve": false,
+          "dependencyTypes": [
+            "local",
+            "export"
+          ],
+          "dynamic": false,
+          "exoticallyRequired": false,
+          "followable": true,
+          "moduleSystem": "es6",
+          "module": "./MagicView",
+          "resolved": "src/features/magic/MagicView.tsx",
+          "valid": true,
+          "matchesDoNotFollow": false
+        }
+      ],
+      "dependents": [
+        "src/shell/ActiveFeatureView.tsx"
+      ],
+      "orphan": false
+    },
+    {
+      "source": "src/features/magic/MagicView.tsx",
+      "valid": true,
+      "dependencies": [
+        {
+          "circular": false,
+          "coreModule": false,
+          "couldNotResolve": false,
+          "dependencyTypes": [
+            "local",
+            "type-only",
+            "import"
+          ],
+          "dynamic": false,
+          "exoticallyRequired": false,
+          "followable": true,
+          "moduleSystem": "es6",
+          "module": "../../../app/domain/types",
+          "resolved": "app/domain/types.ts",
+          "valid": true,
+          "matchesDoNotFollow": false
+        },
+        {
+          "circular": false,
+          "coreModule": false,
+          "couldNotResolve": false,
+          "dependencyTypes": [
+            "local",
+            "import"
+          ],
+          "dynamic": false,
+          "exoticallyRequired": false,
+          "followable": true,
+          "moduleSystem": "es6",
+          "module": "./magic-presentation",
+          "resolved": "src/features/magic/magic-presentation.ts",
+          "valid": true,
+          "matchesDoNotFollow": false
+        },
+        {
+          "circular": false,
+          "coreModule": false,
+          "couldNotResolve": false,
+          "dependencyTypes": [
+            "local",
+            "import"
+          ],
+          "dynamic": false,
+          "exoticallyRequired": false,
+          "followable": false,
+          "moduleSystem": "es6",
+          "module": "./MagicView.module.css",
+          "resolved": "src/features/magic/MagicView.module.css",
+          "valid": true,
+          "matchesDoNotFollow": false
+        },
+        {
+          "circular": false,
+          "coreModule": false,
+          "couldNotResolve": false,
+          "dependencyTypes": [
+            "npm",
+            "import"
+          ],
+          "dynamic": false,
+          "exoticallyRequired": false,
+          "followable": false,
+          "moduleSystem": "es6",
+          "module": "react",
+          "resolved": "node_modules/react/index.js",
+          "valid": true,
+          "matchesDoNotFollow": true
+        }
+      ],
+      "dependents": [
+        "src/features/magic/public.tsx"
+      ],
+      "orphan": false
+    },
+    {
+      "source": "src/features/magic/MagicView.module.css",
+      "valid": true,
+      "dependencies": [],
+      "dependents": [
+        "src/features/magic/MagicView.tsx"
+      ],
+      "coreModule": false,
+      "couldNotResolve": false,
+      "orphan": false,
+      "followable": false,
+      "matchesDoNotFollow": false,
+      "dependencyTypes": [
+        "local",
+        "import"
+      ]
+    },
+    {
+      "source": "src/features/magic/magic-presentation.ts",
+      "valid": true,
+      "dependencies": [
+        {
+          "circular": false,
+          "coreModule": false,
+          "couldNotResolve": false,
+          "dependencyTypes": [
+            "local",
+            "type-only",
+            "import"
+          ],
+          "dynamic": false,
+          "exoticallyRequired": false,
+          "followable": true,
+          "moduleSystem": "es6",
+          "module": "../../../app/domain/types",
+          "resolved": "app/domain/types.ts",
+          "valid": true,
+          "matchesDoNotFollow": false
+        },
+        {
+          "circular": false,
+          "coreModule": false,
+          "couldNotResolve": false,
+          "dependencyTypes": [
+            "local",
+            "type-only",
+            "import"
+          ],
+          "dynamic": false,
+          "exoticallyRequired": false,
+          "followable": true,
+          "moduleSystem": "es6",
+          "module": "../../presentation/semantic/public.ts",
+          "resolved": "src/presentation/semantic/public.ts",
+          "valid": true,
+          "matchesDoNotFollow": false
+        }
+      ],
+      "dependents": [
+        "src/features/magic/MagicView.tsx",
+        "src/features/magic/public.ts"
       ],
       "orphan": false
     },
@@ -9627,6 +9818,31 @@
       "orphan": false
     },
     {
+      "source": "src/features/magic/public.ts",
+      "valid": true,
+      "dependencies": [
+        {
+          "circular": false,
+          "coreModule": false,
+          "couldNotResolve": false,
+          "dependencyTypes": [
+            "local",
+            "export"
+          ],
+          "dynamic": false,
+          "exoticallyRequired": false,
+          "followable": true,
+          "moduleSystem": "es6",
+          "module": "./magic-presentation.ts",
+          "resolved": "src/features/magic/magic-presentation.ts",
+          "valid": true,
+          "matchesDoNotFollow": false
+        }
+      ],
+      "dependents": [],
+      "orphan": false
+    },
+    {
       "source": "src/features/quests/public.ts",
       "valid": true,
       "dependencies": [
@@ -9749,8 +9965,8 @@
     "error": 0,
     "ignore": 0,
     "info": 0,
-    "totalCruised": 174,
-    "totalDependenciesCruised": 430,
+    "totalCruised": 179,
+    "totalDependenciesCruised": 439,
     "violations": [],
     "warn": 0,
     "optionsUsed": {

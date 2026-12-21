@@ -19,7 +19,7 @@
     "complexity": 1,
     "loc": 2,
     "instability": 0.01,
-    "fanIn": 70,
+    "fanIn": 72,
     "fanOut": 1,
     "scanned": true
   },
@@ -345,7 +345,7 @@
   },
   "src/application/capabilities.ts": {
     "complexity": 3,
-    "loc": 43,
+    "loc": 45,
     "instability": 0.17,
     "fanIn": 5,
     "fanOut": 1,
@@ -394,8 +394,8 @@
   "src/presentation/semantic/public.ts": {
     "complexity": 1,
     "loc": 3,
-    "instability": 0.2,
-    "fanIn": 8,
+    "instability": 0.18,
+    "fanIn": 9,
     "fanOut": 2,
     "scanned": true
   },
@@ -520,11 +520,11 @@
     "scanned": true
   },
   "src/shell/ActiveFeatureView.tsx": {
-    "complexity": 9,
-    "loc": 95,
+    "complexity": 10,
+    "loc": 97,
     "instability": 0.95,
     "fanIn": 1,
-    "fanOut": 19,
+    "fanOut": 20,
     "scanned": true
   },
   "src/features/crawler/public.ts": {
@@ -727,6 +727,30 @@
     "fanOut": 3,
     "scanned": true
   },
+  "src/features/magic/public.tsx": {
+    "complexity": 1,
+    "loc": 2,
+    "instability": 0.5,
+    "fanIn": 1,
+    "fanOut": 1,
+    "scanned": true
+  },
+  "src/features/magic/MagicView.tsx": {
+    "complexity": 3,
+    "loc": 72,
+    "instability": 0.8,
+    "fanIn": 1,
+    "fanOut": 4,
+    "scanned": true
+  },
+  "src/features/magic/magic-presentation.ts": {
+    "complexity": 10,
+    "loc": 115,
+    "instability": 0.5,
+    "fanIn": 2,
+    "fanOut": 2,
+    "scanned": true
+  },
   "src/features/notifications/public.tsx": {
     "complexity": 1,
     "loc": 2,
@@ -897,7 +921,7 @@
   },
   "src/shell/navigation/navigation-model.ts": {
     "complexity": 1,
-    "loc": 15,
+    "loc": 16,
     "instability": 0,
     "fanIn": 5,
     "fanOut": 0,
@@ -1066,6 +1090,14 @@
   "src/features/floor/public.ts": {
     "complexity": 1,
     "loc": 7,
+    "instability": 1,
+    "fanIn": 0,
+    "fanOut": 1,
+    "scanned": true
+  },
+  "src/features/magic/public.ts": {
+    "complexity": 1,
+    "loc": 8,
     "instability": 1,
     "fanIn": 0,
     "fanOut": 1,
