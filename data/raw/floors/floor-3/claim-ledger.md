@@ -21,10 +21,12 @@ Coverage Statement: Curated critical Floor 3 chronology and state needed to supp
 | Sex Workers Who Fell from the Heavens triggered by GumGum's corpse discovery | Primary | Book 2, Ch. 17 | Confirmed | Quest Event | Promoted (`evt-f3-sex-workers-quest-triggered`) |
 | Katia Grim joins the party | Primary | Book 2, Ch. 21 | Confirmed | Party State | Promoted (`evt-f3-katia-joined`) |
 | Carl detonates explosives in Miss Quill's office; Magistrate's office is destroyed | Primary | Book 2, Ch. 21–22 | Confirmed | Encounter / Achievement | Promoted (`evt-f3-magistrate-office-destroyed`, `evt-f3-achievement-ultimate-extreme-power`) |
+| Sex Workers Who Fell from the Heavens completes after Remex explains Miss Quill's Final War plot | Primary | Book 2, Ch. 24; Sex Workers quest wiki | Confirmed | Quest Event | Promoted (`evt-f3-sex-workers-quest-completed`) |
 | Remex revealed as Soul Leech Capacitor; Final War destabilizes and Fools Who Broke the Glass begins | Primary | Book 2, Ch. 24 | Confirmed | Quest Event | Promoted (`evt-f3-fools-who-broke-the-glass`) |
 | Carl encapsulates active Soul Crystal in Sheol Glass Reaper Case, creating Carl's Doomsday Scenario | Primary | Book 2, Ch. 25 | Confirmed | Item Creation | Promoted (`evt-f3-doomsday-scenario-created`) |
 | Party escapes via Red Line, Car 20 stairwell to Floor 4 | Corroborating | Book 2, Ch. 25; Third Floor wiki | Corroborated | Floor Boundary | Promoted (`evt-f3-floor-4-transition`) |
 | Epilogue interview with Odette occurs ~2.5 days after descent | Corroborating | Book 2, Ch. 26; Book 2 summaries | Corroborated | Narrative Event | Promoted (`evt-f3-odette-epilogue`) |
+| Fools Who Broke the Glass completes for surviving crawlers after Soul Crystal containment | Primary | Book 2, Ch. 26; Fools quest wiki | Confirmed | Quest Event | Promoted (`evt-f3-fools-who-broke-the-glass-completed`) |
 | Bandit Achievement awarded for unusual Soul Crystal rescue outcome | Primary | Book 2, Ch. 26 | Confirmed | Achievement Event | Promoted (`evt-f3-achievement-bandit`) |
 
 ## Crawler Progression & Party State Research (Handoff for #182)
@@ -94,8 +96,10 @@ The Stage 2 extraction claim surface for Issue #184 is maintained in [`data/raw/
 | `f3-quest-hoa-cleansing-completed` | HOA / Neighborhood Cleansing quest completed | Quest | Research-only | Completion details unresolved; no QuestUpdated event |
 | `f3-quest-maestro-instruments` | Retrieve Maestro's Instruments quest initiated | Quest | Research-only | Retrieval quest initiation; reward details unresolved |
 | `f3-quest-maestro-instruments-completed` | Retrieve Maestro's Instruments completed | Quest | Research-only | Completion details unresolved; no QuestUpdated event |
-| `f3-quest-sex-workers-cockblock` | Quill assassination causes quest failure & CockBlock | Quest | Research-only | Research claim for failure/achievement relationship |
+| `f3-quest-sex-workers-cockblock` | Quill assassination ruins another crawler's quest (Daniel Bautista's) & triggers CockBlock; Carl/Donut's Sex Workers quest stays open | Quest | Research-only | Source-verified correction (#312): Sex Workers does not fail at Ch. 22 |
+| `f3-quest-sex-workers-resolved` | Sex Workers Who Fell from the Heavens completes when Remex explains Miss Quill's Final War plot | Quest | Promoted | `evt-f3-sex-workers-quest-completed` (Book 2, Ch. 24) |
 | `f3-quest-fools-glass-resolved` | Soul Crystal sealed in Sheol Glass Reaper Case | Quest | Reconciled | `evt-f3-doomsday-scenario-created` |
+| `f3-quest-fools-glass-completed` | Fools Who Broke the Glass completes for surviving crawlers | Quest | Promoted | `evt-f3-fools-who-broke-the-glass-completed` (Book 2, Ch. 26; `causationId: evt-f3-doomsday-scenario-created`) |
 | `f3-quest-fools-glass-survival` | 83 nearby crawlers saved from blast | Quest | Reconciled | `evt-f3-quest-boxes-upgraded-celestial` (population fact) |
 | `f3-quest-fools-glass-bandit` | Unexpected survival triggers Bandit achievement | Quest | Reconciled | `evt-f3-achievement-bandit` |
 | `f3-quest-fools-glass-bandit-reward` | Bandit achievement upgrades reward to Celestial tier | Quest | Reconciled | `evt-f3-quest-boxes-upgraded-celestial` |

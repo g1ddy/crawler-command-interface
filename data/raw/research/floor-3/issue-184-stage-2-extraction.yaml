@@ -33,6 +33,16 @@ sources:
     trust: corroborating
     title: Backfire Skill | Dungeon Crawler Carl Wiki - Fandom
     url: https://dungeon-crawler-carl.fandom.com/wiki/Backfire_Skill
+  - id: src-wiki-sex-workers-quest
+    kind: wiki
+    trust: corroborating
+    title: The Sex Workers Who Fell from the Heavens | Dungeon Crawler Carl Wiki - Fandom
+    url: https://dungeon-crawler-carl.fandom.com/wiki/Sex_Workers_Who_Fell_from_the_Heavens_Quest
+  - id: src-wiki-fools-quest
+    kind: wiki
+    trust: corroborating
+    title: Fools Who Broke the Glass Quest | Dungeon Crawler Carl Wiki - Fandom
+    url: https://dungeon-crawler-carl.fandom.com/wiki/Fools_Who_Broke_the_Glass_Quest
 
 claims:
   - id: f3-crawler-primal-selection
@@ -241,9 +251,22 @@ claims:
     domain: quest
     kind: event
     claim:
-      summary: Carl's assassination of Miss Quill causes the Sex Workers quest reward situation to fail in a way that triggers the CockBlock achievement and transfers the relevant reward outcome to Carl.
+      summary: Carl's assassination of Miss Quill ruins another crawler's quest (Daniel Bautista's) and triggers the CockBlock achievement, while Carl and Donut's Sex Workers Who Fell from the Heavens quest remains open.
     evidence:
+      - sourceId: src-wiki-sex-workers-quest
+        confidence: confirmed
+        relationship: supports
       - sourceId: src-sparknotes-book2
+        confidence: corroborated
+        relationship: supports
+
+  - id: f3-quest-sex-workers-resolved
+    domain: quest
+    kind: event
+    claim:
+      summary: Sex Workers Who Fell from the Heavens completes in Book 2 Chapter 24 after Remex finishes explaining Miss Quill's Final War plot.
+    evidence:
+      - sourceId: src-wiki-sex-workers-quest
         confidence: confirmed
         relationship: supports
 
@@ -256,6 +279,18 @@ claims:
       - sourceId: src-sparknotes-book2
         confidence: confirmed
         relationship: supports
+
+  - id: f3-quest-fools-glass-completed
+    domain: quest
+    kind: event
+    claim:
+      summary: Fools Who Broke the Glass completes for the surviving crawlers following containment of the overloading Soul Crystal.
+    evidence:
+      - sourceId: src-wiki-fools-quest
+        confidence: confirmed
+        relationship: supports
+    dependencies:
+      - f3-quest-fools-glass-resolved
 
   - id: f3-quest-fools-glass-survival
     domain: quest

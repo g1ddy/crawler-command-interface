@@ -184,6 +184,20 @@
       "trust": "corroborating",
       "title": "Backfire Skill - Dungeon Crawler Carl Wiki",
       "url": "https://dungeon-crawler-carl.fandom.com/wiki/Backfire_Skill"
+    },
+    {
+      "id": "src-wiki-sex-workers-quest",
+      "kind": "wiki",
+      "trust": "corroborating",
+      "title": "The Sex Workers Who Fell from the Heavens - Dungeon Crawler Carl Wiki",
+      "url": "https://dungeon-crawler-carl.fandom.com/wiki/Sex_Workers_Who_Fell_from_the_Heavens_Quest"
+    },
+    {
+      "id": "src-wiki-fools-quest",
+      "kind": "wiki",
+      "trust": "corroborating",
+      "title": "Fools Who Broke the Glass Quest - Dungeon Crawler Carl Wiki",
+      "url": "https://dungeon-crawler-carl.fandom.com/wiki/Fools_Who_Broke_the_Glass_Quest"
     }
   ],
   "catalog": {
@@ -1479,6 +1493,37 @@
       "order": 51
     },
     {
+      "id": "evt-f3-sex-workers-quest-completed",
+      "type": "QuestUpdated",
+      "questId": "quest-sex-workers-from-heavens",
+      "title": "Sex Workers Who Fell from the Heavens",
+      "urgency": "COMPLETED",
+      "status": "completed",
+      "position": {
+        "floor": 3,
+        "book": 2,
+        "chapter": 24
+      },
+      "summary": "Sex Workers Who Fell from the Heavens completes after Remex explains Miss Quill's Final War plot.",
+      "evidence": [
+        {
+          "sourceId": "src-book-2",
+          "locator": {
+            "chapter": 24
+          },
+          "confidence": "confirmed"
+        },
+        {
+          "sourceId": "src-wiki-sex-workers-quest",
+          "locator": {
+            "section": "Remex"
+          },
+          "confidence": "corroborated"
+        }
+      ],
+      "order": 52
+    },
+    {
       "id": "evt-f3-fools-who-broke-the-glass",
       "type": "QuestUpdated",
       "questId": "quest-fools-who-broke-the-glass",
@@ -1500,7 +1545,7 @@
           "confidence": "confirmed"
         }
       ],
-      "order": 52
+      "order": 53
     },
     {
       "id": "evt-f3-sepsis-crown-unequipped",
@@ -1518,7 +1563,7 @@
           "confidence": "corroborated"
         }
       ],
-      "order": 53
+      "order": 54
     },
     {
       "id": "evt-f3-doomsday-scenario-created",
@@ -1550,7 +1595,7 @@
           "confidence": "corroborated"
         }
       ],
-      "order": 54
+      "order": 55
     },
     {
       "id": "evt-f3-wild-magic-potions-autodrunk",
@@ -1568,7 +1613,7 @@
           "confidence": "corroborated"
         }
       ],
-      "order": 55
+      "order": 56
     },
     {
       "id": "evt-f3-remote-detonator-transferred-katia",
@@ -1586,7 +1631,7 @@
           "confidence": "corroborated"
         }
       ],
-      "order": 56
+      "order": 57
     },
     {
       "id": "evt-f3-floor-4-transition",
@@ -1607,7 +1652,7 @@
           "confidence": "corroborated"
         }
       ],
-      "order": 57
+      "order": 58
     },
     {
       "id": "evt-f3-odette-epilogue",
@@ -1628,7 +1673,39 @@
           "confidence": "corroborated"
         }
       ],
-      "order": 58
+      "order": 59
+    },
+    {
+      "id": "evt-f3-fools-who-broke-the-glass-completed",
+      "type": "QuestUpdated",
+      "questId": "quest-fools-who-broke-the-glass",
+      "title": "Fools Who Broke the Glass",
+      "urgency": "COMPLETED",
+      "status": "completed",
+      "position": {
+        "floor": 3,
+        "book": 2,
+        "chapter": 26
+      },
+      "causationId": "evt-f3-doomsday-scenario-created",
+      "summary": "Fools Who Broke the Glass completes for the surviving crawlers following containment of the overloading Soul Crystal.",
+      "evidence": [
+        {
+          "sourceId": "src-book-2",
+          "locator": {
+            "chapter": 26
+          },
+          "confidence": "confirmed"
+        },
+        {
+          "sourceId": "src-wiki-fools-quest",
+          "locator": {
+            "section": "Aftermath"
+          },
+          "confidence": "corroborated"
+        }
+      ],
+      "order": 60
     },
     {
       "id": "evt-f3-achievement-bandit",
@@ -1654,7 +1731,7 @@
         "kind": "achievement",
         "severity": "success"
       },
-      "order": 59
+      "order": 61
     },
     {
       "id": "evt-f3-quest-boxes-upgraded-celestial",
@@ -1676,7 +1753,7 @@
           "confidence": "corroborated"
         }
       ],
-      "order": 60
+      "order": 62
     },
     {
       "id": "evt-f3-celestial-box-carl-acquired",
@@ -1701,7 +1778,7 @@
           "confidence": "corroborated"
         }
       ],
-      "order": 61
+      "order": 63
     },
     {
       "id": "evt-f3-celestial-box-quan-ch-acquired",
@@ -1719,7 +1796,7 @@
           "confidence": "confirmed"
         }
       ],
-      "order": 62
+      "order": 64
     },
     {
       "id": "evt-f3-celestial-box-quan-ch-opened",
@@ -1737,7 +1814,7 @@
           "confidence": "confirmed"
         }
       ],
-      "order": 63
+      "order": 65
     },
     {
       "id": "evt-f3-celestial-boxes-vetoed",
@@ -1755,7 +1832,7 @@
           "confidence": "corroborated"
         }
       ],
-      "order": 64
+      "order": 66
     },
     {
       "id": "evt-f3-carl-level-27",
@@ -1773,7 +1850,7 @@
           "confidence": "confirmed"
         }
       ],
-      "order": 65
+      "order": 67
     }
   ]
 }
