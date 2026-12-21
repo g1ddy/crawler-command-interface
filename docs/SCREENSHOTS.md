@@ -90,8 +90,7 @@ they are not additional fixed-size canonical manifest entries.
 
 Playwright may use isolated synthetic timelines for component behavior that has no source-backed Floors 1–2 product state yet. Quests currently fall into this category: the browser test verifies that a projected Quest can render and become navigable, but no Quests screenshot is published as canonical until authored source-backed quest state exists in the supported story scope.
 
-### Screenshot Regeneration and Artifact Publication
+### Screenshot Regeneration and Artifact Verification
 
-1. **Local Regeneration**: Run `npm run test:screenshots` to render the canonical set into `.screenshots-staging/` and promote them to `docs/images/`.
-2. **Automated Verification**: The `verify-screenshots` job in `.github/workflows/publish-artifacts.yml` validates and stages PNG screenshots as workflow artifacts on pull request updates.
-3. **Approval-Gated Finalization**: Maintainers promote updated screenshot artifacts into `docs/images/` via the approval-gated `publish` job in `publish-artifacts.yml`. Do not manually edit or retouch generated images.
+1. **Local Regeneration**: Run `npm run test:screenshots` to render the canonical set into `.screenshots-staging/` and promote them to `docs/images/`. Commit updated PNGs in your feature PR when UI or timeline sequences change; do not manually edit or retouch generated images.
+2. **Read-Only Automated Verification**: The `verify-screenshots` job in `.github/workflows/publish-artifacts.yml` regenerates and validates the canonical PNG set on pull request updates and uploads it as a downloadable workflow artifact without mutating the PR branch. See [WORKFLOW_GOVERNANCE.md](WORKFLOW_GOVERNANCE.md).

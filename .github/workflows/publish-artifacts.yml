@@ -7,28 +7,26 @@ on:
   workflow_dispatch:
     inputs:
       pr_number:
-        description: 'PR number to finalize'
+        description: 'PR number to verify (read-only artifact generation)'
         required: true
         type: string
 
 permissions:
   actions: read
   contents: read
-  pull-requests: read
 
 concurrency:
-  group: artifact-finalization-${{ github.event.pull_request.number || github.inputs.pr_number }}
+  group: artifact-verification-${{ github.event.pull_request.number || inputs.pr_number || github.ref }}
   cancel-in-progress: true
 
 jobs:
   resolve-pr:
     name: Resolve Target Pull Request
-    # The approved publish job pushes generated artifacts back to the PR as
-    # github-actions[bot], which emits another pull_request synchronize event.
-    # Ordinary CI still validates that new head; skip this workflow on the
-    # self-generated synchronize event so one approval cannot create another.
-    if: ${{ github.event_name == 'workflow_dispatch' || github.actor != 'github-actions[bot]' }}
     runs-on: ubuntu-24.04
+    permissions:
+      actions: read
+      contents: read
+      pull-requests: read
     outputs:
       pr_repo: ${{ steps.resolve.outputs.pr_repo }}
       head_branch: ${{ steps.resolve.outputs.head_branch }}
@@ -40,7 +38,7 @@ jobs:
         env:
           GH_TOKEN: ${{ github.token }}
           EVENT_NAME: ${{ github.event_name }}
-          INPUT_PR_NUMBER: ${{ github.event.inputs.pr_number }}
+          INPUT_PR_NUMBER: ${{ inputs.pr_number }}
           PR_HEAD_REPO: ${{ github.event.pull_request.head.repo.full_name }}
           PR_HEAD_REF: ${{ github.event.pull_request.head.ref }}
           PR_HEAD_SHA: ${{ github.event.pull_request.head.sha }}
@@ -84,10 +82,12 @@ jobs:
             is_fork="true"
           fi
 
-          echo "pr_repo=${pr_repo}" >> "$GITHUB_OUTPUT"
-          echo "head_branch=${head_branch}" >> "$GITHUB_OUTPUT"
-          echo "expected_head_sha=${expected_head_sha}" >> "$GITHUB_OUTPUT"
-          echo "is_fork=${is_fork}" >> "$GITHUB_OUTPUT"
+          {
+            echo "pr_repo=${pr_repo}"
+            echo "head_branch=${head_branch}"
+            echo "expected_head_sha=${expected_head_sha}"
+            echo "is_fork=${is_fork}"
+          } >> "$GITHUB_OUTPUT"
 
           echo "Target Repository: ${pr_repo}"
           echo "Head Branch: ${head_branch}"
@@ -103,12 +103,13 @@ jobs:
       contents: read
     steps:
       - name: Checkout PR source SHA
-        uses: actions/checkout@v4
+        uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4
         with:
           repository: ${{ needs.resolve-pr.outputs.pr_repo }}
           ref: ${{ needs.resolve-pr.outputs.expected_head_sha }}
+          persist-credentials: false
 
-      - uses: actions/setup-node@v4
+      - uses: actions/setup-node@49933ea5288caeca8642d1e84afbd3f7d6820020 # v4
         with:
           node-version: 22.13.0
           cache: npm
@@ -134,7 +135,7 @@ jobs:
         run: node --experimental-strip-types tests/screenshots/canonical-screenshots.ts --verify-canonical
 
       - name: Upload generated screenshots
-        uses: actions/upload-artifact@v4
+        uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02 # v4
         with:
           name: crawler-documentation-screenshots-${{ needs.resolve-pr.outputs.expected_head_sha }}
           path: docs/images/*.png
@@ -150,14 +151,15 @@ jobs:
       contents: read
     steps:
       - name: Checkout PR source SHA
-        uses: actions/checkout@v4
+        uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4
         with:
           repository: ${{ needs.resolve-pr.outputs.pr_repo }}
           ref: ${{ needs.resolve-pr.outputs.expected_head_sha }}
           fetch-depth: 0
+          persist-credentials: false
 
       - name: Use Node.js
-        uses: actions/setup-node@v4
+        uses: actions/setup-node@49933ea5288caeca8642d1e84afbd3f7d6820020 # v4
         with:
           node-version: 22.13.0
 
@@ -183,7 +185,7 @@ jobs:
         run: npm run verify:maritime
 
       - name: Upload Maritime analysis
-        uses: actions/upload-artifact@v4
+        uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02 # v4
         with:
           name: maritime-analysis-${{ needs.resolve-pr.outputs.expected_head_sha }}
           path: |
@@ -191,107 +193,4 @@ jobs:
             docs/images/dependency-graph.svg
           if-no-files-found: error
           include-hidden-files: true
-
-  publish:
-    name: Promote Generated Artifacts
-    needs: [resolve-pr, verify-screenshots, verify-maritime]
-    runs-on: ubuntu-24.04
-    environment: artifact-finalization
-    if: needs.resolve-pr.outputs.is_fork == 'false'
-    permissions:
-      actions: read
-      contents: write
-    steps:
-      - name: Checkout PR branch
-        uses: actions/checkout@v4
-        with:
-          repository: ${{ needs.resolve-pr.outputs.pr_repo }}
-          ref: ${{ needs.resolve-pr.outputs.head_branch }}
-          fetch-depth: 0
-
-      - name: Setup Node.js
-        uses: actions/setup-node@v4
-        with:
-          node-version: 22.13.0
-
-      - name: Install dependencies
-        run: npm ci
-
-      - name: Download screenshot artifact
-        uses: actions/download-artifact@v4
-        with:
-          name: crawler-documentation-screenshots-${{ needs.resolve-pr.outputs.expected_head_sha }}
-          path: docs/images
-
-      - name: Download Maritime artifact
-        uses: actions/download-artifact@v4
-        with:
-          name: maritime-analysis-${{ needs.resolve-pr.outputs.expected_head_sha }}
-          path: .
-
-      - name: Verify downloaded artifacts
-        run: |
-          node --experimental-strip-types tests/screenshots/canonical-screenshots.ts --verify-canonical
-          npm run verify:maritime
-
-      - name: Promote and publish generated artifacts
-        shell: bash
-        env:
-          HEAD_BRANCH: ${{ needs.resolve-pr.outputs.head_branch }}
-          EXPECTED_HEAD_SHA: ${{ needs.resolve-pr.outputs.expected_head_sha }}
-        run: |
-          set -euo pipefail
-
-          git config user.name "github-actions[bot]"
-          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-
-          # 1. Check for substantive changes.
-          has_screenshot_changes=false
-          git add -N -- 'docs/images/screenshot-*.png'
-          if ! git diff --quiet -- 'docs/images/screenshot-*.png'; then
-            has_screenshot_changes=true
-          fi
-
-          has_maritime_changes=false
-          if node scripts/has-substantive-maritime-changes.mjs; then
-            comparison_status=0
-          else
-            comparison_status=$?
-          fi
-
-          case "${comparison_status}" in
-            0)
-              ;;
-            1)
-              has_maritime_changes=true
-              ;;
-            *)
-              echo "Maritime baseline comparison failed with status ${comparison_status}."
-              exit "${comparison_status}"
-              ;;
-          esac
-
-          if ! git diff --quiet -- docs/images/dependency-graph.svg; then
-            has_maritime_changes=true
-          fi
-
-          if [ "${has_screenshot_changes}" = "false" ] && [ "${has_maritime_changes}" = "false" ]; then
-            echo "Both screenshot and Maritime artifacts are already current."
-            exit 0
-          fi
-
-          # 2. Verify remote head before committing and pushing.
-          git fetch --no-tags origin "${HEAD_BRANCH}"
-          newer_remote_head="$(git rev-parse FETCH_HEAD)"
-          if [ "${newer_remote_head}" != "${EXPECTED_HEAD_SHA}" ]; then
-            echo "PR branch advanced during verification from ${EXPECTED_HEAD_SHA} to ${newer_remote_head}. Refusing to publish."
-            exit 1
-          fi
-
-          # 3. Commit and push both generated artifact families in one approved write.
-          # Do not add workflow-skip directives: ordinary PR CI validates the new
-          # artifact commit, and push-to-main CI must still run after merge. The
-          # artifact workflow itself suppresses its bot-generated synchronize event.
-          git add -- 'docs/images/screenshot-*.png' .maritime docs/images/dependency-graph.svg
-          git commit -m "chore: publish generated artifacts"
-          git push origin "HEAD:${HEAD_BRANCH}"
+          retention-days: 14
