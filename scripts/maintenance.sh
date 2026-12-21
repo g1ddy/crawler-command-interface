@@ -44,3 +44,5 @@ if ! command -v dot >/dev/null 2>&1; then
 fi
 
 dot -V
+
+bash "${script_dir}/install-workflow-tools.sh"

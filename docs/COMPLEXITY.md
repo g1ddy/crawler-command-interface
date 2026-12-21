@@ -10,9 +10,9 @@ The `.maritime/` directory is Crawler Command Interface's generated, authoritati
 
 ## Regenerating the evidence
 
-The `verify-maritime` job in the [Publish Generated Artifacts workflow](../.github/workflows/publish-artifacts.yml) generates and verifies architecture evidence on every PR update. To keep PR verification agent-safe and read-only, `verify-maritime` uploads generated evidence as a workflow artifact rather than committing directly to active PR branches.
+The `verify-maritime` job in the [Publish Generated Artifacts workflow](../.github/workflows/publish-artifacts.yml) generates and verifies architecture evidence on every PR update. To keep PR verification read-only and prevent bot-writeback loops (see [WORKFLOW_GOVERNANCE.md](WORKFLOW_GOVERNANCE.md)), `verify-maritime` uploads generated evidence as a downloadable workflow artifact without committing back to PR branches.
 
-When substantive architecture changes occur, maintainers promote the updated `.maritime/` evidence and `docs/images/dependency-graph.svg` through the approval-gated [Publish Generated Artifacts workflow](../.github/workflows/publish-artifacts.yml) (`artifact-finalization` environment). Finalization evaluates `scripts/has-substantive-maritime-changes.mjs` and updates the tracked baseline in a single controlled commit alongside any updated screenshots.
+When substantive architecture changes occur, regenerate `.maritime/` and `docs/images/dependency-graph.svg` locally (and optionally check drift with `node scripts/has-substantive-maritime-changes.mjs`) and commit them in your feature PR.
 
 For equivalent local analysis, consumer verification, and diagram rendering, install the matching published CLI without saving it as a project dependency:
 

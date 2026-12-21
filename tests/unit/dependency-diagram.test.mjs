@@ -28,5 +28,5 @@ test("publish-artifacts workflow configures Maritime analysis and graph renderin
   assert.match(publishContent, /docs\/images\/dependency-graph\.svg/);
   assert.match(publishContent, /render-graph:\s*'true'/);
   assert.match(publishContent, /graph-output:\s*'docs\/images\/dependency-graph\.svg'/);
-  assert.match(publishContent, /git diff --quiet -- docs\/images\/dependency-graph\.svg/);
+  assert.match(publishContent, /npm run verify:maritime/);
 });

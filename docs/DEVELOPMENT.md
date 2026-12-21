@@ -142,16 +142,14 @@ These files are generated evidence of the documented interface and should not be
 
 Keep this workflow separate from functional E2E. E2E answers whether user behavior works across supported browsers; the screenshot workflow deliberately renders stable canonical documentation states. Do not make screenshot generation part of `npm run verify`, broaden it into the browser compatibility matrix, add fallback screenshot subjects, or use forced interactions to make captures succeed.
 
-## Artifact Publication & Verification Mechanics
+## Artifact Verification Mechanics
 
-To prevent workflow-agent race conditions where generated workflow commits advance PR branch heads underneath active coding agents, PR verification workflows operate as agent-safe read-only checks:
+To prevent workflow-agent race conditions, `pull_request.synchronize` approval loops, and non-fast-forward push conflicts, all pull-request and artifact verification workflows operate as strictly read-only checks (see [WORKFLOW_GOVERNANCE.md](WORKFLOW_GOVERNANCE.md)):
 
-- **Automatic Verification**: `ci.yml` and the verification jobs (`verify-screenshots`, `verify-maritime` in `publish-artifacts.yml`) run automatically for every applicable PR update.
-- **Read-Only Verification Jobs**: Ordinary verification workflows generate and validate artifacts (Pages bundles, canonical screenshots, and Maritime complexity/graph evidence) and upload them as Actions artifacts for review, but do not commit or push to the PR branch.
-- **Approval-Gated Finalization**: Generated artifact publication back to the repository branch is performed strictly by the `publish` job in `.github/workflows/publish-artifacts.yml`. Only that job receives `contents: write`; it uses the protected `artifact-finalization` GitHub Actions environment and requires maintainer approval before branch mutation.
-- **Source SHA Verification**: The verification jobs check out the resolved PR head SHA. Immediately before committing or pushing, publication verifies that the remote PR branch still points to that same SHA. If the branch advanced while verification or approval was pending, publication refuses to push.
-- **Single Promotion Step**: A single approved finalization job promotes both screenshots (`docs/images/screenshot-*.png`) and Maritime architecture evidence (`.maritime/*` and `docs/images/dependency-graph.svg`) in at most one commit when tracked outputs changed. If artifacts are already current, no commit is created.
-- **Fork PR Handling**: Fork PRs receive the same read-only screenshot and Maritime verification and uploaded workflow artifacts, but the `publish` job is intentionally skipped because this repository does not write back to fork branches. `workflow_dispatch` may target a PR for verification/recovery, but it does not bypass the fork-write guard. If tracked generated outputs from a fork must be promoted, a maintainer must reconcile them through a same-repository branch or equivalent local workflow.
+- **Automatic Read-Only Verification**: `ci.yml` (including `workflow-governance`, `verify`, and `e2e`) and `publish-artifacts.yml` (`verify-screenshots`, `verify-maritime`) run automatically on pull requests with `permissions: contents: read`.
+- **No Branch Writeback**: No workflow requests `contents: write` or runs `git commit` / `git push`. Generated screenshots and Maritime bundles are uploaded as downloadable GitHub Actions artifacts (`crawler-documentation-screenshots-<sha>` and `maritime-analysis-<sha>`) for review.
+- **PR-Committed Canonical Updates**: When UI, timeline, or dependency structure changes affect canonical assets, regenerate them locally (`npm run test:screenshots`, `npm run analyze:architecture`, `npm run generate:graph`, `npm run verify:maritime`) and commit them in the feature PR.
+- **Fork PR Safety**: Fork PRs receive the same read-only verification and uploaded artifacts without ever exposing write credentials or protected deployment environments.
 
 ## CI Artifact Contract
 
@@ -165,12 +163,12 @@ The CI pipeline (`.github/workflows/ci.yml`) exercises the custom Pages base fir
 - **Living Documentation Screenshots**: `publish-artifacts.yml` runs screenshot verification in its `verify-screenshots` job on PR updates using the dedicated screenshot Playwright config, verifies that the complete canonical set is non-empty, and uploads it for review as a workflow artifact without committing back to the PR branch.
 - **Browser Acceptance Gate**: Playwright E2E depends on the CI `verify` job and is a first-class result of the same PR-associated workflow. A browser failure therefore fails CI and can be required by merge rules. Pages deployment remains a separate `workflow_run` consumer for successful `main` CI runs, so it promotes only when both verification and browser acceptance succeed. Documentation screenshot generation remains independent of deployment.
 - **Manual Deployment**: The previous `workflow_dispatch` path is intentionally removed. Pages deployment now promotes only a previously validated CI artifact; recovery or manual promotion should be added later only if it selects an existing validated CI run rather than rebuilding source.
-- **Rollout Validation**: Reusable workflow invocation and artifact transfer cannot be fully exercised locally. After changes to this topology land, verify a PR run reports both `verify` and `Playwright E2E / e2e` in its check suite. Also verify the first successful `main` CI run completes Playwright before triggering Pages deployment, and that both consumers validate the expected artifact provenance.
+- **Rollout Validation**: Reusable workflow invocation and artifact transfer cannot be fully exercised locally. After changes to this topology land, verify a PR run reports `workflow-governance`, `verify`, and `Playwright E2E / e2e` in its check suite. Also verify the first successful `main` CI run completes Playwright before triggering Pages deployment, and that both consumers validate the expected artifact provenance.
 
 ## Contribution Expectations
 
 - **Source vs. generated data**: Edit source files in `app/`, `src/`, `data/raw/`, `scripts/`, or `tests/`. Do not edit `dist/`, `dist-pages/`, `data/floors/*.json`, or `data/compiled-timeline.json` directly.
-- **Generated documentation screenshots**: Treat `docs/images/screenshot-*.png` as generated canonical documentation assets. Regenerate them with `npm run test:screenshots` locally or use the approval-gated artifact publication workflow; do not retouch or replace them manually.
+- **Generated documentation screenshots**: Treat `docs/images/screenshot-*.png` as generated canonical documentation assets. Regenerate them with `npm run test:screenshots` locally (or download the verified CI workflow artifact) and commit them in your PR; do not retouch or replace them manually.
 - **Shared runtime portability**: Code shared by the adapters must continue to work in both browser-only Pages mode and the more restrictive ChatGPT Worker import/render path.
 - **Verification**: Ensure `npm run verify` passes completely before submitting code.
 ## Documentation Ownership Matrix

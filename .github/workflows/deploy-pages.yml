@@ -1,6 +1,7 @@
 name: Deploy GitHub Pages
 
 on:
+  # zizmor: ignore[dangerous-triggers] guarded to push-on-main from canonical repo + SHA provenance check; never executes PR code
   workflow_run:
     workflows: [CI]
     types: [completed]
@@ -9,8 +10,6 @@ on:
 permissions:
   actions: read
   contents: read
-  pages: write
-  id-token: write
 
 concurrency:
   group: pages
@@ -24,9 +23,14 @@ jobs:
       github.event.workflow_run.head_branch == 'main' &&
       github.event.workflow_run.head_repository.full_name == github.repository
     runs-on: ubuntu-latest
+    permissions:
+      actions: read
+      contents: read
+      pages: write
+      id-token: write
     steps:
       - name: Download validated Pages artifact
-        uses: actions/download-artifact@v4
+        uses: actions/download-artifact@d3f86a106a0bac45b974a628896c90dbdf5c8093 # v4
         with:
           name: github-pages-artifact
           path: dist-pages
@@ -38,8 +42,8 @@ jobs:
         run: |
           test -f dist-pages/build-provenance.json
           test "$(jq -r '.commitSha' dist-pages/build-provenance.json)" = "$EXPECTED_SHA"
-      - uses: actions/configure-pages@v5
-      - uses: actions/upload-pages-artifact@v4
+      - uses: actions/configure-pages@983d7736d9b0ae728b81ab479565c72886d7745b # v5
+      - uses: actions/upload-pages-artifact@7b1f4a764d45c48632c6b24a0339c27f5614fb0b # v4
         with:
           path: dist-pages
 
@@ -49,7 +53,10 @@ jobs:
       url: ${{ steps.deployment.outputs.page_url }}
     needs: promote
     runs-on: ubuntu-latest
+    permissions:
+      pages: write
+      id-token: write
     steps:
       - name: Deploy
         id: deployment
-        uses: actions/deploy-pages@v4
+        uses: actions/deploy-pages@d6db90164ac5ed86f2b6aed7e0febac5b3c0c03e # v4
