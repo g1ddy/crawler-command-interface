@@ -3,6 +3,7 @@ import test from "node:test";
 import { compiledTimeline } from "../../app/domain/fixtures/compiled-timeline.ts";
 import { applyEvent, createInitialState, projectState } from "../../app/domain/projection.ts";
 import { evaluateCanonCapabilities } from "../../src/application/capabilities.ts";
+import { availableRootViews, resolveRootView } from "../../src/shell/navigation/capabilities.ts";
 import { projectObservations } from "../../app/domain/observations.ts";
 import { loadRawFloorDocument } from "../../app/domain/raw-loader.ts";
 import { validateRawCrawlerFloor } from "../../app/domain/validation.ts";
@@ -65,7 +66,7 @@ test("malformed spell grants fail raw schema validation", () => {
   assert.match(result.errors.join("; "), /owner|required/);
 });
 
-test("spell state obeys replay boundaries without entering skills or exposing a Magic capability", () => {
+test("spell state obeys replay boundaries without entering skills and gates the Magic capability", () => {
   const beforeHealing = projectState(compiledTimeline, basicHealing.sequence - 1);
   const before = projectState(compiledTimeline, puddleJumper.sequence - 1);
   const after = projectState(compiledTimeline, protectiveShell.sequence);
@@ -81,13 +82,25 @@ test("spell state obeys replay boundaries without entering skills or exposing a 
   ]);
   assert.equal(after.skills.some((skill) => ["Basic healing spell", "Puddle Jumper", "Protective Shell"].includes(skill.name)), false);
 
+  const capsBeforeHealing = evaluateCanonCapabilities({
+    state: beforeHealing,
+    observations: projectObservations(compiledTimeline, basicHealing.sequence - 1),
+    events: compiledTimeline.events,
+    sequence: basicHealing.sequence - 1,
+  });
+  assert.equal(capsBeforeHealing.magic, false);
+  assert.equal(availableRootViews(capsBeforeHealing).includes("magic"), false);
+  assert.equal(resolveRootView("magic", capsBeforeHealing), "crawler");
+
   const capabilities = evaluateCanonCapabilities({
     state: after,
     observations: projectObservations(compiledTimeline, protectiveShell.sequence),
     events: compiledTimeline.events,
     sequence: protectiveShell.sequence,
   });
-  assert.equal(Object.hasOwn(capabilities, "magic"), false);
+  assert.equal(capabilities.magic, true);
+  assert.equal(availableRootViews(capabilities).includes("magic"), true);
+  assert.equal(resolveRootView("magic", capabilities), "magic");
 });
 
 test("the same spell granted to different owners preserves both acquisitions", () => {

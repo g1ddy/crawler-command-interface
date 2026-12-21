@@ -149,7 +149,38 @@ test("Deferred domains (Quests and Magic) remain gated or unexposed in CanonCapa
   });
 
   assert.equal(caps.quests, false, "Quests must remain false when no quests exist in state");
-  assert.equal(Object.hasOwn(caps, "magic"), false, "Magic must not be present in CanonCapabilities snapshot");
+  assert.equal(caps.magic, false, "Magic must remain false when no spells exist in state");
+});
+
+test("Magic capability is unavailable before the first spell grant and becomes available at/after it", () => {
+  const firstSpell = compiledTimeline.events.find((e) => e.id === "evt-f1-basic-healing-spell");
+  assert.ok(firstSpell, "evt-f1-basic-healing-spell exists in compiled timeline");
+
+  const seqBefore = firstSpell.sequence - 1;
+  const capsBefore = evaluateCanonCapabilities({
+    state: projectState(compiledTimeline, seqBefore),
+    observations: projectObservations(compiledTimeline, seqBefore),
+    events: compiledTimeline.events,
+    sequence: seqBefore,
+  });
+  assert.equal(capsBefore.magic, false, "Magic must be unavailable before the first spell grant");
+
+  const capsAt = evaluateCanonCapabilities({
+    state: projectState(compiledTimeline, firstSpell.sequence),
+    observations: projectObservations(compiledTimeline, firstSpell.sequence),
+    events: compiledTimeline.events,
+    sequence: firstSpell.sequence,
+  });
+  assert.equal(capsAt.magic, true, "Magic must become available at the first spell grant");
+
+  // Backward scrub restores unavailability
+  const capsRewound = evaluateCanonCapabilities({
+    state: projectState(compiledTimeline, seqBefore),
+    observations: projectObservations(compiledTimeline, seqBefore),
+    events: compiledTimeline.events,
+    sequence: seqBefore,
+  });
+  assert.equal(capsRewound.magic, false, "Magic must become unavailable again when scrubbed backward");
 });
 
 test("Non-shell consumer can drive custom composition directly using CanonCapabilities snapshot without shell or React imports", () => {

@@ -8,6 +8,7 @@ export type CanonCapability =
   | "crawler"
   | "inventory"
   | "skills"
+  | "magic"
   | "quests"
   | "ratings"
   | "party"
@@ -31,6 +32,7 @@ export function evaluateCanonCapabilities(
     crawler: true,
     inventory: true,
     skills: true,
+    magic: state.spells.length > 0,
     quests: state.quests.length > 0,
     ratings: Object.keys(observations.broadcast).length > 0,
     party: Boolean(state.party && state.party.members.length >= 2),
