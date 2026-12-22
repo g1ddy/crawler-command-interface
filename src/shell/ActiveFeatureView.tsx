@@ -89,8 +89,8 @@ export function ActiveFeatureView({ view, state, observations, projectedNotifica
         onInspectObservation={onInspectObservation}
       />
     );
-    case "skills": return <SkillsView skills={state.skills} hotlist={state.hotlist} isLive={isLive} actions={actions.skills} />;
-    case "magic": return <MagicView spells={state.spells} />;
+    case "skills": return <SkillsView skills={state.skills} />;
+    case "magic": return <MagicView spells={state.spells} events={events} selectedSequence={sequence} />;
     case "quests": return <QuestsView quests={state.quests} />;
   }
 }

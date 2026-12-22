@@ -1,4 +1,7 @@
 import type { Skill } from "../../../app/domain/types.ts";
+import type { PresentationTone } from "../../presentation/semantic/public.ts";
+
+export type SkillOwnerFilter = "carl" | "donut" | "ALL";
 
 export interface HotlistSlotPresentation {
   slotIndex: number; // 0..9
@@ -14,29 +17,60 @@ export interface CategoryFilterPresentation {
   count: number;
 }
 
+export interface SkillOwnerTab {
+  id: SkillOwnerFilter;
+  label: string;
+  count: number;
+  visible: boolean;
+}
+
+export interface SkillMetadataRow {
+  label: string;
+  value: string;
+  mono?: boolean;
+  unstated?: boolean;
+}
+
+export interface DerivedSkillEntry {
+  skillId: string;
+  name: string;
+  owner: "carl" | "donut";
+  ownerLabel: string;
+  ownerTone: PresentationTone;
+  subtitle?: string;
+  trailing?: string;
+}
+
 export interface SelectedSkillView {
   skillId: string;
   name: string;
   titleUpper: string;
-  icon: string;
-  rank: string;
-  categoryLabel: string;
-  ownerLabel?: string;
+  ownerLabel: string;
+  ownerTone: PresentationTone;
+  rank?: string;
+  categoryLabel?: string;
   description: string;
   cooldown: string;
   modifier?: string;
   progressionLabel?: string;
   cost?: string;
+  metadataRows: SkillMetadataRow[];
 }
 
 export interface SkillsPresentation {
   skills: Skill[];
+  displayedSkills: DerivedSkillEntry[];
   filteredSkills: Skill[];
+  carlCount: number;
+  donutCount: number;
+  totalCount: number;
+  effectiveOwnerFilter: SkillOwnerFilter;
+  ownerTabs: SkillOwnerTab[];
+  hasCategorizedSkills: boolean;
   categoryFilters: CategoryFilterPresentation[];
   selectedSkill?: Skill;
   selectedSkillView?: SelectedSkillView;
-  canAssignSelectedSkill: boolean;
-  hotlistSlots: HotlistSlotPresentation[];
+  emptyMessage: string;
 }
 
 export const SKILLS_CATEGORY_FILTERS = ["ALL SKILLS", "ACTIVE", "PASSIVE", "COMBAT", "UTILITY"] as const;
@@ -81,49 +115,143 @@ export function deriveHotlistPresentation(
   });
 }
 
+function normalizedOwner(skill: Skill): "carl" | "donut" {
+  return skill.owner === "donut" ? "donut" : "carl";
+}
+
+function toDerivedSkillEntry(skill: Skill): DerivedSkillEntry {
+  const owner = normalizedOwner(skill);
+  const trailing =
+    typeof skill.levelsGained === "number"
+      ? `+${skill.levelsGained} LVL`
+      : skill.rank || skill.cooldown;
+
+  return {
+    skillId: skill.skillId,
+    name: skill.name,
+    owner,
+    ownerLabel: owner.toUpperCase(),
+    ownerTone: owner === "donut" ? "info" : "neutral",
+    subtitle: skill.description || skill.modifier,
+    trailing,
+  };
+}
+
 function toSelectedSkillView(skill: Skill): SelectedSkillView {
+  const owner = normalizedOwner(skill);
+  const ownerLabel = owner.toUpperCase();
+  const ownerTone: PresentationTone = owner === "donut" ? "info" : "neutral";
+  const progressionLabel =
+    typeof skill.levelsGained === "number" ? `+${skill.levelsGained} levels` : undefined;
+  const categoryLabel = skill.category ? `${skill.category.toUpperCase()} ABILITY` : undefined;
+
+  const metadataRows: SkillMetadataRow[] = [
+    { label: "OWNER", value: ownerLabel, mono: true },
+    {
+      label: "RANK / LEVEL",
+      value: skill.rank ?? progressionLabel ?? "Unstated",
+      mono: true,
+      unstated: !skill.rank && !progressionLabel,
+    },
+    ...(skill.rank && progressionLabel
+      ? [{ label: "PROGRESSION", value: progressionLabel, mono: true }]
+      : []),
+    ...(categoryLabel ? [{ label: "CATEGORY", value: categoryLabel, mono: true }] : []),
+    ...(skill.modifier ? [{ label: "MODIFIER", value: skill.modifier }] : []),
+    ...(skill.cost ? [{ label: "RESOURCE COST", value: skill.cost, mono: true }] : []),
+    {
+      label: "COOLDOWN",
+      value: skill.cooldown ?? "Unstated",
+      mono: true,
+      unstated: !skill.cooldown,
+    },
+    {
+      label: "EFFECT",
+      value: skill.description ?? "Unstated",
+      unstated: !skill.description,
+    },
+  ];
+
   return {
     skillId: skill.skillId,
     name: skill.name,
     titleUpper: skill.name.toUpperCase(),
-    icon: skill.icon || "✦",
-    rank: skill.rank || "—",
-    categoryLabel: skill.category ? `${skill.category.toUpperCase()} ABILITY` : "UNSPECIFIED CATEGORY",
-    ownerLabel: skill.owner ? skill.owner.toUpperCase() : undefined,
-    description: skill.description || "—",
-    cooldown: skill.cooldown || "—",
+    ownerLabel,
+    ownerTone,
+    rank: skill.rank,
+    categoryLabel,
+    description: skill.description ?? "Unstated",
+    cooldown: skill.cooldown ?? "Unstated",
     modifier: skill.modifier,
-    progressionLabel: typeof skill.levelsGained === "number" ? `${skill.levelsGained} levels` : undefined,
+    progressionLabel,
     cost: skill.cost,
+    metadataRows,
   };
 }
 
 export function deriveSkillsPresentation(
   skills: Skill[],
-  hotlist: string[],
-  activeFilter: string,
+  activeCategoryFilter = "ALL SKILLS",
   selectedSkillId?: string,
+  ownerFilter: SkillOwnerFilter = "carl",
 ): SkillsPresentation {
-  const filteredSkills = filterSkills(skills, activeFilter);
+  const carlSkills = skills.filter((s) => normalizedOwner(s) === "carl");
+  const donutSkills = skills.filter((s) => normalizedOwner(s) === "donut");
+
+  const effectiveOwnerFilter: SkillOwnerFilter =
+    (ownerFilter === "carl" && carlSkills.length === 0) ||
+    (ownerFilter === "donut" && donutSkills.length === 0)
+      ? "ALL"
+      : ownerFilter;
+
+  const ownerScopedSkills =
+    effectiveOwnerFilter === "carl"
+      ? carlSkills
+      : effectiveOwnerFilter === "donut"
+        ? donutSkills
+        : skills;
+
+  const hasCategorizedSkills = ownerScopedSkills.some((s) => Boolean(s.category));
+  const effectiveCategoryFilter = hasCategorizedSkills ? activeCategoryFilter : "ALL SKILLS";
+  const filteredSkills = filterSkills(ownerScopedSkills, effectiveCategoryFilter);
+
   const categoryFilters = SKILLS_CATEGORY_FILTERS.map((cat) => ({
     id: cat,
     label: cat,
-    count: countCategorySkills(skills, cat),
+    count: countCategorySkills(ownerScopedSkills, cat),
   }));
 
-  const selectedSkill = (selectedSkillId ? skills.find((s) => s.skillId === selectedSkillId) : undefined) ||
-    filteredSkills[0] ||
-    skills[0];
+  // Tab order: CARL | DONUT | ALL (Carl-first HUD default, party-wide access via DONUT & ALL)
+  const ownerTabs: SkillOwnerTab[] = [
+    { id: "carl", label: `CARL (${carlSkills.length})`, count: carlSkills.length, visible: carlSkills.length > 0 },
+    { id: "donut", label: `DONUT (${donutSkills.length})`, count: donutSkills.length, visible: donutSkills.length > 0 },
+    { id: "ALL", label: `ALL (${skills.length})`, count: skills.length, visible: skills.length > 0 },
+  ];
 
-  const hotlistSlots = deriveHotlistPresentation(hotlist, skills, selectedSkill?.skillId);
+  const selectedSkill =
+    (selectedSkillId ? filteredSkills.find((s) => s.skillId === selectedSkillId) : undefined) ||
+    filteredSkills[0];
+
+  const emptyMessage =
+    skills.length === 0
+      ? "No skills recorded at this timeline sequence."
+      : effectiveOwnerFilter === "carl"
+        ? "No skills recorded for Carl at this timeline sequence."
+        : "No skills recorded for Donut at this timeline sequence.";
 
   return {
     skills,
+    displayedSkills: filteredSkills.map(toDerivedSkillEntry),
     filteredSkills,
+    carlCount: carlSkills.length,
+    donutCount: donutSkills.length,
+    totalCount: skills.length,
+    effectiveOwnerFilter,
+    ownerTabs,
+    hasCategorizedSkills,
     categoryFilters,
     selectedSkill,
     selectedSkillView: selectedSkill ? toSelectedSkillView(selectedSkill) : undefined,
-    canAssignSelectedSkill: canAssignSkillToHotlist(selectedSkill),
-    hotlistSlots,
+    emptyMessage,
   };
 }

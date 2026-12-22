@@ -60,6 +60,13 @@ export interface Spell {
   owner: 'carl' | 'donut';
   abilityKind: 'spell';
   acquisitionSource: SpellAcquisitionSource;
+  level?: number;
+  manaCost?: string;
+  castDelay?: string;
+  cooldown?: string;
+  duration?: string;
+  target?: string;
+  description?: string;
 }
 
 /** A sourced crawler roster. It deliberately excludes pets and social groups. */

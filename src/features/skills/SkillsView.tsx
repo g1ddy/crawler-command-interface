@@ -1,159 +1,94 @@
-import { useState } from "react";
+"use client";
+import { useMemo, useState } from "react";
 import type { Skill } from "../../../app/domain/types.ts";
-import { Panel } from "../../shared/ui/Panel.tsx";
-import type { SkillActions } from "../../application/crawler-action-contracts.ts";
-import { deriveSkillsPresentation } from "./skills-presentation.ts";
-import styles from "./SkillsView.module.css";
+import { AbilityWorkspace, abilityInspectorStyles } from "../../shared/ui/AbilityInspector.tsx";
+import { FeatureHeader } from "../../shared/ui/FeatureHeader.tsx";
+import { deriveSkillsPresentation, type SkillOwnerFilter } from "./skills-presentation.ts";
 
-export function SkillsView({
-  skills: rawSkills,
-  hotlist,
-  isLive = true,
-  actions,
-}: {
+export interface SkillsViewProps {
   skills: Skill[];
-  hotlist: string[];
-  isLive?: boolean;
-  actions: SkillActions;
-}) {
-  const [selectedSkillId, setSelectedSkillId] = useState<string | undefined>(undefined);
-  const [filter, setFilter] = useState<string>("ALL SKILLS");
+}
 
-  const presentation = deriveSkillsPresentation(
-    rawSkills,
-    hotlist,
-    filter,
-    selectedSkillId,
+export function SkillsView({ skills: rawSkills }: SkillsViewProps) {
+  const [ownerFilter, setOwnerFilter] = useState<SkillOwnerFilter>("carl");
+  const [categoryFilter, setCategoryFilter] = useState<string>("ALL SKILLS");
+  const [selectedSkillId, setSelectedSkillId] = useState<string | undefined>(undefined);
+
+  const presentation = useMemo(
+    () => deriveSkillsPresentation(rawSkills, categoryFilter, selectedSkillId, ownerFilter),
+    [rawSkills, categoryFilter, selectedSkillId, ownerFilter],
   );
 
-  const {
-    skills,
-    filteredSkills,
-    categoryFilters,
-    selectedSkill,
-    selectedSkillView,
-    canAssignSelectedSkill,
-    hotlistSlots,
-  } = presentation;
+  const ownerFilterOptions = presentation.ownerTabs
+    .filter((tab) => tab.visible)
+    .map((tab) => ({
+      id: tab.id,
+      label: tab.label,
+      active: presentation.effectiveOwnerFilter === tab.id,
+      onSelect: () => setOwnerFilter(tab.id),
+    }));
 
-  const handleAssignHotlist = (hotlistIndex: number) => {
-    if (!isLive || !selectedSkill || !canAssignSelectedSkill) return;
-    actions.assignHotlistSlot(hotlistIndex, selectedSkill.skillId);
-  };
+  const entries = presentation.displayedSkills.map((skill) => ({
+    key: skill.skillId,
+    name: skill.name,
+    subtitle: skill.subtitle,
+    ownerLabel: skill.ownerLabel,
+    ownerTone: skill.ownerTone,
+    trailing: skill.trailing,
+    selected: presentation.selectedSkill?.skillId === skill.skillId,
+    onSelect: () => setSelectedSkillId(skill.skillId),
+  }));
+
+  const selectedView = presentation.selectedSkillView;
+  const selectedBadges = selectedView
+    ? [
+        { label: selectedView.ownerLabel, tone: selectedView.ownerTone },
+        ...(selectedView.rank ? [{ label: selectedView.rank }] : []),
+        ...(selectedView.categoryLabel ? [{ label: selectedView.categoryLabel }] : []),
+      ]
+    : undefined;
+
+  const categoryHeaderSlot = presentation.hasCategorizedSkills ? (
+    <div
+      className={abilityInspectorStyles.secondaryFilters}
+      role="group"
+      aria-label="Filter skills by category"
+    >
+      {presentation.categoryFilters.map((cat) => (
+        <button
+          key={cat.id}
+          type="button"
+          aria-pressed={categoryFilter === cat.id}
+          className={`${abilityInspectorStyles.secondaryFilterButton} ${
+            categoryFilter === cat.id ? abilityInspectorStyles.secondaryFilterActive : ""
+          }`}
+          onClick={() => setCategoryFilter(cat.id)}
+        >
+          {cat.label} ({cat.count})
+        </button>
+      ))}
+    </div>
+  ) : undefined;
 
   return (
-    <section className={styles.viewContent}>
-      <header className={styles.title}>
-        <div>
-          <p className={styles.eyebrow}>ABILITY MANAGEMENT</p>
-          <h1>SKILLS</h1>
-        </div>
-        <b className={styles.titleCount}>{skills.length} ABILITIES DISCOVERED</b>
-      </header>
+    <section className={abilityInspectorStyles.viewContent} aria-label="Acquired skills">
+      <FeatureHeader
+        eyebrow="ABILITY MANAGEMENT"
+        title="SKILLS"
+        filters={ownerFilterOptions}
+        filtersLabel="Filter skills by owner"
+      />
 
-      <div className={styles.skillsGrid}>
-        <Panel title="ABILITY TYPE">
-          <div className={styles.categories}>
-            {categoryFilters.map((cat) => (
-              <button
-                type="button"
-                className={filter === cat.id ? styles.on : ""}
-                onClick={() => setFilter(cat.id)}
-                key={cat.id}
-              >
-                {cat.label}
-                <b>{cat.count}</b>
-              </button>
-            ))}
-          </div>
-        </Panel>
-
-        <Panel title="SKILL LIBRARY">
-          <div className={styles.skillList}>
-            {filteredSkills.map((x) => (
-              <button
-                type="button"
-                className={`${styles.skillItem} ${selectedSkill?.skillId === x.skillId ? styles.selected : ""}`}
-                key={x.skillId}
-                onClick={() => setSelectedSkillId(x.skillId)}
-              >
-                <i>{x.icon || "✦"}</i>
-                <span>
-                  <b>
-                    {x.name}
-                    {x.owner && <small className={styles.ownerBadge}> · {x.owner.toUpperCase()}</small>}
-                  </b>
-                  <small>{x.description || "—"}</small>
-                </span>
-                <em>{x.cooldown || "—"}</em>
-              </button>
-            ))}
-          </div>
-        </Panel>
-
-        {selectedSkillView && (
-          <Panel title="SKILL INSPECTOR" className={styles.inspectorPanel}>
-            <div className={styles.hero}>{selectedSkillView.icon}</div>
-            <h3 className={styles.inspectorTitle}>{selectedSkillView.titleUpper}</h3>
-            <i className={styles.badge}>{selectedSkillView.rank}</i>
-            <i className={`${styles.badge} ${styles.activeTag}`}>
-              {selectedSkillView.categoryLabel}
-            </i>
-            <dl className={styles.details}>
-              {selectedSkillView.ownerLabel && (
-                <div>
-                  <dt>OWNER</dt>
-                  <dd>{selectedSkillView.ownerLabel}</dd>
-                </div>
-              )}
-              <div>
-                <dt>EFFECT</dt>
-                <dd>{selectedSkillView.description}</dd>
-              </div>
-              <div>
-                <dt>COOLDOWN</dt>
-                <dd>{selectedSkillView.cooldown}</dd>
-              </div>
-              {selectedSkillView.modifier && (
-                <div>
-                  <dt>MODIFIER</dt>
-                  <dd>{selectedSkillView.modifier}</dd>
-                </div>
-              )}
-              {selectedSkillView.progressionLabel && (
-                <div>
-                  <dt>PROGRESSION</dt>
-                  <dd>{selectedSkillView.progressionLabel}</dd>
-                </div>
-              )}
-              {selectedSkillView.cost && (
-                <div>
-                  <dt>RESOURCE COST</dt>
-                  <dd>{selectedSkillView.cost}</dd>
-                </div>
-              )}
-            </dl>
-
-            <div className={styles.assignSection}>
-              <p className={styles.eyebrow}>ASSIGN TO HOTLIST SLOT</p>
-              <div className={styles.slotButtons}>
-                {hotlistSlots.map((slot) => (
-                  <button
-                    type="button"
-                    key={slot.slotIndex}
-                    className={`${styles.slotBtn} ${slot.isAssignedToSelectedSkill ? styles.assigned : ""}`}
-                    disabled={!isLive || !canAssignSelectedSkill}
-                    onClick={() => handleAssignHotlist(slot.slotIndex)}
-                    aria-label={`Assign to hotlist slot ${slot.slotNumber}`}
-                  >
-                    Slot #{slot.slotNumber}
-                  </button>
-                ))}
-              </div>
-            </div>
-          </Panel>
-        )}
-      </div>
+      <AbilityWorkspace
+        libraryTitle="SKILL LIBRARY"
+        inspectorTitle="SKILL INSPECTOR"
+        entries={entries}
+        emptyMessage={presentation.emptyMessage}
+        libraryHeaderSlot={categoryHeaderSlot}
+        selectedTitle={selectedView?.name}
+        selectedBadges={selectedBadges}
+        metadataRows={selectedView?.metadataRows}
+      />
     </section>
   );
 }

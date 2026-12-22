@@ -1,71 +1,80 @@
 "use client";
 import { useMemo, useState } from "react";
-import type { Spell } from "../../../app/domain/types";
+import type { CrawlerEvent, Spell } from "../../../app/domain/types";
+import { AbilityWorkspace, abilityInspectorStyles } from "../../shared/ui/AbilityInspector.tsx";
+import { FeatureHeader } from "../../shared/ui/FeatureHeader.tsx";
 import { deriveMagicPresentation, type MagicOwnerFilter } from "./magic-presentation";
-import styles from "./MagicView.module.css";
 
 export interface MagicViewProps {
   spells: readonly Spell[];
+  events?: readonly CrawlerEvent[];
+  selectedSequence?: number;
 }
 
-export function MagicView({ spells }: MagicViewProps) {
-  const [filter, setFilter] = useState<MagicOwnerFilter>("ALL");
+export function MagicView({ spells, events, selectedSequence }: MagicViewProps) {
+  const [filter, setFilter] = useState<MagicOwnerFilter>("carl");
+  const [selectedSpellKey, setSelectedSpellKey] = useState<string | undefined>(undefined);
 
   const presentation = useMemo(
-    () => deriveMagicPresentation({ spells, filter }),
-    [spells, filter],
+    () =>
+      deriveMagicPresentation({
+        spells,
+        filter,
+        selectedSpellKey,
+        events,
+        selectedSequence,
+      }),
+    [spells, filter, selectedSpellKey, events, selectedSequence],
   );
 
-  return (
-    <section className={styles.viewContent} aria-label="Acquired spells">
-      <header className={styles.title}>
-        <div>
-          <p className={styles.eyebrow}>ACQUIRED SPELLS</p>
-          <h1>MAGIC</h1>
-        </div>
-        {presentation.totalCount > 0 && (
-          <div className={styles.filters} role="group" aria-label="Filter spells by owner">
-            {presentation.tabs
-              .filter((tab) => tab.visible)
-              .map((tab) => {
-                const isActive = presentation.effectiveFilter === tab.id;
-                return (
-                  <button
-                    key={tab.id}
-                    type="button"
-                    aria-pressed={isActive}
-                    className={`${styles.filterButton} ${isActive ? styles.filterButtonActive : ""}`}
-                    onClick={() => setFilter(tab.id)}
-                  >
-                    {tab.label}
-                  </button>
-                );
-              })}
-          </div>
-        )}
-      </header>
+  const filterOptions = presentation.tabs
+    .filter((tab) => tab.visible)
+    .map((tab) => ({
+      id: tab.id,
+      label: tab.label,
+      active: presentation.effectiveFilter === tab.id,
+      onSelect: () => setFilter(tab.id),
+    }));
 
-      {presentation.displayedSpells.length > 0 ? (
-        <ul className={styles.roster}>
-          {presentation.displayedSpells.map((spell) => (
-            <li key={spell.key} className={styles.spellCard}>
-              <div className={styles.cardHeader}>
-                <h2 className={styles.spellName}>{spell.name}</h2>
-                <span className={styles.ownerBadge} data-tone={spell.ownerTone}>
-                  {spell.ownerLabel}
-                </span>
-              </div>
-              <p className={styles.sourceRow}>
-                <span className={styles.sourceKind}>{spell.sourceKindLabel}</span>
-                <span aria-hidden="true">·</span>
-                <span className={styles.sourceName}>{spell.sourceName}</span>
-              </p>
-            </li>
-          ))}
-        </ul>
-      ) : (
-        <p className={styles.emptyNotice}>{presentation.emptyMessage}</p>
-      )}
+  const entries = presentation.displayedSpells.map((spell) => ({
+    key: spell.key,
+    name: spell.name,
+    subtitle: `${spell.sourceKindLabel} · ${spell.sourceName}`,
+    ownerLabel: spell.ownerLabel,
+    ownerTone: spell.ownerTone,
+    trailing: spell.levelLabel,
+    selected: presentation.selectedSpell?.key === spell.key,
+    onSelect: () => setSelectedSpellKey(spell.key),
+  }));
+
+  const selectedView = presentation.selectedSpellView;
+
+  return (
+    <section className={abilityInspectorStyles.viewContent} aria-label="Acquired spells">
+      <FeatureHeader
+        eyebrow="ACQUIRED SPELLS"
+        title="MAGIC"
+        filters={filterOptions}
+        filtersLabel="Filter spells by owner"
+      />
+
+      <AbilityWorkspace
+        libraryTitle="SPELL LIBRARY"
+        inspectorTitle="SPELL INSPECTOR"
+        entries={entries}
+        emptyMessage={presentation.emptyMessage}
+        selectedTitle={selectedView?.name}
+        selectedBadges={
+          selectedView
+            ? [
+                { label: selectedView.ownerLabel, tone: selectedView.ownerTone },
+                { label: selectedView.sourceKindLabel.toUpperCase() },
+              ]
+            : undefined
+        }
+        metadataRows={selectedView?.metadataRows}
+        provenanceNote={selectedView?.provenanceNote}
+      />
     </section>
   );
 }

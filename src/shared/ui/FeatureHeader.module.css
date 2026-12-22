@@ -1,0 +1,65 @@
+.header {
+  display: flex;
+  align-items: flex-end;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: var(--hud-space-md);
+}
+
+.headingGroup {
+  min-inline-size: 0;
+}
+
+.eyebrow {
+  font-family: var(--hud-font-mono);
+  font-size: var(--hud-label-compact);
+  letter-spacing: 0.1em;
+  color: var(--hud-text-subdued);
+  margin: 0 0 var(--hud-space-2xs);
+  text-transform: uppercase;
+}
+
+.title {
+  font-size: clamp(1.5rem, 4cqi, 2.25rem);
+  color: var(--hud-text-primary);
+  margin: 0;
+}
+
+.controls {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: var(--hud-space-sm);
+}
+
+.filters {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--hud-space-xs);
+}
+
+.filterButton {
+  font-family: var(--hud-font-mono);
+  font-variant-numeric: tabular-nums;
+  font-size: var(--text-xs);
+  letter-spacing: 0.06em;
+  color: var(--hud-text-secondary);
+  background: var(--hud-panel-bg);
+  border: 1px solid var(--hud-border-subtle);
+  border-radius: var(--hud-radius-sm);
+  padding: var(--hud-space-xs) var(--hud-space-sm);
+  min-block-size: 2.75rem;
+  cursor: pointer;
+}
+
+.filterButton:hover {
+  border-color: var(--hud-border-active);
+  color: var(--hud-text-primary);
+}
+
+.filterButtonActive {
+  background: var(--hud-panel-sunken-bg);
+  border-color: var(--hud-border-accent);
+  color: var(--hud-text-primary);
+  font-weight: 700;
+}

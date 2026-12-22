@@ -86,12 +86,13 @@ test("deriveHotlistPresentation maps hotlist slots to skills", () => {
   assert.equal(slots[2].skill?.name, "Tough Skin");
 });
 
-test("deriveSkillsPresentation compiles full presentation state and exposes skill ownership without fabrication", () => {
+test("deriveSkillsPresentation defaults to CARL with CARL | DONUT | ALL order and hides empty categories", () => {
   const skillsWithOwnership = [
     {
       skillId: "sk-carl-1",
-      name: "Cesta Punta",
+      name: "Backfire",
       owner: "carl",
+      levelsGained: 5,
     },
     {
       skillId: "sk-donut-1",
@@ -99,50 +100,37 @@ test("deriveSkillsPresentation compiles full presentation state and exposes skil
       owner: "donut",
     },
     {
-      skillId: "sk-unknown-owner",
-      name: "Generic Utility",
+      skillId: "sk-legacy",
+      name: "Cesta Punta",
     },
   ];
 
-  const presentation = deriveSkillsPresentation(skillsWithOwnership, [], "ALL SKILLS", "sk-carl-1");
+  const defaultView = deriveSkillsPresentation(skillsWithOwnership);
+  assert.equal(defaultView.effectiveOwnerFilter, "carl");
+  assert.equal(defaultView.hasCategorizedSkills, false);
+  assert.deepEqual(
+    defaultView.ownerTabs.map((t) => t.id),
+    ["carl", "donut", "ALL"],
+  );
+  assert.deepEqual(
+    defaultView.displayedSkills.map((s) => s.name),
+    ["Backfire", "Cesta Punta"],
+  );
+  assert.equal(defaultView.selectedSkillView?.progressionLabel, "+5 levels");
 
-  assert.equal(presentation.skills.length, 3);
-  assert.equal(presentation.skills[0].owner, "carl");
-  assert.equal(presentation.skills[1].owner, "donut");
-  assert.equal(presentation.skills[2].owner, undefined);
+  const donutView = deriveSkillsPresentation(skillsWithOwnership, "ALL SKILLS", undefined, "donut");
+  assert.equal(donutView.effectiveOwnerFilter, "donut");
+  assert.deepEqual(
+    donutView.displayedSkills.map((s) => s.name),
+    ["Scutelliphily"],
+  );
+
+  const allView = deriveSkillsPresentation(skillsWithOwnership, "ALL SKILLS", undefined, "ALL");
+  assert.equal(allView.effectiveOwnerFilter, "ALL");
+  assert.equal(allView.displayedSkills.length, 3);
 });
 
-test("isLive mutation gating disables hotlist assignment during replay", () => {
-  let assignedSlot = null;
-  const mockActions = {
-    assignHotlistSlot: (slotIndex, skillId) => {
-      assignedSlot = { slotIndex, skillId };
-    },
-  };
-
-  const handleAssignHotlist = (isLive, selectedSkill, slotIndex) => {
-    if (!isLive || !selectedSkill) return false;
-    mockActions.assignHotlistSlot(slotIndex, selectedSkill.skillId);
-    return true;
-  };
-
-  const selectedSkill = mockSkills[0];
-
-  // 1. Live + selected skill -> assignment succeeds
-  const liveResult = handleAssignHotlist(true, selectedSkill, 0);
-  assert.equal(liveResult, true);
-  assert.deepEqual(assignedSlot, { slotIndex: 0, skillId: "sk-1" });
-
-  assignedSlot = null;
-
-  // 2. Replay (isLive = false) + selected skill -> assignment disabled / rejected
-  const replayResult = handleAssignHotlist(false, selectedSkill, 0);
-  assert.equal(replayResult, false);
-  assert.equal(assignedSlot, null);
-});
-
-
-test("hotlist assignment permits Carl and legacy skills but rejects Donut-owned skills", () => {
+test("hotlist assignment helper permits Carl and legacy skills but rejects Donut-owned skills", () => {
   assert.equal(canAssignSkillToHotlist({ skillId: "carl-skill", name: "Cesta Punta", owner: "carl" }), true);
   assert.equal(canAssignSkillToHotlist({ skillId: "legacy-skill", name: "Existing Skill" }), true);
   assert.equal(canAssignSkillToHotlist({ skillId: "donut-skill", name: "Scutelliphily", owner: "donut" }), false);
