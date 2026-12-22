@@ -2981,6 +2981,34 @@
                       "$ref": "#/$defs/id"
                     }
                   }
+                },
+                "level": {
+                  "type": "integer",
+                  "minimum": 1
+                },
+                "manaCost": {
+                  "type": "string",
+                  "minLength": 1
+                },
+                "castDelay": {
+                  "type": "string",
+                  "minLength": 1
+                },
+                "cooldown": {
+                  "type": "string",
+                  "minLength": 1
+                },
+                "duration": {
+                  "type": "string",
+                  "minLength": 1
+                },
+                "target": {
+                  "type": "string",
+                  "minLength": 1
+                },
+                "description": {
+                  "type": "string",
+                  "minLength": 1
                 }
               }
             }

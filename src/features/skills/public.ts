@@ -6,7 +6,11 @@ export {
   canAssignSkillToHotlist,
   SKILLS_CATEGORY_FILTERS,
   type SkillsPresentation,
+  type DerivedSkillEntry,
   type SelectedSkillView,
+  type SkillMetadataRow,
+  type SkillOwnerFilter,
+  type SkillOwnerTab,
   type HotlistSlotPresentation,
   type CategoryFilterPresentation,
 } from "./skills-presentation.ts";

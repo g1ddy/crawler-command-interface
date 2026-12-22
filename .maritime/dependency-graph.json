@@ -2646,6 +2646,8 @@
         "src/features/inventory/InventoryView.tsx",
         "src/features/inventory/provenance/ItemProvenanceDrawer.tsx",
         "src/features/magic/MagicView.tsx",
+        "src/shared/ui/AbilityInspector.tsx",
+        "src/shared/ui/FeatureHeader.tsx",
         "src/features/party/PartyView.tsx",
         "src/features/pet/PetView.tsx",
         "src/features/quests/QuestsView.tsx",
@@ -2702,7 +2704,6 @@
         "src/features/inventory/InventoryView.tsx",
         "src/features/inventory/equipment/EquipmentView.tsx",
         "src/features/inventory/ItemInspector.tsx",
-        "src/features/skills/SkillsView.tsx",
         "src/shell/adapters/useCrawlerSession.ts",
         "src/application/crawler-session-controller.ts",
         "src/application/crawler-actions.ts"
@@ -3500,6 +3501,7 @@
         "src/features/magic/magic-presentation.ts",
         "src/features/party/party-presentation.ts",
         "src/features/quests/quests-presentation.ts",
+        "src/features/skills/skills-presentation.ts",
         "src/shell/hud/hud-composition.ts"
       ],
       "orphan": false
@@ -4062,11 +4064,11 @@
         "src/features/inventory/InventoryCategories.tsx",
         "src/features/inventory/InventoryItemBrowser.tsx",
         "src/features/inventory/ItemInspector.tsx",
+        "src/shared/ui/AbilityInspector.tsx",
         "src/features/notifications/NotificationsView.tsx",
         "src/features/party/PartyView.tsx",
         "src/features/pet/PetView.tsx",
         "src/features/ratings/RatingsView.tsx",
-        "src/features/skills/SkillsView.tsx",
         "src/features/floor/FloorRules.tsx"
       ],
       "orphan": false
@@ -6893,8 +6895,8 @@
           "exoticallyRequired": false,
           "followable": true,
           "moduleSystem": "es6",
-          "module": "./magic-presentation",
-          "resolved": "src/features/magic/magic-presentation.ts",
+          "module": "../../shared/ui/AbilityInspector.tsx",
+          "resolved": "src/shared/ui/AbilityInspector.tsx",
           "valid": true,
           "matchesDoNotFollow": false
         },
@@ -6908,10 +6910,27 @@
           ],
           "dynamic": false,
           "exoticallyRequired": false,
-          "followable": false,
+          "followable": true,
           "moduleSystem": "es6",
-          "module": "./MagicView.module.css",
-          "resolved": "src/features/magic/MagicView.module.css",
+          "module": "../../shared/ui/FeatureHeader.tsx",
+          "resolved": "src/shared/ui/FeatureHeader.tsx",
+          "valid": true,
+          "matchesDoNotFollow": false
+        },
+        {
+          "circular": false,
+          "coreModule": false,
+          "couldNotResolve": false,
+          "dependencyTypes": [
+            "local",
+            "import"
+          ],
+          "dynamic": false,
+          "exoticallyRequired": false,
+          "followable": true,
+          "moduleSystem": "es6",
+          "module": "./magic-presentation",
+          "resolved": "src/features/magic/magic-presentation.ts",
           "valid": true,
           "matchesDoNotFollow": false
         },
@@ -6939,11 +6958,137 @@
       "orphan": false
     },
     {
-      "source": "src/features/magic/MagicView.module.css",
+      "source": "src/shared/ui/AbilityInspector.tsx",
+      "valid": true,
+      "dependencies": [
+        {
+          "circular": false,
+          "coreModule": false,
+          "couldNotResolve": false,
+          "dependencyTypes": [
+            "local",
+            "import"
+          ],
+          "dynamic": false,
+          "exoticallyRequired": false,
+          "followable": false,
+          "moduleSystem": "es6",
+          "module": "./AbilityInspector.module.css",
+          "resolved": "src/shared/ui/AbilityInspector.module.css",
+          "valid": true,
+          "matchesDoNotFollow": false
+        },
+        {
+          "circular": false,
+          "coreModule": false,
+          "couldNotResolve": false,
+          "dependencyTypes": [
+            "local",
+            "import"
+          ],
+          "dynamic": false,
+          "exoticallyRequired": false,
+          "followable": true,
+          "moduleSystem": "es6",
+          "module": "./Panel.tsx",
+          "resolved": "src/shared/ui/Panel.tsx",
+          "valid": true,
+          "matchesDoNotFollow": false
+        },
+        {
+          "circular": false,
+          "coreModule": false,
+          "couldNotResolve": false,
+          "dependencyTypes": [
+            "npm",
+            "type-only",
+            "import"
+          ],
+          "dynamic": false,
+          "exoticallyRequired": false,
+          "followable": false,
+          "moduleSystem": "es6",
+          "module": "react",
+          "resolved": "node_modules/react/index.js",
+          "valid": true,
+          "matchesDoNotFollow": true
+        }
+      ],
+      "dependents": [
+        "src/features/magic/MagicView.tsx",
+        "src/features/skills/SkillsView.tsx"
+      ],
+      "orphan": false
+    },
+    {
+      "source": "src/shared/ui/AbilityInspector.module.css",
       "valid": true,
       "dependencies": [],
       "dependents": [
-        "src/features/magic/MagicView.tsx"
+        "src/shared/ui/AbilityInspector.tsx"
+      ],
+      "coreModule": false,
+      "couldNotResolve": false,
+      "orphan": false,
+      "followable": false,
+      "matchesDoNotFollow": false,
+      "dependencyTypes": [
+        "local",
+        "import"
+      ]
+    },
+    {
+      "source": "src/shared/ui/FeatureHeader.tsx",
+      "valid": true,
+      "dependencies": [
+        {
+          "circular": false,
+          "coreModule": false,
+          "couldNotResolve": false,
+          "dependencyTypes": [
+            "local",
+            "import"
+          ],
+          "dynamic": false,
+          "exoticallyRequired": false,
+          "followable": false,
+          "moduleSystem": "es6",
+          "module": "./FeatureHeader.module.css",
+          "resolved": "src/shared/ui/FeatureHeader.module.css",
+          "valid": true,
+          "matchesDoNotFollow": false
+        },
+        {
+          "circular": false,
+          "coreModule": false,
+          "couldNotResolve": false,
+          "dependencyTypes": [
+            "npm",
+            "type-only",
+            "import"
+          ],
+          "dynamic": false,
+          "exoticallyRequired": false,
+          "followable": false,
+          "moduleSystem": "es6",
+          "module": "react",
+          "resolved": "node_modules/react/index.js",
+          "valid": true,
+          "matchesDoNotFollow": true
+        }
+      ],
+      "dependents": [
+        "src/features/magic/MagicView.tsx",
+        "src/features/skills/SkillsView.tsx"
+      ],
+      "orphan": false
+    },
+    {
+      "source": "src/shared/ui/FeatureHeader.module.css",
+      "valid": true,
+      "dependencies": [],
+      "dependents": [
+        "src/shared/ui/FeatureHeader.tsx"
       ],
       "coreModule": false,
       "couldNotResolve": false,
@@ -7897,15 +8042,14 @@
           "couldNotResolve": false,
           "dependencyTypes": [
             "local",
-            "type-only",
             "import"
           ],
           "dynamic": false,
           "exoticallyRequired": false,
           "followable": true,
           "moduleSystem": "es6",
-          "module": "../../application/crawler-action-contracts.ts",
-          "resolved": "src/application/crawler-action-contracts.ts",
+          "module": "../../shared/ui/AbilityInspector.tsx",
+          "resolved": "src/shared/ui/AbilityInspector.tsx",
           "valid": true,
           "matchesDoNotFollow": false
         },
@@ -7921,8 +8065,8 @@
           "exoticallyRequired": false,
           "followable": true,
           "moduleSystem": "es6",
-          "module": "../../shared/ui/Panel.tsx",
-          "resolved": "src/shared/ui/Panel.tsx",
+          "module": "../../shared/ui/FeatureHeader.tsx",
+          "resolved": "src/shared/ui/FeatureHeader.tsx",
           "valid": true,
           "matchesDoNotFollow": false
         },
@@ -7940,23 +8084,6 @@
           "moduleSystem": "es6",
           "module": "./skills-presentation.ts",
           "resolved": "src/features/skills/skills-presentation.ts",
-          "valid": true,
-          "matchesDoNotFollow": false
-        },
-        {
-          "circular": false,
-          "coreModule": false,
-          "couldNotResolve": false,
-          "dependencyTypes": [
-            "local",
-            "import"
-          ],
-          "dynamic": false,
-          "exoticallyRequired": false,
-          "followable": false,
-          "moduleSystem": "es6",
-          "module": "./SkillsView.module.css",
-          "resolved": "src/features/skills/SkillsView.module.css",
           "valid": true,
           "matchesDoNotFollow": false
         },
@@ -7984,23 +8111,6 @@
       "orphan": false
     },
     {
-      "source": "src/features/skills/SkillsView.module.css",
-      "valid": true,
-      "dependencies": [],
-      "dependents": [
-        "src/features/skills/SkillsView.tsx"
-      ],
-      "coreModule": false,
-      "couldNotResolve": false,
-      "orphan": false,
-      "followable": false,
-      "matchesDoNotFollow": false,
-      "dependencyTypes": [
-        "local",
-        "import"
-      ]
-    },
-    {
       "source": "src/features/skills/skills-presentation.ts",
       "valid": true,
       "dependencies": [
@@ -8019,6 +8129,24 @@
           "moduleSystem": "es6",
           "module": "../../../app/domain/types.ts",
           "resolved": "app/domain/types.ts",
+          "valid": true,
+          "matchesDoNotFollow": false
+        },
+        {
+          "circular": false,
+          "coreModule": false,
+          "couldNotResolve": false,
+          "dependencyTypes": [
+            "local",
+            "type-only",
+            "import"
+          ],
+          "dynamic": false,
+          "exoticallyRequired": false,
+          "followable": true,
+          "moduleSystem": "es6",
+          "module": "../../presentation/semantic/public.ts",
+          "resolved": "src/presentation/semantic/public.ts",
           "valid": true,
           "matchesDoNotFollow": false
         }
@@ -9965,8 +10093,8 @@
     "error": 0,
     "ignore": 0,
     "info": 0,
-    "totalCruised": 179,
-    "totalDependenciesCruised": 439,
+    "totalCruised": 181,
+    "totalDependenciesCruised": 445,
     "violations": [],
     "warn": 0,
     "optionsUsed": {

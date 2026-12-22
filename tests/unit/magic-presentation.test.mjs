@@ -17,6 +17,7 @@ test("deriveMagicPresentation returns a clear empty state when no spells are acq
   assert.equal(presentation.donutCount, 0);
   assert.deepEqual(presentation.displayedSpells, []);
   assert.equal(presentation.effectiveFilter, "ALL");
+  assert.equal(presentation.selectedSpellView, undefined);
   assert.equal(
     presentation.emptyMessage,
     "No acquired spells recorded at this timeline sequence.",
@@ -38,7 +39,10 @@ test("deriveMagicPresentation exposes all 6 authored spells at their replay boun
     const event = findEvent(eventId);
 
     const beforeState = projectState(compiledTimeline, event.sequence - 1);
-    const beforePresentation = deriveMagicPresentation({ spells: beforeState.spells });
+    const beforePresentation = deriveMagicPresentation({
+      spells: beforeState.spells,
+      filter: "ALL",
+    });
     assert.equal(beforePresentation.totalCount, i, `Before ${eventId}, expected ${i} spells`);
     assert.equal(
       beforePresentation.displayedSpells.some((s) => s.name === name),
@@ -47,7 +51,15 @@ test("deriveMagicPresentation exposes all 6 authored spells at their replay boun
     );
 
     const atState = projectState(compiledTimeline, event.sequence);
-    const atPresentation = deriveMagicPresentation({ spells: atState.spells });
+    const atPresentation = deriveMagicPresentation({
+      spells: atState.spells,
+      filter: "ALL",
+      selectedSpellKey: atState.spells.at(-1)
+        ? `${atState.spells.at(-1).spellId}:${atState.spells.at(-1).owner}`
+        : undefined,
+      events: compiledTimeline.events,
+      selectedSequence: event.sequence,
+    });
     assert.equal(atPresentation.totalCount, i + 1, `At ${eventId}, expected ${i + 1} spells`);
 
     const added = atPresentation.displayedSpells.at(-1);
@@ -55,34 +67,39 @@ test("deriveMagicPresentation exposes all 6 authored spells at their replay boun
     assert.equal(added?.ownerLabel, ownerLabel);
     assert.equal(added?.sourceKindLabel, sourceKindLabel);
     assert.equal(added?.sourceName, sourceName);
+    assert.ok(atPresentation.selectedSpellView?.provenanceNote?.includes(event.summary));
   }
 });
 
-test("deriveMagicPresentation shows both owners by default and falls back safely on replay", () => {
+test("deriveMagicPresentation defaults to CARL with CARL | DONUT | ALL tab order and replay-safe fallback", () => {
   const firstSpell = findEvent("evt-f1-basic-healing-spell");
   const lastSpell = findEvent("evt-f3-wisp-armor-spell-granted");
 
   const finalState = projectState(compiledTimeline, lastSpell.sequence);
-  const allView = deriveMagicPresentation({ spells: finalState.spells });
-  assert.equal(allView.effectiveFilter, "ALL");
-  assert.equal(allView.totalCount, 6);
-  assert.equal(allView.carlCount, 3);
-  assert.equal(allView.donutCount, 3);
-  assert.equal(allView.displayedSpells.length, 6);
-
-  const carlOnly = deriveMagicPresentation({ spells: finalState.spells, filter: "carl" });
-  assert.equal(carlOnly.effectiveFilter, "carl");
+  const defaultView = deriveMagicPresentation({ spells: finalState.spells });
+  assert.equal(defaultView.effectiveFilter, "carl");
+  assert.equal(defaultView.totalCount, 6);
+  assert.equal(defaultView.carlCount, 3);
+  assert.equal(defaultView.donutCount, 3);
   assert.deepEqual(
-    carlOnly.displayedSpells.map((s) => s.name),
+    defaultView.tabs.map((t) => t.id),
+    ["carl", "donut", "ALL"],
+  );
+  assert.deepEqual(
+    defaultView.displayedSpells.map((s) => s.name),
     ["Basic healing spell", "Protective Shell", "Wisp Armor"],
   );
 
-  const donutOnly = deriveMagicPresentation({ spells: finalState.spells, filter: "donut" });
-  assert.equal(donutOnly.effectiveFilter, "donut");
+  const donutView = deriveMagicPresentation({ spells: finalState.spells, filter: "donut" });
+  assert.equal(donutView.effectiveFilter, "donut");
   assert.deepEqual(
-    donutOnly.displayedSpells.map((s) => s.name),
+    donutView.displayedSpells.map((s) => s.name),
     ["Puddle Jumper", "Second Chance", "Clockwork Triplicate"],
   );
+
+  const allView = deriveMagicPresentation({ spells: finalState.spells, filter: "ALL" });
+  assert.equal(allView.effectiveFilter, "ALL");
+  assert.equal(allView.displayedSpells.length, 6);
 
   // Scrubbed to seq 35 (only Carl has a spell): requesting "donut" falls back to "ALL"
   const earlyState = projectState(compiledTimeline, firstSpell.sequence);
@@ -92,8 +109,49 @@ test("deriveMagicPresentation shows both owners by default and falls back safely
   assert.equal(earlyFallback.displayedSpells[0].ownerLabel, "CARL");
 });
 
+test("Spell Inspector renders sourced canon fields and marks unestablished fields as Unstated", () => {
+  const presentation = deriveMagicPresentation({
+    filter: "ALL",
+    spells: [
+      {
+        spellId: "spell-puddle-jumper",
+        name: "Puddle Jumper",
+        owner: "donut",
+        abilityKind: "spell",
+        acquisitionSource: { kind: "loot-box", name: "Post-Juicer loot boxes" },
+        level: 5,
+        manaCost: "20 MP",
+        castDelay: "2s",
+        cooldown: "5 hours",
+      },
+      {
+        spellId: "spell-basic-healing",
+        name: "Basic healing spell",
+        owner: "carl",
+        abilityKind: "spell",
+        acquisitionSource: { kind: "crawler-menu", name: "Magic menu tutorial" },
+      },
+    ],
+    selectedSpellKey: "spell-puddle-jumper:donut",
+  });
+
+  const rows = Object.fromEntries(
+    presentation.selectedSpellView.metadataRows.map((row) => [row.label, row]),
+  );
+  assert.equal(rows["LEVEL"].value, "Level 5");
+  assert.equal(rows["LEVEL"].unstated, false);
+  assert.equal(rows["MANA COST"].value, "20 MP");
+  assert.equal(rows["CAST DELAY"].value, "2s");
+  assert.equal(rows["COOLDOWN"].value, "5 hours");
+  assert.equal(rows["DURATION"].value, "Unstated");
+  assert.equal(rows["DURATION"].unstated, true);
+  assert.equal(rows["EFFECT"].value, "Unstated");
+  assert.equal(rows["EFFECT"].unstated, true);
+});
+
 test("deriveMagicPresentation preserves distinct keys when the same spell is owned by both Carl and Donut", () => {
   const presentation = deriveMagicPresentation({
+    filter: "ALL",
     spells: [
       {
         spellId: "spell-second-chance",
