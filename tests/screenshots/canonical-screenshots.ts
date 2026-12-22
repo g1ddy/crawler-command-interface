@@ -11,6 +11,7 @@ export const SCREENSHOTS = {
   inventory: "screenshot-inventory.png",
   awards: "screenshot-awards.png",
   skills: "screenshot-skills.png",
+  magic: "screenshot-magic.png",
   crawlerStats: "screenshot-crawler-stats.png",
   crawlerHealth: "screenshot-crawler-health.png",
   ratings: "screenshot-ratings.png",

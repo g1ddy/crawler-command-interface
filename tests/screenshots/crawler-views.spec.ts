@@ -10,7 +10,7 @@ async function preparePage(page: Page) {
   await page.evaluate(async () => { await document.fonts.ready; window.scrollTo(0, 0); });
 }
 
-async function selectTopLevelTab(page: Page, name: "CRAWLER" | "INVENTORY" | "SKILLS" | "QUESTS" | "RATINGS" | "PARTY" | "PET" | "NOTIFICATIONS") {
+async function selectTopLevelTab(page: Page, name: "CRAWLER" | "INVENTORY" | "SKILLS" | "MAGIC" | "QUESTS" | "RATINGS" | "PARTY" | "PET" | "NOTIFICATIONS") {
   const navigation = page.getByRole("navigation", { name: "Main Navigation" });
   const tab = navigation.getByRole("button", { name, exact: true });
   await tab.click();
@@ -53,6 +53,7 @@ test("export top-level Crawler tab", async ({ page }) => { await selectCrawlerSu
 test("export top-level Inventory tab", async ({ page }) => { await selectTopLevelTab(page, "INVENTORY"); await expect(page.getByRole("heading", { name: "INVENTORY", exact: true })).toBeVisible(); await expect(page.getByRole("button", { name: /^ALL ITEMS\b/ })).toHaveClass(/on/); await expect(page.getByRole("textbox", { name: "Search items" })).toBeVisible(); await capture(page, "inventory"); });
 test("export Inventory Awards and Boxes at the sourced award sequence", async ({ page }) => { await enterReplayByScrubbing(page); await page.getByRole("slider", { name: "Selected timeline sequence" }).fill("13"); await selectTopLevelTab(page, "INVENTORY"); await page.getByRole("button", { name: /^AWARDS \/ BOXES\b/ }).click(); await expect(page.getByText("AWARD LEDGER", { exact: true })).toBeVisible(); await expect(page.getByLabel("Silver Adventurer Box award", { exact: true })).toBeVisible(); await expect(page.getByLabel("Bronze Weapon Box award", { exact: true })).toBeVisible(); await capture(page, "awards"); });
 test("export top-level Skills tab", async ({ page }) => { await selectTopLevelTab(page, "SKILLS"); await expect(page.getByRole("heading", { name: "SKILLS", exact: true })).toBeVisible(); await expect(page.getByText("SKILL LIBRARY", { exact: true })).toBeVisible(); await capture(page, "skills"); });
+test("export top-level Magic tab", async ({ page }) => { await selectTopLevelTab(page, "MAGIC"); await expect(page.getByRole("heading", { name: "MAGIC", exact: true })).toBeVisible(); await expect(page.getByText("SPELL LIBRARY", { exact: true })).toBeVisible(); await expect(page.getByText("SPELL INSPECTOR", { exact: true })).toBeVisible(); await capture(page, "magic"); });
 
 test("renders Quests from an isolated noncanonical fixture without publishing a canonical screenshot", async ({ page }) => {
   await page.evaluate(() => {

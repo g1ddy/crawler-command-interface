@@ -235,9 +235,13 @@ export function deriveSkillsPresentation(
   const emptyMessage =
     skills.length === 0
       ? "No skills recorded at this timeline sequence."
-      : effectiveOwnerFilter === "carl"
-        ? "No skills recorded for Carl at this timeline sequence."
-        : "No skills recorded for Donut at this timeline sequence.";
+      : effectiveCategoryFilter !== "ALL SKILLS" && ownerScopedSkills.length > 0
+        ? `No skills match the ${effectiveCategoryFilter} filter at this timeline sequence.`
+        : effectiveOwnerFilter === "carl"
+          ? "No skills recorded for Carl at this timeline sequence."
+          : effectiveOwnerFilter === "donut"
+            ? "No skills recorded for Donut at this timeline sequence."
+            : "No skills recorded at this timeline sequence.";
 
   return {
     skills,

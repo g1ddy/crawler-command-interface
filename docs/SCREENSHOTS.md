@@ -14,9 +14,8 @@ Canonical screenshots obey the same source-honesty rule as the application: a do
 Root navigation and feature availability are strictly capability-driven based on projected state at the selected sequence:
 
 - **Baseline Destinations**: Crawler, Inventory, and Skills are available across all sequence checkpoints.
-- **Conditional Destinations**: Ratings, Party, Notifications, Quests, and future domains become navigable only when projected state contains non-empty supported data at the active sequence.
+- **Conditional Destinations**: Magic, Quests, Ratings, Party, Pet, Notifications, and future domains become navigable only when projected state contains non-empty supported data at the active sequence.
 - **Replay Boundary Enforcement**: When scrubbing backward before a domain's activation boundary, its navigation entry disappears and active selection safely resolves to Crawler.
-- **Unnavigable Modeled Domains**: Domains like Magic are partially modeled for replay (projecting spell identity, owner, and acquisition source without mechanics) but remain intentionally unnavigable until supported management behavior is introduced.
 
 ## Top-level views
 
@@ -32,6 +31,10 @@ Awards and Boxes appear only after an explicit, source-backed award-to-inventory
 
 ### Skills
 ![Skills view](images/screenshot-skills.png)
+
+### Magic
+Magic appears only after the first sourced spell grant and presents acquired spells and their acquisition sources in a read-only Library + Inspector layout without inventing unestablished mechanics.
+![Magic view](images/screenshot-magic.png)
 
 ### Ratings
 Broadcast-domain observations are presented in canon-aligned Ratings groups without renaming the underlying data model.

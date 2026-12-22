@@ -130,6 +130,28 @@ test("deriveSkillsPresentation defaults to CARL with CARL | DONUT | ALL order an
   assert.equal(allView.displayedSkills.length, 3);
 });
 
+test("deriveSkillsPresentation reports a category-aware empty state when a category filter has zero matches", () => {
+  const activeOnlySkills = [
+    { skillId: "sk-1", name: "Power Slash", owner: "carl", category: "combat" },
+    { skillId: "sk-2", name: "Sprint", owner: "donut", category: "utility" },
+  ];
+
+  const allPassiveMiss = deriveSkillsPresentation(activeOnlySkills, "PASSIVE", undefined, "ALL");
+  assert.equal(allPassiveMiss.displayedSkills.length, 0);
+  assert.equal(
+    allPassiveMiss.emptyMessage,
+    "No skills match the PASSIVE filter at this timeline sequence.",
+  );
+  assert.doesNotMatch(allPassiveMiss.emptyMessage, /Donut/i);
+
+  const carlUtilityMiss = deriveSkillsPresentation(activeOnlySkills, "UTILITY", undefined, "carl");
+  assert.equal(carlUtilityMiss.displayedSkills.length, 0);
+  assert.equal(
+    carlUtilityMiss.emptyMessage,
+    "No skills match the UTILITY filter at this timeline sequence.",
+  );
+});
+
 test("hotlist assignment helper permits Carl and legacy skills but rejects Donut-owned skills", () => {
   assert.equal(canAssignSkillToHotlist({ skillId: "carl-skill", name: "Cesta Punta", owner: "carl" }), true);
   assert.equal(canAssignSkillToHotlist({ skillId: "legacy-skill", name: "Existing Skill" }), true);
