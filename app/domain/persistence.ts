@@ -29,14 +29,12 @@ interface PersistedTimelineEnvelope {
  * (ignoring volatile createdAt/updatedAt metadata timestamps).
  */
 export function computeTimelineRevision(doc: CrawlerTimelineDocument): string {
+  const { createdAt: _createdAt, updatedAt: _updatedAt, ...stableTimeline } = doc.timeline ?? {};
+  void _createdAt;
+  void _updatedAt;
   const canonicalPayload = JSON.stringify({
-    schemaVersion: doc.schemaVersion,
-    timelineId: doc.timeline?.id,
-    floors: doc.floors ?? [],
-    initialState: doc.initialState ?? {},
-    events: doc.events ?? [],
-    observations: doc.observations ?? [],
-    countdowns: doc.countdowns ?? [],
+    ...doc,
+    timeline: stableTimeline,
   });
 
   // Dual 32-bit FNV-1a hashes to produce a compact 16-hex-char fingerprint without Node crypto.

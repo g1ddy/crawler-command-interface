@@ -392,18 +392,21 @@ test("persistent masthead hierarchy enforces exact 2-row responsibilities", asyn
 test("deliberately long floor title truncates without pushing notification attention off-screen or causing document overflow", async ({ page }) => {
   await page.setViewportSize({ width: 360, height: 844 });
 
-  await page.addInitScript((timelineDoc) => {
+  const longFloorTitle =
+    "EXTREMELY LONG OVERLOOK CITY SECTOR 99 UNDERGROUND COMPLEX BOUNDARY AREA";
+
+  await page.addInitScript(({ timelineDoc, title }) => {
     try {
       const doc = JSON.parse(JSON.stringify(timelineDoc));
+      doc.timeline.id = "tl-e2e-long-floor-title";
       if (doc.floors && doc.floors.length > 0) {
-        doc.floors[0].title =
-          "EXTREMELY LONG OVERLOOK CITY SECTOR 99 UNDERGROUND COMPLEX BOUNDARY AREA";
+        doc.floors[0].title = title;
       }
       localStorage.setItem("crawler_timeline_doc_v2", JSON.stringify(doc));
     } catch (e) {
       console.error(e);
     }
-  }, compiledTimeline);
+  }, { timelineDoc: compiledTimeline, title: longFloorTitle });
 
   await page.goto(pagesPath);
 
@@ -414,6 +417,7 @@ test("deliberately long floor title truncates without pushing notification atten
 
   const persistentHud = page.locator('[data-hud-composition="persistent"]');
   await expect(persistentHud).toBeVisible();
+  await expect(persistentHud).toContainText(longFloorTitle);
 
   // Row 1: Bell button with count badge remains visible on right
   const bell = persistentHud.getByTestId("notification-bell");

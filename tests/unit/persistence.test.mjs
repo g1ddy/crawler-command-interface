@@ -173,6 +173,23 @@ test("computeTimelineRevision is deterministic across timestamps and changes whe
   };
   const revChanged = computeTimelineRevision(withDifferentEvents);
   assert.notEqual(revA, revChanged);
+
+  const withDifferentSourceTitle = {
+    ...compiledTimeline,
+    sources: compiledTimeline.sources.map((source, idx) =>
+      idx === 0 ? { ...source, title: `${source.title} (Revised)` } : source,
+    ),
+  };
+  assert.notEqual(revA, computeTimelineRevision(withDifferentSourceTitle));
+
+  const withDifferentTimelineTitle = {
+    ...compiledTimeline,
+    timeline: {
+      ...compiledTimeline.timeline,
+      title: `${compiledTimeline.timeline.title} (Revised)`,
+    },
+  };
+  assert.notEqual(revA, computeTimelineRevision(withDifferentTimelineTitle));
 });
 
 test("LocalDeviceStorageAdapter busts stale canonical caches (both legacy unwrapped and mismatched revisions) while preserving current and custom timelines", () => {
