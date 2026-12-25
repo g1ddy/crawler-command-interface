@@ -9,14 +9,74 @@ export interface TimelinePersistenceAdapter {
 }
 
 export const DEFAULT_STORAGE_KEY = 'crawler_timeline_doc_v2';
+export const STORAGE_ENVELOPE_FORMAT = 'crawler-timeline-cache/v1';
+
+export interface LocalStorageAdapterOptions {
+  /** Revision hash of the shipped canonical timeline. When set, stale cached canonical copies are auto-cleared. */
+  expectedBaselineRevision?: string;
+  /** Timeline ID of the shipped canonical timeline so user-imported custom timelines are preserved across deploys. */
+  canonicalTimelineId?: string;
+}
+
+interface PersistedTimelineEnvelope {
+  storageFormat: typeof STORAGE_ENVELOPE_FORMAT;
+  baselineRevision?: string;
+  document: CrawlerTimelineDocument;
+}
+
+/**
+ * Computes a fast, deterministic, browser-safe revision fingerprint for a compiled timeline
+ * (ignoring volatile createdAt/updatedAt metadata timestamps).
+ */
+export function computeTimelineRevision(doc: CrawlerTimelineDocument): string {
+  const { createdAt: _createdAt, updatedAt: _updatedAt, ...stableTimeline } = doc.timeline ?? {};
+  void _createdAt;
+  void _updatedAt;
+  const canonicalPayload = JSON.stringify({
+    ...doc,
+    timeline: stableTimeline,
+  });
+
+  // Dual 32-bit FNV-1a hashes to produce a compact 16-hex-char fingerprint without Node crypto.
+  let h1 = 0x811c9dc5;
+  let h2 = 0x01000193;
+  for (let i = 0; i < canonicalPayload.length; i++) {
+    const code = canonicalPayload.charCodeAt(i);
+    h1 ^= code;
+    h1 = Math.imul(h1, 0x01000193);
+    h2 ^= code + (i & 0xff);
+    h2 = Math.imul(h2, 0x01000193);
+  }
+  const part1 = (h1 >>> 0).toString(16).padStart(8, '0');
+  const part2 = (h2 >>> 0).toString(16).padStart(8, '0');
+  return `${part1}${part2}`;
+}
+
+function isEnvelope(value: unknown): value is PersistedTimelineEnvelope {
+  return (
+    typeof value === 'object' &&
+    value !== null &&
+    (value as Record<string, unknown>).storageFormat === STORAGE_ENVELOPE_FORMAT &&
+    typeof (value as Record<string, unknown>).document === 'object' &&
+    (value as Record<string, unknown>).document !== null
+  );
+}
 
 export class LocalDeviceStorageAdapter implements TimelinePersistenceAdapter {
   readonly name = 'local-device-storage';
   private storageKey: string;
   private storage: Storage | null;
+  private expectedBaselineRevision?: string;
+  private canonicalTimelineId?: string;
 
-  constructor(storageKey: string = DEFAULT_STORAGE_KEY, customStorage?: Storage | null) {
+  constructor(
+    storageKey: string = DEFAULT_STORAGE_KEY,
+    customStorage?: Storage | null,
+    options: LocalStorageAdapterOptions = {},
+  ) {
     this.storageKey = storageKey;
+    this.expectedBaselineRevision = options.expectedBaselineRevision;
+    this.canonicalTimelineId = options.canonicalTimelineId;
     if (customStorage !== undefined) {
       this.storage = customStorage;
     } else if (typeof window !== 'undefined' && window.localStorage) {
@@ -31,14 +91,35 @@ export class LocalDeviceStorageAdapter implements TimelinePersistenceAdapter {
     try {
       const raw = this.storage.getItem(this.storageKey);
       if (!raw) return null;
-      const parsed = JSON.parse(raw) as CrawlerTimelineDocument;
-      const validation = validateCrawlerTimeline(parsed);
-      if (validation.valid) {
-        return parsed;
+      const parsed: unknown = JSON.parse(raw);
+
+      let doc: CrawlerTimelineDocument;
+      let savedBaselineRevision: string | undefined;
+
+      if (isEnvelope(parsed)) {
+        doc = parsed.document;
+        savedBaselineRevision = parsed.baselineRevision;
       } else {
+        doc = parsed as CrawlerTimelineDocument;
+        savedBaselineRevision = undefined;
+      }
+
+      const validation = validateCrawlerTimeline(doc);
+      if (!validation.valid) {
         console.warn('[LocalDeviceStorageAdapter] Persisted timeline failed validation:', validation.errors);
         return null;
       }
+
+      if (this.expectedBaselineRevision) {
+        const isCanonicalCopy =
+          !this.canonicalTimelineId || doc.timeline?.id === this.canonicalTimelineId;
+        if (isCanonicalCopy && savedBaselineRevision !== this.expectedBaselineRevision) {
+          this.clearTimeline();
+          return null;
+        }
+      }
+
+      return doc;
     } catch (err) {
       console.warn('[LocalDeviceStorageAdapter] Failed to load persisted timeline:', err);
       return null;
@@ -53,7 +134,14 @@ export class LocalDeviceStorageAdapter implements TimelinePersistenceAdapter {
         console.warn('[LocalDeviceStorageAdapter] Refusing to save invalid timeline document:', validation.errors);
         return;
       }
-      this.storage.setItem(this.storageKey, JSON.stringify(doc));
+      const payload = this.expectedBaselineRevision
+        ? ({
+            storageFormat: STORAGE_ENVELOPE_FORMAT,
+            baselineRevision: this.expectedBaselineRevision,
+            document: doc,
+          } satisfies PersistedTimelineEnvelope)
+        : doc;
+      this.storage.setItem(this.storageKey, JSON.stringify(payload));
     } catch (err) {
       console.warn('[LocalDeviceStorageAdapter] Failed to save timeline document:', err);
     }
