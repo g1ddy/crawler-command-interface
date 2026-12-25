@@ -318,6 +318,7 @@ test("production HUD validates mutation gating during replay while preserving st
   await page.addInitScript((timelineDoc) => {
     try {
       const doc = JSON.parse(JSON.stringify(timelineDoc));
+      doc.timeline.id = "tl-e2e-mutation-gating";
       if (!doc.observations) doc.observations = [];
       const maxSeq = doc.events?.at(-1)?.sequence ?? 182;
       doc.observations.push({

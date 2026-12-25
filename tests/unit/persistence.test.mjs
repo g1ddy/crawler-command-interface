@@ -6,6 +6,8 @@ import {
   InMemoryStorageAdapter,
   OptionalRemoteStorageAdapter,
   DEFAULT_STORAGE_KEY,
+  STORAGE_ENVELOPE_FORMAT,
+  computeTimelineRevision,
 } from "../../app/domain/persistence.ts";
 
 class MockStorage {
@@ -151,3 +153,70 @@ test("OptionalRemoteStorageAdapter falls back to local storage on network error"
   assert.ok(loaded);
   assert.equal(loaded.schemaVersion, compiledTimeline.schemaVersion);
 });
+
+test("computeTimelineRevision is deterministic across timestamps and changes when timeline content changes", () => {
+  const revA = computeTimelineRevision(compiledTimeline);
+  const withNewTimestamps = {
+    ...compiledTimeline,
+    timeline: {
+      ...compiledTimeline.timeline,
+      createdAt: "2099-01-01T00:00:00.000Z",
+      updatedAt: "2099-01-02T00:00:00.000Z",
+    },
+  };
+  const revSameContent = computeTimelineRevision(withNewTimestamps);
+  assert.equal(revA, revSameContent);
+
+  const withDifferentEvents = {
+    ...compiledTimeline,
+    events: compiledTimeline.events.slice(0, -1),
+  };
+  const revChanged = computeTimelineRevision(withDifferentEvents);
+  assert.notEqual(revA, revChanged);
+});
+
+test("LocalDeviceStorageAdapter busts stale canonical caches (both legacy unwrapped and mismatched revisions) while preserving current and custom timelines", () => {
+  const storage = new MockStorage();
+  const currentRev = computeTimelineRevision(compiledTimeline);
+  const canonicalId = compiledTimeline.timeline.id;
+
+  const adapter = new LocalDeviceStorageAdapter(DEFAULT_STORAGE_KEY, storage, {
+    expectedBaselineRevision: currentRev,
+    canonicalTimelineId: canonicalId,
+  });
+
+  // 1. Legacy unwrapped canonical copy is auto-cleared
+  storage.setItem(DEFAULT_STORAGE_KEY, JSON.stringify(compiledTimeline));
+  assert.equal(adapter.loadTimeline(), null);
+  assert.equal(storage.getItem(DEFAULT_STORAGE_KEY), null);
+
+  // 2. Envelope-wrapped canonical copy from an older revision is auto-cleared
+  storage.setItem(
+    DEFAULT_STORAGE_KEY,
+    JSON.stringify({
+      storageFormat: STORAGE_ENVELOPE_FORMAT,
+      baselineRevision: "00000000deadbeef",
+      document: compiledTimeline,
+    }),
+  );
+  assert.equal(adapter.loadTimeline(), null);
+  assert.equal(storage.getItem(DEFAULT_STORAGE_KEY), null);
+
+  // 3. Saving and loading under the current revision succeeds and persists envelope
+  adapter.saveTimeline(compiledTimeline);
+  const savedEnvelope = JSON.parse(storage.getItem(DEFAULT_STORAGE_KEY));
+  assert.equal(savedEnvelope.storageFormat, STORAGE_ENVELOPE_FORMAT);
+  assert.equal(savedEnvelope.baselineRevision, currentRev);
+  assert.ok(adapter.loadTimeline());
+
+  // 4. Custom/imported timeline with a different timeline.id is preserved even without matching revision
+  const customDoc = {
+    ...compiledTimeline,
+    timeline: { ...compiledTimeline.timeline, id: "tl-custom-user-import" },
+  };
+  storage.setItem(DEFAULT_STORAGE_KEY, JSON.stringify(customDoc));
+  const loadedCustom = adapter.loadTimeline();
+  assert.ok(loadedCustom);
+  assert.equal(loadedCustom.timeline.id, "tl-custom-user-import");
+});
+

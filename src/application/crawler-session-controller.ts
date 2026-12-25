@@ -1,7 +1,12 @@
 import { compiledTimeline } from "../../app/domain/fixtures/compiled-timeline.ts";
 import { getFloorEndSequence } from "../../app/domain/floors.ts";
 import { projectNotifications } from "../../app/domain/notifications.ts";
-import { LocalDeviceStorageAdapter, type TimelinePersistenceAdapter } from "../../app/domain/persistence.ts";
+import {
+  DEFAULT_STORAGE_KEY,
+  LocalDeviceStorageAdapter,
+  computeTimelineRevision,
+  type TimelinePersistenceAdapter,
+} from "../../app/domain/persistence.ts";
 import {
   projectCountdownState,
   projectObservations,
@@ -65,7 +70,10 @@ export class CrawlerSessionController {
       options.storageAdapter !== undefined
         ? options.storageAdapter
         : hasWindow
-          ? new LocalDeviceStorageAdapter()
+          ? new LocalDeviceStorageAdapter(DEFAULT_STORAGE_KEY, undefined, {
+              expectedBaselineRevision: computeTimelineRevision(compiledTimeline),
+              canonicalTimelineId: compiledTimeline.timeline.id,
+            })
           : null;
 
     const loaded = this.storageAdapter?.loadTimeline();
