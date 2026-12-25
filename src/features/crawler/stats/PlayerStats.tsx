@@ -51,32 +51,36 @@ export function PlayerStats({
   return (
     <>
       <header className={styles.profile}>
-        <div className={styles.portrait}>C</div>
-        <div>
+        <div className={styles.portrait} aria-hidden="true">C</div>
+        <div className={styles.identity}>
           <p className={styles.eyebrow}>
             {crawlerNumber ? `CRAWLER #${crawlerNumber}` : "CRAWLER"}
           </p>
           <h1>{name}</h1>
+        </div>
+        <div className={styles.metaChips}>
           <i>LEVEL {level ?? "—"}</i>
           <i>RACE: {race}</i>
           <i>CLASS: {crawlerClass}</i>
         </div>
         <div className={styles.xp}>
-          <span>
-            EXPERIENCE{" "}
-            <b>
+          <div className={styles.xpHeader}>
+            <span className={styles.xpLabel}>
+              EXPERIENCE
+              <TelemetryBadge
+                observation={xpObservation}
+                displayAuthority={xpAuthority}
+                selectedSequence={sequence}
+                onClick={() => {
+                  if (xpObservation) onInspectObservation(xpObservation);
+                }}
+              />
+            </span>
+            <b className={styles.xpValue}>
               {xp?.toLocaleString() ?? "—"} / {maxXp?.toLocaleString() ?? "—"}
             </b>
-            <TelemetryBadge
-              observation={xpObservation}
-              displayAuthority={xpAuthority}
-              selectedSequence={sequence}
-              onClick={() => {
-                if (xpObservation) onInspectObservation(xpObservation);
-              }}
-            />
-          </span>
-          <em className={styles.xpTrack}>
+          </div>
+          <em className={styles.xpTrack} aria-hidden="true">
             {xpPercent != null ? (
               <b className={styles.xpFill} style={{ width: `${xpPercent}%` }} />
             ) : null}
@@ -106,8 +110,35 @@ export function PlayerStats({
               <div key={attrName} className={styles.statRow} data-tone={tone}>
                 <div className={styles.statClickable}>
                   <button type="button" className={styles.statNameBtn} onClick={() => onInspectStat(attrName)}>
-                    <span>{attrName} 🔍</span>
-                    <b>{value ?? "—"}</b>
+                    <span className={styles.statHeader}>
+                      <span className={styles.statLabel}>
+                        {attrName}
+                        <svg
+                          className={styles.inspectIcon}
+                          width="13"
+                          height="13"
+                          viewBox="0 0 24 24"
+                          fill="none"
+                          stroke="currentColor"
+                          strokeWidth="2"
+                          strokeLinecap="round"
+                          strokeLinejoin="round"
+                          aria-hidden="true"
+                        >
+                          <circle cx="11" cy="11" r="7" />
+                          <line x1="20" y1="20" x2="16.2" y2="16.2" />
+                        </svg>
+                      </span>
+                      <b className={styles.statValue}>{value ?? "—"}</b>
+                    </span>
+                    <em className={styles.meterTrack} aria-hidden="true">
+                      {meterPercent != null ? (
+                        <i
+                          className={`${styles.meterFill} ${fillClass}`}
+                          style={{ width: `${meterPercent}%` }}
+                        />
+                      ) : null}
+                    </em>
                   </button>
                   {!hasSharedAttributesEvidence && (
                     <TelemetryBadge
@@ -118,14 +149,6 @@ export function PlayerStats({
                       onClick={() => observation && onInspectObservation(observation)}
                     />
                   )}
-                  <em className={styles.meterTrack}>
-                    {meterPercent != null ? (
-                      <i
-                        className={`${styles.meterFill} ${fillClass}`}
-                        style={{ width: `${meterPercent}%` }}
-                      />
-                    ) : null}
-                  </em>
                 </div>
                 <div className={styles.attrActions}>
                   <button
@@ -144,13 +167,15 @@ export function PlayerStats({
         </div>
         <div className={styles.pointsBanner}>
           <span>AVAILABLE STAT POINTS</span>
-          <b className={canAllocatePoints ? styles.hasPoints : ""}>{availablePoints ?? "—"}</b>
-          <TelemetryBadge
-            observation={availablePointsObservation}
-            displayAuthority={availablePointsAuthority}
-            selectedSequence={sequence}
-            onClick={() => availablePointsObservation && onInspectObservation(availablePointsObservation)}
-          />
+          <div className={styles.pointsMeta}>
+            <b className={canAllocatePoints ? styles.hasPoints : ""}>{availablePoints ?? "—"}</b>
+            <TelemetryBadge
+              observation={availablePointsObservation}
+              displayAuthority={availablePointsAuthority}
+              selectedSequence={sequence}
+              onClick={() => availablePointsObservation && onInspectObservation(availablePointsObservation)}
+            />
+          </div>
         </div>
       </Panel>
     </>

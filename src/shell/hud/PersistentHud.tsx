@@ -56,6 +56,11 @@ export function PersistentHud({
             {title}
           </div>
           <div className={styles.attention}>
+            {!activeCountdown && (
+              <div className={styles.level} data-testid="persistent-level">
+                {levelDisplay}
+              </div>
+            )}
             <button
               type="button"
               className={styles.attentionButton}
@@ -101,48 +106,50 @@ export function PersistentHud({
           </div>
         </div>
 
-        <div className={styles.row}>
-          <div className={styles.urgency}>
-            {activeCountdown && (() => {
-              const evidence = deriveCountdownEvidencePresentation(activeCountdown);
-              const marker = evidenceGlanceMarker(evidence.state);
-              const isInspectable = evidence.inspectable && Boolean(onInspectCountdown);
-              const evidenceLabel = `Inspect collapse clock evidence: ${evidence.label.toLowerCase()}`;
-              return (
-                <div
-                  className={styles.countdownContainer}
-                  data-testid="hud-countdown-timer"
-                  data-evidence={activeCountdown.isStale ? "stale" : activeCountdown.status}
-                >
-                  <strong>{activeCountdown.formattedTime}</strong>
-                  {isInspectable ? (
-                    <button
-                      type="button"
-                      onClick={onInspectCountdown}
-                      aria-label={evidenceLabel}
-                      className={styles.evidenceButton}
-                      data-testid="hud-countdown-badge"
-                    >
-                      {marker}
-                    </button>
-                  ) : (
-                    <span
-                      role="img"
-                      aria-label={evidenceLabel}
-                      className={styles.evidenceMarker}
-                      data-testid="hud-countdown-badge"
-                    >
-                      {marker}
-                    </span>
-                  )}
-                </div>
-              );
-            })()}
+        {activeCountdown && (
+          <div className={styles.row}>
+            <div className={styles.urgency}>
+              {(() => {
+                const evidence = deriveCountdownEvidencePresentation(activeCountdown);
+                const marker = evidenceGlanceMarker(evidence.state);
+                const isInspectable = evidence.inspectable && Boolean(onInspectCountdown);
+                const evidenceLabel = `Inspect collapse clock evidence: ${evidence.label.toLowerCase()}`;
+                return (
+                  <div
+                    className={styles.countdownContainer}
+                    data-testid="hud-countdown-timer"
+                    data-evidence={activeCountdown.isStale ? "stale" : activeCountdown.status}
+                  >
+                    <strong>{activeCountdown.formattedTime}</strong>
+                    {isInspectable ? (
+                      <button
+                        type="button"
+                        onClick={onInspectCountdown}
+                        aria-label={evidenceLabel}
+                        className={styles.evidenceButton}
+                        data-testid="hud-countdown-badge"
+                      >
+                        {marker}
+                      </button>
+                    ) : (
+                      <span
+                        role="img"
+                        aria-label={evidenceLabel}
+                        className={styles.evidenceMarker}
+                        data-testid="hud-countdown-badge"
+                      >
+                        {marker}
+                      </span>
+                    )}
+                  </div>
+                );
+              })()}
+            </div>
+            <div className={styles.level} data-testid="persistent-level">
+              {levelDisplay}
+            </div>
           </div>
-          <div className={styles.level} data-testid="persistent-level">
-            {levelDisplay}
-          </div>
-        </div>
+        )}
       </div>
       <Hotlist hotlist={state.hotlist} skills={state.skills} />
     </header>

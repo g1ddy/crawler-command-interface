@@ -350,7 +350,7 @@ test("production HUD validates mutation gating during replay while preserving st
   await expect(allocateBtn).toBeDisabled();
 
   // Stat inspection remains active
-  const strengthBtn = page.getByRole("button", { name: "Strength 🔍" });
+  const strengthBtn = page.getByRole("button", { name: /^Strength\b/ });
   await strengthBtn.click();
   await expect(page.getByRole("heading", { name: /WHY THIS VALUE\? · STRENGTH/i })).toBeVisible();
   await page.getByRole("button", { name: "CLOSE INSPECTOR" }).click();
