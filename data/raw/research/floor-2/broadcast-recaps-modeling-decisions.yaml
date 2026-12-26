@@ -1,0 +1,74 @@
+schemaVersion: crawler-modeling/v1
+decisions:
+  - claimId: F2-BC-001
+    disposition: ledger_only
+    rationale: "Floor 2 Introductory Announcement is already authored as evt-f2-cascadia-intro in data/raw/floors/floor-2/events.json."
+  - claimId: F2-BC-002
+    disposition: ledger_only
+    rationale: "Qualitative milestone for Princess Donut with no reported numeric Views, Followers, or Favorites counts; Ratings telemetry tracks Carl."
+  - claimId: F2-BC-003
+    disposition: promote
+    rationale: "Promotes Carl's first numeric HUD Ratings checkpoint on Floor 2 (5 d 10 h remaining: 69B views, 635M followers, 149M favorites); requires authoring a new BroadcastUpdated anchor event between evt-f2-cascadia-intro and evt-f2-crawlers-1033992."
+    observationMapping:
+      kind: broadcast-metrics
+      anchor:
+        kind: claim-id
+        claimId: F2-BC-003
+      payload:
+        viewers: 69000000000
+        followers: 635000000
+        favorites: 149000000
+  - claimId: F2-POP-001
+    disposition: ledger_only
+    rationale: "Already authored in data/raw/floors/floor-2/observations.json as obs-f2-floor-population-1033992 on evt-f2-crawlers-1033992; kept ledger-only to avoid duplication."
+  - claimId: F2-BC-004
+    disposition: promote
+    rationale: "Enriches existing obs-f2-broadcast-ratings on evt-f2-broadcast-snapshot (which already records 212B viewers and 4.4B followers) with the newly extracted 793M favorites metric without duplicating the observation."
+    observationMapping:
+      kind: broadcast-metrics
+      anchor:
+        kind: event-id
+        eventId: evt-f2-broadcast-snapshot
+      payload:
+        viewers: 212000000000
+        followers: 4400000000
+        favorites: 793000000
+  - claimId: F2-BC-005
+    disposition: ledger_only
+    rationale: "Episode 05 airing is already authored as evt-f2-episode-5 in data/raw/floors/floor-2/events.json; recap highlight commentary remains ledger-only."
+  - claimId: F2-BC-006
+    disposition: ledger_only
+    rationale: "Death Watch Extreme Dungeon Mayhem appearance is already authored via evt-f2-death-watch-appearance and evt-f2-maestro-rescue in data/raw/floors/floor-2/events.json."
+  - claimId: F2-BC-007
+    disposition: ledger_only
+    rationale: "Viral Pork Boy Snick is already authored as evt-f2-snick-video-viral in data/raw/floors/floor-2/events.json."
+  - claimId: F2-BC-008
+    disposition: ledger_only
+    rationale: "Episode 06 airing is already authored as evt-f2-episode-6 in data/raw/floors/floor-2/events.json; recap highlight commentary remains ledger-only."
+  - claimId: F2-POP-002
+    disposition: ledger_only
+    rationale: "Already authored in data/raw/floors/floor-2/observations.json as obs-f2-floor-population-990303 on evt-f2-crawlers-990303; kept ledger-only to avoid duplication."
+  - claimId: F2-BC-009
+    disposition: ledger_only
+    rationale: "Episode 07 airing is already authored as evt-f2-episode-7 in data/raw/floors/floor-2/events.json; recap highlight commentary remains ledger-only."
+  - claimId: F2-BC-010
+    disposition: ledger_only
+    rationale: "Episode 08 airing is already authored as evt-f2-episode-8 in data/raw/floors/floor-2/events.json; no documented highlights."
+  - claimId: F2-BC-011
+    disposition: promote
+    target:
+      domain: broadcast
+      concept: NarrativeEvent
+    rationale: "Carl, Donut, and Mongo's second appearance on Dungeon Crawler After Hours with Odette (Book 1, Epilogue) is a major broadcast milestone not yet authored in data/raw/floors/floor-2/events.json."
+  - claimId: F2-POP-003
+    disposition: promote
+    rationale: "Promotes the Floor 2 collapse survivor lower bound (> 700,000 remainingCrawlers) onto existing event evt-f2-collapse, which currently has no floor-metrics observation."
+    observationMapping:
+      kind: floor-metrics
+      anchor:
+        kind: event-id
+        eventId: evt-f2-collapse
+      payload:
+        remainingCrawlers:
+          kind: lower-bound
+          value: 700000

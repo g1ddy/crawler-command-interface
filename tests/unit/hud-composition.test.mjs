@@ -49,9 +49,11 @@ test("deriveHudComposition compiles renderer-neutral model for initial live stat
 
 test("persistent level follows selected-sequence source observations without leaking future levels", () => {
   const rawTimeline = JSON.parse(fs.readFileSync("data/compiled-timeline.json", "utf8"));
+  const level13Event = rawTimeline.events.find((event) => event.id === "evt-f2-level-13");
+  assert.ok(level13Event, "evt-f2-level-13 exists in compiled timeline");
 
-  const beforeLevel13 = 119;
-  const atLevel13 = 120;
+  const beforeLevel13 = level13Event.sequence - 1;
+  const atLevel13 = level13Event.sequence;
   const stateBefore = projectState(rawTimeline, beforeLevel13);
   const observationsBefore = projectObservations(rawTimeline, beforeLevel13);
   const before = deriveHudComposition({
@@ -153,6 +155,11 @@ test("feature presentation preserves not-established party state and not-establi
 
 test("integration: deriveHudComposition with derivePetPresentationSummary across promoted timeline sequences", () => {
   const rawTimeline = JSON.parse(fs.readFileSync("data/compiled-timeline.json", "utf8"));
+  const seqAcquired = rawTimeline.events.find((e) => e.id === "evt-f2-mongo-acquired")?.sequence;
+  const seqHostility = rawTimeline.events.find((e) => e.id === "evt-f2-mongo-hostility-changed")?.sequence;
+  const seqBonded = rawTimeline.events.find((e) => e.id === "evt-f2-mongo-bonded")?.sequence;
+  assert.ok(seqAcquired && seqHostility && seqBonded, "Mongo lifecycle events exist in compiled timeline");
+  const seqAfterBonded = seqBonded + 1;
 
   // 1. Seq 1: Pre-acquisition state (replay mode)
   const state1 = projectState(rawTimeline, 1);
@@ -176,22 +183,22 @@ test("integration: deriveHudComposition with derivePetPresentationSummary across
   assert.equal(comp1.pet?.semantics.status, "not-established");
   assert.equal(comp1.pet?.primaryPet, undefined);
 
-  // 2. Seq 116: PetAcquired (historical replay vs live transition)
-  const state116 = projectState(rawTimeline, 116);
-  const obs116 = projectObservations(rawTimeline, 116);
+  // 2. PetAcquired (historical replay vs live transition)
+  const state116 = projectState(rawTimeline, seqAcquired);
+  const obs116 = projectObservations(rawTimeline, seqAcquired);
 
-  // 2a. Replay scrubbing at Seq 116
+  // 2a. Replay scrubbing at PetAcquired
   const petSummary116Replay = derivePetPresentationSummary({
     pets: state116.pets,
     events: rawTimeline.events,
-    currentSeq: 116,
+    currentSeq: seqAcquired,
     isLivePetTransition: false,
   });
   const comp116Replay = deriveHudComposition({
     projectedState: state116,
     projectedObservations: obs116,
     activeCountdown: null,
-    sequence: 116,
+    sequence: seqAcquired,
     floorHudTitle: "FLOOR 2",
     petSummary: petSummary116Replay,
   });
@@ -202,31 +209,31 @@ test("integration: deriveHudComposition with derivePetPresentationSummary across
   assert.equal(comp116Replay.pet?.motionIntent, undefined); // Replay mode -> no motion intent!
   assert.equal(comp116Replay.pet?.primaryPet?.species, "mongoliensis");
 
-  // 2b. Live transition at Seq 116
+  // 2b. Live transition at PetAcquired
   const petSummary116Live = derivePetPresentationSummary({
     pets: state116.pets,
     events: rawTimeline.events,
-    currentSeq: 116,
+    currentSeq: seqAcquired,
     isLivePetTransition: true,
   });
   assert.equal(petSummary116Live.semantics.status, "present");
   assert.equal(petSummary116Live.semantics.change, "newly-established");
   assert.equal(petSummary116Live.motionIntent, "established"); // Live transition -> motion intent emitted!
 
-  // 3. Seq 117: PetHostilityChanged
-  const state117 = projectState(rawTimeline, 117);
-  const obs117 = projectObservations(rawTimeline, 117);
+  // 3. PetHostilityChanged
+  const state117 = projectState(rawTimeline, seqHostility);
+  const obs117 = projectObservations(rawTimeline, seqHostility);
   const petSummary117 = derivePetPresentationSummary({
     pets: state117.pets,
     events: rawTimeline.events,
-    currentSeq: 117,
+    currentSeq: seqHostility,
     isLivePetTransition: false,
   });
   const comp117 = deriveHudComposition({
     projectedState: state117,
     projectedObservations: obs117,
     activeCountdown: null,
-    sequence: 117,
+    sequence: seqHostility,
     floorHudTitle: "FLOOR 2",
     petSummary: petSummary117,
   });
@@ -236,20 +243,20 @@ test("integration: deriveHudComposition with derivePetPresentationSummary across
   assert.equal(comp117.pet?.motionIntent, undefined);
   assert.equal(comp117.pet?.primaryPet?.hostilityState, "non-hostile");
 
-  // 4. Seq 118: PetBonded (Mongo, Royal Steed)
-  const state118 = projectState(rawTimeline, 118);
-  const obs118 = projectObservations(rawTimeline, 118);
+  // 4. PetBonded (Mongo, Royal Steed)
+  const state118 = projectState(rawTimeline, seqBonded);
+  const obs118 = projectObservations(rawTimeline, seqBonded);
   const petSummary118 = derivePetPresentationSummary({
     pets: state118.pets,
     events: rawTimeline.events,
-    currentSeq: 118,
+    currentSeq: seqBonded,
     isLivePetTransition: false,
   });
   const comp118 = deriveHudComposition({
     projectedState: state118,
     projectedObservations: obs118,
     activeCountdown: null,
-    sequence: 118,
+    sequence: seqBonded,
     floorHudTitle: "FLOOR 2",
     petSummary: petSummary118,
   });
@@ -260,20 +267,20 @@ test("integration: deriveHudComposition with derivePetPresentationSummary across
   assert.equal(comp118.pet?.primaryPet?.displayName, "Mongo");
   assert.equal(comp118.pet?.primaryPet?.formattedTitle, "«Royal Steed»");
 
-  // 5. Seq 119: After PetBonded (next event e.g. AchievementUnlocked)
-  const state119 = projectState(rawTimeline, 119);
-  const obs119 = projectObservations(rawTimeline, 119);
+  // 5. After PetBonded (next event e.g. AchievementUnlocked)
+  const state119 = projectState(rawTimeline, seqAfterBonded);
+  const obs119 = projectObservations(rawTimeline, seqAfterBonded);
   const petSummary119 = derivePetPresentationSummary({
     pets: state119.pets,
     events: rawTimeline.events,
-    currentSeq: 119,
+    currentSeq: seqAfterBonded,
     isLivePetTransition: false,
   });
   const comp119 = deriveHudComposition({
     projectedState: state119,
     projectedObservations: obs119,
     activeCountdown: null,
-    sequence: 119,
+    sequence: seqAfterBonded,
     floorHudTitle: "FLOOR 2",
     petSummary: petSummary119,
   });

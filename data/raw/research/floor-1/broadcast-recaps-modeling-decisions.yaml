@@ -1,0 +1,50 @@
+schemaVersion: crawler-modeling/v1
+decisions:
+  - claimId: F1-BC-001
+    disposition: ledger_only
+    rationale: "Background broadcast rule framing; individual crawler feeds and HUD Ratings remain inactive throughout Floor 1 and require no runtime event or observation."
+  - claimId: F1-POP-001
+    disposition: ledger_only
+    rationale: "Two-sided entrant interval (12,000,000–13,000,000) cannot be expressed without loss in a single-bound floor-metrics remainingCrawlers quantity; retained in the research ledger while post-seal population is promoted via F1-POP-002."
+  - claimId: F1-POP-002
+    disposition: promote
+    rationale: "Promotes the bounded Floor 1 post-seal crawler population (< 10,000,000) onto existing event evt-f1-cascadia-announcement, which currently has no floor-metrics observation."
+    observationMapping:
+      kind: floor-metrics
+      anchor:
+        kind: event-id
+        eventId: evt-f1-cascadia-announcement
+      payload:
+        remainingCrawlers:
+          kind: upper-bound
+          value: 10000000
+  - claimId: F1-BC-002
+    disposition: ledger_only
+    rationale: "Episode 01 airing is already authored as evt-f1-episode-1 in data/raw/floors/floor-1/events.json; recap highlight commentary remains ledger-only."
+  - claimId: F1-POP-003
+    disposition: ledger_only
+    rationale: "Already authored in data/raw/floors/floor-1/observations.json as obs-f1-floor-metrics-borough-bosses-15 (15 Borough Bosses and >= 1,500 Neighborhood Bosses on evt-f1-floor-2-stairs); kept ledger-only to avoid duplication."
+  - claimId: F1-BC-003
+    disposition: ledger_only
+    rationale: "Episode 02 airing is already authored as evt-f1-episode-2 in data/raw/floors/floor-1/events.json; recap highlight commentary remains ledger-only."
+  - claimId: F1-BC-004
+    disposition: ledger_only
+    rationale: "Episode 03 airing is already authored as evt-f1-crawlers-2552085 in data/raw/floors/floor-1/events.json; recap highlight commentary remains ledger-only."
+  - claimId: F1-BC-005
+    disposition: ledger_only
+    rationale: "Contractual background context governing Odette's interview rights across Books 1–3; does not represent a discrete timeline state mutation."
+  - claimId: F1-BC-006
+    disposition: promote
+    target:
+      domain: broadcast
+      concept: NarrativeEvent
+    rationale: "Carl and Donut's first live appearance on Dungeon Crawler After Hours with Odette (Book 1, Chapters 27–29) is a major broadcast milestone not yet authored in data/raw/floors/floor-1/events.json."
+  - claimId: F1-BC-007
+    disposition: ledger_only
+    rationale: "Episode 04 airing is already authored as evt-f1-episode-4 (and referenced in evt-f2-countdown-start); recap highlight commentary remains ledger-only."
+  - claimId: F1-POP-004
+    disposition: ledger_only
+    rationale: "Already authored in data/raw/floors/floor-1/observations.json as obs-f1-floor-metrics-collapse (remainingCrawlers: 1292526 on evt-f1-floor-collapse); kept ledger-only to avoid duplication."
+  - claimId: F1-POP-005
+    disposition: ledger_only
+    rationale: "Already authored in data/raw/floors/floor-1/observations.json as obs-f1-floor-metrics-collapse (collapseDeaths lower-bound 700000 on evt-f1-floor-collapse); kept ledger-only to avoid duplication."

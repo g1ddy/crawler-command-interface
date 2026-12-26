@@ -72,8 +72,8 @@ test("Pet capability is unavailable before the useful sourced bond boundary, inc
 });
 
 test("Ratings capability is available only when replay-visible broadcast/audience state exists on compiled timeline", () => {
-  const broadcastSnapshot = compiledTimeline.events.find((e) => e.id === "evt-f2-broadcast-snapshot");
-  assert.ok(broadcastSnapshot, "evt-f2-broadcast-snapshot exists in compiled timeline");
+  const broadcastSnapshot = compiledTimeline.events.find((e) => e.id === "evt-f2-broadcast-snapshot-early");
+  assert.ok(broadcastSnapshot, "evt-f2-broadcast-snapshot-early exists in compiled timeline");
 
   const seqBefore = broadcastSnapshot.sequence - 1;
   const stateBefore = projectState(compiledTimeline, seqBefore);

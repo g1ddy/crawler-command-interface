@@ -166,7 +166,8 @@
         },
         "confidence": "corroborated"
       }
-    ]
+    ],
+    "favorites": 793000000
   },
   {
     "id": "obs-countdown-floor-2-collapse-cascadia-intro",
@@ -382,6 +383,67 @@
         "sourceId": "src-dcc-database-floor-2",
         "locator": {
           "section": "Floor Timeline & Patch Notes"
+        },
+        "confidence": "corroborated"
+      }
+    ]
+  },
+  {
+    "id": "obs-f2-research-f2-pop-003",
+    "kind": "floor-metrics",
+    "eventId": "evt-f2-collapse",
+    "remainingCrawlers": {
+      "kind": "lower-bound",
+      "value": 700000
+    },
+    "evidence": [
+      {
+        "sourceId": "src-fandom-floor2",
+        "locator": {
+          "book": 1,
+          "section": "Collapse"
+        },
+        "confidence": "confirmed"
+      },
+      {
+        "sourceId": "src-fandom-floor3",
+        "locator": {
+          "book": 2,
+          "section": "Overview"
+        },
+        "confidence": "confirmed"
+      },
+      {
+        "sourceId": "src-abld-quickref",
+        "locator": {
+          "book": 1,
+          "section": "Crawler Counts"
+        },
+        "confidence": "confirmed"
+      }
+    ]
+  },
+  {
+    "id": "obs-f2-broadcast-ratings-early",
+    "kind": "broadcast-metrics",
+    "eventId": "evt-f2-broadcast-snapshot-early",
+    "viewers": 69000000000,
+    "followers": 635000000,
+    "favorites": 149000000,
+    "evidence": [
+      {
+        "sourceId": "src-fandom-carl-f2",
+        "locator": {
+          "book": 1,
+          "section": "Ratings"
+        },
+        "confidence": "corroborated"
+      },
+      {
+        "sourceId": "src-fandom-ratings",
+        "locator": {
+          "book": 1,
+          "section": "Ratings Menu"
         },
         "confidence": "corroborated"
       }

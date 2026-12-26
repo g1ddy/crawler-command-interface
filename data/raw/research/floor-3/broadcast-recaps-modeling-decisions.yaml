@@ -1,0 +1,100 @@
+schemaVersion: crawler-modeling/v1
+decisions:
+  - claimId: F3-BC-001
+    disposition: promote
+    rationale: "Promotes Carl's Floor 3 opening HUD Ratings snapshot (8 d 00 h: 371.5T views, 7.8T followers, 1.1T favorites) onto existing event evt-f3-entered."
+    observationMapping:
+      kind: broadcast-metrics
+      anchor:
+        kind: event-id
+        eventId: evt-f3-entered
+      payload:
+        viewers: 371500000000000
+        followers: 7800000000000
+        favorites: 1100000000000
+  - claimId: F3-BC-002
+    disposition: ledger_only
+    rationale: "Duplicative recap episode of race/class selections already authored via evt-f3-race-class-selected, with an unresolved chapter locator discrepancy across secondary sources."
+  - claimId: F3-BC-003
+    disposition: promote
+    rationale: "Promotes Carl's 6 d 23 h Floor 3 HUD Ratings snapshot (998.3T views, 16.5T followers, 3T favorites); requires authoring a new BroadcastUpdated anchor event immediately prior to the Signet lair sequence."
+    observationMapping:
+      kind: broadcast-metrics
+      anchor:
+        kind: claim-id
+        claimId: F3-BC-003
+      payload:
+        viewers: 998300000000000
+        followers: 16500000000000
+        favorites: 3000000000000
+  - claimId: F3-BC-004
+    disposition: promote
+    target:
+      domain: broadcast
+      concept: NarrativeEvent
+    rationale: "Vengeance of the Daughter filming entanglement and formal Chapter 11 contractual commitment are consequential broadcast events affecting Floor 3 footage ownership and future floors."
+  - claimId: F3-BC-005
+    disposition: ledger_only
+    rationale: "Audience-only recap episode (Episode 10) unseen by Carl and Donut; contextual commentary retained in the research ledger."
+  - claimId: F3-BC-006
+    disposition: promote
+    rationale: "Promotes Carl's 5 d 10 h Floor 3 HUD Ratings snapshot (1.4Q views, 30T followers, 6.2T favorites) onto existing event evt-f3-achievement-one-quadrillion-views."
+    observationMapping:
+      kind: broadcast-metrics
+      anchor:
+        kind: event-id
+        eventId: evt-f3-achievement-one-quadrillion-views
+      payload:
+        viewers: 1400000000000000
+        followers: 30000000000000
+        favorites: 6200000000000
+  - claimId: F3-BC-007
+    disposition: ledger_only
+    rationale: "Carl's One Quadrillion! Achievement is already authored as evt-f3-achievement-one-quadrillion-views and exact metrics are promoted via F3-BC-006; Donut's exact numeric counts are unknown."
+  - claimId: F3-BC-008
+    disposition: ledger_only
+    rationale: "Contextual recap episode (Episode 11) with unestablished chapter locator; retained in the research ledger."
+  - claimId: F3-BC-009
+    disposition: promote
+    rationale: "Promotes Carl's 3 d 16 h pre-descent Floor 3 HUD Ratings snapshot (1.9Q views, 72T followers, 13.1T favorites); requires authoring a new BroadcastUpdated anchor event prior to Floor 4 descent."
+    observationMapping:
+      kind: broadcast-metrics
+      anchor:
+        kind: claim-id
+        claimId: F3-BC-009
+      payload:
+        viewers: 1900000000000000
+        followers: 72000000000000
+        favorites: 13100000000000
+  - claimId: F3-BC-010
+    disposition: promote
+    target:
+      domain: broadcast
+      concept: NarrativeEvent
+    rationale: "Live appearance on Danger Zone with Ripper Wonton (Book 2, Chapter 19) is a major broadcast milestone directly precipitating Katia joining the party and the Manasa/Stalwart fallout; not yet authored in data/raw/floors/floor-3/events.json."
+  - claimId: F3-BC-011
+    disposition: ledger_only
+    rationale: "Contextual late-Floor-3 recap episode (Chapter 21 / est. Episode 13); retained in the research ledger."
+  - claimId: F3-POP-001
+    disposition: promote
+    rationale: "Promotes exact Floor 3 survivor count (389,441 remainingCrawlers) onto existing transition event evt-f3-floor-4-transition (floor-3/observations.json is currently empty)."
+    observationMapping:
+      kind: floor-metrics
+      anchor:
+        kind: event-id
+        eventId: evt-f3-floor-4-transition
+      payload:
+        remainingCrawlers: 389441
+  - claimId: F3-BC-012
+    disposition: ledger_only
+    rationale: "Odette's pre-Floor-4 Book 2 Epilogue appearance is already authored as evt-f3-odette-epilogue in data/raw/floors/floor-3/events.json."
+  - claimId: F3-LB-001
+    disposition: promote
+    rationale: "Promotes Carl's tentative/leaked draft Top-10 Leaderboard rank (#6) displayed during Odette's Book 2 Epilogue show onto existing event evt-f3-odette-epilogue."
+    observationMapping:
+      kind: broadcast-metrics
+      anchor:
+        kind: event-id
+        eventId: evt-f3-odette-epilogue
+      payload:
+        leaderboardRank: 6

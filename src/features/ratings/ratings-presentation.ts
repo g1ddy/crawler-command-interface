@@ -10,8 +10,12 @@ export interface RatingsMetric {
   observation: ProjectedObservationValue;
 }
 
-export interface RatingsMetricPresentation extends RatingsMetric {
+export interface RatingsMetricPresentation {
   key: string;
+  label: string;
+  value: string | number;
+  group: RatingsMetricGroup;
+  observation?: ProjectedObservationValue;
   formattedValue?: string;
   evidence: EvidencePresentation;
 }
@@ -46,6 +50,8 @@ const definitions: Array<[string, string, RatingsMetricGroup, (value: number | s
   ["bounty", "Bounty", "bounty", value => value],
 ];
 
+const CORE_RATINGS_KEYS = new Set(["favorites", "patrons"]);
+
 export function projectRatingsMetrics(observations: Record<string, ProjectedObservationValue>): RatingsMetric[] {
   return definitions.flatMap(([key, label, group, format]) => {
     const observation = observations[key];
@@ -70,19 +76,34 @@ export function deriveRatingsPresentation({
     ? viewers.value.toLocaleString()
     : undefined;
 
-  const metrics: RatingsMetricPresentation[] = definitions.flatMap(([key, label, group, format]) => {
-    const observation = observations[key];
-    if (!observation) return [];
-    return [{
-      key,
-      label,
-      value: format(observation.value as number),
-      formattedValue: typeof observation.value === "number" ? observation.value.toLocaleString() : String(observation.value),
-      group,
-      observation,
-      evidence: deriveEvidencePresentation(observation, sequence)
-    }];
-  });
+  const hasMetrics = definitions.some(([key]) => Boolean(observations[key]));
+
+  const metrics: RatingsMetricPresentation[] = hasMetrics
+    ? definitions.flatMap<RatingsMetricPresentation>(([key, label, group, format]) => {
+        const observation = observations[key];
+        if (!observation) {
+          if (!CORE_RATINGS_KEYS.has(key)) return [];
+          return [{
+            key,
+            label,
+            value: "—",
+            formattedValue: "—",
+            group,
+            observation: undefined,
+            evidence: deriveEvidencePresentation(undefined, sequence),
+          }];
+        }
+        return [{
+          key,
+          label,
+          value: format(observation.value as number),
+          formattedValue: typeof observation.value === "number" ? observation.value.toLocaleString() : String(observation.value),
+          group,
+          observation,
+          evidence: deriveEvidencePresentation(observation, sequence),
+        }];
+      })
+    : [];
 
   const groups = (Object.keys(headings) as RatingsMetricGroup[])
     .map(group => ({ group, title: headings[group], metrics: metrics.filter(metric => metric.group === group) }))
@@ -92,6 +113,6 @@ export function deriveRatingsPresentation({
     audienceBadgeLabel: `${isLive ? "LIVE AUDIENCE" : "REPLAY AUDIENCE"}${totalViewersFormatted ? ` ${totalViewersFormatted}` : ""}`,
     totalViewersFormatted,
     groups,
-    hasMetrics: metrics.length > 0,
+    hasMetrics,
   };
 }

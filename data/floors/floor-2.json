@@ -65,6 +65,83 @@
       "trust": "corroborating",
       "title": "Second Floor",
       "url": "https://dungeon-crawler-carl.fandom.com/wiki/Second_Floor"
+    },
+    {
+      "id": "src-fandom-dcw-episodes",
+      "kind": "wiki",
+      "trust": "corroborating",
+      "title": "Dungeon Crawler World: Earth/Episodes | Fandom Wiki",
+      "url": "https://dungeon-crawler-carl.fandom.com/wiki/Dungeon_Crawler_World:_Earth/Episodes"
+    },
+    {
+      "id": "src-fandom-floor2",
+      "kind": "wiki",
+      "trust": "corroborating",
+      "title": "Second Floor | Fandom Wiki",
+      "url": "https://dungeon-crawler-carl.fandom.com/wiki/Second_Floor"
+    },
+    {
+      "id": "src-fandom-ratings",
+      "kind": "wiki",
+      "trust": "corroborating",
+      "title": "Ratings | Fandom Wiki",
+      "url": "https://dungeon-crawler-carl.fandom.com/wiki/Ratings"
+    },
+    {
+      "id": "src-fandom-carl-f2",
+      "kind": "wiki",
+      "trust": "corroborating",
+      "title": "Carl/Floor 2 | Fandom Wiki",
+      "url": "https://dungeon-crawler-carl.fandom.com/wiki/Carl/Floor_2"
+    },
+    {
+      "id": "src-fandom-death-watch",
+      "kind": "wiki",
+      "trust": "corroborating",
+      "title": "Death Watch Extreme Dungeon Mayhem | Fandom Wiki",
+      "url": "https://dungeon-crawler-carl.fandom.com/wiki/Death_Watch_Extreme_Dungeon_Mayhem"
+    },
+    {
+      "id": "src-fandom-maestro",
+      "kind": "wiki",
+      "trust": "corroborating",
+      "title": "Maestro | Fandom Wiki",
+      "url": "https://dungeon-crawler-carl.fandom.com/wiki/Maestro"
+    },
+    {
+      "id": "src-fandom-odette-show",
+      "kind": "wiki",
+      "trust": "corroborating",
+      "title": "Dungeon Crawler After Hours with Odette | Fandom Wiki",
+      "url": "https://dungeon-crawler-carl.fandom.com/wiki/Dungeon_Crawler_After_Hours_with_Odette"
+    },
+    {
+      "id": "src-fandom-odette",
+      "kind": "wiki",
+      "trust": "corroborating",
+      "title": "Odette | Fandom Wiki",
+      "url": "https://dungeon-crawler-carl.fandom.com/wiki/Odette"
+    },
+    {
+      "id": "src-fandom-b1-summaries",
+      "kind": "wiki",
+      "trust": "corroborating",
+      "title": "Book 1 Chapter Summaries | Fandom Wiki",
+      "url": "https://dungeon-crawler-carl.fandom.com/wiki/Book_1_Chapter_Summaries"
+    },
+    {
+      "id": "src-fandom-floor3",
+      "kind": "wiki",
+      "trust": "corroborating",
+      "title": "Third Floor | Fandom Wiki",
+      "url": "https://dungeon-crawler-carl.fandom.com/wiki/Third_Floor"
+    },
+    {
+      "id": "src-abld-quickref",
+      "kind": "editorial",
+      "trust": "corroborating",
+      "title": "Dungeon Crawler Carl Quick Reference Guide | A Book Lover's Digest",
+      "url": "https://www.abookloversdigest.com/post/dungeon-crawler-carl-quick-reference-guide"
     }
   ],
   "catalog": {
@@ -594,6 +671,36 @@
       "order": 6
     },
     {
+      "id": "evt-f2-broadcast-snapshot-early",
+      "type": "BroadcastUpdated",
+      "position": {
+        "floor": 2,
+        "book": 1
+      },
+      "summary": "At 5 d 10 h remaining on Floor 2, Carl reaches 69 Billion views, 635 Million followers, and 149 Million favorites.",
+      "viewers": 69000000000,
+      "followers": 635000000,
+      "evidence": [
+        {
+          "sourceId": "src-fandom-carl-f2",
+          "locator": {
+            "book": 1,
+            "section": "Ratings"
+          },
+          "confidence": "corroborated"
+        },
+        {
+          "sourceId": "src-fandom-ratings",
+          "locator": {
+            "book": 1,
+            "section": "Ratings Menu"
+          },
+          "confidence": "corroborated"
+        }
+      ],
+      "order": 7
+    },
+    {
       "id": "evt-f2-crawlers-1033992",
       "type": "NarrativeEvent",
       "kind": "other",
@@ -611,7 +718,7 @@
           "confidence": "corroborated"
         }
       ],
-      "order": 7
+      "order": 8
     },
     {
       "id": "evt-f2-episode-5",
@@ -631,7 +738,7 @@
           "confidence": "corroborated"
         }
       ],
-      "order": 8
+      "order": 9
     },
     {
       "id": "evt-f2-system-patch",
@@ -651,7 +758,7 @@
           "confidence": "corroborated"
         }
       ],
-      "order": 9
+      "order": 10
     },
     {
       "id": "evt-f2-rage-elemental-defeated",
@@ -671,7 +778,7 @@
           "confidence": "corroborated"
         }
       ],
-      "order": 10
+      "order": 11
     },
     {
       "id": "evt-f2-meadow-lark-descended",
@@ -691,7 +798,7 @@
           "confidence": "corroborated"
         }
       ],
-      "order": 11
+      "order": 12
     },
     {
       "id": "evt-f2-bigboi-boxers",
@@ -719,7 +826,7 @@
           "confidence": "corroborated"
         }
       ],
-      "order": 12
+      "order": 13
     },
     {
       "id": "evt-f2-protective-shell-granted",
@@ -751,7 +858,7 @@
           "itemInstanceId": "inst-f2-bigboi-boxers"
         }
       },
-      "order": 13
+      "order": 14
     },
     {
       "id": "evt-f2-dungeon-book-club",
@@ -781,7 +888,7 @@
           "name": "Dungeon Book of the Floor Club"
         }
       },
-      "order": 14
+      "order": 15
     },
     {
       "id": "evt-f2-level-11",
@@ -806,7 +913,7 @@
         "kind": "progression",
         "severity": "success"
       },
-      "order": 15
+      "order": 16
     },
     {
       "id": "evt-f2-jug-o-boom-crafted",
@@ -834,7 +941,7 @@
           "confidence": "confirmed"
         }
       ],
-      "order": 16
+      "order": 17
     },
     {
       "id": "evt-f2-achievement-dungeonpreneur",
@@ -860,7 +967,7 @@
         "kind": "achievement",
         "severity": "success"
       },
-      "order": 17
+      "order": 18
     },
     {
       "id": "evt-f2-dungeonpreneur-royalty",
@@ -890,7 +997,7 @@
         "kind": "reward",
         "severity": "success"
       },
-      "order": 18
+      "order": 19
     },
     {
       "id": "evt-f2-proximity-trigger",
@@ -918,7 +1025,7 @@
           "confidence": "corroborated"
         }
       ],
-      "order": 19
+      "order": 20
     },
     {
       "id": "evt-f2-episode-6",
@@ -938,7 +1045,7 @@
           "confidence": "corroborated"
         }
       ],
-      "order": 20
+      "order": 21
     },
     {
       "id": "evt-f2-crawlers-990303",
@@ -958,7 +1065,7 @@
           "confidence": "corroborated"
         }
       ],
-      "order": 21
+      "order": 22
     },
     {
       "id": "evt-f2-broadcast-snapshot",
@@ -980,7 +1087,7 @@
           "confidence": "corroborated"
         }
       ],
-      "order": 22
+      "order": 23
     },
     {
       "id": "evt-f2-death-watch-appearance",
@@ -1000,7 +1107,7 @@
           "confidence": "corroborated"
         }
       ],
-      "order": 23
+      "order": 24
     },
     {
       "id": "evt-f2-maestro-rescue",
@@ -1020,7 +1127,7 @@
           "confidence": "corroborated"
         }
       ],
-      "order": 24
+      "order": 25
     },
     {
       "id": "evt-f2-snick-video-viral",
@@ -1040,7 +1147,7 @@
           "confidence": "corroborated"
         }
       ],
-      "order": 25
+      "order": 26
     },
     {
       "id": "evt-f2-episode-7",
@@ -1060,7 +1167,7 @@
           "confidence": "corroborated"
         }
       ],
-      "order": 26
+      "order": 27
     },
     {
       "id": "evt-f2-achievement-what-goes-up",
@@ -1086,7 +1193,7 @@
         "kind": "achievement",
         "severity": "success"
       },
-      "order": 27
+      "order": 28
     },
     {
       "id": "evt-f2-achievement-like-a-moth-to-the-flame",
@@ -1112,7 +1219,7 @@
         "kind": "achievement",
         "severity": "success"
       },
-      "order": 28
+      "order": 29
     },
     {
       "id": "evt-f2-achievement-grease-monkey",
@@ -1138,7 +1245,7 @@
         "kind": "achievement",
         "severity": "success"
       },
-      "order": 29
+      "order": 30
     },
     {
       "id": "evt-f2-achievement-you-call-that-a-trap",
@@ -1164,7 +1271,7 @@
         "kind": "achievement",
         "severity": "success"
       },
-      "order": 30
+      "order": 31
     },
     {
       "id": "evt-f2-level-12",
@@ -1189,7 +1296,7 @@
         "kind": "progression",
         "severity": "success"
       },
-      "order": 31
+      "order": 32
     },
     {
       "id": "evt-f2-episode-8",
@@ -1209,7 +1316,7 @@
           "confidence": "corroborated"
         }
       ],
-      "order": 32
+      "order": 33
     },
     {
       "id": "evt-f2-agatha-reappears",
@@ -1229,7 +1336,7 @@
           "confidence": "corroborated"
         }
       ],
-      "order": 33
+      "order": 34
     },
     {
       "id": "evt-f2-valtay-technology-discovered",
@@ -1249,7 +1356,7 @@
           "confidence": "corroborated"
         }
       ],
-      "order": 34
+      "order": 35
     },
     {
       "id": "evt-f2-achievement-ceramic-dalmatian-pat",
@@ -1275,7 +1382,7 @@
         "kind": "achievement",
         "severity": "success"
       },
-      "order": 35
+      "order": 36
     },
     {
       "id": "evt-f2-achievement-menagerie",
@@ -1301,7 +1408,7 @@
         "kind": "achievement",
         "severity": "success"
       },
-      "order": 36
+      "order": 37
     },
     {
       "id": "evt-f2-mongo-acquired",
@@ -1329,7 +1436,7 @@
         "hostility": "hostile",
         "bondState": "unbonded"
       },
-      "order": 37
+      "order": 38
     },
     {
       "id": "evt-f2-mongo-hostility-changed",
@@ -1351,7 +1458,7 @@
           "confidence": "confirmed"
         }
       ],
-      "order": 38
+      "order": 39
     },
     {
       "id": "evt-f2-mongo-bonded",
@@ -1375,7 +1482,7 @@
           "confidence": "confirmed"
         }
       ],
-      "order": 39
+      "order": 40
     },
     {
       "id": "evt-f2-achievement-peta-enthusiast",
@@ -1401,7 +1508,7 @@
         "kind": "achievement",
         "severity": "success"
       },
-      "order": 40
+      "order": 41
     },
     {
       "id": "evt-f2-level-13",
@@ -1427,7 +1534,7 @@
         "kind": "progression",
         "severity": "success"
       },
-      "order": 41
+      "order": 42
     },
     {
       "id": "evt-f2-floor-3-descent",
@@ -1447,7 +1554,7 @@
           "confidence": "corroborated"
         }
       ],
-      "order": 42
+      "order": 43
     },
     {
       "id": "evt-f2-exit",
@@ -1468,7 +1575,44 @@
           "confidence": "corroborated"
         }
       ],
-      "order": 43
+      "order": 44
+    },
+    {
+      "id": "evt-f2-odette-epilogue",
+      "type": "NarrativeEvent",
+      "kind": "episode-released",
+      "position": {
+        "floor": 2,
+        "book": 1
+      },
+      "summary": "Carl, Donut, and Mongo make their second appearance on Dungeon Crawler After Hours with Odette at the end of Floor 2 (Book 1, Epilogue).",
+      "evidence": [
+        {
+          "sourceId": "src-fandom-odette-show",
+          "locator": {
+            "book": 1,
+            "section": "End of Floor 2"
+          },
+          "confidence": "confirmed"
+        },
+        {
+          "sourceId": "src-fandom-b1-summaries",
+          "locator": {
+            "book": 1,
+            "section": "Epilogue"
+          },
+          "confidence": "confirmed"
+        },
+        {
+          "sourceId": "src-fandom-odette",
+          "locator": {
+            "book": 1,
+            "section": "Book 1 Epilogue"
+          },
+          "confidence": "corroborated"
+        }
+      ],
+      "order": 45
     },
     {
       "id": "evt-f2-collapse",
@@ -1488,7 +1632,7 @@
           "confidence": "corroborated"
         }
       ],
-      "order": 44
+      "order": 46
     }
   ]
 }
