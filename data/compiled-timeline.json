@@ -12,7 +12,7 @@
       }
     },
     "createdAt": "2026-09-28T00:55:16.404Z",
-    "updatedAt": "2026-12-26T05:21:26.016Z"
+    "updatedAt": "2026-12-26T18:39:03.882Z"
   },
   "floors": [
     {
@@ -22,7 +22,7 @@
       "book": 1,
       "bookTitle": "Dungeon Crawler Carl",
       "startSequence": 1,
-      "endSequence": 79
+      "endSequence": 81
     },
     {
       "id": "floor-2",
@@ -30,8 +30,8 @@
       "title": "Second Floor",
       "book": 1,
       "bookTitle": "Dungeon Crawler Carl",
-      "startSequence": 80,
-      "endSequence": 123
+      "startSequence": 82,
+      "endSequence": 130
     },
     {
       "id": "floor-3",
@@ -39,8 +39,8 @@
       "title": "Over City",
       "book": 2,
       "bookTitle": "Carl's Doomsday Scenario",
-      "startSequence": 124,
-      "endSequence": 190
+      "startSequence": 131,
+      "endSequence": 200
     }
   ],
   "sources": [
@@ -116,6 +116,41 @@
       "url": "https://www.abookloversdigest.com/post/dungeon-crawler-carl-book-1"
     },
     {
+      "id": "src-dcc-wiki-chat",
+      "kind": "wiki",
+      "trust": "corroborating",
+      "title": "Chat | Dungeon Crawler Carl Wiki",
+      "url": "https://dungeon-crawler-carl.fandom.com/wiki/Chat"
+    },
+    {
+      "id": "src-dcc-wiki-hud",
+      "kind": "wiki",
+      "trust": "corroborating",
+      "title": "Heads-Up Display (HUD) | Dungeon Crawler Carl Wiki",
+      "url": "https://dungeon-crawler-carl.fandom.com/wiki/Heads-Up_Display_(HUD)"
+    },
+    {
+      "id": "src-dcc-wiki-party",
+      "kind": "wiki",
+      "trust": "corroborating",
+      "title": "Party | Dungeon Crawler Carl Wiki",
+      "url": "https://dungeon-crawler-carl.fandom.com/wiki/Party"
+    },
+    {
+      "id": "src-dcc-wiki-donut",
+      "kind": "wiki",
+      "trust": "corroborating",
+      "title": "Donut | Dungeon Crawler Carl Wiki",
+      "url": "https://dungeon-crawler-carl.fandom.com/wiki/Donut"
+    },
+    {
+      "id": "src-dcc-wiki-book1-summaries",
+      "kind": "wiki",
+      "trust": "corroborating",
+      "title": "Book 1 Chapter Summaries | Dungeon Crawler Carl Wiki",
+      "url": "https://dungeon-crawler-carl.fandom.com/wiki/Book_1_Chapter_Summaries"
+    },
+    {
       "id": "src-wiki-carl-floor-2",
       "kind": "wiki",
       "trust": "corroborating",
@@ -142,6 +177,20 @@
       "trust": "corroborating",
       "title": "Second Floor",
       "url": "https://dungeon-crawler-carl.fandom.com/wiki/Second_Floor"
+    },
+    {
+      "id": "src-dcc-wiki-zev",
+      "kind": "wiki",
+      "trust": "corroborating",
+      "title": "Zev | Dungeon Crawler Carl Wiki",
+      "url": "https://dungeon-crawler-carl.fandom.com/wiki/Zev"
+    },
+    {
+      "id": "src-abld-book1",
+      "kind": "editorial",
+      "trust": "corroborating",
+      "title": "Dungeon Crawler Carl (Book 1) | A Book Lover's Digest",
+      "url": "https://www.abookloversdigest.com/post/dungeon-crawler-carl-book-1"
     },
     {
       "id": "src-book-2",
@@ -325,6 +374,27 @@
       "trust": "corroborating",
       "title": "Fools Who Broke the Glass Quest - Dungeon Crawler Carl Wiki",
       "url": "https://dungeon-crawler-carl.fandom.com/wiki/Fools_Who_Broke_the_Glass_Quest"
+    },
+    {
+      "id": "src-dcc-wiki-book2-summaries",
+      "kind": "wiki",
+      "trust": "corroborating",
+      "title": "Book 2 Chapter Summaries | Dungeon Crawler Carl Wiki",
+      "url": "https://dungeon-crawler-carl.fandom.com/wiki/Book_2_Chapter_Summaries"
+    },
+    {
+      "id": "src-abld-book2",
+      "kind": "editorial",
+      "trust": "corroborating",
+      "title": "Carl's Doomsday Scenario (Book 2) | A Book Lover's Digest",
+      "url": "https://www.abookloversdigest.com/post/carl-s-doomsday-scenario-dungeon-crawler-carl-2"
+    },
+    {
+      "id": "src-mtm-book2",
+      "kind": "editorial",
+      "trust": "corroborating",
+      "title": "Dungeon Crawler Carl Book 2 Summary | Mana Toast Media",
+      "url": "https://manatoastmedia.com/dungeon-crawler-carl-book-2-summary/"
     }
   ],
   "initialState": {
@@ -1017,8 +1087,49 @@
       "kind": "other"
     },
     {
-      "id": "evt-f1-achievement-fall-into-obvious-trap",
+      "id": "evt-f1-chat-party-unlocked",
       "sequence": 22,
+      "type": "ChatChannelUnlocked",
+      "position": {
+        "floor": 1,
+        "book": 1,
+        "chapter": 4
+      },
+      "summary": "Completing the Floor 1 Tutorial unlocks the Party Menu and intra-party chat.",
+      "evidence": [
+        {
+          "sourceId": "src-dcc-wiki-chat",
+          "locator": {
+            "book": 1,
+            "chapter": 4
+          },
+          "confidence": "confirmed"
+        },
+        {
+          "sourceId": "src-dcc-wiki-party",
+          "locator": {
+            "book": 1,
+            "chapter": 4
+          },
+          "confidence": "confirmed"
+        }
+      ],
+      "channel": {
+        "channelId": "ch-party-royal-court",
+        "kind": "party",
+        "label": "Party Chat — The Royal Court of Princess Donut",
+        "participants": [
+          "Carl",
+          "Princess Donut"
+        ],
+        "direction": "two-way",
+        "ephemeral": false,
+        "note": "Game Guides are barred from crawler chat on Floor 1."
+      }
+    },
+    {
+      "id": "evt-f1-achievement-fall-into-obvious-trap",
+      "sequence": 23,
       "type": "AchievementUnlocked",
       "position": {
         "floor": 1,
@@ -1055,7 +1166,7 @@
     },
     {
       "id": "evt-f1-achievement-read-official-dungeon-sign",
-      "sequence": 23,
+      "sequence": 24,
       "type": "AchievementUnlocked",
       "position": {
         "floor": 1,
@@ -1092,7 +1203,7 @@
     },
     {
       "id": "evt-f1-achievement-inflicted-damage-on-mob",
-      "sequence": 24,
+      "sequence": 25,
       "type": "AchievementUnlocked",
       "position": {
         "floor": 1,
@@ -1129,7 +1240,7 @@
     },
     {
       "id": "evt-f1-achievement-killed-a-mob",
-      "sequence": 25,
+      "sequence": 26,
       "type": "AchievementUnlocked",
       "position": {
         "floor": 1,
@@ -1166,7 +1277,7 @@
     },
     {
       "id": "evt-f1-achievement-armed-mob-bare-hands",
-      "sequence": 26,
+      "sequence": 27,
       "type": "AchievementUnlocked",
       "position": {
         "floor": 1,
@@ -1205,7 +1316,7 @@
     },
     {
       "id": "evt-f1-achievement-higher-level-mob",
-      "sequence": 27,
+      "sequence": 28,
       "type": "AchievementUnlocked",
       "position": {
         "floor": 1,
@@ -1244,7 +1355,7 @@
     },
     {
       "id": "evt-f1-achievement-entered-a-guildhall",
-      "sequence": 28,
+      "sequence": 29,
       "type": "AchievementUnlocked",
       "position": {
         "floor": 1,
@@ -1281,7 +1392,7 @@
     },
     {
       "id": "evt-f1-podophilia",
-      "sequence": 29,
+      "sequence": 30,
       "type": "AchievementUnlocked",
       "position": {
         "floor": 1,
@@ -1320,7 +1431,7 @@
     },
     {
       "id": "evt-f1-boom",
-      "sequence": 30,
+      "sequence": 31,
       "type": "AchievementUnlocked",
       "position": {
         "floor": 1,
@@ -1359,7 +1470,7 @@
     },
     {
       "id": "evt-f1-achievement-level-up-baby",
-      "sequence": 31,
+      "sequence": 32,
       "type": "AchievementUnlocked",
       "position": {
         "floor": 1,
@@ -1396,7 +1507,7 @@
     },
     {
       "id": "evt-f1-level-2",
-      "sequence": 32,
+      "sequence": 33,
       "type": "LevelChanged",
       "position": {
         "floor": 1,
@@ -1421,7 +1532,7 @@
     },
     {
       "id": "evt-f1-goblin-pass",
-      "sequence": 33,
+      "sequence": 34,
       "type": "PermanentEntitlementGranted",
       "position": {
         "floor": 1,
@@ -1451,7 +1562,7 @@
     },
     {
       "id": "evt-f1-trollskin-shirt",
-      "sequence": 34,
+      "sequence": 35,
       "type": "ItemAcquired",
       "position": {
         "floor": 1,
@@ -1485,7 +1596,7 @@
     },
     {
       "id": "evt-f1-basic-healing-spell",
-      "sequence": 35,
+      "sequence": 36,
       "type": "SpellGranted",
       "position": {
         "floor": 1,
@@ -1515,7 +1626,7 @@
     },
     {
       "id": "evt-f1-achievement-loot",
-      "sequence": 36,
+      "sequence": 37,
       "type": "AchievementUnlocked",
       "position": {
         "floor": 1,
@@ -1552,7 +1663,7 @@
     },
     {
       "id": "evt-f1-first-magic-gear",
-      "sequence": 37,
+      "sequence": 38,
       "type": "AchievementUnlocked",
       "position": {
         "floor": 1,
@@ -1591,7 +1702,7 @@
     },
     {
       "id": "evt-f1-achievement-boss-babe",
-      "sequence": 38,
+      "sequence": 39,
       "type": "AchievementUnlocked",
       "position": {
         "floor": 1,
@@ -1628,7 +1739,7 @@
     },
     {
       "id": "evt-f1-nightgaunt-cloak",
-      "sequence": 39,
+      "sequence": 40,
       "type": "ItemAcquired",
       "position": {
         "floor": 1,
@@ -1665,7 +1776,7 @@
     },
     {
       "id": "evt-f1-toe-ring",
-      "sequence": 40,
+      "sequence": 41,
       "type": "ItemAcquired",
       "position": {
         "floor": 1,
@@ -1702,7 +1813,7 @@
     },
     {
       "id": "evt-f1-toe-ring-equipped",
-      "sequence": 41,
+      "sequence": 42,
       "type": "ItemEquipped",
       "position": {
         "floor": 1,
@@ -1724,7 +1835,7 @@
     },
     {
       "id": "evt-f1-level-3",
-      "sequence": 42,
+      "sequence": 43,
       "type": "LevelChanged",
       "position": {
         "floor": 1,
@@ -1749,7 +1860,7 @@
     },
     {
       "id": "evt-f1-silver-ring-plus-1-con",
-      "sequence": 43,
+      "sequence": 44,
       "type": "ItemAcquired",
       "position": {
         "floor": 1,
@@ -1785,7 +1896,7 @@
     },
     {
       "id": "evt-f1-level-5",
-      "sequence": 44,
+      "sequence": 45,
       "type": "LevelChanged",
       "position": {
         "floor": 1,
@@ -1810,7 +1921,7 @@
     },
     {
       "id": "evt-f1-crawlers-4322395",
-      "sequence": 45,
+      "sequence": 46,
       "type": "NarrativeEvent",
       "position": {
         "floor": 1,
@@ -1830,7 +1941,7 @@
     },
     {
       "id": "evt-f1-crawlers-4148111",
-      "sequence": 46,
+      "sequence": 47,
       "type": "NarrativeEvent",
       "position": {
         "floor": 1,
@@ -1850,7 +1961,7 @@
     },
     {
       "id": "evt-f1-royal-court-hoarder",
-      "sequence": 47,
+      "sequence": 48,
       "type": "NarrativeEvent",
       "position": {
         "floor": 1,
@@ -1870,7 +1981,7 @@
     },
     {
       "id": "evt-f1-shade-gnoll-kneepads",
-      "sequence": 48,
+      "sequence": 49,
       "type": "ItemAcquired",
       "position": {
         "floor": 1,
@@ -1907,7 +2018,7 @@
     },
     {
       "id": "evt-f1-episode-1",
-      "sequence": 49,
+      "sequence": 50,
       "type": "NarrativeEvent",
       "position": {
         "floor": 1,
@@ -1934,7 +2045,7 @@
     },
     {
       "id": "evt-f1-floor-2-stairs",
-      "sequence": 50,
+      "sequence": 51,
       "type": "NarrativeEvent",
       "position": {
         "floor": 1,
@@ -1954,7 +2065,7 @@
     },
     {
       "id": "evt-f1-level-7",
-      "sequence": 51,
+      "sequence": 52,
       "type": "LevelChanged",
       "position": {
         "floor": 1,
@@ -1979,7 +2090,7 @@
     },
     {
       "id": "evt-f1-level-8",
-      "sequence": 52,
+      "sequence": 53,
       "type": "LevelChanged",
       "position": {
         "floor": 1,
@@ -2003,8 +2114,51 @@
       }
     },
     {
+      "id": "evt-f1-msg-party-first-exchange",
+      "sequence": 54,
+      "type": "MessageReceived",
+      "position": {
+        "floor": 1,
+        "book": 1,
+        "chapter": 15
+      },
+      "summary": "Carl and Princess Donut exchange their first messages in Party Chat during the goblin neighborhood negotiations.",
+      "evidence": [
+        {
+          "sourceId": "src-dcc-wiki-chat",
+          "locator": {
+            "book": 1,
+            "chapter": 15
+          },
+          "confidence": "confirmed"
+        },
+        {
+          "sourceId": "src-dcc-wiki-donut",
+          "locator": {
+            "book": 1,
+            "chapter": 15
+          },
+          "confidence": "confirmed"
+        }
+      ],
+      "message": {
+        "messageId": "msg-f1-party-first-exchange",
+        "channelId": "ch-party-royal-court",
+        "channelKind": "party",
+        "sender": "Carl & Princess Donut",
+        "recipients": [
+          "Carl",
+          "Princess Donut"
+        ],
+        "direction": "two-way",
+        "ephemeral": false,
+        "summary": "Carl opens Party Chat (shifting from virtual keyboard to mental composition) and receives ALL CAPS messages from Donut.",
+        "verbatimTextKnown": false
+      }
+    },
+    {
       "id": "evt-f1-goblin-copper-chopper",
-      "sequence": 53,
+      "sequence": 55,
       "type": "ItemAcquired",
       "position": {
         "floor": 1,
@@ -2037,7 +2191,7 @@
     },
     {
       "id": "evt-f1-achievement-you-monster",
-      "sequence": 54,
+      "sequence": 56,
       "type": "AchievementUnlocked",
       "position": {
         "floor": 1,
@@ -2076,7 +2230,7 @@
     },
     {
       "id": "evt-f1-achievement-war-criminal",
-      "sequence": 55,
+      "sequence": 57,
       "type": "AchievementUnlocked",
       "position": {
         "floor": 1,
@@ -2115,7 +2269,7 @@
     },
     {
       "id": "evt-f1-crawlers-3594517",
-      "sequence": 56,
+      "sequence": 58,
       "type": "NarrativeEvent",
       "position": {
         "floor": 1,
@@ -2135,7 +2289,7 @@
     },
     {
       "id": "evt-f1-desperado-pass",
-      "sequence": 57,
+      "sequence": 59,
       "type": "PermanentEntitlementGranted",
       "position": {
         "floor": 1,
@@ -2165,7 +2319,7 @@
     },
     {
       "id": "evt-f1-silver-ring-plus-2-con",
-      "sequence": 58,
+      "sequence": 60,
       "type": "ItemAcquired",
       "position": {
         "floor": 1,
@@ -2201,7 +2355,7 @@
     },
     {
       "id": "evt-f1-level-9",
-      "sequence": 59,
+      "sequence": 61,
       "type": "LevelChanged",
       "position": {
         "floor": 1,
@@ -2226,7 +2380,7 @@
     },
     {
       "id": "evt-f1-level-10",
-      "sequence": 60,
+      "sequence": 62,
       "type": "LevelChanged",
       "position": {
         "floor": 1,
@@ -2251,7 +2405,7 @@
     },
     {
       "id": "evt-f1-episode-2",
-      "sequence": 61,
+      "sequence": 63,
       "type": "NarrativeEvent",
       "position": {
         "floor": 1,
@@ -2271,7 +2425,7 @@
     },
     {
       "id": "evt-f1-system-patch",
-      "sequence": 62,
+      "sequence": 64,
       "type": "NarrativeEvent",
       "position": {
         "floor": 1,
@@ -2291,7 +2445,7 @@
     },
     {
       "id": "evt-f1-puddle-jumper-granted",
-      "sequence": 63,
+      "sequence": 65,
       "type": "SpellGranted",
       "position": {
         "floor": 1,
@@ -2321,7 +2475,7 @@
     },
     {
       "id": "evt-f1-war-gauntlet",
-      "sequence": 64,
+      "sequence": 66,
       "type": "ItemAcquired",
       "position": {
         "floor": 1,
@@ -2359,7 +2513,7 @@
     },
     {
       "id": "evt-f1-achievement-bitchmeat",
-      "sequence": 65,
+      "sequence": 67,
       "type": "AchievementUnlocked",
       "position": {
         "floor": 1,
@@ -2394,7 +2548,7 @@
     },
     {
       "id": "evt-f1-achievement-two-chicks-same-time",
-      "sequence": 66,
+      "sequence": 68,
       "type": "AchievementUnlocked",
       "position": {
         "floor": 1,
@@ -2433,7 +2587,7 @@
     },
     {
       "id": "evt-f1-meadow-lark",
-      "sequence": 67,
+      "sequence": 69,
       "type": "NarrativeEvent",
       "position": {
         "floor": 1,
@@ -2453,7 +2607,7 @@
     },
     {
       "id": "evt-f1-crawlers-2552085",
-      "sequence": 68,
+      "sequence": 70,
       "type": "NarrativeEvent",
       "position": {
         "floor": 1,
@@ -2473,7 +2627,7 @@
     },
     {
       "id": "evt-f1-system-patch-late",
-      "sequence": 69,
+      "sequence": 71,
       "type": "NarrativeEvent",
       "position": {
         "floor": 1,
@@ -2493,7 +2647,7 @@
     },
     {
       "id": "evt-f1-ball-of-swine",
-      "sequence": 70,
+      "sequence": 72,
       "type": "NarrativeEvent",
       "position": {
         "floor": 1,
@@ -2513,7 +2667,7 @@
     },
     {
       "id": "evt-f1-floor-2-descent",
-      "sequence": 71,
+      "sequence": 73,
       "type": "NarrativeEvent",
       "position": {
         "floor": 1,
@@ -2533,7 +2687,7 @@
     },
     {
       "id": "evt-f1-achievement-borough-boss",
-      "sequence": 72,
+      "sequence": 74,
       "type": "AchievementUnlocked",
       "position": {
         "floor": 1,
@@ -2570,7 +2724,7 @@
     },
     {
       "id": "evt-f1-achievement-bully-and-a-thief",
-      "sequence": 73,
+      "sequence": 75,
       "type": "AchievementUnlocked",
       "position": {
         "floor": 1,
@@ -2609,7 +2763,7 @@
     },
     {
       "id": "evt-f1-battlefield-construction",
-      "sequence": 74,
+      "sequence": 76,
       "type": "AchievementUnlocked",
       "position": {
         "floor": 1,
@@ -2648,7 +2802,7 @@
     },
     {
       "id": "evt-f1-achievement-little-piggy-went-to-market",
-      "sequence": 75,
+      "sequence": 77,
       "type": "AchievementUnlocked",
       "position": {
         "floor": 1,
@@ -2687,7 +2841,7 @@
     },
     {
       "id": "evt-f1-achievement-found-stairs",
-      "sequence": 76,
+      "sequence": 78,
       "type": "AchievementUnlocked",
       "position": {
         "floor": 1,
@@ -2724,7 +2878,7 @@
     },
     {
       "id": "evt-f1-exit",
-      "sequence": 77,
+      "sequence": 79,
       "type": "NarrativeEvent",
       "position": {
         "floor": 1,
@@ -2745,7 +2899,7 @@
     },
     {
       "id": "evt-f1-floor-collapse",
-      "sequence": 78,
+      "sequence": 80,
       "type": "NarrativeEvent",
       "position": {
         "floor": 1,
@@ -2765,7 +2919,7 @@
     },
     {
       "id": "evt-f1-episode-4",
-      "sequence": 79,
+      "sequence": 81,
       "type": "NarrativeEvent",
       "position": {
         "floor": 1,
@@ -2785,7 +2939,7 @@
     },
     {
       "id": "evt-f2-early-access",
-      "sequence": 80,
+      "sequence": 82,
       "type": "NarrativeEvent",
       "position": {
         "floor": 2,
@@ -2806,7 +2960,7 @@
     },
     {
       "id": "evt-f2-entered",
-      "sequence": 81,
+      "sequence": 83,
       "type": "NarrativeEvent",
       "position": {
         "floor": 2,
@@ -2827,7 +2981,7 @@
     },
     {
       "id": "evt-f2-countdown-start",
-      "sequence": 82,
+      "sequence": 84,
       "type": "NarrativeEvent",
       "position": {
         "floor": 2,
@@ -2848,7 +3002,7 @@
     },
     {
       "id": "evt-f2-goo-inator",
-      "sequence": 83,
+      "sequence": 85,
       "type": "ItemAcquired",
       "position": {
         "floor": 2,
@@ -2881,7 +3035,7 @@
     },
     {
       "id": "evt-f2-pedicure-kit",
-      "sequence": 84,
+      "sequence": 86,
       "type": "ItemAcquired",
       "position": {
         "floor": 2,
@@ -2917,7 +3071,7 @@
     },
     {
       "id": "evt-f2-cascadia-intro",
-      "sequence": 85,
+      "sequence": 87,
       "type": "NarrativeEvent",
       "position": {
         "floor": 2,
@@ -2937,7 +3091,7 @@
     },
     {
       "id": "evt-f2-crawlers-1033992",
-      "sequence": 86,
+      "sequence": 88,
       "type": "NarrativeEvent",
       "position": {
         "floor": 2,
@@ -2957,7 +3111,7 @@
     },
     {
       "id": "evt-f2-episode-5",
-      "sequence": 87,
+      "sequence": 89,
       "type": "NarrativeEvent",
       "position": {
         "floor": 2,
@@ -2977,7 +3131,7 @@
     },
     {
       "id": "evt-f2-system-patch",
-      "sequence": 88,
+      "sequence": 90,
       "type": "NarrativeEvent",
       "position": {
         "floor": 2,
@@ -2997,7 +3151,7 @@
     },
     {
       "id": "evt-f2-rage-elemental-defeated",
-      "sequence": 89,
+      "sequence": 91,
       "type": "NarrativeEvent",
       "position": {
         "floor": 2,
@@ -3016,8 +3170,41 @@
       "kind": "encounter-resolved"
     },
     {
+      "id": "evt-f2-msg-brandon-evacuation",
+      "sequence": 92,
+      "type": "MessageReceived",
+      "position": {
+        "floor": 2,
+        "book": 1
+      },
+      "summary": "Carl and Donut contact Brandon via external crawler chat during the Floor 2 evacuation.",
+      "evidence": [
+        {
+          "sourceId": "src-abld-book1",
+          "locator": {
+            "book": 1,
+            "section": "Floor 2"
+          },
+          "confidence": "corroborated"
+        }
+      ],
+      "message": {
+        "messageId": "msg-f2-brandon-evacuation",
+        "channelId": "ch-external-brandon",
+        "channelKind": "external",
+        "sender": "Carl & Princess Donut",
+        "recipients": [
+          "Brandon"
+        ],
+        "direction": "two-way",
+        "ephemeral": false,
+        "summary": "Carl and Donut urge Brandon to move the Meadow Lark elderly residents to the staircase immediately.",
+        "verbatimTextKnown": false
+      }
+    },
+    {
       "id": "evt-f2-meadow-lark-descended",
-      "sequence": 90,
+      "sequence": 93,
       "type": "NarrativeEvent",
       "position": {
         "floor": 2,
@@ -3037,7 +3224,7 @@
     },
     {
       "id": "evt-f2-bigboi-boxers",
-      "sequence": 91,
+      "sequence": 94,
       "type": "ItemAcquired",
       "position": {
         "floor": 2,
@@ -3074,7 +3261,7 @@
     },
     {
       "id": "evt-f2-protective-shell-granted",
-      "sequence": 92,
+      "sequence": 95,
       "type": "SpellGranted",
       "position": {
         "floor": 2,
@@ -3106,7 +3293,7 @@
     },
     {
       "id": "evt-f2-dungeon-book-club",
-      "sequence": 93,
+      "sequence": 96,
       "type": "SpellGranted",
       "position": {
         "floor": 2,
@@ -3136,7 +3323,7 @@
     },
     {
       "id": "evt-f2-level-11",
-      "sequence": 94,
+      "sequence": 97,
       "type": "LevelChanged",
       "position": {
         "floor": 2,
@@ -3161,7 +3348,7 @@
     },
     {
       "id": "evt-f2-jug-o-boom-crafted",
-      "sequence": 95,
+      "sequence": 98,
       "type": "ItemCrafted",
       "position": {
         "floor": 2,
@@ -3194,7 +3381,7 @@
     },
     {
       "id": "evt-f2-achievement-dungeonpreneur",
-      "sequence": 96,
+      "sequence": 99,
       "type": "AchievementUnlocked",
       "position": {
         "floor": 2,
@@ -3231,7 +3418,7 @@
     },
     {
       "id": "evt-f2-dungeonpreneur-royalty",
-      "sequence": 97,
+      "sequence": 100,
       "type": "PermanentEntitlementGranted",
       "position": {
         "floor": 2,
@@ -3261,7 +3448,7 @@
     },
     {
       "id": "evt-f2-proximity-trigger",
-      "sequence": 98,
+      "sequence": 101,
       "type": "ItemAcquired",
       "position": {
         "floor": 2,
@@ -3294,7 +3481,7 @@
     },
     {
       "id": "evt-f2-episode-6",
-      "sequence": 99,
+      "sequence": 102,
       "type": "NarrativeEvent",
       "position": {
         "floor": 2,
@@ -3314,7 +3501,7 @@
     },
     {
       "id": "evt-f2-crawlers-990303",
-      "sequence": 100,
+      "sequence": 103,
       "type": "NarrativeEvent",
       "position": {
         "floor": 2,
@@ -3333,8 +3520,90 @@
       "kind": "rule-changed"
     },
     {
+      "id": "evt-f2-chat-admin-pr-unlocked",
+      "sequence": 104,
+      "type": "ChatChannelUnlocked",
+      "position": {
+        "floor": 2,
+        "book": 1,
+        "chapter": 36
+      },
+      "summary": "Zev opens a dedicated two-way Borant PR admin chat channel with Carl and Donut.",
+      "evidence": [
+        {
+          "sourceId": "src-dcc-wiki-chat",
+          "locator": {
+            "book": 1,
+            "chapter": 36
+          },
+          "confidence": "confirmed"
+        },
+        {
+          "sourceId": "src-dcc-wiki-zev",
+          "locator": {
+            "book": 1,
+            "chapter": 36
+          },
+          "confidence": "confirmed"
+        }
+      ],
+      "channel": {
+        "channelId": "ch-admin-pr-zev",
+        "kind": "admin-pr",
+        "label": "Admin PR Chat — Zev (Borant Outreach)",
+        "participants": [
+          "Zev",
+          "Carl",
+          "Princess Donut"
+        ],
+        "direction": "two-way",
+        "ephemeral": false
+      }
+    },
+    {
+      "id": "evt-f2-msg-zev-rage-elemental-warning",
+      "sequence": 105,
+      "type": "MessageReceived",
+      "position": {
+        "floor": 2,
+        "book": 1
+      },
+      "summary": "Zev urgently warns Carl and Donut via PR admin chat to reach a safe room ahead of a Rage Elemental.",
+      "evidence": [
+        {
+          "sourceId": "src-abld-book1",
+          "locator": {
+            "book": 1,
+            "section": "Floor 2"
+          },
+          "confidence": "confirmed"
+        },
+        {
+          "sourceId": "src-dcc-wiki-zev",
+          "locator": {
+            "book": 1
+          },
+          "confidence": "confirmed"
+        }
+      ],
+      "message": {
+        "messageId": "msg-f2-zev-rage-elemental",
+        "channelId": "ch-admin-pr-zev",
+        "channelKind": "admin-pr",
+        "sender": "Zev",
+        "recipients": [
+          "Carl",
+          "Princess Donut"
+        ],
+        "direction": "two-way",
+        "ephemeral": false,
+        "summary": "Zev sends an urgent safe-room warning while watching their feed; the System AI rules it cheating and Borant suspends her.",
+        "verbatimTextKnown": false
+      }
+    },
+    {
       "id": "evt-f2-broadcast-snapshot",
-      "sequence": 101,
+      "sequence": 106,
       "type": "BroadcastUpdated",
       "position": {
         "floor": 2,
@@ -3355,8 +3624,51 @@
       "followers": 4400000000
     },
     {
+      "id": "evt-f2-msg-mukta-transport-notice",
+      "sequence": 107,
+      "type": "MessageReceived",
+      "position": {
+        "floor": 2,
+        "book": 1,
+        "chapter": 41
+      },
+      "summary": "Substitute Borant admin Mukta sends an ephemeral one-way transport message overriding Zev's show booking.",
+      "evidence": [
+        {
+          "sourceId": "src-dcc-wiki-chat",
+          "locator": {
+            "book": 1,
+            "chapter": 41
+          },
+          "confidence": "confirmed"
+        },
+        {
+          "sourceId": "src-dcc-wiki-book1-summaries",
+          "locator": {
+            "book": 1,
+            "chapter": 41
+          },
+          "confidence": "confirmed"
+        }
+      ],
+      "message": {
+        "messageId": "msg-f2-mukta-transport",
+        "channelId": "ch-admin-ephemeral-mukta",
+        "channelKind": "admin-pr",
+        "sender": "Mukta (Substitute Borant Admin)",
+        "recipients": [
+          "Carl",
+          "Princess Donut"
+        ],
+        "direction": "one-way",
+        "ephemeral": true,
+        "summary": "Informs them Zev is in a time-out, overrides Zev's show booking, and states transport occurs in 10 minutes; vanishes upon closing.",
+        "verbatimTextKnown": false
+      }
+    },
+    {
       "id": "evt-f2-death-watch-appearance",
-      "sequence": 102,
+      "sequence": 108,
       "type": "NarrativeEvent",
       "position": {
         "floor": 2,
@@ -3376,7 +3688,7 @@
     },
     {
       "id": "evt-f2-maestro-rescue",
-      "sequence": 103,
+      "sequence": 109,
       "type": "NarrativeEvent",
       "position": {
         "floor": 2,
@@ -3396,7 +3708,7 @@
     },
     {
       "id": "evt-f2-snick-video-viral",
-      "sequence": 104,
+      "sequence": 110,
       "type": "NarrativeEvent",
       "position": {
         "floor": 2,
@@ -3416,7 +3728,7 @@
     },
     {
       "id": "evt-f2-episode-7",
-      "sequence": 105,
+      "sequence": 111,
       "type": "NarrativeEvent",
       "position": {
         "floor": 2,
@@ -3436,7 +3748,7 @@
     },
     {
       "id": "evt-f2-achievement-what-goes-up",
-      "sequence": 106,
+      "sequence": 112,
       "type": "AchievementUnlocked",
       "position": {
         "floor": 2,
@@ -3473,7 +3785,7 @@
     },
     {
       "id": "evt-f2-achievement-like-a-moth-to-the-flame",
-      "sequence": 107,
+      "sequence": 113,
       "type": "AchievementUnlocked",
       "position": {
         "floor": 2,
@@ -3512,7 +3824,7 @@
     },
     {
       "id": "evt-f2-achievement-grease-monkey",
-      "sequence": 108,
+      "sequence": 114,
       "type": "AchievementUnlocked",
       "position": {
         "floor": 2,
@@ -3551,7 +3863,7 @@
     },
     {
       "id": "evt-f2-achievement-you-call-that-a-trap",
-      "sequence": 109,
+      "sequence": 115,
       "type": "AchievementUnlocked",
       "position": {
         "floor": 2,
@@ -3590,7 +3902,7 @@
     },
     {
       "id": "evt-f2-level-12",
-      "sequence": 110,
+      "sequence": 116,
       "type": "LevelChanged",
       "position": {
         "floor": 2,
@@ -3615,7 +3927,7 @@
     },
     {
       "id": "evt-f2-episode-8",
-      "sequence": 111,
+      "sequence": 117,
       "type": "NarrativeEvent",
       "position": {
         "floor": 2,
@@ -3635,7 +3947,7 @@
     },
     {
       "id": "evt-f2-agatha-reappears",
-      "sequence": 112,
+      "sequence": 118,
       "type": "NarrativeEvent",
       "position": {
         "floor": 2,
@@ -3655,7 +3967,7 @@
     },
     {
       "id": "evt-f2-valtay-technology-discovered",
-      "sequence": 113,
+      "sequence": 119,
       "type": "NarrativeEvent",
       "position": {
         "floor": 2,
@@ -3675,7 +3987,7 @@
     },
     {
       "id": "evt-f2-achievement-ceramic-dalmatian-pat",
-      "sequence": 114,
+      "sequence": 120,
       "type": "AchievementUnlocked",
       "position": {
         "floor": 2,
@@ -3712,7 +4024,7 @@
     },
     {
       "id": "evt-f2-achievement-menagerie",
-      "sequence": 115,
+      "sequence": 121,
       "type": "AchievementUnlocked",
       "position": {
         "floor": 2,
@@ -3749,7 +4061,7 @@
     },
     {
       "id": "evt-f2-mongo-acquired",
-      "sequence": 116,
+      "sequence": 122,
       "type": "PetAcquired",
       "position": {
         "floor": 2,
@@ -3777,7 +4089,7 @@
     },
     {
       "id": "evt-f2-mongo-hostility-changed",
-      "sequence": 117,
+      "sequence": 123,
       "type": "PetHostilityChanged",
       "position": {
         "floor": 2,
@@ -3799,7 +4111,7 @@
     },
     {
       "id": "evt-f2-mongo-bonded",
-      "sequence": 118,
+      "sequence": 124,
       "type": "PetBonded",
       "position": {
         "floor": 2,
@@ -3823,7 +4135,7 @@
     },
     {
       "id": "evt-f2-achievement-peta-enthusiast",
-      "sequence": 119,
+      "sequence": 125,
       "type": "AchievementUnlocked",
       "position": {
         "floor": 2,
@@ -3855,7 +4167,7 @@
     },
     {
       "id": "evt-f2-level-13",
-      "sequence": 120,
+      "sequence": 126,
       "type": "LevelChanged",
       "position": {
         "floor": 2,
@@ -3881,7 +4193,7 @@
     },
     {
       "id": "evt-f2-floor-3-descent",
-      "sequence": 121,
+      "sequence": 127,
       "type": "NarrativeEvent",
       "position": {
         "floor": 2,
@@ -3900,8 +4212,43 @@
       "kind": "rule-changed"
     },
     {
+      "id": "evt-f2-msg-zev-pre-descent-checkin",
+      "sequence": 128,
+      "type": "MessageReceived",
+      "position": {
+        "floor": 2,
+        "book": 1,
+        "chapter": 47
+      },
+      "summary": "Zev messages Carl and Donut via PR admin chat before they descend to Floor 3.",
+      "evidence": [
+        {
+          "sourceId": "src-abld-book1",
+          "locator": {
+            "book": 1,
+            "chapter": 47
+          },
+          "confidence": "corroborated"
+        }
+      ],
+      "message": {
+        "messageId": "msg-f2-zev-pre-descent",
+        "channelId": "ch-admin-pr-zev",
+        "channelKind": "admin-pr",
+        "sender": "Zev",
+        "recipients": [
+          "Carl",
+          "Princess Donut"
+        ],
+        "direction": "two-way",
+        "ephemeral": false,
+        "summary": "Checks whether they are okay after a brief feed interruption and encourages descending to go straight to Odette's show.",
+        "verbatimTextKnown": false
+      }
+    },
+    {
       "id": "evt-f2-exit",
-      "sequence": 122,
+      "sequence": 129,
       "type": "NarrativeEvent",
       "position": {
         "floor": 2,
@@ -3922,7 +4269,7 @@
     },
     {
       "id": "evt-f2-collapse",
-      "sequence": 123,
+      "sequence": 130,
       "type": "NarrativeEvent",
       "position": {
         "floor": 2,
@@ -3942,7 +4289,7 @@
     },
     {
       "id": "evt-f3-entered",
-      "sequence": 124,
+      "sequence": 131,
       "type": "NarrativeEvent",
       "position": {
         "floor": 3,
@@ -3963,7 +4310,7 @@
     },
     {
       "id": "evt-f3-race-class-selected",
-      "sequence": 125,
+      "sequence": 132,
       "type": "NarrativeEvent",
       "position": {
         "floor": 3,
@@ -3992,7 +4339,7 @@
     },
     {
       "id": "evt-f3-carl-race-class-selected",
-      "sequence": 126,
+      "sequence": 133,
       "type": "RaceClassSelected",
       "position": {
         "floor": 3,
@@ -4012,7 +4359,7 @@
     },
     {
       "id": "evt-f3-skill-find-trap-granted",
-      "sequence": 127,
+      "sequence": 134,
       "type": "SkillGranted",
       "position": {
         "floor": 3,
@@ -4033,7 +4380,7 @@
     },
     {
       "id": "evt-f3-skill-backfire-granted",
-      "sequence": 128,
+      "sequence": 135,
       "type": "SkillGranted",
       "position": {
         "floor": 3,
@@ -4054,7 +4401,7 @@
     },
     {
       "id": "evt-f3-manager-benefit-activated",
-      "sequence": 129,
+      "sequence": 136,
       "type": "NarrativeEvent",
       "position": {
         "floor": 3,
@@ -4072,7 +4419,7 @@
     },
     {
       "id": "evt-f3-over-city-entered",
-      "sequence": 130,
+      "sequence": 137,
       "type": "NarrativeEvent",
       "position": {
         "floor": 3,
@@ -4092,8 +4439,50 @@
       "kind": "location-discovered"
     },
     {
+      "id": "evt-f3-chat-manager-unlocked",
+      "sequence": 138,
+      "type": "ChatChannelUnlocked",
+      "position": {
+        "floor": 3,
+        "book": 2,
+        "chapter": 3
+      },
+      "summary": "Binding Mordecai as Manager grants him access to Carl and Donut's Party Chat.",
+      "evidence": [
+        {
+          "sourceId": "src-dcc-wiki-chat",
+          "locator": {
+            "book": 2,
+            "chapter": 3
+          },
+          "confidence": "confirmed"
+        },
+        {
+          "sourceId": "src-dcc-wiki-party",
+          "locator": {
+            "book": 2,
+            "chapter": 3
+          },
+          "confidence": "confirmed"
+        }
+      ],
+      "channel": {
+        "channelId": "ch-party-royal-court",
+        "kind": "party",
+        "label": "Party Chat — The Royal Court of Princess Donut",
+        "participants": [
+          "Carl",
+          "Princess Donut",
+          "Mordecai (Manager)"
+        ],
+        "direction": "two-way",
+        "ephemeral": false,
+        "note": "Bound Managers gain Party Chat access (unlike Floor 1 Game Guides)."
+      }
+    },
+    {
       "id": "evt-f3-starter-village-departed",
-      "sequence": 131,
+      "sequence": 139,
       "type": "NarrativeEvent",
       "position": {
         "floor": 3,
@@ -4114,7 +4503,7 @@
     },
     {
       "id": "evt-f3-show-must-go-on-triggered",
-      "sequence": 132,
+      "sequence": 140,
       "type": "QuestUpdated",
       "position": {
         "floor": 3,
@@ -4138,7 +4527,7 @@
     },
     {
       "id": "evt-f3-big-top-ticket-acquired",
-      "sequence": 133,
+      "sequence": 141,
       "type": "ItemAcquired",
       "position": {
         "floor": 3,
@@ -4171,7 +4560,7 @@
     },
     {
       "id": "evt-f3-mongo-consumes-terror-clown",
-      "sequence": 134,
+      "sequence": 142,
       "type": "NarrativeEvent",
       "position": {
         "floor": 3,
@@ -4189,7 +4578,7 @@
     },
     {
       "id": "evt-f3-belly-rubbed-pug-reached",
-      "sequence": 135,
+      "sequence": 143,
       "type": "NarrativeEvent",
       "position": {
         "floor": 3,
@@ -4210,7 +4599,7 @@
     },
     {
       "id": "evt-f3-mordecai-incapacitated-safe-room",
-      "sequence": 136,
+      "sequence": 144,
       "type": "NarrativeEvent",
       "position": {
         "floor": 3,
@@ -4228,7 +4617,7 @@
     },
     {
       "id": "evt-f3-earth-hobby-potion-carl-consumed",
-      "sequence": 137,
+      "sequence": 145,
       "type": "NarrativeEvent",
       "position": {
         "floor": 3,
@@ -4246,7 +4635,7 @@
     },
     {
       "id": "evt-f3-skill-cesta-punta-granted",
-      "sequence": 138,
+      "sequence": 146,
       "type": "SkillGranted",
       "position": {
         "floor": 3,
@@ -4266,7 +4655,7 @@
     },
     {
       "id": "evt-f3-earth-hobby-potion-donut-consumed",
-      "sequence": 139,
+      "sequence": 147,
       "type": "NarrativeEvent",
       "position": {
         "floor": 3,
@@ -4284,7 +4673,7 @@
     },
     {
       "id": "evt-f3-skill-scutelliphily-granted",
-      "sequence": 140,
+      "sequence": 148,
       "type": "SkillGranted",
       "position": {
         "floor": 3,
@@ -4304,7 +4693,7 @@
     },
     {
       "id": "evt-f3-louis-lamour-paperbacks-acquired",
-      "sequence": 141,
+      "sequence": 149,
       "type": "ItemAcquired",
       "position": {
         "floor": 3,
@@ -4332,7 +4721,7 @@
     },
     {
       "id": "evt-f3-home-depot-cactus-acquired",
-      "sequence": 142,
+      "sequence": 150,
       "type": "ItemAcquired",
       "position": {
         "floor": 3,
@@ -4361,7 +4750,7 @@
     },
     {
       "id": "evt-f3-cat-tree-acquired",
-      "sequence": 143,
+      "sequence": 151,
       "type": "ItemAcquired",
       "position": {
         "floor": 3,
@@ -4390,7 +4779,7 @@
     },
     {
       "id": "evt-f3-scented-candle-acquired",
-      "sequence": 144,
+      "sequence": 152,
       "type": "ItemAcquired",
       "position": {
         "floor": 3,
@@ -4419,7 +4808,7 @@
     },
     {
       "id": "evt-f3-clockwork-triplicate-spell-granted",
-      "sequence": 145,
+      "sequence": 153,
       "type": "SpellGranted",
       "position": {
         "floor": 3,
@@ -4446,7 +4835,7 @@
     },
     {
       "id": "evt-f3-clockwork-triplicate-spell-used",
-      "sequence": 146,
+      "sequence": 154,
       "type": "NarrativeEvent",
       "position": {
         "floor": 3,
@@ -4464,7 +4853,7 @@
     },
     {
       "id": "evt-f3-enchanted-anklet-acquired",
-      "sequence": 147,
+      "sequence": 155,
       "type": "ItemAcquired",
       "position": {
         "floor": 3,
@@ -4493,7 +4882,7 @@
     },
     {
       "id": "evt-f3-big-top-tickets-looted",
-      "sequence": 148,
+      "sequence": 156,
       "type": "ItemAcquired",
       "position": {
         "floor": 3,
@@ -4524,8 +4913,49 @@
       }
     },
     {
+      "id": "evt-f3-msg-brandon-meadow-lark-progress",
+      "sequence": 157,
+      "type": "MessageReceived",
+      "position": {
+        "floor": 3,
+        "book": 2,
+        "chapter": 8
+      },
+      "summary": "Brandon sends Carl an external crawler chat updating him on Meadow Lark's Floor 3 progress.",
+      "evidence": [
+        {
+          "sourceId": "src-dcc-wiki-book2-summaries",
+          "locator": {
+            "book": 2,
+            "chapter": 8
+          },
+          "confidence": "confirmed"
+        },
+        {
+          "sourceId": "src-abld-book2",
+          "locator": {
+            "book": 2
+          },
+          "confidence": "confirmed"
+        }
+      ],
+      "message": {
+        "messageId": "msg-f3-brandon-progress",
+        "channelId": "ch-external-brandon",
+        "channelKind": "external",
+        "sender": "Brandon",
+        "recipients": [
+          "Carl"
+        ],
+        "direction": "two-way",
+        "ephemeral": false,
+        "summary": "Updates Carl on Meadow Lark's progress across Floor 3 distances.",
+        "verbatimTextKnown": false
+      }
+    },
+    {
       "id": "evt-f3-parasite-ice-cream-consumed",
-      "sequence": 149,
+      "sequence": 158,
       "type": "NarrativeEvent",
       "position": {
         "floor": 3,
@@ -4543,7 +4973,7 @@
     },
     {
       "id": "evt-f3-parasite-telepathic-link-established",
-      "sequence": 150,
+      "sequence": 159,
       "type": "NarrativeEvent",
       "position": {
         "floor": 3,
@@ -4561,7 +4991,7 @@
     },
     {
       "id": "evt-f3-lottery-ticket-custard-consumed",
-      "sequence": 151,
+      "sequence": 160,
       "type": "NarrativeEvent",
       "position": {
         "floor": 3,
@@ -4579,7 +5009,7 @@
     },
     {
       "id": "evt-f3-heather-custard-healed",
-      "sequence": 152,
+      "sequence": 161,
       "type": "NarrativeEvent",
       "position": {
         "floor": 3,
@@ -4601,7 +5031,7 @@
     },
     {
       "id": "evt-f3-wisp-armor-spell-granted",
-      "sequence": 153,
+      "sequence": 162,
       "type": "SpellGranted",
       "position": {
         "floor": 3,
@@ -4628,7 +5058,7 @@
     },
     {
       "id": "evt-f3-show-must-go-on-completed",
-      "sequence": 154,
+      "sequence": 163,
       "type": "QuestUpdated",
       "position": {
         "floor": 3,
@@ -4656,7 +5086,7 @@
     },
     {
       "id": "evt-f3-acute-ears-potion-acquired",
-      "sequence": 155,
+      "sequence": 164,
       "type": "ItemAcquired",
       "position": {
         "floor": 3,
@@ -4685,7 +5115,7 @@
     },
     {
       "id": "evt-f3-fang-caps-acquired",
-      "sequence": 156,
+      "sequence": 165,
       "type": "ItemAcquired",
       "position": {
         "floor": 3,
@@ -4715,7 +5145,7 @@
     },
     {
       "id": "evt-f3-fang-caps-equipped",
-      "sequence": 157,
+      "sequence": 166,
       "type": "ItemEquipped",
       "position": {
         "floor": 3,
@@ -4733,7 +5163,7 @@
     },
     {
       "id": "evt-f3-scroll-of-upgrade-acquired",
-      "sequence": 158,
+      "sequence": 167,
       "type": "ItemAcquired",
       "position": {
         "floor": 3,
@@ -4762,7 +5192,7 @@
     },
     {
       "id": "evt-f3-casino-chip-acquired",
-      "sequence": 159,
+      "sequence": 168,
       "type": "ItemAcquired",
       "position": {
         "floor": 3,
@@ -4791,7 +5221,7 @@
     },
     {
       "id": "evt-f3-scroll-of-upgrade-applied",
-      "sequence": 160,
+      "sequence": 169,
       "type": "ItemConsumed",
       "position": {
         "floor": 3,
@@ -4810,7 +5240,7 @@
     },
     {
       "id": "evt-f3-medium-skyfowl-settlement-reached",
-      "sequence": 161,
+      "sequence": 170,
       "type": "NarrativeEvent",
       "position": {
         "floor": 3,
@@ -4831,7 +5261,7 @@
     },
     {
       "id": "evt-f3-magical-pet-carrier-acquired",
-      "sequence": 162,
+      "sequence": 171,
       "type": "ItemAcquired",
       "position": {
         "floor": 3,
@@ -4864,7 +5294,7 @@
     },
     {
       "id": "evt-f3-desperado-club-reached",
-      "sequence": 163,
+      "sequence": 172,
       "type": "NarrativeEvent",
       "position": {
         "floor": 3,
@@ -4885,7 +5315,7 @@
     },
     {
       "id": "evt-f3-sex-workers-quest-triggered",
-      "sequence": 164,
+      "sequence": 173,
       "type": "QuestUpdated",
       "position": {
         "floor": 3,
@@ -4909,7 +5339,7 @@
     },
     {
       "id": "evt-f3-achievement-one-quadrillion-views",
-      "sequence": 165,
+      "sequence": 174,
       "type": "AchievementUnlocked",
       "position": {
         "floor": 3,
@@ -4944,7 +5374,7 @@
     },
     {
       "id": "evt-f3-fan-box-carl-awarded",
-      "sequence": 166,
+      "sequence": 175,
       "type": "ItemAcquired",
       "position": {
         "floor": 3,
@@ -4973,7 +5403,7 @@
     },
     {
       "id": "evt-f3-fan-box-donut-awarded",
-      "sequence": 167,
+      "sequence": 176,
       "type": "ItemAcquired",
       "position": {
         "floor": 3,
@@ -5002,7 +5432,7 @@
     },
     {
       "id": "evt-f3-fan-box-carl-unlocked",
-      "sequence": 168,
+      "sequence": 177,
       "type": "NarrativeEvent",
       "position": {
         "floor": 3,
@@ -5020,7 +5450,7 @@
     },
     {
       "id": "evt-f3-fan-box-donut-unlocked",
-      "sequence": 169,
+      "sequence": 178,
       "type": "NarrativeEvent",
       "position": {
         "floor": 3,
@@ -5038,7 +5468,7 @@
     },
     {
       "id": "evt-f3-picture-of-beatrice-acquired",
-      "sequence": 170,
+      "sequence": 179,
       "type": "ItemAcquired",
       "position": {
         "floor": 3,
@@ -5067,7 +5497,7 @@
     },
     {
       "id": "evt-f3-xistera-acquired",
-      "sequence": 171,
+      "sequence": 180,
       "type": "ItemAcquired",
       "position": {
         "floor": 3,
@@ -5097,7 +5527,7 @@
     },
     {
       "id": "evt-f3-katia-joined",
-      "sequence": 172,
+      "sequence": 181,
       "type": "NarrativeEvent",
       "position": {
         "floor": 3,
@@ -5118,7 +5548,7 @@
     },
     {
       "id": "evt-f3-magistrate-office-destroyed",
-      "sequence": 173,
+      "sequence": 182,
       "type": "NarrativeEvent",
       "position": {
         "floor": 3,
@@ -5139,7 +5569,7 @@
     },
     {
       "id": "evt-f3-achievement-ultimate-extreme-power",
-      "sequence": 174,
+      "sequence": 183,
       "type": "AchievementUnlocked",
       "position": {
         "floor": 3,
@@ -5171,7 +5601,7 @@
     },
     {
       "id": "evt-f3-sex-workers-quest-completed",
-      "sequence": 175,
+      "sequence": 184,
       "type": "QuestUpdated",
       "position": {
         "floor": 3,
@@ -5202,7 +5632,7 @@
     },
     {
       "id": "evt-f3-fools-who-broke-the-glass",
-      "sequence": 176,
+      "sequence": 185,
       "type": "QuestUpdated",
       "position": {
         "floor": 3,
@@ -5225,8 +5655,51 @@
       "status": "active"
     },
     {
+      "id": "evt-f3-chat-quest-unlocked",
+      "sequence": 186,
+      "type": "ChatChannelUnlocked",
+      "position": {
+        "floor": 3,
+        "book": 2,
+        "chapter": 24
+      },
+      "summary": "Floor 3 group quest unlocks Group Quest Chat, where Mordecai issues orders and Donut blocks Quan Ch.",
+      "evidence": [
+        {
+          "sourceId": "src-dcc-wiki-chat",
+          "locator": {
+            "book": 2,
+            "section": "Quest Chat"
+          },
+          "confidence": "corroborated"
+        },
+        {
+          "sourceId": "src-mtm-book2",
+          "locator": {
+            "book": 2,
+            "section": "Climax"
+          },
+          "confidence": "corroborated"
+        }
+      ],
+      "channel": {
+        "channelId": "ch-quest-f3-group",
+        "kind": "quest",
+        "label": "Group Quest Chat — Floor 3 Climax",
+        "participants": [
+          "Carl",
+          "Princess Donut",
+          "Mordecai",
+          "Quest Participants"
+        ],
+        "direction": "two-way",
+        "ephemeral": false,
+        "note": "Earliest verified block/mute mechanic (Donut blocks Quan Ch)."
+      }
+    },
+    {
       "id": "evt-f3-sepsis-crown-unequipped",
-      "sequence": 177,
+      "sequence": 187,
       "type": "NarrativeEvent",
       "position": {
         "floor": 3,
@@ -5244,7 +5717,7 @@
     },
     {
       "id": "evt-f3-doomsday-scenario-created",
-      "sequence": 178,
+      "sequence": 188,
       "type": "ItemCrafted",
       "position": {
         "floor": 3,
@@ -5281,7 +5754,7 @@
     },
     {
       "id": "evt-f3-wild-magic-potions-autodrunk",
-      "sequence": 179,
+      "sequence": 189,
       "type": "NarrativeEvent",
       "position": {
         "floor": 3,
@@ -5299,7 +5772,7 @@
     },
     {
       "id": "evt-f3-remote-detonator-transferred-katia",
-      "sequence": 180,
+      "sequence": 190,
       "type": "NarrativeEvent",
       "position": {
         "floor": 3,
@@ -5317,7 +5790,7 @@
     },
     {
       "id": "evt-f3-floor-4-transition",
-      "sequence": 181,
+      "sequence": 191,
       "type": "NarrativeEvent",
       "position": {
         "floor": 3,
@@ -5338,7 +5811,7 @@
     },
     {
       "id": "evt-f3-odette-epilogue",
-      "sequence": 182,
+      "sequence": 192,
       "type": "NarrativeEvent",
       "position": {
         "floor": 3,
@@ -5359,7 +5832,7 @@
     },
     {
       "id": "evt-f3-fools-who-broke-the-glass-completed",
-      "sequence": 183,
+      "sequence": 193,
       "type": "QuestUpdated",
       "position": {
         "floor": 3,
@@ -5391,7 +5864,7 @@
     },
     {
       "id": "evt-f3-achievement-bandit",
-      "sequence": 184,
+      "sequence": 194,
       "type": "AchievementUnlocked",
       "position": {
         "floor": 3,
@@ -5423,7 +5896,7 @@
     },
     {
       "id": "evt-f3-quest-boxes-upgraded-celestial",
-      "sequence": 185,
+      "sequence": 195,
       "type": "NarrativeEvent",
       "position": {
         "floor": 3,
@@ -5445,7 +5918,7 @@
     },
     {
       "id": "evt-f3-celestial-box-carl-acquired",
-      "sequence": 186,
+      "sequence": 196,
       "type": "ItemAcquired",
       "position": {
         "floor": 3,
@@ -5475,7 +5948,7 @@
     },
     {
       "id": "evt-f3-celestial-box-quan-ch-acquired",
-      "sequence": 187,
+      "sequence": 197,
       "type": "NarrativeEvent",
       "position": {
         "floor": 3,
@@ -5493,7 +5966,7 @@
     },
     {
       "id": "evt-f3-celestial-box-quan-ch-opened",
-      "sequence": 188,
+      "sequence": 198,
       "type": "NarrativeEvent",
       "position": {
         "floor": 3,
@@ -5511,7 +5984,7 @@
     },
     {
       "id": "evt-f3-celestial-boxes-vetoed",
-      "sequence": 189,
+      "sequence": 199,
       "type": "NarrativeEvent",
       "position": {
         "floor": 3,
@@ -5529,7 +6002,7 @@
     },
     {
       "id": "evt-f3-carl-level-27",
-      "sequence": 190,
+      "sequence": 200,
       "type": "LevelChanged",
       "position": {
         "floor": 3,
@@ -5624,7 +6097,7 @@
           "note": "Carl and Donut complete the First Floor tutorial. (4d 20h until floor collapse.)"
         },
         {
-          "sequence": 45,
+          "sequence": 46,
           "remainingSeconds": 405420,
           "evidence": [
             {
@@ -5638,7 +6111,7 @@
           "note": "The system reports 4,322,395 crawlers remaining on the First Floor. (4d 16.616666666666667h until floor collapse.)"
         },
         {
-          "sequence": 46,
+          "sequence": 47,
           "remainingSeconds": 356580,
           "evidence": [
             {
@@ -5652,7 +6125,7 @@
           "note": "The system reports 4,148,111 crawlers remaining on the First Floor. (4d 3.05h until floor collapse.)"
         },
         {
-          "sequence": 47,
+          "sequence": 48,
           "remainingSeconds": 345600,
           "evidence": [
             {
@@ -5666,7 +6139,7 @@
           "note": "The Royal Court confronts the Hoarder. (4d until floor collapse.)"
         },
         {
-          "sequence": 49,
+          "sequence": 50,
           "remainingSeconds": 324000,
           "evidence": [
             {
@@ -5680,7 +6153,7 @@
           "note": "Dungeon Crawler World episode one airs. (3d 18h until floor collapse.)"
         },
         {
-          "sequence": 50,
+          "sequence": 51,
           "remainingSeconds": 320400,
           "evidence": [
             {
@@ -5694,7 +6167,7 @@
           "note": "A Cascadia patch populates the Floor 2 stairs and announces the descent head-start rule. (3d 17h until floor collapse.)"
         },
         {
-          "sequence": 56,
+          "sequence": 58,
           "remainingSeconds": 237600,
           "evidence": [
             {
@@ -5708,7 +6181,7 @@
           "note": "The system reports 3,594,517 crawlers remaining on the First Floor. (2d 18h until floor collapse.)"
         },
         {
-          "sequence": 61,
+          "sequence": 63,
           "remainingSeconds": 216000,
           "evidence": [
             {
@@ -5722,7 +6195,7 @@
           "note": "Dungeon Crawler World episode two airs. (2d 12h until floor collapse.)"
         },
         {
-          "sequence": 62,
+          "sequence": 64,
           "remainingSeconds": 212400,
           "evidence": [
             {
@@ -5736,7 +6209,7 @@
           "note": "A First Floor system patch is announced. (2d 11h until floor collapse.)"
         },
         {
-          "sequence": 67,
+          "sequence": 69,
           "remainingSeconds": 144000,
           "evidence": [
             {
@@ -5750,7 +6223,7 @@
           "note": "The Royal Court meets Meadow Lark. (1d 16h until floor collapse.)"
         },
         {
-          "sequence": 68,
+          "sequence": 70,
           "remainingSeconds": 108000,
           "evidence": [
             {
@@ -5764,7 +6237,7 @@
           "note": "The system reports 2,552,085 crawlers remaining as Dungeon Crawler World episode three airs. (1d 6h until floor collapse.)"
         },
         {
-          "sequence": 69,
+          "sequence": 71,
           "remainingSeconds": 104400,
           "evidence": [
             {
@@ -5778,7 +6251,7 @@
           "note": "A late First Floor system patch is announced. (1d 5h until floor collapse.)"
         },
         {
-          "sequence": 70,
+          "sequence": 72,
           "remainingSeconds": 23400,
           "evidence": [
             {
@@ -5792,7 +6265,7 @@
           "note": "Carl and Donut encounter the Ball of Swine. (0d 6.5h until floor collapse.)"
         },
         {
-          "sequence": 71,
+          "sequence": 73,
           "remainingSeconds": 21600,
           "evidence": [
             {
@@ -5806,7 +6279,7 @@
           "note": "Crawlers can descend to Floor 2 without the usual six-hour loss. (0d 6h until floor collapse.)"
         },
         {
-          "sequence": 78,
+          "sequence": 80,
           "remainingSeconds": 0,
           "evidence": [
             {
@@ -5828,7 +6301,7 @@
       "target": "floor-collapse",
       "references": [
         {
-          "sequence": 80,
+          "sequence": 82,
           "remainingSeconds": 540000,
           "activationOffset": -21600,
           "evidence": [
@@ -5843,7 +6316,7 @@
           "note": "Stairwell portal early access opens 6 hours before the formal 6-day countdown; 6 days and 6 hours remain until collapse."
         },
         {
-          "sequence": 81,
+          "sequence": 83,
           "remainingSeconds": 525600,
           "activationOffset": -7200,
           "evidence": [
@@ -5858,7 +6331,7 @@
           "note": "Carl and Donut arrive 2 hours before formal activation; 6 days and 2 hours remain until collapse."
         },
         {
-          "sequence": 82,
+          "sequence": 84,
           "remainingSeconds": 518400,
           "activationOffset": 0,
           "evidence": [
@@ -5873,7 +6346,7 @@
           "note": "Formal Second Floor collapse countdown activation: full 6 days (518,400s) remaining until collapse."
         },
         {
-          "sequence": 85,
+          "sequence": 87,
           "remainingSeconds": 514800,
           "evidence": [
             {
@@ -5887,7 +6360,7 @@
           "note": "Cascadia introduces the Second Floor and ratings become active. (5d 23h until floor collapse.)"
         },
         {
-          "sequence": 86,
+          "sequence": 88,
           "remainingSeconds": 417600,
           "evidence": [
             {
@@ -5901,7 +6374,7 @@
           "note": "The system reports 1,033,992 crawlers remaining on the Second Floor. (4d 20h until floor collapse.)"
         },
         {
-          "sequence": 87,
+          "sequence": 89,
           "remainingSeconds": 410400,
           "evidence": [
             {
@@ -5915,7 +6388,7 @@
           "note": "Dungeon Crawler World episode five airs while the Royal Court is in a safe room. (4d 18h until floor collapse.)"
         },
         {
-          "sequence": 88,
+          "sequence": 90,
           "remainingSeconds": 406800,
           "evidence": [
             {
@@ -5929,7 +6402,7 @@
           "note": "A Second Floor patch announces hedgehogs and the safe-room closure rule. (4d 17h until floor collapse.)"
         },
         {
-          "sequence": 91,
+          "sequence": 94,
           "remainingSeconds": 360000,
           "evidence": [
             {
@@ -5943,7 +6416,7 @@
           "note": "The BigBoi Boxers are documented at roughly 4 days and 4 hours remaining."
         },
         {
-          "sequence": 99,
+          "sequence": 102,
           "remainingSeconds": 302400,
           "evidence": [
             {
@@ -5957,7 +6430,7 @@
           "note": "Dungeon Crawler World episode six airs. (3d 12h until floor collapse.)"
         },
         {
-          "sequence": 100,
+          "sequence": 103,
           "remainingSeconds": 298800,
           "evidence": [
             {
@@ -5971,7 +6444,7 @@
           "note": "The system reports 990,303 crawlers remaining in the daily announcement. (3d 11h until floor collapse.)"
         },
         {
-          "sequence": 105,
+          "sequence": 111,
           "remainingSeconds": 194400,
           "evidence": [
             {
@@ -5985,7 +6458,7 @@
           "note": "Dungeon Crawler World episode seven airs. (2d 6h until floor collapse.)"
         },
         {
-          "sequence": 111,
+          "sequence": 117,
           "remainingSeconds": 86400,
           "evidence": [
             {
@@ -5999,7 +6472,7 @@
           "note": "Dungeon Crawler World episode eight airs. (1d until floor collapse.)"
         },
         {
-          "sequence": 121,
+          "sequence": 127,
           "remainingSeconds": 21600,
           "evidence": [
             {
@@ -6013,7 +6486,7 @@
           "note": "Crawlers can descend to Floor 3 without the usual six-hour loss. (0d 6h until floor collapse.)"
         },
         {
-          "sequence": 123,
+          "sequence": 130,
           "remainingSeconds": 0,
           "evidence": [
             {
@@ -6035,7 +6508,7 @@
       "target": "safe-room-closure",
       "references": [
         {
-          "sequence": 88,
+          "sequence": 90,
           "remainingSeconds": 403200,
           "evidence": [
             {
@@ -6067,7 +6540,7 @@
           "confidence": "confirmed"
         }
       ],
-      "sequence": 34
+      "sequence": 35
     },
     {
       "id": "obs-f1-intelligence-baseline",
@@ -6085,7 +6558,7 @@
           "confidence": "confirmed"
         }
       ],
-      "sequence": 34
+      "sequence": 35
     },
     {
       "id": "obs-f1-toe-ring-equipped",
@@ -6101,7 +6574,7 @@
           "confidence": "confirmed"
         }
       ],
-      "sequence": 41
+      "sequence": 42
     },
     {
       "id": "obs-f1-level-2",
@@ -6116,7 +6589,7 @@
           "confidence": "corroborated"
         }
       ],
-      "sequence": 32
+      "sequence": 33
     },
     {
       "id": "obs-f1-level-3",
@@ -6131,7 +6604,7 @@
           "confidence": "corroborated"
         }
       ],
-      "sequence": 42
+      "sequence": 43
     },
     {
       "id": "obs-f1-level-5",
@@ -6146,7 +6619,7 @@
           "confidence": "corroborated"
         }
       ],
-      "sequence": 44
+      "sequence": 45
     },
     {
       "id": "obs-f1-level-7",
@@ -6161,7 +6634,7 @@
           "confidence": "corroborated"
         }
       ],
-      "sequence": 51
+      "sequence": 52
     },
     {
       "id": "obs-f1-level-8",
@@ -6176,7 +6649,7 @@
           "confidence": "corroborated"
         }
       ],
-      "sequence": 52
+      "sequence": 53
     },
     {
       "id": "obs-f1-level-9",
@@ -6191,7 +6664,7 @@
           "confidence": "corroborated"
         }
       ],
-      "sequence": 59
+      "sequence": 61
     },
     {
       "id": "obs-f1-level-10",
@@ -6206,7 +6679,7 @@
           "confidence": "corroborated"
         }
       ],
-      "sequence": 60
+      "sequence": 62
     },
     {
       "id": "obs-f1-attributes-nightgaunt",
@@ -6227,7 +6700,7 @@
           "confidence": "corroborated"
         }
       ],
-      "sequence": 39
+      "sequence": 40
     },
     {
       "id": "obs-f1-attributes-toe-ring",
@@ -6248,7 +6721,7 @@
           "confidence": "corroborated"
         }
       ],
-      "sequence": 41
+      "sequence": 42
     },
     {
       "id": "obs-f1-attributes-ring-plus-1",
@@ -6269,7 +6742,7 @@
           "confidence": "corroborated"
         }
       ],
-      "sequence": 43
+      "sequence": 44
     },
     {
       "id": "obs-f1-attributes-ring-plus-2",
@@ -6290,7 +6763,7 @@
           "confidence": "corroborated"
         }
       ],
-      "sequence": 58
+      "sequence": 60
     },
     {
       "id": "obs-countdown-floor-1-collapse-entered",
@@ -6392,7 +6865,7 @@
           "confidence": "corroborated"
         }
       ],
-      "sequence": 45
+      "sequence": 46
     },
     {
       "id": "obs-countdown-floor-1-collapse-crawlers-4148111",
@@ -6409,7 +6882,7 @@
           "confidence": "corroborated"
         }
       ],
-      "sequence": 46
+      "sequence": 47
     },
     {
       "id": "obs-countdown-floor-1-collapse-royal-court-hoarder",
@@ -6426,7 +6899,7 @@
           "confidence": "corroborated"
         }
       ],
-      "sequence": 47
+      "sequence": 48
     },
     {
       "id": "obs-countdown-floor-1-collapse-episode-1",
@@ -6443,7 +6916,7 @@
           "confidence": "corroborated"
         }
       ],
-      "sequence": 49
+      "sequence": 50
     },
     {
       "id": "obs-countdown-floor-1-collapse-floor-2-stairs",
@@ -6460,7 +6933,7 @@
           "confidence": "corroborated"
         }
       ],
-      "sequence": 50
+      "sequence": 51
     },
     {
       "id": "obs-countdown-floor-1-collapse-crawlers-3594517",
@@ -6477,7 +6950,7 @@
           "confidence": "corroborated"
         }
       ],
-      "sequence": 56
+      "sequence": 58
     },
     {
       "id": "obs-countdown-floor-1-collapse-episode-2",
@@ -6494,7 +6967,7 @@
           "confidence": "corroborated"
         }
       ],
-      "sequence": 61
+      "sequence": 63
     },
     {
       "id": "obs-countdown-floor-1-collapse-system-patch",
@@ -6511,7 +6984,7 @@
           "confidence": "corroborated"
         }
       ],
-      "sequence": 62
+      "sequence": 64
     },
     {
       "id": "obs-countdown-floor-1-collapse-meadow-lark",
@@ -6528,7 +7001,7 @@
           "confidence": "corroborated"
         }
       ],
-      "sequence": 67
+      "sequence": 69
     },
     {
       "id": "obs-countdown-floor-1-collapse-crawlers-2552085",
@@ -6545,7 +7018,7 @@
           "confidence": "corroborated"
         }
       ],
-      "sequence": 68
+      "sequence": 70
     },
     {
       "id": "obs-countdown-floor-1-collapse-system-patch-late",
@@ -6562,7 +7035,7 @@
           "confidence": "corroborated"
         }
       ],
-      "sequence": 69
+      "sequence": 71
     },
     {
       "id": "obs-countdown-floor-1-collapse-ball-of-swine",
@@ -6579,7 +7052,7 @@
           "confidence": "corroborated"
         }
       ],
-      "sequence": 70
+      "sequence": 72
     },
     {
       "id": "obs-countdown-floor-1-collapse-floor-2-descent",
@@ -6596,7 +7069,7 @@
           "confidence": "corroborated"
         }
       ],
-      "sequence": 71
+      "sequence": 73
     },
     {
       "id": "obs-f1-floor-metrics-crawlers-4322395",
@@ -6611,7 +7084,7 @@
           "confidence": "corroborated"
         }
       ],
-      "sequence": 45
+      "sequence": 46
     },
     {
       "id": "obs-f1-floor-metrics-crawlers-4148111",
@@ -6626,7 +7099,7 @@
           "confidence": "corroborated"
         }
       ],
-      "sequence": 46
+      "sequence": 47
     },
     {
       "id": "obs-f1-floor-metrics-crawlers-3594517",
@@ -6641,7 +7114,7 @@
           "confidence": "corroborated"
         }
       ],
-      "sequence": 56
+      "sequence": 58
     },
     {
       "id": "obs-f1-floor-metrics-crawlers-2552085",
@@ -6656,7 +7129,7 @@
           "confidence": "corroborated"
         }
       ],
-      "sequence": 68
+      "sequence": 70
     },
     {
       "id": "obs-f1-floor-metrics-borough-bosses-15",
@@ -6676,7 +7149,7 @@
           "confidence": "corroborated"
         }
       ],
-      "sequence": 50
+      "sequence": 51
     },
     {
       "id": "obs-f1-floor-metrics-collapse",
@@ -6696,7 +7169,7 @@
           "confidence": "corroborated"
         }
       ],
-      "sequence": 78
+      "sequence": 80
     },
     {
       "id": "obs-countdown-floor-1-collapse-complete",
@@ -6713,7 +7186,7 @@
           "confidence": "corroborated"
         }
       ],
-      "sequence": 78
+      "sequence": 80
     },
     {
       "id": "obs-countdown-floor-2-collapse-f2-001-early-access",
@@ -6731,7 +7204,7 @@
           "confidence": "corroborated"
         }
       ],
-      "sequence": 80
+      "sequence": 82
     },
     {
       "id": "obs-countdown-floor-2-collapse-f2-001-entered",
@@ -6749,7 +7222,7 @@
           "confidence": "corroborated"
         }
       ],
-      "sequence": 81
+      "sequence": 83
     },
     {
       "id": "obs-countdown-floor-2-collapse-f2-001-countdown-start",
@@ -6767,7 +7240,7 @@
           "confidence": "corroborated"
         }
       ],
-      "sequence": 82
+      "sequence": 84
     },
     {
       "id": "obs-f2-floor-population-start",
@@ -6783,7 +7256,7 @@
           "confidence": "corroborated"
         }
       ],
-      "sequence": 82
+      "sequence": 84
     },
     {
       "id": "obs-countdown-floor-2-collapse-f2-004-bigboi-boxers",
@@ -6800,7 +7273,7 @@
           "confidence": "corroborated"
         }
       ],
-      "sequence": 91
+      "sequence": 94
     },
     {
       "id": "obs-f2-level-11",
@@ -6815,7 +7288,7 @@
           "confidence": "corroborated"
         }
       ],
-      "sequence": 94
+      "sequence": 97
     },
     {
       "id": "obs-f2-level-12",
@@ -6830,7 +7303,7 @@
           "confidence": "corroborated"
         }
       ],
-      "sequence": 110
+      "sequence": 116
     },
     {
       "id": "obs-f2-level-13",
@@ -6845,7 +7318,7 @@
           "confidence": "corroborated"
         }
       ],
-      "sequence": 120
+      "sequence": 126
     },
     {
       "id": "obs-f2-attributes-bigboi-boxers",
@@ -6866,7 +7339,7 @@
           "confidence": "corroborated"
         }
       ],
-      "sequence": 91
+      "sequence": 94
     },
     {
       "id": "obs-f2-broadcast-ratings",
@@ -6882,7 +7355,7 @@
           "confidence": "corroborated"
         }
       ],
-      "sequence": 101
+      "sequence": 106
     },
     {
       "id": "obs-countdown-floor-2-collapse-cascadia-intro",
@@ -6899,7 +7372,7 @@
           "confidence": "corroborated"
         }
       ],
-      "sequence": 85
+      "sequence": 87
     },
     {
       "id": "obs-countdown-floor-2-collapse-crawlers-1033992",
@@ -6916,7 +7389,7 @@
           "confidence": "corroborated"
         }
       ],
-      "sequence": 86
+      "sequence": 88
     },
     {
       "id": "obs-f2-floor-population-1033992",
@@ -6932,7 +7405,7 @@
           "confidence": "corroborated"
         }
       ],
-      "sequence": 86
+      "sequence": 88
     },
     {
       "id": "obs-countdown-floor-2-collapse-episode-5",
@@ -6949,7 +7422,7 @@
           "confidence": "corroborated"
         }
       ],
-      "sequence": 87
+      "sequence": 89
     },
     {
       "id": "obs-countdown-floor-2-collapse-system-patch",
@@ -6966,7 +7439,7 @@
           "confidence": "corroborated"
         }
       ],
-      "sequence": 88
+      "sequence": 90
     },
     {
       "id": "obs-countdown-floor-2-safe-room-closure-system-patch",
@@ -6983,7 +7456,7 @@
           "confidence": "corroborated"
         }
       ],
-      "sequence": 88
+      "sequence": 90
     },
     {
       "id": "obs-countdown-floor-2-collapse-episode-6",
@@ -7000,7 +7473,7 @@
           "confidence": "corroborated"
         }
       ],
-      "sequence": 99
+      "sequence": 102
     },
     {
       "id": "obs-countdown-floor-2-collapse-crawlers-990303",
@@ -7017,7 +7490,7 @@
           "confidence": "corroborated"
         }
       ],
-      "sequence": 100
+      "sequence": 103
     },
     {
       "id": "obs-f2-floor-population-990303",
@@ -7033,7 +7506,7 @@
           "confidence": "corroborated"
         }
       ],
-      "sequence": 100
+      "sequence": 103
     },
     {
       "id": "obs-countdown-floor-2-collapse-episode-7",
@@ -7050,7 +7523,7 @@
           "confidence": "corroborated"
         }
       ],
-      "sequence": 105
+      "sequence": 111
     },
     {
       "id": "obs-countdown-floor-2-collapse-episode-8",
@@ -7067,7 +7540,7 @@
           "confidence": "corroborated"
         }
       ],
-      "sequence": 111
+      "sequence": 117
     },
     {
       "id": "obs-countdown-floor-2-collapse-floor-3-descent",
@@ -7084,7 +7557,7 @@
           "confidence": "corroborated"
         }
       ],
-      "sequence": 121
+      "sequence": 127
     },
     {
       "id": "obs-countdown-floor-2-collapse-collapse",
@@ -7101,7 +7574,7 @@
           "confidence": "corroborated"
         }
       ],
-      "sequence": 123
+      "sequence": 130
     }
   ]
 }

@@ -48,5 +48,33 @@
     "trust": "corroborating",
     "title": "Second Floor",
     "url": "https://dungeon-crawler-carl.fandom.com/wiki/Second_Floor"
+  },
+  {
+    "id": "src-dcc-wiki-chat",
+    "kind": "wiki",
+    "trust": "corroborating",
+    "title": "Chat | Dungeon Crawler Carl Wiki",
+    "url": "https://dungeon-crawler-carl.fandom.com/wiki/Chat"
+  },
+  {
+    "id": "src-dcc-wiki-zev",
+    "kind": "wiki",
+    "trust": "corroborating",
+    "title": "Zev | Dungeon Crawler Carl Wiki",
+    "url": "https://dungeon-crawler-carl.fandom.com/wiki/Zev"
+  },
+  {
+    "id": "src-dcc-wiki-book1-summaries",
+    "kind": "wiki",
+    "trust": "corroborating",
+    "title": "Book 1 Chapter Summaries | Dungeon Crawler Carl Wiki",
+    "url": "https://dungeon-crawler-carl.fandom.com/wiki/Book_1_Chapter_Summaries"
+  },
+  {
+    "id": "src-abld-book1",
+    "kind": "editorial",
+    "trust": "corroborating",
+    "title": "Dungeon Crawler Carl (Book 1) | A Book Lover's Digest",
+    "url": "https://www.abookloversdigest.com/post/dungeon-crawler-carl-book-1"
   }
 ]

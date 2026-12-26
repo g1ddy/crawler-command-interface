@@ -1,0 +1,259 @@
+schemaVersion: crawler-research/v1
+storyId: dcc
+floor: 2
+sources:
+  - id: src-dcc-wiki-chat
+    kind: wiki
+    trust: corroborating
+    title: Chat | Dungeon Crawler Carl Wiki
+    url: https://dungeon-crawler-carl.fandom.com/wiki/Chat
+  - id: src-dcc-wiki-hud
+    kind: wiki
+    trust: corroborating
+    title: Heads-Up Display (HUD) | Dungeon Crawler Carl Wiki
+    url: https://dungeon-crawler-carl.fandom.com/wiki/Heads-Up_Display_(HUD)
+  - id: src-dcc-wiki-party
+    kind: wiki
+    trust: corroborating
+    title: Party | Dungeon Crawler Carl Wiki
+    url: https://dungeon-crawler-carl.fandom.com/wiki/Party
+  - id: src-dcc-wiki-game-guide
+    kind: wiki
+    trust: corroborating
+    title: Game Guide | Dungeon Crawler Carl Wiki
+    url: https://dungeon-crawler-carl.fandom.com/wiki/Game_Guide
+  - id: src-dcc-wiki-system-ai
+    kind: wiki
+    trust: corroborating
+    title: System AI | Dungeon Crawler Carl Wiki
+    url: https://dungeon-crawler-carl.fandom.com/wiki/System_AI
+  - id: src-dcc-wiki-second-floor
+    kind: wiki
+    trust: corroborating
+    title: Second Floor | Dungeon Crawler Carl Wiki
+    url: https://dungeon-crawler-carl.fandom.com/wiki/Second_Floor
+  - id: src-dcc-wiki-zev
+    kind: wiki
+    trust: corroborating
+    title: Zev | Dungeon Crawler Carl Wiki
+    url: https://dungeon-crawler-carl.fandom.com/wiki/Zev
+  - id: src-dcc-wiki-book1-summaries
+    kind: wiki
+    trust: corroborating
+    title: Book 1 Chapter Summaries | Dungeon Crawler Carl Wiki
+    url: https://dungeon-crawler-carl.fandom.com/wiki/Book_1_Chapter_Summaries
+  - id: src-abld-book1
+    kind: editorial
+    trust: corroborating
+    title: Dungeon Crawler Carl (Book 1) | A Book Lover's Digest
+    url: https://www.abookloversdigest.com/post/dungeon-crawler-carl-book-1
+  - id: src-cc-book1
+    kind: fan-compendium
+    trust: corroborating
+    title: Book 1 Recap | Crawler's Cookbook
+    url: https://crawlerscookbook.com/recaps/book-1/
+claims:
+  - id: F2-MSG-001
+    domain: other
+    kind: event
+    claim:
+      summary: Zev opens a dedicated two-way Borant PR admin chat channel with Carl and Donut in Book 1 Chapter 36.
+      detail: "Channel: Admin PR Chat (dedicated two-way interface channel); sender: Zev (Borant Communications Department / Outreach Associate); recipient: Carl and Princess Donut. Classification: personal/admin message channel (Issue #127), distinct from System/HUD notifications."
+    evidence:
+      - sourceId: src-dcc-wiki-chat
+        locator:
+          book: 1
+          chapter: 36
+        relationship: supports
+        confidence: confirmed
+      - sourceId: src-dcc-wiki-book1-summaries
+        locator:
+          book: 1
+          chapter: 36
+        relationship: supports
+        confidence: confirmed
+      - sourceId: src-dcc-wiki-zev
+        locator:
+          book: 1
+          chapter: 36
+        relationship: supports
+        confidence: confirmed
+  - id: F2-MSG-002
+    domain: party
+    kind: event
+    claim:
+      summary: Carl and Donut contact Brandon via external crawler chat during the Floor 2 evacuation.
+      detail: "Channel: External Crawler Chat; sender: Carl and Princess Donut; recipient: Brandon (Meadow Lark, outside the Royal Court). They urge Brandon to move the elderly residents to the staircase immediately. Classification: personal message/chat (Issue #127)."
+    evidence:
+      - sourceId: src-abld-book1
+        locator:
+          book: 1
+          section: Floor 2
+        relationship: supports
+        confidence: corroborated
+    unknowns:
+      - exact_chapter_anchor
+      - prior_chat_handshake_anchor
+      - exact_verbatim_message_text
+  - id: F2-MSG-003
+    domain: other
+    kind: event
+    claim:
+      summary: Zev urgently warns Carl and Donut via PR admin chat to reach a safe room ahead of a Rage Elemental.
+      detail: "Channel: Admin PR Chat; sender: Zev (Borant Admin); recipient: Carl and Princess Donut. Watching their feed, Zev sends an urgent warning ('Oh shit, oh fuck. Carl, Donut.') to get to a safe room; the System AI rules the warning cheating and Borant suspends her. Classification: personal/admin message (Issue #127)."
+    evidence:
+      - sourceId: src-abld-book1
+        locator:
+          book: 1
+          section: Floor 2
+        relationship: supports
+        confidence: confirmed
+      - sourceId: src-dcc-wiki-zev
+        locator:
+          book: 1
+        relationship: supports
+        confidence: confirmed
+      - sourceId: src-cc-book1
+        locator:
+          book: 1
+        relationship: supports
+        confidence: confirmed
+    unknowns:
+      - exact_chapter_between_37_and_38
+  - id: F2-MSG-004
+    domain: other
+    kind: state
+    claim:
+      summary: Mordecai discloses on Floor 2 that viewers cannot see private chats, whereas Borant and the System AI can monitor them.
+      detail: "Channel: private crawler chats; visibility boundary: hidden from viewers, monitored by Borant Corporation and the System AI. Disclosed by Mordecai in Book 1 Chapter 40. Classification: personal message/chat privacy constraint (Issue #127)."
+    evidence:
+      - sourceId: src-dcc-wiki-chat
+        locator:
+          book: 1
+          chapter: 40
+        relationship: supports
+        confidence: confirmed
+      - sourceId: src-dcc-wiki-party
+        locator:
+          book: 1
+          chapter: 40
+        relationship: supports
+        confidence: confirmed
+      - sourceId: src-dcc-wiki-system-ai
+        locator:
+          book: 1
+        relationship: supports
+        confidence: confirmed
+  - id: F2-MSG-005
+    domain: other
+    kind: event
+    claim:
+      summary: Substitute Borant admin Mukta sends an ephemeral one-way transport message in Book 1 Chapter 41.
+      detail: "Channel: Ephemeral Admin Chat (one-way); sender: Mukta (substitute Borant Admin); recipient: Carl and Princess Donut. Informs them Zev is in a 'time out', overrides Zev's show booking, and states they will be transported in 10 minutes. Once closed, the chat vanishes from their log with no ability to reply or initiate a new thread. Classification: personal/admin message (Issue #127)."
+    evidence:
+      - sourceId: src-dcc-wiki-chat
+        locator:
+          book: 1
+          chapter: 41
+        relationship: supports
+        confidence: confirmed
+      - sourceId: src-dcc-wiki-book1-summaries
+        locator:
+          book: 1
+          chapter: 41
+        relationship: supports
+        confidence: confirmed
+      - sourceId: src-abld-book1
+        locator:
+          book: 1
+        relationship: supports
+        confidence: confirmed
+      - sourceId: src-dcc-wiki-zev
+        locator:
+          book: 1
+        relationship: supports
+        confidence: confirmed
+    unknowns:
+      - exact_verbatim_message_text
+  - id: F2-MSG-006
+    domain: other
+    kind: event
+    claim:
+      summary: Zev messages Carl and Donut via PR admin chat in Book 1 Chapter 47 before they descend to Floor 3.
+      detail: "Channel: Admin PR Chat; sender: Zev (Borant Admin); recipient: Carl and Princess Donut. Asks if they are okay after their feed briefly goes out and encourages them to descend the stairs to go immediately to Odette's show. Classification: personal/admin message (Issue #127)."
+    evidence:
+      - sourceId: src-abld-book1
+        locator:
+          book: 1
+          chapter: 47
+        relationship: supports
+        confidence: corroborated
+    unknowns:
+      - exact_verbatim_message_text
+  - id: F2-MSG-007
+    domain: floor-system
+    kind: state
+    claim:
+      summary: Teleporting to the surface for Syndicate broadcasts switches off the HUD and cuts off chat.
+      detail: "Channel: all HUD chat channels disabled off-dungeon. When crawlers are teleported to the surface (such as aboard a production boat or inside standard surface production trailers), the HUD switches off completely, cutting off chat alongside equipped-gear stat bonuses. Classification: personal message/chat availability constraint (Issue #127)."
+    evidence:
+      - sourceId: src-dcc-wiki-hud
+        locator:
+          book: 1
+          section: Access and Surface Rules
+        relationship: supports
+        confidence: corroborated
+  - id: F2-NOTE-001
+    domain: other
+    kind: observation
+    claim:
+      summary: No HUD Scratchpad or digital note-taking interface is established on Floor 2.
+      detail: "Classification: HUD Scratchpad/note evidence gap (Issue #127). Inspected Floor 2 sources record no HUD Scratchpad usage."
+    evidence:
+      - sourceId: src-dcc-wiki-chat
+        locator:
+          book: 1
+        relationship: supports
+        confidence: corroborated
+      - sourceId: src-dcc-wiki-book1-summaries
+        locator:
+          book: 1
+        relationship: supports
+        confidence: corroborated
+    unknowns:
+      - whether_scratchpad_slot_existed_silently_before_book_3
+  - id: F2-NOTIF-001
+    domain: floor-system
+    kind: event
+    claim:
+      summary: Floor 2 System/HUD notifications explicitly delivered to Carl include arrival, rule-change, halfway, error, and party-join notices.
+      detail: "Classification: System/HUD notifications delivered to Carl (Issue #323). Explicitly documented deliveries include the 'Welcome to the second floor, bitches.' achievement and opening announcement, safe room mailbox error 'Why would someone send you mail?', Rage Elemental and Ch. 39 safe-room camping rule announcements, 'Wait, Bosses Can Leave Their Rooms?' achievement, the halfway System Message allowing Game Guides to teach Floor 3 race/class selection, and the Ch. 46-47 System announcement that Mongo joined the party."
+    evidence:
+      - sourceId: src-dcc-wiki-second-floor
+        locator:
+          book: 1
+        relationship: supports
+        confidence: corroborated
+      - sourceId: src-dcc-wiki-book1-summaries
+        locator:
+          book: 1
+          chapter: 39
+        relationship: supports
+        confidence: confirmed
+      - sourceId: src-dcc-wiki-game-guide
+        locator:
+          book: 1
+          section: Floor 2 Halfway System Message
+        relationship: supports
+        confidence: corroborated
+      - sourceId: src-dcc-wiki-party
+        locator:
+          book: 1
+          chapter: 46
+        relationship: supports
+        confidence: confirmed
+      - sourceId: src-cc-book1
+        locator:
+          book: 1
+        relationship: supports
+        confidence: confirmed

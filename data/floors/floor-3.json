@@ -198,6 +198,41 @@
       "trust": "corroborating",
       "title": "Fools Who Broke the Glass Quest - Dungeon Crawler Carl Wiki",
       "url": "https://dungeon-crawler-carl.fandom.com/wiki/Fools_Who_Broke_the_Glass_Quest"
+    },
+    {
+      "id": "src-dcc-wiki-chat",
+      "kind": "wiki",
+      "trust": "corroborating",
+      "title": "Chat | Dungeon Crawler Carl Wiki",
+      "url": "https://dungeon-crawler-carl.fandom.com/wiki/Chat"
+    },
+    {
+      "id": "src-dcc-wiki-party",
+      "kind": "wiki",
+      "trust": "corroborating",
+      "title": "Party | Dungeon Crawler Carl Wiki",
+      "url": "https://dungeon-crawler-carl.fandom.com/wiki/Party"
+    },
+    {
+      "id": "src-dcc-wiki-book2-summaries",
+      "kind": "wiki",
+      "trust": "corroborating",
+      "title": "Book 2 Chapter Summaries | Dungeon Crawler Carl Wiki",
+      "url": "https://dungeon-crawler-carl.fandom.com/wiki/Book_2_Chapter_Summaries"
+    },
+    {
+      "id": "src-abld-book2",
+      "kind": "editorial",
+      "trust": "corroborating",
+      "title": "Carl's Doomsday Scenario (Book 2) | A Book Lover's Digest",
+      "url": "https://www.abookloversdigest.com/post/carl-s-doomsday-scenario-dungeon-crawler-carl-2"
+    },
+    {
+      "id": "src-mtm-book2",
+      "kind": "editorial",
+      "trust": "corroborating",
+      "title": "Dungeon Crawler Carl Book 2 Summary | Mana Toast Media",
+      "url": "https://manatoastmedia.com/dungeon-crawler-carl-book-2-summary/"
     }
   ],
   "catalog": {
@@ -502,6 +537,48 @@
       "order": 7
     },
     {
+      "id": "evt-f3-chat-manager-unlocked",
+      "type": "ChatChannelUnlocked",
+      "position": {
+        "floor": 3,
+        "book": 2,
+        "chapter": 3
+      },
+      "summary": "Binding Mordecai as Manager grants him access to Carl and Donut's Party Chat.",
+      "channel": {
+        "channelId": "ch-party-royal-court",
+        "kind": "party",
+        "label": "Party Chat — The Royal Court of Princess Donut",
+        "participants": [
+          "Carl",
+          "Princess Donut",
+          "Mordecai (Manager)"
+        ],
+        "direction": "two-way",
+        "ephemeral": false,
+        "note": "Bound Managers gain Party Chat access (unlike Floor 1 Game Guides)."
+      },
+      "evidence": [
+        {
+          "sourceId": "src-dcc-wiki-chat",
+          "locator": {
+            "book": 2,
+            "chapter": 3
+          },
+          "confidence": "confirmed"
+        },
+        {
+          "sourceId": "src-dcc-wiki-party",
+          "locator": {
+            "book": 2,
+            "chapter": 3
+          },
+          "confidence": "confirmed"
+        }
+      ],
+      "order": 8
+    },
+    {
       "id": "evt-f3-starter-village-departed",
       "type": "NarrativeEvent",
       "kind": "other",
@@ -520,7 +597,7 @@
           "confidence": "corroborated"
         }
       ],
-      "order": 8
+      "order": 9
     },
     {
       "id": "evt-f3-show-must-go-on-triggered",
@@ -544,7 +621,7 @@
           "confidence": "confirmed"
         }
       ],
-      "order": 9
+      "order": 10
     },
     {
       "id": "evt-f3-big-top-ticket-acquired",
@@ -572,7 +649,7 @@
           "confidence": "confirmed"
         }
       ],
-      "order": 10
+      "order": 11
     },
     {
       "id": "evt-f3-mongo-consumes-terror-clown",
@@ -590,7 +667,7 @@
           "confidence": "corroborated"
         }
       ],
-      "order": 11
+      "order": 12
     },
     {
       "id": "evt-f3-belly-rubbed-pug-reached",
@@ -611,7 +688,7 @@
           "confidence": "confirmed"
         }
       ],
-      "order": 12
+      "order": 13
     },
     {
       "id": "evt-f3-mordecai-incapacitated-safe-room",
@@ -629,7 +706,7 @@
           "confidence": "confirmed"
         }
       ],
-      "order": 13
+      "order": 14
     },
     {
       "id": "evt-f3-earth-hobby-potion-carl-consumed",
@@ -647,7 +724,7 @@
         }
       ],
       "kind": "other",
-      "order": 14
+      "order": 15
     },
     {
       "id": "evt-f3-skill-cesta-punta-granted",
@@ -667,7 +744,7 @@
           "confidence": "corroborated"
         }
       ],
-      "order": 15
+      "order": 16
     },
     {
       "id": "evt-f3-earth-hobby-potion-donut-consumed",
@@ -685,7 +762,7 @@
         }
       ],
       "kind": "other",
-      "order": 16
+      "order": 17
     },
     {
       "id": "evt-f3-skill-scutelliphily-granted",
@@ -705,7 +782,7 @@
           "confidence": "corroborated"
         }
       ],
-      "order": 17
+      "order": 18
     },
     {
       "id": "evt-f3-louis-lamour-paperbacks-acquired",
@@ -729,7 +806,7 @@
           "confidence": "corroborated"
         }
       ],
-      "order": 18
+      "order": 19
     },
     {
       "id": "evt-f3-home-depot-cactus-acquired",
@@ -754,7 +831,7 @@
           "confidence": "corroborated"
         }
       ],
-      "order": 19
+      "order": 20
     },
     {
       "id": "evt-f3-cat-tree-acquired",
@@ -779,7 +856,7 @@
           "confidence": "corroborated"
         }
       ],
-      "order": 20
+      "order": 21
     },
     {
       "id": "evt-f3-scented-candle-acquired",
@@ -804,7 +881,7 @@
           "confidence": "corroborated"
         }
       ],
-      "order": 21
+      "order": 22
     },
     {
       "id": "evt-f3-clockwork-triplicate-spell-granted",
@@ -831,7 +908,7 @@
           "confidence": "corroborated"
         }
       ],
-      "order": 22
+      "order": 23
     },
     {
       "id": "evt-f3-clockwork-triplicate-spell-used",
@@ -849,7 +926,7 @@
           "confidence": "corroborated"
         }
       ],
-      "order": 23
+      "order": 24
     },
     {
       "id": "evt-f3-enchanted-anklet-acquired",
@@ -874,7 +951,7 @@
           "confidence": "corroborated"
         }
       ],
-      "order": 24
+      "order": 25
     },
     {
       "id": "evt-f3-big-top-tickets-looted",
@@ -901,7 +978,48 @@
           "confidence": "corroborated"
         }
       ],
-      "order": 25
+      "order": 26
+    },
+    {
+      "id": "evt-f3-msg-brandon-meadow-lark-progress",
+      "type": "MessageReceived",
+      "position": {
+        "floor": 3,
+        "book": 2,
+        "chapter": 8
+      },
+      "summary": "Brandon sends Carl an external crawler chat updating him on Meadow Lark's Floor 3 progress.",
+      "message": {
+        "messageId": "msg-f3-brandon-progress",
+        "channelId": "ch-external-brandon",
+        "channelKind": "external",
+        "sender": "Brandon",
+        "recipients": [
+          "Carl"
+        ],
+        "direction": "two-way",
+        "ephemeral": false,
+        "summary": "Updates Carl on Meadow Lark's progress across Floor 3 distances.",
+        "verbatimTextKnown": false
+      },
+      "evidence": [
+        {
+          "sourceId": "src-dcc-wiki-book2-summaries",
+          "locator": {
+            "book": 2,
+            "chapter": 8
+          },
+          "confidence": "confirmed"
+        },
+        {
+          "sourceId": "src-abld-book2",
+          "locator": {
+            "book": 2
+          },
+          "confidence": "confirmed"
+        }
+      ],
+      "order": 27
     },
     {
       "id": "evt-f3-parasite-ice-cream-consumed",
@@ -919,7 +1037,7 @@
         }
       ],
       "kind": "other",
-      "order": 26
+      "order": 28
     },
     {
       "id": "evt-f3-parasite-telepathic-link-established",
@@ -937,7 +1055,7 @@
           "confidence": "confirmed"
         }
       ],
-      "order": 27
+      "order": 29
     },
     {
       "id": "evt-f3-lottery-ticket-custard-consumed",
@@ -955,7 +1073,7 @@
         }
       ],
       "kind": "other",
-      "order": 28
+      "order": 30
     },
     {
       "id": "evt-f3-heather-custard-healed",
@@ -977,7 +1095,7 @@
           "confidence": "confirmed"
         }
       ],
-      "order": 29
+      "order": 31
     },
     {
       "id": "evt-f3-wisp-armor-spell-granted",
@@ -1004,7 +1122,7 @@
           "confidence": "corroborated"
         }
       ],
-      "order": 30
+      "order": 32
     },
     {
       "id": "evt-f3-show-must-go-on-completed",
@@ -1032,7 +1150,7 @@
           "confidence": "confirmed"
         }
       ],
-      "order": 31
+      "order": 33
     },
     {
       "id": "evt-f3-acute-ears-potion-acquired",
@@ -1057,7 +1175,7 @@
           "confidence": "corroborated"
         }
       ],
-      "order": 32
+      "order": 34
     },
     {
       "id": "evt-f3-fang-caps-acquired",
@@ -1082,7 +1200,7 @@
           "confidence": "corroborated"
         }
       ],
-      "order": 33
+      "order": 35
     },
     {
       "id": "evt-f3-fang-caps-equipped",
@@ -1100,7 +1218,7 @@
           "confidence": "corroborated"
         }
       ],
-      "order": 34
+      "order": 36
     },
     {
       "id": "evt-f3-scroll-of-upgrade-acquired",
@@ -1125,7 +1243,7 @@
           "confidence": "corroborated"
         }
       ],
-      "order": 35
+      "order": 37
     },
     {
       "id": "evt-f3-casino-chip-acquired",
@@ -1150,7 +1268,7 @@
           "confidence": "corroborated"
         }
       ],
-      "order": 36
+      "order": 38
     },
     {
       "id": "evt-f3-scroll-of-upgrade-applied",
@@ -1169,7 +1287,7 @@
           "confidence": "corroborated"
         }
       ],
-      "order": 37
+      "order": 39
     },
     {
       "id": "evt-f3-medium-skyfowl-settlement-reached",
@@ -1190,7 +1308,7 @@
           "confidence": "corroborated"
         }
       ],
-      "order": 38
+      "order": 40
     },
     {
       "id": "evt-f3-magical-pet-carrier-acquired",
@@ -1218,7 +1336,7 @@
           "confidence": "confirmed"
         }
       ],
-      "order": 39
+      "order": 41
     },
     {
       "id": "evt-f3-desperado-club-reached",
@@ -1239,7 +1357,7 @@
           "confidence": "confirmed"
         }
       ],
-      "order": 40
+      "order": 42
     },
     {
       "id": "evt-f3-sex-workers-quest-triggered",
@@ -1263,7 +1381,7 @@
           "confidence": "confirmed"
         }
       ],
-      "order": 41
+      "order": 43
     },
     {
       "id": "evt-f3-achievement-one-quadrillion-views",
@@ -1286,7 +1404,7 @@
         "kind": "achievement",
         "severity": "success"
       },
-      "order": 42
+      "order": 44
     },
     {
       "id": "evt-f3-fan-box-carl-awarded",
@@ -1311,7 +1429,7 @@
           "confidence": "corroborated"
         }
       ],
-      "order": 43
+      "order": 45
     },
     {
       "id": "evt-f3-fan-box-donut-awarded",
@@ -1336,7 +1454,7 @@
           "confidence": "corroborated"
         }
       ],
-      "order": 44
+      "order": 46
     },
     {
       "id": "evt-f3-fan-box-carl-unlocked",
@@ -1354,7 +1472,7 @@
         }
       ],
       "kind": "other",
-      "order": 45
+      "order": 47
     },
     {
       "id": "evt-f3-fan-box-donut-unlocked",
@@ -1372,7 +1490,7 @@
         }
       ],
       "kind": "other",
-      "order": 46
+      "order": 48
     },
     {
       "id": "evt-f3-picture-of-beatrice-acquired",
@@ -1397,7 +1515,7 @@
           "confidence": "corroborated"
         }
       ],
-      "order": 47
+      "order": 49
     },
     {
       "id": "evt-f3-xistera-acquired",
@@ -1422,7 +1540,7 @@
           "confidence": "corroborated"
         }
       ],
-      "order": 48
+      "order": 50
     },
     {
       "id": "evt-f3-katia-joined",
@@ -1443,7 +1561,7 @@
           "confidence": "confirmed"
         }
       ],
-      "order": 49
+      "order": 51
     },
     {
       "id": "evt-f3-magistrate-office-destroyed",
@@ -1464,7 +1582,7 @@
           "confidence": "confirmed"
         }
       ],
-      "order": 50
+      "order": 52
     },
     {
       "id": "evt-f3-achievement-ultimate-extreme-power",
@@ -1490,7 +1608,7 @@
         "kind": "achievement",
         "severity": "success"
       },
-      "order": 51
+      "order": 53
     },
     {
       "id": "evt-f3-sex-workers-quest-completed",
@@ -1521,7 +1639,7 @@
           "confidence": "corroborated"
         }
       ],
-      "order": 52
+      "order": 54
     },
     {
       "id": "evt-f3-fools-who-broke-the-glass",
@@ -1545,7 +1663,50 @@
           "confidence": "confirmed"
         }
       ],
-      "order": 53
+      "order": 55
+    },
+    {
+      "id": "evt-f3-chat-quest-unlocked",
+      "type": "ChatChannelUnlocked",
+      "position": {
+        "floor": 3,
+        "book": 2,
+        "chapter": 24
+      },
+      "summary": "Floor 3 group quest unlocks Group Quest Chat, where Mordecai issues orders and Donut blocks Quan Ch.",
+      "channel": {
+        "channelId": "ch-quest-f3-group",
+        "kind": "quest",
+        "label": "Group Quest Chat — Floor 3 Climax",
+        "participants": [
+          "Carl",
+          "Princess Donut",
+          "Mordecai",
+          "Quest Participants"
+        ],
+        "direction": "two-way",
+        "ephemeral": false,
+        "note": "Earliest verified block/mute mechanic (Donut blocks Quan Ch)."
+      },
+      "evidence": [
+        {
+          "sourceId": "src-dcc-wiki-chat",
+          "locator": {
+            "book": 2,
+            "section": "Quest Chat"
+          },
+          "confidence": "corroborated"
+        },
+        {
+          "sourceId": "src-mtm-book2",
+          "locator": {
+            "book": 2,
+            "section": "Climax"
+          },
+          "confidence": "corroborated"
+        }
+      ],
+      "order": 56
     },
     {
       "id": "evt-f3-sepsis-crown-unequipped",
@@ -1563,7 +1724,7 @@
           "confidence": "corroborated"
         }
       ],
-      "order": 54
+      "order": 57
     },
     {
       "id": "evt-f3-doomsday-scenario-created",
@@ -1595,7 +1756,7 @@
           "confidence": "corroborated"
         }
       ],
-      "order": 55
+      "order": 58
     },
     {
       "id": "evt-f3-wild-magic-potions-autodrunk",
@@ -1613,7 +1774,7 @@
           "confidence": "corroborated"
         }
       ],
-      "order": 56
+      "order": 59
     },
     {
       "id": "evt-f3-remote-detonator-transferred-katia",
@@ -1631,7 +1792,7 @@
           "confidence": "corroborated"
         }
       ],
-      "order": 57
+      "order": 60
     },
     {
       "id": "evt-f3-floor-4-transition",
@@ -1652,7 +1813,7 @@
           "confidence": "corroborated"
         }
       ],
-      "order": 58
+      "order": 61
     },
     {
       "id": "evt-f3-odette-epilogue",
@@ -1673,7 +1834,7 @@
           "confidence": "corroborated"
         }
       ],
-      "order": 59
+      "order": 62
     },
     {
       "id": "evt-f3-fools-who-broke-the-glass-completed",
@@ -1705,7 +1866,7 @@
           "confidence": "corroborated"
         }
       ],
-      "order": 60
+      "order": 63
     },
     {
       "id": "evt-f3-achievement-bandit",
@@ -1731,7 +1892,7 @@
         "kind": "achievement",
         "severity": "success"
       },
-      "order": 61
+      "order": 64
     },
     {
       "id": "evt-f3-quest-boxes-upgraded-celestial",
@@ -1753,7 +1914,7 @@
           "confidence": "corroborated"
         }
       ],
-      "order": 62
+      "order": 65
     },
     {
       "id": "evt-f3-celestial-box-carl-acquired",
@@ -1778,7 +1939,7 @@
           "confidence": "corroborated"
         }
       ],
-      "order": 63
+      "order": 66
     },
     {
       "id": "evt-f3-celestial-box-quan-ch-acquired",
@@ -1796,7 +1957,7 @@
           "confidence": "confirmed"
         }
       ],
-      "order": 64
+      "order": 67
     },
     {
       "id": "evt-f3-celestial-box-quan-ch-opened",
@@ -1814,7 +1975,7 @@
           "confidence": "confirmed"
         }
       ],
-      "order": 65
+      "order": 68
     },
     {
       "id": "evt-f3-celestial-boxes-vetoed",
@@ -1832,7 +1993,7 @@
           "confidence": "corroborated"
         }
       ],
-      "order": 66
+      "order": 69
     },
     {
       "id": "evt-f3-carl-level-27",
@@ -1850,7 +2011,7 @@
           "confidence": "confirmed"
         }
       ],
-      "order": 67
+      "order": 70
     }
   ]
 }

@@ -181,5 +181,40 @@
     "trust": "corroborating",
     "title": "Fools Who Broke the Glass Quest - Dungeon Crawler Carl Wiki",
     "url": "https://dungeon-crawler-carl.fandom.com/wiki/Fools_Who_Broke_the_Glass_Quest"
+  },
+  {
+    "id": "src-dcc-wiki-chat",
+    "kind": "wiki",
+    "trust": "corroborating",
+    "title": "Chat | Dungeon Crawler Carl Wiki",
+    "url": "https://dungeon-crawler-carl.fandom.com/wiki/Chat"
+  },
+  {
+    "id": "src-dcc-wiki-party",
+    "kind": "wiki",
+    "trust": "corroborating",
+    "title": "Party | Dungeon Crawler Carl Wiki",
+    "url": "https://dungeon-crawler-carl.fandom.com/wiki/Party"
+  },
+  {
+    "id": "src-dcc-wiki-book2-summaries",
+    "kind": "wiki",
+    "trust": "corroborating",
+    "title": "Book 2 Chapter Summaries | Dungeon Crawler Carl Wiki",
+    "url": "https://dungeon-crawler-carl.fandom.com/wiki/Book_2_Chapter_Summaries"
+  },
+  {
+    "id": "src-abld-book2",
+    "kind": "editorial",
+    "trust": "corroborating",
+    "title": "Carl's Doomsday Scenario (Book 2) | A Book Lover's Digest",
+    "url": "https://www.abookloversdigest.com/post/carl-s-doomsday-scenario-dungeon-crawler-carl-2"
+  },
+  {
+    "id": "src-mtm-book2",
+    "kind": "editorial",
+    "trust": "corroborating",
+    "title": "Dungeon Crawler Carl Book 2 Summary | Mana Toast Media",
+    "url": "https://manatoastmedia.com/dungeon-crawler-carl-book-2-summary/"
   }
 ]

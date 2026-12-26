@@ -1,0 +1,63 @@
+schemaVersion: crawler-modeling/v1
+decisions:
+  - claimId: F2-MSG-001
+    disposition: promote
+    target:
+      domain: messages
+      concept: ChatChannelUnlocked
+    rationale: >-
+      Confirmed across three corroborating sources in Book 1 Chapter 36. Zev opens the
+      dedicated two-way Borant PR Admin Chat channel with Carl and Princess Donut.
+  - claimId: F2-MSG-002
+    disposition: promote
+    target:
+      domain: messages
+      concept: MessageReceived
+    rationale: >-
+      Corroborated sourced external crawler chat exchange on Floor 2 where Carl and Donut
+      urge Brandon (Meadow Lark) to move elderly residents to the staircase during evacuation.
+  - claimId: F2-MSG-003
+    disposition: promote
+    target:
+      domain: messages
+      concept: MessageReceived
+    rationale: >-
+      Confirmed across three corroborating sources on Floor 2. Zev sends an urgent Admin PR
+      Chat warning ahead of the Rage Elemental, triggering her suspension by Borant.
+  - claimId: F2-MSG-004
+    disposition: ledger_only
+    rationale: >-
+      General privacy/monitoring rule disclosed by Mordecai in Book 1 Chapter 40 (hidden from
+      viewers, monitored by Borant and the System AI); retained in the research ledger as a
+      domain constraint rather than a discrete message event.
+  - claimId: F2-MSG-005
+    disposition: promote
+    target:
+      domain: messages
+      concept: MessageReceived
+    rationale: >-
+      Confirmed across four corroborating sources in Book 1 Chapter 41. Substitute Borant
+      admin Mukta sends an ephemeral one-way transport notice overriding Zev's show booking.
+  - claimId: F2-MSG-006
+    disposition: promote
+    target:
+      domain: messages
+      concept: MessageReceived
+    rationale: >-
+      Corroborated Admin PR Chat message from Zev in Book 1 Chapter 47 checking on Carl and
+      Donut and urging them to descend to Floor 3 for Odette's show.
+  - claimId: F2-MSG-007
+    disposition: ledger_only
+    rationale: >-
+      General HUD off-dungeon availability constraint (surface broadcast trips disable HUD
+      and chat); preserved in the research ledger without emitting a runtime timeline event.
+  - claimId: F2-NOTE-001
+    disposition: ledger_only
+    rationale: >-
+      Explicit evidence-gap observation confirming no HUD Scratchpad exists on Floor 2;
+      keeps Scratchpad deferred to Floor 4 (Book 3).
+  - claimId: F2-NOTIF-001
+    disposition: ledger_only
+    rationale: >-
+      Floor 2 System/HUD notification deliveries belong to Issue #323 (Notifications domain),
+      not Issue #127 personal/admin messages.

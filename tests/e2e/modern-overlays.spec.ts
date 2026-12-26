@@ -1,4 +1,5 @@
 import { expect, test } from "@playwright/test";
+import { compiledTimeline } from "../../app/domain/fixtures/compiled-timeline.ts";
 import { enterReplayByScrubbing, openReplayContext } from "../helpers/replay";
 
 const pagesPath = "/crawler-command-interface/";
@@ -208,20 +209,32 @@ test("Equipment tab provenance opens hoisted drawer and respects Replay selected
   await expect(provenanceBtn).toBeVisible();
   await provenanceBtn.click();
 
+  const toeRingAcq = compiledTimeline.events.find(
+    (e) => e.type === "ItemAcquired" && /Toe Ring of the Splatter Skunk/i.test(e.item?.name ?? e.summary ?? ""),
+  );
+  const toeRingEquip = compiledTimeline.events.find(
+    (e) => e.type === "ItemEquipped" && /Toe Ring of the Splatter Skunk/i.test(e.summary ?? ""),
+  );
+  if (!toeRingAcq || !toeRingEquip) {
+    throw new Error("Missing Enchanted Toe Ring acquisition/equip events in compiledTimeline");
+  }
+  const acqSeq = toeRingAcq.sequence;
+  const equipSeq = toeRingEquip.sequence;
+
   const drawer = page.locator('dialog[open][aria-label="Item provenance"]');
   await expect(drawer).toBeVisible();
-  // Live mode shows both acquisition (SEQ #40) and equip (SEQ #41)
+  // Live mode shows both acquisition and equip sequences
   const liveSeqs = await drawer.locator(".timeline-entry .seq").allTextContents();
-  expect(liveSeqs).toContain("SEQ #40");
-  expect(liveSeqs).toContain("SEQ #41");
+  expect(liveSeqs).toContain(`SEQ #${acqSeq}`);
+  expect(liveSeqs).toContain(`SEQ #${equipSeq}`);
 
   await page.keyboard.press("Escape");
   await expect(drawer).toHaveCount(0);
 
-  // Scrub to sequence 40: Toe Ring is acquired at #40, equipped at #41 (future event MUST be excluded)
+  // Scrub to acquisition sequence: future equip event MUST be excluded
   await enterReplayByScrubbing(page);
   const slider = page.getByRole("slider", { name: "Selected timeline sequence" });
-  await slider.fill("40");
+  await slider.fill(String(acqSeq));
 
   await page.getByRole("button", { name: /^FEET\b/ }).click();
   await expect(toeRingCard).toBeVisible();
@@ -233,11 +246,11 @@ test("Equipment tab provenance opens hoisted drawer and respects Replay selected
 
   const replaySeqs = await drawer.locator(".timeline-entry .seq").allTextContents();
   expect(replaySeqs.length).toBeGreaterThan(0);
-  expect(replaySeqs).toContain("SEQ #40");
-  expect(replaySeqs).not.toContain("SEQ #41");
+  expect(replaySeqs).toContain(`SEQ #${acqSeq}`);
+  expect(replaySeqs).not.toContain(`SEQ #${equipSeq}`);
   for (const text of replaySeqs) {
     const seqNum = Number(text.replace(/[^0-9]/g, ""));
-    expect(seqNum).toBeLessThanOrEqual(40);
+    expect(seqNum).toBeLessThanOrEqual(acqSeq);
   }
 });
 

@@ -65,6 +65,34 @@
       "trust": "corroborating",
       "title": "Second Floor",
       "url": "https://dungeon-crawler-carl.fandom.com/wiki/Second_Floor"
+    },
+    {
+      "id": "src-dcc-wiki-chat",
+      "kind": "wiki",
+      "trust": "corroborating",
+      "title": "Chat | Dungeon Crawler Carl Wiki",
+      "url": "https://dungeon-crawler-carl.fandom.com/wiki/Chat"
+    },
+    {
+      "id": "src-dcc-wiki-zev",
+      "kind": "wiki",
+      "trust": "corroborating",
+      "title": "Zev | Dungeon Crawler Carl Wiki",
+      "url": "https://dungeon-crawler-carl.fandom.com/wiki/Zev"
+    },
+    {
+      "id": "src-dcc-wiki-book1-summaries",
+      "kind": "wiki",
+      "trust": "corroborating",
+      "title": "Book 1 Chapter Summaries | Dungeon Crawler Carl Wiki",
+      "url": "https://dungeon-crawler-carl.fandom.com/wiki/Book_1_Chapter_Summaries"
+    },
+    {
+      "id": "src-abld-book1",
+      "kind": "editorial",
+      "trust": "corroborating",
+      "title": "Dungeon Crawler Carl (Book 1) | A Book Lover's Digest",
+      "url": "https://www.abookloversdigest.com/post/dungeon-crawler-carl-book-1"
     }
   ],
   "catalog": {
@@ -674,6 +702,39 @@
       "order": 10
     },
     {
+      "id": "evt-f2-msg-brandon-evacuation",
+      "type": "MessageReceived",
+      "position": {
+        "floor": 2,
+        "book": 1
+      },
+      "summary": "Carl and Donut contact Brandon via external crawler chat during the Floor 2 evacuation.",
+      "message": {
+        "messageId": "msg-f2-brandon-evacuation",
+        "channelId": "ch-external-brandon",
+        "channelKind": "external",
+        "sender": "Carl & Princess Donut",
+        "recipients": [
+          "Brandon"
+        ],
+        "direction": "two-way",
+        "ephemeral": false,
+        "summary": "Carl and Donut urge Brandon to move the Meadow Lark elderly residents to the staircase immediately.",
+        "verbatimTextKnown": false
+      },
+      "evidence": [
+        {
+          "sourceId": "src-abld-book1",
+          "locator": {
+            "book": 1,
+            "section": "Floor 2"
+          },
+          "confidence": "corroborated"
+        }
+      ],
+      "order": 11
+    },
+    {
       "id": "evt-f2-meadow-lark-descended",
       "type": "NarrativeEvent",
       "kind": "floor-exited",
@@ -691,7 +752,7 @@
           "confidence": "corroborated"
         }
       ],
-      "order": 11
+      "order": 12
     },
     {
       "id": "evt-f2-bigboi-boxers",
@@ -719,7 +780,7 @@
           "confidence": "corroborated"
         }
       ],
-      "order": 12
+      "order": 13
     },
     {
       "id": "evt-f2-protective-shell-granted",
@@ -751,7 +812,7 @@
           "itemInstanceId": "inst-f2-bigboi-boxers"
         }
       },
-      "order": 13
+      "order": 14
     },
     {
       "id": "evt-f2-dungeon-book-club",
@@ -781,7 +842,7 @@
           "name": "Dungeon Book of the Floor Club"
         }
       },
-      "order": 14
+      "order": 15
     },
     {
       "id": "evt-f2-level-11",
@@ -806,7 +867,7 @@
         "kind": "progression",
         "severity": "success"
       },
-      "order": 15
+      "order": 16
     },
     {
       "id": "evt-f2-jug-o-boom-crafted",
@@ -834,7 +895,7 @@
           "confidence": "confirmed"
         }
       ],
-      "order": 16
+      "order": 17
     },
     {
       "id": "evt-f2-achievement-dungeonpreneur",
@@ -860,7 +921,7 @@
         "kind": "achievement",
         "severity": "success"
       },
-      "order": 17
+      "order": 18
     },
     {
       "id": "evt-f2-dungeonpreneur-royalty",
@@ -890,7 +951,7 @@
         "kind": "reward",
         "severity": "success"
       },
-      "order": 18
+      "order": 19
     },
     {
       "id": "evt-f2-proximity-trigger",
@@ -918,7 +979,7 @@
           "confidence": "corroborated"
         }
       ],
-      "order": 19
+      "order": 20
     },
     {
       "id": "evt-f2-episode-6",
@@ -938,7 +999,7 @@
           "confidence": "corroborated"
         }
       ],
-      "order": 20
+      "order": 21
     },
     {
       "id": "evt-f2-crawlers-990303",
@@ -958,7 +1019,89 @@
           "confidence": "corroborated"
         }
       ],
-      "order": 21
+      "order": 22
+    },
+    {
+      "id": "evt-f2-chat-admin-pr-unlocked",
+      "type": "ChatChannelUnlocked",
+      "position": {
+        "floor": 2,
+        "book": 1,
+        "chapter": 36
+      },
+      "summary": "Zev opens a dedicated two-way Borant PR admin chat channel with Carl and Donut.",
+      "channel": {
+        "channelId": "ch-admin-pr-zev",
+        "kind": "admin-pr",
+        "label": "Admin PR Chat — Zev (Borant Outreach)",
+        "participants": [
+          "Zev",
+          "Carl",
+          "Princess Donut"
+        ],
+        "direction": "two-way",
+        "ephemeral": false
+      },
+      "evidence": [
+        {
+          "sourceId": "src-dcc-wiki-chat",
+          "locator": {
+            "book": 1,
+            "chapter": 36
+          },
+          "confidence": "confirmed"
+        },
+        {
+          "sourceId": "src-dcc-wiki-zev",
+          "locator": {
+            "book": 1,
+            "chapter": 36
+          },
+          "confidence": "confirmed"
+        }
+      ],
+      "order": 23
+    },
+    {
+      "id": "evt-f2-msg-zev-rage-elemental-warning",
+      "type": "MessageReceived",
+      "position": {
+        "floor": 2,
+        "book": 1
+      },
+      "summary": "Zev urgently warns Carl and Donut via PR admin chat to reach a safe room ahead of a Rage Elemental.",
+      "message": {
+        "messageId": "msg-f2-zev-rage-elemental",
+        "channelId": "ch-admin-pr-zev",
+        "channelKind": "admin-pr",
+        "sender": "Zev",
+        "recipients": [
+          "Carl",
+          "Princess Donut"
+        ],
+        "direction": "two-way",
+        "ephemeral": false,
+        "summary": "Zev sends an urgent safe-room warning while watching their feed; the System AI rules it cheating and Borant suspends her.",
+        "verbatimTextKnown": false
+      },
+      "evidence": [
+        {
+          "sourceId": "src-abld-book1",
+          "locator": {
+            "book": 1,
+            "section": "Floor 2"
+          },
+          "confidence": "confirmed"
+        },
+        {
+          "sourceId": "src-dcc-wiki-zev",
+          "locator": {
+            "book": 1
+          },
+          "confidence": "confirmed"
+        }
+      ],
+      "order": 24
     },
     {
       "id": "evt-f2-broadcast-snapshot",
@@ -980,7 +1123,50 @@
           "confidence": "corroborated"
         }
       ],
-      "order": 22
+      "order": 25
+    },
+    {
+      "id": "evt-f2-msg-mukta-transport-notice",
+      "type": "MessageReceived",
+      "position": {
+        "floor": 2,
+        "book": 1,
+        "chapter": 41
+      },
+      "summary": "Substitute Borant admin Mukta sends an ephemeral one-way transport message overriding Zev's show booking.",
+      "message": {
+        "messageId": "msg-f2-mukta-transport",
+        "channelId": "ch-admin-ephemeral-mukta",
+        "channelKind": "admin-pr",
+        "sender": "Mukta (Substitute Borant Admin)",
+        "recipients": [
+          "Carl",
+          "Princess Donut"
+        ],
+        "direction": "one-way",
+        "ephemeral": true,
+        "summary": "Informs them Zev is in a time-out, overrides Zev's show booking, and states transport occurs in 10 minutes; vanishes upon closing.",
+        "verbatimTextKnown": false
+      },
+      "evidence": [
+        {
+          "sourceId": "src-dcc-wiki-chat",
+          "locator": {
+            "book": 1,
+            "chapter": 41
+          },
+          "confidence": "confirmed"
+        },
+        {
+          "sourceId": "src-dcc-wiki-book1-summaries",
+          "locator": {
+            "book": 1,
+            "chapter": 41
+          },
+          "confidence": "confirmed"
+        }
+      ],
+      "order": 26
     },
     {
       "id": "evt-f2-death-watch-appearance",
@@ -1000,7 +1186,7 @@
           "confidence": "corroborated"
         }
       ],
-      "order": 23
+      "order": 27
     },
     {
       "id": "evt-f2-maestro-rescue",
@@ -1020,7 +1206,7 @@
           "confidence": "corroborated"
         }
       ],
-      "order": 24
+      "order": 28
     },
     {
       "id": "evt-f2-snick-video-viral",
@@ -1040,7 +1226,7 @@
           "confidence": "corroborated"
         }
       ],
-      "order": 25
+      "order": 29
     },
     {
       "id": "evt-f2-episode-7",
@@ -1060,7 +1246,7 @@
           "confidence": "corroborated"
         }
       ],
-      "order": 26
+      "order": 30
     },
     {
       "id": "evt-f2-achievement-what-goes-up",
@@ -1086,7 +1272,7 @@
         "kind": "achievement",
         "severity": "success"
       },
-      "order": 27
+      "order": 31
     },
     {
       "id": "evt-f2-achievement-like-a-moth-to-the-flame",
@@ -1112,7 +1298,7 @@
         "kind": "achievement",
         "severity": "success"
       },
-      "order": 28
+      "order": 32
     },
     {
       "id": "evt-f2-achievement-grease-monkey",
@@ -1138,7 +1324,7 @@
         "kind": "achievement",
         "severity": "success"
       },
-      "order": 29
+      "order": 33
     },
     {
       "id": "evt-f2-achievement-you-call-that-a-trap",
@@ -1164,7 +1350,7 @@
         "kind": "achievement",
         "severity": "success"
       },
-      "order": 30
+      "order": 34
     },
     {
       "id": "evt-f2-level-12",
@@ -1189,7 +1375,7 @@
         "kind": "progression",
         "severity": "success"
       },
-      "order": 31
+      "order": 35
     },
     {
       "id": "evt-f2-episode-8",
@@ -1209,7 +1395,7 @@
           "confidence": "corroborated"
         }
       ],
-      "order": 32
+      "order": 36
     },
     {
       "id": "evt-f2-agatha-reappears",
@@ -1229,7 +1415,7 @@
           "confidence": "corroborated"
         }
       ],
-      "order": 33
+      "order": 37
     },
     {
       "id": "evt-f2-valtay-technology-discovered",
@@ -1249,7 +1435,7 @@
           "confidence": "corroborated"
         }
       ],
-      "order": 34
+      "order": 38
     },
     {
       "id": "evt-f2-achievement-ceramic-dalmatian-pat",
@@ -1275,7 +1461,7 @@
         "kind": "achievement",
         "severity": "success"
       },
-      "order": 35
+      "order": 39
     },
     {
       "id": "evt-f2-achievement-menagerie",
@@ -1301,7 +1487,7 @@
         "kind": "achievement",
         "severity": "success"
       },
-      "order": 36
+      "order": 40
     },
     {
       "id": "evt-f2-mongo-acquired",
@@ -1329,7 +1515,7 @@
         "hostility": "hostile",
         "bondState": "unbonded"
       },
-      "order": 37
+      "order": 41
     },
     {
       "id": "evt-f2-mongo-hostility-changed",
@@ -1351,7 +1537,7 @@
           "confidence": "confirmed"
         }
       ],
-      "order": 38
+      "order": 42
     },
     {
       "id": "evt-f2-mongo-bonded",
@@ -1375,7 +1561,7 @@
           "confidence": "confirmed"
         }
       ],
-      "order": 39
+      "order": 43
     },
     {
       "id": "evt-f2-achievement-peta-enthusiast",
@@ -1401,7 +1587,7 @@
         "kind": "achievement",
         "severity": "success"
       },
-      "order": 40
+      "order": 44
     },
     {
       "id": "evt-f2-level-13",
@@ -1427,7 +1613,7 @@
         "kind": "progression",
         "severity": "success"
       },
-      "order": 41
+      "order": 45
     },
     {
       "id": "evt-f2-floor-3-descent",
@@ -1447,7 +1633,42 @@
           "confidence": "corroborated"
         }
       ],
-      "order": 42
+      "order": 46
+    },
+    {
+      "id": "evt-f2-msg-zev-pre-descent-checkin",
+      "type": "MessageReceived",
+      "position": {
+        "floor": 2,
+        "book": 1,
+        "chapter": 47
+      },
+      "summary": "Zev messages Carl and Donut via PR admin chat before they descend to Floor 3.",
+      "message": {
+        "messageId": "msg-f2-zev-pre-descent",
+        "channelId": "ch-admin-pr-zev",
+        "channelKind": "admin-pr",
+        "sender": "Zev",
+        "recipients": [
+          "Carl",
+          "Princess Donut"
+        ],
+        "direction": "two-way",
+        "ephemeral": false,
+        "summary": "Checks whether they are okay after a brief feed interruption and encourages descending to go straight to Odette's show.",
+        "verbatimTextKnown": false
+      },
+      "evidence": [
+        {
+          "sourceId": "src-abld-book1",
+          "locator": {
+            "book": 1,
+            "chapter": 47
+          },
+          "confidence": "corroborated"
+        }
+      ],
+      "order": 47
     },
     {
       "id": "evt-f2-exit",
@@ -1468,7 +1689,7 @@
           "confidence": "corroborated"
         }
       ],
-      "order": 43
+      "order": 48
     },
     {
       "id": "evt-f2-collapse",
@@ -1488,7 +1709,7 @@
           "confidence": "corroborated"
         }
       ],
-      "order": 44
+      "order": 49
     }
   ]
 }

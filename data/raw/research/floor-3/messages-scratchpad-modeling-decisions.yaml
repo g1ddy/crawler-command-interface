@@ -1,0 +1,53 @@
+schemaVersion: crawler-modeling/v1
+decisions:
+  - claimId: F3-MSG-001
+    disposition: promote
+    target:
+      domain: messages
+      concept: ChatChannelUnlocked
+    rationale: >-
+      Confirmed across two corroborating sources in Book 2 Chapter 3. Binding Mordecai as
+      Manager unlocks Manager access to Carl and Donut's Party Chat channel.
+  - claimId: F3-MSG-002
+    disposition: review
+    rationale: >-
+      Candidate-confidence Book 2 Chapter 4 claim where delivery channel (Admin PR Chat vs.
+      in-person visit) is unverified; held for review before promoting as a chat message.
+  - claimId: F3-MSG-003
+    disposition: promote
+    target:
+      domain: messages
+      concept: MessageReceived
+    rationale: >-
+      Confirmed across two corroborating sources in Book 2 Chapter 8. Brandon sends Carl an
+      external crawler chat updating him on Meadow Lark's Floor 3 progress.
+  - claimId: F3-MSG-004
+    disposition: ledger_only
+    rationale: >-
+      General external crawler chat handshake constraint (Book 2 Chapters 21 and 23);
+      retained in the research ledger as a mechanic rule rather than a discrete message event.
+  - claimId: F3-MSG-005
+    disposition: promote
+    target:
+      domain: messages
+      concept: ChatChannelUnlocked
+    rationale: >-
+      Corroborated across two sources for Floor 3 climax. Establishes the Group Quest Chat
+      channel unlock (where Mordecai issues quest orders and Donut blocks Quan Ch); unresolved
+      spoiler-block discrepancy is preserved in the research ledger.
+  - claimId: F3-MSG-006
+    disposition: ledger_only
+    rationale: >-
+      General boss-arena chat cutoff constraint; preserved in the research ledger as a state
+      rule without a confirmed chapter anchor for a discrete runtime event.
+  - claimId: F3-NOTE-001
+    disposition: ledger_only
+    rationale: >-
+      Explicit evidence-gap observation confirming no HUD Scratchpad exists on Floor 3
+      (tactical playbooks and Miss Quill's note are non-HUD artifacts); keeps Scratchpad
+      deferred to Floor 4 (Book 3).
+  - claimId: F3-NOTIF-001
+    disposition: ledger_only
+    rationale: >-
+      Floor 3 System/HUD notification deliveries belong to Issue #323 (Notifications domain),
+      not Issue #127 personal/admin messages.

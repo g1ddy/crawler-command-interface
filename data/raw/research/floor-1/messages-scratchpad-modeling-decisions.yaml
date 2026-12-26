@@ -1,0 +1,41 @@
+schemaVersion: crawler-modeling/v1
+decisions:
+  - claimId: F1-MSG-001
+    disposition: promote
+    target:
+      domain: messages
+      concept: ChatChannelUnlocked
+    rationale: >-
+      Confirmed across four corroborating sources in Book 1 Chapter 4. Completing the
+      Floor 1 Tutorial unlocks Party Chat (intra-party messaging via the Party Menu),
+      establishing the initial messaging capability boundary for Issue #127.
+  - claimId: F1-MSG-002
+    disposition: ledger_only
+    rationale: >-
+      General Game Guide chat restriction rule rather than a discrete timeline event;
+      preserved in the research ledger as a canon constraint without emitting a runtime event.
+  - claimId: F1-MSG-003
+    disposition: promote
+    target:
+      domain: messages
+      concept: MessageReceived
+    rationale: >-
+      Confirmed across four corroborating sources in Book 1 Chapter 15. Records Carl and
+      Princess Donut's first sourced Party Chat exchange (with unknown verbatim text
+      preserved honestly in metadata).
+  - claimId: F1-NOTE-001
+    disposition: ledger_only
+    rationale: >-
+      Explicit evidence-gap observation confirming no HUD Scratchpad exists on Floor 1;
+      keeps Scratchpad deferred to Floor 4 (Book 3) without emitting a synthetic runtime event.
+  - claimId: F1-NOTIF-001
+    disposition: ledger_only
+    rationale: >-
+      System/HUD notification taxonomy belongs to Issue #323 (Notifications domain) and is
+      retained here only to document the boundary separating non-conversational HUD alerts
+      from personal messages.
+  - claimId: F1-NOTIF-002
+    disposition: ledger_only
+    rationale: >-
+      Floor 1 System/HUD notification deliveries belong to Issue #323 (Notifications domain),
+      not Issue #127 personal/admin messages.

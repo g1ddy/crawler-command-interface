@@ -299,6 +299,41 @@ export interface CrawlerRegisteredEvent extends TimelineEventBase {
   race?: string;
 }
 
+export type ChatChannelKind = 'party' | 'admin-pr' | 'manager' | 'quest' | 'external';
+
+export interface ChatChannelSpec {
+  channelId: string;
+  kind: ChatChannelKind;
+  label: string;
+  participants: string[];
+  direction?: 'two-way' | 'one-way';
+  ephemeral?: boolean;
+  note?: string;
+}
+
+export interface MessageSpec {
+  messageId: string;
+  channelId: string;
+  channelKind: ChatChannelKind;
+  sender: string;
+  recipients: string[];
+  direction?: 'two-way' | 'one-way';
+  ephemeral?: boolean;
+  summary: string;
+  verbatimTextKnown?: boolean;
+  verbatimText?: string;
+}
+
+export interface ChatChannelUnlockedEvent extends TimelineEventBase {
+  type: 'ChatChannelUnlocked';
+  channel: ChatChannelSpec;
+}
+
+export interface MessageReceivedEvent extends TimelineEventBase {
+  type: 'MessageReceived';
+  message: MessageSpec;
+}
+
 export interface RaceClassSelectedEvent extends TimelineEventBase {
   type: 'RaceClassSelected';
   crawlerId?: string;
@@ -381,6 +416,8 @@ export type TimelineEvent =
   | PetClassificationChangedEvent
   | NarrativeEvent
   | CrawlerRegisteredEvent
+  | ChatChannelUnlockedEvent
+  | MessageReceivedEvent
   | LevelChangedEvent
   | RaceClassSelectedEvent
   | AttributeModifiedEvent
@@ -406,6 +443,8 @@ export interface FloorEventItemRef {
 export const FLOOR_EVENT_TYPES = [
   'NarrativeEvent',
   'CrawlerRegistered',
+  'ChatChannelUnlocked',
+  'MessageReceived',
   'AchievementUnlocked',
   'ItemAcquired',
   'ItemCrafted',
@@ -470,6 +509,8 @@ interface FloorEventCommon {
   spell?: Spell;
   party?: Party;
   pet?: PetSpec;
+  channel?: ChatChannelSpec;
+  message?: MessageSpec;
   petId?: string;
   hostility?: PetHostility;
   bondHolderCrawlerId?: string;

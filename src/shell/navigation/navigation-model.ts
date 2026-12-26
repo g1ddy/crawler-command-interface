@@ -7,6 +7,7 @@ export const ROOT_NAVIGATION = [
   { id: "ratings", label: "RATINGS" },
   { id: "party", label: "PARTY" },
   { id: "pet", label: "PET" },
+  { id: "messages", label: "MESSAGES" },
   { id: "notifications", label: "NOTIFICATIONS" },
 ] as const;
 

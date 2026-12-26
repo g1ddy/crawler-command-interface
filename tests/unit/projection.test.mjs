@@ -753,6 +753,8 @@ test("every FLOOR_EVENT_TYPES discriminator is accounted for as either state-pro
     "QuestUpdated",
     "BroadcastUpdated",
     "ConditionChanged",
+    "ChatChannelUnlocked",
+    "MessageReceived",
   ];
 
   for (const type of FLOOR_EVENT_TYPES) {

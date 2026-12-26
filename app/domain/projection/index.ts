@@ -52,6 +52,7 @@ import {
 } from './pets.ts';
 import { applyQuestUpdated } from './quests.ts';
 import { applyBroadcastUpdated } from './broadcast.ts';
+import { applyChatChannelUnlocked, applyMessageReceived } from './messages.ts';
 
 export { createInitialState } from './helpers.ts';
 
@@ -86,6 +87,8 @@ const eventReducers: Record<ProjectedEventType, EventReducer> = {
   PermanentEntitlementGranted: (state, event) => applyPermanentEntitlementGranted(state, event),
   AttributeModified: (state, event, sequence) => applyAttributeModified(state, event, sequence),
   CrawlerRegistered: (state, event) => applyCrawlerRegistered(state, event),
+  ChatChannelUnlocked: (state, event, sequence) => applyChatChannelUnlocked(state, event, sequence),
+  MessageReceived: (state, event, sequence) => applyMessageReceived(state, event, sequence),
   LevelChanged: (state, event, sequence) => applyLevelChanged(state, event, sequence),
   RaceClassSelected: (state, event) => applyRaceClassSelected(state, event),
   XPChanged: (state, event, sequence) => applyXPChanged(state, event, sequence),

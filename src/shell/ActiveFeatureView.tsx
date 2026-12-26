@@ -16,6 +16,7 @@ import { PetView } from "../features/pet/public.tsx";
 import { QuestsView } from "../features/quests/public.tsx";
 import { MagicView } from "../features/magic/public.tsx";
 import { SkillsView } from "../features/skills/public.tsx";
+import { MessagesView } from "../features/messages/public.tsx";
 import type { RootView } from "./navigation/public";
 import type { ApplicationActions, EquipmentSlot } from "../application/crawler-action-contracts";
 
@@ -64,6 +65,7 @@ export function ActiveFeatureView({ view, state, observations, projectedNotifica
     case "ratings": return <RatingsView presentation={ratings} selectedSequence={sequence} onInspectObservation={onInspectObservation} />;
     case "party": return <PartyView presentation={party} />;
     case "pet": return <PetView presentation={pet} />;
+    case "messages": return <MessagesView messages={state.messages} sequence={sequence} onNavigateToSequence={onNavigateToSequence} />;
     case "notifications": return <NotificationsView presentation={notifications} onNavigateToSequence={onNavigateToSequence} />;
     case "inventory": return (
       <InventoryView
