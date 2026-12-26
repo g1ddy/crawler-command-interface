@@ -130,9 +130,9 @@ test("mutation gating: historical replay disables stat allocation regardless of 
   const allocateBtn = page.getByRole("button", { name: "Allocate attribute point to Strength" });
   await expect(allocateBtn).toBeDisabled();
 
-  const originalValue = await page.getByRole("button", { name: "Strength 🔍" }).locator("b").textContent();
+  const originalValue = await page.getByRole("button", { name: /^Strength\b/ }).locator("b").textContent();
   try { await allocateBtn.click({ timeout: 1000 }); } catch {}
-  await expect(page.getByRole("button", { name: "Strength 🔍" }).locator("b")).toHaveText(originalValue!);
+  await expect(page.getByRole("button", { name: /^Strength\b/ }).locator("b")).toHaveText(originalValue!);
 });
 
 test("mutation gating: early replay disables stat allocation", async ({ page }) => {

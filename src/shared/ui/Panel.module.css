@@ -14,9 +14,17 @@
   display: flex;
   justify-content: space-between;
   align-items: center;
-  gap: var(--hud-space-sm);
+  flex-wrap: wrap;
+  gap: var(--hud-space-xs) var(--hud-space-sm);
   padding-block-end: var(--hud-space-sm);
   border-block-end: 1px solid var(--hud-border-subtle);
+}
+
+@container workspace (max-width: 680px) {
+  .panel {
+    padding: var(--hud-space-md);
+    gap: var(--hud-space-sm);
+  }
 }
 
 .header > h2,

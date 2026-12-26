@@ -35,20 +35,22 @@ function Vital({
 
   return (
     <div className={styles.vitalRow} data-tone={tone}>
-      <span>
-        {name}
-        <TelemetryBadge
-          observation={observation}
-          causalValue={causalValue}
-          displayAuthority={displayAuthority}
-          selectedSequence={sequence}
-          onClick={() => observation && inspect(observation)}
-        />
-      </span>
-      <b>
-        {formattedCurrent} / {formattedMaximum}
-      </b>
-      <em className={styles.meterTrack}>
+      <div className={styles.vitalHeader}>
+        <span className={styles.vitalLabel}>
+          {name}
+          <TelemetryBadge
+            observation={observation}
+            causalValue={causalValue}
+            displayAuthority={displayAuthority}
+            selectedSequence={sequence}
+            onClick={() => observation && inspect(observation)}
+          />
+        </span>
+        <b className={styles.vitalValue}>
+          {formattedCurrent} / {formattedMaximum}
+        </b>
+      </div>
+      <em className={styles.meterTrack} aria-hidden="true">
         {percent !== null ? (
           <i className={`${styles.meterFill} ${fillClass}`.trim()} style={{ width: `${percent}%` }} />
         ) : null}
@@ -66,6 +68,10 @@ export function HealthConditions({
 }) {
   const { vitals, effects, sequence } = presentation;
   const { beneficial, harmful, injuries, other, status: effectsStatus } = effects;
+  const heading =
+    presentation.name && presentation.name !== "—"
+      ? `${presentation.name} · HEALTH & CONDITIONS`
+      : "HEALTH & CONDITIONS";
 
   const renderEffects = (effectList: ActiveEffect[], cardClass?: string) =>
     effectList.length ? (
@@ -79,45 +85,42 @@ export function HealthConditions({
         </div>
       ))
     ) : (
-      <p className={styles.effectCard}>NONE</p>
+      <p className={styles.emptyNotice}>NONE</p>
     );
 
   return (
     <>
       <header className={styles.sectionHeader}>
-        <p className={styles.eyebrow}>
-          {presentation.crawlerNumber ? `CRAWLER #${presentation.crawlerNumber}` : "CRAWLER"}
-        </p>
-        <h1>{presentation.name} · HEALTH &amp; CONDITIONS</h1>
+        <h1>{heading}</h1>
       </header>
       <div className={styles.twoCol}>
-      <Panel title="VITALS">
-        <div className={styles.meters}>
-          {vitals.map((v) => (
-            <Vital key={v.name} vital={v} sequence={sequence} inspect={onInspectObservation} />
-          ))}
-        </div>
-      </Panel>
-      <Panel title="CONDITIONS">
-        <div className={styles.effects}>
-          {effectsStatus === "unavailable" ? (
-            <p className={styles.effectCard}>UNAVAILABLE</p>
-          ) : effectsStatus === "known-empty" ? (
-            <p className={styles.effectCard}>NO ACTIVE EFFECTS</p>
-          ) : (
-            <>
-              <p className={styles.eyebrow}>INJURIES</p>
-              {renderEffects(injuries, styles.badEffect)}
-              <p className={styles.eyebrow}>BENEFICIAL EFFECTS</p>
-              {renderEffects(beneficial, styles.goodEffect)}
-              <p className={styles.eyebrow}>HARMFUL EFFECTS</p>
-              {renderEffects(harmful, styles.badEffect)}
-              <p className={styles.eyebrow}>OTHER / STATUS CONDITIONS</p>
-              {renderEffects(other)}
-            </>
-          )}
-        </div>
-      </Panel>
+        <Panel title="VITALS">
+          <div className={styles.meters}>
+            {vitals.map((v) => (
+              <Vital key={v.name} vital={v} sequence={sequence} inspect={onInspectObservation} />
+            ))}
+          </div>
+        </Panel>
+        <Panel title="CONDITIONS">
+          <div className={styles.effects}>
+            {effectsStatus === "unavailable" ? (
+              <p className={styles.emptyNotice}>UNAVAILABLE</p>
+            ) : effectsStatus === "known-empty" ? (
+              <p className={styles.emptyNotice}>NO ACTIVE EFFECTS</p>
+            ) : (
+              <>
+                <p className={styles.eyebrow}>INJURIES</p>
+                {renderEffects(injuries, styles.badEffect)}
+                <p className={styles.eyebrow}>BENEFICIAL EFFECTS</p>
+                {renderEffects(beneficial, styles.goodEffect)}
+                <p className={styles.eyebrow}>HARMFUL EFFECTS</p>
+                {renderEffects(harmful, styles.badEffect)}
+                <p className={styles.eyebrow}>OTHER / STATUS CONDITIONS</p>
+                {renderEffects(other)}
+              </>
+            )}
+          </div>
+        </Panel>
       </div>
     </>
   );

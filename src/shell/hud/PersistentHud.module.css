@@ -1,5 +1,5 @@
 .hud {
-  padding: var(--hud-space-sm) clamp(0.75rem, 3dvw, 3rem) 0;
+  padding: var(--hud-space-sm) clamp(0.75rem, 3dvw, 3rem);
   border-block-start: 3px solid var(--color-live);
   background: var(--hud-panel-bg);
   box-shadow: var(--ui-shadow-surface);
@@ -42,7 +42,7 @@
 .attention {
   display: flex;
   align-items: center;
-  gap: var(--hud-space-xs);
+  gap: var(--hud-space-sm);
   flex-shrink: 0;
 }
 

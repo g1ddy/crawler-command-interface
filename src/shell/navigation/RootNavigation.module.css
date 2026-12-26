@@ -110,7 +110,9 @@
     gap: var(--hud-space-xs);
     flex: none;
     inline-size: 100%;
+    padding-inline-end: 1.5rem;
     scrollbar-width: thin;
+    mask-image: linear-gradient(to right, #000 calc(100% - 1.75rem), transparent);
   }
 
   .destination {

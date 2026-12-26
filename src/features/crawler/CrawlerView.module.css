@@ -41,15 +41,22 @@
 }
 
 .sectionHeader h1 {
-  font-size: clamp(1.375rem, 3.5cqi, 2rem);
+  font-size: clamp(1.125rem, 2.5cqi, 1.625rem);
   color: var(--hud-text-primary);
   margin: 0;
+  letter-spacing: 0.04em;
+  text-wrap: balance;
 }
 
 .profile {
-  display: flex;
+  display: grid;
+  grid-template-columns: auto minmax(0, 1fr) minmax(14rem, 32%);
+  grid-template-areas:
+    "portrait identity xp"
+    "portrait chips xp";
   align-items: center;
-  gap: var(--hud-space-lg);
+  column-gap: var(--hud-space-lg);
+  row-gap: var(--hud-space-xs);
   padding: var(--hud-space-lg);
   border: 1px solid var(--hud-border-color);
   background: var(--hud-panel-bg);
@@ -58,6 +65,7 @@
 }
 
 .portrait {
+  grid-area: portrait;
   inline-size: 4.5rem;
   block-size: 4.5rem;
   flex-shrink: 0;
@@ -72,16 +80,30 @@
   font-weight: 700;
 }
 
+.identity {
+  grid-area: identity;
+  min-inline-size: 0;
+}
+
 .profile h1 {
   margin: 0;
   color: var(--hud-text-primary);
-  font-size: clamp(1.5rem, 3.5cqi, 2.125rem);
+  font-size: clamp(1.375rem, 3.2cqi, 2rem);
   line-height: 1.15;
+  text-wrap: balance;
 }
 
-.profile i {
-  display: inline-block;
-  margin: var(--hud-space-xs) var(--hud-space-xs) 0 0;
+.metaChips {
+  grid-area: chips;
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--hud-space-xs);
+  min-inline-size: 0;
+}
+
+.metaChips i {
+  display: inline-flex;
+  align-items: center;
   padding: var(--hud-space-2xs) var(--hud-space-sm);
   background: var(--hud-panel-raised-bg);
   border: 1px solid var(--hud-border-subtle);
@@ -103,31 +125,45 @@
 }
 
 .xp {
-  margin-inline-start: auto;
-  min-inline-size: 32%;
+  grid-area: xp;
+  min-inline-size: 0;
+  display: grid;
+  gap: var(--hud-space-xs);
   color: var(--hud-text-secondary);
   font-size: var(--text-sm);
 }
 
-.xp span {
+.xpHeader {
   display: flex;
-  align-items: center;
-  gap: var(--hud-space-xs);
+  align-items: baseline;
+  justify-content: space-between;
   flex-wrap: wrap;
+  gap: var(--hud-space-xs) var(--hud-space-sm);
 }
 
-.xp b {
+.xpLabel {
+  display: inline-flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: var(--hud-space-xs);
+  font-family: var(--hud-font-mono);
+  font-size: var(--text-xs);
+  letter-spacing: 0.06em;
+}
+
+.xpValue {
+  margin-inline-start: auto;
   color: var(--hud-text-primary);
   font-family: var(--hud-font-mono);
   font-variant-numeric: tabular-nums;
+  white-space: nowrap;
 }
 
 .xpTrack {
-  block-size: 0.5rem;
+  block-size: 0.45rem;
   background: var(--meter-track-bg);
   border: 1px solid var(--hud-border-subtle);
   display: block;
-  margin-block-start: var(--hud-space-xs);
   border-radius: var(--hud-radius-xs);
   overflow: hidden;
 }
@@ -140,7 +176,7 @@
 
 .stats {
   display: grid;
-  gap: var(--hud-space-sm);
+  gap: var(--hud-space-xs);
 }
 
 .statRow {
@@ -148,7 +184,7 @@
   align-items: center;
   justify-content: space-between;
   gap: var(--hud-space-sm);
-  padding: var(--hud-space-xs) var(--hud-space-sm);
+  padding: var(--hud-space-2xs) var(--hud-space-sm);
   border: 1px solid transparent;
   border-radius: var(--hud-radius-sm);
 }
@@ -166,26 +202,30 @@
   flex: 1 1 auto;
   min-inline-size: 0;
   display: grid;
-  grid-template-columns: 1fr auto;
+  grid-template-columns: minmax(0, 1fr) auto;
   align-items: center;
   gap: var(--hud-space-xs);
-  font-size: var(--text-sm);
-  color: var(--hud-text-primary);
-  text-transform: uppercase;
 }
 
 .statNameBtn {
+  inline-size: 100%;
+  min-inline-size: 0;
+  min-block-size: var(--hud-touch-target-min);
+  display: grid;
+  align-content: center;
+  gap: 0.375rem;
   background: transparent;
   border: 0;
   text-align: start;
-  padding: 0;
-  min-block-size: var(--hud-touch-target-min);
-  display: inline-flex;
-  align-items: center;
-  gap: var(--hud-space-sm);
+  padding: var(--hud-space-xs) 0;
   color: var(--hud-text-primary);
   font-size: var(--text-sm);
   font-weight: 600;
+  cursor: pointer;
+}
+
+.statNameBtn:only-child {
+  grid-column: 1 / -1;
 }
 
 .statNameBtn:focus-visible {
@@ -193,19 +233,49 @@
   outline-offset: var(--ui-focus-offset);
 }
 
-.statNameBtn:hover span {
-  color: var(--hud-text-author);
-  text-decoration: underline;
+.statHeader {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: var(--hud-space-sm);
+  min-inline-size: 0;
 }
 
-.statNameBtn > b {
-  font-family: var(--hud-font-mono);
-  font-variant-numeric: tabular-nums;
+.statLabel {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.35rem;
+  min-inline-size: 0;
   color: var(--hud-text-primary);
 }
 
+.inspectIcon {
+  flex-shrink: 0;
+  color: var(--hud-text-subdued);
+  opacity: 0.75;
+  transition: color var(--hud-transition-duration) ease,
+    opacity var(--hud-transition-duration) ease;
+}
+
+.statNameBtn:hover .statLabel,
+.statNameBtn:focus-visible .statLabel {
+  color: var(--hud-text-author);
+}
+
+.statNameBtn:hover .inspectIcon,
+.statNameBtn:focus-visible .inspectIcon {
+  color: var(--hud-text-author);
+  opacity: 1;
+}
+
+.statValue {
+  font-family: var(--hud-font-mono);
+  font-variant-numeric: tabular-nums;
+  color: var(--hud-text-primary);
+  white-space: nowrap;
+}
+
 .meterTrack {
-  grid-column: 1 / -1;
   block-size: 0.45rem;
   background: var(--meter-track-bg);
   border: 1px solid var(--hud-border-subtle);
@@ -229,6 +299,7 @@
 .attrActions {
   display: flex;
   align-items: center;
+  flex-shrink: 0;
 }
 
 .attrBtn {
@@ -261,13 +332,20 @@
   justify-content: space-between;
   align-items: center;
   flex-wrap: wrap;
-  gap: var(--hud-space-sm);
+  gap: var(--hud-space-xs) var(--hud-space-sm);
   background: var(--hud-panel-sunken-bg);
   border: 1px solid var(--hud-border-subtle);
   border-radius: var(--hud-radius-sm);
   padding: var(--hud-space-sm) var(--hud-space-md);
   font-size: var(--text-sm);
   color: var(--hud-text-secondary);
+}
+
+.pointsMeta {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--hud-space-sm);
+  margin-inline-start: auto;
 }
 
 .pointsBanner b {
@@ -294,29 +372,48 @@
 
 .vitalRow {
   display: grid;
-  grid-template-columns: 1fr auto;
-  align-items: center;
-  gap: var(--hud-space-xs);
+  gap: 0.375rem;
   font-size: var(--text-sm);
   text-transform: uppercase;
   color: var(--hud-text-primary);
 }
 
-.vitalRow span {
+.vitalHeader {
   display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: var(--hud-space-xs) var(--hud-space-sm);
+}
+
+.vitalLabel {
+  display: inline-flex;
   align-items: center;
   flex-wrap: wrap;
   gap: var(--hud-space-xs);
+  min-inline-size: 0;
 }
 
-.vitalRow b {
+.vitalValue {
+  margin-inline-start: auto;
   font-family: var(--hud-font-mono);
   font-variant-numeric: tabular-nums;
+  white-space: nowrap;
 }
 
 .effects {
   display: grid;
   gap: var(--hud-space-xs);
+}
+
+.emptyNotice {
+  margin: 0;
+  padding: var(--hud-space-xs) 0;
+  font-family: var(--hud-font-mono);
+  font-size: var(--text-xs);
+  letter-spacing: 0.08em;
+  color: var(--hud-text-subdued);
+  text-transform: uppercase;
 }
 
 .effectCard {
@@ -360,16 +457,60 @@
 @container workspace (max-width: 980px) {
   .twoCol {
     grid-template-columns: 1fr;
+    gap: var(--hud-space-md);
   }
 }
 
 @container workspace (max-width: 680px) {
+  .viewContent {
+    gap: var(--hud-space-md);
+  }
+
+  .subnav {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+  }
+
+  .subnav button {
+    padding-inline: var(--hud-space-sm);
+    text-align: center;
+  }
+
   .profile {
-    flex-wrap: wrap;
+    grid-template-columns: auto minmax(0, 1fr);
+    grid-template-areas:
+      "portrait identity"
+      "chips chips"
+      "xp xp";
+    column-gap: var(--hud-space-md);
+    row-gap: var(--hud-space-sm);
+    padding: var(--hud-space-md);
+  }
+
+  .portrait {
+    inline-size: 3.25rem;
+    block-size: 3.25rem;
+    font-size: 1.5rem;
   }
 
   .xp {
-    margin-inline-start: 0;
-    min-inline-size: 100%;
+    padding-block-start: var(--hud-space-sm);
+    border-block-start: 1px solid var(--hud-border-subtle);
+  }
+
+  .statRow {
+    padding-inline: 0;
+  }
+
+  .statRow:has(.attrBtn:not(:disabled)) {
+    padding-inline: var(--hud-space-xs);
+  }
+
+  .pointsBanner {
+    padding: var(--hud-space-sm);
+  }
+
+  .meters {
+    gap: var(--hud-space-sm);
   }
 }
