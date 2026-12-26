@@ -11,10 +11,10 @@ import { projectState, projectObservations, projectCountdownState } from "../../
 // and historical projector. Generated timestamps are excluded from the timeline hash.
 // Note: These hashes act as the approved semantic timeline and replay-projection baselines
 // after removing the fabricated initial crawler identity in PR #302, adding sourced
-// Floor 1 crawler registration (PR #338), and promoting sourced Floor 1-2 broadcast &
-// floor-population observations/events (Issue #322).
-const SEMANTIC_TIMELINE_HASH = "7c0709240468ee28d9ec54b22dec16f7522dfb1dc644aade4a016acbd622a813";
-const REPLAY_PROJECTION_HASH = "8c4799f02cd3213915f998722241ce6a1c4dcb84f4706443fe0125e3610684b7";
+// Floor 1 crawler registration (PR #338), sourced Floor 1-2 broadcast & floor-population
+// observations/events (PR #340 / #322), and sourced Floor 1-2 chat channel & message events (#127).
+const SEMANTIC_TIMELINE_HASH = "eac1a8a279799a8441510e8e6aaccbeec3a73161bc4bad55cf8ef54d5fc6db6b";
+const REPLAY_PROJECTION_HASH = "6c6f9958bc9ce64e9535daa3dd92a3e948bac92661ca00608059d034c4a6fc0e";
 
 function canonicalKeyOrder(key, value) {
   if (value && typeof value === "object" && !Array.isArray(value)) {

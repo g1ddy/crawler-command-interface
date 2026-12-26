@@ -546,6 +546,46 @@
     ]
   },
   {
+    "id": "evt-f1-chat-party-unlocked",
+    "type": "ChatChannelUnlocked",
+    "position": {
+      "floor": 1,
+      "book": 1,
+      "chapter": 4
+    },
+    "summary": "Completing the Floor 1 Tutorial unlocks the Party Menu and intra-party chat.",
+    "channel": {
+      "channelId": "ch-party-royal-court",
+      "kind": "party",
+      "label": "Party Chat — The Royal Court of Princess Donut",
+      "participants": [
+        "Carl",
+        "Princess Donut"
+      ],
+      "direction": "two-way",
+      "ephemeral": false,
+      "note": "Game Guides are barred from crawler chat on Floor 1."
+    },
+    "evidence": [
+      {
+        "sourceId": "src-dcc-wiki-chat",
+        "locator": {
+          "book": 1,
+          "chapter": 4
+        },
+        "confidence": "confirmed"
+      },
+      {
+        "sourceId": "src-dcc-wiki-party",
+        "locator": {
+          "book": 1,
+          "chapter": 4
+        },
+        "confidence": "confirmed"
+      }
+    ]
+  },
+  {
     "id": "evt-f1-achievement-fall-into-obvious-trap",
     "type": "AchievementUnlocked",
     "position": {
@@ -1305,6 +1345,48 @@
       "kind": "progression",
       "severity": "success"
     }
+  },
+  {
+    "id": "evt-f1-msg-party-first-exchange",
+    "type": "MessageReceived",
+    "position": {
+      "floor": 1,
+      "book": 1,
+      "chapter": 15
+    },
+    "summary": "Carl and Princess Donut exchange their first messages in Party Chat during the goblin neighborhood negotiations.",
+    "message": {
+      "messageId": "msg-f1-party-first-exchange",
+      "channelId": "ch-party-royal-court",
+      "channelKind": "party",
+      "sender": "Carl & Princess Donut",
+      "recipients": [
+        "Carl",
+        "Princess Donut"
+      ],
+      "direction": "two-way",
+      "ephemeral": false,
+      "summary": "Carl opens Party Chat (shifting from virtual keyboard to mental composition) and receives ALL CAPS messages from Donut.",
+      "verbatimTextKnown": false
+    },
+    "evidence": [
+      {
+        "sourceId": "src-dcc-wiki-chat",
+        "locator": {
+          "book": 1,
+          "chapter": 15
+        },
+        "confidence": "confirmed"
+      },
+      {
+        "sourceId": "src-dcc-wiki-donut",
+        "locator": {
+          "book": 1,
+          "chapter": 15
+        },
+        "confidence": "confirmed"
+      }
+    ]
   },
   {
     "id": "evt-f1-goblin-copper-chopper",

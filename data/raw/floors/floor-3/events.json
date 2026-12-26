@@ -144,6 +144,47 @@
     ]
   },
   {
+    "id": "evt-f3-chat-manager-unlocked",
+    "type": "ChatChannelUnlocked",
+    "position": {
+      "floor": 3,
+      "book": 2,
+      "chapter": 3
+    },
+    "summary": "Binding Mordecai as Manager grants him access to Carl and Donut's Party Chat.",
+    "channel": {
+      "channelId": "ch-party-royal-court",
+      "kind": "party",
+      "label": "Party Chat — The Royal Court of Princess Donut",
+      "participants": [
+        "Carl",
+        "Princess Donut",
+        "Mordecai (Manager)"
+      ],
+      "direction": "two-way",
+      "ephemeral": false,
+      "note": "Bound Managers gain Party Chat access (unlike Floor 1 Game Guides)."
+    },
+    "evidence": [
+      {
+        "sourceId": "src-dcc-wiki-chat",
+        "locator": {
+          "book": 2,
+          "chapter": 3
+        },
+        "confidence": "confirmed"
+      },
+      {
+        "sourceId": "src-dcc-wiki-party",
+        "locator": {
+          "book": 2,
+          "chapter": 3
+        },
+        "confidence": "confirmed"
+      }
+    ]
+  },
+  {
     "id": "evt-f3-starter-village-departed",
     "type": "NarrativeEvent",
     "kind": "other",
@@ -524,6 +565,46 @@
           "chapter": 6
         },
         "confidence": "corroborated"
+      }
+    ]
+  },
+  {
+    "id": "evt-f3-msg-brandon-meadow-lark-progress",
+    "type": "MessageReceived",
+    "position": {
+      "floor": 3,
+      "book": 2,
+      "chapter": 8
+    },
+    "summary": "Brandon sends Carl an external crawler chat updating him on Meadow Lark's Floor 3 progress.",
+    "message": {
+      "messageId": "msg-f3-brandon-progress",
+      "channelId": "ch-external-brandon",
+      "channelKind": "external",
+      "sender": "Brandon",
+      "recipients": [
+        "Carl"
+      ],
+      "direction": "two-way",
+      "ephemeral": false,
+      "summary": "Updates Carl on Meadow Lark's progress across Floor 3 distances.",
+      "verbatimTextKnown": false
+    },
+    "evidence": [
+      {
+        "sourceId": "src-dcc-wiki-book2-summaries",
+        "locator": {
+          "book": 2,
+          "chapter": 8
+        },
+        "confidence": "confirmed"
+      },
+      {
+        "sourceId": "src-abld-book2",
+        "locator": {
+          "book": 2
+        },
+        "confidence": "confirmed"
       }
     ]
   },
@@ -1238,6 +1319,48 @@
           "chapter": 24
         },
         "confidence": "confirmed"
+      }
+    ]
+  },
+  {
+    "id": "evt-f3-chat-quest-unlocked",
+    "type": "ChatChannelUnlocked",
+    "position": {
+      "floor": 3,
+      "book": 2,
+      "chapter": 24
+    },
+    "summary": "Floor 3 group quest unlocks Group Quest Chat, where Mordecai issues orders and Donut blocks Quan Ch.",
+    "channel": {
+      "channelId": "ch-quest-f3-group",
+      "kind": "quest",
+      "label": "Group Quest Chat — Floor 3 Climax",
+      "participants": [
+        "Carl",
+        "Princess Donut",
+        "Mordecai",
+        "Quest Participants"
+      ],
+      "direction": "two-way",
+      "ephemeral": false,
+      "note": "Earliest verified block/mute mechanic (Donut blocks Quan Ch)."
+    },
+    "evidence": [
+      {
+        "sourceId": "src-dcc-wiki-chat",
+        "locator": {
+          "book": 2,
+          "section": "Quest Chat"
+        },
+        "confidence": "corroborated"
+      },
+      {
+        "sourceId": "src-mtm-book2",
+        "locator": {
+          "book": 2,
+          "section": "Climax"
+        },
+        "confidence": "corroborated"
       }
     ]
   },

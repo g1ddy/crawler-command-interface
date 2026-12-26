@@ -139,5 +139,40 @@
     "trust": "corroborating",
     "title": "Dungeon Crawler Carl Quick Reference Guide | A Book Lover's Digest",
     "url": "https://www.abookloversdigest.com/post/dungeon-crawler-carl-quick-reference-guide"
+  },
+  {
+    "id": "src-dcc-wiki-chat",
+    "kind": "wiki",
+    "trust": "corroborating",
+    "title": "Chat | Dungeon Crawler Carl Wiki",
+    "url": "https://dungeon-crawler-carl.fandom.com/wiki/Chat"
+  },
+  {
+    "id": "src-dcc-wiki-hud",
+    "kind": "wiki",
+    "trust": "corroborating",
+    "title": "Heads-Up Display (HUD) | Dungeon Crawler Carl Wiki",
+    "url": "https://dungeon-crawler-carl.fandom.com/wiki/Heads-Up_Display_(HUD)"
+  },
+  {
+    "id": "src-dcc-wiki-party",
+    "kind": "wiki",
+    "trust": "corroborating",
+    "title": "Party | Dungeon Crawler Carl Wiki",
+    "url": "https://dungeon-crawler-carl.fandom.com/wiki/Party"
+  },
+  {
+    "id": "src-dcc-wiki-donut",
+    "kind": "wiki",
+    "trust": "corroborating",
+    "title": "Donut | Dungeon Crawler Carl Wiki",
+    "url": "https://dungeon-crawler-carl.fandom.com/wiki/Donut"
+  },
+  {
+    "id": "src-dcc-wiki-book1-summaries",
+    "kind": "wiki",
+    "trust": "corroborating",
+    "title": "Book 1 Chapter Summaries | Dungeon Crawler Carl Wiki",
+    "url": "https://dungeon-crawler-carl.fandom.com/wiki/Book_1_Chapter_Summaries"
   }
 ]

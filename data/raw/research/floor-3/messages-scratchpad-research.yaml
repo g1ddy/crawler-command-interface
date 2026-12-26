@@ -1,0 +1,194 @@
+schemaVersion: crawler-research/v1
+storyId: dcc
+floor: 3
+sources:
+  - id: src-dcc-wiki-chat
+    kind: wiki
+    trust: corroborating
+    title: Chat | Dungeon Crawler Carl Wiki
+    url: https://dungeon-crawler-carl.fandom.com/wiki/Chat
+  - id: src-dcc-wiki-party
+    kind: wiki
+    trust: corroborating
+    title: Party | Dungeon Crawler Carl Wiki
+    url: https://dungeon-crawler-carl.fandom.com/wiki/Party
+  - id: src-dcc-wiki-third-floor
+    kind: wiki
+    trust: corroborating
+    title: Third Floor | Dungeon Crawler Carl Wiki
+    url: https://dungeon-crawler-carl.fandom.com/wiki/Third_Floor
+  - id: src-dcc-wiki-doomsday-item
+    kind: wiki
+    trust: corroborating
+    title: Carl's Doomsday Scenario (Item) | Dungeon Crawler Carl Wiki
+    url: https://dungeon-crawler-carl.fandom.com/wiki/Carl%27s_Doomsday_Scenario_(Item)
+  - id: src-dcc-wiki-book2-summaries
+    kind: wiki
+    trust: corroborating
+    title: Book 2 Chapter Summaries | Dungeon Crawler Carl Wiki
+    url: https://dungeon-crawler-carl.fandom.com/wiki/Book_2_Chapter_Summaries
+  - id: src-abld-book2
+    kind: editorial
+    trust: corroborating
+    title: Carl's Doomsday Scenario (Book 2) | A Book Lover's Digest
+    url: https://www.abookloversdigest.com/post/carl-s-doomsday-scenario-dungeon-crawler-carl-2
+  - id: src-mtm-book2
+    kind: editorial
+    trust: corroborating
+    title: Dungeon Crawler Carl Book 2 Summary | Mana Toast Media
+    url: https://manatoastmedia.com/dungeon-crawler-carl-book-2-summary/
+claims:
+  - id: F3-MSG-001
+    domain: party
+    kind: event
+    claim:
+      summary: Binding Mordecai as Manager grants him access to Carl and Donut's Party Chat in Book 2 Chapter 3.
+      detail: "Channel: Manager / Party Chat; sender/recipient: Mordecai (bound Manager, non-party member) with Carl and Princess Donut. Unlike Game Guides, bound Managers can access party chat; Mordecai tells them he will 'be on chat' if needed. Classification: personal message/chat capability unlock (Issue #127)."
+    evidence:
+      - sourceId: src-dcc-wiki-chat
+        locator:
+          book: 2
+          chapter: 3
+        relationship: supports
+        confidence: confirmed
+      - sourceId: src-dcc-wiki-party
+        locator:
+          book: 2
+          chapter: 3
+        relationship: supports
+        confidence: confirmed
+  - id: F3-MSG-002
+    domain: other
+    kind: event
+    claim:
+      summary: Zev delivers a race and class selection update to Carl and Donut in Book 2 Chapter 4 via an unspecified channel.
+      detail: "Channel: Admin PR Chat or in-person visit (unverified); sender: Zev (Borant Admin); recipient: Carl and Princess Donut. Classification: candidate personal/admin message (Issue #127) pending channel verification."
+    evidence:
+      - sourceId: src-dcc-wiki-book2-summaries
+        locator:
+          book: 2
+          chapter: 4
+        relationship: supports
+        confidence: candidate
+    unknowns:
+      - delivery_channel_chat_vs_in_person
+      - exact_verbatim_message_text
+  - id: F3-MSG-003
+    domain: other
+    kind: event
+    claim:
+      summary: Brandon sends Carl an external crawler chat updating him on Meadow Lark's Floor 3 progress in Book 2 Chapter 8.
+      detail: "Channel: External Crawler Chat; sender: Brandon (Meadow Lark); recipient: Carl. Updates Carl on Meadow Lark's Floor 3 progress across Floor 3 distances. Classification: personal message/chat (Issue #127)."
+    evidence:
+      - sourceId: src-dcc-wiki-book2-summaries
+        locator:
+          book: 2
+          chapter: 8
+        relationship: supports
+        confidence: confirmed
+      - sourceId: src-abld-book2
+        locator:
+          book: 2
+        relationship: supports
+        confidence: confirmed
+    unknowns:
+      - exact_verbatim_message_text
+  - id: F3-MSG-004
+    domain: other
+    kind: state
+    claim:
+      summary: External crawler chat requires an in-person 'chat handshake' such as a fist bump.
+      detail: "Channel: External Crawler Chat; constraint: crawlers outside a shared party or guild must complete an in-person 'chat handshake' (Ch. 21), accomplished via physical gestures such as a fist bump (Ch. 23). Classification: personal message/chat constraint (Issue #127)."
+    evidence:
+      - sourceId: src-dcc-wiki-chat
+        locator:
+          book: 2
+          chapter: 21
+        relationship: supports
+        confidence: confirmed
+      - sourceId: src-dcc-wiki-chat
+        locator:
+          book: 2
+          chapter: 23
+        relationship: supports
+        confidence: confirmed
+      - sourceId: src-dcc-wiki-party
+        locator:
+          book: 2
+        relationship: supports
+        confidence: confirmed
+  - id: F3-MSG-005
+    domain: party
+    kind: event
+    claim:
+      summary: Floor 3 introduces Group Quest Chat, where Mordecai issues orders and Donut blocks Quan Ch.
+      detail: "Channel: Group Quest Chat (Discord-like room displaying all participating crawlers' names); senders/recipients: Mordecai to all quest participants, and Princess Donut blocking Quan Ch after he insults her and Carl. Establishes the earliest verified block/mute mechanic in Books 1-3. Classification: personal message/chat (Issue #127)."
+    evidence:
+      - sourceId: src-dcc-wiki-chat
+        locator:
+          book: 2
+          section: Quest Chat
+        relationship: supports
+        confidence: corroborated
+        note: "Source discrepancy note: Heads-Up Display (HUD) places Quest Chat under a post-Book 3 spoiler block, whereas Chat places core Quest Chat mechanics above its post-Book 3 divider and Mana Toast Media confirms Mordecai issuing orders in Quest Chat on Floor 3."
+      - sourceId: src-mtm-book2
+        locator:
+          book: 2
+          section: Climax
+        relationship: supports
+        confidence: corroborated
+    unknowns:
+      - exact_chapter_anchor_for_quan_ch_block
+  - id: F3-MSG-006
+    domain: party
+    kind: state
+    claim:
+      summary: Party members locked inside a boss arena are cut off from chat.
+      detail: "Channel: Party Chat; constraint: party members locked inside a boss arena lose chat access. Classification: personal message/chat constraint (Issue #127)."
+    evidence:
+      - sourceId: src-dcc-wiki-party
+        locator:
+          book: 2
+          section: Party Chat
+        relationship: supports
+        confidence: corroborated
+    unknowns:
+      - exact_book_and_chapter_first_stating_boss_arena_cutoff
+  - id: F3-NOTE-001
+    domain: other
+    kind: observation
+    claim:
+      summary: No HUD Scratchpad is established on Floor 3; tactical playbooks and Miss Quill's note are non-HUD artifacts.
+      detail: "Classification: HUD Scratchpad/note evidence gap (Issue #127). Carl and Donut develop a tactical 'playbook' with no HUD note module cited, and Carl carries a physical written permission note excusing him to Miss Quill's guards."
+    evidence:
+      - sourceId: src-dcc-wiki-book2-summaries
+        locator:
+          book: 2
+        relationship: supports
+        confidence: corroborated
+    unknowns:
+      - whether_scratchpad_slot_existed_silently_before_book_3
+  - id: F3-NOTIF-001
+    domain: floor-system
+    kind: event
+    claim:
+      summary: Floor 3 System/HUD notifications delivered to Carl include One Quadrillion!, the city-boss System note, Bandit, and Borant's seasonal veto.
+      detail: "Classification: System/HUD notifications delivered to Carl (Issue #323). Includes 'One Quadrillion!' achievement, System note upon finding Remex that no crawler has survived a city boss this season, 'Bandit' achievement (83 Celestial boxes), and Borant's seasonal veto canceling rewards and patching out Hadji/Bandit upgrades. Separately, 'Warning: This item can no longer be stabilized.' on Carl's Doomsday Scenario is an item inspection tooltip rather than a pushed alert."
+    evidence:
+      - sourceId: src-dcc-wiki-book2-summaries
+        locator:
+          book: 2
+        relationship: supports
+        confidence: corroborated
+      - sourceId: src-dcc-wiki-third-floor
+        locator:
+          book: 2
+          chapter: 24
+        relationship: supports
+        confidence: corroborated
+      - sourceId: src-dcc-wiki-doomsday-item
+        locator:
+          book: 2
+          chapter: 25
+        relationship: supports
+        confidence: corroborated

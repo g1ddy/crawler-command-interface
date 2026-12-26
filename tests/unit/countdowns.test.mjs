@@ -26,8 +26,14 @@ test("formatCountdownDuration formats scheduled, active, and completed durations
 });
 
 test("projection properly distinguishes semantic estimation while formatting remains identical", () => {
-  const statedState = projectCountdownState(compiledDoc, 62, 1);
-  const estimatedState = projectCountdownState(compiledDoc, 63, 1);
+  const floor1Refs = compiledDoc.countdowns.find((c) => c.id === "countdown-floor-1-collapse").references;
+  const gapIndex = floor1Refs.findIndex(
+    (ref, idx) => idx < floor1Refs.length - 1 && floor1Refs[idx + 1].sequence - ref.sequence > 1,
+  );
+  assert.ok(gapIndex >= 0, "Floor 1 countdown must have at least one multi-sequence gap between references");
+  const statedSeq = floor1Refs[gapIndex].sequence;
+  const statedState = projectCountdownState(compiledDoc, statedSeq, 1);
+  const estimatedState = projectCountdownState(compiledDoc, statedSeq + 1, 1);
 
   // Check that the formatter outputs the expected string format for the values
   // without the `~` prefix.

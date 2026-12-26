@@ -13,6 +13,7 @@ export type CanonCapability =
   | "ratings"
   | "party"
   | "pet"
+  | "messages"
   | "notifications";
 
 export type CanonCapabilities = Record<CanonCapability, boolean>;
@@ -37,6 +38,9 @@ export function evaluateCanonCapabilities(
     ratings: Object.keys(observations.broadcast).length > 0,
     party: Boolean(state.party && state.party.members.length >= 2),
     pet: Boolean(state.pets && state.pets.some((p) => p.bondState === "bonded")),
+    messages: Boolean(
+      state.messages && (state.messages.channels.length > 0 || state.messages.entries.length > 0),
+    ),
     notifications: events.some(
       (event) => event.sequence <= sequence && event.notificationDelivery?.delivered === true,
     ),

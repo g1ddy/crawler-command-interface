@@ -234,6 +234,7 @@ export function createInitialState(timelineState?: TimelineState): CrawlerState 
     spells,
     party,
     pets,
+    messages: { channels: [], entries: [] },
     hotlist: Array.isArray(timelineState?.hotlist) ? timelineState.hotlist.slice(0, 10) : [],
     quests,
     achievements,

@@ -4,6 +4,7 @@ import type {
   ItemCategory,
   ItemRarity,
   RewardSpec,
+  TimelineEvidence,
   TimelineSource,
 } from './catalogs.ts';
 import type {
@@ -252,6 +253,32 @@ export interface Achievement {
   unlockedAtSequence: number;
 }
 
+export interface ProjectedChatChannel {
+  channelId: string;
+  kind: import('./events.ts').ChatChannelKind;
+  label: string;
+  participants: string[];
+  direction: 'two-way' | 'one-way';
+  ephemeral: boolean;
+  unlockedAtSequence: number;
+  note?: string;
+}
+
+export interface ProjectedMessageEntry {
+  messageId: string;
+  sequence: number;
+  channelId: string;
+  channelKind: import('./events.ts').ChatChannelKind;
+  sender: string;
+  recipients: string[];
+  direction: 'two-way' | 'one-way';
+  ephemeral: boolean;
+  summary: string;
+  verbatimTextKnown: boolean;
+  verbatimText?: string;
+  evidence: TimelineEvidence[];
+}
+
 export interface CrawlerState {
   sequence: number;
   occurredAt: string;
@@ -285,6 +312,10 @@ export interface CrawlerState {
   spells: Spell[];
   party?: Party;
   pets: Pet[];
+  messages: {
+    channels: ProjectedChatChannel[];
+    entries: ProjectedMessageEntry[];
+  };
   hotlist: string[]; // skillIds
   quests: Quest[];
   achievements: Achievement[];

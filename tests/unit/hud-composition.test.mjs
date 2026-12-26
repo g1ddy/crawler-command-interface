@@ -289,21 +289,23 @@ test("integration: deriveHudComposition with derivePetPresentationSummary across
   assert.equal(comp119.pet?.semantics.change, undefined); // No longer marked newly-established or changed!
   assert.equal(comp119.pet?.motionIntent, undefined);
 
-  // 6. Seq 124: Floor 3 Entry (evt-f3-entered)
+  // 6. Floor 3 Entry (evt-f3-entered)
   // Mongo persists as bonded from Floor 2 across the floor descent boundary
-  const state124 = projectState(rawTimeline, 124);
-  const obs124 = projectObservations(rawTimeline, 124);
+  const seqFloor3Entry = rawTimeline.events.find((e) => e.id === "evt-f3-entered")?.sequence;
+  assert.ok(seqFloor3Entry, "evt-f3-entered exists in compiled timeline");
+  const state124 = projectState(rawTimeline, seqFloor3Entry);
+  const obs124 = projectObservations(rawTimeline, seqFloor3Entry);
   const petSummary124 = derivePetPresentationSummary({
     pets: state124.pets,
     events: rawTimeline.events,
-    currentSeq: 124,
+    currentSeq: seqFloor3Entry,
     isLivePetTransition: false,
   });
   const comp124 = deriveHudComposition({
     projectedState: state124,
     projectedObservations: obs124,
     activeCountdown: null,
-    sequence: 124,
+    sequence: seqFloor3Entry,
     floorHudTitle: "FLOOR 3",
     petSummary: petSummary124,
   });

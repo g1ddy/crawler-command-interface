@@ -60,11 +60,11 @@ test("scrubbing backward removes state that was introduced later", async ({ page
   await expect(hud).toContainText("FLOOR 1");
   await expect(hud).toContainText("LVL —");
 
-  const level13Seq = compiledTimeline.events.find((e) => e.id === "evt-f2-level-13")?.sequence;
-  expect(level13Seq).toBeDefined();
-  await selectSequence(page, level13Seq! - 1);
+  // Level 13 is introduced at evt-f2-level-13; replay immediately before it must retain level 12.
+  const level13Sequence = eventSequence("evt-f2-level-13");
+  await selectSequence(page, level13Sequence - 1);
   await expect(hud).toContainText("LVL 12");
-  await selectSequence(page, level13Seq!);
+  await selectSequence(page, level13Sequence);
   await expect(hud).toContainText("LVL 13");
 
   await page.getByRole("button", { name: "INVENTORY", exact: true }).click();

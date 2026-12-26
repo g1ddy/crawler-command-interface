@@ -17,6 +17,7 @@ export const SCREENSHOTS = {
   ratings: "screenshot-ratings.png",
   party: "screenshot-party.png",
   pet: "screenshot-pet.png",
+  messages: "screenshot-messages.png",
   notifications: "screenshot-notifications.png",
   floorRules: "screenshot-floor-rules.png",
   timelineHistory: "screenshot-timeline-history.png",

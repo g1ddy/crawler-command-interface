@@ -1,0 +1,176 @@
+.viewContent {
+  display: grid;
+  gap: var(--hud-space-lg);
+  min-inline-size: 0;
+}
+
+.countBadge {
+  font-family: var(--hud-font-mono);
+  font-variant-numeric: tabular-nums;
+  font-size: var(--text-sm);
+  color: var(--hud-text-secondary);
+  background: var(--hud-panel-bg);
+  border: 1px solid var(--hud-border-subtle);
+  padding: var(--hud-space-xs) var(--hud-space-sm);
+  border-radius: var(--hud-radius-sm);
+  white-space: nowrap;
+}
+
+.channelGrid {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 16rem), 1fr));
+  gap: var(--hud-space-md);
+}
+
+.messageList {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: grid;
+  gap: var(--hud-space-md);
+}
+
+.channelCard,
+.messageCard {
+  display: grid;
+  gap: var(--hud-space-xs);
+  min-inline-size: 0;
+  padding: var(--hud-space-md);
+  background: var(--hud-panel-sunken-bg);
+  border: 1px solid var(--hud-border-subtle);
+  border-radius: var(--hud-radius-md);
+  transition: border-color var(--hud-transition-duration) ease,
+    background-color var(--hud-transition-duration) ease;
+}
+
+.channelCard:has(:focus-visible),
+.messageCard:has(:focus-visible) {
+  border-color: var(--hud-border-active);
+}
+
+.currentDelivery {
+  border-color: var(--hud-border-accent);
+  border-inline-start: 3px solid var(--hud-text-author);
+  background: var(--hud-evidence-current-bg);
+}
+
+.cardMetaRow {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: var(--hud-space-xs);
+  min-inline-size: 0;
+}
+
+.kindTag {
+  font-family: var(--hud-font-mono);
+  font-size: var(--hud-label-compact);
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--hud-text-subdued);
+}
+
+.badgeGroup {
+  display: inline-flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: var(--hud-space-xs);
+}
+
+.semanticBadge {
+  font-family: var(--hud-font-mono);
+  font-size: var(--hud-label-compact);
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  color: var(--hud-text-author);
+  background: var(--hud-panel-raised-bg);
+  border: 1px solid var(--hud-border-subtle);
+  border-radius: var(--hud-radius-sm);
+  padding: 0.125rem var(--hud-space-xs);
+}
+
+.sequenceLink {
+  display: inline-flex;
+  align-items: center;
+  border: 0;
+  background: transparent;
+  color: var(--hud-text-author);
+  font-family: var(--hud-font-mono);
+  font-variant-numeric: tabular-nums;
+  font-size: var(--text-xs);
+  padding: var(--hud-space-2xs) var(--hud-space-xs);
+  min-block-size: var(--hud-touch-target-min);
+  border-radius: var(--hud-radius-sm);
+  text-decoration: underline;
+  text-underline-offset: 2px;
+  cursor: pointer;
+}
+
+.sequenceLink:hover {
+  background: var(--hud-panel-raised-bg);
+}
+
+.sequenceLink:focus-visible {
+  outline: var(--hud-focus-ring);
+  outline-offset: var(--ui-focus-offset);
+}
+
+.cardHeading {
+  margin: 0;
+  font-size: var(--text-md);
+  color: var(--hud-text-primary);
+  text-wrap: balance;
+  overflow-wrap: anywhere;
+}
+
+.participants {
+  margin: 0;
+  font-family: var(--hud-font-mono);
+  font-size: var(--text-xs);
+  color: var(--hud-text-secondary);
+  overflow-wrap: anywhere;
+}
+
+.summaryText,
+.noteText,
+.emptyText {
+  margin: 0;
+  font-size: var(--text-sm);
+  color: var(--hud-text-secondary);
+  line-height: 1.5;
+  overflow-wrap: anywhere;
+}
+
+.noteText {
+  font-size: var(--text-xs);
+  color: var(--hud-text-subdued);
+}
+
+.verbatimQuote {
+  margin: var(--hud-space-2xs) 0 0;
+  padding: var(--hud-space-xs) var(--hud-space-sm);
+  border-inline-start: 2px solid var(--hud-border-accent);
+  background: var(--hud-panel-bg);
+  color: var(--hud-text-primary);
+  font-size: var(--text-sm);
+  line-height: 1.5;
+  overflow-wrap: anywhere;
+}
+
+.provenanceNote {
+  margin: 0;
+  font-family: var(--hud-font-mono);
+  font-size: var(--text-xs);
+  color: var(--hud-text-subdued);
+}
+
+@container workspace (max-width: 680px) {
+  .channelCard,
+  .messageCard {
+    padding: var(--hud-space-sm);
+  }
+}

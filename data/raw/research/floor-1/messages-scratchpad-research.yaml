@@ -1,0 +1,202 @@
+schemaVersion: crawler-research/v1
+storyId: dcc
+floor: 1
+sources:
+  - id: src-dcc-wiki-chat
+    kind: wiki
+    trust: corroborating
+    title: Chat | Dungeon Crawler Carl Wiki
+    url: https://dungeon-crawler-carl.fandom.com/wiki/Chat
+  - id: src-dcc-wiki-hud
+    kind: wiki
+    trust: corroborating
+    title: Heads-Up Display (HUD) | Dungeon Crawler Carl Wiki
+    url: https://dungeon-crawler-carl.fandom.com/wiki/Heads-Up_Display_(HUD)
+  - id: src-dcc-wiki-party
+    kind: wiki
+    trust: corroborating
+    title: Party | Dungeon Crawler Carl Wiki
+    url: https://dungeon-crawler-carl.fandom.com/wiki/Party
+  - id: src-dcc-wiki-game-guide
+    kind: wiki
+    trust: corroborating
+    title: Game Guide | Dungeon Crawler Carl Wiki
+    url: https://dungeon-crawler-carl.fandom.com/wiki/Game_Guide
+  - id: src-dcc-wiki-donut
+    kind: wiki
+    trust: corroborating
+    title: Donut | Dungeon Crawler Carl Wiki
+    url: https://dungeon-crawler-carl.fandom.com/wiki/Donut
+  - id: src-dcc-wiki-cascadia
+    kind: wiki
+    trust: corroborating
+    title: Cascadia | Dungeon Crawler Carl Wiki
+    url: https://dungeon-crawler-carl.fandom.com/wiki/Cascadia
+  - id: src-dcc-wiki-book1-summaries
+    kind: wiki
+    trust: corroborating
+    title: Book 1 Chapter Summaries | Dungeon Crawler Carl Wiki
+    url: https://dungeon-crawler-carl.fandom.com/wiki/Book_1_Chapter_Summaries
+  - id: src-mtm-book1
+    kind: editorial
+    trust: corroborating
+    title: Dungeon Crawler Carl Book 1 Summary | Mana Toast Media
+    url: https://manatoastmedia.com/dungeon-crawler-carl-book-1-summary/
+  - id: src-cc-book1
+    kind: fan-compendium
+    trust: corroborating
+    title: Book 1 Recap | Crawler's Cookbook
+    url: https://crawlerscookbook.com/recaps/book-1/
+claims:
+  - id: F1-MSG-001
+    domain: party
+    kind: event
+    claim:
+      summary: Completing the Floor 1 Tutorial unlocks the Party Menu and intra-party chat.
+      detail: "Channel: Party Chat (accessed via Party Menu); sender/recipient: party members. Completing the Tutorial inside Mordecai's Tutorial Guild Hall unlocks core Crawler Menus including the Party Menu, which introduces intra-party group chat. Classification: personal message/chat capability unlock (Issue #127), distinct from System/HUD notifications."
+    evidence:
+      - sourceId: src-dcc-wiki-chat
+        locator:
+          book: 1
+          chapter: 4
+        relationship: supports
+        confidence: confirmed
+      - sourceId: src-dcc-wiki-hud
+        locator:
+          book: 1
+          chapter: 4
+        relationship: supports
+        confidence: confirmed
+        note: "Source discrepancy note: Heads-Up Display (HUD) lists a standalone Messaging Menu among Floor 1 Tutorial unlocks, whereas Chat states Carl initially opened chat via the Party Menu and first cites a named Messaging Menu in Book 3 Chapter 8."
+      - sourceId: src-dcc-wiki-party
+        locator:
+          book: 1
+          chapter: 4
+        relationship: supports
+        confidence: confirmed
+      - sourceId: src-dcc-wiki-game-guide
+        locator:
+          book: 1
+          section: Tutorial
+        relationship: supports
+        confidence: corroborated
+  - id: F1-MSG-002
+    domain: party
+    kind: state
+    claim:
+      summary: Game Guides are barred from using crawler chat on Floor 1.
+      detail: "Channel: crawler chat; sender/recipient: Game Guides excluded. Inside a Tutorial Guild Hall, a crawler's registered Game Guide can view everything on the crawler's screen, but Game Guides themselves are strictly barred from using crawler chat. Classification: personal message/chat constraint (Issue #127)."
+    evidence:
+      - sourceId: src-dcc-wiki-game-guide
+        locator:
+          book: 1
+          section: Capabilities and Restrictions
+        relationship: supports
+        confidence: confirmed
+  - id: F1-MSG-003
+    domain: party
+    kind: event
+    claim:
+      summary: Carl and Princess Donut first exchange messages in Party Chat in Book 1 Chapter 15.
+      detail: "Channel: Party Chat (via Party Menu); sender/recipient: Carl and Princess Donut (The Royal Court of Princess Donut, intra-party). During goblin neighborhood / Rory and Lorelai negotiations, Carl opens Party Chat under the party name, initially sees a floating virtual keyboard before shifting to mental composition, feels incoming messages as a haptic buzz in the brain, and receives ALL CAPS messages from Donut via her quadruped interface. Classification: personal message/chat (Issue #127)."
+    evidence:
+      - sourceId: src-dcc-wiki-chat
+        locator:
+          book: 1
+          chapter: 15
+        relationship: supports
+        confidence: confirmed
+      - sourceId: src-dcc-wiki-party
+        locator:
+          book: 1
+          chapter: 15
+        relationship: supports
+        confidence: confirmed
+      - sourceId: src-dcc-wiki-donut
+        locator:
+          book: 1
+          chapter: 15
+        relationship: supports
+        confidence: confirmed
+      - sourceId: src-dcc-wiki-book1-summaries
+        locator:
+          book: 1
+          chapter: 15
+        relationship: supports
+        confidence: confirmed
+    unknowns:
+      - exact_verbatim_message_text
+      - additional_routine_floor_1_party_chat_exchanges
+  - id: F1-NOTE-001
+    domain: other
+    kind: observation
+    claim:
+      summary: No HUD Scratchpad or digital note-taking interface is established on Floor 1.
+      detail: "Classification: HUD Scratchpad/note evidence gap (Issue #127). Inspected Floor 1 sources record no HUD Scratchpad usage; physical signs such as Brandon and Chris Andrews's spray-painted directions and a floor warning outside the Borough Boss spiral are non-HUD physical artifacts."
+    evidence:
+      - sourceId: src-dcc-wiki-chat
+        locator:
+          book: 1
+        relationship: supports
+        confidence: corroborated
+      - sourceId: src-dcc-wiki-book1-summaries
+        locator:
+          book: 1
+        relationship: supports
+        confidence: corroborated
+      - sourceId: src-mtm-book1
+        locator:
+          book: 1
+        relationship: supports
+        confidence: corroborated
+    unknowns:
+      - whether_scratchpad_slot_existed_silently_before_book_3
+  - id: F1-NOTIF-001
+    domain: floor-system
+    kind: state
+    claim:
+      summary: HUD Notifications follow a three-tier taxonomy stored in a blinking top-left folder.
+      detail: "Classification: System/HUD notification boundary (Issue #323). Non-conversational alerts are delivered into Carl's blinking top-left Notifications folder across three tiers: Crawler Notifications (individual), Floor-Specific Notifications (current floor), and System Messages (dungeon-wide), distinct from personal chats."
+    evidence:
+      - sourceId: src-dcc-wiki-hud
+        locator:
+          book: 1
+          section: Notifications
+        relationship: supports
+        confidence: confirmed
+  - id: F1-NOTIF-002
+    domain: floor-system
+    kind: event
+    claim:
+      summary: Pre-tutorial HUD errors, Tutorial unlock notice, and Floor 1 achievements/errors are explicitly delivered to Carl as HUD notifications.
+      detail: "Classification: System/HUD notifications delivered to Carl (Issue #323). Explicitly documented deliveries include pre-tutorial error 'Error. You may not access this until you have completed the tutorial.', Tutorial unlock 'You have been granted access to the Crawler Menu.', Borant's hallway bathroom bug patch announcement, 'Podophilia!', 'War Criminal', and 'You Monster' achievements, the Hoarder boss winner notice, and the Heal Critter HUD error 'No Valid Target Available'."
+    evidence:
+      - sourceId: src-dcc-wiki-hud
+        locator:
+          book: 1
+          chapter: 4
+        relationship: supports
+        confidence: corroborated
+      - sourceId: src-dcc-wiki-book1-summaries
+        locator:
+          book: 1
+          chapter: 13
+        relationship: supports
+        confidence: corroborated
+      - sourceId: src-dcc-wiki-cascadia
+        locator:
+          book: 1
+        relationship: supports
+        confidence: corroborated
+      - sourceId: src-mtm-book1
+        locator:
+          book: 1
+        relationship: supports
+        confidence: corroborated
+      - sourceId: src-cc-book1
+        locator:
+          book: 1
+        relationship: supports
+        confidence: corroborated
+    unknowns:
+      - exact_chapters_for_each_individual_achievement_popup

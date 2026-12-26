@@ -13,7 +13,7 @@ test.beforeEach(async ({ page }) => {
   await page.goto("/crawler-command-interface/");
 });
 
-for (const [domain, eventType] of [["PARTY", "PartyFormed"], ["PET", "PetBonded"]]) {
+for (const [domain, eventType] of [["PARTY", "PartyFormed"], ["PET", "PetBonded"], ["MESSAGES", "ChatChannelUnlocked"]]) {
   test(`${domain} enters at its sourced boundary and falls back without losing replay`, async ({ page }) => {
     await enterReplayByScrubbing(page);
     const slider = page.getByRole("slider", { name: "Selected timeline sequence" });
@@ -56,7 +56,9 @@ test("early HUD readings remain unknown rather than displaying causal defaults",
 test("crawler feature retains keyboard-accessible mana evidence inspection outside the masthead", async ({ page }) => {
   await enterReplayByScrubbing(page);
   const slider = page.getByRole("slider", { name: "Selected timeline sequence" });
-  await slider.fill("34");
+  const manaObs = (compiledTimeline.observations ?? []).find((obs) => obs.id === "obs-f1-magic-baseline");
+  if (!manaObs) throw new Error("Missing obs-f1-magic-baseline observation");
+  await slider.fill(String(manaObs.sequence));
 
   await page.getByRole("button", { name: "HEALTH / CONDITIONS", exact: true }).click();
 

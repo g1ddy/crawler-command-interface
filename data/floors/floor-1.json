@@ -156,6 +156,41 @@
       "trust": "corroborating",
       "title": "Dungeon Crawler Carl Quick Reference Guide | A Book Lover's Digest",
       "url": "https://www.abookloversdigest.com/post/dungeon-crawler-carl-quick-reference-guide"
+    },
+    {
+      "id": "src-dcc-wiki-chat",
+      "kind": "wiki",
+      "trust": "corroborating",
+      "title": "Chat | Dungeon Crawler Carl Wiki",
+      "url": "https://dungeon-crawler-carl.fandom.com/wiki/Chat"
+    },
+    {
+      "id": "src-dcc-wiki-hud",
+      "kind": "wiki",
+      "trust": "corroborating",
+      "title": "Heads-Up Display (HUD) | Dungeon Crawler Carl Wiki",
+      "url": "https://dungeon-crawler-carl.fandom.com/wiki/Heads-Up_Display_(HUD)"
+    },
+    {
+      "id": "src-dcc-wiki-party",
+      "kind": "wiki",
+      "trust": "corroborating",
+      "title": "Party | Dungeon Crawler Carl Wiki",
+      "url": "https://dungeon-crawler-carl.fandom.com/wiki/Party"
+    },
+    {
+      "id": "src-dcc-wiki-donut",
+      "kind": "wiki",
+      "trust": "corroborating",
+      "title": "Donut | Dungeon Crawler Carl Wiki",
+      "url": "https://dungeon-crawler-carl.fandom.com/wiki/Donut"
+    },
+    {
+      "id": "src-dcc-wiki-book1-summaries",
+      "kind": "wiki",
+      "trust": "corroborating",
+      "title": "Book 1 Chapter Summaries | Dungeon Crawler Carl Wiki",
+      "url": "https://dungeon-crawler-carl.fandom.com/wiki/Book_1_Chapter_Summaries"
     }
   ],
   "catalog": {
@@ -1501,6 +1536,47 @@
       "order": 21
     },
     {
+      "id": "evt-f1-chat-party-unlocked",
+      "type": "ChatChannelUnlocked",
+      "position": {
+        "floor": 1,
+        "book": 1,
+        "chapter": 4
+      },
+      "summary": "Completing the Floor 1 Tutorial unlocks the Party Menu and intra-party chat.",
+      "channel": {
+        "channelId": "ch-party-royal-court",
+        "kind": "party",
+        "label": "Party Chat — The Royal Court of Princess Donut",
+        "participants": [
+          "Carl",
+          "Princess Donut"
+        ],
+        "direction": "two-way",
+        "ephemeral": false,
+        "note": "Game Guides are barred from crawler chat on Floor 1."
+      },
+      "evidence": [
+        {
+          "sourceId": "src-dcc-wiki-chat",
+          "locator": {
+            "book": 1,
+            "chapter": 4
+          },
+          "confidence": "confirmed"
+        },
+        {
+          "sourceId": "src-dcc-wiki-party",
+          "locator": {
+            "book": 1,
+            "chapter": 4
+          },
+          "confidence": "confirmed"
+        }
+      ],
+      "order": 22
+    },
+    {
       "id": "evt-f1-achievement-fall-into-obvious-trap",
       "type": "AchievementUnlocked",
       "position": {
@@ -1524,7 +1600,7 @@
         "kind": "achievement",
         "severity": "success"
       },
-      "order": 22
+      "order": 23
     },
     {
       "id": "evt-f1-achievement-read-official-dungeon-sign",
@@ -1550,7 +1626,7 @@
         "kind": "achievement",
         "severity": "success"
       },
-      "order": 23
+      "order": 24
     },
     {
       "id": "evt-f1-achievement-inflicted-damage-on-mob",
@@ -1576,7 +1652,7 @@
         "kind": "achievement",
         "severity": "success"
       },
-      "order": 24
+      "order": 25
     },
     {
       "id": "evt-f1-achievement-killed-a-mob",
@@ -1602,7 +1678,7 @@
         "kind": "achievement",
         "severity": "success"
       },
-      "order": 25
+      "order": 26
     },
     {
       "id": "evt-f1-achievement-armed-mob-bare-hands",
@@ -1628,7 +1704,7 @@
         "kind": "achievement",
         "severity": "success"
       },
-      "order": 26
+      "order": 27
     },
     {
       "id": "evt-f1-achievement-higher-level-mob",
@@ -1654,7 +1730,7 @@
         "kind": "achievement",
         "severity": "success"
       },
-      "order": 27
+      "order": 28
     },
     {
       "id": "evt-f1-achievement-entered-a-guildhall",
@@ -1680,7 +1756,7 @@
         "kind": "achievement",
         "severity": "success"
       },
-      "order": 28
+      "order": 29
     },
     {
       "id": "evt-f1-podophilia",
@@ -1706,7 +1782,7 @@
         "kind": "achievement",
         "severity": "success"
       },
-      "order": 29
+      "order": 30
     },
     {
       "id": "evt-f1-boom",
@@ -1732,7 +1808,7 @@
         "kind": "achievement",
         "severity": "success"
       },
-      "order": 30
+      "order": 31
     },
     {
       "id": "evt-f1-achievement-level-up-baby",
@@ -1758,7 +1834,7 @@
         "kind": "achievement",
         "severity": "success"
       },
-      "order": 31
+      "order": 32
     },
     {
       "id": "evt-f1-level-2",
@@ -1783,7 +1859,7 @@
         "kind": "progression",
         "severity": "success"
       },
-      "order": 32
+      "order": 33
     },
     {
       "id": "evt-f1-goblin-pass",
@@ -1813,7 +1889,7 @@
         "kind": "reward",
         "severity": "success"
       },
-      "order": 33
+      "order": 34
     },
     {
       "id": "evt-f1-trollskin-shirt",
@@ -1841,7 +1917,7 @@
           "confidence": "corroborated"
         }
       ],
-      "order": 34
+      "order": 35
     },
     {
       "id": "evt-f1-basic-healing-spell",
@@ -1871,7 +1947,7 @@
           "name": "Magic menu tutorial"
         }
       },
-      "order": 35
+      "order": 36
     },
     {
       "id": "evt-f1-achievement-loot",
@@ -1897,7 +1973,7 @@
         "kind": "achievement",
         "severity": "success"
       },
-      "order": 36
+      "order": 37
     },
     {
       "id": "evt-f1-first-magic-gear",
@@ -1923,7 +1999,7 @@
         "kind": "achievement",
         "severity": "success"
       },
-      "order": 37
+      "order": 38
     },
     {
       "id": "evt-f1-achievement-boss-babe",
@@ -1949,7 +2025,7 @@
         "kind": "achievement",
         "severity": "success"
       },
-      "order": 38
+      "order": 39
     },
     {
       "id": "evt-f1-nightgaunt-cloak",
@@ -1977,7 +2053,7 @@
           "confidence": "corroborated"
         }
       ],
-      "order": 39
+      "order": 40
     },
     {
       "id": "evt-f1-toe-ring",
@@ -2005,7 +2081,7 @@
           "confidence": "corroborated"
         }
       ],
-      "order": 40
+      "order": 41
     },
     {
       "id": "evt-f1-toe-ring-equipped",
@@ -2027,7 +2103,7 @@
           "confidence": "confirmed"
         }
       ],
-      "order": 41
+      "order": 42
     },
     {
       "id": "evt-f1-level-3",
@@ -2052,7 +2128,7 @@
         "kind": "progression",
         "severity": "success"
       },
-      "order": 42
+      "order": 43
     },
     {
       "id": "evt-f1-silver-ring-plus-1-con",
@@ -2080,7 +2156,7 @@
           "confidence": "corroborated"
         }
       ],
-      "order": 43
+      "order": 44
     },
     {
       "id": "evt-f1-level-5",
@@ -2105,7 +2181,7 @@
         "kind": "progression",
         "severity": "success"
       },
-      "order": 44
+      "order": 45
     },
     {
       "id": "evt-f1-crawlers-4322395",
@@ -2125,7 +2201,7 @@
           "confidence": "corroborated"
         }
       ],
-      "order": 45
+      "order": 46
     },
     {
       "id": "evt-f1-crawlers-4148111",
@@ -2145,7 +2221,7 @@
           "confidence": "corroborated"
         }
       ],
-      "order": 46
+      "order": 47
     },
     {
       "id": "evt-f1-royal-court-hoarder",
@@ -2165,7 +2241,7 @@
           "confidence": "corroborated"
         }
       ],
-      "order": 47
+      "order": 48
     },
     {
       "id": "evt-f1-shade-gnoll-kneepads",
@@ -2193,7 +2269,7 @@
           "confidence": "corroborated"
         }
       ],
-      "order": 48
+      "order": 49
     },
     {
       "id": "evt-f1-episode-1",
@@ -2220,7 +2296,7 @@
           "confidence": "corroborated"
         }
       ],
-      "order": 49
+      "order": 50
     },
     {
       "id": "evt-f1-floor-2-stairs",
@@ -2240,7 +2316,7 @@
           "confidence": "corroborated"
         }
       ],
-      "order": 50
+      "order": 51
     },
     {
       "id": "evt-f1-level-7",
@@ -2265,7 +2341,7 @@
         "kind": "progression",
         "severity": "success"
       },
-      "order": 51
+      "order": 52
     },
     {
       "id": "evt-f1-level-8",
@@ -2290,7 +2366,50 @@
         "kind": "progression",
         "severity": "success"
       },
-      "order": 52
+      "order": 53
+    },
+    {
+      "id": "evt-f1-msg-party-first-exchange",
+      "type": "MessageReceived",
+      "position": {
+        "floor": 1,
+        "book": 1,
+        "chapter": 15
+      },
+      "summary": "Carl and Princess Donut exchange their first messages in Party Chat during the goblin neighborhood negotiations.",
+      "message": {
+        "messageId": "msg-f1-party-first-exchange",
+        "channelId": "ch-party-royal-court",
+        "channelKind": "party",
+        "sender": "Carl & Princess Donut",
+        "recipients": [
+          "Carl",
+          "Princess Donut"
+        ],
+        "direction": "two-way",
+        "ephemeral": false,
+        "summary": "Carl opens Party Chat (shifting from virtual keyboard to mental composition) and receives ALL CAPS messages from Donut.",
+        "verbatimTextKnown": false
+      },
+      "evidence": [
+        {
+          "sourceId": "src-dcc-wiki-chat",
+          "locator": {
+            "book": 1,
+            "chapter": 15
+          },
+          "confidence": "confirmed"
+        },
+        {
+          "sourceId": "src-dcc-wiki-donut",
+          "locator": {
+            "book": 1,
+            "chapter": 15
+          },
+          "confidence": "confirmed"
+        }
+      ],
+      "order": 54
     },
     {
       "id": "evt-f1-goblin-copper-chopper",
@@ -2318,7 +2437,7 @@
           "confidence": "corroborated"
         }
       ],
-      "order": 53
+      "order": 55
     },
     {
       "id": "evt-f1-achievement-you-monster",
@@ -2344,7 +2463,7 @@
         "kind": "achievement",
         "severity": "success"
       },
-      "order": 54
+      "order": 56
     },
     {
       "id": "evt-f1-achievement-war-criminal",
@@ -2370,7 +2489,7 @@
         "kind": "achievement",
         "severity": "success"
       },
-      "order": 55
+      "order": 57
     },
     {
       "id": "evt-f1-crawlers-3594517",
@@ -2390,7 +2509,7 @@
           "confidence": "corroborated"
         }
       ],
-      "order": 56
+      "order": 58
     },
     {
       "id": "evt-f1-desperado-pass",
@@ -2420,7 +2539,7 @@
         "kind": "reward",
         "severity": "success"
       },
-      "order": 57
+      "order": 59
     },
     {
       "id": "evt-f1-silver-ring-plus-2-con",
@@ -2448,7 +2567,7 @@
           "confidence": "corroborated"
         }
       ],
-      "order": 58
+      "order": 60
     },
     {
       "id": "evt-f1-level-9",
@@ -2473,7 +2592,7 @@
         "kind": "progression",
         "severity": "success"
       },
-      "order": 59
+      "order": 61
     },
     {
       "id": "evt-f1-level-10",
@@ -2498,7 +2617,7 @@
         "kind": "progression",
         "severity": "success"
       },
-      "order": 60
+      "order": 62
     },
     {
       "id": "evt-f1-episode-2",
@@ -2518,7 +2637,7 @@
           "confidence": "corroborated"
         }
       ],
-      "order": 61
+      "order": 63
     },
     {
       "id": "evt-f1-system-patch",
@@ -2538,7 +2657,7 @@
           "confidence": "corroborated"
         }
       ],
-      "order": 62
+      "order": 64
     },
     {
       "id": "evt-f1-puddle-jumper-granted",
@@ -2568,7 +2687,7 @@
           "name": "Post-Juicer loot boxes"
         }
       },
-      "order": 63
+      "order": 65
     },
     {
       "id": "evt-f1-war-gauntlet",
@@ -2596,7 +2715,7 @@
           "confidence": "corroborated"
         }
       ],
-      "order": 64
+      "order": 66
     },
     {
       "id": "evt-f1-achievement-bitchmeat",
@@ -2621,7 +2740,7 @@
         "kind": "achievement",
         "severity": "success"
       },
-      "order": 65
+      "order": 67
     },
     {
       "id": "evt-f1-achievement-two-chicks-same-time",
@@ -2647,7 +2766,7 @@
         "kind": "achievement",
         "severity": "success"
       },
-      "order": 66
+      "order": 68
     },
     {
       "id": "evt-f1-meadow-lark",
@@ -2667,7 +2786,7 @@
           "confidence": "corroborated"
         }
       ],
-      "order": 67
+      "order": 69
     },
     {
       "id": "evt-f1-crawlers-2552085",
@@ -2687,7 +2806,7 @@
           "confidence": "corroborated"
         }
       ],
-      "order": 68
+      "order": 70
     },
     {
       "id": "evt-f1-system-patch-late",
@@ -2707,7 +2826,7 @@
           "confidence": "corroborated"
         }
       ],
-      "order": 69
+      "order": 71
     },
     {
       "id": "evt-f1-ball-of-swine",
@@ -2727,7 +2846,7 @@
           "confidence": "corroborated"
         }
       ],
-      "order": 70
+      "order": 72
     },
     {
       "id": "evt-f1-floor-2-descent",
@@ -2747,7 +2866,7 @@
           "confidence": "corroborated"
         }
       ],
-      "order": 71
+      "order": 73
     },
     {
       "id": "evt-f1-achievement-borough-boss",
@@ -2773,7 +2892,7 @@
         "kind": "achievement",
         "severity": "success"
       },
-      "order": 72
+      "order": 74
     },
     {
       "id": "evt-f1-achievement-bully-and-a-thief",
@@ -2799,7 +2918,7 @@
         "kind": "achievement",
         "severity": "success"
       },
-      "order": 73
+      "order": 75
     },
     {
       "id": "evt-f1-battlefield-construction",
@@ -2825,7 +2944,7 @@
         "kind": "achievement",
         "severity": "success"
       },
-      "order": 74
+      "order": 76
     },
     {
       "id": "evt-f1-achievement-little-piggy-went-to-market",
@@ -2851,7 +2970,7 @@
         "kind": "achievement",
         "severity": "success"
       },
-      "order": 75
+      "order": 77
     },
     {
       "id": "evt-f1-achievement-found-stairs",
@@ -2877,7 +2996,7 @@
         "kind": "achievement",
         "severity": "success"
       },
-      "order": 76
+      "order": 78
     },
     {
       "id": "evt-f1-exit",
@@ -2898,7 +3017,7 @@
           "confidence": "corroborated"
         }
       ],
-      "order": 77
+      "order": 79
     },
     {
       "id": "evt-f1-odette-interview",
@@ -2929,7 +3048,7 @@
           "confidence": "confirmed"
         }
       ],
-      "order": 78
+      "order": 80
     },
     {
       "id": "evt-f1-floor-collapse",
@@ -2949,7 +3068,7 @@
           "confidence": "corroborated"
         }
       ],
-      "order": 79
+      "order": 81
     },
     {
       "id": "evt-f1-episode-4",
@@ -2969,7 +3088,7 @@
           "confidence": "corroborated"
         }
       ],
-      "order": 80
+      "order": 82
     }
   ]
 }

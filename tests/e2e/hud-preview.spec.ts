@@ -286,31 +286,42 @@ test("countdown presentation is compact, source-backed, and inspectable on the p
   await expect(page.getByRole("button", { name: /Inspect collapse clock evidence/i })).toBeVisible();
 
   // --- D. Deterministic Regression: stated -> estimated -> stated formatting preservation ---
-  // At sequence 62, there is an exact stated reference
-  await setSliderValue(62);
+  const floor1Refs: Array<{ sequence: number }> = compiledTimeline.countdowns.find(
+    (c: { id: string }) => c.id === "countdown-floor-1-collapse",
+  ).references;
+  const gapIndex = floor1Refs.findIndex(
+    (ref, idx) => idx < floor1Refs.length - 1 && floor1Refs[idx + 1].sequence - ref.sequence > 1,
+  );
+  expect(gapIndex).toBeGreaterThanOrEqual(0);
+  const statedSeqA = floor1Refs[gapIndex].sequence;
+  const estimatedSeq = statedSeqA + 1;
+  const statedSeqB = floor1Refs[gapIndex + 1].sequence;
+
+  // At statedSeqA, there is an exact stated reference
+  await setSliderValue(statedSeqA);
   await expect(hudRenderer).toContainText(/left/);
   await expect(hudRenderer).not.toContainText("~");
-  const statedEvidenceBtn62 = page.getByRole("button", { name: /Inspect collapse clock evidence/i });
-  await expect(statedEvidenceBtn62).toBeVisible();
-  expect((await statedEvidenceBtn62.innerText()).trim()).toBe("●");
+  const statedEvidenceBtnA = page.getByRole("button", { name: /Inspect collapse clock evidence/i });
+  await expect(statedEvidenceBtnA).toBeVisible();
+  expect((await statedEvidenceBtnA.innerText()).trim()).toBe("●");
 
-  // At sequence 63, the state is estimated (interpolated between 62 and 67)
-  await setSliderValue(63);
+  // At estimatedSeq, the state is estimated (interpolated between statedSeqA and statedSeqB)
+  await setSliderValue(estimatedSeq);
   await expect(hudRenderer).toContainText(/left/);
   // The format string MUST NOT contain the '~' prefix, proving the presentation text doesn't jump
   await expect(hudRenderer).not.toContainText("~");
-  const estimatedEvidenceBtn63 = page.getByRole("button", { name: /Inspect collapse clock evidence/i });
-  await expect(estimatedEvidenceBtn63).toBeVisible();
+  const estimatedEvidenceBtn = page.getByRole("button", { name: /Inspect collapse clock evidence/i });
+  await expect(estimatedEvidenceBtn).toBeVisible();
   // But the evidence marker must still display the ≈ indicating its estimation status
-  expect((await estimatedEvidenceBtn63.innerText()).trim()).toBe("≈");
+  expect((await estimatedEvidenceBtn.innerText()).trim()).toBe("≈");
 
-  // At sequence 67, there is another exact stated reference
-  await setSliderValue(67);
+  // At statedSeqB, there is another exact stated reference
+  await setSliderValue(statedSeqB);
   await expect(hudRenderer).toContainText(/left/);
   await expect(hudRenderer).not.toContainText("~");
-  const statedEvidenceBtn67 = page.getByRole("button", { name: /Inspect collapse clock evidence/i });
-  await expect(statedEvidenceBtn67).toBeVisible();
-  expect((await statedEvidenceBtn67.innerText()).trim()).toBe("●");
+  const statedEvidenceBtnB = page.getByRole("button", { name: /Inspect collapse clock evidence/i });
+  await expect(statedEvidenceBtnB).toBeVisible();
+  expect((await statedEvidenceBtnB.innerText()).trim()).toBe("●");
 });
 
 test("production HUD validates mutation gating during replay while preserving stat inspection", async ({ page }) => {

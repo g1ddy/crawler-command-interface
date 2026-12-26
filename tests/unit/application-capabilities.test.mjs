@@ -125,6 +125,36 @@ test("Notifications capability is available only when crawler-visible delivered-
   assert.equal(capsAt.notifications, true, "Notifications must be true at/after delivered notification event");
 });
 
+test("Messages capability is unavailable before Party Chat unlocks and becomes available at/after it", () => {
+  const unlockEvent = compiledTimeline.events.find((e) => e.id === "evt-f1-chat-party-unlocked");
+  assert.ok(unlockEvent, "evt-f1-chat-party-unlocked exists in compiled timeline");
+
+  const seqBefore = unlockEvent.sequence - 1;
+  const capsBefore = evaluateCanonCapabilities({
+    state: projectState(compiledTimeline, seqBefore),
+    observations: projectObservations(compiledTimeline, seqBefore),
+    events: compiledTimeline.events,
+    sequence: seqBefore,
+  });
+  assert.equal(capsBefore.messages, false, "Messages must be false before Party Chat unlocks");
+
+  const capsAt = evaluateCanonCapabilities({
+    state: projectState(compiledTimeline, unlockEvent.sequence),
+    observations: projectObservations(compiledTimeline, unlockEvent.sequence),
+    events: compiledTimeline.events,
+    sequence: unlockEvent.sequence,
+  });
+  assert.equal(capsAt.messages, true, "Messages must be true at/after Party Chat unlocks");
+
+  const capsRewound = evaluateCanonCapabilities({
+    state: projectState(compiledTimeline, seqBefore),
+    observations: projectObservations(compiledTimeline, seqBefore),
+    events: compiledTimeline.events,
+    sequence: seqBefore,
+  });
+  assert.equal(capsRewound.messages, false, "Messages must become false again when scrubbed backward");
+});
+
 test("Baseline domains (Crawler, Inventory, Skills) remain baseline available", () => {
   const initialState = createInitialState();
   const caps = evaluateCanonCapabilities({

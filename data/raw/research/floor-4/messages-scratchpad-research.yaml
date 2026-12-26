@@ -1,0 +1,382 @@
+schemaVersion: crawler-research/v1
+storyId: dcc
+floor: 4
+sources:
+  - id: src-dcc-wiki-chat
+    kind: wiki
+    trust: corroborating
+    title: Chat | Dungeon Crawler Carl Wiki
+    url: https://dungeon-crawler-carl.fandom.com/wiki/Chat
+  - id: src-dcc-wiki-hud
+    kind: wiki
+    trust: corroborating
+    title: Heads-Up Display (HUD) | Dungeon Crawler Carl Wiki
+    url: https://dungeon-crawler-carl.fandom.com/wiki/Heads-Up_Display_(HUD)
+  - id: src-dcc-wiki-party
+    kind: wiki
+    trust: corroborating
+    title: Party | Dungeon Crawler Carl Wiki
+    url: https://dungeon-crawler-carl.fandom.com/wiki/Party
+  - id: src-dcc-wiki-cookbook-item
+    kind: wiki
+    trust: corroborating
+    title: Dungeon Anarchist's Cookbook (Item) | Dungeon Crawler Carl Wiki
+    url: https://dungeon-crawler-carl.fandom.com/wiki/Dungeon_Anarchist%27s_Cookbook_(Item)
+  - id: src-dcc-wiki-cookbook-book
+    kind: wiki
+    trust: corroborating
+    title: The Dungeon Anarchist's Cookbook | Dungeon Crawler Carl Wiki
+    url: https://dungeon-crawler-carl.fandom.com/wiki/Dungeon_Anarchist%27s_Cookbook_(Book)
+  - id: src-dcc-wiki-fourth-floor
+    kind: wiki
+    trust: corroborating
+    title: Fourth Floor | Dungeon Crawler Carl Wiki
+    url: https://dungeon-crawler-carl.fandom.com/wiki/Fourth_Floor
+  - id: src-dcc-wiki-carl
+    kind: wiki
+    trust: corroborating
+    title: Carl | Dungeon Crawler Carl Wiki
+    url: https://dungeon-crawler-carl.fandom.com/wiki/Carl
+  - id: src-abld-book3
+    kind: editorial
+    trust: corroborating
+    title: The Dungeon Anarchist's Cookbook (Book 3) | A Book Lover's Digest
+    url: https://www.abookloversdigest.com/post/the-dungeon-anarchist-s-cookbook-dungeon-crawler-carl-3
+  - id: src-mtm-book3
+    kind: editorial
+    trust: corroborating
+    title: Dungeon Crawler Carl Book 3 Summary | Mana Toast Media
+    url: https://manatoastmedia.com/dungeon-crawler-carl-book-3-summary/
+  - id: src-bookworm-timeline
+    kind: wiki
+    trust: candidate
+    title: Timeline | Bookworm AI Wiki
+    url: https://wiki.bookwormai.app/dungeon-crawler-carl/timeline
+  - id: src-bookworm-book3
+    kind: wiki
+    trust: candidate
+    title: The Dungeon Anarchist's Cookbook | Bookworm AI Wiki
+    url: https://wiki.bookwormai.app/dungeon-crawler-carl/books/the-dungeon-anarchists-cookbook
+  - id: src-sparknotes-book3
+    kind: fan-compendium
+    trust: candidate
+    title: The Dungeon Anarchist's Cookbook Chapter Summary | SparkNotes AI
+    url: https://www.sparknotesai.com/books/9980b4a8-7f05-4739-9c93-2d6fdfb0537b/chapters/9923a719-172d-4b8f-834f-a22c71b4d01c
+  - id: src-reddit-book3-deceased
+    kind: discussion
+    trust: candidate
+    title: 'Book 3 "Deceased Crawler" Re-listen Thread | r/DungeonCrawlerCarl'
+    url: https://www.reddit.com/r/DungeonCrawlerCarl/comments/1oja7by/now_that_ive_finished_the_relisten_of_book_3_i/
+claims:
+  - id: F4-MSG-001
+    domain: other
+    kind: state
+    claim:
+      summary: Crawlers can copy HUD notifications into chat (Ch. 2) and rename chat contacts (Ch. 6) on Floor 4.
+      detail: "Channel: Messaging Menu / Crawler Chat; capabilities: mental copy-paste of HUD Notification items into chat (Book 3 Ch. 2) and renaming contacts in the chat list (Book 3 Ch. 6). Classification: personal message/chat capability (Issue #127)."
+    evidence:
+      - sourceId: src-dcc-wiki-chat
+        locator:
+          book: 3
+          chapter: 2
+        relationship: supports
+        confidence: corroborated
+      - sourceId: src-dcc-wiki-chat
+        locator:
+          book: 3
+          chapter: 6
+        relationship: supports
+        confidence: corroborated
+  - id: F4-MSG-002
+    domain: other
+    kind: event
+    claim:
+      summary: Carl opens Brandon's posthumous message inside the Messages from deceased Crawlers folder in Book 3 Chapter 3.
+      detail: "Channel: Messages from deceased Crawlers folder; sender: Brandon (deceased); recipient: Carl (also sent to Imani and Elle). Brandon's name is struck through; he details his Floor 3 sacrificial death and asks Carl to tell Chris he is sorry and loves him. Closing the message permanently removes the deceased crawler from the recipient's message list. Classification: personal message/chat (Issue #127); appended System death footer classified separately under F4-NOTIF-002."
+    evidence:
+      - sourceId: src-dcc-wiki-chat
+        locator:
+          book: 3
+          chapter: 3
+        relationship: supports
+        confidence: confirmed
+      - sourceId: src-abld-book3
+        locator:
+          book: 3
+        relationship: supports
+        confidence: confirmed
+      - sourceId: src-mtm-book3
+        locator:
+          book: 3
+        relationship: supports
+        confidence: confirmed
+      - sourceId: src-bookworm-timeline
+        locator:
+          book: 3
+          chapter: 3
+        relationship: supports
+        confidence: confirmed
+      - sourceId: src-reddit-book3-deceased
+        locator:
+          book: 3
+          chapter: 3
+        relationship: supports
+        confidence: confirmed
+  - id: F4-MSG-003
+    domain: party
+    kind: state
+    claim:
+      summary: External multi-party group chatrooms require a full mesh of individual crawler handshakes (Book 3 Chapter 14).
+      detail: "Channel: External Group Chatroom; constraint: forms only when every participant is individually linked via chat handshake to every other participant, prompting Carl to organize mass fist-bumps on Floor 4. Classification: personal message/chat constraint (Issue #127)."
+    evidence:
+      - sourceId: src-dcc-wiki-chat
+        locator:
+          book: 3
+          chapter: 14
+        relationship: supports
+        confidence: confirmed
+      - sourceId: src-dcc-wiki-hud
+        locator:
+          book: 3
+        relationship: supports
+        confidence: confirmed
+      - sourceId: src-dcc-wiki-party
+        locator:
+          book: 3
+        relationship: supports
+        confidence: confirmed
+      - sourceId: src-abld-book3
+        locator:
+          book: 3
+        relationship: supports
+        confidence: confirmed
+  - id: F4-MSG-004
+    domain: other
+    kind: event
+    claim:
+      summary: Elle McGibbons messages Carl via external crawler chat that her group is stranded on Floor 4.
+      detail: "Channel: External Crawler Chat; sender: Elle McGibbons; recipient: Carl. Reports her group is stranded after a train fails to arrive and must retreat on foot. Classification: personal message/chat (Issue #127)."
+    evidence:
+      - sourceId: src-sparknotes-book3
+        locator:
+          book: 3
+        relationship: supports
+        confidence: candidate
+    unknowns:
+      - exact_chapter_anchor
+      - exact_verbatim_message_text
+  - id: F4-MSG-005
+    domain: other
+    kind: event
+    claim:
+      summary: Donut teaches Desperado Club guard Sledge to use crawler chat in Book 3 Chapter 20.
+      detail: "Channel: 1-to-1 NPC Chat; sender/recipient: Princess Donut and Sledge (Dungeon NPC). Establishes that non-manager Dungeon NPCs can learn to operate crawler chat. Classification: personal message/chat capability (Issue #127)."
+    evidence:
+      - sourceId: src-dcc-wiki-chat
+        locator:
+          book: 3
+          chapter: 20
+        relationship: supports
+        confidence: corroborated
+    unknowns:
+      - exact_verbatim_message_text
+  - id: F4-MSG-006
+    domain: other
+    kind: event
+    claim:
+      summary: Zev contacts the Royal Court via PR admin chat to pressure them about Katia and to warn of upcoming chat monetization.
+      detail: "Channel: Admin PR Chat; sender: Zev (Borant Admin); recipient: Carl, Princess Donut, and Katia. Pressures the team to make Katia more vibrant (candidate) and warns Carl and Donut that crawlers' private chats will soon be exposed to paying viewers (confirmed). Classification: personal/admin message (Issue #127)."
+    evidence:
+      - sourceId: src-dcc-wiki-chat
+        locator:
+          book: 3
+        relationship: supports
+        confidence: confirmed
+      - sourceId: src-dcc-wiki-party
+        locator:
+          book: 3
+        relationship: supports
+        confidence: confirmed
+      - sourceId: src-bookworm-book3
+        locator:
+          book: 3
+        relationship: supports
+        confidence: candidate
+    unknowns:
+      - exact_chapter_anchor_for_zev_paywall_warning
+      - exact_chapter_anchor_for_katia_pressure
+  - id: F4-MSG-007
+    domain: other
+    kind: event
+    claim:
+      summary: Crawler Donita Grace transmits a final warning about Stop 24 moments before dying in Book 3 Chapter 27.
+      detail: "Channel: Crawler Chat / Deceased Warning; sender: Donita Grace (deceased); recipient: crawlers / Carl's Floor 4 chat network. Panicked warning urging crawlers not to go to Stop 24 ('They're everywhere. Millions of them...'), cutting off mid-sentence. Classification: personal message/chat (Issue #127); appended System warning classified under F4-NOTIF-002."
+    evidence:
+      - sourceId: src-dcc-wiki-chat
+        locator:
+          book: 3
+          chapter: 27
+        relationship: supports
+        confidence: corroborated
+      - sourceId: src-reddit-book3-deceased
+        locator:
+          book: 3
+          chapter: 27
+        relationship: supports
+        confidence: corroborated
+        note: "Source discrepancy note: Reddit commenters disagree on whether the phrase 'deceased crawler' appears twice or three times in Book 3, though both confirm exactly two deceased senders: Brandon (Ch. 3) and Donita Grace (Ch. 27)."
+  - id: F4-MSG-008
+    domain: crawler
+    kind: state
+    claim:
+      summary: Floor 4 sponsorship unlocks a Sponsorship tab in the Crawler Menus for one-way messages to benefactors.
+      detail: "Channel: Sponsorship tab (one-way); sender: sponsored crawler; recipient: benefactor/sponsor. Classification: personal message/chat capability unlock (Issue #127)."
+    evidence:
+      - sourceId: src-dcc-wiki-hud
+        locator:
+          book: 3
+          section: Crawler Menus
+        relationship: supports
+        confidence: corroborated
+      - sourceId: src-dcc-wiki-cookbook-book
+        locator:
+          book: 3
+        relationship: supports
+        confidence: corroborated
+    unknowns:
+      - whether_carl_or_donut_sent_any_sponsorship_message_on_floor_4
+  - id: F4-NOTE-001
+    domain: crawler
+    kind: state
+    claim:
+      summary: Book 3 establishes the native HUD Scratchpad (Page 1) inside the Messaging Menu.
+      detail: "Channel: Messaging Menu Scratchpad (Page 1); author/owner: crawler (Carl). Defined as a place to mentally write down recipes, thoughts, or anything else to recall; Carl uses Page 1 to paste HUD notifications, keep personal notes, and draw symbols he wants to remember. Classification: HUD Scratchpad/note (Issue #127), explicitly distinct from Cookbook Page 2."
+    evidence:
+      - sourceId: src-dcc-wiki-chat
+        locator:
+          book: 3
+          chapter: 8
+        relationship: supports
+        confidence: confirmed
+      - sourceId: src-dcc-wiki-chat
+        locator:
+          book: 3
+          chapter: 13
+        relationship: supports
+        confidence: confirmed
+      - sourceId: src-dcc-wiki-hud
+        locator:
+          book: 3
+        relationship: supports
+        confidence: confirmed
+    unknowns:
+      - borant_or_viewer_visibility_of_native_page_1_scratchpad
+  - id: F4-NOTE-002
+    domain: inventory
+    kind: state
+    claim:
+      summary: Owning the Dungeon Anarchist's Cookbook appends a hidden Page 2 to Carl's Scratchpad with strict secrecy and erasure rules.
+      detail: "Channel: Cookbook hidden Scratchpad Page 2 (item-bound write channel); author: Carl (25th Edition); audience: future Cookbook owners across future seasons. Anything written mentally onto Page 2 (without opening the physical tome, Ch. 28; Floor 4 finale mission statement, Ch. 34) compiles into the 25th Edition. Hidden text is invisible to viewers, sponsors, and showrunners, visible to the System AI, and permanently erases if disclosed or if showrunners grow suspicious. Classification: item-bound Cookbook write-channel, explicitly distinct from generic HUD Scratchpad Page 1."
+    evidence:
+      - sourceId: src-dcc-wiki-cookbook-item
+        locator:
+          book: 3
+          chapter: 3
+        relationship: supports
+        confidence: confirmed
+      - sourceId: src-dcc-wiki-cookbook-item
+        locator:
+          book: 3
+          chapter: 13
+        relationship: supports
+        confidence: confirmed
+      - sourceId: src-dcc-wiki-chat
+        locator:
+          book: 3
+          chapter: 28
+        relationship: supports
+        confidence: confirmed
+      - sourceId: src-dcc-wiki-carl
+        locator:
+          book: 3
+          chapter: 34
+        relationship: supports
+        confidence: confirmed
+  - id: F4-NOTIF-001
+    domain: floor-system
+    kind: state
+    claim:
+      summary: Daily dungeon announcements freeze the crawler HUD while playing, and Floor 4 arrival delivers the Iron Tangle welcome announcement.
+      detail: "Classification: System/HUD notification and HUD freeze boundary (Issue #323). Arrival announcement introduces the fourth floor as the Iron Tangle; daily announcements freeze the crawler interface while playing, and Borant's sub-sea-level zone keeps the full HUD active up to sea level."
+    evidence:
+      - sourceId: src-dcc-wiki-hud
+        locator:
+          book: 3
+          section: Access and Surface Rules
+        relationship: supports
+        confidence: corroborated
+      - sourceId: src-dcc-wiki-fourth-floor
+        locator:
+          book: 3
+          section: Arrival
+        relationship: supports
+        confidence: corroborated
+  - id: F4-NOTIF-002
+    domain: floor-system
+    kind: event
+    claim:
+      summary: The System injects death warnings onto deceased crawlers' messages in Book 3 Chapters 3 and 27.
+      detail: "Classification: System/HUD notification metadata delivered to Carl (Issue #323), distinct from the deceased crawler's personal message text. Appends 'Note: This message is from a deceased crawler. When you close this message, the crawler will be removed from your message list. Hey, at least you're still kickin'.' to Brandon's Ch. 3 message and 'This message is from a deceased crawler.' to Donita Grace's Ch. 27 message."
+    evidence:
+      - sourceId: src-dcc-wiki-chat
+        locator:
+          book: 3
+          chapter: 3
+        relationship: supports
+        confidence: confirmed
+      - sourceId: src-dcc-wiki-chat
+        locator:
+          book: 3
+          chapter: 27
+        relationship: supports
+        confidence: confirmed
+      - sourceId: src-reddit-book3-deceased
+        locator:
+          book: 3
+        relationship: supports
+        confidence: confirmed
+  - id: F4-NOTIF-003
+    domain: floor-system
+    kind: event
+    claim:
+      summary: A late-Floor 4 System message announces that viewers can pay a fee to subscribe to crawlers' private messages.
+      detail: "Classification: System/HUD notification delivered to Carl (Issue #323) that alters personal message privacy (Issue #127). Officially overturns the Floor 2 viewer-privacy rule by allowing paying viewers to subscribe to crawler-to-crawler private messages."
+    evidence:
+      - sourceId: src-dcc-wiki-chat
+        locator:
+          book: 3
+        relationship: supports
+        confidence: confirmed
+      - sourceId: src-dcc-wiki-party
+        locator:
+          book: 3
+        relationship: supports
+        confidence: confirmed
+    unknowns:
+      - exact_chapter_anchor_for_monetization_system_message
+  - id: F4-NOTIF-004
+    domain: floor-system
+    kind: observation
+    claim:
+      summary: Eight Floor 4 achievements are cataloged on the wiki, but individual HUD delivery to Carl is unverified.
+      detail: "Classification: candidate System/HUD notifications (Issue #323). Fourth Floor wiki lists 'I'm on a train', 'Welcome to the Neighborhood!', 'Well-Rested!', 'Martha Stewart', 'Locomotive Breath', 'Kept A Rollin'', 'Three Cheers for Slaughter', and 'Mentally Unstable Clothing Hoarder' without confirming per-Carl delivery."
+    evidence:
+      - sourceId: src-dcc-wiki-fourth-floor
+        locator:
+          book: 3
+          section: Achievements
+        relationship: supports
+        confidence: candidate
+    unknowns:
+      - notification_delivery_unestablished
+      - per_crawler_achievement_attribution

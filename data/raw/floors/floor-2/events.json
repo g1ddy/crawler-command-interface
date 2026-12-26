@@ -238,6 +238,38 @@
     ]
   },
   {
+    "id": "evt-f2-msg-brandon-evacuation",
+    "type": "MessageReceived",
+    "position": {
+      "floor": 2,
+      "book": 1
+    },
+    "summary": "Carl and Donut contact Brandon via external crawler chat during the Floor 2 evacuation.",
+    "message": {
+      "messageId": "msg-f2-brandon-evacuation",
+      "channelId": "ch-external-brandon",
+      "channelKind": "external",
+      "sender": "Carl & Princess Donut",
+      "recipients": [
+        "Brandon"
+      ],
+      "direction": "two-way",
+      "ephemeral": false,
+      "summary": "Carl and Donut urge Brandon to move the Meadow Lark elderly residents to the staircase immediately.",
+      "verbatimTextKnown": false
+    },
+    "evidence": [
+      {
+        "sourceId": "src-abld-book1",
+        "locator": {
+          "book": 1,
+          "section": "Floor 2"
+        },
+        "confidence": "corroborated"
+      }
+    ]
+  },
+  {
     "id": "evt-f2-meadow-lark-descended",
     "type": "NarrativeEvent",
     "kind": "floor-exited",
@@ -514,6 +546,86 @@
     ]
   },
   {
+    "id": "evt-f2-chat-admin-pr-unlocked",
+    "type": "ChatChannelUnlocked",
+    "position": {
+      "floor": 2,
+      "book": 1,
+      "chapter": 36
+    },
+    "summary": "Zev opens a dedicated two-way Borant PR admin chat channel with Carl and Donut.",
+    "channel": {
+      "channelId": "ch-admin-pr-zev",
+      "kind": "admin-pr",
+      "label": "Admin PR Chat — Zev (Borant Outreach)",
+      "participants": [
+        "Zev",
+        "Carl",
+        "Princess Donut"
+      ],
+      "direction": "two-way",
+      "ephemeral": false
+    },
+    "evidence": [
+      {
+        "sourceId": "src-dcc-wiki-chat",
+        "locator": {
+          "book": 1,
+          "chapter": 36
+        },
+        "confidence": "confirmed"
+      },
+      {
+        "sourceId": "src-dcc-wiki-zev",
+        "locator": {
+          "book": 1,
+          "chapter": 36
+        },
+        "confidence": "confirmed"
+      }
+    ]
+  },
+  {
+    "id": "evt-f2-msg-zev-rage-elemental-warning",
+    "type": "MessageReceived",
+    "position": {
+      "floor": 2,
+      "book": 1
+    },
+    "summary": "Zev urgently warns Carl and Donut via PR admin chat to reach a safe room ahead of a Rage Elemental.",
+    "message": {
+      "messageId": "msg-f2-zev-rage-elemental",
+      "channelId": "ch-admin-pr-zev",
+      "channelKind": "admin-pr",
+      "sender": "Zev",
+      "recipients": [
+        "Carl",
+        "Princess Donut"
+      ],
+      "direction": "two-way",
+      "ephemeral": false,
+      "summary": "Zev sends an urgent safe-room warning while watching their feed; the System AI rules it cheating and Borant suspends her.",
+      "verbatimTextKnown": false
+    },
+    "evidence": [
+      {
+        "sourceId": "src-abld-book1",
+        "locator": {
+          "book": 1,
+          "section": "Floor 2"
+        },
+        "confidence": "confirmed"
+      },
+      {
+        "sourceId": "src-dcc-wiki-zev",
+        "locator": {
+          "book": 1
+        },
+        "confidence": "confirmed"
+      }
+    ]
+  },
+  {
     "id": "evt-f2-broadcast-snapshot",
     "type": "BroadcastUpdated",
     "position": {
@@ -531,6 +643,48 @@
           "section": "Ratings"
         },
         "confidence": "corroborated"
+      }
+    ]
+  },
+  {
+    "id": "evt-f2-msg-mukta-transport-notice",
+    "type": "MessageReceived",
+    "position": {
+      "floor": 2,
+      "book": 1,
+      "chapter": 41
+    },
+    "summary": "Substitute Borant admin Mukta sends an ephemeral one-way transport message overriding Zev's show booking.",
+    "message": {
+      "messageId": "msg-f2-mukta-transport",
+      "channelId": "ch-admin-ephemeral-mukta",
+      "channelKind": "admin-pr",
+      "sender": "Mukta (Substitute Borant Admin)",
+      "recipients": [
+        "Carl",
+        "Princess Donut"
+      ],
+      "direction": "one-way",
+      "ephemeral": true,
+      "summary": "Informs them Zev is in a time-out, overrides Zev's show booking, and states transport occurs in 10 minutes; vanishes upon closing.",
+      "verbatimTextKnown": false
+    },
+    "evidence": [
+      {
+        "sourceId": "src-dcc-wiki-chat",
+        "locator": {
+          "book": 1,
+          "chapter": 41
+        },
+        "confidence": "confirmed"
+      },
+      {
+        "sourceId": "src-dcc-wiki-book1-summaries",
+        "locator": {
+          "book": 1,
+          "chapter": 41
+        },
+        "confidence": "confirmed"
       }
     ]
   },
@@ -976,6 +1130,40 @@
         "sourceId": "src-dcc-database-floor-2",
         "locator": {
           "section": "Floor Timeline & Patch Notes"
+        },
+        "confidence": "corroborated"
+      }
+    ]
+  },
+  {
+    "id": "evt-f2-msg-zev-pre-descent-checkin",
+    "type": "MessageReceived",
+    "position": {
+      "floor": 2,
+      "book": 1,
+      "chapter": 47
+    },
+    "summary": "Zev messages Carl and Donut via PR admin chat before they descend to Floor 3.",
+    "message": {
+      "messageId": "msg-f2-zev-pre-descent",
+      "channelId": "ch-admin-pr-zev",
+      "channelKind": "admin-pr",
+      "sender": "Zev",
+      "recipients": [
+        "Carl",
+        "Princess Donut"
+      ],
+      "direction": "two-way",
+      "ephemeral": false,
+      "summary": "Checks whether they are okay after a brief feed interruption and encourages descending to go straight to Odette's show.",
+      "verbatimTextKnown": false
+    },
+    "evidence": [
+      {
+        "sourceId": "src-abld-book1",
+        "locator": {
+          "book": 1,
+          "chapter": 47
         },
         "confidence": "corroborated"
       }
