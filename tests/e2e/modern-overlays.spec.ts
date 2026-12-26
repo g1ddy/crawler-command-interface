@@ -210,7 +210,9 @@ test("Equipment tab provenance opens hoisted drawer and respects Replay selected
   await provenanceBtn.click();
 
   const toeRingAcq = compiledTimeline.events.find(
-    (e) => e.type === "ItemAcquired" && /Toe Ring of the Splatter Skunk/i.test(e.item?.name ?? e.summary ?? ""),
+    (e) =>
+      e.type === "ItemAcquired" &&
+      /Toe Ring of the Splatter Skunk/i.test(("item" in e && e.item?.name) || e.summary || ""),
   );
   const toeRingEquip = compiledTimeline.events.find(
     (e) => e.type === "ItemEquipped" && /Toe Ring of the Splatter Skunk/i.test(e.summary ?? ""),
