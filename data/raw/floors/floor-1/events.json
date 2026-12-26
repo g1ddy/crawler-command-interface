@@ -1972,6 +1972,36 @@
     ]
   },
   {
+    "id": "evt-f1-odette-interview",
+    "type": "NarrativeEvent",
+    "kind": "episode-released",
+    "position": {
+      "floor": 1,
+      "book": 1,
+      "chapter": 27
+    },
+    "summary": "Carl and Donut make their first appearance on Dungeon Crawler After Hours with Odette at the end of Floor 1 (Book 1, Chapters 27–29).",
+    "evidence": [
+      {
+        "sourceId": "src-fandom-odette-show",
+        "locator": {
+          "book": 1,
+          "chapter": 27,
+          "section": "End of Floor 1"
+        },
+        "confidence": "confirmed"
+      },
+      {
+        "sourceId": "src-fandom-b1-summaries",
+        "locator": {
+          "book": 1,
+          "chapter": 27
+        },
+        "confidence": "confirmed"
+      }
+    ]
+  },
+  {
     "id": "evt-f1-floor-collapse",
     "type": "NarrativeEvent",
     "kind": "floor-collapsed",

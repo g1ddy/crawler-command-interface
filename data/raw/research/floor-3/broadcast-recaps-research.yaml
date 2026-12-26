@@ -1,0 +1,408 @@
+schemaVersion: crawler-research/v1
+storyId: dcc
+floor: 3
+sources:
+  - id: src-fandom-dcw-earth
+    kind: wiki
+    trust: corroborating
+    title: "Dungeon Crawler World: Earth | Fandom Wiki"
+    url: https://dungeon-crawler-carl.fandom.com/wiki/Dungeon_Crawler_World:_Earth
+  - id: src-fandom-dcw-episodes
+    kind: wiki
+    trust: corroborating
+    title: "Dungeon Crawler World: Earth/Episodes | Fandom Wiki"
+    url: https://dungeon-crawler-carl.fandom.com/wiki/Dungeon_Crawler_World:_Earth/Episodes
+  - id: src-fandom-floor3
+    kind: wiki
+    trust: corroborating
+    title: "Third Floor | Fandom Wiki"
+    url: https://dungeon-crawler-carl.fandom.com/wiki/Third_Floor
+  - id: src-fandom-floor4
+    kind: wiki
+    trust: corroborating
+    title: "Fourth Floor | Fandom Wiki"
+    url: https://dungeon-crawler-carl.fandom.com/wiki/Fourth_Floor
+  - id: src-fandom-crawler
+    kind: wiki
+    trust: corroborating
+    title: "Crawler | Fandom Wiki"
+    url: https://dungeon-crawler-carl.fandom.com/wiki/Crawler
+  - id: src-fandom-carl-f3
+    kind: wiki
+    trust: corroborating
+    title: "Carl/Floor 3 | Fandom Wiki"
+    url: https://dungeon-crawler-carl.fandom.com/wiki/Carl/Floor_3
+  - id: src-fandom-donut-f3
+    kind: wiki
+    trust: corroborating
+    title: "Donut/Floor 3 | Fandom Wiki"
+    url: https://dungeon-crawler-carl.fandom.com/wiki/Donut/Floor_3
+  - id: src-fandom-leaderboard
+    kind: wiki
+    trust: corroborating
+    title: "Leaderboard | Fandom Wiki"
+    url: https://dungeon-crawler-carl.fandom.com/wiki/Leaderboard
+  - id: src-fandom-odette-show
+    kind: wiki
+    trust: corroborating
+    title: "Dungeon Crawler After Hours with Odette | Fandom Wiki"
+    url: https://dungeon-crawler-carl.fandom.com/wiki/Dungeon_Crawler_After_Hours_with_Odette
+  - id: src-fandom-danger-zone
+    kind: wiki
+    trust: corroborating
+    title: "Danger Zone with Ripper Wonton | Fandom Wiki"
+    url: https://dungeon-crawler-carl.fandom.com/wiki/Danger_Zone_with_Ripper_Wonton
+  - id: src-fandom-vengeance
+    kind: wiki
+    trust: corroborating
+    title: "Vengeance of the Daughter | Fandom Wiki"
+    url: https://dungeon-crawler-carl.fandom.com/wiki/Vengeance_of_the_Daughter
+  - id: src-fandom-borant
+    kind: wiki
+    trust: corroborating
+    title: "Borant Corporation | Fandom Wiki"
+    url: https://dungeon-crawler-carl.fandom.com/wiki/Borant_Corporation
+  - id: src-fandom-b2-summaries
+    kind: wiki
+    trust: corroborating
+    title: "Book 2 Chapter Summaries | Fandom Wiki"
+    url: https://dungeon-crawler-carl.fandom.com/wiki/Book_2_Chapter_Summaries
+  - id: src-parapith-b2
+    kind: fan-compendium
+    trust: candidate
+    title: "Parapith Book Summaries — Carl's Doomsday Scenario"
+    url: https://parapith.weebly.com/book-summaries/carls-doomsday-scenario
+  - id: src-abld-quickref
+    kind: editorial
+    trust: corroborating
+    title: "Dungeon Crawler Carl Quick Reference Guide | A Book Lover's Digest"
+    url: https://www.abookloversdigest.com/post/dungeon-crawler-carl-quick-reference-guide
+claims:
+  - id: F3-BC-001
+    domain: crawler
+    kind: observation
+    claim:
+      summary: "At the start of Floor 3 (8 d 00 h), Carl has 371.5 Trillion views, 7.8 Trillion followers, and 1.1 Trillion favorites."
+      detail: "Subject: Carl (following Floor 2 collapse and Odette #2). Represents a +371.29 Trillion (~1,752x) view delta from Floor 2 (~4 d 19 h). Patrons: N/A (inactive on Floor 3); Sponsorship: none. Delivery channel: HUD Ratings Menu inspection."
+    evidence:
+      - sourceId: src-fandom-carl-f3
+        locator:
+          book: 2
+          section: "Ratings"
+        relationship: supports
+        confidence: corroborated
+      - sourceId: src-fandom-floor3
+        locator:
+          book: 2
+          section: "Timeline"
+        relationship: supports
+        confidence: corroborated
+  - id: F3-BC-002
+    domain: broadcast
+    kind: event
+    claim:
+      summary: "Dungeon Crawler World: Earth Episode 09 (\"Special Edition\" race/class selection recap) airs at 7 d 00 h remaining on Floor 3."
+      detail: "Chronology split: recaps end-of-Floor-2 City Boss kills (40 crawlers) plus early Floor 3 race/class selections, reporting ~80% of crawlers remained Human and profiling Hekla, Carl (Primal Compensated Anarchist), Donut (Cat Former Child Actor), and Lucia Mar (Lajabless Black Inquisitor General). Delivery channel: viewer-facing broadcast watched by Carl in a safe room with Mordecai."
+    evidence:
+      - sourceId: src-fandom-dcw-episodes
+        locator:
+          book: 2
+          section: "Episode 09"
+        relationship: supports
+        confidence: corroborated
+        note: "Chapter locator conflict: Book 2 Chapter Summaries and Parapith place Episode 09 in Book 2 Chapter 7 (consistent with 7 d 00 h before Carl's Ch. 8 capture), whereas Dungeon Crawler World: Earth/Episodes cites Chapter 11/14."
+      - sourceId: src-fandom-b2-summaries
+        locator:
+          book: 2
+          chapter: 7
+        relationship: supports
+        confidence: corroborated
+      - sourceId: src-fandom-floor3
+        locator:
+          book: 2
+          section: "Timeline"
+        relationship: supports
+        confidence: corroborated
+      - sourceId: src-fandom-crawler
+        locator:
+          book: 2
+          section: "Race Selection"
+        relationship: supports
+        confidence: corroborated
+  - id: F3-BC-003
+    domain: crawler
+    kind: observation
+    claim:
+      summary: "At 6 d 23 h remaining on Floor 3, Carl has 998.3 Trillion views, 16.5 Trillion followers, and 3 Trillion favorites."
+      detail: "Subject: Carl (immediately prior to his 15-hour unconsciousness in Tsarina Signet's lair). Represents a +626.8 Trillion (+168.7%) view delta from Floor 3 start. Patrons: N/A (inactive on Floor 3); Sponsorship: none. Delivery channel: HUD Ratings Menu inspection."
+    evidence:
+      - sourceId: src-fandom-carl-f3
+        locator:
+          book: 2
+          section: "Ratings"
+        relationship: supports
+        confidence: corroborated
+      - sourceId: src-fandom-floor3
+        locator:
+          book: 2
+          section: "Timeline"
+        relationship: supports
+        confidence: corroborated
+    dependencies:
+      - F3-BC-001
+  - id: F3-BC-004
+    domain: broadcast
+    kind: event
+    claim:
+      summary: "Carl and Donut are entangled in Sensation Entertainment's live third-party drama Vengeance of the Daughter on Floor 3 (Book 2, Chapters 6–14), and Carl formally agrees in Chapter 11 to appear on the show on the Sixth Floor."
+      detail: "Distinguishes unscripted Floor 3 inclusion (Ch. 6–11) from formal contractual acceptance (Ch. 11) for a future Floor 6 appearance. Because Sensation Entertainment owns the footage, Borant recaps largely withhold Carl's circus escape. Delivery channel: in-dungeon filming and liaison/showrunner negotiation (Zev in Ch. 9); Mordecai learns the show's title via third-party mention from game guide Eklund."
+    evidence:
+      - sourceId: src-fandom-vengeance
+        locator:
+          book: 2
+          chapter: 6
+          section: "Season One"
+        relationship: supports
+        confidence: corroborated
+      - sourceId: src-parapith-b2
+        locator:
+          book: 2
+          chapter: 11
+        relationship: supports
+        confidence: corroborated
+      - sourceId: src-fandom-dcw-earth
+        locator:
+          book: 2
+          section: "Footage Ownership"
+        relationship: supports
+        confidence: corroborated
+  - id: F3-BC-005
+    domain: broadcast
+    kind: event
+    claim:
+      summary: "Dungeon Crawler World: Earth Episode 10 airs while Carl and Donut are unconscious in Tsarina Signet's lair."
+      detail: "Estimated episode number. Features Carl and Donut and Miriam Dom using 3 Enhanced Pet Biscuits (transforming Prepotente and Bianca). Delivery channel: viewer-facing broadcast (audience-only / explicitly unseen by Carl and Donut)."
+    evidence:
+      - sourceId: src-fandom-dcw-episodes
+        locator:
+          book: 2
+          section: "Episode 10"
+        relationship: supports
+        confidence: corroborated
+    unknowns:
+      - exact_chapter_locator
+  - id: F3-BC-006
+    domain: crawler
+    kind: observation
+    claim:
+      summary: "At 5 d 10 h remaining on Floor 3, Carl has 1.4 Quadrillion views, 30 Trillion followers, and 6.2 Trillion favorites."
+      detail: "Subject: Carl. Represents a +401.7 Trillion (+40.2%) view delta from 6 d 23 h. Coincides with Carl and Donut earning the One Quadrillion! Achievement. Patrons: N/A (inactive on Floor 3); Sponsorship: none. Delivery channel: HUD Ratings Menu inspection."
+    evidence:
+      - sourceId: src-fandom-carl-f3
+        locator:
+          book: 2
+          section: "Ratings"
+        relationship: supports
+        confidence: corroborated
+      - sourceId: src-fandom-floor3
+        locator:
+          book: 2
+          section: "Timeline"
+        relationship: supports
+        confidence: corroborated
+    dependencies:
+      - F3-BC-003
+  - id: F3-BC-007
+    domain: crawler
+    kind: observation
+    claim:
+      summary: "Both Carl and Princess Donut earn the One Quadrillion! Achievement on Floor 3 for being among the first ten crawlers to reach 1 Quadrillion views."
+      detail: "Subjects: Carl and Princess Donut. Establishes a bounded popularity milestone (top 10 crawlers to cross 1Q views) and confirms Donut has >= 1 Quadrillion views on Floor 3, though Donut's exact Views, Followers, and Favorites counts are not reported. Delivery channel: Explicit System/HUD notice (AI achievement popup)."
+    evidence:
+      - sourceId: src-fandom-floor3
+        locator:
+          book: 2
+          section: "Achievements"
+        relationship: supports
+        confidence: corroborated
+      - sourceId: src-fandom-b2-summaries
+        locator:
+          book: 2
+          section: "Floor 3"
+        relationship: supports
+        confidence: corroborated
+      - sourceId: src-fandom-donut-f3
+        locator:
+          book: 2
+          section: "Overview"
+        relationship: supports
+        confidence: corroborated
+    unknowns:
+      - donut_exact_viewers_floor_3
+      - donut_exact_followers_floor_3
+      - donut_exact_favorites_floor_3
+  - id: F3-BC-008
+    domain: broadcast
+    kind: event
+    claim:
+      summary: "Dungeon Crawler World: Earth Episode 11 airs post-circus escape on Floor 3."
+      detail: "Estimated episode number. Debuts Florin, updates Miriam Dom (down to 5 of 15 goats), Bianca, and Prepotente, shows a 15-second montage of Mongo defending unconscious Donut, and shows Carl for only a few seconds due to Vengeance of the Daughter footage ownership. Delivery channel: viewer-facing broadcast (implied watched by Carl)."
+    evidence:
+      - sourceId: src-fandom-dcw-episodes
+        locator:
+          book: 2
+          section: "Episode 11"
+        relationship: supports
+        confidence: corroborated
+    unknowns:
+      - exact_chapter_locator
+      - notification_delivery_unestablished
+  - id: F3-BC-009
+    domain: crawler
+    kind: observation
+    claim:
+      summary: "At 3 d 16 h remaining on Floor 3, Carl has 1.9 Quadrillion views, 72 Trillion followers, and 13.1 Trillion favorites."
+      detail: "Subject: Carl (pre-descent checkpoint). Represents a +500.0 Trillion (+35.7%) view delta from 5 d 10 h. Patrons: N/A (inactive on Floor 3); Sponsorship: none. Delivery channel: HUD Ratings Menu inspection."
+    evidence:
+      - sourceId: src-fandom-carl-f3
+        locator:
+          book: 2
+          section: "Ratings"
+        relationship: supports
+        confidence: corroborated
+      - sourceId: src-fandom-floor3
+        locator:
+          book: 2
+          section: "Timeline"
+        relationship: supports
+        confidence: corroborated
+    dependencies:
+      - F3-BC-006
+  - id: F3-BC-010
+    domain: broadcast
+    kind: event
+    claim:
+      summary: "Carl and Donut are booked for Danger Zone with Ripper Wonton by Book 2, Chapter 12 and appear live in Chapter 19."
+      detail: "Booking referenced by Ch. 12; live uncensored round-table airs in Ch. 19 (aftermath Ch. 20–21) alongside Princess D'nadia, Manasa (Valtay singer), Butler, and Hekla. Consequential fallout: Hekla requests help for a party member (leading Katia to join Carl and Donut in Ch. 21); Carl provokes a Skull Empire pulse strike that mistakenly kills Manasa; Valtay destroys Stalwart's yacht. Delivery channel: in-person viewer-facing broadcast appearance; Zev briefs Carl on rental-trailer booking schedules via personal liaison communication (Ch. 19/20)."
+    evidence:
+      - sourceId: src-fandom-danger-zone
+        locator:
+          book: 2
+          chapter: 19
+          section: "Floor 3 Episode"
+        relationship: supports
+        confidence: confirmed
+      - sourceId: src-fandom-b2-summaries
+        locator:
+          book: 2
+          chapter: 19
+        relationship: supports
+        confidence: confirmed
+    unknowns:
+      - exact_acceptance_dialogue_ch_12
+  - id: F3-BC-011
+    domain: broadcast
+    kind: event
+    claim:
+      summary: "A late-Floor-3 recap episode (Chapter 21 / estimated Episode 13) shows Florin partied with Ifechi and Lucia Mar seeking Carl and Donut's blood."
+      detail: "Book 2 Chapter Summaries places a late-floor recap in Ch. 21; Dungeon Crawler World: Earth/Episodes lists estimated Episode 13 showing Florin and an unidentified human leaping off a burning building. Delivery channel: viewer-facing broadcast (implied watched by Carl)."
+    evidence:
+      - sourceId: src-fandom-b2-summaries
+        locator:
+          book: 2
+          chapter: 21
+        relationship: supports
+        confidence: corroborated
+      - sourceId: src-fandom-dcw-episodes
+        locator:
+          book: 2
+          section: "Episode 13"
+        relationship: supports
+        confidence: corroborated
+    unknowns:
+      - notification_delivery_unestablished
+  - id: F3-POP-001
+    domain: floor-system
+    kind: observation
+    claim:
+      summary: "Exactly 389,441 crawlers survived Floor 3 to reach Floor 4."
+      detail: "Population scope: dungeon-wide survivors at Floor 3 collapse (0 d 00 h), down from >700,000 starting Floor 3 (>310,559 total Floor 3 deaths, attributed by Borant to failed group quests). Exact collapse-instant deaths and floor-wide boss kill tallies are not reported. Delivery channel: floor transition reporting / narration."
+    evidence:
+      - sourceId: src-fandom-floor3
+        locator:
+          book: 2
+          section: "Collapse"
+        relationship: supports
+        confidence: corroborated
+        note: "Calendar date overlap: Second Floor ends Sat Jan 14, whereas Third Floor lists Jan 13–22 and Fourth Floor starts Jan 21 (likely reflecting early-descent vs. collapse timing)."
+      - sourceId: src-fandom-floor4
+        locator:
+          book: 3
+          section: "Overview"
+        relationship: supports
+        confidence: corroborated
+      - sourceId: src-fandom-crawler
+        locator:
+          book: 2
+          section: "Survival Milestones"
+        relationship: supports
+        confidence: corroborated
+    unknowns:
+      - floor_3_collapse_instant_deaths
+      - floor_3_total_boss_kills
+  - id: F3-BC-012
+    domain: broadcast
+    kind: event
+    claim:
+      summary: "Carl, Donut, Katia (debut), and Mongo appear on a live pre-Floor-4 special of Dungeon Crawler After Hours with Odette (Book 2, Epilogue)."
+      detail: "Governed by Odette's first right of refusal. Covers Katia's debut, the Syndicate court ruling on the detonator that killed Remex, Borant's veto of quest-upgrade prizes, Quan Ch's Celestial box, and a tentative draft Top-10 Leaderboard. Private off-air talk (Carl alone with Odette) warns about Grull's sponsorship and Hekla wanting Donut. Delivery channel: in-person viewer-facing broadcast appearance (plus off-air third-party conversation)."
+    evidence:
+      - sourceId: src-fandom-odette-show
+        locator:
+          book: 2
+          section: "End of Floor 3"
+        relationship: supports
+        confidence: confirmed
+      - sourceId: src-fandom-b2-summaries
+        locator:
+          book: 2
+          section: "Epilogue"
+        relationship: supports
+        confidence: confirmed
+      - sourceId: src-fandom-borant
+        locator:
+          book: 2
+          section: "Floor 3 Quest-Upgrade Patch"
+        relationship: supports
+        confidence: corroborated
+  - id: F3-LB-001
+    domain: broadcast
+    kind: observation
+    claim:
+      summary: "Odette displays a tentative/leaked draft Top-10 Leaderboard on air in the Book 2 Epilogue ranking Carl #6 (Level 27) and Donut #7 (Level 26)."
+      detail: "Status: tentative/leaked working copy (not yet officially published by Borant). Full draft order: #1 Lucia Mar (Lvl 29), #2 Hekla (Lvl 28), #3 Prepotente (Lvl 27), #4 Florin (Lvl 24), #5 Miriam Dom (Lvl 27), #6 Carl (Lvl 27), #7 Donut (Lvl 26), #8 Ifechi (Lvl 18), #9 Li Jun (Lvl 25), #10 Elle McGibbons (Lvl 13). Odette notes rankings combine views, favorites, levels, and gold earned. Delivery channel: viewer-facing broadcast (seen on air by Carl, Donut, and Katia during Odette #3)."
+    evidence:
+      - sourceId: src-fandom-leaderboard
+        locator:
+          book: 2
+          section: "Leaked Draft Leaderboard"
+        relationship: supports
+        confidence: corroborated
+      - sourceId: src-fandom-carl-f3
+        locator:
+          book: 2
+          section: "Leaderboard"
+        relationship: supports
+        confidence: corroborated
+      - sourceId: src-fandom-donut-f3
+        locator:
+          book: 2
+          section: "Leaderboard"
+        relationship: supports
+        confidence: corroborated
+      - sourceId: src-abld-quickref
+        locator:
+          book: 2
+          section: "Character Levels"
+        relationship: supports
+        confidence: confirmed

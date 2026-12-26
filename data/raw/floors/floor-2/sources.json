@@ -50,6 +50,83 @@
     "url": "https://dungeon-crawler-carl.fandom.com/wiki/Second_Floor"
   },
   {
+    "id": "src-fandom-dcw-episodes",
+    "kind": "wiki",
+    "trust": "corroborating",
+    "title": "Dungeon Crawler World: Earth/Episodes | Fandom Wiki",
+    "url": "https://dungeon-crawler-carl.fandom.com/wiki/Dungeon_Crawler_World:_Earth/Episodes"
+  },
+  {
+    "id": "src-fandom-floor2",
+    "kind": "wiki",
+    "trust": "corroborating",
+    "title": "Second Floor | Fandom Wiki",
+    "url": "https://dungeon-crawler-carl.fandom.com/wiki/Second_Floor"
+  },
+  {
+    "id": "src-fandom-ratings",
+    "kind": "wiki",
+    "trust": "corroborating",
+    "title": "Ratings | Fandom Wiki",
+    "url": "https://dungeon-crawler-carl.fandom.com/wiki/Ratings"
+  },
+  {
+    "id": "src-fandom-carl-f2",
+    "kind": "wiki",
+    "trust": "corroborating",
+    "title": "Carl/Floor 2 | Fandom Wiki",
+    "url": "https://dungeon-crawler-carl.fandom.com/wiki/Carl/Floor_2"
+  },
+  {
+    "id": "src-fandom-death-watch",
+    "kind": "wiki",
+    "trust": "corroborating",
+    "title": "Death Watch Extreme Dungeon Mayhem | Fandom Wiki",
+    "url": "https://dungeon-crawler-carl.fandom.com/wiki/Death_Watch_Extreme_Dungeon_Mayhem"
+  },
+  {
+    "id": "src-fandom-maestro",
+    "kind": "wiki",
+    "trust": "corroborating",
+    "title": "Maestro | Fandom Wiki",
+    "url": "https://dungeon-crawler-carl.fandom.com/wiki/Maestro"
+  },
+  {
+    "id": "src-fandom-odette-show",
+    "kind": "wiki",
+    "trust": "corroborating",
+    "title": "Dungeon Crawler After Hours with Odette | Fandom Wiki",
+    "url": "https://dungeon-crawler-carl.fandom.com/wiki/Dungeon_Crawler_After_Hours_with_Odette"
+  },
+  {
+    "id": "src-fandom-odette",
+    "kind": "wiki",
+    "trust": "corroborating",
+    "title": "Odette | Fandom Wiki",
+    "url": "https://dungeon-crawler-carl.fandom.com/wiki/Odette"
+  },
+  {
+    "id": "src-fandom-b1-summaries",
+    "kind": "wiki",
+    "trust": "corroborating",
+    "title": "Book 1 Chapter Summaries | Fandom Wiki",
+    "url": "https://dungeon-crawler-carl.fandom.com/wiki/Book_1_Chapter_Summaries"
+  },
+  {
+    "id": "src-fandom-floor3",
+    "kind": "wiki",
+    "trust": "corroborating",
+    "title": "Third Floor | Fandom Wiki",
+    "url": "https://dungeon-crawler-carl.fandom.com/wiki/Third_Floor"
+  },
+  {
+    "id": "src-abld-quickref",
+    "kind": "editorial",
+    "trust": "corroborating",
+    "title": "Dungeon Crawler Carl Quick Reference Guide | A Book Lover's Digest",
+    "url": "https://www.abookloversdigest.com/post/dungeon-crawler-carl-quick-reference-guide"
+  },
+  {
     "id": "src-dcc-wiki-chat",
     "kind": "wiki",
     "trust": "corroborating",
@@ -74,7 +151,7 @@
     "id": "src-abld-book1",
     "kind": "editorial",
     "trust": "corroborating",
-    "title": "Dungeon Crawler Carl (Book 1) | A Book Lover's Digest",
+    "title": "Dungeon Crawler Carl - Book 1 | A Book Lover's Digest",
     "url": "https://www.abookloversdigest.com/post/dungeon-crawler-carl-book-1"
   }
 ]

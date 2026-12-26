@@ -661,5 +661,32 @@
         "confidence": "corroborated"
       }
     ]
+  },
+  {
+    "id": "obs-f1-research-f1-pop-002",
+    "kind": "floor-metrics",
+    "eventId": "evt-f1-cascadia-announcement",
+    "remainingCrawlers": {
+      "kind": "upper-bound",
+      "value": 10000000
+    },
+    "evidence": [
+      {
+        "sourceId": "src-fandom-floor1",
+        "locator": {
+          "book": 1,
+          "section": "Floor 1 Seal Announcement"
+        },
+        "confidence": "corroborated"
+      },
+      {
+        "sourceId": "src-abld-book1",
+        "locator": {
+          "book": 1,
+          "section": "HUD and Announcements"
+        },
+        "confidence": "corroborated"
+      }
+    ]
   }
 ]

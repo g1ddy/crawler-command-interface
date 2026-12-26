@@ -106,7 +106,7 @@ test("projectObservations returns exact point-in-time HUD telemetry state when s
 
   const seqEndObs = projectObservations(compiledTimeline, compiledTimeline.events.at(-1).sequence);
   assert.ok(seqEndObs.broadcast["viewers"]);
-  assert.equal(seqEndObs.broadcast["viewers"].value, 212000000000);
+  assert.equal(seqEndObs.broadcast["viewers"].value, 1900000000000000);
 });
 
 test("floor population is exact, floor-scoped telemetry and never interpolated", () => {

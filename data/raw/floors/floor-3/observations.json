@@ -1,1 +1,179 @@
-[]
+[
+  {
+    "id": "obs-f3-research-f3-bc-001",
+    "kind": "broadcast-metrics",
+    "eventId": "evt-f3-entered",
+    "viewers": 371500000000000,
+    "followers": 7800000000000,
+    "favorites": 1100000000000,
+    "evidence": [
+      {
+        "sourceId": "src-fandom-carl-f3",
+        "locator": {
+          "book": 2,
+          "section": "Ratings"
+        },
+        "confidence": "corroborated"
+      },
+      {
+        "sourceId": "src-fandom-floor3",
+        "locator": {
+          "book": 2,
+          "section": "Timeline"
+        },
+        "confidence": "corroborated"
+      }
+    ]
+  },
+  {
+    "id": "obs-f3-research-f3-bc-006",
+    "kind": "broadcast-metrics",
+    "eventId": "evt-f3-achievement-one-quadrillion-views",
+    "viewers": 1400000000000000,
+    "followers": 30000000000000,
+    "favorites": 6200000000000,
+    "evidence": [
+      {
+        "sourceId": "src-fandom-carl-f3",
+        "locator": {
+          "book": 2,
+          "section": "Ratings"
+        },
+        "confidence": "corroborated"
+      },
+      {
+        "sourceId": "src-fandom-floor3",
+        "locator": {
+          "book": 2,
+          "section": "Timeline"
+        },
+        "confidence": "corroborated"
+      }
+    ]
+  },
+  {
+    "id": "obs-f3-research-f3-pop-001",
+    "kind": "floor-metrics",
+    "eventId": "evt-f3-floor-4-transition",
+    "remainingCrawlers": 389441,
+    "evidence": [
+      {
+        "sourceId": "src-fandom-floor3",
+        "locator": {
+          "book": 2,
+          "section": "Collapse"
+        },
+        "confidence": "corroborated",
+        "note": "Calendar date overlap: Second Floor ends Sat Jan 14, whereas Third Floor lists Jan 13–22 and Fourth Floor starts Jan 21 (likely reflecting early-descent vs. collapse timing)."
+      },
+      {
+        "sourceId": "src-fandom-floor4",
+        "locator": {
+          "book": 3,
+          "section": "Overview"
+        },
+        "confidence": "corroborated"
+      },
+      {
+        "sourceId": "src-fandom-crawler",
+        "locator": {
+          "book": 2,
+          "section": "Survival Milestones"
+        },
+        "confidence": "corroborated"
+      }
+    ]
+  },
+  {
+    "id": "obs-f3-research-f3-lb-001",
+    "kind": "broadcast-metrics",
+    "eventId": "evt-f3-odette-epilogue",
+    "leaderboardRank": 6,
+    "evidence": [
+      {
+        "sourceId": "src-fandom-leaderboard",
+        "locator": {
+          "book": 2,
+          "section": "Leaked Draft Leaderboard"
+        },
+        "confidence": "corroborated"
+      },
+      {
+        "sourceId": "src-fandom-carl-f3",
+        "locator": {
+          "book": 2,
+          "section": "Leaderboard"
+        },
+        "confidence": "corroborated"
+      },
+      {
+        "sourceId": "src-fandom-donut-f3",
+        "locator": {
+          "book": 2,
+          "section": "Leaderboard"
+        },
+        "confidence": "corroborated"
+      },
+      {
+        "sourceId": "src-abld-quickref",
+        "locator": {
+          "book": 2,
+          "section": "Character Levels"
+        },
+        "confidence": "confirmed"
+      }
+    ]
+  },
+  {
+    "id": "obs-f3-broadcast-ratings-pre-signet",
+    "kind": "broadcast-metrics",
+    "eventId": "evt-f3-broadcast-snapshot-pre-signet",
+    "viewers": 998300000000000,
+    "followers": 16500000000000,
+    "favorites": 3000000000000,
+    "evidence": [
+      {
+        "sourceId": "src-fandom-carl-f3",
+        "locator": {
+          "book": 2,
+          "section": "Ratings"
+        },
+        "confidence": "corroborated"
+      },
+      {
+        "sourceId": "src-fandom-floor3",
+        "locator": {
+          "book": 2,
+          "section": "Timeline"
+        },
+        "confidence": "corroborated"
+      }
+    ]
+  },
+  {
+    "id": "obs-f3-broadcast-ratings-pre-descent",
+    "kind": "broadcast-metrics",
+    "eventId": "evt-f3-broadcast-snapshot-pre-descent",
+    "viewers": 1900000000000000,
+    "followers": 72000000000000,
+    "favorites": 13100000000000,
+    "evidence": [
+      {
+        "sourceId": "src-fandom-carl-f3",
+        "locator": {
+          "book": 2,
+          "section": "Ratings"
+        },
+        "confidence": "corroborated"
+      },
+      {
+        "sourceId": "src-fandom-floor3",
+        "locator": {
+          "book": 2,
+          "section": "Timeline"
+        },
+        "confidence": "corroborated"
+      }
+    ]
+  }
+]

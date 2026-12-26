@@ -1,0 +1,348 @@
+schemaVersion: crawler-research/v1
+storyId: dcc
+floor: 2
+sources:
+  - id: src-fandom-dcw-episodes
+    kind: wiki
+    trust: corroborating
+    title: "Dungeon Crawler World: Earth/Episodes | Fandom Wiki"
+    url: https://dungeon-crawler-carl.fandom.com/wiki/Dungeon_Crawler_World:_Earth/Episodes
+  - id: src-fandom-floor2
+    kind: wiki
+    trust: corroborating
+    title: "Second Floor | Fandom Wiki"
+    url: https://dungeon-crawler-carl.fandom.com/wiki/Second_Floor
+  - id: src-fandom-ratings
+    kind: wiki
+    trust: corroborating
+    title: "Ratings | Fandom Wiki"
+    url: https://dungeon-crawler-carl.fandom.com/wiki/Ratings
+  - id: src-fandom-carl-f2
+    kind: wiki
+    trust: corroborating
+    title: "Carl/Floor 2 | Fandom Wiki"
+    url: https://dungeon-crawler-carl.fandom.com/wiki/Carl/Floor_2
+  - id: src-fandom-death-watch
+    kind: wiki
+    trust: corroborating
+    title: "Death Watch Extreme Dungeon Mayhem | Fandom Wiki"
+    url: https://dungeon-crawler-carl.fandom.com/wiki/Death_Watch_Extreme_Dungeon_Mayhem
+  - id: src-fandom-maestro
+    kind: wiki
+    trust: corroborating
+    title: "Maestro | Fandom Wiki"
+    url: https://dungeon-crawler-carl.fandom.com/wiki/Maestro
+  - id: src-fandom-odette-show
+    kind: wiki
+    trust: corroborating
+    title: "Dungeon Crawler After Hours with Odette | Fandom Wiki"
+    url: https://dungeon-crawler-carl.fandom.com/wiki/Dungeon_Crawler_After_Hours_with_Odette
+  - id: src-fandom-odette
+    kind: wiki
+    trust: corroborating
+    title: "Odette | Fandom Wiki"
+    url: https://dungeon-crawler-carl.fandom.com/wiki/Odette
+  - id: src-fandom-b1-summaries
+    kind: wiki
+    trust: corroborating
+    title: "Book 1 Chapter Summaries | Fandom Wiki"
+    url: https://dungeon-crawler-carl.fandom.com/wiki/Book_1_Chapter_Summaries
+  - id: src-fandom-floor3
+    kind: wiki
+    trust: corroborating
+    title: "Third Floor | Fandom Wiki"
+    url: https://dungeon-crawler-carl.fandom.com/wiki/Third_Floor
+  - id: src-abld-quickref
+    kind: editorial
+    trust: corroborating
+    title: "Dungeon Crawler Carl Quick Reference Guide | A Book Lover's Digest"
+    url: https://www.abookloversdigest.com/post/dungeon-crawler-carl-quick-reference-guide
+claims:
+  - id: F2-BC-001
+    domain: floor-system
+    kind: event
+    claim:
+      summary: "The Floor 2 Introductory Announcement (5 d 23 h, Book 1, Chapter 31) activates viewer Follows and Favorites and defines the 3-slot Patronage cap for Floors 4–6."
+      detail: "Airs Sun Jan 8 ~3:30 AM PST (~7 hours after early floor opening, following Ep. 04). Sets the legal-minimum 6-day timer, activates HUD Ratings (Views, Followers, Favorites), caps Patronage at 3 auctioned slots beginning on Floor 4, and institutes the Level 93 Rage Elemental bathroom penalty. Delivery channel: Explicit System/HUD notice (dungeon-wide announcement)."
+    evidence:
+      - sourceId: src-fandom-floor2
+        locator:
+          book: 1
+          section: "Introductory Announcement"
+        relationship: supports
+        confidence: corroborated
+      - sourceId: src-fandom-b1-summaries
+        locator:
+          book: 1
+          chapter: 31
+        relationship: supports
+        confidence: corroborated
+      - sourceId: src-fandom-ratings
+        locator:
+          book: 1
+          section: "Ratings Menu"
+        relationship: supports
+        confidence: corroborated
+  - id: F2-BC-002
+    domain: crawler
+    kind: observation
+    claim:
+      summary: "Princess Donut receives her first followers in Book 1, Chapter 31 after Episode 04 and Floor 2 Ratings activation."
+      detail: "Subject: Princess Donut. Exact numeric Views, Followers, and Favorites counts are not reported in online sources (not defaulted to 0). Patronage is inactive on Floor 2. Delivery channel: HUD Ratings Menu / narration."
+    evidence:
+      - sourceId: src-fandom-b1-summaries
+        locator:
+          book: 1
+          chapter: 31
+        relationship: supports
+        confidence: corroborated
+    unknowns:
+      - donut_exact_viewers_floor_2
+      - donut_exact_followers_floor_2
+      - donut_exact_favorites_floor_2
+  - id: F2-BC-003
+    domain: crawler
+    kind: observation
+    claim:
+      summary: "At 5 d 10 h remaining on Floor 2, Carl has 69 Billion views, 635 Million followers, and 149 Million favorites."
+      detail: "Subject: Carl (post Rev-Up quadrant clear). Patrons: N/A (inactive on Floor 2); Sponsorship: none. Delivery channel: HUD Ratings Menu inspection (pull/menu check rather than push popup)."
+    evidence:
+      - sourceId: src-fandom-carl-f2
+        locator:
+          book: 1
+          section: "Ratings"
+        relationship: supports
+        confidence: corroborated
+      - sourceId: src-fandom-ratings
+        locator:
+          book: 1
+          section: "Ratings Menu"
+        relationship: supports
+        confidence: corroborated
+  - id: F2-POP-001
+    domain: floor-system
+    kind: observation
+    claim:
+      summary: "Remaining crawlers drop to 1,033,992 at 4 d 20 h remaining on Floor 2."
+      detail: "Population scope: dungeon-wide (Floor 2) at Mon Jan 9, 6:30 AM PST, down from 1,292,526 at Floor 2 start (258,534 interim deaths). Delivery channel: floor status reporting."
+    evidence:
+      - sourceId: src-fandom-floor2
+        locator:
+          book: 1
+          section: "Timeline"
+        relationship: supports
+        confidence: corroborated
+    unknowns:
+      - notification_delivery_unestablished
+  - id: F2-BC-004
+    domain: crawler
+    kind: observation
+    claim:
+      summary: "At approximately 4 d 19 h remaining on Floor 2, Carl has 212 Billion views, 4.4 Billion followers, and 793 Million favorites."
+      detail: "Subject: Carl (shortly after the 4 d 20 h Rage Elemental summoning). Represents a +143 Billion (+207.2%) view delta from 5 d 10 h. Patrons: N/A (inactive on Floor 2); Sponsorship: none. Delivery channel: HUD Ratings Menu inspection."
+    evidence:
+      - sourceId: src-fandom-carl-f2
+        locator:
+          book: 1
+          section: "Ratings"
+        relationship: supports
+        confidence: corroborated
+    dependencies:
+      - F2-BC-003
+  - id: F2-BC-005
+    domain: broadcast
+    kind: event
+    claim:
+      summary: "Dungeon Crawler World: Earth Episode 05 airs at 4 d 18 h remaining on Floor 2 (Book 1, Chapter 39)."
+      detail: "Chronology split: airs Mon Jan 9, 8:30 AM PST, recapping earlier Floor 2 events (4 d 20 h and earlier), including Jack's death, Yolanda Martinez's 1 PK skull and death, Lucia Mar carrying 4 PK skulls, Hekla and Brynhild's Daughters, Carl carrying Elle McGibbons into a safe room, and Carl's Jug O'Boom recipe entering the Dungeon Codex. Followed 1 hour later (4 d 17 h) by a System patch announcement. Delivery channel: viewer-facing broadcast (implied watched by Carl)."
+    evidence:
+      - sourceId: src-fandom-dcw-episodes
+        locator:
+          book: 1
+          chapter: 39
+          section: "Episode 05"
+        relationship: supports
+        confidence: corroborated
+      - sourceId: src-fandom-floor2
+        locator:
+          book: 1
+          section: "Timeline"
+        relationship: supports
+        confidence: corroborated
+  - id: F2-BC-006
+    domain: broadcast
+    kind: event
+    claim:
+      summary: "Carl and Donut appear live on Death Watch Extreme Dungeon Mayhem at 3 d 20 h remaining on Floor 2 (Book 1, Chapters 41–44, taping Chapters 42–43)."
+      detail: "First live-tunneled episode of Prince Maestro's show (owned by Crown Prince Stalwart, Skull Empire), pulling crawlers into a sea-based rental trailer. Carl and Donut appear alongside Li Jun, Zhang, Frank Q, and Maggie My; Carl leverages his importance to help Li Jun, Li Na, and Zhang escape Brindled Vespas; gift segment gives Carl Bates tactical boots and Frank/Maggie a Legendary Find Crawler (Lvl 15) potion. Delivery channel: in-person viewer-facing broadcast appearance."
+    evidence:
+      - sourceId: src-fandom-death-watch
+        locator:
+          book: 1
+          chapter: 42
+          section: "Floor 2 Episode"
+        relationship: supports
+        confidence: confirmed
+      - sourceId: src-fandom-b1-summaries
+        locator:
+          book: 1
+          chapter: 42
+        relationship: supports
+        confidence: confirmed
+      - sourceId: src-fandom-floor2
+        locator:
+          book: 1
+          section: "Timeline"
+        relationship: supports
+        confidence: corroborated
+    unknowns:
+      - exact_advance_invitation_mechanics
+  - id: F2-BC-007
+    domain: broadcast
+    kind: event
+    claim:
+      summary: "The viral \"Pork Boy Snick\" circulates among Syndicate audiences following Death Watch Extreme Dungeon Mayhem and puts the show on hiatus."
+      detail: "Audience-side viral video sparked by the live Death Watch broadcast. Delivery channel: viewer-facing broadcast (audience-only / unseen by Carl until Odette's Book 1 Epilogue show)."
+    evidence:
+      - sourceId: src-fandom-maestro
+        locator:
+          book: 1
+          section: "Pork Boy Snick"
+        relationship: supports
+        confidence: corroborated
+      - sourceId: src-fandom-death-watch
+        locator:
+          book: 1
+          section: "Aftermath"
+        relationship: supports
+        confidence: corroborated
+      - sourceId: src-fandom-odette-show
+        locator:
+          book: 1
+          section: "End of Floor 2"
+        relationship: supports
+        confidence: corroborated
+  - id: F2-BC-008
+    domain: broadcast
+    kind: event
+    claim:
+      summary: "Dungeon Crawler World: Earth Episode 06 airs at 3 d 12 h remaining on Floor 2 (Book 1, Chapter 44)."
+      detail: "Chronology split: airs Tue Jan 10, 2:30 PM PST, recapping Carl and Donut's Rage Elemental escape (~18 hours earlier at 4 d 06 h), Le Mouvement's wipe by a City Boss, Lucia Mar fighting Brindled Vespas, and Imani flipping off the camera before descending to Floor 3. Delivery channel: viewer-facing broadcast (implied watched by Carl)."
+    evidence:
+      - sourceId: src-fandom-dcw-episodes
+        locator:
+          book: 1
+          chapter: 44
+          section: "Episode 06"
+        relationship: supports
+        confidence: corroborated
+      - sourceId: src-fandom-floor2
+        locator:
+          book: 1
+          section: "Timeline"
+        relationship: supports
+        confidence: corroborated
+  - id: F2-POP-002
+    domain: floor-system
+    kind: observation
+    claim:
+      summary: "The Floor 2 Daily Announcement at 3 d 11 h remaining reports 990,303 crawlers remaining."
+      detail: "Population scope: dungeon-wide (Floor 2) at Tue Jan 10, 3:30 PM PST (1 hour after Ep. 06), down 43,689 from Checkpoint 1. Also permits Game Guides to explain Floor 3 race/class choices and halves Brindled Vespa population. Delivery channel: Explicit System/HUD notice (dungeon-wide daily announcement)."
+    evidence:
+      - sourceId: src-fandom-floor2
+        locator:
+          book: 1
+          section: "Daily Announcement"
+        relationship: supports
+        confidence: corroborated
+  - id: F2-BC-009
+    domain: broadcast
+    kind: event
+    claim:
+      summary: "Dungeon Crawler World: Earth Episode 07 airs at 2 d 06 h remaining on Floor 2 (Book 1, Chapter 47)."
+      detail: "Airs Wed Jan 11, 8:30 PM PST. Features a brief clip of Carl, Donut, and Mongo; the host notes Mongo's species hunts in packs, inspiring Carl to train Mongo alongside Donut. Delivery channel: viewer-facing broadcast explicitly watched by Carl."
+    evidence:
+      - sourceId: src-fandom-dcw-episodes
+        locator:
+          book: 1
+          chapter: 47
+          section: "Episode 07"
+        relationship: supports
+        confidence: corroborated
+      - sourceId: src-fandom-floor2
+        locator:
+          book: 1
+          section: "Timeline"
+        relationship: supports
+        confidence: corroborated
+  - id: F2-BC-010
+    domain: broadcast
+    kind: event
+    claim:
+      summary: "Dungeon Crawler World: Earth Episode 08 airs at 1 d 00 h remaining on Floor 2 (Fri Jan 13, 2:30 AM PST)."
+      detail: "Listed on the Floor 2 timeline 24 hours before collapse with no documented broadcast highlights. Delivery channel: viewer-facing broadcast (unseen / unestablished whether Carl watched)."
+    evidence:
+      - sourceId: src-fandom-floor2
+        locator:
+          book: 1
+          section: "Timeline"
+        relationship: supports
+        confidence: candidate
+    unknowns:
+      - exact_chapter_locator
+      - episode_08_highlights
+      - notification_delivery_unestablished
+  - id: F2-BC-011
+    domain: broadcast
+    kind: event
+    claim:
+      summary: "Carl, Donut, and Mongo make their second appearance on Dungeon Crawler After Hours with Odette at the end of Floor 2 (Book 1, Epilogue)."
+      detail: "Governed by Odette's first right of refusal. Covers the Rage Elemental, Mongo, the Pork Boy Snick (Carl denies involvement), Death Watch's hiatus, and Carl's challenge to Prince Stalwart. Off-air discussion covers Mongo control warning, class-selection hint, and the Valtay debt-collection fleet. Delivery channel: in-person viewer-facing broadcast appearance (plus off-air third-party conversation)."
+    evidence:
+      - sourceId: src-fandom-odette-show
+        locator:
+          book: 1
+          section: "End of Floor 2"
+        relationship: supports
+        confidence: confirmed
+      - sourceId: src-fandom-b1-summaries
+        locator:
+          book: 1
+          section: "Epilogue"
+        relationship: supports
+        confidence: confirmed
+      - sourceId: src-fandom-odette
+        locator:
+          book: 1
+          section: "Book 1 Epilogue"
+        relationship: supports
+        confidence: corroborated
+  - id: F2-POP-003
+    domain: floor-system
+    kind: observation
+    claim:
+      summary: "Just over 700,000 crawlers survived Floor 2 to reach Floor 3."
+      detail: "Population scope: dungeon-wide survivors at Floor 2 collapse (0 d 00 h, Sat Jan 14, 2:30 AM PST), reported as 'Just over 700,000' (Fandom Wiki) and 'Approx. 700,000' (A Book Lover's Digest). Exact collapse-instant deaths and floor-wide boss kill tallies are not reported. Delivery channel: floor transition reporting / narration."
+    evidence:
+      - sourceId: src-fandom-floor2
+        locator:
+          book: 1
+          section: "Collapse"
+        relationship: supports
+        confidence: confirmed
+      - sourceId: src-fandom-floor3
+        locator:
+          book: 2
+          section: "Overview"
+        relationship: supports
+        confidence: confirmed
+      - sourceId: src-abld-quickref
+        locator:
+          book: 1
+          section: "Crawler Counts"
+        relationship: supports
+        confidence: confirmed
+    unknowns:
+      - exact_integer_floor_2_survivors
+      - floor_2_collapse_instant_deaths
+      - floor_2_total_boss_kills

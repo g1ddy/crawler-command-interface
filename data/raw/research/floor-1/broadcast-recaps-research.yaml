@@ -1,0 +1,316 @@
+schemaVersion: crawler-research/v1
+storyId: dcc
+floor: 1
+sources:
+  - id: src-fandom-dcw-earth
+    kind: wiki
+    trust: corroborating
+    title: "Dungeon Crawler World: Earth | Fandom Wiki"
+    url: https://dungeon-crawler-carl.fandom.com/wiki/Dungeon_Crawler_World:_Earth
+  - id: src-fandom-dcw-episodes
+    kind: wiki
+    trust: corroborating
+    title: "Dungeon Crawler World: Earth/Episodes | Fandom Wiki"
+    url: https://dungeon-crawler-carl.fandom.com/wiki/Dungeon_Crawler_World:_Earth/Episodes
+  - id: src-fandom-floor1
+    kind: wiki
+    trust: corroborating
+    title: "First Floor | Fandom Wiki"
+    url: https://dungeon-crawler-carl.fandom.com/wiki/First_Floor
+  - id: src-fandom-floor2
+    kind: wiki
+    trust: corroborating
+    title: "Second Floor | Fandom Wiki"
+    url: https://dungeon-crawler-carl.fandom.com/wiki/Second_Floor
+  - id: src-fandom-crawler
+    kind: wiki
+    trust: corroborating
+    title: "Crawler | Fandom Wiki"
+    url: https://dungeon-crawler-carl.fandom.com/wiki/Crawler
+  - id: src-fandom-odette-show
+    kind: wiki
+    trust: corroborating
+    title: "Dungeon Crawler After Hours with Odette | Fandom Wiki"
+    url: https://dungeon-crawler-carl.fandom.com/wiki/Dungeon_Crawler_After_Hours_with_Odette
+  - id: src-fandom-odette
+    kind: wiki
+    trust: corroborating
+    title: "Odette | Fandom Wiki"
+    url: https://dungeon-crawler-carl.fandom.com/wiki/Odette
+  - id: src-fandom-b1-summaries
+    kind: wiki
+    trust: corroborating
+    title: "Book 1 Chapter Summaries | Fandom Wiki"
+    url: https://dungeon-crawler-carl.fandom.com/wiki/Book_1_Chapter_Summaries
+  - id: src-abld-book1
+    kind: editorial
+    trust: corroborating
+    title: "Dungeon Crawler Carl - Book 1 | A Book Lover's Digest"
+    url: https://www.abookloversdigest.com/post/dungeon-crawler-carl-book-1
+  - id: src-abld-quickref
+    kind: editorial
+    trust: corroborating
+    title: "Dungeon Crawler Carl Quick Reference Guide | A Book Lover's Digest"
+    url: https://www.abookloversdigest.com/post/dungeon-crawler-carl-quick-reference-guide
+claims:
+  - id: F1-BC-001
+    domain: broadcast
+    kind: state
+    claim:
+      summary: "Live individual crawler feeds and HUD Ratings are frozen throughout the First Floor."
+      detail: "Applies to all crawlers (including Carl and Donut) across Floor 1; live feeds and viewer Ratings do not open until Floor 2. Delivery channel: narration and broadcast rule framing rather than a single HUD popup."
+    evidence:
+      - sourceId: src-fandom-dcw-episodes
+        locator:
+          book: 1
+          section: "Broadcast Rules"
+        relationship: supports
+        confidence: confirmed
+      - sourceId: src-fandom-crawler
+        locator:
+          book: 1
+          section: "Broadcasts and Ratings"
+        relationship: supports
+        confidence: confirmed
+  - id: F1-POP-001
+    domain: floor-system
+    kind: observation
+    claim:
+      summary: "Between 12,000,000 and 13,000,000 Earth entrants entered the World Dungeon on Floor 1."
+      detail: "Population scope: all Earth entrants at dungeon entry (~Jan 3, 2:30 AM PST), reported as under 13,000,000 by Fandom Wiki and over 12,000,000 by A Book Lover's Digest. Delivery channel: Explicit System/HUD notice delivered to Carl (overhead/mental announcement during opening/seal)."
+    evidence:
+      - sourceId: src-fandom-floor1
+        locator:
+          book: 1
+          section: "Overview"
+        relationship: supports
+        confidence: confirmed
+      - sourceId: src-abld-book1
+        locator:
+          book: 1
+          section: "Book 1 Summary"
+        relationship: supports
+        confidence: confirmed
+      - sourceId: src-abld-quickref
+        locator:
+          book: 1
+          section: "Crawler Counts"
+        relationship: supports
+        confidence: confirmed
+    unknowns:
+      - exact_integer_entrant_count
+  - id: F1-POP-002
+    domain: floor-system
+    kind: observation
+    claim:
+      summary: "Remaining crawlers dropped below 10,000,000 by the Floor 1 stairwell seal announcement."
+      detail: "Population scope: dungeon-wide (Floor 1) at the Introductory/Seal Announcement (~5 d 00 h remaining), reported with the explicit bound '< 10,000,000' ('under 10 million'). Delivery channel: Explicit System/HUD notice delivered to Carl."
+    evidence:
+      - sourceId: src-fandom-floor1
+        locator:
+          book: 1
+          section: "Floor 1 Seal Announcement"
+        relationship: supports
+        confidence: corroborated
+      - sourceId: src-abld-book1
+        locator:
+          book: 1
+          section: "HUD and Announcements"
+        relationship: supports
+        confidence: corroborated
+    unknowns:
+      - exact_integer_post_seal_crawlers
+  - id: F1-BC-002
+    domain: broadcast
+    kind: event
+    claim:
+      summary: "Dungeon Crawler World: Earth Episode 01 (Premiere) airs in Book 1, Chapter 14 (~30 hours into Floor 1)."
+      detail: "Summarizes the prior season (Battle for the Planet Aryl) and the first ~30 hours of Floor 1, including the first Borough Boss kill and segments on Lucia Mar, Gustavo 3, and Cici, followed by Borant's hallway bathroom-bug patch. Delivery channel: viewer-facing broadcast watched by Carl and Donut."
+    evidence:
+      - sourceId: src-fandom-dcw-episodes
+        locator:
+          book: 1
+          chapter: 14
+          section: "Episode 01"
+        relationship: supports
+        confidence: confirmed
+      - sourceId: src-fandom-b1-summaries
+        locator:
+          book: 1
+          chapter: 14
+        relationship: supports
+        confidence: confirmed
+      - sourceId: src-fandom-dcw-earth
+        locator:
+          book: 1
+          section: "30-Hour Recap Cycle"
+        relationship: supports
+        confidence: confirmed
+  - id: F1-POP-003
+    domain: floor-system
+    kind: observation
+    claim:
+      summary: "The Floor 1 First Update announcement reports 15 Borough Bosses and 1,500+ Neighborhood Bosses killed."
+      detail: "Population/boss scope: Floor 1 cumulative boss kills reported at the mid-Floor 1 stairwell-population update, which also establishes the 6-hour early-descent rule. Delivery channel: Explicit System/HUD notice delivered to Carl."
+    evidence:
+      - sourceId: src-fandom-floor1
+        locator:
+          book: 1
+          section: "First Update and Stairwell Announcement"
+        relationship: supports
+        confidence: corroborated
+    unknowns:
+      - exact_chapter_locator
+      - exact_neighborhood_boss_kill_count
+  - id: F1-BC-003
+    domain: broadcast
+    kind: event
+    claim:
+      summary: "Dungeon Crawler World: Earth Episode 02 airs in Book 1, Chapter 20 (~60 hours into Floor 1, estimated)."
+      detail: "Summarizes Day 2–3 Floor 1 events concurrently with Frank Q and Maggie My's ambush, featuring a rhinoceros Borough Boss wipe, Hekla's debut, and Lucia Mar. Delivery channel: viewer-facing broadcast experienced/watched by Carl."
+    evidence:
+      - sourceId: src-fandom-dcw-episodes
+        locator:
+          book: 1
+          chapter: 20
+          section: "Episode 02"
+        relationship: supports
+        confidence: corroborated
+      - sourceId: src-fandom-b1-summaries
+        locator:
+          book: 1
+          chapter: 20
+        relationship: supports
+        confidence: corroborated
+  - id: F1-BC-004
+    domain: broadcast
+    kind: event
+    claim:
+      summary: "Dungeon Crawler World: Earth Episode 03 airs in Book 1, Chapter 26 (~90 hours into Floor 1, estimated)."
+      detail: "Summarizes mid-to-late Floor 1 activity, featuring Lucia Mar, Hekla, Le Mouvement (150 African soldiers with AK-47s), and two unnamed large groups. Delivery channel: viewer-facing broadcast; direct viewing by Carl is implied by summary scope but not explicitly narrated."
+    evidence:
+      - sourceId: src-fandom-dcw-episodes
+        locator:
+          book: 1
+          chapter: 26
+          section: "Episode 03"
+        relationship: supports
+        confidence: corroborated
+    unknowns:
+      - notification_delivery_unestablished
+  - id: F1-BC-005
+    domain: broadcast
+    kind: state
+    claim:
+      summary: "Odette holds a contractual first right of refusal to interview Carl and Donut at each floor opening."
+      detail: "Odette purchased interview rights to Carl and Donut early while cheap, governing their end-of-floor invitations across Books 1–3. Separate from individual on-air appearances. Delivery channel: narration / third-party contractual background."
+    evidence:
+      - sourceId: src-fandom-odette-show
+        locator:
+          book: 1
+          section: "Format and Contracts"
+        relationship: supports
+        confidence: confirmed
+      - sourceId: src-fandom-odette
+        locator:
+          book: 1
+          section: "Relationship with Carl and Donut"
+        relationship: supports
+        confidence: confirmed
+    unknowns:
+      - exact_invitation_delivery_scene_floor_1
+  - id: F1-BC-006
+    domain: broadcast
+    kind: event
+    claim:
+      summary: "Carl and Donut make their first appearance on Dungeon Crawler After Hours with Odette at the end of Floor 1 (Book 1, Chapters 27–29)."
+      detail: "On-air appearance following Floor 1 descent covering Floor 1 highlights, Donut's title, Carl's catchphrase ('Goddamnit Donut'), and Carl being named worst dressed; backstage treats for Donut are secretly laced with a temporary wisdom and confidence boost, followed by a private off-air talk in Ch. 29. Delivery channel: in-person viewer-facing broadcast appearance (plus off-air third-party conversation)."
+    evidence:
+      - sourceId: src-fandom-odette-show
+        locator:
+          book: 1
+          chapter: 27
+          section: "End of Floor 1"
+        relationship: supports
+        confidence: confirmed
+      - sourceId: src-fandom-b1-summaries
+        locator:
+          book: 1
+          chapter: 27
+        relationship: supports
+        confidence: confirmed
+    dependencies:
+      - F1-BC-005
+  - id: F1-BC-007
+    domain: broadcast
+    kind: event
+    claim:
+      summary: "Dungeon Crawler World: Earth Episode 04 airs at Floor 1 collapse / Floor 2 start (Book 1, Chapters 30–31) and recaps the final 30 hours of Floor 1."
+      detail: "Chronology split: airs at 0 d 00 h Floor 1 / Sun Jan 8 ~2:30 AM PST (~6 hours after early Floor 2 opening) but reports late Floor 1 events, including Le Mouvement shrinking from 150 to 80 members, Hekla vs. a yeti Borough Boss, and a 15-second clip of the Royal Court and Meadow Lark fighting the Ball of Swine on Floor 1. Delivery channel: viewer-facing broadcast watched by Carl and Donut."
+    evidence:
+      - sourceId: src-fandom-dcw-episodes
+        locator:
+          book: 1
+          chapter: 30
+          section: "Episode 04"
+        relationship: supports
+        confidence: corroborated
+      - sourceId: src-fandom-floor2
+        locator:
+          book: 1
+          section: "Timeline"
+        relationship: supports
+        confidence: corroborated
+      - sourceId: src-fandom-b1-summaries
+        locator:
+          book: 1
+          chapter: 30
+        relationship: supports
+        confidence: corroborated
+  - id: F1-POP-004
+    domain: floor-system
+    kind: observation
+    claim:
+      summary: "Exactly 1,292,526 crawlers survived Floor 1 to reach Floor 2."
+      detail: "Population scope: dungeon-wide survivors at Floor 1 collapse (0 d 00 h, Sun Jan 8, 2:30 AM PST). Delivery channel: Explicit System/HUD notice / floor transition reporting."
+    evidence:
+      - sourceId: src-fandom-floor1
+        locator:
+          book: 1
+          section: "Collapse"
+        relationship: supports
+        confidence: confirmed
+      - sourceId: src-fandom-floor2
+        locator:
+          book: 1
+          section: "Overview"
+        relationship: supports
+        confidence: confirmed
+      - sourceId: src-fandom-crawler
+        locator:
+          book: 1
+          section: "Survival Milestones"
+        relationship: supports
+        confidence: confirmed
+  - id: F1-POP-005
+    domain: floor-system
+    kind: observation
+    claim:
+      summary: "Over 700,000 crawlers died specifically at Floor 1 collapse, out of more than 10,000,000 total Floor 1 deaths."
+      detail: "Population scope: dungeon-wide Floor 1 collapseDeaths reported with the explicit bound '> 700,000' at 0 d 00 h collapse, distinct from cumulative Floor 1 mortality ('> 10,000,000' total deaths). Delivery channel: floor collapse reporting / narration."
+    evidence:
+      - sourceId: src-fandom-floor1
+        locator:
+          book: 1
+          section: "Collapse"
+        relationship: supports
+        confidence: corroborated
+      - sourceId: src-fandom-crawler
+        locator:
+          book: 1
+          section: "Survival Milestones"
+        relationship: supports
+        confidence: corroborated
+    unknowns:
+      - exact_integer_collapse_deaths
+      - notification_delivery_unestablished

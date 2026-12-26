@@ -200,6 +200,111 @@
       "url": "https://dungeon-crawler-carl.fandom.com/wiki/Fools_Who_Broke_the_Glass_Quest"
     },
     {
+      "id": "src-fandom-dcw-earth",
+      "kind": "wiki",
+      "trust": "corroborating",
+      "title": "Dungeon Crawler World: Earth | Fandom Wiki",
+      "url": "https://dungeon-crawler-carl.fandom.com/wiki/Dungeon_Crawler_World:_Earth"
+    },
+    {
+      "id": "src-fandom-dcw-episodes",
+      "kind": "wiki",
+      "trust": "corroborating",
+      "title": "Dungeon Crawler World: Earth/Episodes | Fandom Wiki",
+      "url": "https://dungeon-crawler-carl.fandom.com/wiki/Dungeon_Crawler_World:_Earth/Episodes"
+    },
+    {
+      "id": "src-fandom-floor3",
+      "kind": "wiki",
+      "trust": "corroborating",
+      "title": "Third Floor | Fandom Wiki",
+      "url": "https://dungeon-crawler-carl.fandom.com/wiki/Third_Floor"
+    },
+    {
+      "id": "src-fandom-floor4",
+      "kind": "wiki",
+      "trust": "corroborating",
+      "title": "Fourth Floor | Fandom Wiki",
+      "url": "https://dungeon-crawler-carl.fandom.com/wiki/Fourth_Floor"
+    },
+    {
+      "id": "src-fandom-crawler",
+      "kind": "wiki",
+      "trust": "corroborating",
+      "title": "Crawler | Fandom Wiki",
+      "url": "https://dungeon-crawler-carl.fandom.com/wiki/Crawler"
+    },
+    {
+      "id": "src-fandom-carl-f3",
+      "kind": "wiki",
+      "trust": "corroborating",
+      "title": "Carl/Floor 3 | Fandom Wiki",
+      "url": "https://dungeon-crawler-carl.fandom.com/wiki/Carl/Floor_3"
+    },
+    {
+      "id": "src-fandom-donut-f3",
+      "kind": "wiki",
+      "trust": "corroborating",
+      "title": "Donut/Floor 3 | Fandom Wiki",
+      "url": "https://dungeon-crawler-carl.fandom.com/wiki/Donut/Floor_3"
+    },
+    {
+      "id": "src-fandom-leaderboard",
+      "kind": "wiki",
+      "trust": "corroborating",
+      "title": "Leaderboard | Fandom Wiki",
+      "url": "https://dungeon-crawler-carl.fandom.com/wiki/Leaderboard"
+    },
+    {
+      "id": "src-fandom-odette-show",
+      "kind": "wiki",
+      "trust": "corroborating",
+      "title": "Dungeon Crawler After Hours with Odette | Fandom Wiki",
+      "url": "https://dungeon-crawler-carl.fandom.com/wiki/Dungeon_Crawler_After_Hours_with_Odette"
+    },
+    {
+      "id": "src-fandom-danger-zone",
+      "kind": "wiki",
+      "trust": "corroborating",
+      "title": "Danger Zone with Ripper Wonton | Fandom Wiki",
+      "url": "https://dungeon-crawler-carl.fandom.com/wiki/Danger_Zone_with_Ripper_Wonton"
+    },
+    {
+      "id": "src-fandom-vengeance",
+      "kind": "wiki",
+      "trust": "corroborating",
+      "title": "Vengeance of the Daughter | Fandom Wiki",
+      "url": "https://dungeon-crawler-carl.fandom.com/wiki/Vengeance_of_the_Daughter"
+    },
+    {
+      "id": "src-fandom-borant",
+      "kind": "wiki",
+      "trust": "corroborating",
+      "title": "Borant Corporation | Fandom Wiki",
+      "url": "https://dungeon-crawler-carl.fandom.com/wiki/Borant_Corporation"
+    },
+    {
+      "id": "src-fandom-b2-summaries",
+      "kind": "wiki",
+      "trust": "corroborating",
+      "title": "Book 2 Chapter Summaries | Fandom Wiki",
+      "url": "https://dungeon-crawler-carl.fandom.com/wiki/Book_2_Chapter_Summaries"
+    },
+    {
+      "id": "src-parapith-b2",
+      "kind": "fan-compendium",
+      "trust": "candidate",
+      "title": "Parapith Book Summaries — Carl's Doomsday Scenario",
+      "url": "https://parapith.weebly.com/book-summaries/carls-doomsday-scenario"
+    },
+    {
+      "id": "src-abld-quickref",
+      "kind": "editorial",
+      "trust": "corroborating",
+      "title": "Dungeon Crawler Carl Quick Reference Guide | A Book Lover's Digest",
+      "url": "https://www.abookloversdigest.com/post/dungeon-crawler-carl-quick-reference-guide"
+    },
+    {
       "id": "src-dcc-wiki-chat",
       "kind": "wiki",
       "trust": "corroborating",
@@ -1022,6 +1127,37 @@
       "order": 27
     },
     {
+      "id": "evt-f3-broadcast-snapshot-pre-signet",
+      "type": "BroadcastUpdated",
+      "position": {
+        "floor": 3,
+        "book": 2,
+        "chapter": 8
+      },
+      "summary": "At 6 d 23 h remaining on Floor 3, Carl reaches 998.3 Trillion views, 16.5 Trillion followers, and 3 Trillion favorites.",
+      "viewers": 998300000000000,
+      "followers": 16500000000000,
+      "evidence": [
+        {
+          "sourceId": "src-fandom-carl-f3",
+          "locator": {
+            "book": 2,
+            "section": "Ratings"
+          },
+          "confidence": "corroborated"
+        },
+        {
+          "sourceId": "src-fandom-floor3",
+          "locator": {
+            "book": 2,
+            "section": "Timeline"
+          },
+          "confidence": "corroborated"
+        }
+      ],
+      "order": 28
+    },
+    {
       "id": "evt-f3-parasite-ice-cream-consumed",
       "type": "NarrativeEvent",
       "position": {
@@ -1037,7 +1173,7 @@
         }
       ],
       "kind": "other",
-      "order": 28
+      "order": 29
     },
     {
       "id": "evt-f3-parasite-telepathic-link-established",
@@ -1055,7 +1191,7 @@
           "confidence": "confirmed"
         }
       ],
-      "order": 29
+      "order": 30
     },
     {
       "id": "evt-f3-lottery-ticket-custard-consumed",
@@ -1073,7 +1209,7 @@
         }
       ],
       "kind": "other",
-      "order": 30
+      "order": 31
     },
     {
       "id": "evt-f3-heather-custard-healed",
@@ -1095,7 +1231,7 @@
           "confidence": "confirmed"
         }
       ],
-      "order": 31
+      "order": 32
     },
     {
       "id": "evt-f3-wisp-armor-spell-granted",
@@ -1122,7 +1258,7 @@
           "confidence": "corroborated"
         }
       ],
-      "order": 32
+      "order": 33
     },
     {
       "id": "evt-f3-show-must-go-on-completed",
@@ -1150,7 +1286,46 @@
           "confidence": "confirmed"
         }
       ],
-      "order": 33
+      "order": 34
+    },
+    {
+      "id": "evt-f3-vengeance-of-the-daughter",
+      "type": "NarrativeEvent",
+      "kind": "episode-released",
+      "position": {
+        "floor": 3,
+        "book": 2,
+        "chapter": 11
+      },
+      "summary": "Carl and Donut are entangled in Sensation Entertainment's live third-party drama Vengeance of the Daughter on Floor 3 (Book 2, Chapters 6–14), and Carl formally agrees in Chapter 11 to appear on the show on the Sixth Floor.",
+      "evidence": [
+        {
+          "sourceId": "src-fandom-vengeance",
+          "locator": {
+            "book": 2,
+            "chapter": 6,
+            "section": "Season One"
+          },
+          "confidence": "corroborated"
+        },
+        {
+          "sourceId": "src-parapith-b2",
+          "locator": {
+            "book": 2,
+            "chapter": 11
+          },
+          "confidence": "corroborated"
+        },
+        {
+          "sourceId": "src-fandom-dcw-earth",
+          "locator": {
+            "book": 2,
+            "section": "Footage Ownership"
+          },
+          "confidence": "corroborated"
+        }
+      ],
+      "order": 35
     },
     {
       "id": "evt-f3-acute-ears-potion-acquired",
@@ -1175,7 +1350,7 @@
           "confidence": "corroborated"
         }
       ],
-      "order": 34
+      "order": 36
     },
     {
       "id": "evt-f3-fang-caps-acquired",
@@ -1200,7 +1375,7 @@
           "confidence": "corroborated"
         }
       ],
-      "order": 35
+      "order": 37
     },
     {
       "id": "evt-f3-fang-caps-equipped",
@@ -1218,7 +1393,7 @@
           "confidence": "corroborated"
         }
       ],
-      "order": 36
+      "order": 38
     },
     {
       "id": "evt-f3-scroll-of-upgrade-acquired",
@@ -1243,7 +1418,7 @@
           "confidence": "corroborated"
         }
       ],
-      "order": 37
+      "order": 39
     },
     {
       "id": "evt-f3-casino-chip-acquired",
@@ -1268,7 +1443,7 @@
           "confidence": "corroborated"
         }
       ],
-      "order": 38
+      "order": 40
     },
     {
       "id": "evt-f3-scroll-of-upgrade-applied",
@@ -1287,7 +1462,7 @@
           "confidence": "corroborated"
         }
       ],
-      "order": 39
+      "order": 41
     },
     {
       "id": "evt-f3-medium-skyfowl-settlement-reached",
@@ -1308,7 +1483,7 @@
           "confidence": "corroborated"
         }
       ],
-      "order": 40
+      "order": 42
     },
     {
       "id": "evt-f3-magical-pet-carrier-acquired",
@@ -1336,7 +1511,7 @@
           "confidence": "confirmed"
         }
       ],
-      "order": 41
+      "order": 43
     },
     {
       "id": "evt-f3-desperado-club-reached",
@@ -1357,7 +1532,7 @@
           "confidence": "confirmed"
         }
       ],
-      "order": 42
+      "order": 44
     },
     {
       "id": "evt-f3-sex-workers-quest-triggered",
@@ -1381,7 +1556,7 @@
           "confidence": "confirmed"
         }
       ],
-      "order": 43
+      "order": 45
     },
     {
       "id": "evt-f3-achievement-one-quadrillion-views",
@@ -1404,7 +1579,7 @@
         "kind": "achievement",
         "severity": "success"
       },
-      "order": 44
+      "order": 46
     },
     {
       "id": "evt-f3-fan-box-carl-awarded",
@@ -1429,7 +1604,7 @@
           "confidence": "corroborated"
         }
       ],
-      "order": 45
+      "order": 47
     },
     {
       "id": "evt-f3-fan-box-donut-awarded",
@@ -1454,7 +1629,7 @@
           "confidence": "corroborated"
         }
       ],
-      "order": 46
+      "order": 48
     },
     {
       "id": "evt-f3-fan-box-carl-unlocked",
@@ -1472,7 +1647,7 @@
         }
       ],
       "kind": "other",
-      "order": 47
+      "order": 49
     },
     {
       "id": "evt-f3-fan-box-donut-unlocked",
@@ -1490,7 +1665,7 @@
         }
       ],
       "kind": "other",
-      "order": 48
+      "order": 50
     },
     {
       "id": "evt-f3-picture-of-beatrice-acquired",
@@ -1515,7 +1690,7 @@
           "confidence": "corroborated"
         }
       ],
-      "order": 49
+      "order": 51
     },
     {
       "id": "evt-f3-xistera-acquired",
@@ -1540,7 +1715,38 @@
           "confidence": "corroborated"
         }
       ],
-      "order": 50
+      "order": 52
+    },
+    {
+      "id": "evt-f3-danger-zone-appearance",
+      "type": "NarrativeEvent",
+      "kind": "episode-released",
+      "position": {
+        "floor": 3,
+        "book": 2,
+        "chapter": 19
+      },
+      "summary": "Carl and Donut are booked for Danger Zone with Ripper Wonton by Book 2, Chapter 12 and appear live in Chapter 19.",
+      "evidence": [
+        {
+          "sourceId": "src-fandom-danger-zone",
+          "locator": {
+            "book": 2,
+            "chapter": 19,
+            "section": "Floor 3 Episode"
+          },
+          "confidence": "confirmed"
+        },
+        {
+          "sourceId": "src-fandom-b2-summaries",
+          "locator": {
+            "book": 2,
+            "chapter": 19
+          },
+          "confidence": "confirmed"
+        }
+      ],
+      "order": 53
     },
     {
       "id": "evt-f3-katia-joined",
@@ -1561,7 +1767,7 @@
           "confidence": "confirmed"
         }
       ],
-      "order": 51
+      "order": 54
     },
     {
       "id": "evt-f3-magistrate-office-destroyed",
@@ -1582,7 +1788,7 @@
           "confidence": "confirmed"
         }
       ],
-      "order": 52
+      "order": 55
     },
     {
       "id": "evt-f3-achievement-ultimate-extreme-power",
@@ -1608,7 +1814,7 @@
         "kind": "achievement",
         "severity": "success"
       },
-      "order": 53
+      "order": 56
     },
     {
       "id": "evt-f3-sex-workers-quest-completed",
@@ -1639,7 +1845,7 @@
           "confidence": "corroborated"
         }
       ],
-      "order": 54
+      "order": 57
     },
     {
       "id": "evt-f3-fools-who-broke-the-glass",
@@ -1663,7 +1869,7 @@
           "confidence": "confirmed"
         }
       ],
-      "order": 55
+      "order": 58
     },
     {
       "id": "evt-f3-chat-quest-unlocked",
@@ -1706,7 +1912,7 @@
           "confidence": "corroborated"
         }
       ],
-      "order": 56
+      "order": 59
     },
     {
       "id": "evt-f3-sepsis-crown-unequipped",
@@ -1724,7 +1930,7 @@
           "confidence": "corroborated"
         }
       ],
-      "order": 57
+      "order": 60
     },
     {
       "id": "evt-f3-doomsday-scenario-created",
@@ -1756,7 +1962,7 @@
           "confidence": "corroborated"
         }
       ],
-      "order": 58
+      "order": 61
     },
     {
       "id": "evt-f3-wild-magic-potions-autodrunk",
@@ -1774,7 +1980,7 @@
           "confidence": "corroborated"
         }
       ],
-      "order": 59
+      "order": 62
     },
     {
       "id": "evt-f3-remote-detonator-transferred-katia",
@@ -1792,7 +1998,38 @@
           "confidence": "corroborated"
         }
       ],
-      "order": 60
+      "order": 63
+    },
+    {
+      "id": "evt-f3-broadcast-snapshot-pre-descent",
+      "type": "BroadcastUpdated",
+      "position": {
+        "floor": 3,
+        "book": 2,
+        "chapter": 25
+      },
+      "summary": "At 3 d 16 h remaining on Floor 3, Carl reaches 1.9 Quadrillion views, 72 Trillion followers, and 13.1 Trillion favorites.",
+      "viewers": 1900000000000000,
+      "followers": 72000000000000,
+      "evidence": [
+        {
+          "sourceId": "src-fandom-carl-f3",
+          "locator": {
+            "book": 2,
+            "section": "Ratings"
+          },
+          "confidence": "corroborated"
+        },
+        {
+          "sourceId": "src-fandom-floor3",
+          "locator": {
+            "book": 2,
+            "section": "Timeline"
+          },
+          "confidence": "corroborated"
+        }
+      ],
+      "order": 64
     },
     {
       "id": "evt-f3-floor-4-transition",
@@ -1813,7 +2050,7 @@
           "confidence": "corroborated"
         }
       ],
-      "order": 61
+      "order": 65
     },
     {
       "id": "evt-f3-odette-epilogue",
@@ -1834,7 +2071,7 @@
           "confidence": "corroborated"
         }
       ],
-      "order": 62
+      "order": 66
     },
     {
       "id": "evt-f3-fools-who-broke-the-glass-completed",
@@ -1866,7 +2103,7 @@
           "confidence": "corroborated"
         }
       ],
-      "order": 63
+      "order": 67
     },
     {
       "id": "evt-f3-achievement-bandit",
@@ -1892,7 +2129,7 @@
         "kind": "achievement",
         "severity": "success"
       },
-      "order": 64
+      "order": 68
     },
     {
       "id": "evt-f3-quest-boxes-upgraded-celestial",
@@ -1914,7 +2151,7 @@
           "confidence": "corroborated"
         }
       ],
-      "order": 65
+      "order": 69
     },
     {
       "id": "evt-f3-celestial-box-carl-acquired",
@@ -1939,7 +2176,7 @@
           "confidence": "corroborated"
         }
       ],
-      "order": 66
+      "order": 70
     },
     {
       "id": "evt-f3-celestial-box-quan-ch-acquired",
@@ -1957,7 +2194,7 @@
           "confidence": "confirmed"
         }
       ],
-      "order": 67
+      "order": 71
     },
     {
       "id": "evt-f3-celestial-box-quan-ch-opened",
@@ -1975,7 +2212,7 @@
           "confidence": "confirmed"
         }
       ],
-      "order": 68
+      "order": 72
     },
     {
       "id": "evt-f3-celestial-boxes-vetoed",
@@ -1993,7 +2230,7 @@
           "confidence": "corroborated"
         }
       ],
-      "order": 69
+      "order": 73
     },
     {
       "id": "evt-f3-carl-level-27",
@@ -2011,7 +2248,7 @@
           "confidence": "confirmed"
         }
       ],
-      "order": 70
+      "order": 74
     }
   ]
 }

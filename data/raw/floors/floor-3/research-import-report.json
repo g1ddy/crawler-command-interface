@@ -1,0 +1,716 @@
+{
+  "schemaVersion": "crawler-import-report/v1",
+  "storyId": "dcc",
+  "floor": 3,
+  "summary": {
+    "inputClaims": {
+      "total": 14,
+      "event": 7,
+      "observation": 7,
+      "state": 0
+    },
+    "unknowns": {
+      "total": 10,
+      "event": 5,
+      "observation": 5,
+      "state": 0,
+      "unresolved": 10
+    },
+    "generatedStubs": {
+      "events": 2,
+      "observations": 4,
+      "eventsByType": {
+        "unset": 2
+      },
+      "observationsByKind": {
+        "broadcast-metrics": 3,
+        "floor-metrics": 1
+      }
+    },
+    "reusedRecords": {
+      "events": 0,
+      "observations": 0
+    },
+    "manualMappings": {
+      "events": 0,
+      "observations": 4,
+      "eventsByType": {},
+      "observationsByKind": {
+        "broadcast-metrics": 3,
+        "floor-metrics": 1
+      },
+      "observationOutcomes": {
+        "success": 4,
+        "unresolved": 2
+      }
+    },
+    "dispositions": {
+      "promote": 8,
+      "review": 0,
+      "ledger_only": 6,
+      "missing": 0,
+      "invalid": 0
+    },
+    "outcomes": {
+      "compiled": 6,
+      "reused": 0,
+      "unresolved": 0,
+      "rejected": 2,
+      "not_applicable": 6
+    },
+    "diagnostics": {
+      "total": 2,
+      "byCode": {
+        "INVALID_ANCHOR": 2
+      }
+    }
+  },
+  "unknowns": [
+    {
+      "claimId": "F3-BC-005",
+      "claimKind": "event",
+      "index": 0,
+      "text": "exact_chapter_locator",
+      "status": "unresolved"
+    },
+    {
+      "claimId": "F3-BC-007",
+      "claimKind": "observation",
+      "index": 0,
+      "text": "donut_exact_viewers_floor_3",
+      "status": "unresolved"
+    },
+    {
+      "claimId": "F3-BC-007",
+      "claimKind": "observation",
+      "index": 1,
+      "text": "donut_exact_followers_floor_3",
+      "status": "unresolved"
+    },
+    {
+      "claimId": "F3-BC-007",
+      "claimKind": "observation",
+      "index": 2,
+      "text": "donut_exact_favorites_floor_3",
+      "status": "unresolved"
+    },
+    {
+      "claimId": "F3-BC-008",
+      "claimKind": "event",
+      "index": 0,
+      "text": "exact_chapter_locator",
+      "status": "unresolved"
+    },
+    {
+      "claimId": "F3-BC-008",
+      "claimKind": "event",
+      "index": 1,
+      "text": "notification_delivery_unestablished",
+      "status": "unresolved"
+    },
+    {
+      "claimId": "F3-BC-010",
+      "claimKind": "event",
+      "index": 0,
+      "text": "exact_acceptance_dialogue_ch_12",
+      "status": "unresolved"
+    },
+    {
+      "claimId": "F3-BC-011",
+      "claimKind": "event",
+      "index": 0,
+      "text": "notification_delivery_unestablished",
+      "status": "unresolved"
+    },
+    {
+      "claimId": "F3-POP-001",
+      "claimKind": "observation",
+      "index": 0,
+      "text": "floor_3_collapse_instant_deaths",
+      "status": "unresolved"
+    },
+    {
+      "claimId": "F3-POP-001",
+      "claimKind": "observation",
+      "index": 1,
+      "text": "floor_3_total_boss_kills",
+      "status": "unresolved"
+    }
+  ],
+  "eventStubs": [
+    {
+      "claimId": "F3-BC-004",
+      "recordId": "evt-f3-research-f3-bc-004",
+      "typePopulated": false
+    },
+    {
+      "claimId": "F3-BC-010",
+      "recordId": "evt-f3-research-f3-bc-010",
+      "typePopulated": false
+    }
+  ],
+  "observationStubs": [
+    {
+      "claimId": "F3-BC-001",
+      "recordId": "obs-f3-research-f3-bc-001",
+      "kind": "broadcast-metrics",
+      "eventId": "evt-f3-entered",
+      "outcome": "compiled"
+    },
+    {
+      "claimId": "F3-BC-006",
+      "recordId": "obs-f3-research-f3-bc-006",
+      "kind": "broadcast-metrics",
+      "eventId": "evt-f3-achievement-one-quadrillion-views",
+      "outcome": "compiled"
+    },
+    {
+      "claimId": "F3-POP-001",
+      "recordId": "obs-f3-research-f3-pop-001",
+      "kind": "floor-metrics",
+      "eventId": "evt-f3-floor-4-transition",
+      "outcome": "compiled"
+    },
+    {
+      "claimId": "F3-LB-001",
+      "recordId": "obs-f3-research-f3-lb-001",
+      "kind": "broadcast-metrics",
+      "eventId": "evt-f3-odette-epilogue",
+      "outcome": "compiled"
+    }
+  ],
+  "manualMappings": {
+    "events": [],
+    "observations": [
+      {
+        "claimId": "F3-BC-001",
+        "recordId": "obs-f3-research-f3-bc-001",
+        "mappedKind": "broadcast-metrics",
+        "outcome": "success"
+      },
+      {
+        "claimId": "F3-BC-003",
+        "mappedKind": "broadcast-metrics",
+        "outcome": "unresolved"
+      },
+      {
+        "claimId": "F3-BC-006",
+        "recordId": "obs-f3-research-f3-bc-006",
+        "mappedKind": "broadcast-metrics",
+        "outcome": "success"
+      },
+      {
+        "claimId": "F3-BC-009",
+        "mappedKind": "broadcast-metrics",
+        "outcome": "unresolved"
+      },
+      {
+        "claimId": "F3-POP-001",
+        "recordId": "obs-f3-research-f3-pop-001",
+        "mappedKind": "floor-metrics",
+        "outcome": "success"
+      },
+      {
+        "claimId": "F3-LB-001",
+        "recordId": "obs-f3-research-f3-lb-001",
+        "mappedKind": "broadcast-metrics",
+        "outcome": "success"
+      }
+    ]
+  },
+  "dispositions": {
+    "promote": [
+      "F3-BC-001",
+      "F3-BC-003",
+      "F3-BC-004",
+      "F3-BC-006",
+      "F3-BC-009",
+      "F3-BC-010",
+      "F3-POP-001",
+      "F3-LB-001"
+    ],
+    "review": [],
+    "ledger_only": [
+      "F3-BC-002",
+      "F3-BC-005",
+      "F3-BC-007",
+      "F3-BC-008",
+      "F3-BC-011",
+      "F3-BC-012"
+    ],
+    "missing": [],
+    "invalid": []
+  },
+  "outcomes": {
+    "compiled": [
+      "F3-BC-001",
+      "F3-BC-004",
+      "F3-BC-006",
+      "F3-BC-010",
+      "F3-POP-001",
+      "F3-LB-001"
+    ],
+    "reused": [],
+    "unresolved": [],
+    "rejected": [
+      "F3-BC-003",
+      "F3-BC-009"
+    ],
+    "not_applicable": [
+      "F3-BC-002",
+      "F3-BC-005",
+      "F3-BC-007",
+      "F3-BC-008",
+      "F3-BC-011",
+      "F3-BC-012"
+    ]
+  },
+  "diagnostics": [
+    {
+      "code": "INVALID_ANCHOR",
+      "message": "Anchor claim ID \"F3-BC-003\" is not an event claim.",
+      "claimId": "F3-BC-003"
+    },
+    {
+      "code": "INVALID_ANCHOR",
+      "message": "Anchor claim ID \"F3-BC-009\" is not an event claim.",
+      "claimId": "F3-BC-009"
+    }
+  ],
+  "claims": [
+    {
+      "id": "F3-BC-001",
+      "kind": "observation",
+      "disposition": "promote",
+      "outcome": "compiled",
+      "recordId": "obs-f3-research-f3-bc-001",
+      "outputKind": "broadcast-metrics",
+      "evidence": [
+        {
+          "sourceId": "src-fandom-carl-f3",
+          "locator": {
+            "book": 2,
+            "section": "Ratings"
+          },
+          "relationship": "supports",
+          "confidence": "corroborated"
+        },
+        {
+          "sourceId": "src-fandom-floor3",
+          "locator": {
+            "book": 2,
+            "section": "Timeline"
+          },
+          "relationship": "supports",
+          "confidence": "corroborated"
+        }
+      ]
+    },
+    {
+      "id": "F3-BC-002",
+      "kind": "event",
+      "disposition": "ledger_only",
+      "outcome": "not_applicable",
+      "evidence": [
+        {
+          "sourceId": "src-fandom-dcw-episodes",
+          "locator": {
+            "book": 2,
+            "section": "Episode 09"
+          },
+          "relationship": "supports",
+          "confidence": "corroborated",
+          "note": "Chapter locator conflict: Book 2 Chapter Summaries and Parapith place Episode 09 in Book 2 Chapter 7 (consistent with 7 d 00 h before Carl's Ch. 8 capture), whereas Dungeon Crawler World: Earth/Episodes cites Chapter 11/14."
+        },
+        {
+          "sourceId": "src-fandom-b2-summaries",
+          "locator": {
+            "book": 2,
+            "chapter": 7
+          },
+          "relationship": "supports",
+          "confidence": "corroborated"
+        },
+        {
+          "sourceId": "src-fandom-floor3",
+          "locator": {
+            "book": 2,
+            "section": "Timeline"
+          },
+          "relationship": "supports",
+          "confidence": "corroborated"
+        },
+        {
+          "sourceId": "src-fandom-crawler",
+          "locator": {
+            "book": 2,
+            "section": "Race Selection"
+          },
+          "relationship": "supports",
+          "confidence": "corroborated"
+        }
+      ]
+    },
+    {
+      "id": "F3-BC-003",
+      "kind": "observation",
+      "disposition": "promote",
+      "outcome": "rejected",
+      "outputKind": "broadcast-metrics",
+      "evidence": [
+        {
+          "sourceId": "src-fandom-carl-f3",
+          "locator": {
+            "book": 2,
+            "section": "Ratings"
+          },
+          "relationship": "supports",
+          "confidence": "corroborated"
+        },
+        {
+          "sourceId": "src-fandom-floor3",
+          "locator": {
+            "book": 2,
+            "section": "Timeline"
+          },
+          "relationship": "supports",
+          "confidence": "corroborated"
+        }
+      ]
+    },
+    {
+      "id": "F3-BC-004",
+      "kind": "event",
+      "disposition": "promote",
+      "outcome": "compiled",
+      "recordId": "evt-f3-research-f3-bc-004",
+      "evidence": [
+        {
+          "sourceId": "src-fandom-vengeance",
+          "locator": {
+            "book": 2,
+            "chapter": 6,
+            "section": "Season One"
+          },
+          "relationship": "supports",
+          "confidence": "corroborated"
+        },
+        {
+          "sourceId": "src-parapith-b2",
+          "locator": {
+            "book": 2,
+            "chapter": 11
+          },
+          "relationship": "supports",
+          "confidence": "corroborated"
+        },
+        {
+          "sourceId": "src-fandom-dcw-earth",
+          "locator": {
+            "book": 2,
+            "section": "Footage Ownership"
+          },
+          "relationship": "supports",
+          "confidence": "corroborated"
+        }
+      ]
+    },
+    {
+      "id": "F3-BC-005",
+      "kind": "event",
+      "disposition": "ledger_only",
+      "outcome": "not_applicable",
+      "evidence": [
+        {
+          "sourceId": "src-fandom-dcw-episodes",
+          "locator": {
+            "book": 2,
+            "section": "Episode 10"
+          },
+          "relationship": "supports",
+          "confidence": "corroborated"
+        }
+      ]
+    },
+    {
+      "id": "F3-BC-006",
+      "kind": "observation",
+      "disposition": "promote",
+      "outcome": "compiled",
+      "recordId": "obs-f3-research-f3-bc-006",
+      "outputKind": "broadcast-metrics",
+      "evidence": [
+        {
+          "sourceId": "src-fandom-carl-f3",
+          "locator": {
+            "book": 2,
+            "section": "Ratings"
+          },
+          "relationship": "supports",
+          "confidence": "corroborated"
+        },
+        {
+          "sourceId": "src-fandom-floor3",
+          "locator": {
+            "book": 2,
+            "section": "Timeline"
+          },
+          "relationship": "supports",
+          "confidence": "corroborated"
+        }
+      ]
+    },
+    {
+      "id": "F3-BC-007",
+      "kind": "observation",
+      "disposition": "ledger_only",
+      "outcome": "not_applicable",
+      "evidence": [
+        {
+          "sourceId": "src-fandom-floor3",
+          "locator": {
+            "book": 2,
+            "section": "Achievements"
+          },
+          "relationship": "supports",
+          "confidence": "corroborated"
+        },
+        {
+          "sourceId": "src-fandom-b2-summaries",
+          "locator": {
+            "book": 2,
+            "section": "Floor 3"
+          },
+          "relationship": "supports",
+          "confidence": "corroborated"
+        },
+        {
+          "sourceId": "src-fandom-donut-f3",
+          "locator": {
+            "book": 2,
+            "section": "Overview"
+          },
+          "relationship": "supports",
+          "confidence": "corroborated"
+        }
+      ]
+    },
+    {
+      "id": "F3-BC-008",
+      "kind": "event",
+      "disposition": "ledger_only",
+      "outcome": "not_applicable",
+      "evidence": [
+        {
+          "sourceId": "src-fandom-dcw-episodes",
+          "locator": {
+            "book": 2,
+            "section": "Episode 11"
+          },
+          "relationship": "supports",
+          "confidence": "corroborated"
+        }
+      ]
+    },
+    {
+      "id": "F3-BC-009",
+      "kind": "observation",
+      "disposition": "promote",
+      "outcome": "rejected",
+      "outputKind": "broadcast-metrics",
+      "evidence": [
+        {
+          "sourceId": "src-fandom-carl-f3",
+          "locator": {
+            "book": 2,
+            "section": "Ratings"
+          },
+          "relationship": "supports",
+          "confidence": "corroborated"
+        },
+        {
+          "sourceId": "src-fandom-floor3",
+          "locator": {
+            "book": 2,
+            "section": "Timeline"
+          },
+          "relationship": "supports",
+          "confidence": "corroborated"
+        }
+      ]
+    },
+    {
+      "id": "F3-BC-010",
+      "kind": "event",
+      "disposition": "promote",
+      "outcome": "compiled",
+      "recordId": "evt-f3-research-f3-bc-010",
+      "evidence": [
+        {
+          "sourceId": "src-fandom-danger-zone",
+          "locator": {
+            "book": 2,
+            "chapter": 19,
+            "section": "Floor 3 Episode"
+          },
+          "relationship": "supports",
+          "confidence": "confirmed"
+        },
+        {
+          "sourceId": "src-fandom-b2-summaries",
+          "locator": {
+            "book": 2,
+            "chapter": 19
+          },
+          "relationship": "supports",
+          "confidence": "confirmed"
+        }
+      ]
+    },
+    {
+      "id": "F3-BC-011",
+      "kind": "event",
+      "disposition": "ledger_only",
+      "outcome": "not_applicable",
+      "evidence": [
+        {
+          "sourceId": "src-fandom-b2-summaries",
+          "locator": {
+            "book": 2,
+            "chapter": 21
+          },
+          "relationship": "supports",
+          "confidence": "corroborated"
+        },
+        {
+          "sourceId": "src-fandom-dcw-episodes",
+          "locator": {
+            "book": 2,
+            "section": "Episode 13"
+          },
+          "relationship": "supports",
+          "confidence": "corroborated"
+        }
+      ]
+    },
+    {
+      "id": "F3-POP-001",
+      "kind": "observation",
+      "disposition": "promote",
+      "outcome": "compiled",
+      "recordId": "obs-f3-research-f3-pop-001",
+      "outputKind": "floor-metrics",
+      "evidence": [
+        {
+          "sourceId": "src-fandom-floor3",
+          "locator": {
+            "book": 2,
+            "section": "Collapse"
+          },
+          "relationship": "supports",
+          "confidence": "corroborated",
+          "note": "Calendar date overlap: Second Floor ends Sat Jan 14, whereas Third Floor lists Jan 13–22 and Fourth Floor starts Jan 21 (likely reflecting early-descent vs. collapse timing)."
+        },
+        {
+          "sourceId": "src-fandom-floor4",
+          "locator": {
+            "book": 3,
+            "section": "Overview"
+          },
+          "relationship": "supports",
+          "confidence": "corroborated"
+        },
+        {
+          "sourceId": "src-fandom-crawler",
+          "locator": {
+            "book": 2,
+            "section": "Survival Milestones"
+          },
+          "relationship": "supports",
+          "confidence": "corroborated"
+        }
+      ]
+    },
+    {
+      "id": "F3-BC-012",
+      "kind": "event",
+      "disposition": "ledger_only",
+      "outcome": "not_applicable",
+      "evidence": [
+        {
+          "sourceId": "src-fandom-odette-show",
+          "locator": {
+            "book": 2,
+            "section": "End of Floor 3"
+          },
+          "relationship": "supports",
+          "confidence": "confirmed"
+        },
+        {
+          "sourceId": "src-fandom-b2-summaries",
+          "locator": {
+            "book": 2,
+            "section": "Epilogue"
+          },
+          "relationship": "supports",
+          "confidence": "confirmed"
+        },
+        {
+          "sourceId": "src-fandom-borant",
+          "locator": {
+            "book": 2,
+            "section": "Floor 3 Quest-Upgrade Patch"
+          },
+          "relationship": "supports",
+          "confidence": "corroborated"
+        }
+      ]
+    },
+    {
+      "id": "F3-LB-001",
+      "kind": "observation",
+      "disposition": "promote",
+      "outcome": "compiled",
+      "recordId": "obs-f3-research-f3-lb-001",
+      "outputKind": "broadcast-metrics",
+      "evidence": [
+        {
+          "sourceId": "src-fandom-leaderboard",
+          "locator": {
+            "book": 2,
+            "section": "Leaked Draft Leaderboard"
+          },
+          "relationship": "supports",
+          "confidence": "corroborated"
+        },
+        {
+          "sourceId": "src-fandom-carl-f3",
+          "locator": {
+            "book": 2,
+            "section": "Leaderboard"
+          },
+          "relationship": "supports",
+          "confidence": "corroborated"
+        },
+        {
+          "sourceId": "src-fandom-donut-f3",
+          "locator": {
+            "book": 2,
+            "section": "Leaderboard"
+          },
+          "relationship": "supports",
+          "confidence": "corroborated"
+        },
+        {
+          "sourceId": "src-abld-quickref",
+          "locator": {
+            "book": 2,
+            "section": "Character Levels"
+          },
+          "relationship": "supports",
+          "confidence": "confirmed"
+        }
+      ]
+    }
+  ]
+}

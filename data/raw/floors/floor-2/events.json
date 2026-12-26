@@ -133,6 +133,35 @@
     ]
   },
   {
+    "id": "evt-f2-broadcast-snapshot-early",
+    "type": "BroadcastUpdated",
+    "position": {
+      "floor": 2,
+      "book": 1
+    },
+    "summary": "At 5 d 10 h remaining on Floor 2, Carl reaches 69 Billion views, 635 Million followers, and 149 Million favorites.",
+    "viewers": 69000000000,
+    "followers": 635000000,
+    "evidence": [
+      {
+        "sourceId": "src-fandom-carl-f2",
+        "locator": {
+          "book": 1,
+          "section": "Ratings"
+        },
+        "confidence": "corroborated"
+      },
+      {
+        "sourceId": "src-fandom-ratings",
+        "locator": {
+          "book": 1,
+          "section": "Ratings Menu"
+        },
+        "confidence": "corroborated"
+      }
+    ]
+  },
+  {
     "id": "evt-f2-crawlers-1033992",
     "type": "NarrativeEvent",
     "kind": "other",
@@ -1155,6 +1184,42 @@
         "sourceId": "src-wiki-carl-floor-2",
         "locator": {
           "section": "Floor Exit"
+        },
+        "confidence": "corroborated"
+      }
+    ]
+  },
+  {
+    "id": "evt-f2-odette-epilogue",
+    "type": "NarrativeEvent",
+    "kind": "episode-released",
+    "position": {
+      "floor": 2,
+      "book": 1
+    },
+    "summary": "Carl, Donut, and Mongo make their second appearance on Dungeon Crawler After Hours with Odette at the end of Floor 2 (Book 1, Epilogue).",
+    "evidence": [
+      {
+        "sourceId": "src-fandom-odette-show",
+        "locator": {
+          "book": 1,
+          "section": "End of Floor 2"
+        },
+        "confidence": "confirmed"
+      },
+      {
+        "sourceId": "src-fandom-b1-summaries",
+        "locator": {
+          "book": 1,
+          "section": "Epilogue"
+        },
+        "confidence": "confirmed"
+      },
+      {
+        "sourceId": "src-fandom-odette",
+        "locator": {
+          "book": 1,
+          "section": "Book 1 Epilogue"
         },
         "confidence": "corroborated"
       }

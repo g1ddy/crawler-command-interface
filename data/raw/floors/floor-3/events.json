@@ -609,6 +609,36 @@
     ]
   },
   {
+    "id": "evt-f3-broadcast-snapshot-pre-signet",
+    "type": "BroadcastUpdated",
+    "position": {
+      "floor": 3,
+      "book": 2,
+      "chapter": 8
+    },
+    "summary": "At 6 d 23 h remaining on Floor 3, Carl reaches 998.3 Trillion views, 16.5 Trillion followers, and 3 Trillion favorites.",
+    "viewers": 998300000000000,
+    "followers": 16500000000000,
+    "evidence": [
+      {
+        "sourceId": "src-fandom-carl-f3",
+        "locator": {
+          "book": 2,
+          "section": "Ratings"
+        },
+        "confidence": "corroborated"
+      },
+      {
+        "sourceId": "src-fandom-floor3",
+        "locator": {
+          "book": 2,
+          "section": "Timeline"
+        },
+        "confidence": "corroborated"
+      }
+    ]
+  },
+  {
     "id": "evt-f3-parasite-ice-cream-consumed",
     "type": "NarrativeEvent",
     "position": {
@@ -730,6 +760,44 @@
       {
         "sourceId": "src-wiki-carl-f3",
         "confidence": "confirmed"
+      }
+    ]
+  },
+  {
+    "id": "evt-f3-vengeance-of-the-daughter",
+    "type": "NarrativeEvent",
+    "kind": "episode-released",
+    "position": {
+      "floor": 3,
+      "book": 2,
+      "chapter": 11
+    },
+    "summary": "Carl and Donut are entangled in Sensation Entertainment's live third-party drama Vengeance of the Daughter on Floor 3 (Book 2, Chapters 6–14), and Carl formally agrees in Chapter 11 to appear on the show on the Sixth Floor.",
+    "evidence": [
+      {
+        "sourceId": "src-fandom-vengeance",
+        "locator": {
+          "book": 2,
+          "chapter": 6,
+          "section": "Season One"
+        },
+        "confidence": "corroborated"
+      },
+      {
+        "sourceId": "src-parapith-b2",
+        "locator": {
+          "book": 2,
+          "chapter": 11
+        },
+        "confidence": "corroborated"
+      },
+      {
+        "sourceId": "src-fandom-dcw-earth",
+        "locator": {
+          "book": 2,
+          "section": "Footage Ownership"
+        },
+        "confidence": "corroborated"
       }
     ]
   },
@@ -1107,6 +1175,36 @@
     ]
   },
   {
+    "id": "evt-f3-danger-zone-appearance",
+    "type": "NarrativeEvent",
+    "kind": "episode-released",
+    "position": {
+      "floor": 3,
+      "book": 2,
+      "chapter": 19
+    },
+    "summary": "Carl and Donut are booked for Danger Zone with Ripper Wonton by Book 2, Chapter 12 and appear live in Chapter 19.",
+    "evidence": [
+      {
+        "sourceId": "src-fandom-danger-zone",
+        "locator": {
+          "book": 2,
+          "chapter": 19,
+          "section": "Floor 3 Episode"
+        },
+        "confidence": "confirmed"
+      },
+      {
+        "sourceId": "src-fandom-b2-summaries",
+        "locator": {
+          "book": 2,
+          "chapter": 19
+        },
+        "confidence": "confirmed"
+      }
+    ]
+  },
+  {
     "id": "evt-f3-katia-joined",
     "type": "NarrativeEvent",
     "kind": "party-changed",
@@ -1344,6 +1442,36 @@
     "evidence": [
       {
         "sourceId": "src-sparknotes-ch-f2a6829f",
+        "confidence": "corroborated"
+      }
+    ]
+  },
+  {
+    "id": "evt-f3-broadcast-snapshot-pre-descent",
+    "type": "BroadcastUpdated",
+    "position": {
+      "floor": 3,
+      "book": 2,
+      "chapter": 25
+    },
+    "summary": "At 3 d 16 h remaining on Floor 3, Carl reaches 1.9 Quadrillion views, 72 Trillion followers, and 13.1 Trillion favorites.",
+    "viewers": 1900000000000000,
+    "followers": 72000000000000,
+    "evidence": [
+      {
+        "sourceId": "src-fandom-carl-f3",
+        "locator": {
+          "book": 2,
+          "section": "Ratings"
+        },
+        "confidence": "corroborated"
+      },
+      {
+        "sourceId": "src-fandom-floor3",
+        "locator": {
+          "book": 2,
+          "section": "Timeline"
+        },
         "confidence": "corroborated"
       }
     ]

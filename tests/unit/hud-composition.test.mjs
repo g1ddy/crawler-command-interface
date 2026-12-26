@@ -50,7 +50,7 @@ test("deriveHudComposition compiles renderer-neutral model for initial live stat
 test("persistent level follows selected-sequence source observations without leaking future levels", () => {
   const rawTimeline = JSON.parse(fs.readFileSync("data/compiled-timeline.json", "utf8"));
   const level13Event = rawTimeline.events.find((event) => event.id === "evt-f2-level-13");
-  assert.ok(level13Event, "evt-f2-level-13 must exist in compiled timeline");
+  assert.ok(level13Event, "evt-f2-level-13 exists in compiled timeline");
 
   const beforeLevel13 = level13Event.sequence - 1;
   const atLevel13 = level13Event.sequence;
@@ -155,6 +155,11 @@ test("feature presentation preserves not-established party state and not-establi
 
 test("integration: deriveHudComposition with derivePetPresentationSummary across promoted timeline sequences", () => {
   const rawTimeline = JSON.parse(fs.readFileSync("data/compiled-timeline.json", "utf8"));
+  const seqAcquired = rawTimeline.events.find((e) => e.id === "evt-f2-mongo-acquired")?.sequence;
+  const seqHostility = rawTimeline.events.find((e) => e.id === "evt-f2-mongo-hostility-changed")?.sequence;
+  const seqBonded = rawTimeline.events.find((e) => e.id === "evt-f2-mongo-bonded")?.sequence;
+  assert.ok(seqAcquired && seqHostility && seqBonded, "Mongo lifecycle events exist in compiled timeline");
+  const seqAfterBonded = seqBonded + 1;
 
   // 1. Seq 1: Pre-acquisition state (replay mode)
   const state1 = projectState(rawTimeline, 1);
@@ -177,17 +182,6 @@ test("integration: deriveHudComposition with derivePetPresentationSummary across
   assert.equal(comp1.pet?.hasPets, false);
   assert.equal(comp1.pet?.semantics.status, "not-established");
   assert.equal(comp1.pet?.primaryPet, undefined);
-
-  const seqById = (id) => {
-    const event = rawTimeline.events.find((e) => e.id === id);
-    assert.ok(event, `${id} must exist in compiled timeline`);
-    return event.sequence;
-  };
-  const seqAcquired = seqById("evt-f2-mongo-acquired");
-  const seqHostility = seqById("evt-f2-mongo-hostility-changed");
-  const seqBonded = seqById("evt-f2-mongo-bonded");
-  const seqAfterBonded = seqBonded + 1;
-  const seqFloor3Entry = seqById("evt-f3-entered");
 
   // 2. PetAcquired (historical replay vs live transition)
   const state116 = projectState(rawTimeline, seqAcquired);
@@ -297,6 +291,8 @@ test("integration: deriveHudComposition with derivePetPresentationSummary across
 
   // 6. Floor 3 Entry (evt-f3-entered)
   // Mongo persists as bonded from Floor 2 across the floor descent boundary
+  const seqFloor3Entry = rawTimeline.events.find((e) => e.id === "evt-f3-entered")?.sequence;
+  assert.ok(seqFloor3Entry, "evt-f3-entered exists in compiled timeline");
   const state124 = projectState(rawTimeline, seqFloor3Entry);
   const obs124 = projectObservations(rawTimeline, seqFloor3Entry);
   const petSummary124 = derivePetPresentationSummary({
