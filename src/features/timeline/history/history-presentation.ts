@@ -1,5 +1,6 @@
 import {
   formatSequencePosition,
+  getEventNarrativeKind,
   narrativeEventsAtOrBefore,
 } from "../../../../app/domain/narrative-presentation.ts";
 import type { CrawlerEvent, TimelineSource } from "../../../../app/domain/types.ts";
@@ -46,11 +47,12 @@ export function deriveTimelineHistoryPresentation({
   const entries: DerivedTimelineHistoryEntry[] = narrativeEvents.toReversed().map((event) => {
     const evidenceList = Array.isArray(event.evidence) ? event.evidence : [];
     const entityList = Array.isArray(event.entities) ? (event.entities as string[]) : [];
+    const eventKind = getEventNarrativeKind(event) ?? "other";
 
     return {
       sequence: event.sequence,
-      kind: String(event.kind),
-      isTerminal: event.kind === "floor-collapsed",
+      kind: eventKind,
+      isTerminal: eventKind === "floor-collapsed",
       summary: event.summary,
       entitiesLabel: entityList.length > 0 ? `Entities: ${entityList.join(", ")}` : undefined,
       positionLabel: formatSequencePosition(event.position, evidenceList),

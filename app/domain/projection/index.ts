@@ -15,6 +15,7 @@ import {
 import {
   applyAttributeModified,
   applyConditionChanged,
+  applyCrawlerRegistered,
   applyEffectApplied,
   applyEffectExpired,
   applyLevelChanged,
@@ -84,6 +85,7 @@ const eventReducers: Record<ProjectedEventType, EventReducer> = {
   AchievementUnlocked: (state, event, sequence) => applyAchievementUnlocked(state, event, sequence),
   PermanentEntitlementGranted: (state, event) => applyPermanentEntitlementGranted(state, event),
   AttributeModified: (state, event, sequence) => applyAttributeModified(state, event, sequence),
+  CrawlerRegistered: (state, event) => applyCrawlerRegistered(state, event),
   LevelChanged: (state, event, sequence) => applyLevelChanged(state, event, sequence),
   RaceClassSelected: (state, event) => applyRaceClassSelected(state, event),
   XPChanged: (state, event, sequence) => applyXPChanged(state, event, sequence),

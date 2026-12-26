@@ -30,8 +30,18 @@ export function getNarrativePresentation(kind: NarrativeEventKind | string | und
   return presentations[kind as NarrativeEventKind] ?? presentations.other;
 }
 
+export function getEventNarrativeKind(event: CrawlerEvent): NarrativeEventKind | undefined {
+  if (event.type === 'NarrativeEvent') {
+    return (event.kind as NarrativeEventKind | undefined) ?? 'other';
+  }
+  if (event.type === 'CrawlerRegistered') {
+    return (event.kind as NarrativeEventKind | undefined) ?? 'floor-entered';
+  }
+  return undefined;
+}
+
 export function isNarrativeEvent(event: CrawlerEvent): boolean {
-  return event.type === 'NarrativeEvent';
+  return getEventNarrativeKind(event) !== undefined;
 }
 
 function eventMatchesReplayScope(event: CrawlerEvent, sequence: number, floor: number | 'all'): boolean {
@@ -44,10 +54,11 @@ export function narrativeEventsAtOrBefore(
   floor: number | 'all',
   kind?: NarrativeEventKind,
 ): CrawlerEvent[] {
-  return events.filter((event) =>
-    isNarrativeEvent(event) && eventMatchesReplayScope(event, sequence, floor) &&
-    (!kind || event.kind === kind)
-  ).sort((a, b) => a.sequence - b.sequence);
+  return events.filter((event) => {
+    const eventKind = getEventNarrativeKind(event);
+    return eventKind !== undefined && eventMatchesReplayScope(event, sequence, floor) &&
+      (!kind || eventKind === kind);
+  }).sort((a, b) => a.sequence - b.sequence);
 }
 
 export function genericEventsAtOrBefore(

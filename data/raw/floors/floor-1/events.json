@@ -20,14 +20,17 @@
   },
   {
     "id": "evt-f1-entered",
-    "type": "NarrativeEvent",
-    "kind": "floor-entered",
+    "type": "CrawlerRegistered",
+    "crawlerId": "crawler-carl",
+    "name": "Carl",
+    "crawlerNumber": "4,122",
+    "race": "Human",
     "position": {
       "floor": 1,
       "book": 1,
       "chapter": 1
     },
-    "summary": "Carl and Donut enter the First Floor as the 4,119th and 4,122nd crawlers.",
+    "summary": "Carl and Donut enter the First Floor as the 4,122nd and 4,119th crawlers.",
     "evidence": [
       {
         "sourceId": "src-book-1",

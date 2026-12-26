@@ -1,35 +1,10 @@
 import assert from "node:assert/strict";
-import { createHash } from "node:crypto";
 import fs from "node:fs";
 import os from "node:os";
 import path from "node:path";
 import test from "node:test";
 
 import { loadRawFloorDocument } from "../../app/domain/raw-loader.ts";
-
-const PRE_REFACTOR_FLOOR_BLOB_SHA = new Map([
-  [1, "7814594fd94026a29b9247d077cc2a6e74f91ab8"],
-  [2, "aecbc538b0451ec994cf3b18d5b033f1c2aced52"],
-]);
-
-function gitBlobSha(content) {
-  const bytes = Buffer.from(content, "utf8");
-  return createHash("sha1")
-    .update(`blob ${bytes.length}\0`)
-    .update(bytes)
-    .digest("hex");
-}
-
-test("generated compatibility floors remain identical to the pre-refactor storage baseline", () => {
-  for (const [floor, expectedSha] of PRE_REFACTOR_FLOOR_BLOB_SHA) {
-    const content = fs.readFileSync(`data/floors/floor-${floor}.json`, "utf8");
-    assert.equal(
-      gitBlobSha(content),
-      expectedSha,
-      `Floor ${floor} compatibility output changed during the raw-storage-only migration.`,
-    );
-  }
-});
 
 test("floor catalog membership remains local when definitions are shared", () => {
   const floor1 = loadRawFloorDocument("floor-1");

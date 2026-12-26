@@ -10,9 +10,10 @@ import { projectState, projectObservations, projectCountdownState } from "../../
 // Frozen from the pre-#140 base commit (8e28a22) using the historical compiler output
 // and historical projector. Generated timestamps are excluded from the timeline hash.
 // Note: These hashes act as the approved semantic timeline and replay-projection baselines
-// after removing the fabricated initial crawler identity in PR #302.
-const SEMANTIC_TIMELINE_HASH = "30da156e3d49182cbc313aa02374a486cbc907969be925829b9ecc664f9e880c";
-const REPLAY_PROJECTION_HASH = "c8e9f6cabcd6f05d45e34f9b6a97613f45427c7152ac650ea2f9b0bf998909a3";
+// after removing the fabricated initial crawler identity in PR #302 and adding sourced
+// Floor 1 crawler registration (CrawlerRegistered for Carl #4,122, Race: Human).
+const SEMANTIC_TIMELINE_HASH = "814984213f375c96fa68ef9ec540456a8330080a452416aa8814643324782f21";
+const REPLAY_PROJECTION_HASH = "df21c2c6f46f9881ddde8c02055be850392be7fb18762b3d1f3a2249a5c27df9";
 
 function canonicalKeyOrder(key, value) {
   if (value && typeof value === "object" && !Array.isArray(value)) {

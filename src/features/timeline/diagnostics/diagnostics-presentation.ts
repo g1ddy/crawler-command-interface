@@ -1,4 +1,7 @@
-import { getNarrativePresentation } from "../../../../app/domain/narrative-presentation.ts";
+import {
+  getEventNarrativeKind,
+  getNarrativePresentation,
+} from "../../../../app/domain/narrative-presentation.ts";
 import type {
   CrawlerEvent,
   EventCategory,
@@ -54,16 +57,17 @@ export function deriveTimelineDiagnosticsPresentation({
       : events.filter((event) => {
           if (filterCategory !== "all" && event.category !== filterCategory) return false;
           if (semanticFilter === "all") return true;
+          const narrativeKind = getEventNarrativeKind(event);
           return (
-            event.type === "NarrativeEvent" &&
-            getNarrativePresentation(String(event.kind)).group === semanticFilter
+            narrativeKind !== undefined &&
+            getNarrativePresentation(narrativeKind).group === semanticFilter
           );
         });
 
   const eventMarkers: DerivedEventMarker[] = filteredEvents.map((event) => {
     const pct = ((event.sequence - minSequence) / span) * 100;
-    const narrativePresentation =
-      event.type === "NarrativeEvent" ? getNarrativePresentation(String(event.kind)) : null;
+    const narrativeKind = getEventNarrativeKind(event);
+    const narrativePresentation = narrativeKind ? getNarrativePresentation(narrativeKind) : null;
     const typedClass = narrativePresentation
       ? `typed-marker marker-${narrativePresentation.group} ${narrativePresentation.terminal ? "terminal" : ""}`
       : "";

@@ -36,6 +36,21 @@ export function applyAttributeModified(state: CrawlerState, event: Record<string
   }
 }
 
+export function applyCrawlerRegistered(state: CrawlerState, event: Record<string, unknown>): void {
+  if (typeof event.name === 'string' && event.name) {
+    state.crawler.name = event.name;
+  }
+  if (
+    (typeof event.crawlerNumber === 'string' && event.crawlerNumber) ||
+    typeof event.crawlerNumber === 'number'
+  ) {
+    state.crawler.crawlerNumber = event.crawlerNumber;
+  }
+  if (typeof event.race === 'string' && event.race) {
+    state.crawler.race = event.race;
+  }
+}
+
 export function applyRaceClassSelected(state: CrawlerState, event: Record<string, unknown>): void {
   if (typeof event.race === 'string' && event.race) {
     state.crawler.race = event.race;

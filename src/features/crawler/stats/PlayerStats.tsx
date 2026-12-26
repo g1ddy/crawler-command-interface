@@ -28,6 +28,7 @@ export function PlayerStats({
 }) {
   const {
     name,
+    portraitInitial,
     crawlerNumber,
     race,
     class: crawlerClass,
@@ -51,7 +52,7 @@ export function PlayerStats({
   return (
     <>
       <header className={styles.profile}>
-        <div className={styles.portrait} aria-hidden="true">C</div>
+        <div className={styles.portrait} aria-hidden="true">{portraitInitial}</div>
         <div className={styles.identity}>
           <p className={styles.eyebrow}>
             {crawlerNumber ? `CRAWLER #${crawlerNumber}` : "CRAWLER"}

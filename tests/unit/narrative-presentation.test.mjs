@@ -116,3 +116,62 @@ test('secondary countdown projection disappears when replay moves to another flo
   assert.equal(projectCountdownState({ events, countdowns }, 2, 1)?.id, 'countdown-floor-1-safe-room');
   assert.equal(projectCountdownState({ events, countdowns }, 3, 1), null);
 });
+
+test('CrawlerRegistered retains floor-entered narrative history and floor-transition filter membership', async () => {
+  const { deriveTimelineHistoryPresentation } = await import('../../src/features/timeline/history/history-presentation.ts');
+  const { deriveTimelineDiagnosticsPresentation } = await import('../../src/features/timeline/diagnostics/diagnostics-presentation.ts');
+
+  const events = [
+    {
+      id: 'evt-f1-entered',
+      sequence: 2,
+      type: 'CrawlerRegistered',
+      name: 'Carl',
+      crawlerNumber: '4,122',
+      race: 'Human',
+      category: 'SYSTEM',
+      summary: 'Carl and Donut enter the First Floor as the 4,122nd and 4,119th crawlers.',
+      position: { floor: 1, book: 1, chapter: 1 },
+      evidence: [{ sourceId: 'src-book-1', locator: { chapter: 1 }, confidence: 'confirmed' }],
+    },
+    {
+      id: 'evt-f1-level',
+      sequence: 50,
+      type: 'LevelChanged',
+      level: 2,
+      category: 'PROGRESSION',
+      summary: 'Carl reaches level 2.',
+      position: { floor: 1, book: 1, chapter: 5 },
+      evidence: [{ sourceId: 'src-book-1', locator: { chapter: 5 }, confidence: 'confirmed' }],
+    },
+  ];
+
+  const narrative = narrativeEventsAtOrBefore(events, 50, 1, 'floor-entered');
+  assert.deepEqual(narrative.map((e) => e.id), ['evt-f1-entered']);
+
+  const history = deriveTimelineHistoryPresentation({
+    events,
+    sequence: 50,
+    selectedFloorOrdinal: 1,
+    recentLogs: [{ sequence: 50, timestamp: '04:10:00', message: 'Carl reaches level 2.', category: 'PROGRESSION' }],
+    sources: [{ id: 'src-book-1', title: 'Book 1' }],
+  });
+  assert.equal(history.entries.length, 1);
+  assert.equal(history.entries[0].sequence, 2);
+  assert.equal(history.entries[0].kind, 'floor-entered');
+
+  const diagnostics = deriveTimelineDiagnosticsPresentation({
+    events,
+    observations: [],
+    selectedSequence: 50,
+    minSequence: 1,
+    maxSequence: 50,
+    filterCategory: 'all',
+    feedMode: 'all',
+    semanticFilter: 'floor-transitions',
+    showObservationMarkers: false,
+  });
+  assert.deepEqual(diagnostics.eventMarkers.map((m) => m.event.id), ['evt-f1-entered']);
+  assert.match(diagnostics.eventMarkers[0].className, /marker-floor-transitions/);
+  assert.match(diagnostics.eventMarkers[0].ariaLabel, /^Floor entry:/);
+});
