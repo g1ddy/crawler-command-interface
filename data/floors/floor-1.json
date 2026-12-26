@@ -86,6 +86,76 @@
       "trust": "corroborating",
       "title": "A Book Lover's Digest: Dungeon Crawler Carl, Book 1",
       "url": "https://www.abookloversdigest.com/post/dungeon-crawler-carl-book-1"
+    },
+    {
+      "id": "src-fandom-dcw-earth",
+      "kind": "wiki",
+      "trust": "corroborating",
+      "title": "Dungeon Crawler World: Earth | Fandom Wiki",
+      "url": "https://dungeon-crawler-carl.fandom.com/wiki/Dungeon_Crawler_World:_Earth"
+    },
+    {
+      "id": "src-fandom-dcw-episodes",
+      "kind": "wiki",
+      "trust": "corroborating",
+      "title": "Dungeon Crawler World: Earth/Episodes | Fandom Wiki",
+      "url": "https://dungeon-crawler-carl.fandom.com/wiki/Dungeon_Crawler_World:_Earth/Episodes"
+    },
+    {
+      "id": "src-fandom-floor1",
+      "kind": "wiki",
+      "trust": "corroborating",
+      "title": "First Floor | Fandom Wiki",
+      "url": "https://dungeon-crawler-carl.fandom.com/wiki/First_Floor"
+    },
+    {
+      "id": "src-fandom-floor2",
+      "kind": "wiki",
+      "trust": "corroborating",
+      "title": "Second Floor | Fandom Wiki",
+      "url": "https://dungeon-crawler-carl.fandom.com/wiki/Second_Floor"
+    },
+    {
+      "id": "src-fandom-crawler",
+      "kind": "wiki",
+      "trust": "corroborating",
+      "title": "Crawler | Fandom Wiki",
+      "url": "https://dungeon-crawler-carl.fandom.com/wiki/Crawler"
+    },
+    {
+      "id": "src-fandom-odette-show",
+      "kind": "wiki",
+      "trust": "corroborating",
+      "title": "Dungeon Crawler After Hours with Odette | Fandom Wiki",
+      "url": "https://dungeon-crawler-carl.fandom.com/wiki/Dungeon_Crawler_After_Hours_with_Odette"
+    },
+    {
+      "id": "src-fandom-odette",
+      "kind": "wiki",
+      "trust": "corroborating",
+      "title": "Odette | Fandom Wiki",
+      "url": "https://dungeon-crawler-carl.fandom.com/wiki/Odette"
+    },
+    {
+      "id": "src-fandom-b1-summaries",
+      "kind": "wiki",
+      "trust": "corroborating",
+      "title": "Book 1 Chapter Summaries | Fandom Wiki",
+      "url": "https://dungeon-crawler-carl.fandom.com/wiki/Book_1_Chapter_Summaries"
+    },
+    {
+      "id": "src-abld-book1",
+      "kind": "editorial",
+      "trust": "corroborating",
+      "title": "Dungeon Crawler Carl - Book 1 | A Book Lover's Digest",
+      "url": "https://www.abookloversdigest.com/post/dungeon-crawler-carl-book-1"
+    },
+    {
+      "id": "src-abld-quickref",
+      "kind": "editorial",
+      "trust": "corroborating",
+      "title": "Dungeon Crawler Carl Quick Reference Guide | A Book Lover's Digest",
+      "url": "https://www.abookloversdigest.com/post/dungeon-crawler-carl-quick-reference-guide"
     }
   ],
   "catalog": {
@@ -2831,6 +2901,37 @@
       "order": 77
     },
     {
+      "id": "evt-f1-odette-interview",
+      "type": "NarrativeEvent",
+      "kind": "episode-released",
+      "position": {
+        "floor": 1,
+        "book": 1,
+        "chapter": 27
+      },
+      "summary": "Carl and Donut make their first appearance on Dungeon Crawler After Hours with Odette at the end of Floor 1 (Book 1, Chapters 27–29).",
+      "evidence": [
+        {
+          "sourceId": "src-fandom-odette-show",
+          "locator": {
+            "book": 1,
+            "chapter": 27,
+            "section": "End of Floor 1"
+          },
+          "confidence": "confirmed"
+        },
+        {
+          "sourceId": "src-fandom-b1-summaries",
+          "locator": {
+            "book": 1,
+            "chapter": 27
+          },
+          "confidence": "confirmed"
+        }
+      ],
+      "order": 78
+    },
+    {
       "id": "evt-f1-floor-collapse",
       "type": "NarrativeEvent",
       "kind": "floor-collapsed",
@@ -2848,7 +2949,7 @@
           "confidence": "corroborated"
         }
       ],
-      "order": 78
+      "order": 79
     },
     {
       "id": "evt-f1-episode-4",
@@ -2868,7 +2969,7 @@
           "confidence": "corroborated"
         }
       ],
-      "order": 79
+      "order": 80
     }
   ]
 }

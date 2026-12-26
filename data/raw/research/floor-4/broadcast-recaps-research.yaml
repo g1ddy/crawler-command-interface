@@ -1,0 +1,526 @@
+schemaVersion: crawler-research/v1
+storyId: dcc
+floor: 4
+sources:
+  - id: src-fandom-dcw-episodes
+    kind: wiki
+    trust: corroborating
+    title: "Dungeon Crawler World: Earth/Episodes | Fandom Wiki"
+    url: https://dungeon-crawler-carl.fandom.com/wiki/Dungeon_Crawler_World:_Earth/Episodes
+  - id: src-fandom-floor4
+    kind: wiki
+    trust: corroborating
+    title: "Fourth Floor | Fandom Wiki"
+    url: https://dungeon-crawler-carl.fandom.com/wiki/Fourth_Floor
+  - id: src-fandom-leaderboard
+    kind: wiki
+    trust: corroborating
+    title: "Leaderboard | Fandom Wiki"
+    url: https://dungeon-crawler-carl.fandom.com/wiki/Leaderboard
+  - id: src-fandom-sponsors
+    kind: wiki
+    trust: corroborating
+    title: "Sponsors | Fandom Wiki"
+    url: https://dungeon-crawler-carl.fandom.com/wiki/Sponsors
+  - id: src-fandom-crawler
+    kind: wiki
+    trust: corroborating
+    title: "Crawler | Fandom Wiki"
+    url: https://dungeon-crawler-carl.fandom.com/wiki/Crawler
+  - id: src-fandom-carl-f4
+    kind: wiki
+    trust: corroborating
+    title: "Carl/Floor 4 | Fandom Wiki"
+    url: https://dungeon-crawler-carl.fandom.com/wiki/Carl/Floor_4
+  - id: src-fandom-donut-f4
+    kind: wiki
+    trust: corroborating
+    title: "Donut/Floor 4 | Fandom Wiki"
+    url: https://dungeon-crawler-carl.fandom.com/wiki/Donut/Floor_4
+  - id: src-fandom-planet-beautiful
+    kind: wiki
+    trust: corroborating
+    title: "Planet Beautiful | Fandom Wiki"
+    url: https://dungeon-crawler-carl.fandom.com/wiki/Planet_Beautiful
+  - id: src-fandom-death-challenge
+    kind: wiki
+    trust: corroborating
+    title: "Death Challenge | Fandom Wiki"
+    url: https://dungeon-crawler-carl.fandom.com/wiki/Death_Challenge
+  - id: src-fandom-maestro
+    kind: wiki
+    trust: corroborating
+    title: "Maestro | Fandom Wiki"
+    url: https://dungeon-crawler-carl.fandom.com/wiki/Maestro
+  - id: src-fandom-grull
+    kind: wiki
+    trust: corroborating
+    title: "Grull | Fandom Wiki"
+    url: https://dungeon-crawler-carl.fandom.com/wiki/Grull
+  - id: src-fandom-station-mimic
+    kind: wiki
+    trust: corroborating
+    title: "Station Mimic | Fandom Wiki"
+    url: https://dungeon-crawler-carl.fandom.com/wiki/Station_Mimic
+  - id: src-fandom-borant
+    kind: wiki
+    trust: corroborating
+    title: "Borant Corporation | Fandom Wiki"
+    url: https://dungeon-crawler-carl.fandom.com/wiki/Borant_Corporation
+  - id: src-fandom-skull-empire
+    kind: wiki
+    trust: corroborating
+    title: "The Skull Empire | Fandom Wiki"
+    url: https://dungeon-crawler-carl.fandom.com/wiki/The_Skull_Empire?mobile-app=true&theme=dark
+  - id: src-fandom-odette-show
+    kind: wiki
+    trust: corroborating
+    title: "Dungeon Crawler After Hours with Odette | Fandom Wiki"
+    url: https://dungeon-crawler-carl.fandom.com/wiki/Dungeon_Crawler_After_Hours_with_Odette
+  - id: src-fandom-odette
+    kind: wiki
+    trust: corroborating
+    title: "Odette | Fandom Wiki"
+    url: https://dungeon-crawler-carl.fandom.com/wiki/Odette
+  - id: src-fandom-b3-summaries
+    kind: wiki
+    trust: corroborating
+    title: "Book 3 Chapter Summaries | Fandom Wiki"
+    url: https://dungeon-crawler-carl.fandom.com/wiki/Book_3_Chapter_Summaries
+  - id: src-abld-quickref
+    kind: editorial
+    trust: corroborating
+    title: "Dungeon Crawler Carl Quick Reference Guide | A Book Lover's Digest"
+    url: https://www.abookloversdigest.com/post/dungeon-crawler-carl-quick-reference-guide
+claims:
+  - id: F4-BC-001
+    domain: crawler
+    kind: observation
+    claim:
+      summary: "At the start of Floor 4 (10 d remaining), Carl has 43.1 Quadrillion views, 677 Trillion followers, and 158.1 Trillion favorites, ranked #6 on the leaderboard."
+      detail: "Subject: Carl. Represents a +41.2 Quadrillion (+2,168.4%) view delta from Floor 3 (3 d 16 h). Sponsorship: none yet (n/a); separate audience-patron count: not reported. Delivery channel: HUD Ratings Menu inspection."
+    evidence:
+      - sourceId: src-fandom-carl-f4
+        locator:
+          book: 3
+          section: "Ratings"
+        relationship: supports
+        confidence: corroborated
+  - id: F4-BC-002
+    domain: broadcast
+    kind: event
+    claim:
+      summary: "Dungeon Crawler World: Earth Episode 16 airs in Book 3, Chapter 3 with the Floor 4 level explanation redacted for crawlers and publishes the First Official Top-10 Leaderboard."
+      detail: "Opens with 'The Iron Tangle!' (Earth rail history), redacts the host's structural explanation of the level on crawler feeds, and airs clips of all ten ranked crawlers. Followed immediately by the Floor 4 Daily Announcement establishing bounty payouts. Delivery channel: viewer-facing broadcast watched by Carl (2 hours after sleeping in personal space); redacted segment is audience-only."
+    evidence:
+      - sourceId: src-fandom-dcw-episodes
+        locator:
+          book: 3
+          chapter: 3
+          section: "Episode 16"
+        relationship: supports
+        confidence: corroborated
+        note: "Ordering artifact resolved: Dungeon Crawler World: Earth/Episodes lists Ep. 16 clips in reverse broadcast countdown order (#10 Elle up to #1 Lucia Mar), whereas Leaderboard establishes canonical rank order (#1 Lucia Mar down to #10 Elle)."
+      - sourceId: src-fandom-b3-summaries
+        locator:
+          book: 3
+          chapter: 3
+        relationship: supports
+        confidence: corroborated
+      - sourceId: src-fandom-floor4
+        locator:
+          book: 3
+          section: "Daily Announcement"
+        relationship: supports
+        confidence: corroborated
+  - id: F4-LB-001
+    domain: broadcast
+    kind: observation
+    claim:
+      summary: "The First Official Top-10 Leaderboard (Episode 16, Book 3, Chapter 3) ranks Carl #6 (Level 27, 100,000 gold bounty) and Donut #7 (Level 26, 100,000 gold bounty)."
+      detail: "Status: official publication. Matches Odette's draft rank order with two level increases (Lucia Mar Lvl 30, Elle McGibbons Lvl 17). Full order and Floor 4 bounties: #1 Lucia Mar (Lvl 30, 1,000,000g), #2 Hekla (Lvl 28, 500,000g), #3 Prepotente (Lvl 27, 400,000g), #4 Florin (Lvl 24, 300,000g), #5 Miriam Dom (Lvl 27, 200,000g), #6 Carl (Lvl 27, 100,000g), #7 Donut (Lvl 26, 100,000g), #8 Ifechi (Lvl 18, 100,000g), #9 Li Jun (Lvl 25, 100,000g), #10 Elle McGibbons (Lvl 17, 100,000g). Survivors receive 10% of their own bounty upon floor collapse. Delivery channel: viewer-facing broadcast (Ep. 16) plus Explicit System/HUD notice (post-Ep. 16 Daily Announcement for bounty rules)."
+    evidence:
+      - sourceId: src-fandom-leaderboard
+        locator:
+          book: 3
+          chapter: 3
+          section: "First Official Leaderboard"
+        relationship: supports
+        confidence: corroborated
+      - sourceId: src-fandom-donut-f4
+        locator:
+          book: 3
+          section: "Leaderboard"
+        relationship: supports
+        confidence: corroborated
+  - id: F4-BC-003
+    domain: crawler
+    kind: observation
+    claim:
+      summary: "At 8 d 18 h remaining on Floor 4, Carl has 50.2 Quadrillion views, 890 Trillion followers, and 199.7 Trillion favorites, ranked #6."
+      detail: "Subject: Carl (coinciding with receiving the Dungeon Anarchist's Cookbook). Represents a +7.1 Quadrillion (+16.5%) view delta from 10 d. Sponsorship: none yet (n/a); separate audience-patron count: not reported. Delivery channel: HUD Ratings Menu inspection."
+    evidence:
+      - sourceId: src-fandom-carl-f4
+        locator:
+          book: 3
+          section: "Ratings"
+        relationship: supports
+        confidence: corroborated
+    dependencies:
+      - F4-BC-001
+  - id: F4-BC-004
+    domain: broadcast
+    kind: state
+    claim:
+      summary: "On Floor 4, formal Sponsorship agreements are awarded to Carl (Valtay Corporation, Chapter 11), Donut (Princess D'nadia, Chapter 12), and Katia Grim (Princess Formidable, Chapter 12)."
+      detail: "Sponsorship agreements occupy 1 of each crawler's 3 auctioned Syndicate patronage slots (distinct from any unattached audience-patron count, which does not exist separately in Books 1–3 sources). Crawlers can send one-way notes to sponsors via the HUD Sponsorship tab. Delivery channel: Explicit System/HUD notice (Sponsorship tab unlock) and personal/one-way sponsor note mechanics."
+    evidence:
+      - sourceId: src-fandom-sponsors
+        locator:
+          book: 3
+          section: "Floor 4 Sponsorship"
+        relationship: supports
+        confidence: corroborated
+      - sourceId: src-fandom-carl-f4
+        locator:
+          book: 3
+          chapter: 11
+          section: "Sponsor"
+        relationship: supports
+        confidence: corroborated
+      - sourceId: src-fandom-b3-summaries
+        locator:
+          book: 3
+          chapter: 12
+        relationship: supports
+        confidence: corroborated
+      - sourceId: src-fandom-skull-empire
+        locator:
+          book: 3
+          section: "Floor 4"
+        relationship: supports
+        confidence: corroborated
+    unknowns:
+      - separate_audience_patron_count_floor_4
+  - id: F4-BC-005
+    domain: crawler
+    kind: observation
+    claim:
+      summary: "At 6 d 23 h remaining on Floor 4, Carl has 123.8 Quadrillion views, 1.5 Quadrillion followers, and 372.4 Trillion favorites, ranked #6."
+      detail: "Subject: Carl. Represents a +73.6 Quadrillion (+146.6%) view delta from 8 d 18 h. Formal Sponsorship: Valtay Corporation (1 of 3 slots); separate audience-patron count: not reported. Delivery channel: HUD Ratings Menu inspection."
+    evidence:
+      - sourceId: src-fandom-carl-f4
+        locator:
+          book: 3
+          section: "Ratings"
+        relationship: supports
+        confidence: corroborated
+    dependencies:
+      - F4-BC-003
+      - F4-BC-004
+  - id: F4-BC-006
+    domain: broadcast
+    kind: event
+    claim:
+      summary: "Dungeon Crawler World: Earth Episode 18 airs mid-Floor 4 (post-Chapter 12) and publishes a partial Mid-Floor Leaderboard update."
+      detail: "Estimated episode number. Shows train deaths, Quan Ch flying with ethereal wings and blue lightning, Elle vs. a giant goat boss, and Carl and Donut decapitating Dismember (spliced to make Carl look unhinged). Delivery channel: viewer-facing broadcast (implied watched by Carl)."
+    evidence:
+      - sourceId: src-fandom-dcw-episodes
+        locator:
+          book: 3
+          section: "Episode 18"
+        relationship: supports
+        confidence: corroborated
+      - sourceId: src-fandom-b3-summaries
+        locator:
+          book: 3
+          chapter: 12
+        relationship: supports
+        confidence: corroborated
+    unknowns:
+      - exact_chapter_locator
+      - notification_delivery_unestablished
+  - id: F4-LB-002
+    domain: broadcast
+    kind: observation
+    claim:
+      summary: "In the Mid-Floor Official Leaderboard Update (Episode 18), Ranks 1–6 hold steady, Elle McGibbons rises from #10 to #8, and Quan Ch (Level 31) enters the Top 10 replacing Li Jun."
+      detail: "Status: official publication (partial snapshot preserved online). Top 5 remain Lucia Mar, Hekla, Prepotente, Florin, Miriam Dom; Carl remains #6. Exact ranks among #7, #9, and #10 for Donut, Ifechi, and Quan Ch are not reported. Delivery channel: viewer-facing broadcast (Ep. 18)."
+    evidence:
+      - sourceId: src-fandom-leaderboard
+        locator:
+          book: 3
+          section: "Mid-Floor Update"
+        relationship: supports
+        confidence: corroborated
+      - sourceId: src-fandom-dcw-episodes
+        locator:
+          book: 3
+          section: "Episode 18"
+        relationship: supports
+        confidence: corroborated
+    unknowns:
+      - ep18_exact_ranks_7_9_10
+      - ep18_updated_levels_except_quan_ch
+  - id: F4-BC-007
+    domain: broadcast
+    kind: event
+    claim:
+      summary: "Zev notifies Carl and Donut of their Planet Beautiful booking in Book 3, Chapter 13, and they appear on the show in Chapter 20."
+      detail: "Distinguishes invitation/notification (Ch. 13, Zev contacting them at Mauve Line Station 281 safehouse after Dismemberment Limited) from actual appearance (Ch. 20). The production trailer sits on the ocean floor inside the main AI zone (per Mexx-6000), allowing Carl to steal everything not nailed down; Donut discusses Cocker Spaniels on air. Delivery channel: personal liaison message (Ch. 13) followed by in-person viewer-facing broadcast appearance (Ch. 20)."
+    evidence:
+      - sourceId: src-fandom-planet-beautiful
+        locator:
+          book: 3
+          chapter: 13
+          section: "Floor 4 Appearance"
+        relationship: supports
+        confidence: corroborated
+      - sourceId: src-fandom-b3-summaries
+        locator:
+          book: 3
+          chapter: 20
+        relationship: supports
+        confidence: corroborated
+  - id: F4-LB-003
+    domain: broadcast
+    kind: event
+    claim:
+      summary: "Katia Grim kills second-ranked Hekla in Book 3, Chapter 23, claiming the season's first leaderboard bounty (500,000 gold) and a golden player-killer skull."
+      detail: "Triggers a dungeon-wide System alert ('System Message. A champion has fallen. A bounty has been claimed.') and awards a Legendary Bounty Box and golden PK skull. Delivery channel: Explicit System/HUD notice delivered dungeon-wide."
+    evidence:
+      - sourceId: src-fandom-leaderboard
+        locator:
+          book: 3
+          chapter: 23
+          section: "Bounties"
+        relationship: supports
+        confidence: corroborated
+      - sourceId: src-fandom-b3-summaries
+        locator:
+          book: 3
+          chapter: 23
+        relationship: supports
+        confidence: corroborated
+  - id: F4-BC-008
+    domain: broadcast
+    kind: event
+    claim:
+      summary: "Dungeon Crawler World: Earth Episode 21 airs late on Floor 4 (~3 d 3 h remaining) with a Hekla tribute and the reshuffled Late-Floor Official Leaderboard."
+      detail: "Chronology split: recaps Floor 1 (Hekla's entry), Floor 3 (Eva's split from Katia), and Floor 4 (Katia killing Hekla in Ch. 23, edited as an act of rage rather than an accident). Delivery channel: viewer-facing broadcast (implied watched by Carl)."
+    evidence:
+      - sourceId: src-fandom-dcw-episodes
+        locator:
+          book: 3
+          section: "Episode 21"
+        relationship: supports
+        confidence: corroborated
+      - sourceId: src-fandom-carl-f4
+        locator:
+          book: 3
+          section: "Ratings"
+        relationship: supports
+        confidence: corroborated
+    unknowns:
+      - exact_chapter_locator
+      - notification_delivery_unestablished
+  - id: F4-LB-004
+    domain: broadcast
+    kind: observation
+    claim:
+      summary: "The Late-Floor Official Top-10 Leaderboard (Episode 21, ~3 d 3 h remaining) ranks Carl #3 (Level 34, 400,000g), Donut #4 (Level 32, 300,000g), and Katia Grim #8 (Level 37, 100,000g)."
+      detail: "Status: official publication following Hekla's death. Hekla and Elle McGibbons drop off; Katia Grim and Dmitri & Maxim Popov debut. Full order: #1 Lucia Mar (Lvl 35, 1,000,000g), #2 Prepotente (Lvl 34, 500,000g), #3 Carl (Lvl 34, 400,000g), #4 Donut (Lvl 32, 300,000g), #5 Quan Ch (Lvl 38, 200,000g), #6 Florin (Lvl 32, 100,000g), #7 Miriam Dom (Lvl 30, 100,000g), #8 Katia Grim (Lvl 37, 100,000g), #9 Dmitri & Maxim Popov (Lvl 30, 100,000g, tied), #10 Ifechi (Lvl 29, 100,000g). Delivery channel: viewer-facing broadcast (Ep. 21)."
+    evidence:
+      - sourceId: src-fandom-leaderboard
+        locator:
+          book: 3
+          section: "Late-Floor Leaderboard"
+        relationship: supports
+        confidence: corroborated
+      - sourceId: src-fandom-carl-f4
+        locator:
+          book: 3
+          section: "Leaderboard"
+        relationship: supports
+        confidence: corroborated
+      - sourceId: src-fandom-donut-f4
+        locator:
+          book: 3
+          section: "Leaderboard"
+        relationship: supports
+        confidence: corroborated
+    dependencies:
+      - F4-LB-003
+  - id: F4-BC-009
+    domain: crawler
+    kind: observation
+    claim:
+      summary: "At 3 d 3 h remaining on Floor 4, Carl has 974.1 Quadrillion views, 5.2 Quadrillion followers, and 1.9 Quadrillion favorites, ranked #3."
+      detail: "Subject: Carl (aligned with Ep. 21). Represents a +850.3 Quadrillion (+686.8%) view delta from 6 d 23 h and a 36.5% Favorites-to-Followers ratio. Formal Sponsorship: Valtay Corporation (1 of 3 slots); separate audience-patron count: not reported. Delivery channel: HUD Ratings Menu inspection."
+    evidence:
+      - sourceId: src-fandom-carl-f4
+        locator:
+          book: 3
+          section: "Ratings"
+        relationship: supports
+        confidence: corroborated
+    dependencies:
+      - F4-BC-005
+      - F4-LB-004
+    unknowns:
+      - carl_post_3d3h_ratings_floor_4
+  - id: F4-BC-010
+    domain: broadcast
+    kind: event
+    claim:
+      summary: "Dungeon Crawler World: Earth Episode 22 airs late on Floor 4 (post-Chapters 26–27), covering stairwell fights and Growler Gary's hand harvesting."
+      detail: "Estimated episode number. Shows 20 crawlers devoured by the Station 48 boss, an unlisted corkscrew stairwell (which Carl suspects is Station 433), and darkly edited footage of Carl and Donut harvesting Growler Gary's hands. Delivery channel: viewer-facing broadcast explicitly watched by Carl."
+    evidence:
+      - sourceId: src-fandom-dcw-episodes
+        locator:
+          book: 3
+          section: "Episode 22"
+        relationship: supports
+        confidence: corroborated
+      - sourceId: src-fandom-b3-summaries
+        locator:
+          book: 3
+          chapter: 27
+        relationship: supports
+        confidence: corroborated
+    unknowns:
+      - exact_chapter_locator
+  - id: F4-POP-001
+    domain: floor-system
+    kind: observation
+    claim:
+      summary: "Station 433 Mimic Rex (a Level 90 giant Station Mimic City Boss) is credited with over 23,000 crawler kills on Floor 4."
+      detail: "Population/boss scope: localized boss kill count for one of six giant Station Mimic City Bosses on Floor 4, reported with the explicit bound '> 23,000' kills during the Ch. 33 Death Challenge. Delivery channel: Explicit System/HUD notice / live AI broadcast (Death Challenge)."
+    evidence:
+      - sourceId: src-fandom-station-mimic
+        locator:
+          book: 3
+          chapter: 33
+          section: "Station 433 Mimic Rex"
+        relationship: supports
+        confidence: corroborated
+      - sourceId: src-fandom-death-challenge
+        locator:
+          book: 3
+          chapter: 33
+        relationship: supports
+        confidence: corroborated
+    unknowns:
+      - exact_integer_mimic_rex_kills
+  - id: F4-BC-011
+    domain: broadcast
+    kind: event
+    claim:
+      summary: "In Book 3, Chapter 33 (< 1 day remaining), the AI initiates a live Death Challenge wagering broadcast setting Carl's survival odds at 50 to 1 against Station 433 Mimic Rex and Level 250 War God Grull."
+      detail: "Temporarily freezes action for audience betting; reveals Prince Maestro survived the yacht strike and sponsors Grull; airs a pre-recorded Maestro interview; Borant later appeals after losing heavily on the odds. Delivery channel: Explicit System/HUD notice and live viewer-facing broadcast (explicitly broadcast to both viewers and Carl)."
+    evidence:
+      - sourceId: src-fandom-death-challenge
+        locator:
+          book: 3
+          chapter: 33
+        relationship: supports
+        confidence: confirmed
+      - sourceId: src-fandom-b3-summaries
+        locator:
+          book: 3
+          chapter: 33
+        relationship: supports
+        confidence: confirmed
+      - sourceId: src-fandom-maestro
+        locator:
+          book: 3
+          chapter: 33
+          section: "Floor 4"
+        relationship: supports
+        confidence: corroborated
+      - sourceId: src-fandom-grull
+        locator:
+          book: 3
+          section: "Floor 4"
+        relationship: supports
+        confidence: corroborated
+      - sourceId: src-fandom-borant
+        locator:
+          book: 3
+          section: "Death Challenge Appeal"
+        relationship: supports
+        confidence: corroborated
+  - id: F4-BC-012
+    domain: broadcast
+    kind: event
+    claim:
+      summary: "A second viral snick (\"Carl's Naughty Little Piggie Goes to Market\") goes viral minutes after the Death Challenge and is barred from airing on Odette's show."
+      detail: "Features Donut and Mongo; circulates among Syndicate audiences while Odette's studio audience chants 'Glurp! Glurp!'. Delivery channel: viewer-facing broadcast (audience-only / barred from airing during Odette #4)."
+    evidence:
+      - sourceId: src-fandom-maestro
+        locator:
+          book: 3
+          section: "Second Viral Snick"
+        relationship: supports
+        confidence: corroborated
+      - sourceId: src-fandom-odette-show
+        locator:
+          book: 3
+          section: "End of Floor 4"
+        relationship: supports
+        confidence: corroborated
+  - id: F4-BC-013
+    domain: broadcast
+    kind: event
+    claim:
+      summary: "Carl, Donut, and Katia make their fourth appearance on Dungeon Crawler After Hours with Odette at the end of Floor 4 (Book 3, Epilogue)."
+      detail: "Governed by Odette's first right of refusal. Pre-show: Loita informs the team of Zev's 're-education' (personal/liaison briefing). On air: Katia's impersonation of Carl, barred snick, Death Challenge odds, Carl confronting Odette over Hekla's sponsorship (Odette privately admits it was hers), Loita muting Odette's hint about Chris, Fifth Floor theme revealed as chosen by paid viewer vote, and Donut selecting a Fifth Floor sector. Delivery channel: in-person viewer-facing broadcast appearance (plus pre-show briefing and private off-air/whispered admission)."
+    evidence:
+      - sourceId: src-fandom-odette-show
+        locator:
+          book: 3
+          section: "End of Floor 4"
+        relationship: supports
+        confidence: confirmed
+      - sourceId: src-fandom-b3-summaries
+        locator:
+          book: 3
+          section: "Epilogue"
+        relationship: supports
+        confidence: confirmed
+      - sourceId: src-fandom-odette
+        locator:
+          book: 3
+          section: "Floor 4"
+        relationship: supports
+        confidence: corroborated
+      - sourceId: src-fandom-borant
+        locator:
+          book: 3
+          section: "Fifth Floor Theme Vote"
+        relationship: supports
+        confidence: corroborated
+  - id: F4-POP-002
+    domain: floor-system
+    kind: observation
+    claim:
+      summary: "Exactly 178,887 crawlers survived Floor 4."
+      detail: "Population scope: dungeon-wide survivors at end of Floor 4 (down 210,554 from 389,441 starting Floor 4, a 54.1% mortality rate). Exact collapse-instant deaths and floor-wide boss kill tallies are not reported. Delivery channel: floor transition reporting / narration."
+    evidence:
+      - sourceId: src-abld-quickref
+        locator:
+          book: 3
+          section: "Crawler Counts"
+        relationship: supports
+        confidence: confirmed
+      - sourceId: src-fandom-crawler
+        locator:
+          book: 3
+          section: "Survival Milestones"
+        relationship: supports
+        confidence: confirmed
+        note: "Book 3/4 reporting boundary ambiguity: A Book Lover's Digest logs 178,887 at the end of Book 3, whereas Fandom's Crawler page places '178,887 crawlers reached the Fifth Floor' under a Book 4 spoiler tag."
+    unknowns:
+      - floor_4_collapse_instant_deaths
+      - floor_4_total_boss_kills
+      - notification_delivery_unestablished
