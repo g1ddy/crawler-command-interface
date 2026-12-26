@@ -736,6 +736,7 @@ test("every FLOOR_EVENT_TYPES discriminator is accounted for as either state-pro
     "AchievementUnlocked",
     "PermanentEntitlementGranted",
     "AttributeModified",
+    "CrawlerRegistered",
     "LevelChanged",
     "RaceClassSelected",
     "XPChanged",
@@ -836,6 +837,7 @@ test("regression: createInitialState with no timeline state strictly leaves doma
   });
 
   assert.equal(presentation.name, "—");
+  assert.equal(presentation.portraitInitial, "—");
   assert.equal(presentation.level, undefined);
   assert.equal(presentation.xp, undefined);
   assert.equal(presentation.maxXp, undefined);
@@ -850,6 +852,22 @@ test("regression: createInitialState with no timeline state strictly leaves doma
     assert.equal(evidence.state, "unknown");
     assert.equal(evidence.badgeLabel, "— ABSENT");
   }
+});
+
+test("CrawlerRegistered projects crawler identity at Floor 1 entry while keeping prior sequences unestablished", () => {
+  const registrationEvent = compiledTimeline.events.find((event) => event.id === "evt-f1-entered");
+  assert.ok(registrationEvent, "evt-f1-entered should exist in compiled timeline");
+  assert.equal(registrationEvent.type, "CrawlerRegistered");
+
+  const beforeEntry = projectState(compiledTimeline, registrationEvent.sequence - 1);
+  assert.equal(beforeEntry.crawler.name, undefined);
+  assert.equal(beforeEntry.crawler.crawlerNumber, undefined);
+  assert.equal(beforeEntry.crawler.race, undefined);
+
+  const atEntry = projectState(compiledTimeline, registrationEvent.sequence);
+  assert.equal(atEntry.crawler.name, "Carl");
+  assert.equal(atEntry.crawler.crawlerNumber, "4,122");
+  assert.equal(atEntry.crawler.race, "Human");
 });
 
 test("event-derived delta facts preserve unknown baselines without inventing facts", () => {

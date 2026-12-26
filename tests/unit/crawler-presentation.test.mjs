@@ -133,7 +133,16 @@ test("crawler identity uses crawler name directly or falls back to dash when mis
 
   const presentation = deriveCrawlerPresentation(stateWithSurname, { xpProgress: {}, attributes: {}, condition: {} });
   assert.equal(presentation.name, "CARL");
+  assert.equal(presentation.portraitInitial, "C");
   assert.equal(presentation.crawlerNumber, "4,122");
+
+  const unestablished = deriveCrawlerPresentation(
+    { ...stateWithSurname, crawler: { ...stateWithSurname.crawler, name: undefined, crawlerNumber: undefined } },
+    { xpProgress: {}, attributes: {}, condition: {} },
+  );
+  assert.equal(unestablished.name, "—");
+  assert.equal(unestablished.portraitInitial, "—");
+  assert.equal(unestablished.crawlerNumber, undefined);
 });
 
 test("attribute allocation follows the displayed reading instead of causal state", () => {

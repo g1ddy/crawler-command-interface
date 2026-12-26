@@ -44,6 +44,7 @@ export interface DerivedVitalPresentation {
 export interface DerivedCrawlerPresentation {
   sequence: number;
   name: string;
+  portraitInitial: string;
   crawlerNumber?: string;
   race: string;
   class: string;
@@ -88,7 +89,9 @@ export function deriveCrawlerPresentation(
   observations: Pick<ProjectedObservationsState, "xpProgress" | "attributes" | "condition">,
 ): DerivedCrawlerPresentation {
   const crawler = state.crawler;
-  const name = crawler.name ?? "—";
+  const trimmedName = crawler.name?.trim();
+  const name = trimmedName || "—";
+  const portraitInitial = trimmedName ? trimmedName.charAt(0).toUpperCase() : "—";
   const crawlerNumber = crawler.crawlerNumber != null ? String(crawler.crawlerNumber) : undefined;
 
   const level = selectDisplayedReading(crawler.level, observations.xpProgress.level?.value, state.causalProvenance.level);
@@ -236,6 +239,7 @@ export function deriveCrawlerPresentation(
   return {
     sequence: state.sequence,
     name,
+    portraitInitial,
     crawlerNumber,
     race: crawler.race || "—",
     class: crawler.class || "—",

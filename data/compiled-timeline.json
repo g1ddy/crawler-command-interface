@@ -12,7 +12,7 @@
       }
     },
     "createdAt": "2026-09-28T00:55:16.404Z",
-    "updatedAt": "2026-12-21T03:27:00.015Z"
+    "updatedAt": "2026-12-26T05:21:26.016Z"
   },
   "floors": [
     {
@@ -363,13 +363,13 @@
     {
       "id": "evt-f1-entered",
       "sequence": 2,
-      "type": "NarrativeEvent",
+      "type": "CrawlerRegistered",
       "position": {
         "floor": 1,
         "book": 1,
         "chapter": 1
       },
-      "summary": "Carl and Donut enter the First Floor as the 4,119th and 4,122nd crawlers.",
+      "summary": "Carl and Donut enter the First Floor as the 4,122nd and 4,119th crawlers.",
       "evidence": [
         {
           "sourceId": "src-book-1",
@@ -386,7 +386,10 @@
           "confidence": "corroborated"
         }
       ],
-      "kind": "floor-entered"
+      "crawlerId": "crawler-carl",
+      "name": "Carl",
+      "crawlerNumber": "4,122",
+      "race": "Human"
     },
     {
       "id": "evt-f1-party-royal-court-formed",

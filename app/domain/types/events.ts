@@ -291,6 +291,14 @@ export interface SkillGrantedEvent extends TimelineEventBase {
   levelsGained?: number;
 }
 
+export interface CrawlerRegisteredEvent extends TimelineEventBase {
+  type: 'CrawlerRegistered';
+  crawlerId?: string;
+  name: string;
+  crawlerNumber?: string | number;
+  race?: string;
+}
+
 export interface RaceClassSelectedEvent extends TimelineEventBase {
   type: 'RaceClassSelected';
   crawlerId?: string;
@@ -372,6 +380,7 @@ export type TimelineEvent =
   | PetBondedEvent
   | PetClassificationChangedEvent
   | NarrativeEvent
+  | CrawlerRegisteredEvent
   | LevelChangedEvent
   | RaceClassSelectedEvent
   | AttributeModifiedEvent
@@ -396,6 +405,7 @@ export interface FloorEventItemRef {
 /** Authoritative list of floor event discriminators. */
 export const FLOOR_EVENT_TYPES = [
   'NarrativeEvent',
+  'CrawlerRegistered',
   'AchievementUnlocked',
   'ItemAcquired',
   'ItemCrafted',
@@ -470,6 +480,7 @@ interface FloorEventCommon {
   previousLevel?: number;
   skillId?: string;
   name?: string;
+  crawlerNumber?: string | number;
   owner?: 'carl' | 'donut';
   icon?: string;
   rank?: string;

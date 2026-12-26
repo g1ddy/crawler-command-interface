@@ -161,9 +161,9 @@ test("Floor 3 skill grants and crawler progression project cleanly across replay
   assert.ok(scutelliphilyEvent && scutelliphilyEvent.type === "SkillGranted");
   assert.ok(level27Event && level27Event.type === "LevelChanged");
 
-  // 1. Before Chapter 1 selection
+  // 1. Before Chapter 1 selection (Floor 1 registration establishes Human; class remains unset)
   const stateBeforeCh1 = projectState(compiledTimeline, raceClassEvent.sequence - 1);
-  assert.equal(stateBeforeCh1.crawler?.race, undefined);
+  assert.equal(stateBeforeCh1.crawler?.race, "Human");
   assert.equal(stateBeforeCh1.crawler?.class, undefined);
   assert.equal(stateBeforeCh1.skills.some((s) => s.skillId === "skill-find-trap"), false);
   assert.equal(stateBeforeCh1.skills.some((s) => s.skillId === "skill-backfire"), false);
