@@ -945,6 +945,114 @@
     ]
   },
   {
+    "id": "evt-f3-achievement-one-quadrillion-views",
+    "type": "AchievementUnlocked",
+    "achievementId": "achievement-one-quadrillion-views",
+    "position": {
+      "floor": 3,
+      "book": 2,
+      "chapter": 13
+    },
+    "summary": "Carl and Donut reach the one quadrillion views broadcast milestone.",
+    "evidence": [
+      {
+        "sourceId": "src-sparknotes-ch-56f65e74",
+        "confidence": "corroborated"
+      },
+      {
+        "sourceId": "src-fandom-fan-box",
+        "locator": {
+          "book": 2,
+          "chapter": 13,
+          "section": "Notable Fan Boxes"
+        },
+        "confidence": "confirmed"
+      },
+      {
+        "sourceId": "src-fandom-loot-boxes",
+        "locator": {
+          "book": 2,
+          "section": "Fan Boxes"
+        },
+        "confidence": "confirmed"
+      }
+    ]
+  },
+  {
+    "id": "evt-f3-fan-box-carl-awarded",
+    "type": "ItemAcquired",
+    "position": {
+      "floor": 3,
+      "book": 2,
+      "chapter": 13
+    },
+    "item": {
+      "instanceId": "inst-f3-fan-box-carl",
+      "itemId": "item-fan-box",
+      "quantity": {
+        "known": true,
+        "value": 1
+      }
+    },
+    "summary": "Carl is awarded an audience-voted Gold Fan Box (no corporate sponsor) with a 30-hour temporal lock caused by the One Quadrillion! achievement.",
+    "evidence": [
+      {
+        "sourceId": "src-sparknotes-ch-56f65e74",
+        "confidence": "corroborated"
+      },
+      {
+        "sourceId": "src-fandom-fan-box",
+        "locator": {
+          "book": 2,
+          "chapter": 13,
+          "section": "Notable Fan Boxes"
+        },
+        "confidence": "confirmed"
+      },
+      {
+        "sourceId": "src-fandom-loot-boxes",
+        "locator": {
+          "book": 2,
+          "section": "Fan Boxes"
+        },
+        "confidence": "confirmed"
+      }
+    ]
+  },
+  {
+    "id": "evt-f3-fan-box-donut-awarded",
+    "type": "ItemAcquired",
+    "position": {
+      "floor": 3,
+      "book": 2,
+      "chapter": 13
+    },
+    "item": {
+      "instanceId": "inst-f3-fan-box-donut",
+      "itemId": "item-fan-box",
+      "quantity": {
+        "known": true,
+        "value": 1
+      }
+    },
+    "summary": "Donut is awarded an audience-voted Gold Fan Box (no corporate sponsor) with a 30-hour temporal lock caused by the One Quadrillion! achievement.",
+    "evidence": [
+      {
+        "sourceId": "src-sparknotes-ch-56f65e74",
+        "confidence": "corroborated"
+      },
+      {
+        "sourceId": "src-fandom-fan-box",
+        "locator": {
+          "book": 2,
+          "chapter": 13,
+          "section": "Notable Fan Boxes"
+        },
+        "confidence": "confirmed"
+      }
+    ]
+  },
+  {
     "id": "evt-f3-medium-skyfowl-settlement-reached",
     "type": "NarrativeEvent",
     "kind": "location-discovered",
@@ -1039,119 +1147,6 @@
       "severity": "info",
       "title": "Quest Started: Sex Workers Who Fell from the Heavens"
     }
-  },
-  {
-    "id": "evt-f3-achievement-one-quadrillion-views",
-    "type": "AchievementUnlocked",
-    "achievementId": "achievement-one-quadrillion-views",
-    "position": {
-      "floor": 3,
-      "book": 2,
-      "chapter": 17
-    },
-    "summary": "Carl and Donut reach the one quadrillion views broadcast milestone and receive the One Quadrillion! achievement notice.",
-    "evidence": [
-      {
-        "sourceId": "src-sparknotes-ch-56f65e74",
-        "confidence": "corroborated"
-      },
-      {
-        "sourceId": "src-fandom-fan-box",
-        "locator": {
-          "book": 2,
-          "chapter": 13,
-          "section": "Notable Fan Boxes"
-        },
-        "confidence": "confirmed"
-      },
-      {
-        "sourceId": "src-fandom-loot-boxes",
-        "locator": {
-          "book": 2,
-          "section": "Fan Boxes"
-        },
-        "confidence": "confirmed"
-      }
-    ],
-    "notificationDelivery": {
-      "delivered": true,
-      "kind": "achievement",
-      "severity": "success"
-    }
-  },
-  {
-    "id": "evt-f3-fan-box-carl-awarded",
-    "type": "ItemAcquired",
-    "position": {
-      "floor": 3,
-      "book": 2,
-      "chapter": 17
-    },
-    "item": {
-      "instanceId": "inst-f3-fan-box-carl",
-      "itemId": "item-fan-box",
-      "quantity": {
-        "known": true,
-        "value": 1
-      }
-    },
-    "summary": "Carl is awarded an audience-voted Gold Fan Box (no corporate sponsor) with a 30-hour temporal lock caused by the One Quadrillion! achievement.",
-    "evidence": [
-      {
-        "sourceId": "src-sparknotes-ch-56f65e74",
-        "confidence": "corroborated"
-      },
-      {
-        "sourceId": "src-fandom-fan-box",
-        "locator": {
-          "book": 2,
-          "chapter": 13,
-          "section": "Notable Fan Boxes"
-        },
-        "confidence": "confirmed"
-      },
-      {
-        "sourceId": "src-fandom-loot-boxes",
-        "locator": {
-          "book": 2,
-          "section": "Fan Boxes"
-        },
-        "confidence": "confirmed"
-      }
-    ]
-  },
-  {
-    "id": "evt-f3-fan-box-donut-awarded",
-    "type": "ItemAcquired",
-    "position": {
-      "floor": 3,
-      "book": 2,
-      "chapter": 17
-    },
-    "item": {
-      "instanceId": "inst-f3-fan-box-donut",
-      "itemId": "item-fan-box",
-      "quantity": {
-        "known": true,
-        "value": 1
-      }
-    },
-    "summary": "Donut is awarded an audience-voted Gold Fan Box (no corporate sponsor) with a 30-hour temporal lock caused by the One Quadrillion! achievement.",
-    "evidence": [
-      {
-        "sourceId": "src-sparknotes-ch-56f65e74",
-        "confidence": "corroborated"
-      },
-      {
-        "sourceId": "src-fandom-fan-box",
-        "locator": {
-          "book": 2,
-          "chapter": 13,
-          "section": "Notable Fan Boxes"
-        },
-        "confidence": "confirmed"
-      }
-    ]
   },
   {
     "id": "evt-f3-fan-box-carl-unlocked",

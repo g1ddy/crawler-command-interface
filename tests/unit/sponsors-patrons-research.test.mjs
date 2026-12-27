@@ -56,3 +56,14 @@ test("#321: Ratings surfaces sourced Favorites and keeps Patrons honestly absent
   assert.equal(patrons.observation, undefined, "Patrons must remain absent on Floors 1-3 (no separate audience-patron count exists)");
   assert.equal(patrons.formattedValue, "—");
 });
+
+test("Floor 3 Gold Fan Box is awarded at Ch. 13 and remains in inventory during the locked interval prior to Ch. 17 unlock", () => {
+  const carlAward = compiledTimeline.events.find((e) => e.id === "evt-f3-fan-box-carl-awarded");
+  const donutAward = compiledTimeline.events.find((e) => e.id === "evt-f3-fan-box-donut-awarded");
+  const carlUnlock = compiledTimeline.events.find((e) => e.id === "evt-f3-fan-box-carl-unlocked");
+  assert.ok(carlAward && donutAward && carlUnlock);
+  assert.equal(carlAward.position.chapter, 13);
+  assert.equal(donutAward.position.chapter, 13);
+  assert.equal(carlUnlock.position.chapter, 17);
+  assert.ok(carlAward.sequence < carlUnlock.sequence, "Fan Box award must precede Ch. 17 unlock");
+});

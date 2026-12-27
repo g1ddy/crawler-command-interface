@@ -12,7 +12,7 @@
       }
     },
     "createdAt": "2026-09-28T00:55:16.404Z",
-    "updatedAt": "2026-12-27T17:57:55.035Z"
+    "updatedAt": "2026-12-27T18:12:41.948Z"
   },
   "floors": [
     {
@@ -5559,120 +5559,15 @@
       "outcome": "Applied to Enchanted BigBoi Boxers, adding the Freeballing benefit."
     },
     {
-      "id": "evt-f3-medium-skyfowl-settlement-reached",
-      "sequence": 175,
-      "type": "NarrativeEvent",
-      "position": {
-        "floor": 3,
-        "book": 2,
-        "chapter": 14
-      },
-      "summary": "The party reaches the Medium Skyfowl Settlement.",
-      "evidence": [
-        {
-          "sourceId": "src-wiki-book-2-summaries",
-          "locator": {
-            "chapter": 14
-          },
-          "confidence": "corroborated"
-        }
-      ],
-      "kind": "location-discovered"
-    },
-    {
-      "id": "evt-f3-magical-pet-carrier-acquired",
-      "sequence": 176,
-      "type": "ItemAcquired",
-      "position": {
-        "floor": 3,
-        "book": 2,
-        "chapter": 14
-      },
-      "summary": "The party acquires a Magical Pet Carrier on Floor 3.",
-      "evidence": [
-        {
-          "sourceId": "src-book-2",
-          "locator": {
-            "chapter": 14
-          },
-          "confidence": "confirmed"
-        }
-      ],
-      "item": {
-        "instanceId": "inst-f3-magical-pet-carrier",
-        "itemId": "item-magical-pet-carrier",
-        "name": "Magical Pet Carrier",
-        "category": "tool",
-        "rarity": "unknown",
-        "description": "A magical carrier capable of teleporting pets into containment and rest states.",
-        "quantity": {
-          "known": true,
-          "value": 1
-        },
-        "sourceDescription": "Over City"
-      }
-    },
-    {
-      "id": "evt-f3-desperado-club-reached",
-      "sequence": 177,
-      "type": "NarrativeEvent",
-      "position": {
-        "floor": 3,
-        "book": 2,
-        "chapter": 16
-      },
-      "summary": "The party reaches the Desperado Club on the Silk Road.",
-      "evidence": [
-        {
-          "sourceId": "src-book-2",
-          "locator": {
-            "chapter": 16
-          },
-          "confidence": "confirmed"
-        }
-      ],
-      "kind": "location-discovered"
-    },
-    {
-      "id": "evt-f3-sex-workers-quest-triggered",
-      "sequence": 178,
-      "type": "QuestUpdated",
-      "position": {
-        "floor": 3,
-        "book": 2,
-        "chapter": 17
-      },
-      "summary": "Sex Workers Who Fell from the Heavens quest is triggered by discovery of GumGum's corpse.",
-      "evidence": [
-        {
-          "sourceId": "src-book-2",
-          "locator": {
-            "chapter": 17
-          },
-          "confidence": "confirmed"
-        }
-      ],
-      "questId": "quest-sex-workers-from-heavens",
-      "title": "Sex Workers Who Fell from the Heavens",
-      "urgency": "STANDARD",
-      "status": "active",
-      "notificationDelivery": {
-        "delivered": true,
-        "kind": "quest",
-        "severity": "info",
-        "title": "Quest Started: Sex Workers Who Fell from the Heavens"
-      }
-    },
-    {
       "id": "evt-f3-achievement-one-quadrillion-views",
-      "sequence": 179,
+      "sequence": 175,
       "type": "AchievementUnlocked",
       "position": {
         "floor": 3,
         "book": 2,
-        "chapter": 17
+        "chapter": 13
       },
-      "summary": "Carl and Donut reach the one quadrillion views broadcast milestone and receive the One Quadrillion! achievement notice.",
+      "summary": "Carl and Donut reach the one quadrillion views broadcast milestone.",
       "evidence": [
         {
           "sourceId": "src-sparknotes-ch-56f65e74",
@@ -5696,11 +5591,6 @@
           "confidence": "confirmed"
         }
       ],
-      "notificationDelivery": {
-        "delivered": true,
-        "kind": "achievement",
-        "severity": "success"
-      },
       "achievement": {
         "id": "achievement-one-quadrillion-views",
         "title": "One Quadrillion!",
@@ -5717,12 +5607,12 @@
     },
     {
       "id": "evt-f3-fan-box-carl-awarded",
-      "sequence": 180,
+      "sequence": 176,
       "type": "ItemAcquired",
       "position": {
         "floor": 3,
         "book": 2,
-        "chapter": 17
+        "chapter": 13
       },
       "summary": "Carl is awarded an audience-voted Gold Fan Box (no corporate sponsor) with a 30-hour temporal lock caused by the One Quadrillion! achievement.",
       "evidence": [
@@ -5763,12 +5653,12 @@
     },
     {
       "id": "evt-f3-fan-box-donut-awarded",
-      "sequence": 181,
+      "sequence": 177,
       "type": "ItemAcquired",
       "position": {
         "floor": 3,
         "book": 2,
-        "chapter": 17
+        "chapter": 13
       },
       "summary": "Donut is awarded an audience-voted Gold Fan Box (no corporate sponsor) with a 30-hour temporal lock caused by the One Quadrillion! achievement.",
       "evidence": [
@@ -5797,6 +5687,111 @@
           "value": 1
         },
         "sourceDescription": "Over City"
+      }
+    },
+    {
+      "id": "evt-f3-medium-skyfowl-settlement-reached",
+      "sequence": 178,
+      "type": "NarrativeEvent",
+      "position": {
+        "floor": 3,
+        "book": 2,
+        "chapter": 14
+      },
+      "summary": "The party reaches the Medium Skyfowl Settlement.",
+      "evidence": [
+        {
+          "sourceId": "src-wiki-book-2-summaries",
+          "locator": {
+            "chapter": 14
+          },
+          "confidence": "corroborated"
+        }
+      ],
+      "kind": "location-discovered"
+    },
+    {
+      "id": "evt-f3-magical-pet-carrier-acquired",
+      "sequence": 179,
+      "type": "ItemAcquired",
+      "position": {
+        "floor": 3,
+        "book": 2,
+        "chapter": 14
+      },
+      "summary": "The party acquires a Magical Pet Carrier on Floor 3.",
+      "evidence": [
+        {
+          "sourceId": "src-book-2",
+          "locator": {
+            "chapter": 14
+          },
+          "confidence": "confirmed"
+        }
+      ],
+      "item": {
+        "instanceId": "inst-f3-magical-pet-carrier",
+        "itemId": "item-magical-pet-carrier",
+        "name": "Magical Pet Carrier",
+        "category": "tool",
+        "rarity": "unknown",
+        "description": "A magical carrier capable of teleporting pets into containment and rest states.",
+        "quantity": {
+          "known": true,
+          "value": 1
+        },
+        "sourceDescription": "Over City"
+      }
+    },
+    {
+      "id": "evt-f3-desperado-club-reached",
+      "sequence": 180,
+      "type": "NarrativeEvent",
+      "position": {
+        "floor": 3,
+        "book": 2,
+        "chapter": 16
+      },
+      "summary": "The party reaches the Desperado Club on the Silk Road.",
+      "evidence": [
+        {
+          "sourceId": "src-book-2",
+          "locator": {
+            "chapter": 16
+          },
+          "confidence": "confirmed"
+        }
+      ],
+      "kind": "location-discovered"
+    },
+    {
+      "id": "evt-f3-sex-workers-quest-triggered",
+      "sequence": 181,
+      "type": "QuestUpdated",
+      "position": {
+        "floor": 3,
+        "book": 2,
+        "chapter": 17
+      },
+      "summary": "Sex Workers Who Fell from the Heavens quest is triggered by discovery of GumGum's corpse.",
+      "evidence": [
+        {
+          "sourceId": "src-book-2",
+          "locator": {
+            "chapter": 17
+          },
+          "confidence": "confirmed"
+        }
+      ],
+      "questId": "quest-sex-workers-from-heavens",
+      "title": "Sex Workers Who Fell from the Heavens",
+      "urgency": "STANDARD",
+      "status": "active",
+      "notificationDelivery": {
+        "delivered": true,
+        "kind": "quest",
+        "severity": "info",
+        "title": "Quest Started: Sex Workers Who Fell from the Heavens"
       }
     },
     {
@@ -8164,7 +8159,7 @@
           "confidence": "corroborated"
         }
       ],
-      "sequence": 179
+      "sequence": 175
     },
     {
       "id": "obs-f3-research-f3-pop-001",

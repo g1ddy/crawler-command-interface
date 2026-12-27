@@ -8,7 +8,7 @@ decisions:
     target:
       domain: inventory
       concept: ItemAcquired
-    rationale: "Confirmed 3-source wiki evidence establishes Carl's audience-voted Gold Fan Box (zero corporate sponsor) and the confirmed Dungeon AI HUD achievement notice for One Quadrillion! (evt-f3-achievement-one-quadrillion-views, evt-f3-fan-box-carl-awarded)."
+    rationale: "Confirmed 3-source wiki evidence establishes Carl's audience-voted Gold Fan Box (zero corporate sponsor) awarded in Book 2 Ch. 13 with a 30-hour lock before opening in Ch. 17; reconciles evt-f3-achievement-one-quadrillion-views and evt-f3-fan-box-carl-awarded to Ch. 13 while leaving notificationDelivery unset per F3-NOTIF-001."
   - claimId: F3-FBOX-002
     disposition: ledger_only
     rationale: "Donut's audience-voted Gold Fan Box (evt-f3-fan-box-donut-awarded) is already authored in floor-3/events.json and is non-Carl for notification delivery; enriched with confirmed wiki sources without creating a duplicate event."

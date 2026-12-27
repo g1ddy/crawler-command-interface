@@ -1491,115 +1491,15 @@
       "order": 41
     },
     {
-      "id": "evt-f3-medium-skyfowl-settlement-reached",
-      "type": "NarrativeEvent",
-      "kind": "location-discovered",
-      "position": {
-        "floor": 3,
-        "book": 2,
-        "chapter": 14
-      },
-      "summary": "The party reaches the Medium Skyfowl Settlement.",
-      "evidence": [
-        {
-          "sourceId": "src-wiki-book-2-summaries",
-          "locator": {
-            "chapter": 14
-          },
-          "confidence": "corroborated"
-        }
-      ],
-      "order": 42
-    },
-    {
-      "id": "evt-f3-magical-pet-carrier-acquired",
-      "type": "ItemAcquired",
-      "position": {
-        "floor": 3,
-        "book": 2,
-        "chapter": 14
-      },
-      "item": {
-        "instanceId": "inst-f3-magical-pet-carrier",
-        "itemId": "item-magical-pet-carrier",
-        "quantity": {
-          "known": true,
-          "value": 1
-        }
-      },
-      "summary": "The party acquires a Magical Pet Carrier on Floor 3.",
-      "evidence": [
-        {
-          "sourceId": "src-book-2",
-          "locator": {
-            "chapter": 14
-          },
-          "confidence": "confirmed"
-        }
-      ],
-      "order": 43
-    },
-    {
-      "id": "evt-f3-desperado-club-reached",
-      "type": "NarrativeEvent",
-      "kind": "location-discovered",
-      "position": {
-        "floor": 3,
-        "book": 2,
-        "chapter": 16
-      },
-      "summary": "The party reaches the Desperado Club on the Silk Road.",
-      "evidence": [
-        {
-          "sourceId": "src-book-2",
-          "locator": {
-            "chapter": 16
-          },
-          "confidence": "confirmed"
-        }
-      ],
-      "order": 44
-    },
-    {
-      "id": "evt-f3-sex-workers-quest-triggered",
-      "type": "QuestUpdated",
-      "questId": "quest-sex-workers-from-heavens",
-      "title": "Sex Workers Who Fell from the Heavens",
-      "urgency": "STANDARD",
-      "status": "active",
-      "position": {
-        "floor": 3,
-        "book": 2,
-        "chapter": 17
-      },
-      "summary": "Sex Workers Who Fell from the Heavens quest is triggered by discovery of GumGum's corpse.",
-      "evidence": [
-        {
-          "sourceId": "src-book-2",
-          "locator": {
-            "chapter": 17
-          },
-          "confidence": "confirmed"
-        }
-      ],
-      "notificationDelivery": {
-        "delivered": true,
-        "kind": "quest",
-        "severity": "info",
-        "title": "Quest Started: Sex Workers Who Fell from the Heavens"
-      },
-      "order": 45
-    },
-    {
       "id": "evt-f3-achievement-one-quadrillion-views",
       "type": "AchievementUnlocked",
       "achievementId": "achievement-one-quadrillion-views",
       "position": {
         "floor": 3,
         "book": 2,
-        "chapter": 17
+        "chapter": 13
       },
-      "summary": "Carl and Donut reach the one quadrillion views broadcast milestone and receive the One Quadrillion! achievement notice.",
+      "summary": "Carl and Donut reach the one quadrillion views broadcast milestone.",
       "evidence": [
         {
           "sourceId": "src-sparknotes-ch-56f65e74",
@@ -1623,12 +1523,7 @@
           "confidence": "confirmed"
         }
       ],
-      "notificationDelivery": {
-        "delivered": true,
-        "kind": "achievement",
-        "severity": "success"
-      },
-      "order": 46
+      "order": 42
     },
     {
       "id": "evt-f3-fan-box-carl-awarded",
@@ -1636,7 +1531,7 @@
       "position": {
         "floor": 3,
         "book": 2,
-        "chapter": 17
+        "chapter": 13
       },
       "item": {
         "instanceId": "inst-f3-fan-box-carl",
@@ -1670,7 +1565,7 @@
           "confidence": "confirmed"
         }
       ],
-      "order": 47
+      "order": 43
     },
     {
       "id": "evt-f3-fan-box-donut-awarded",
@@ -1678,7 +1573,7 @@
       "position": {
         "floor": 3,
         "book": 2,
-        "chapter": 17
+        "chapter": 13
       },
       "item": {
         "instanceId": "inst-f3-fan-box-donut",
@@ -1704,6 +1599,106 @@
           "confidence": "confirmed"
         }
       ],
+      "order": 44
+    },
+    {
+      "id": "evt-f3-medium-skyfowl-settlement-reached",
+      "type": "NarrativeEvent",
+      "kind": "location-discovered",
+      "position": {
+        "floor": 3,
+        "book": 2,
+        "chapter": 14
+      },
+      "summary": "The party reaches the Medium Skyfowl Settlement.",
+      "evidence": [
+        {
+          "sourceId": "src-wiki-book-2-summaries",
+          "locator": {
+            "chapter": 14
+          },
+          "confidence": "corroborated"
+        }
+      ],
+      "order": 45
+    },
+    {
+      "id": "evt-f3-magical-pet-carrier-acquired",
+      "type": "ItemAcquired",
+      "position": {
+        "floor": 3,
+        "book": 2,
+        "chapter": 14
+      },
+      "item": {
+        "instanceId": "inst-f3-magical-pet-carrier",
+        "itemId": "item-magical-pet-carrier",
+        "quantity": {
+          "known": true,
+          "value": 1
+        }
+      },
+      "summary": "The party acquires a Magical Pet Carrier on Floor 3.",
+      "evidence": [
+        {
+          "sourceId": "src-book-2",
+          "locator": {
+            "chapter": 14
+          },
+          "confidence": "confirmed"
+        }
+      ],
+      "order": 46
+    },
+    {
+      "id": "evt-f3-desperado-club-reached",
+      "type": "NarrativeEvent",
+      "kind": "location-discovered",
+      "position": {
+        "floor": 3,
+        "book": 2,
+        "chapter": 16
+      },
+      "summary": "The party reaches the Desperado Club on the Silk Road.",
+      "evidence": [
+        {
+          "sourceId": "src-book-2",
+          "locator": {
+            "chapter": 16
+          },
+          "confidence": "confirmed"
+        }
+      ],
+      "order": 47
+    },
+    {
+      "id": "evt-f3-sex-workers-quest-triggered",
+      "type": "QuestUpdated",
+      "questId": "quest-sex-workers-from-heavens",
+      "title": "Sex Workers Who Fell from the Heavens",
+      "urgency": "STANDARD",
+      "status": "active",
+      "position": {
+        "floor": 3,
+        "book": 2,
+        "chapter": 17
+      },
+      "summary": "Sex Workers Who Fell from the Heavens quest is triggered by discovery of GumGum's corpse.",
+      "evidence": [
+        {
+          "sourceId": "src-book-2",
+          "locator": {
+            "chapter": 17
+          },
+          "confidence": "confirmed"
+        }
+      ],
+      "notificationDelivery": {
+        "delivered": true,
+        "kind": "quest",
+        "severity": "info",
+        "title": "Quest Started: Sex Workers Who Fell from the Heavens"
+      },
       "order": 48
     },
     {
