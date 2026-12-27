@@ -726,6 +726,12 @@
           "confidence": "confirmed"
         }
       ],
+      "notificationDelivery": {
+        "delivered": true,
+        "kind": "quest",
+        "severity": "info",
+        "title": "Quest Started: The Show Must Go On"
+      },
       "order": 10
     },
     {
@@ -1286,6 +1292,12 @@
           "confidence": "confirmed"
         }
       ],
+      "notificationDelivery": {
+        "delivered": true,
+        "kind": "quest",
+        "severity": "success",
+        "title": "Quest Completed: The Show Must Go On"
+      },
       "order": 34
     },
     {
@@ -1556,6 +1568,12 @@
           "confidence": "confirmed"
         }
       ],
+      "notificationDelivery": {
+        "delivered": true,
+        "kind": "quest",
+        "severity": "info",
+        "title": "Quest Started: Sex Workers Who Fell from the Heavens"
+      },
       "order": 45
     },
     {
@@ -1574,11 +1592,6 @@
           "confidence": "corroborated"
         }
       ],
-      "notificationDelivery": {
-        "delivered": true,
-        "kind": "achievement",
-        "severity": "success"
-      },
       "order": 46
     },
     {
@@ -1845,6 +1858,12 @@
           "confidence": "corroborated"
         }
       ],
+      "notificationDelivery": {
+        "delivered": true,
+        "kind": "quest",
+        "severity": "success",
+        "title": "Quest Completed: Sex Workers Who Fell from the Heavens"
+      },
       "order": 57
     },
     {
@@ -1869,6 +1888,12 @@
           "confidence": "confirmed"
         }
       ],
+      "notificationDelivery": {
+        "delivered": true,
+        "kind": "quest",
+        "severity": "critical",
+        "title": "Emergency Quest: Fools Who Broke the Glass"
+      },
       "order": 58
     },
     {
@@ -2103,6 +2128,12 @@
           "confidence": "corroborated"
         }
       ],
+      "notificationDelivery": {
+        "delivered": true,
+        "kind": "quest",
+        "severity": "success",
+        "title": "Quest Completed: Fools Who Broke the Glass"
+      },
       "order": 67
     },
     {

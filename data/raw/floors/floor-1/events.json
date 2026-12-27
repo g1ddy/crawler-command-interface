@@ -124,7 +124,7 @@
       "chapter": 2
     },
     "achievementId": "achievement-trailblazing-crazy-cat-lady",
-    "summary": "Donut unlocks Trailblazing Crazy Cat Lady.",
+    "summary": "Carl unlocks Trailblazing Crazy Cat Lady.",
     "evidence": [
       {
         "sourceId": "src-wiki-floor-1-achievements",
@@ -191,12 +191,7 @@
         },
         "confidence": "confirmed"
       }
-    ],
-    "notificationDelivery": {
-      "delivered": true,
-      "kind": "reward",
-      "severity": "success"
-    }
+    ]
   },
   {
     "id": "evt-f1-empty-pockets",
@@ -249,12 +244,7 @@
         },
         "confidence": "confirmed"
       }
-    ],
-    "notificationDelivery": {
-      "delivered": true,
-      "kind": "reward",
-      "severity": "success"
-    }
+    ]
   },
   {
     "id": "evt-f1-no-pants",
@@ -307,12 +297,7 @@
         },
         "confidence": "confirmed"
       }
-    ],
-    "notificationDelivery": {
-      "delivered": true,
-      "kind": "reward",
-      "severity": "success"
-    }
+    ]
   },
   {
     "id": "evt-f1-unarmed-combat",
@@ -365,12 +350,7 @@
         },
         "confidence": "confirmed"
       }
-    ],
-    "notificationDelivery": {
-      "delivered": true,
-      "kind": "reward",
-      "severity": "success"
-    }
+    ]
   },
   {
     "id": "evt-f1-open-early-adopter-box",
@@ -524,7 +504,13 @@
         },
         "confidence": "corroborated"
       }
-    ]
+    ],
+    "notificationDelivery": {
+      "delivered": true,
+      "kind": "system",
+      "severity": "info",
+      "title": "Surface Stairwells Closed — Cascadia Announcement"
+    }
   },
   {
     "id": "evt-f1-tutorial-complete",
@@ -852,12 +838,7 @@
         },
         "confidence": "corroborated"
       }
-    ],
-    "notificationDelivery": {
-      "delivered": true,
-      "kind": "progression",
-      "severity": "success"
-    }
+    ]
   },
   {
     "id": "evt-f1-goblin-pass",
@@ -881,12 +862,7 @@
         },
         "confidence": "corroborated"
       }
-    ],
-    "notificationDelivery": {
-      "delivered": true,
-      "kind": "reward",
-      "severity": "success"
-    }
+    ]
   },
   {
     "id": "evt-f1-trollskin-shirt",
@@ -1111,12 +1087,7 @@
         },
         "confidence": "corroborated"
       }
-    ],
-    "notificationDelivery": {
-      "delivered": true,
-      "kind": "progression",
-      "severity": "success"
-    }
+    ]
   },
   {
     "id": "evt-f1-silver-ring-plus-1-con",
@@ -1162,12 +1133,7 @@
         },
         "confidence": "corroborated"
       }
-    ],
-    "notificationDelivery": {
-      "delivered": true,
-      "kind": "progression",
-      "severity": "success"
-    }
+    ]
   },
   {
     "id": "evt-f1-crawlers-4322395",
@@ -1296,7 +1262,13 @@
         },
         "confidence": "corroborated"
       }
-    ]
+    ],
+    "notificationDelivery": {
+      "delivered": true,
+      "kind": "system",
+      "severity": "info",
+      "title": "Floor 2 Stairwells Populated — System Patch"
+    }
   },
   {
     "id": "evt-f1-level-7",
@@ -1315,12 +1287,7 @@
         },
         "confidence": "corroborated"
       }
-    ],
-    "notificationDelivery": {
-      "delivered": true,
-      "kind": "progression",
-      "severity": "success"
-    }
+    ]
   },
   {
     "id": "evt-f1-level-8",
@@ -1339,12 +1306,7 @@
         },
         "confidence": "corroborated"
       }
-    ],
-    "notificationDelivery": {
-      "delivered": true,
-      "kind": "progression",
-      "severity": "success"
-    }
+    ]
   },
   {
     "id": "evt-f1-msg-party-first-exchange",
@@ -1506,12 +1468,7 @@
         },
         "confidence": "corroborated"
       }
-    ],
-    "notificationDelivery": {
-      "delivered": true,
-      "kind": "reward",
-      "severity": "success"
-    }
+    ]
   },
   {
     "id": "evt-f1-silver-ring-plus-2-con",
@@ -1557,12 +1514,7 @@
         },
         "confidence": "corroborated"
       }
-    ],
-    "notificationDelivery": {
-      "delivered": true,
-      "kind": "progression",
-      "severity": "success"
-    }
+    ]
   },
   {
     "id": "evt-f1-level-10",
@@ -1581,12 +1533,7 @@
         },
         "confidence": "corroborated"
       }
-    ],
-    "notificationDelivery": {
-      "delivered": true,
-      "kind": "progression",
-      "severity": "success"
-    }
+    ]
   },
   {
     "id": "evt-f1-episode-2",
@@ -1624,7 +1571,13 @@
         },
         "confidence": "corroborated"
       }
-    ]
+    ],
+    "notificationDelivery": {
+      "delivered": true,
+      "kind": "system",
+      "severity": "info",
+      "title": "First Floor System Patch"
+    }
   },
   {
     "id": "evt-f1-puddle-jumper-granted",
@@ -1699,12 +1652,7 @@
         },
         "confidence": "corroborated"
       }
-    ],
-    "notificationDelivery": {
-      "delivered": true,
-      "kind": "achievement",
-      "severity": "success"
-    }
+    ]
   },
   {
     "id": "evt-f1-achievement-two-chicks-same-time",
@@ -1786,7 +1734,13 @@
         },
         "confidence": "corroborated"
       }
-    ]
+    ],
+    "notificationDelivery": {
+      "delivered": true,
+      "kind": "system",
+      "severity": "warning",
+      "title": "First Floor System Patch & Bathroom Warning"
+    }
   },
   {
     "id": "evt-f1-ball-of-swine",
@@ -2018,7 +1972,13 @@
         },
         "confidence": "corroborated"
       }
-    ]
+    ],
+    "notificationDelivery": {
+      "delivered": true,
+      "kind": "floor",
+      "severity": "critical",
+      "title": "First Floor Collapse"
+    }
   },
   {
     "id": "evt-f1-episode-4",

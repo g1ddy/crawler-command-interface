@@ -311,7 +311,7 @@ test("landmark hierarchy keeps header, nav, and aside outside <main>", async ({ 
   });
 
   // Check duplicate h1 fix on Notifications & Skills views as well
-  await page.getByRole("button", { name: "NOTIFICATIONS", exact: true }).click();
+  await page.getByRole("button", { name: /^NOTIFICATIONS\b/ }).click();
   expect(await page.locator("main h1").count()).toBe(1);
 
   await page.getByRole("button", { name: "SKILLS", exact: true }).click();

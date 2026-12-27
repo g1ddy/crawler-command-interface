@@ -930,6 +930,21 @@ The ingestion tests should prove:
 - repeated compilation is idempotent;
 - compiled floor/timeline output is checked after valid curation.
 
+## Notification Delivery Classification Rules (Issue #323 Standard)
+
+An event occurring in the story is **not** the same fact as the Dungeon System delivering a HUD notification to Carl. Apply these rules across all future floor research (Floor 4+) and retro-audits:
+
+1. **Never infer `notificationDelivery` from event type:** `AchievementUnlocked`, `LevelChanged`, `ItemAcquired`, `PermanentEntitlementGranted`, `QuestUpdated`, `SkillGranted`, and `SpellGranted` are **not** automatically delivered notifications. Only set `notificationDelivery: { delivered: true, ... }` when cited evidence establishes that a notice was delivered to Carl through the System/HUD.
+2. **Use the 5-way delivery rubric in Stage 1 & Stage 2:**
+   - `delivered-hud-notice` — Explicit System, Dungeon AI, Cascadia, or Admin HUD notice delivered to Carl (record `kind`: `achievement | progression | skill | quest | reward | system | floor`, `severity`: `info | success | warning | critical`, and whether verbatim notice text is sourced or `verbatim_notice_text_unrecorded`).
+   - `viewer-broadcast` — Broadcast, recap, or syndicate announcement addressed to viewers rather than Carl's HUD (belongs to `#322` Broadcast/Ratings, not Notifications).
+   - `personal-message-127` — Party Chat, external crawler message, or 1:1 admin message (e.g., Zev, Mukta, Brandon) governed by `#127` Messages semantics; never duplicate in Notifications.
+   - `non-carl-recipient` — Achievement, skill, spell, or notice granted exclusively to Princess Donut or another crawler without evidence Carl received a HUD notice.
+   - `timeline-event-only-unestablished` — Valid underlying story, achievement, level, reward, or inventory fact whose HUD delivery to Carl is not established by available evidence. Preserve the event in Timeline and omit `notificationDelivery` (missing delivery evidence means *not established*, never delete the event).
+3. **Keep achievement popups and reward/box transitions distinct:** Proving Carl received an achievement popup does not prove a separate `ItemAcquired` box-award or `PermanentEntitlementGranted` event had its own standalone HUD notification (and vice versa).
+4. **Require direct event-level evidence:** Any event carrying `notificationDelivery: { delivered: true }` must have matching delivery backing in its cited evidence (and corresponding research claim when research-derived). Never fabricate verbatim AI/System notice text; when verbatim text is unrecorded, use a neutral descriptive `title`, rely on `event.summary`, and record `verbatim_notice_text_unrecorded` in `unknowns`.
+5. **Use manifest-anchored retro-audits for existing floors:** When auditing an already-authored floor, run `node scripts/generate-notification-audit-manifest.mjs` and pair the generated manifest with `docs/research/prompts/notifications-audit-stage-1.md` and `notifications-audit-stage-2.md` so every `eventId` is audited 1:1.
+
 ## Living-workflow principle
 
 This document is the process authority for future research pilots. It deliberately uses the existing repository representations rather than introducing a parallel candidate model. The goal is to reduce mechanical authoring while making every remaining CCI/domain decision explicit, reviewable, and visible in Git.

@@ -225,7 +225,13 @@
         },
         "confidence": "confirmed"
       }
-    ]
+    ],
+    "notificationDelivery": {
+      "delivered": true,
+      "kind": "quest",
+      "severity": "info",
+      "title": "Quest Started: The Show Must Go On"
+    }
   },
   {
     "id": "evt-f3-big-top-ticket-acquired",
@@ -761,7 +767,13 @@
         "sourceId": "src-wiki-carl-f3",
         "confidence": "confirmed"
       }
-    ]
+    ],
+    "notificationDelivery": {
+      "delivered": true,
+      "kind": "quest",
+      "severity": "success",
+      "title": "Quest Completed: The Show Must Go On"
+    }
   },
   {
     "id": "evt-f3-vengeance-of-the-daughter",
@@ -1020,7 +1032,13 @@
         },
         "confidence": "confirmed"
       }
-    ]
+    ],
+    "notificationDelivery": {
+      "delivered": true,
+      "kind": "quest",
+      "severity": "info",
+      "title": "Quest Started: Sex Workers Who Fell from the Heavens"
+    }
   },
   {
     "id": "evt-f3-achievement-one-quadrillion-views",
@@ -1037,12 +1055,7 @@
         "sourceId": "src-sparknotes-ch-56f65e74",
         "confidence": "corroborated"
       }
-    ],
-    "notificationDelivery": {
-      "delivered": true,
-      "kind": "achievement",
-      "severity": "success"
-    }
+    ]
   },
   {
     "id": "evt-f3-fan-box-carl-awarded",
@@ -1297,7 +1310,13 @@
         },
         "confidence": "corroborated"
       }
-    ]
+    ],
+    "notificationDelivery": {
+      "delivered": true,
+      "kind": "quest",
+      "severity": "success",
+      "title": "Quest Completed: Sex Workers Who Fell from the Heavens"
+    }
   },
   {
     "id": "evt-f3-fools-who-broke-the-glass",
@@ -1320,7 +1339,13 @@
         },
         "confidence": "confirmed"
       }
-    ]
+    ],
+    "notificationDelivery": {
+      "delivered": true,
+      "kind": "quest",
+      "severity": "critical",
+      "title": "Emergency Quest: Fools Who Broke the Glass"
+    }
   },
   {
     "id": "evt-f3-chat-quest-unlocked",
@@ -1545,7 +1570,13 @@
         },
         "confidence": "corroborated"
       }
-    ]
+    ],
+    "notificationDelivery": {
+      "delivered": true,
+      "kind": "quest",
+      "severity": "success",
+      "title": "Quest Completed: Fools Who Broke the Glass"
+    }
   },
   {
     "id": "evt-f3-achievement-bandit",

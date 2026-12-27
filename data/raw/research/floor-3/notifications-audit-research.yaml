@@ -1,0 +1,427 @@
+schemaVersion: crawler-research/v1
+storyId: dcc
+floor: 3
+sources:
+  - id: src-book-2
+    kind: official-preview
+    trust: corroborating
+    title: Matt Dinniman — Carl's Doomsday Scenario
+    url: https://mattdinniman.com/books/carls-doomsday-scenario/
+  - id: src-wiki-third-floor
+    kind: wiki
+    trust: corroborating
+    title: Third Floor — Dungeon Crawler Carl Wiki
+    url: https://dungeon-crawler-carl.fandom.com/wiki/Third_Floor
+  - id: src-wiki-carl-f3
+    kind: wiki
+    trust: corroborating
+    title: Carl/Floor 3 — Dungeon Crawler Carl Wiki
+    url: https://dungeon-crawler-carl.fandom.com/wiki/Carl/Floor_3
+  - id: src-wiki-find-trap-skill
+    kind: wiki
+    trust: corroborating
+    title: Find Trap Skill — Dungeon Crawler Carl Wiki
+    url: https://dungeon-crawler-carl.fandom.com/wiki/Find_Trap_Skill
+  - id: src-wiki-backfire-skill
+    kind: wiki
+    trust: corroborating
+    title: Backfire Skill — Dungeon Crawler Carl Wiki
+    url: https://dungeon-crawler-carl.fandom.com/wiki/Backfire_Skill
+  - id: src-wiki-sex-workers-quest
+    kind: wiki
+    trust: corroborating
+    title: Sex Workers Who Fell from the Heavens Quest — DCC Wiki
+    url: https://dungeon-crawler-carl.fandom.com/wiki/Sex_Workers_Who_Fell_from_the_Heavens_Quest
+  - id: src-wiki-fools-quest
+    kind: wiki
+    trust: corroborating
+    title: Fools Who Broke the Glass Quest — DCC Wiki
+    url: https://dungeon-crawler-carl.fandom.com/wiki/Fools_Who_Broke_the_Glass_Quest
+  - id: src-abooklovers-summary
+    kind: editorial
+    trust: corroborating
+    title: Carl's Doomsday Scenario (Book 2) — A Book Lover's Digest
+    url: https://www.abookloversdigest.com/post/carl-s-doomsday-scenario-dungeon-crawler-carl-2
+  - id: src-parapith-ch-sums
+    kind: editorial
+    trust: corroborating
+    title: Carl's Doomsday Scenario Summary — Parapith
+    url: https://parapith.weebly.com/book-summaries/carls-doomsday-scenario
+  - id: src-sparknotes-ch-56f65e74
+    kind: editorial
+    trust: candidate
+    title: Carl's Doomsday Scenario Chapter Summary — SparkNotesAI
+    url: https://www.sparknotesai.com/books/23895db7-1ea2-448f-95ca-b9d798e812cd/chapters/56f65e74-24ff-4419-a1f8-07ddfa91c991
+claims:
+  - id: F3-NOTIF-001
+    domain: achievement
+    kind: event
+    claim:
+      summary: Carl and Donut reach one quadrillion views, but delivery of an explicit Carl AI achievement popup is unestablished.
+      detail: "eventId: evt-f3-achievement-one-quadrillion-views | disposition: timeline-event-only-unestablished | action: remove | Single candidate chapter summary describes a one quadrillion views broadcast milestone; unverified whether an explicit Carl-delivered AI achievement popup occurred vs. a broadcast milestone."
+    evidence:
+      - sourceId: src-sparknotes-ch-56f65e74
+        locator:
+          book: 2
+          chapter: 17
+        relationship: context
+        confidence: candidate
+    unknowns:
+      - notification_delivery_unestablished
+  - id: F3-NOTIF-002
+    domain: achievement
+    kind: event
+    claim:
+      summary: The Dungeon AI delivers an achievement notification to Carl for Ultimate Extreme Power!.
+      detail: "eventId: evt-f3-achievement-ultimate-extreme-power | disposition: delivered-hud-notice | action: retain | kind: achievement | severity: success | verbatimText: unrecorded | Dungeon AI announces Ultimate Extreme Power! to Carl in Ch. 22 upon inheriting the town Magistrate title."
+    evidence:
+      - sourceId: src-book-2
+        locator:
+          book: 2
+          chapter: 22
+        relationship: supports
+        confidence: corroborated
+    unknowns:
+      - verbatim_notice_text_unrecorded
+  - id: F3-NOTIF-003
+    domain: achievement
+    kind: event
+    claim:
+      summary: The Dungeon AI delivers the Bandit achievement notification to surviving crawlers including Carl.
+      detail: "eventId: evt-f3-achievement-bandit | disposition: delivered-hud-notice | action: retain | kind: achievement | severity: success | verbatimText: unrecorded | Dungeon AI awards the Bandit achievement to surviving crawlers (including Carl) in Ch. 26."
+    evidence:
+      - sourceId: src-book-2
+        locator:
+          book: 2
+          chapter: 26
+        relationship: supports
+        confidence: corroborated
+    unknowns:
+      - verbatim_notice_text_unrecorded
+  - id: F3-NOTIF-004
+    domain: floor-system
+    kind: event
+    claim:
+      summary: Carl, Donut, and Mongo descend into Floor 3, but a discrete HUD popup is unestablished.
+      detail: "eventId: evt-f3-entered | disposition: timeline-event-only-unestablished | action: omit | Narrative floor-entry event; discrete HUD popup not explicitly established."
+    evidence:
+      - sourceId: src-wiki-third-floor
+        locator:
+          book: 2
+          chapter: 1
+        relationship: context
+        confidence: corroborated
+    unknowns:
+      - notification_delivery_unestablished
+  - id: F3-NOTIF-005
+    domain: crawler
+    kind: event
+    claim:
+      summary: Carl selects Primal race and Compensated Anarchist class at the terminal, but a separate HUD inbox notification is unestablished.
+      detail: "eventId: evt-f3-carl-race-class-selected | disposition: timeline-event-only-unestablished | action: omit | Performed via the interactive selection terminal; no separate HUD inbox notification established."
+    evidence:
+      - sourceId: src-wiki-carl-f3
+        locator:
+          book: 2
+          chapter: 1
+        relationship: context
+        confidence: corroborated
+    unknowns:
+      - notification_delivery_unestablished
+  - id: F3-NOTIF-006
+    domain: skills
+    kind: event
+    claim:
+      summary: Carl receives +5 to Find Trap upon selecting Compensated Anarchist, but a separate HUD notification is unestablished.
+      detail: "eventId: evt-f3-skill-find-trap-granted | disposition: timeline-event-only-unestablished | action: omit | Passive class-selection skill bonus (+5 Find Trap); no separate HUD notification established."
+    evidence:
+      - sourceId: src-wiki-find-trap-skill
+        locator:
+          book: 2
+          chapter: 1
+        relationship: context
+        confidence: corroborated
+    unknowns:
+      - notification_delivery_unestablished
+  - id: F3-NOTIF-007
+    domain: skills
+    kind: event
+    claim:
+      summary: Carl gains five levels of Backfire upon selecting Compensated Anarchist, but a separate HUD notification is unestablished.
+      detail: "eventId: evt-f3-skill-backfire-granted | disposition: timeline-event-only-unestablished | action: omit | Passive class-selection skill grant (5 levels of Backfire); no separate HUD notification established."
+    evidence:
+      - sourceId: src-wiki-backfire-skill
+        locator:
+          book: 2
+          chapter: 1
+        relationship: context
+        confidence: corroborated
+    unknowns:
+      - notification_delivery_unestablished
+  - id: F3-NOTIF-008
+    domain: quest
+    kind: event
+    claim:
+      summary: The System delivers The Show Must Go On quest trigger HUD notice to Carl and his party.
+      detail: "eventId: evt-f3-show-must-go-on-triggered | disposition: delivered-hud-notice | action: add_delivery | kind: quest | severity: info | verbatimText: unrecorded | System delivers The Show Must Go On quest trigger HUD notice to Carl/party in Ch. 4 following the Circus Lemur ambush."
+    evidence:
+      - sourceId: src-book-2
+        locator:
+          book: 2
+          chapter: 4
+        relationship: supports
+        confidence: corroborated
+    unknowns:
+      - verbatim_notice_text_unrecorded
+  - id: F3-NOTIF-009
+    domain: other
+    kind: event
+    claim:
+      summary: The party reaches the Belly-Rubbed Pug safe room, with no System HUD notification established.
+      detail: "eventId: evt-f3-belly-rubbed-pug-reached | disposition: timeline-event-only-unestablished | action: omit | Location discovery; no System HUD notification established."
+    evidence:
+      - sourceId: src-book-2
+        locator:
+          book: 2
+          chapter: 5
+        relationship: context
+        confidence: corroborated
+    unknowns:
+      - notification_delivery_unestablished
+  - id: F3-NOTIF-010
+    domain: other
+    kind: event
+    claim:
+      summary: Mordecai is incapacitated in the safe room as a narrative character state, not a System/HUD notification.
+      detail: "eventId: evt-f3-mordecai-incapacitated-safe-room | disposition: timeline-event-only-unestablished | action: omit | Narrative character state; not a System/HUD notification."
+    evidence:
+      - sourceId: src-parapith-ch-sums
+        locator:
+          book: 2
+          chapter: 5
+        relationship: context
+        confidence: corroborated
+    unknowns:
+      - notification_delivery_unestablished
+  - id: F3-NOTIF-011
+    domain: inventory
+    kind: event
+    claim:
+      summary: Carl consumes an Earth Hobby Potion, with no separate HUD notification established.
+      detail: "eventId: evt-f3-earth-hobby-potion-carl-consumed | disposition: timeline-event-only-unestablished | action: omit | Item consumption event; no separate HUD notification established."
+    evidence:
+      - sourceId: src-abooklovers-summary
+        locator:
+          book: 2
+          chapter: 5
+        relationship: context
+        confidence: corroborated
+    unknowns:
+      - notification_delivery_unestablished
+  - id: F3-NOTIF-012
+    domain: skills
+    kind: event
+    claim:
+      summary: Carl acquires the Cesta Punta skill from an Earth Hobby Potion, but a discrete HUD popup is unestablished.
+      detail: "eventId: evt-f3-skill-cesta-punta-granted | disposition: timeline-event-only-unestablished | action: omit | Skill acquisition from potion; discrete HUD popup not explicitly established in cited summary."
+    evidence:
+      - sourceId: src-abooklovers-summary
+        locator:
+          book: 2
+          chapter: 5
+        relationship: context
+        confidence: corroborated
+    unknowns:
+      - notification_delivery_unestablished
+  - id: F3-NOTIF-013
+    domain: inventory
+    kind: event
+    claim:
+      summary: Princess Donut consumes an Earth Hobby Potion, not Carl.
+      detail: "eventId: evt-f3-earth-hobby-potion-donut-consumed | disposition: non-carl-recipient | action: omit | Princess Donut consumes the potion; not a Carl HUD notice."
+    evidence:
+      - sourceId: src-abooklovers-summary
+        locator:
+          book: 2
+          chapter: 5
+        relationship: supports
+        confidence: confirmed
+  - id: F3-NOTIF-014
+    domain: skills
+    kind: event
+    claim:
+      summary: Princess Donut acquires the Scutelliphily skill, not Carl.
+      detail: "eventId: evt-f3-skill-scutelliphily-granted | disposition: non-carl-recipient | action: omit | Princess Donut acquires Scutelliphily; not a Carl HUD notice."
+    evidence:
+      - sourceId: src-abooklovers-summary
+        locator:
+          book: 2
+          chapter: 5
+        relationship: supports
+        confidence: confirmed
+  - id: F3-NOTIF-015
+    domain: magic
+    kind: event
+    claim:
+      summary: Princess Donut receives the Clockwork Triplicate Spell, not Carl.
+      detail: "eventId: evt-f3-clockwork-triplicate-spell-granted | disposition: non-carl-recipient | action: omit | Princess Donut receives Clockwork Triplicate Spell; not a Carl HUD notice."
+    evidence:
+      - sourceId: src-abooklovers-summary
+        locator:
+          book: 2
+          chapter: 5
+        relationship: supports
+        confidence: confirmed
+  - id: F3-NOTIF-016
+    domain: magic
+    kind: event
+    claim:
+      summary: Carl gains the Wisp Armor spell from the Tome of Wisp Armor, but a discrete HUD notification is unestablished.
+      detail: "eventId: evt-f3-wisp-armor-spell-granted | disposition: timeline-event-only-unestablished | action: omit | Spell learned from Tome of Wisp Armor; discrete HUD notification not explicitly established."
+    evidence:
+      - sourceId: src-parapith-ch-sums
+        locator:
+          book: 2
+          chapter: 11
+        relationship: context
+        confidence: corroborated
+    unknowns:
+      - notification_delivery_unestablished
+  - id: F3-NOTIF-017
+    domain: quest
+    kind: event
+    claim:
+      summary: The System delivers The Show Must Go On quest completion HUD notice to Carl and his party.
+      detail: "eventId: evt-f3-show-must-go-on-completed | disposition: delivered-hud-notice | action: add_delivery | kind: quest | severity: success | verbatimText: unrecorded | System delivers The Show Must Go On quest completion HUD notice to Carl/party in Ch. 11."
+    evidence:
+      - sourceId: src-book-2
+        locator:
+          book: 2
+          chapter: 11
+        relationship: supports
+        confidence: corroborated
+      - sourceId: src-wiki-carl-f3
+        locator:
+          book: 2
+          chapter: 11
+        relationship: supports
+        confidence: corroborated
+    unknowns:
+      - verbatim_notice_text_unrecorded
+  - id: F3-NOTIF-018
+    domain: quest
+    kind: event
+    claim:
+      summary: The System delivers the Sex Workers Who Fell from the Heavens quest trigger HUD notice to Carl and his party.
+      detail: "eventId: evt-f3-sex-workers-quest-triggered | disposition: delivered-hud-notice | action: add_delivery | kind: quest | severity: info | verbatimText: unrecorded | System delivers Sex Workers Who Fell from the Heavens quest trigger HUD notice to Carl/party in Ch. 17."
+    evidence:
+      - sourceId: src-book-2
+        locator:
+          book: 2
+          chapter: 17
+        relationship: supports
+        confidence: corroborated
+    unknowns:
+      - verbatim_notice_text_unrecorded
+  - id: F3-NOTIF-019
+    domain: quest
+    kind: event
+    claim:
+      summary: The System delivers the Sex Workers Who Fell from the Heavens quest completion HUD notice to Carl and his party.
+      detail: "eventId: evt-f3-sex-workers-quest-completed | disposition: delivered-hud-notice | action: add_delivery | kind: quest | severity: success | verbatimText: unrecorded | System delivers Sex Workers Who Fell from the Heavens quest completion HUD notice to Carl/party in Ch. 24."
+    evidence:
+      - sourceId: src-book-2
+        locator:
+          book: 2
+          chapter: 24
+        relationship: supports
+        confidence: corroborated
+      - sourceId: src-wiki-sex-workers-quest
+        locator:
+          book: 2
+          chapter: 24
+        relationship: supports
+        confidence: corroborated
+    unknowns:
+      - verbatim_notice_text_unrecorded
+  - id: F3-NOTIF-020
+    domain: quest
+    kind: event
+    claim:
+      summary: The System delivers the Fools Who Broke the Glass emergency quest trigger HUD notice to Carl and his party.
+      detail: "eventId: evt-f3-fools-who-broke-the-glass | disposition: delivered-hud-notice | action: add_delivery | kind: quest | severity: critical | verbatimText: unrecorded | System delivers Fools Who Broke the Glass emergency quest trigger HUD notice to Carl/party in Ch. 24."
+    evidence:
+      - sourceId: src-book-2
+        locator:
+          book: 2
+          chapter: 24
+        relationship: supports
+        confidence: corroborated
+    unknowns:
+      - verbatim_notice_text_unrecorded
+  - id: F3-NOTIF-021
+    domain: floor-system
+    kind: event
+    claim:
+      summary: Carl, Donut, Katia, and Mongo descend via Red Line, Car 20 to Floor 4, with no discrete HUD notification established.
+      detail: "eventId: evt-f3-floor-4-transition | disposition: timeline-event-only-unestablished | action: omit | Narrative floor-exit event via Red Line, Car 20; no discrete HUD notification established."
+    evidence:
+      - sourceId: src-wiki-third-floor
+        locator:
+          book: 2
+          chapter: 25
+        relationship: context
+        confidence: corroborated
+    unknowns:
+      - notification_delivery_unestablished
+  - id: F3-NOTIF-022
+    domain: quest
+    kind: event
+    claim:
+      summary: The System delivers the Fools Who Broke the Glass completion HUD notice to surviving crawlers including Carl.
+      detail: "eventId: evt-f3-fools-who-broke-the-glass-completed | disposition: delivered-hud-notice | action: add_delivery | kind: quest | severity: success | verbatimText: unrecorded | System delivers Fools Who Broke the Glass completion HUD notice to surviving crawlers (including Carl) in Ch. 26."
+    evidence:
+      - sourceId: src-book-2
+        locator:
+          book: 2
+          chapter: 26
+        relationship: supports
+        confidence: corroborated
+      - sourceId: src-wiki-fools-quest
+        locator:
+          book: 2
+          chapter: 26
+        relationship: supports
+        confidence: corroborated
+    unknowns:
+      - verbatim_notice_text_unrecorded
+  - id: F3-NOTIF-023
+    domain: crawler
+    kind: event
+    claim:
+      summary: Carl reaches Level 27 by the end of Floor 3, but a discrete HUD notification is unestablished.
+      detail: "eventId: evt-f3-carl-level-27 | disposition: timeline-event-only-unestablished | action: omit | End-of-floor level milestone in wiki summary; discrete HUD notification not explicitly established."
+    evidence:
+      - sourceId: src-wiki-carl-f3
+        locator:
+          book: 2
+          chapter: 26
+        relationship: context
+        confidence: corroborated
+    unknowns:
+      - notification_delivery_unestablished
+  - id: F3-NOTIF-024
+    domain: floor-system
+    kind: event
+    claim:
+      summary: The System delivers a Floor 3 (The Over City) entry and race/class selection tutorial prompt to crawlers upon arrival.
+      detail: "eventId: NEW | disposition: delivered-hud-notice | action: add_new_event | kind: floor | severity: info | verbatimText: unrecorded | Floor 3 (The Over City) entry and race/class selection tutorial prompt delivered to crawlers upon arrival."
+    evidence:
+      - sourceId: src-wiki-third-floor
+        locator:
+          book: 2
+          chapter: 1
+        relationship: supports
+        confidence: candidate
+    unknowns:
+      - verbatim_notice_text_unrecorded

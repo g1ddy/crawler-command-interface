@@ -12,9 +12,10 @@ import { projectState, projectObservations, projectCountdownState } from "../../
 // Note: These hashes act as the approved semantic timeline and replay-projection baselines
 // after removing the fabricated initial crawler identity in PR #302, adding sourced
 // Floor 1 crawler registration (PR #338), sourced Floor 1-2 broadcast & floor-population
-// observations/events (PR #340 / #322), and sourced Floor 1-2 chat channel & message events (#127).
-const SEMANTIC_TIMELINE_HASH = "eac1a8a279799a8441510e8e6aaccbeec3a73161bc4bad55cf8ef54d5fc6db6b";
-const REPLAY_PROJECTION_HASH = "6c6f9958bc9ce64e9535daa3dd92a3e948bac92661ca00608059d034c4a6fc0e";
+// observations/events (PR #340 / #322), sourced Floor 1-2 chat channel & message events (#127),
+// and audited Floor 1-2 notificationDelivery annotations (#323, including Carl attribution for Trailblazing Crazy Cat Lady).
+const SEMANTIC_TIMELINE_HASH = "5108d8cec3eb2a6a55e5a5173561b95a2205c023a0d05379bf4ed95f9d2ea2df";
+const REPLAY_PROJECTION_HASH = "3d46150793103cc6a02fcc12228eaf01072153e339250be033084a1aa4e6cf5c";
 
 function canonicalKeyOrder(key, value) {
   if (value && typeof value === "object" && !Array.isArray(value)) {
