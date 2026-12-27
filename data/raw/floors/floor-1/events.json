@@ -46,13 +46,7 @@
         },
         "confidence": "corroborated"
       }
-    ],
-    "notificationDelivery": {
-      "delivered": true,
-      "kind": "system",
-      "severity": "info",
-      "title": "World Dungeon Entry"
-    }
+    ]
   },
   {
     "id": "evt-f1-party-royal-court-formed",
@@ -130,7 +124,7 @@
       "chapter": 2
     },
     "achievementId": "achievement-trailblazing-crazy-cat-lady",
-    "summary": "Donut unlocks Trailblazing Crazy Cat Lady.",
+    "summary": "Carl unlocks Trailblazing Crazy Cat Lady.",
     "evidence": [
       {
         "sourceId": "src-wiki-floor-1-achievements",
@@ -139,7 +133,12 @@
         },
         "confidence": "corroborated"
       }
-    ]
+    ],
+    "notificationDelivery": {
+      "delivered": true,
+      "kind": "achievement",
+      "severity": "success"
+    }
   },
   {
     "id": "evt-f1-achievement-early-adopter",

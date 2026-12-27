@@ -10,9 +10,10 @@ const allDelivered = projectNotifications(compiledTimeline.events, latestSequenc
 const deliveredIds = new Set(allDelivered.map((n) => n.id));
 const eventById = new Map(compiledTimeline.events.map((e) => [e.id, e]));
 
-test("#323 positive: source-backed System, Admin, Floor, and Quest notices delivered to Carl appear in Notifications", () => {
+test("#323 positive: source-backed entry achievement, System, Admin, Floor, and Quest notices delivered to Carl appear in Notifications", () => {
   const expectedSystemAndQuestNotices = [
-    ["evt-f1-entered", "system", "info"],
+    ["evt-f1-achievement-crazy-cat-lady", "achievement", "success"],
+    ["evt-f1-achievement-trailblazing-crazy-cat-lady", "achievement", "success"],
     ["evt-f1-cascadia-announcement", "system", "info"],
     ["evt-f1-system-patch-late", "system", "warning"],
     ["evt-f1-floor-collapse", "floor", "critical"],
@@ -34,10 +35,10 @@ test("#323 positive: source-backed System, Admin, Floor, and Quest notices deliv
 
 test("#323 negative: unestablished events, non-Carl achievements, Messages (#127), and viewer broadcasts are excluded from Notifications while remaining in Timeline", () => {
   const excludedButPresentInTimeline = [
-    // Pre-entry global countdown (before Carl enters the dungeon)
+    // Pre-entry global countdown & floor registration (entry notifications begin with Crazy Cat Lady)
     "evt-f1-countdown-start",
+    "evt-f1-entered",
     // Non-Carl achievements (Donut or other crawler)
-    "evt-f1-achievement-trailblazing-crazy-cat-lady",
     "evt-f1-achievement-bitchmeat",
     "evt-f2-achievement-menagerie",
     // Separate box-award and entitlement events without standalone popup evidence
@@ -63,7 +64,7 @@ test("#323 negative: unestablished events, non-Carl achievements, Messages (#127
 });
 
 test("#323 replay: Notifications projection never exposes future System/Admin or Quest notices", () => {
-  for (const id of ["evt-f1-entered", "evt-f2-cascadia-intro", "evt-f3-fools-who-broke-the-glass"]) {
+  for (const id of ["evt-f1-achievement-crazy-cat-lady", "evt-f2-cascadia-intro", "evt-f3-fools-who-broke-the-glass"]) {
     const event = eventById.get(id);
     assert.ok(event, `${id} exists in compiledTimeline`);
 

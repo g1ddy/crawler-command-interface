@@ -62,15 +62,17 @@ claims:
     domain: achievement
     kind: event
     claim:
-      summary: Trailblazing Crazy Cat Lady is unlocked by Princess Donut, not Carl.
-      detail: "eventId: evt-f1-achievement-trailblazing-crazy-cat-lady | disposition: non-carl-recipient | action: remove | Donut unlocks Trailblazing Crazy Cat Lady; no evidence of a Carl HUD notice."
+      summary: The Dungeon AI delivers an achievement notification to Carl for Trailblazing Crazy Cat Lady.
+      detail: "eventId: evt-f1-achievement-trailblazing-crazy-cat-lady | disposition: delivered-hud-notice | action: retain | kind: achievement | severity: success | verbatimText: unrecorded | Awarded to Carl as part of his initial seven-achievement entry batch for being the first crawler to enter with a cat (prior to Donut eating the Enhanced Pet Biscuit)."
     evidence:
       - sourceId: src-wiki-floor-1-achievements
         locator:
           book: 1
           chapter: 2
         relationship: supports
-        confidence: confirmed
+        confidence: corroborated
+    unknowns:
+      - verbatim_notice_text_unrecorded
   - id: F1-NOTIF-003
     domain: achievement
     kind: event
