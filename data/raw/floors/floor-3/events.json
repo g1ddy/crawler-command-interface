@@ -827,7 +827,8 @@
       "quantity": {
         "known": true,
         "value": 1
-      }
+      },
+      "owner": "donut"
     },
     "summary": "Donut receives a skill potion for Acute Ears and 5,000 gold from her upgraded Quest Box.",
     "evidence": [
@@ -851,7 +852,8 @@
       "quantity": {
         "known": true,
         "value": 1
-      }
+      },
+      "owner": "donut"
     },
     "summary": "Donut receives Enchanted Fang Caps from her upgraded Quest Box.",
     "evidence": [
@@ -863,8 +865,8 @@
   },
   {
     "id": "evt-f3-fang-caps-equipped",
-    "type": "ItemEquipped",
-    "itemInstanceId": "inst-f3-fang-caps",
+    "type": "NarrativeEvent",
+    "kind": "other",
     "position": {
       "floor": 3,
       "book": 2,
@@ -986,6 +988,7 @@
       "book": 2,
       "chapter": 13
     },
+    "causationId": "evt-f3-achievement-one-quadrillion-views",
     "item": {
       "instanceId": "inst-f3-fan-box-carl",
       "itemId": "item-fan-box",
@@ -1027,13 +1030,15 @@
       "book": 2,
       "chapter": 13
     },
+    "causationId": "evt-f3-achievement-one-quadrillion-views",
     "item": {
       "instanceId": "inst-f3-fan-box-donut",
       "itemId": "item-fan-box",
       "quantity": {
         "known": true,
         "value": 1
-      }
+      },
+      "owner": "donut"
     },
     "summary": "Donut is awarded an audience-voted Gold Fan Box (no corporate sponsor) with a 30-hour temporal lock caused by the One Quadrillion! achievement.",
     "evidence": [
@@ -1183,6 +1188,42 @@
     "kind": "other"
   },
   {
+    "id": "evt-f3-fan-box-carl-opened",
+    "type": "ItemDiscarded",
+    "position": {
+      "floor": 3,
+      "book": 2,
+      "chapter": 17
+    },
+    "itemInstanceId": "inst-f3-fan-box-carl",
+    "reason": "opened",
+    "summary": "Carl opens his unlocked Gold Fan Box.",
+    "evidence": [
+      {
+        "sourceId": "src-abooklovers-summary",
+        "confidence": "corroborated"
+      }
+    ]
+  },
+  {
+    "id": "evt-f3-fan-box-donut-opened",
+    "type": "ItemDiscarded",
+    "position": {
+      "floor": 3,
+      "book": 2,
+      "chapter": 17
+    },
+    "itemInstanceId": "inst-f3-fan-box-donut",
+    "reason": "opened",
+    "summary": "Donut opens her unlocked Gold Fan Box.",
+    "evidence": [
+      {
+        "sourceId": "src-abooklovers-summary",
+        "confidence": "corroborated"
+      }
+    ]
+  },
+  {
     "id": "evt-f3-picture-of-beatrice-acquired",
     "type": "ItemAcquired",
     "position": {
@@ -1196,7 +1237,8 @@
       "quantity": {
         "known": true,
         "value": 1
-      }
+      },
+      "owner": "donut"
     },
     "summary": "Donut receives a framed picture of Beatrice and Brad when her Fan Box unlocks.",
     "evidence": [
@@ -1669,21 +1711,14 @@
   },
   {
     "id": "evt-f3-celestial-box-carl-acquired",
-    "type": "ItemAcquired",
+    "type": "NarrativeEvent",
+    "kind": "other",
     "position": {
       "floor": 3,
       "book": 2,
       "chapter": 26
     },
-    "item": {
-      "instanceId": "inst-f3-celestial-box-carl",
-      "itemId": "item-celestial-quest-box",
-      "quantity": {
-        "known": true,
-        "value": 1
-      }
-    },
-    "summary": "Carl receives one Celestial Quest Box as an inventory-affecting event.",
+    "summary": "Carl is awarded a Celestial Quest Box, which Borant subsequently vetoes before it can be kept.",
     "evidence": [
       {
         "sourceId": "src-sparknotes-ch-sum",

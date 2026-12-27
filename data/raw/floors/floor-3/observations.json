@@ -175,5 +175,110 @@
         "confidence": "corroborated"
       }
     ]
+  },
+  {
+    "id": "obs-countdown-floor-3-collapse-entered",
+    "kind": "countdown-remaining",
+    "eventId": "evt-f3-entered",
+    "countdownId": "countdown-floor-3-collapse",
+    "remainingSeconds": 691200,
+    "activationOffset": 0,
+    "note": "Third Floor collapse countdown begins at 8 days (691,200s) remaining.",
+    "evidence": [
+      {
+        "sourceId": "src-fandom-carl-f3",
+        "locator": {
+          "book": 2,
+          "section": "Ratings"
+        },
+        "confidence": "corroborated"
+      },
+      {
+        "sourceId": "src-fandom-floor3",
+        "locator": {
+          "book": 2,
+          "section": "Timeline"
+        },
+        "confidence": "corroborated"
+      }
+    ]
+  },
+  {
+    "id": "obs-countdown-floor-3-collapse-pre-signet",
+    "kind": "countdown-remaining",
+    "eventId": "evt-f3-broadcast-snapshot-pre-signet",
+    "countdownId": "countdown-floor-3-collapse",
+    "remainingSeconds": 601200,
+    "note": "Third Floor collapse countdown reads 6 days, 23 hours (601,200s) remaining prior to Signet's circus performance.",
+    "evidence": [
+      {
+        "sourceId": "src-fandom-carl-f3",
+        "locator": {
+          "book": 2,
+          "section": "Ratings"
+        },
+        "confidence": "corroborated"
+      },
+      {
+        "sourceId": "src-fandom-floor3",
+        "locator": {
+          "book": 2,
+          "section": "Timeline"
+        },
+        "confidence": "corroborated"
+      }
+    ]
+  },
+  {
+    "id": "obs-countdown-floor-3-collapse-one-quadrillion",
+    "kind": "countdown-remaining",
+    "eventId": "evt-f3-achievement-one-quadrillion-views",
+    "countdownId": "countdown-floor-3-collapse",
+    "remainingSeconds": 468000,
+    "note": "Third Floor collapse countdown reads 5 days, 10 hours (468,000s) remaining at the One Quadrillion! viewership milestone.",
+    "evidence": [
+      {
+        "sourceId": "src-fandom-carl-f3",
+        "locator": {
+          "book": 2,
+          "section": "Ratings"
+        },
+        "confidence": "corroborated"
+      },
+      {
+        "sourceId": "src-fandom-floor3",
+        "locator": {
+          "book": 2,
+          "section": "Timeline"
+        },
+        "confidence": "corroborated"
+      }
+    ]
+  },
+  {
+    "id": "obs-countdown-floor-3-collapse-pre-descent",
+    "kind": "countdown-remaining",
+    "eventId": "evt-f3-broadcast-snapshot-pre-descent",
+    "countdownId": "countdown-floor-3-collapse",
+    "remainingSeconds": 316800,
+    "note": "Third Floor collapse countdown reads 3 days, 16 hours (316,800s) remaining before descent to the Fourth Floor.",
+    "evidence": [
+      {
+        "sourceId": "src-fandom-carl-f3",
+        "locator": {
+          "book": 2,
+          "section": "Ratings"
+        },
+        "confidence": "corroborated"
+      },
+      {
+        "sourceId": "src-fandom-floor3",
+        "locator": {
+          "book": 2,
+          "section": "Timeline"
+        },
+        "confidence": "corroborated"
+      }
+    ]
   }
 ]

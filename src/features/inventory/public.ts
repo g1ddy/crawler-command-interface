@@ -8,6 +8,8 @@ export {
   type DeriveInventoryPresentationInput,
   type InventoryCategoryPresentation,
   type InventoryItemActionCapabilities,
+  type InventoryOwnerFilter,
+  type InventoryOwnerTab,
   type EquippedGearSummaryItem,
 } from "./inventory-presentation.ts";
 export {

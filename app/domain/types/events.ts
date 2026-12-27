@@ -27,6 +27,7 @@ export interface TimelineItem {
   requirements?: Record<string, number | string>;
   sourceDescription?: string;
   durability?: { current: number; max: number };
+  owner?: 'carl' | 'donut';
 }
 
 export interface TimelineAchievement {
@@ -437,6 +438,7 @@ export interface FloorEventItemRef {
   instanceId: string;
   itemId: string;
   quantity: import('./observations.ts').QuantityObject;
+  owner?: 'carl' | 'donut';
 }
 
 /** Authoritative list of floor event discriminators. */

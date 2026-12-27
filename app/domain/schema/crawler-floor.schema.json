@@ -903,6 +903,13 @@
                 },
                 "quantity": {
                   "$ref": "#/$defs/quantity"
+                },
+                "owner": {
+                  "type": "string",
+                  "enum": [
+                    "carl",
+                    "donut"
+                  ]
                 }
               }
             },

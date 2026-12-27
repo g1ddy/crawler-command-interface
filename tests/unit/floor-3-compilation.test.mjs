@@ -312,9 +312,9 @@ test("Floor 3 end-of-floor events follow strict sequence order for Bandit achiev
     "Upgrade event does not contain an individual item payload or Quan Ch's item instance"
   );
 
-  assert.equal(carlAcquiredEvent.type, "ItemAcquired");
-  assert.equal(carlAcquiredEvent.item?.itemId, "item-celestial-quest-box");
-  assert.equal(carlAcquiredEvent.item?.instanceId, "inst-f3-celestial-box-carl");
+  assert.equal(carlAcquiredEvent.type, "NarrativeEvent");
+  assert.equal(carlAcquiredEvent.kind, "other");
+  assert.equal(carlAcquiredEvent.item, undefined, "Vetoed Celestial Quest Box does not enter Carl's inventory");
 
   assert.equal(quanChAcquiredEvent.type, "NarrativeEvent");
   assert.equal(quanChAcquiredEvent.kind, "other");
@@ -340,23 +340,23 @@ test("Floor 3 end-of-floor events follow strict sequence order for Bandit achiev
   );
   assert.equal(
     getCelestialBoxCount(carlAcquiredEvent.sequence),
-    1,
-    "Carl has exactly 1 Celestial Quest Box after his acquisition event"
+    0,
+    "Borant-vetoed Celestial Quest Box does not remain in Carl's inventory"
   );
   assert.equal(
     getCelestialBoxCount(quanChAcquiredEvent.sequence),
-    1,
-    "Carl has exactly 1 Celestial Quest Box after Quan Ch's narrative acquisition event"
+    0,
+    "Carl has 0 Celestial Quest Boxes after Quan Ch's narrative acquisition event"
   );
   assert.equal(
     getCelestialBoxCount(quanChOpenedEvent.sequence),
-    1,
-    "Carl has exactly 1 Celestial Quest Box after Quan Ch's narrative opened event"
+    0,
+    "Carl has 0 Celestial Quest Boxes after Quan Ch's narrative opened event"
   );
   assert.equal(
     getCelestialBoxCount(vetoEvent.sequence),
-    1,
-    "Carl has exactly 1 Celestial Quest Box after the veto event"
+    0,
+    "Carl has 0 Celestial Quest Boxes after the veto event"
   );
 
   // Verify the validator still requires an item instance to be established before ItemConsumed

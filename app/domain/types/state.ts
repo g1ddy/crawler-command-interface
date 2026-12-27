@@ -204,6 +204,7 @@ export interface InventoryItem {
   source: string;
   isLocked?: boolean;
   isEquipped?: boolean;
+  owner?: 'carl' | 'donut';
 }
 
 export type EquippedSlotMap = Record<string, string | null>;

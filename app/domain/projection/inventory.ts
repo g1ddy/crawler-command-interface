@@ -47,6 +47,7 @@ export function applyItemAcquiredOrCrafted(
             : 'Source not provided',
       isLocked: false,
       isEquipped: false,
+      ...(itemData.owner === 'carl' || itemData.owner === 'donut' ? { owner: itemData.owner } : {}),
     });
   }
 }

@@ -118,6 +118,7 @@ function compileItemEvent(
     ...(itemDef.stats !== undefined ? { stats: itemDef.stats } : {}),
     quantity: rawEv.item!.quantity,
     sourceDescription: `${ctx.doc.floor.title}`,
+    ...(rawEv.item?.owner !== undefined ? { owner: rawEv.item.owner } : {}),
   };
 
   return {

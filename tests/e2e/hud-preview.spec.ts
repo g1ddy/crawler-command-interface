@@ -268,16 +268,17 @@ test("countdown presentation is compact, source-backed, and inspectable on the p
   await page.getByRole("button", { name: "CLOSE", exact: true }).click();
   await expect(page.getByText("COUNTDOWN ESTIMATE & PROVENANCE")).not.toBeVisible();
 
-  // --- B. Sequence before countdown establishment ---
-  // Floor 3 has no established collapse countdown (e.g., sequence 140)
-  await setSliderValue(140);
-
-  // Verify complete absence of countdown values or filler strings
-  await expect(hudRenderer).not.toContainText(/left/i);
+  // --- B. Floor 3 sourced collapse countdown ---
+  // Floor 3 now has sourced collapse countdown anchors starting at evt-f3-entered (8d 0h left)
+  const floor3EnteredSeq = compiledTimeline.events.find(
+    (e: { id: string }) => e.id === "evt-f3-entered",
+  ).sequence;
+  await setSliderValue(floor3EnteredSeq);
+  await expect(hudRenderer).toContainText("8d 0h left");
   await expect(hudRenderer).not.toContainText(/Collapse time unavailable/i);
   await expect(hudRenderer).not.toContainText(/NO SOURCED COUNTDOWN/i);
   await expect(hudRenderer).not.toContainText(/EXACT TIME/i);
-  await expect(page.getByRole("button", { name: /Inspect collapse clock evidence/i })).toHaveCount(0);
+  await expect(page.getByRole("button", { name: /Inspect collapse clock evidence/i })).toBeVisible();
 
   // --- C. Replay sequence correctness ---
   // Return to established sequence and verify value returns
@@ -375,7 +376,7 @@ test("persistent masthead hierarchy enforces exact 2-row responsibilities", asyn
 
   // Masthead has Row 1 (Floor title on left, notification bell on right) and Row 2 (Countdown on left, Level on right)
   await expect(persistentHud).toContainText("FLOOR 3");
-  await expect(persistentHud).toContainText("LVL 13");
+  await expect(persistentHud).toContainText("LVL 27");
 
   // Masthead must NOT contain Audience telemetry or Live/historical status badge
   await expect(persistentHud).not.toContainText("212,000,000,000");
