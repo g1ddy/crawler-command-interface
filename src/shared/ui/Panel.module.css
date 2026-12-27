@@ -63,21 +63,21 @@
   line-height: 1.55;
 }
 
-.panel dl {
+:where(.panel dl) {
   display: grid;
   grid-template-columns: repeat(auto-fit, minmax(8rem, 1fr));
   gap: var(--hud-space-xs);
   margin: 0;
 }
 
-.panel dl div {
+:where(.panel dl div) {
   background: var(--hud-panel-sunken-bg);
   border: 1px solid var(--hud-border-subtle);
   border-radius: var(--hud-radius-xs);
   padding: var(--hud-space-sm);
 }
 
-.panel dt {
+:where(.panel dt) {
   font-family: var(--hud-font-mono);
   font-size: var(--text-xs);
   color: var(--hud-text-subdued);
@@ -85,7 +85,7 @@
   text-transform: uppercase;
 }
 
-.panel dd {
+:where(.panel dd) {
   margin-block-start: var(--hud-space-2xs);
   font-family: var(--hud-font-mono);
   font-variant-numeric: tabular-nums;

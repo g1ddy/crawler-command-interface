@@ -217,6 +217,26 @@ export function formatItemQuantityBadge(item: Pick<InventoryItem, "quantity" | "
   return String(item.quantity);
 }
 
+export function resolveItemDisplayIcon(
+  item: Pick<InventoryItem, "category" | "slot" | "icon">,
+): string {
+  const normalizedSlot = item.slot?.toUpperCase();
+  if (normalizedSlot === "HEAD") return "◉";
+  if (normalizedSlot === "NECK") return "◎";
+  if (normalizedSlot === "TORSO" || normalizedSlot === "UNDERSHIRT" || normalizedSlot === "CHEST") return "◈";
+  if (normalizedSlot === "WRISTS" || normalizedSlot === "HANDS") return "◧";
+  if (normalizedSlot === "LEGS" || normalizedSlot === "KNEES") return "▥";
+  if (normalizedSlot === "FEET" || normalizedSlot === "ANKLES") return "▰";
+  if (normalizedSlot === "RING") return "💍";
+  if (normalizedSlot === "WEAPON") return "⚔";
+  if (item.category === "EQUIPMENT" || item.category === "equipment") return "🛡";
+  if (item.category === "CONSUMABLES" || item.category === "consumable") return "🧪";
+  if (item.category === "QUEST ITEMS" || item.category === "quest-item") return "🎫";
+  if (item.category === "CRAFTING" || item.category === "crafting") return "◆";
+  if (item.category === "BOXES" || item.category === "box") return "▣";
+  return item.icon || "📦";
+}
+
 export function deriveItemInspectorPresentation(
   item: InventoryItem,
   observation: ProjectedItemObservation | undefined,

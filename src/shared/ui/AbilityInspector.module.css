@@ -127,16 +127,20 @@
 
 .details {
   display: grid;
+  grid-template-columns: minmax(0, 1fr);
   gap: var(--hud-space-sm);
   margin: 0;
 }
 
 .detailRow {
   display: grid;
-  grid-template-columns: minmax(7.5rem, auto) minmax(0, 1fr);
+  grid-template-columns: minmax(8.5rem, auto) minmax(0, 1fr);
   gap: var(--hud-space-sm);
   align-items: baseline;
-  padding-block-end: var(--hud-space-xs);
+  background: transparent;
+  border: 0;
+  border-radius: 0;
+  padding: 0 0 var(--hud-space-xs);
   border-block-end: 1px solid var(--hud-border-quiet);
 }
 
@@ -155,6 +159,9 @@
 
 .detailValue {
   margin: 0;
+  min-inline-size: 0;
+  overflow-wrap: anywhere;
+  font-family: var(--hud-font-sans, inherit);
   font-size: var(--text-sm);
   color: var(--hud-text-primary);
   line-height: 1.45;

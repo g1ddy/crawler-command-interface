@@ -2,6 +2,7 @@ export {
   deriveInventoryPresentation,
   deriveItemInspectorPresentation,
   formatItemQuantityBadge,
+  resolveItemDisplayIcon,
   isConsumableItem,
   isEquipmentItem,
   type DerivedInventoryPresentation,
