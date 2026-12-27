@@ -1,9 +1,30 @@
-import type { CrawlerEvent, Pet, TimelineEvent } from "../../../app/domain/types.ts";
+import type { CrawlerEvent, Party, Pet, TimelineEvent } from "../../../app/domain/types.ts";
 import type {
   PresentationChange,
   PresentationMotionIntent,
   PresentationSemantics,
 } from "../../presentation/semantic/public.ts";
+
+const KNOWN_CRAWLER_NAMES: Record<string, string> = {
+  "crawler-carl": "Carl",
+  "crawler-donut": "Princess Donut",
+};
+
+function formatHumanSlug(raw: string): string {
+  return raw
+    .trim()
+    .split(/[-_\s]+/)
+    .filter(Boolean)
+    .map((word) => word.charAt(0).toUpperCase() + word.slice(1).toLowerCase())
+    .join(" ");
+}
+
+function resolveBondHolderLabel(crawlerId: string, party?: Party): string {
+  const member = party?.members?.find((m) => m.crawlerId === crawlerId);
+  if (member?.name) return member.name;
+  if (KNOWN_CRAWLER_NAMES[crawlerId]) return KNOWN_CRAWLER_NAMES[crawlerId];
+  return formatHumanSlug(crawlerId.replace(/^crawler-/, ""));
+}
 
 export type PetHostilityState = "hostile" | "non-hostile" | "unknown";
 export type PetBondState = "bonded" | "unbonded" | "unknown";
@@ -69,9 +90,11 @@ export interface PetPresentationSummary {
 /** Derives the narrow Pet surface from the selected temporal Pet state. */
 export function derivePetPresentation({
   pets,
+  party,
   hasBeenEstablished,
 }: {
   pets?: Pet[];
+  party?: Party;
   hasBeenEstablished?: boolean;
 }): DerivedPetPresentation {
   const activePets = pets ?? [];
@@ -109,21 +132,21 @@ export function derivePetPresentation({
     else if (typeof rawBondState === "string" && rawBondState.trim()) bondStateLabel = rawBondState.toUpperCase();
 
     let bondHolderLabel = "UNKNOWN";
-    if (pet.bondHolderCrawlerId) bondHolderLabel = pet.bondHolderCrawlerId;
+    if (pet.bondHolderCrawlerId) bondHolderLabel = resolveBondHolderLabel(pet.bondHolderCrawlerId, party);
     else if (bondState === "unbonded") bondHolderLabel = "NONE (UNBONDED)";
     else if (bondState === "bonded") bondHolderLabel = "UNKNOWN (BONDED)";
 
     const origin = pet.origin ?? "unknown";
-    const originValueFormatted = typeof pet.origin === "string" && pet.origin.trim() ? pet.origin.toUpperCase() : "UNKNOWN";
+    const originValueFormatted = typeof pet.origin === "string" && pet.origin.trim() ? formatHumanSlug(pet.origin) : "Unknown";
     const classification = pet.classification ?? "unknown";
-    const classificationValueFormatted = typeof pet.classification === "string" && pet.classification.trim() ? pet.classification.toUpperCase() : "UNKNOWN";
+    const classificationValueFormatted = typeof pet.classification === "string" && pet.classification.trim() ? formatHumanSlug(pet.classification) : "Unknown";
 
     return {
       petId: pet.petId,
       displayName,
       hasExplicitName,
       species: pet.species ?? "unknown",
-      speciesLabel: pet.species ? `Species: ${pet.species}` : "Species: unknown",
+      speciesLabel: pet.species ? `Species: ${formatHumanSlug(pet.species)}` : "Species: Unknown",
       origin,
       originValueFormatted,
       classification,
@@ -139,7 +162,7 @@ export function derivePetPresentation({
       level: pet.level,
       formattedLevel: pet.level !== undefined ? `Level ${pet.level}` : undefined,
       deployment: pet.deployment,
-      formattedDeployment: typeof pet.deployment === "string" && pet.deployment.trim() ? pet.deployment.toUpperCase() : undefined,
+      formattedDeployment: typeof pet.deployment === "string" && pet.deployment.trim() ? formatHumanSlug(pet.deployment) : undefined,
       conditionStatus: pet.condition?.status,
     };
   });

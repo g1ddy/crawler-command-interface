@@ -113,4 +113,13 @@ test("SKILLS matches standardized Carl-default Library + Inspector layout withou
   // Non-canon hotlist slot assignment buttons and empty category sidebar are gone
   await expect(skillsRegion.getByRole("button", { name: /Assign to hotlist slot/i })).toHaveCount(0);
   await expect(skillsRegion).not.toContainText("UNSPECIFIED CATEGORY");
+
+  // Inspector metadata list must fit cleanly inside its parent panel without horizontal overflow
+  const hasInspectorOverflow = await skillsRegion.evaluate((el) => {
+    const dl = el.querySelector("dl");
+    if (!dl) return true;
+    const panel = dl.closest("section, article, div");
+    return dl.scrollWidth > dl.clientWidth + 1 || (panel ? panel.scrollWidth > panel.clientWidth + 1 : false);
+  });
+  expect(hasInspectorOverflow).toBe(false);
 });

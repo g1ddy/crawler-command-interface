@@ -42,8 +42,8 @@ test("derivePetPresentation defensively preserves unknown/unspecified fields wit
 
   assert.equal(pet.displayName, "UNKNOWN PET");
   assert.equal(pet.species, "unknown");
-  assert.equal(pet.originValueFormatted, "UNKNOWN");
-  assert.equal(pet.classificationValueFormatted, "UNKNOWN");
+  assert.equal(pet.originValueFormatted, "Unknown");
+  assert.equal(pet.classificationValueFormatted, "Unknown");
   assert.equal(pet.hostilityState, "unknown");
   assert.equal(pet.hostilityLabel, "UNKNOWN");
   assert.equal(pet.bondState, "unknown");
@@ -79,7 +79,7 @@ test("derivePetPresentation distinguishes unbonded, bonded-without-holder, and u
   assert.equal(p2.bondHolderLabel, "UNKNOWN (BONDED)");
 
   assert.equal(p3.bondState, "bonded");
-  assert.equal(p3.bondHolderLabel, "crawler-carl");
+  assert.equal(p3.bondHolderLabel, "Carl");
 });
 
 test("derivePetPresentation formats acquired pet before bonding/naming", () => {
@@ -101,7 +101,9 @@ test("derivePetPresentation formats acquired pet before bonding/naming", () => {
   assert.equal(pet.petId, "pet-mongo");
   assert.equal(pet.displayName, "mongoliensis");
   assert.equal(pet.hasExplicitName, false);
-  assert.equal(pet.speciesLabel, "Species: mongoliensis");
+  assert.equal(pet.speciesLabel, "Species: Mongoliensis");
+  assert.equal(pet.originValueFormatted, "Dungeon Origin");
+  assert.equal(pet.classificationValueFormatted, "Pet Class");
   assert.equal(pet.hostilityState, "hostile");
   assert.equal(pet.hostilityLabel, "HOSTILE");
   assert.equal(pet.bondState, "unbonded");
@@ -135,7 +137,7 @@ test("derivePetPresentation formats bonded and named pet with title", () => {
   assert.equal(pet.bondState, "bonded");
   assert.equal(pet.bondStateLabel, "BONDED");
   assert.equal(pet.bondHolderCrawlerId, "crawler-donut");
-  assert.equal(pet.bondHolderLabel, "crawler-donut");
+  assert.equal(pet.bondHolderLabel, "Princess Donut");
 });
 
 test("derivePetPresentation preserves temporal replay boundaries across compiled timeline sequence", () => {
@@ -181,7 +183,7 @@ test("derivePetPresentation respects optional fields without fabricating mechani
   const [pet] = pres.pets;
 
   assert.equal(pet.formattedLevel, "Level 3");
-  assert.equal(pet.formattedDeployment, "ACTIVE");
+  assert.equal(pet.formattedDeployment, "Active");
   assert.equal(pet.conditionStatus, "healthy");
 });
 

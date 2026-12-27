@@ -9,6 +9,7 @@ import { TelemetryBadge } from "../timeline/public.tsx";
 import type { InventoryActions } from "../../application/crawler-action-contracts.ts";
 import {
   deriveItemInspectorPresentation,
+  resolveItemDisplayIcon,
   type InventoryItemActionCapabilities,
 } from "./inventory-presentation.ts";
 import type { RequirementResult } from "../../../app/domain/stats.ts";
@@ -53,7 +54,7 @@ export function ItemInspector({
     <Panel title="ITEM INSPECTOR">
       <div className={styles.inspectorHeader}>
         <div className={`${styles.largeIcon} ${rarityClass}`} aria-hidden="true">
-          {selectedItem.icon}
+          {resolveItemDisplayIcon(selectedItem)}
         </div>
         <div>
           <h2 className={styles.inspectorName}>{selectedItem.name.toUpperCase()}</h2>
