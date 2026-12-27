@@ -1,0 +1,185 @@
+schemaVersion: crawler-research/v1
+storyId: dcc
+floor: 3
+sources:
+  - id: src-fandom-sponsors
+    kind: wiki
+    trust: corroborating
+    title: Sponsors | Dungeon Crawler Carl Wiki
+    url: https://dungeon-crawler-carl.fandom.com/wiki/Sponsors
+  - id: src-fandom-fan-box
+    kind: wiki
+    trust: corroborating
+    title: Fan Box | Dungeon Crawler Carl Wiki
+    url: https://dungeon-crawler-carl.fandom.com/wiki/Fan_Box
+  - id: src-fandom-loot-boxes
+    kind: wiki
+    trust: corroborating
+    title: Loot Boxes | Dungeon Crawler Carl Wiki
+    url: https://dungeon-crawler-carl.fandom.com/wiki/Loot_Boxes
+  - id: src-fandom-book2-summaries
+    kind: wiki
+    trust: corroborating
+    title: Book 2 Chapter Summaries | Dungeon Crawler Carl Wiki
+    url: https://dungeon-crawler-carl.fandom.com/wiki/Book_2_Chapter_Summaries
+  - id: src-fandom-skull-empire
+    kind: wiki
+    trust: corroborating
+    title: Skull Empire | Dungeon Crawler Carl Wiki
+    url: https://dungeon-crawler-carl.fandom.com/wiki/Skull_Empire
+  - id: src-dccnl-odette
+    kind: fan-compendium
+    trust: corroborating
+    title: Odette | Dungeon Crawler Carl NL
+    url: https://www.dungeoncrawlercarl.nl/en/characters/odette/
+  - id: src-manatoast-broadcasts
+    kind: fan-compendium
+    trust: corroborating
+    title: Broadcasts, Sponsorship and Rewards | Mana Toast Media
+    url: https://manatoastmedia.com/broadcasts-sponsorship-rewards/
+  - id: src-fandom-crawler
+    kind: wiki
+    trust: corroborating
+    title: Crawler | Dungeon Crawler Carl Wiki
+    url: https://dungeon-crawler-carl.fandom.com/wiki/Crawler
+  - id: src-fandom-quan-ch
+    kind: wiki
+    trust: corroborating
+    title: Quan Ch | Dungeon Crawler Carl Wiki
+    url: https://dungeon-crawler-carl.fandom.com/wiki/Quan_Ch
+  - id: src-fandom-celestial
+    kind: wiki
+    trust: corroborating
+    title: Celestial | Dungeon Crawler Carl Wiki
+    url: https://dungeon-crawler-carl.fandom.com/wiki/Celestial
+claims:
+  - id: F3-SPON-001
+    domain: broadcast
+    kind: state
+    claim:
+      summary: Early bidding and a collective bidding patch open on Floor 3 while formal crawler sponsorship remains absent.
+      detail: "concept: sponsor-interest | delivery: timeline-event-only-unestablished | Showrunners bar active crawler sponsorship prior to Floor 4 because race changes on Floor 3 often affect social ratings. Potential patrons may submit early bids on Floor 3, and a mid-floor patch enables collective bidding; zero crawlers hold active formal sponsors on Floor 3."
+    evidence:
+      - sourceId: src-fandom-sponsors
+        locator:
+          book: 2
+          section: Bidding
+        relationship: supports
+        confidence: confirmed
+      - sourceId: src-manatoast-broadcasts
+        locator:
+          book: 2
+          section: Early Bidding
+        relationship: corroborates
+        confidence: corroborated
+      - sourceId: src-fandom-crawler
+        locator:
+          book: 2
+          section: Sponsorship
+        relationship: corroborates
+        confidence: corroborated
+    unknowns:
+      - notification_delivery_unestablished
+      - floor_3_hud_patrons_cell_literal_rendering
+  - id: F3-FBOX-001
+    domain: inventory
+    kind: event
+    claim:
+      summary: Carl receives an audience-voted Gold Fan Box on Floor 3 containing the Xistera.
+      detail: "concept: fan-box-sponsor | recipient: Carl | boxTier: Gold Fan Box | sponsor: audience_voted_no_corporate_sponsor | trigger: One Quadrillion! Achievement | contents: Xistera (arm-strapped throwing scoop for Cesta Punta) | obligation: none | delivery: delivered-hud-notice | kind: achievement | severity: success | Awarded in Book 2 Ch. 13 with an Admin Note explaining the 30-hour fan-voting lock window (requiring followers to favorite the crawler for Gold boxes); opened in Ch. 17."
+    evidence:
+      - sourceId: src-fandom-fan-box
+        locator:
+          book: 2
+          chapter: 13
+          section: Notable Fan Boxes
+        relationship: supports
+        confidence: confirmed
+      - sourceId: src-fandom-book2-summaries
+        locator:
+          book: 2
+          chapter: 17
+          section: Chapter 17
+        relationship: corroborates
+        confidence: confirmed
+      - sourceId: src-fandom-loot-boxes
+        locator:
+          book: 2
+          section: Fan Boxes
+        relationship: corroborates
+        confidence: confirmed
+  - id: F3-FBOX-002
+    domain: inventory
+    kind: event
+    claim:
+      summary: Princess Donut receives an audience-voted Gold Fan Box on Floor 3 containing a framed photo of Beatrice and Brad.
+      detail: "concept: fan-box-sponsor | recipient: Princess Donut | boxTier: Gold Fan Box | sponsor: audience_voted_no_corporate_sponsor | trigger: One Quadrillion! Achievement | contents: Framed picture of Beatrice and Brad | obligation: none | delivery: non-carl-recipient | Awarded in Book 2 Ch. 13 and opened in Ch. 17; delivered exclusively to Donut."
+    evidence:
+      - sourceId: src-fandom-fan-box
+        locator:
+          book: 2
+          chapter: 13
+          section: Notable Fan Boxes
+        relationship: supports
+        confidence: confirmed
+      - sourceId: src-fandom-book2-summaries
+        locator:
+          book: 2
+          chapter: 17
+          section: Chapter 17
+        relationship: corroborates
+        confidence: confirmed
+  - id: F3-SPON-002
+    domain: broadcast
+    kind: observation
+    claim:
+      summary: Odette privately warns Carl that King Rust purchased a Deity Sponsorship prior to Floor 4.
+      detail: "concept: sponsor-interest | recipient: King Rust (Skull Empire) | target: War God Grull (suspected) | delivery: timeline-event-only-unestablished | In Book 2 Epilogue, Odette tells Carl off-air that King Rust bought a Deity Sponsorship—a separate market from Crawler Sponsorship that does not consume a crawler's 3-patron slots."
+    evidence:
+      - sourceId: src-fandom-skull-empire
+        locator:
+          book: 2
+          section: Epilogue
+        relationship: supports
+        confidence: confirmed
+      - sourceId: src-dccnl-odette
+        locator:
+          book: 2
+          section: Epilogue Warning
+        relationship: corroborates
+        confidence: confirmed
+      - sourceId: src-fandom-sponsors
+        locator:
+          book: 2
+          section: Deity Sponsorship
+        relationship: corroborates
+        confidence: confirmed
+    unknowns:
+      - notification_delivery_unestablished
+  - id: F3-FBOX-003
+    domain: inventory
+    kind: event
+    claim:
+      summary: Quan Ch receives a Celestial Quest Box on Floor 3 (not a Fan Box or Benefactor Box).
+      detail: "concept: fan-box-sponsor | recipient: Quan Ch | boxTier: Celestial Quest Box | sponsor: none (System Quest reward) | trigger: Bandit Achievement upgrade before Borant vetoed 82 other Celestial boxes | contents: Glowing Celestial-tier robe/cloak granting flight, shield, and lightning attack | obligation: none | delivery: timeline-event-only-unestablished | Explicitly a Quest box rather than a corporate-sponsored or fan-voted box."
+    evidence:
+      - sourceId: src-fandom-quan-ch
+        locator:
+          book: 2
+          section: Third Floor
+        relationship: supports
+        confidence: confirmed
+      - sourceId: src-fandom-celestial
+        locator:
+          book: 2
+          section: Notable Celestial Boxes
+        relationship: corroborates
+        confidence: confirmed
+      - sourceId: src-fandom-book2-summaries
+        locator:
+          book: 2
+          section: Epilogue
+        relationship: corroborates
+        confidence: confirmed
+    unknowns:
+      - notification_delivery_unestablished

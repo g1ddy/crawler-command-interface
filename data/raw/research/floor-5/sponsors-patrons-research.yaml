@@ -1,0 +1,236 @@
+schemaVersion: crawler-research/v1
+storyId: dcc
+floor: 5
+sources:
+  - id: src-fandom-sponsors
+    kind: wiki
+    trust: corroborating
+    title: Sponsors | Dungeon Crawler Carl Wiki
+    url: https://dungeon-crawler-carl.fandom.com/wiki/Sponsors
+  - id: src-fandom-book4-summaries
+    kind: wiki
+    trust: corroborating
+    title: Book 4 Chapter Summaries | Dungeon Crawler Carl Wiki
+    url: https://dungeon-crawler-carl.fandom.com/wiki/Book_4_Chapter_Summaries
+  - id: src-fandom-oipan
+    kind: wiki
+    trust: corroborating
+    title: Open Intellect Pacifist Action Network | Dungeon Crawler Carl Wiki
+    url: https://dungeon-crawler-carl.fandom.com/wiki/Open_Intellect_Pacifist_Action_Network
+  - id: src-fandom-veriluxx
+    kind: wiki
+    trust: corroborating
+    title: Veriluxx RealPet Companions | Dungeon Crawler Carl Wiki
+    url: https://dungeon-crawler-carl.fandom.com/wiki/Veriluxx_RealPet_Companions
+  - id: src-fandom-dnadia
+    kind: wiki
+    trust: corroborating
+    title: D'nadia | Dungeon Crawler Carl Wiki
+    url: https://dungeon-crawler-carl.fandom.com/wiki/D%27nadia
+  - id: src-fandom-benefactor-box
+    kind: wiki
+    trust: corroborating
+    title: Benefactor Box | Dungeon Crawler Carl Wiki
+    url: https://dungeon-crawler-carl.fandom.com/wiki/Benefactor_Box
+  - id: src-fandom-fan-box
+    kind: wiki
+    trust: corroborating
+    title: Fan Box | Dungeon Crawler Carl Wiki
+    url: https://dungeon-crawler-carl.fandom.com/wiki/Fan_Box
+  - id: src-fandom-skull-empire
+    kind: wiki
+    trust: corroborating
+    title: Skull Empire | Dungeon Crawler Carl Wiki
+    url: https://dungeon-crawler-carl.fandom.com/wiki/Skull_Empire
+  - id: src-fandom-celestial
+    kind: wiki
+    trust: corroborating
+    title: Celestial | Dungeon Crawler Carl Wiki
+    url: https://dungeon-crawler-carl.fandom.com/wiki/Celestial
+  - id: src-abld-book4
+    kind: fan-compendium
+    trust: corroborating
+    title: The Gate of the Feral Gods Summary | A Book Lover's Digest
+    url: https://www.abookloversdigest.com/post/gate-of-the-feral-gods-dungeon-crawler-carl-4
+  - id: src-abld-quick-ref
+    kind: fan-compendium
+    trust: corroborating
+    title: Dungeon Crawler Carl Quick Reference Guide | A Book Lover's Digest
+    url: https://www.abookloversdigest.com/post/dungeon-crawler-carl-quick-reference-guide
+claims:
+  - id: F5-SPON-001
+    domain: broadcast
+    kind: event
+    claim:
+      summary: Open Intellect Pacifist Action Network (OIPAN) wins Carl's Slot 2 formal sponsorship on Floor 5.
+      detail: "concept: sponsorship-lifecycle | recipient: Carl | sponsor: Open Intellect Pacifist Action Network (Intergalactic NFC) | slotsUsed: 2 of 3 patronage slots occupied (Valtay retained, OIPAN added) | delivery: delivered-hud-notice | kind: system | severity: info | verbatimText: unrecorded | Awarded in Book 4 Ch. 7; OIPAN backs Carl exclusively."
+    evidence:
+      - sourceId: src-fandom-book4-summaries
+        locator:
+          book: 4
+          chapter: 7
+          section: Chapter 7
+        relationship: supports
+        confidence: confirmed
+      - sourceId: src-fandom-oipan
+        locator:
+          book: 4
+          chapter: 7
+          section: Overview
+        relationship: corroborates
+        confidence: confirmed
+    unknowns:
+      - verbatim_notice_text_unrecorded
+  - id: F5-SPON-002
+    domain: inventory
+    kind: event
+    claim:
+      summary: Carl receives Floor 5 Benefactor Boxes from Valtay and OIPAN, including an Emergency Platinum Box.
+      detail: "concept: sponsorship-lifecycle | recipient: Carl | sponsors: Valtay Corporation, OIPAN | benefits: Valtay Neural Enhancer Upgrade (Ch. 8, elevation/airspeed), OIPAN Toraline Root Vegetable (Ch. 8), and OIPAN Emergency Platinum Benefactor Box containing Enchanted Xistera Extension Slot (floor climax) | delivery: delivered-hud-notice | kind: reward | severity: success | verbatimText: unrecorded | Boxes delivered directly to Carl's HUD loot-box queue."
+    evidence:
+      - sourceId: src-fandom-book4-summaries
+        locator:
+          book: 4
+          chapter: 8
+          section: Chapter 8
+        relationship: supports
+        confidence: confirmed
+      - sourceId: src-fandom-benefactor-box
+        locator:
+          book: 4
+          section: Emergency Boxes
+        relationship: corroborates
+        confidence: confirmed
+      - sourceId: src-abld-quick-ref
+        locator:
+          book: 4
+          section: Carl's Gear
+        relationship: corroborates
+        confidence: confirmed
+    unknowns:
+      - verbatim_notice_text_unrecorded
+  - id: F5-FBOX-001
+    domain: inventory
+    kind: event
+    claim:
+      summary: Carl receives two audience-voted Fan Boxes on Floor 5 (Silver and Platinum).
+      detail: "concept: fan-box-sponsor | recipient: Carl | boxTier: Silver Fan Box and Platinum Fan Box | sponsor: audience_voted_no_corporate_sponsor | trigger: Most switchovers during a battle (Silver) and Janet Jackson's Nipple Achievement (Platinum) | contents: Enchanted Roll of Never-ending Duct Tape (Silver) and 1981 stand-up Frogger arcade cabinet (Platinum) | obligation: none | delivery: delivered-hud-notice | kind: achievement | severity: success | verbatimText: unrecorded"
+    evidence:
+      - sourceId: src-fandom-fan-box
+        locator:
+          book: 4
+          section: Notable Fan Boxes
+        relationship: supports
+        confidence: confirmed
+      - sourceId: src-abld-book4
+        locator:
+          book: 4
+          section: Loot and Boxes
+        relationship: corroborates
+        confidence: confirmed
+    unknowns:
+      - verbatim_notice_text_unrecorded
+      - book_4_fan_box_exact_chapter_anchors
+  - id: F5-SPON-003
+    domain: broadcast
+    kind: event
+    claim:
+      summary: Veriluxx RealPet Companions wins Donut's Slot 2 sponsorship on Floor 5 with Product Sample and infomercial obligations, while D'nadia sends a Goggles upgrade.
+      detail: "concept: sponsorship-lifecycle | recipient: Princess Donut | sponsors: Princess D'nadia (retained), Veriluxx RealPet Companions (added, owned by Veritan Linkage) | slotsUsed: 2 of 3 patronage slots occupied | benefits: D'nadia Bronze Benefactor Box (empty-looking direct upgrade to Prism Goggles thermal vision); Veriluxx Robot Donut Product Samples (Ch. 13 & Ch. 17, self-destruct tamper mechanism) | obligations: On-camera Product Sample handling and studio infomercial filming (Ch. 18, restricting HUD stat menus/inventory) | delivery: non-carl-recipient"
+    evidence:
+      - sourceId: src-fandom-book4-summaries
+        locator:
+          book: 4
+          chapter: 7
+          section: Chapter 7
+        relationship: supports
+        confidence: confirmed
+      - sourceId: src-fandom-veriluxx
+        locator:
+          book: 4
+          chapter: 7
+          section: Sponsorship
+        relationship: corroborates
+        confidence: confirmed
+        note: Body text contains a typo stating Fourth Floor, but its own infobox and Book 4 summaries confirm Floor 5 (Book 4 Ch. 7).
+      - sourceId: src-fandom-dnadia
+        locator:
+          book: 4
+          section: Fifth Floor
+        relationship: corroborates
+        confidence: confirmed
+      - sourceId: src-fandom-benefactor-box
+        locator:
+          book: 4
+          section: Upgrade Boxes
+        relationship: corroborates
+        confidence: confirmed
+  - id: F5-SPON-004
+    domain: broadcast
+    kind: event
+    claim:
+      summary: Squim Conglomerate wins Katia Grim's Slot 2 sponsorship on Floor 5 while Princess Formidable sends an Emergency Benefactor Box.
+      detail: "concept: sponsorship-lifecycle | recipient: Katia Grim | sponsors: Princess Formidable (retained), Squim Conglomerate (added, backing ~500 crawlers) | slotsUsed: 2 of 3 patronage slots occupied | benefits: Formidable Emergency Benefactor Box (Book 4 Ch. 14) containing 10 Bolts of Petrify Rock Class | delivery: non-carl-recipient"
+    evidence:
+      - sourceId: src-fandom-book4-summaries
+        locator:
+          book: 4
+          chapter: 14
+          section: Chapter 14
+        relationship: supports
+        confidence: confirmed
+      - sourceId: src-fandom-sponsors
+        locator:
+          book: 4
+          section: Squim Conglomerate
+        relationship: corroborates
+        confidence: confirmed
+    unknowns:
+      - squim_conglomerate_floor_5_boxes_unrecorded
+  - id: F5-SPON-005
+    domain: broadcast
+    kind: observation
+    claim:
+      summary: Maggie My and Chris Andrews are disclosed as sponsored by Prince Maestro and Crown Prince Stalwart on Floor 5.
+      detail: "concept: sponsorship-lifecycle | recipients: Maggie My, Chris Andrews | sponsors: Prince Maestro and Crown Prince Stalwart (Skull Empire) | benefits: Skull Empire sponsor prize Celestial Grenade | delivery: non-carl-recipient | Discovered by Carl in Book 4 Ch. 14; no Carl HUD award notice."
+    evidence:
+      - sourceId: src-fandom-book4-summaries
+        locator:
+          book: 4
+          chapter: 14
+          section: Chapter 14
+        relationship: supports
+        confidence: corroborated
+      - sourceId: src-fandom-skull-empire
+        locator:
+          book: 4
+          section: Sponsorships
+        relationship: corroborates
+        confidence: corroborated
+      - sourceId: src-fandom-celestial
+        locator:
+          book: 4
+          section: Celestial Grenade
+        relationship: corroborates
+        confidence: corroborated
+  - id: F5-SPON-006
+    domain: broadcast
+    kind: observation
+    claim:
+      summary: Book 4 Epilogue reveals covert backing behind OIPAN's spending on Carl, unknown to Carl.
+      detail: "concept: sponsorship-lifecycle | recipient: Carl (unaware) | sponsor: OIPAN (Dr. P. Hu) | delivery: timeline-event-only-unestablished | In an off-screen Book 4 Epilogue scene, Dr. Hu declines to tell an associate how OIPAN affords its spending on Carl and asserts Carl understands the toraline root's true purpose."
+    evidence:
+      - sourceId: src-fandom-oipan
+        locator:
+          book: 4
+          section: Epilogue
+        relationship: supports
+        confidence: confirmed
+      - sourceId: src-fandom-book4-summaries
+        locator:
+          book: 4
+          section: Epilogue
+        relationship: corroborates
+        confidence: confirmed
+    unknowns:
+      - notification_delivery_unestablished

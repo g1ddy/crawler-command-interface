@@ -12,7 +12,7 @@
       }
     },
     "createdAt": "2026-09-28T00:55:16.404Z",
-    "updatedAt": "2026-12-27T05:44:30.805Z"
+    "updatedAt": "2026-12-27T18:12:41.948Z"
   },
   "floors": [
     {
@@ -556,6 +556,20 @@
       "trust": "corroborating",
       "title": "Dungeon Crawler Carl Book 2 Summary | Mana Toast Media",
       "url": "https://manatoastmedia.com/dungeon-crawler-carl-book-2-summary/"
+    },
+    {
+      "id": "src-fandom-fan-box",
+      "kind": "wiki",
+      "trust": "corroborating",
+      "title": "Fan Box | Dungeon Crawler Carl Wiki",
+      "url": "https://dungeon-crawler-carl.fandom.com/wiki/Fan_Box"
+    },
+    {
+      "id": "src-fandom-loot-boxes",
+      "kind": "wiki",
+      "trust": "corroborating",
+      "title": "Loot Boxes | Dungeon Crawler Carl Wiki",
+      "url": "https://dungeon-crawler-carl.fandom.com/wiki/Loot_Boxes"
     }
   ],
   "initialState": {
@@ -5545,8 +5559,139 @@
       "outcome": "Applied to Enchanted BigBoi Boxers, adding the Freeballing benefit."
     },
     {
-      "id": "evt-f3-medium-skyfowl-settlement-reached",
+      "id": "evt-f3-achievement-one-quadrillion-views",
       "sequence": 175,
+      "type": "AchievementUnlocked",
+      "position": {
+        "floor": 3,
+        "book": 2,
+        "chapter": 13
+      },
+      "summary": "Carl and Donut reach the one quadrillion views broadcast milestone.",
+      "evidence": [
+        {
+          "sourceId": "src-sparknotes-ch-56f65e74",
+          "confidence": "corroborated"
+        },
+        {
+          "sourceId": "src-fandom-fan-box",
+          "locator": {
+            "book": 2,
+            "chapter": 13,
+            "section": "Notable Fan Boxes"
+          },
+          "confidence": "confirmed"
+        },
+        {
+          "sourceId": "src-fandom-loot-boxes",
+          "locator": {
+            "book": 2,
+            "section": "Fan Boxes"
+          },
+          "confidence": "confirmed"
+        }
+      ],
+      "achievement": {
+        "id": "achievement-one-quadrillion-views",
+        "title": "One Quadrillion!",
+        "recipient": "party",
+        "description": "Reached one quadrillion total broadcast views on Floor 3.",
+        "reward": [
+          {
+            "kind": "box",
+            "boxType": "fan-box",
+            "description": "Fan Boxes"
+          }
+        ]
+      }
+    },
+    {
+      "id": "evt-f3-fan-box-carl-awarded",
+      "sequence": 176,
+      "type": "ItemAcquired",
+      "position": {
+        "floor": 3,
+        "book": 2,
+        "chapter": 13
+      },
+      "summary": "Carl is awarded an audience-voted Gold Fan Box (no corporate sponsor) with a 30-hour temporal lock caused by the One Quadrillion! achievement.",
+      "evidence": [
+        {
+          "sourceId": "src-sparknotes-ch-56f65e74",
+          "confidence": "corroborated"
+        },
+        {
+          "sourceId": "src-fandom-fan-box",
+          "locator": {
+            "book": 2,
+            "chapter": 13,
+            "section": "Notable Fan Boxes"
+          },
+          "confidence": "confirmed"
+        },
+        {
+          "sourceId": "src-fandom-loot-boxes",
+          "locator": {
+            "book": 2,
+            "section": "Fan Boxes"
+          },
+          "confidence": "confirmed"
+        }
+      ],
+      "item": {
+        "instanceId": "inst-f3-fan-box-carl",
+        "itemId": "item-fan-box",
+        "name": "Fan Box",
+        "category": "box",
+        "rarity": "unknown",
+        "quantity": {
+          "known": true,
+          "value": 1
+        },
+        "sourceDescription": "Over City"
+      }
+    },
+    {
+      "id": "evt-f3-fan-box-donut-awarded",
+      "sequence": 177,
+      "type": "ItemAcquired",
+      "position": {
+        "floor": 3,
+        "book": 2,
+        "chapter": 13
+      },
+      "summary": "Donut is awarded an audience-voted Gold Fan Box (no corporate sponsor) with a 30-hour temporal lock caused by the One Quadrillion! achievement.",
+      "evidence": [
+        {
+          "sourceId": "src-sparknotes-ch-56f65e74",
+          "confidence": "corroborated"
+        },
+        {
+          "sourceId": "src-fandom-fan-box",
+          "locator": {
+            "book": 2,
+            "chapter": 13,
+            "section": "Notable Fan Boxes"
+          },
+          "confidence": "confirmed"
+        }
+      ],
+      "item": {
+        "instanceId": "inst-f3-fan-box-donut",
+        "itemId": "item-fan-box",
+        "name": "Fan Box",
+        "category": "box",
+        "rarity": "unknown",
+        "quantity": {
+          "known": true,
+          "value": 1
+        },
+        "sourceDescription": "Over City"
+      }
+    },
+    {
+      "id": "evt-f3-medium-skyfowl-settlement-reached",
+      "sequence": 178,
       "type": "NarrativeEvent",
       "position": {
         "floor": 3,
@@ -5567,7 +5712,7 @@
     },
     {
       "id": "evt-f3-magical-pet-carrier-acquired",
-      "sequence": 176,
+      "sequence": 179,
       "type": "ItemAcquired",
       "position": {
         "floor": 3,
@@ -5600,7 +5745,7 @@
     },
     {
       "id": "evt-f3-desperado-club-reached",
-      "sequence": 177,
+      "sequence": 180,
       "type": "NarrativeEvent",
       "position": {
         "floor": 3,
@@ -5621,7 +5766,7 @@
     },
     {
       "id": "evt-f3-sex-workers-quest-triggered",
-      "sequence": 178,
+      "sequence": 181,
       "type": "QuestUpdated",
       "position": {
         "floor": 3,
@@ -5647,94 +5792,6 @@
         "kind": "quest",
         "severity": "info",
         "title": "Quest Started: Sex Workers Who Fell from the Heavens"
-      }
-    },
-    {
-      "id": "evt-f3-achievement-one-quadrillion-views",
-      "sequence": 179,
-      "type": "AchievementUnlocked",
-      "position": {
-        "floor": 3,
-        "book": 2,
-        "chapter": 17
-      },
-      "summary": "Carl and Donut reach the one quadrillion views broadcast milestone.",
-      "evidence": [
-        {
-          "sourceId": "src-sparknotes-ch-56f65e74",
-          "confidence": "corroborated"
-        }
-      ],
-      "achievement": {
-        "id": "achievement-one-quadrillion-views",
-        "title": "One Quadrillion!",
-        "recipient": "party",
-        "description": "Reached one quadrillion total broadcast views on Floor 3.",
-        "reward": [
-          {
-            "kind": "box",
-            "boxType": "fan-box",
-            "description": "Fan Boxes"
-          }
-        ]
-      }
-    },
-    {
-      "id": "evt-f3-fan-box-carl-awarded",
-      "sequence": 180,
-      "type": "ItemAcquired",
-      "position": {
-        "floor": 3,
-        "book": 2,
-        "chapter": 17
-      },
-      "summary": "Carl is awarded a Fan Box with a 30-hour temporal lock caused by the One Quadrillion! achievement.",
-      "evidence": [
-        {
-          "sourceId": "src-sparknotes-ch-56f65e74",
-          "confidence": "corroborated"
-        }
-      ],
-      "item": {
-        "instanceId": "inst-f3-fan-box-carl",
-        "itemId": "item-fan-box",
-        "name": "Fan Box",
-        "category": "box",
-        "rarity": "unknown",
-        "quantity": {
-          "known": true,
-          "value": 1
-        },
-        "sourceDescription": "Over City"
-      }
-    },
-    {
-      "id": "evt-f3-fan-box-donut-awarded",
-      "sequence": 181,
-      "type": "ItemAcquired",
-      "position": {
-        "floor": 3,
-        "book": 2,
-        "chapter": 17
-      },
-      "summary": "Donut is awarded a Fan Box with a 30-hour temporal lock caused by the One Quadrillion! achievement.",
-      "evidence": [
-        {
-          "sourceId": "src-sparknotes-ch-56f65e74",
-          "confidence": "corroborated"
-        }
-      ],
-      "item": {
-        "instanceId": "inst-f3-fan-box-donut",
-        "itemId": "item-fan-box",
-        "name": "Fan Box",
-        "category": "box",
-        "rarity": "unknown",
-        "quantity": {
-          "known": true,
-          "value": 1
-        },
-        "sourceDescription": "Over City"
       }
     },
     {
@@ -8102,7 +8159,7 @@
           "confidence": "corroborated"
         }
       ],
-      "sequence": 179
+      "sequence": 175
     },
     {
       "id": "obs-f3-research-f3-pop-001",

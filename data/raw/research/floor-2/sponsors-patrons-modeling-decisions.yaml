@@ -1,0 +1,11 @@
+schemaVersion: crawler-modeling/v1
+decisions:
+  - claimId: F2-PAT-001
+    disposition: ledger_only
+    rationale: "Floor 2 opening announcement (evt-f2-cascadia-intro) is already authored and marked delivered; patronage rule framing (3-slot cap for Floors 4-6, Floor 7+ stake transfers) remains ledger-only context."
+  - claimId: F2-PAT-002
+    disposition: ledger_only
+    rationale: "Confirms Patrons, Sponsors, and Benefactors are synonyms for formal Syndicate backers occupying auctioned slots and that no separate numeric audience-patron count exists on the Ratings tab; confirms Issue #321 honest absent-state rendering on Floors 1-3."
+  - claimId: F2-SPON-001
+    disposition: ledger_only
+    rationale: "Confirms zero formal sponsorships, Sponsor Interest bids, or Fan Boxes occur on Floor 2; preserves Issue #125 deferral on Floors 1-3."

@@ -1,0 +1,136 @@
+schemaVersion: crawler-research/v1
+storyId: dcc
+floor: 2
+sources:
+  - id: src-fandom-second-floor
+    kind: wiki
+    trust: corroborating
+    title: Second Floor | Dungeon Crawler Carl Wiki
+    url: https://dungeon-crawler-carl.fandom.com/wiki/Second_Floor
+  - id: src-fandom-sponsors
+    kind: wiki
+    trust: corroborating
+    title: Sponsors | Dungeon Crawler Carl Wiki
+    url: https://dungeon-crawler-carl.fandom.com/wiki/Sponsors
+  - id: src-fandom-ratings
+    kind: wiki
+    trust: corroborating
+    title: Ratings | Dungeon Crawler Carl Wiki
+    url: https://dungeon-crawler-carl.fandom.com/wiki/Ratings
+  - id: src-crawlers-cookbook-glossary
+    kind: fan-compendium
+    trust: corroborating
+    title: Glossary | Crawler's Cookbook
+    url: https://crawlerscookbook.com/glossary/
+  - id: src-manatoast-broadcasts
+    kind: fan-compendium
+    trust: corroborating
+    title: Broadcasts, Sponsorship and Rewards | Mana Toast Media
+    url: https://manatoastmedia.com/broadcasts-sponsorship-rewards/
+  - id: src-fandom-carl-floor2
+    kind: wiki
+    trust: corroborating
+    title: Carl/Floor 2 | Dungeon Crawler Carl Wiki
+    url: https://dungeon-crawler-carl.fandom.com/wiki/Carl/Floor_2
+  - id: src-afterword-ch30
+    kind: fan-compendium
+    trust: candidate
+    title: Dungeon Crawler Carl Chapter 30 Summary | Afterword
+    url: https://afterword.to/books/dungeon-crawler-carl-dinniman-pwp3y2/chapters/30
+  - id: src-bookworm-book1
+    kind: wiki
+    trust: candidate
+    title: Dungeon Crawler Carl (Book 1) | Bookworm AI Wiki
+    url: https://wiki.bookwormai.app/dungeon-crawler-carl/books/dungeon-crawler-carl
+claims:
+  - id: F2-PAT-001
+    domain: broadcast
+    kind: event
+    claim:
+      summary: Floor 2 opening announcement activates Ratings and establishes the 3-patron cap and Floors 4-6 auction schedule.
+      detail: "concept: patronage-mechanics | delivery: viewer-broadcast | Roughly 7 hours into Floor 2, the opening broadcast activates Follows and Favorites on the HUD Ratings screen and announces Earth's revised patronage rules: a 3-patron cap per crawler, sequential auctions starting at 1 credit on Floors 4, 5, and 6, bid-linked Benefactor Box discounts/surcharges, and Floor 7+ stake transfers."
+    evidence:
+      - sourceId: src-fandom-second-floor
+        locator:
+          book: 1
+          section: Opening Announcement
+        relationship: supports
+        confidence: confirmed
+      - sourceId: src-manatoast-broadcasts
+        locator:
+          book: 1
+          chapter: 31
+          section: Patronage Rules
+        relationship: corroborates
+        confidence: confirmed
+      - sourceId: src-bookworm-book1
+        locator:
+          book: 1
+          chapter: 31
+          section: Floor 2
+        relationship: corroborates
+        confidence: corroborated
+      - sourceId: src-afterword-ch30
+        locator:
+          book: 1
+          chapter: 30
+          section: Summary
+        relationship: context
+        confidence: candidate
+        note: Places the patronage announcement in Chapter 30 rather than Chapter 31; timing (~7 hours into Floor 2) is consistent.
+    unknowns:
+      - verbatim_notice_text_unrecorded
+  - id: F2-PAT-002
+    domain: broadcast
+    kind: state
+    claim:
+      summary: Patrons on the HUD Ratings screen strictly denotes formal auctioned sponsors, with no separate audience micro-patron counter.
+      detail: "concept: patron-count | delivery: timeline-event-only-unestablished | Across Books 1-5, Patrons, Sponsors, and Benefactors are synonyms for formal Syndicate backers occupying auctioned slots. No separate numeric count of unattached audience patrons exists on the Ratings tab. On Floor 2, patronage is inactive and the literal HUD string rendered in the Patrons cell is unreported."
+    evidence:
+      - sourceId: src-fandom-ratings
+        locator:
+          book: 1
+          section: Patrons
+        relationship: supports
+        confidence: confirmed
+      - sourceId: src-fandom-sponsors
+        locator:
+          book: 1
+          section: Overview
+        relationship: corroborates
+        confidence: confirmed
+      - sourceId: src-crawlers-cookbook-glossary
+        locator:
+          section: Patrons
+        relationship: corroborates
+        confidence: confirmed
+      - sourceId: src-fandom-carl-floor2
+        locator:
+          book: 1
+          section: Ratings
+        relationship: context
+        confidence: confirmed
+    unknowns:
+      - notification_delivery_unestablished
+      - floor_2_hud_patrons_cell_literal_rendering
+  - id: F2-SPON-001
+    domain: broadcast
+    kind: state
+    claim:
+      summary: Zero formal sponsorships, Sponsor Interest bids, or Fan Boxes occur on Floor 2.
+      detail: "concept: sponsorship-lifecycle | delivery: timeline-event-only-unestablished | Formal crawler sponsorship remains gated until Floor 4; no active agreements, Fan Boxes, or specific Sponsor Interest bids target Carl, Donut, Katia, or rivals on Floor 2."
+    evidence:
+      - sourceId: src-fandom-sponsors
+        locator:
+          book: 1
+          section: Auction Schedule
+        relationship: supports
+        confidence: confirmed
+      - sourceId: src-fandom-second-floor
+        locator:
+          book: 1
+          section: Patronage
+        relationship: corroborates
+        confidence: confirmed
+    unknowns:
+      - notification_delivery_unestablished
