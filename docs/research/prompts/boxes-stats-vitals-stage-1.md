@@ -7,7 +7,7 @@ Produce an evidence-rich Markdown research report covering two closely linked ca
 2. **Crawler Stats, Level & Vitals Snapshots (Floors 3–7; verify Floors 1–2 gaps):** Every explicitly stated numeric or bounded reading of **Level, Attributes (Strength, Dexterity, Constitution, Intelligence, Charisma), HP/Max HP, Mana/Max Mana, Stamina/Max Stamina, XP, and Available Stat Points** for Carl (and where explicitly stated, Princess Donut and Mongo).
 
 **Attached Manifest:** Use the accompanying `boxes-stats-vitals-manifest.md` (deterministic Floors 1–3 baseline) so you:
-- **Do not duplicate** the 6 already-authored boxes (Bucket A1) or the 11 stat/level events + 10 stat/vital observations (Bucket A2),
+- **Do not duplicate** the 6 already-authored boxes (Bucket A1) or the 11 stat/level events + 17 stat/vital observations (Bucket A2),
 - **Audit Bucket B** (the 42 unlinked Floors 1–3 achievements and box-mentioning events, plus the critical Floor 3 `0`-observation stat/vital gap), and
 - **Expand into Bucket C** across Floors 4–7 (Books 3–5).
 

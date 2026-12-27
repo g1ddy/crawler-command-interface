@@ -7,10 +7,10 @@ Attach this manifest alongside `docs/research/prompts/boxes-stats-vitals-stage-1
 
 | Floor | Existing Boxes | Unlinked Achievements / Box Candidates | Existing Stat/Level Events | Existing Stat/Vital Observations |
 | :--- | ---: | ---: | ---: | ---: |
-| Floor 1 | 4 | 25 | 7 | 7 |
-| Floor 2 | 0 | 8 | 3 | 3 |
+| Floor 1 | 4 | 25 | 7 | 13 |
+| Floor 2 | 0 | 8 | 3 | 4 |
 | Floor 3 | 2 | 9 | 1 | 0 |
-| **Total** | **6** | **42** | **11** | **10** |
+| **Total** | **6** | **42** | **11** | **17** |
 
 > **Critical Floor 3 Gap:** Floor 3 currently has **0** stat/vital observations and only **1** level event (`evt-f3-carl-level-27`), leaving Carl's attributes stale at Floor 2 and Health/Stamina unestablished. Floor 2 currently has **0** authored reward boxes.
 
@@ -44,7 +44,7 @@ Attach this manifest alongside `docs/research/prompts/boxes-stats-vitals-stage-1
 
 ## Bucket A2 — Existing Stat, Level & Vital Records (Do Not Duplicate)
 
-### Floor 1 — Existing Stat / Level / Vital Events (7) & Observations (7)
+### Floor 1 — Existing Stat / Level / Vital Events (7) & Observations (13)
 
 | Record ID | Ch. | Kind / Type | Summary / Values |
 | :--- | :--- | :--- | :--- |
@@ -55,6 +55,8 @@ Attach this manifest alongside `docs/research/prompts/boxes-stats-vitals-stage-1
 | `evt-f1-level-8` | — | `LevelChanged` | Carl reaches Level 8. |
 | `evt-f1-level-9` | — | `LevelChanged` | Carl reaches Level 9. |
 | `evt-f1-level-10` | — | `LevelChanged` | Carl reaches Level 10. |
+| `obs-f1-magic-baseline` | Ch. 6 | `obs:crawler-condition` | currentMana=3, maxMana=3 |
+| `obs-f1-intelligence-baseline` | Ch. 6 | `obs:crawler-attributes` | attributes={"Intelligence":3} |
 | `obs-f1-level-2` | — | `obs:xp-progress` | level=2 |
 | `obs-f1-level-3` | — | `obs:xp-progress` | level=3 |
 | `obs-f1-level-5` | — | `obs:xp-progress` | level=5 |
@@ -62,8 +64,12 @@ Attach this manifest alongside `docs/research/prompts/boxes-stats-vitals-stage-1
 | `obs-f1-level-8` | — | `obs:xp-progress` | level=8 |
 | `obs-f1-level-9` | — | `obs:xp-progress` | level=9 |
 | `obs-f1-level-10` | — | `obs:xp-progress` | level=10 |
+| `obs-f1-attributes-nightgaunt` | Ch. 6 | `obs:crawler-attributes` | attributes={"Strength":6,"Intelligence":3,"Constitution":9,"Dexterity":5,"Charisma":4} |
+| `obs-f1-attributes-toe-ring` | Ch. 6 | `obs:crawler-attributes` | attributes={"Strength":9,"Intelligence":3,"Constitution":9,"Dexterity":5,"Charisma":4} |
+| `obs-f1-attributes-ring-plus-1` | Ch. 9 | `obs:crawler-attributes` | attributes={"Strength":9,"Intelligence":3,"Constitution":10,"Dexterity":5,"Charisma":4} |
+| `obs-f1-attributes-ring-plus-2` | Ch. 19 | `obs:crawler-attributes` | attributes={"Strength":9,"Intelligence":3,"Constitution":12,"Dexterity":5,"Charisma":4} |
 
-### Floor 2 — Existing Stat / Level / Vital Events (3) & Observations (3)
+### Floor 2 — Existing Stat / Level / Vital Events (3) & Observations (4)
 
 | Record ID | Ch. | Kind / Type | Summary / Values |
 | :--- | :--- | :--- | :--- |
@@ -73,6 +79,7 @@ Attach this manifest alongside `docs/research/prompts/boxes-stats-vitals-stage-1
 | `obs-f2-level-11` | — | `obs:xp-progress` | level=11 |
 | `obs-f2-level-12` | — | `obs:xp-progress` | level=12 |
 | `obs-f2-level-13` | Ch. 47 | `obs:xp-progress` | level=13 |
+| `obs-f2-attributes-bigboi-boxers` | Ch. 31 | `obs:crawler-attributes` | attributes={"Strength":9,"Intelligence":3,"Constitution":14,"Dexterity":6,"Charisma":4} |
 
 ### Floor 3 — Existing Stat / Level / Vital Events (1) & Observations (0)
 

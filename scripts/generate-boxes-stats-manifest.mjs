@@ -5,7 +5,7 @@ const FLOORS = [1, 2, 3];
 const RAW_FLOORS_DIR = path.resolve("data/raw/floors");
 const OUTPUT_PATH = path.resolve("docs/research/prompts/boxes-stats-vitals-manifest.md");
 
-const STAT_VITAL_OBS_KINDS = new Set(["attributes", "condition", "xp-progress"]);
+const STAT_VITAL_OBS_KINDS = new Set(["crawler-attributes", "crawler-condition", "xp-progress"]);
 const STAT_VITAL_EVENT_TYPES = new Set([
   "LevelChanged",
   "AttributeModified",
