@@ -13,6 +13,15 @@ import {
 import type { EquipmentSlot } from "../../application/crawler-action-contracts.ts";
 import type { AwardHistoryEntry } from "./awardHistory.ts";
 
+export type InventoryOwnerFilter = "carl" | "donut" | "all";
+
+export interface InventoryOwnerTab {
+  id: InventoryOwnerFilter;
+  label: string;
+  count: number;
+  visible: boolean;
+}
+
 export interface InventoryCategoryPresentation {
   id: string;
   label: string;
@@ -36,6 +45,8 @@ export interface InventoryItemActionCapabilities {
 export interface DerivedInventoryPresentation {
   items: InventoryItem[];
   itemCount: number;
+  effectiveOwnerFilter: InventoryOwnerFilter;
+  ownerTabs: InventoryOwnerTab[];
   categories: InventoryCategoryPresentation[];
   visibleItems: InventoryItem[];
   selectedItem?: InventoryItem;
@@ -57,6 +68,13 @@ export interface DeriveInventoryPresentationInput {
   selectedInstanceId: string | null;
   awards?: AwardHistoryEntry[];
   isLive?: boolean;
+  ownerFilter?: InventoryOwnerFilter;
+}
+
+function normalizedOwner(entry: { owner?: "carl" | "donut" | "party" }): "carl" | "donut" | "party" {
+  if (entry.owner === "donut") return "donut";
+  if (entry.owner === "party") return "party";
+  return "carl";
 }
 
 export function deriveInventoryPresentation(
@@ -73,9 +91,45 @@ export function deriveInventoryPresentation(
     selectedInstanceId,
     awards = [],
     isLive = true,
+    ownerFilter = "carl",
   } = input;
 
-  const visibleItems = visibleInventoryItems(inventory, filter, search, sortOrder);
+  const carlInventory = inventory.filter((item) => normalizedOwner(item) === "carl");
+  const donutInventory = inventory.filter((item) => normalizedOwner(item) === "donut");
+  const carlAwards = awards.filter((award) => normalizedOwner(award) === "carl");
+  const donutAwards = awards.filter((award) => normalizedOwner(award) === "donut");
+
+  const hasDonutRecords = donutInventory.length > 0 || donutAwards.length > 0;
+  const hasNonCarlRecords =
+    hasDonutRecords ||
+    inventory.some((item) => normalizedOwner(item) === "party") ||
+    awards.some((award) => normalizedOwner(award) === "party");
+  const effectiveOwnerFilter: InventoryOwnerFilter =
+    !hasNonCarlRecords || (ownerFilter === "donut" && !hasDonutRecords)
+      ? "carl"
+      : ownerFilter;
+
+  const scopedInventory =
+    effectiveOwnerFilter === "carl"
+      ? carlInventory
+      : effectiveOwnerFilter === "donut"
+        ? donutInventory
+        : inventory;
+
+  const scopedAwards =
+    effectiveOwnerFilter === "carl"
+      ? carlAwards
+      : effectiveOwnerFilter === "donut"
+        ? donutAwards
+        : awards;
+
+  const ownerTabs: InventoryOwnerTab[] = [
+    { id: "carl", label: `CARL (${carlInventory.length})`, count: carlInventory.length, visible: hasNonCarlRecords },
+    { id: "donut", label: `DONUT (${donutInventory.length})`, count: donutInventory.length, visible: hasDonutRecords },
+    { id: "all", label: `ALL (${inventory.length})`, count: inventory.length, visible: hasNonCarlRecords },
+  ];
+
+  const visibleItems = visibleInventoryItems(scopedInventory, filter, search, sortOrder);
   const selectedItem = resolveSelectedInventoryItem(visibleItems, selectedInstanceId);
 
   const selectedItemRequirements = checkItemRequirements(
@@ -91,13 +145,14 @@ export function deriveInventoryPresentation(
     selectedItem?.category === "CONSUMABLES" || selectedItem?.category === "consumable";
   const isEquipment =
     selectedItem?.category === "EQUIPMENT" || selectedItem?.category === "equipment";
+  const isCarlOwned = selectedItem !== undefined && normalizedOwner(selectedItem) === "carl";
 
   const selectedItemActions: InventoryItemActionCapabilities = {
-    canConsume: isLive && Boolean(isConsumable),
-    canEquip: isLive && Boolean(isEquipment) && !selectedItem?.isEquipped && selectedItemRequirements.met,
-    canUnequip: isLive && Boolean(isEquipment) && Boolean(selectedItem?.isEquipped),
-    canToggleLock: isLive && Boolean(selectedItem),
-    canDiscard: isLive && Boolean(selectedItem) && !selectedItem?.isEquipped && !selectedItem?.isLocked,
+    canConsume: isLive && Boolean(isConsumable) && isCarlOwned,
+    canEquip: isLive && Boolean(isEquipment) && isCarlOwned && !selectedItem?.isEquipped && selectedItemRequirements.met,
+    canUnequip: isLive && Boolean(isEquipment) && isCarlOwned && Boolean(selectedItem?.isEquipped),
+    canToggleLock: isLive && Boolean(selectedItem) && isCarlOwned,
+    canDiscard: isLive && Boolean(selectedItem) && isCarlOwned && !selectedItem?.isEquipped && !selectedItem?.isLocked,
   };
 
   const inventoryByInstanceId = new Map(inventory.map((item) => [item.instanceId, item]));
@@ -110,7 +165,7 @@ export function deriveInventoryPresentation(
       itemName: inventoryByInstanceId.get(itemId)?.name ?? "UNKNOWN ITEM",
     }));
 
-  const awardsCount = awards.length;
+  const awardsCount = scopedAwards.length;
 
   const categories = [
     "ALL ITEMS",
@@ -124,16 +179,18 @@ export function deriveInventoryPresentation(
     if (cat === "AWARDS / BOXES") {
       count = awardsCount;
     } else if (cat === "ALL ITEMS") {
-      count = inventory.length;
+      count = scopedInventory.length;
     } else {
-      count = inventory.filter((item) => item.category === cat).length;
+      count = scopedInventory.filter((item) => item.category === cat).length;
     }
     return { id: cat, label: cat, count };
   });
 
   return {
-    items: inventory,
-    itemCount: inventory.length,
+    items: scopedInventory,
+    itemCount: scopedInventory.length,
+    effectiveOwnerFilter,
+    ownerTabs,
     categories,
     visibleItems,
     selectedItem,
@@ -141,7 +198,7 @@ export function deriveInventoryPresentation(
     selectedItemRequirements,
     selectedItemActions,
     equippedSummary,
-    awards,
+    awards: scopedAwards,
   };
 }
 

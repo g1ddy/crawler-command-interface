@@ -12,6 +12,7 @@ export type AwardHistoryEntry = {
   achievementSequence: number;
   openedAtSequence?: number;
   isInInventory: boolean;
+  owner?: "carl" | "donut" | "party";
 };
 
 export function deriveAwardHistory(
@@ -44,6 +45,7 @@ export function deriveAwardHistory(
             category?: unknown;
             rarity?: unknown;
             description?: unknown;
+            owner?: unknown;
           }
         | undefined;
 
@@ -65,6 +67,10 @@ export function deriveAwardHistory(
       const openedBy = openedByItem.get(item.instanceId);
       const openedAtSequence =
         openedBy && openedBy.sequence > event.sequence ? openedBy.sequence : undefined;
+      const owner =
+        item.owner === "carl" || item.owner === "donut" || item.owner === "party"
+          ? item.owner
+          : undefined;
 
       return [
         {
@@ -82,6 +88,7 @@ export function deriveAwardHistory(
           isInInventory: inventory.some(
             (inventoryItem) => inventoryItem.instanceId === item.instanceId
           ),
+          ...(owner ? { owner } : {}),
         },
       ];
     });

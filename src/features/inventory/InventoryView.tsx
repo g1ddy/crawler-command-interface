@@ -17,8 +17,12 @@ import { InventoryItemBrowser } from "./InventoryItemBrowser.tsx";
 import { EquippedGearSummary } from "./EquippedGearSummary.tsx";
 import { ItemInspector } from "./ItemInspector.tsx";
 import type { InventorySortOrder } from "./inventoryItemBrowserModel.ts";
-import { deriveInventoryPresentation } from "./inventory-presentation.ts";
+import {
+  deriveInventoryPresentation,
+  type InventoryOwnerFilter,
+} from "./inventory-presentation.ts";
 import { deriveEquipmentPresentation } from "./equipment/equipment-presentation.ts";
+import { FeatureHeader } from "../../shared/ui/FeatureHeader.tsx";
 import styles from "./InventoryView.module.css";
 
 export function InventoryView({
@@ -63,6 +67,7 @@ export function InventoryView({
       | ProjectedEquipmentObservation,
   ) => void;
 }) {
+  const [ownerFilter, setOwnerFilter] = useState<InventoryOwnerFilter>("carl");
   const [selectedInstanceId, setSelectedInstanceId] = useState<string | null>(null);
   const [selectedCandidateId, setSelectedCandidateId] = useState<string | null>(null);
   const [sortOrder, setSortOrder] = useState<InventorySortOrder>("newest");
@@ -79,10 +84,15 @@ export function InventoryView({
     selectedInstanceId,
     awards,
     isLive,
+    ownerFilter,
   });
 
+  const carlEquipmentInventory = inventory.filter(
+    (item) => item.owner !== "donut" && item.owner !== "party",
+  );
+
   const equipmentPresentation = deriveEquipmentPresentation({
-    inventory,
+    inventory: carlEquipmentInventory,
     equippedSlots,
     observations: observations.equipment,
     crawler,
@@ -91,19 +101,30 @@ export function InventoryView({
     isLive,
   });
 
+  const ownerFilterOptions = inventoryPresentation.ownerTabs
+    .filter((tab) => tab.visible)
+    .map((tab) => ({
+      id: tab.id,
+      label: tab.label,
+      active: inventoryPresentation.effectiveOwnerFilter === tab.id,
+      onSelect: () => setOwnerFilter(tab.id),
+    }));
+
   const selectedItem = inventoryPresentation.selectedItem;
 
   return (
     <section className={styles.viewContent}>
-      <header className={styles.title}>
-        <div>
-          <p className={styles.eyebrow}>STORAGE SYSTEM</p>
-          <h1>INVENTORY</h1>
-        </div>
-        <b className={styles.titleCount}>
-          {inventoryPresentation.itemCount} ITEM{inventoryPresentation.itemCount === 1 ? "" : "S"}
-        </b>
-      </header>
+      <FeatureHeader
+        eyebrow="STORAGE SYSTEM"
+        title="INVENTORY"
+        filters={ownerFilterOptions}
+        filtersLabel="Filter inventory by owner"
+        trailing={
+          <b className={styles.titleCount}>
+            {inventoryPresentation.itemCount} ITEM{inventoryPresentation.itemCount === 1 ? "" : "S"}
+          </b>
+        }
+      />
       <div className={styles.inventoryGrid}>
         <InventoryCategories
           categories={inventoryPresentation.categories}

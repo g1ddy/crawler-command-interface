@@ -503,6 +503,108 @@
       }
     ]
   },
+  "countdowns": [
+    {
+      "id": "countdown-floor-3-collapse",
+      "title": "Third Floor Collapse",
+      "target": "floor-collapse",
+      "references": [
+        {
+          "anchorEventId": "evt-f3-entered",
+          "remainingSeconds": 691200,
+          "activationOffset": 0,
+          "evidence": [
+            {
+              "sourceId": "src-fandom-carl-f3",
+              "locator": {
+                "book": 2,
+                "section": "Ratings"
+              },
+              "confidence": "corroborated"
+            },
+            {
+              "sourceId": "src-fandom-floor3",
+              "locator": {
+                "book": 2,
+                "section": "Timeline"
+              },
+              "confidence": "corroborated"
+            }
+          ],
+          "note": "Third Floor collapse countdown begins at 8 days (691,200s) remaining."
+        },
+        {
+          "anchorEventId": "evt-f3-broadcast-snapshot-pre-signet",
+          "remainingSeconds": 601200,
+          "evidence": [
+            {
+              "sourceId": "src-fandom-carl-f3",
+              "locator": {
+                "book": 2,
+                "section": "Ratings"
+              },
+              "confidence": "corroborated"
+            },
+            {
+              "sourceId": "src-fandom-floor3",
+              "locator": {
+                "book": 2,
+                "section": "Timeline"
+              },
+              "confidence": "corroborated"
+            }
+          ],
+          "note": "Third Floor collapse countdown reads 6 days, 23 hours (601,200s) remaining prior to Signet's circus performance."
+        },
+        {
+          "anchorEventId": "evt-f3-achievement-one-quadrillion-views",
+          "remainingSeconds": 468000,
+          "evidence": [
+            {
+              "sourceId": "src-fandom-carl-f3",
+              "locator": {
+                "book": 2,
+                "section": "Ratings"
+              },
+              "confidence": "corroborated"
+            },
+            {
+              "sourceId": "src-fandom-floor3",
+              "locator": {
+                "book": 2,
+                "section": "Timeline"
+              },
+              "confidence": "corroborated"
+            }
+          ],
+          "note": "Third Floor collapse countdown reads 5 days, 10 hours (468,000s) remaining at the One Quadrillion! viewership milestone."
+        },
+        {
+          "anchorEventId": "evt-f3-broadcast-snapshot-pre-descent",
+          "remainingSeconds": 316800,
+          "evidence": [
+            {
+              "sourceId": "src-fandom-carl-f3",
+              "locator": {
+                "book": 2,
+                "section": "Ratings"
+              },
+              "confidence": "corroborated"
+            },
+            {
+              "sourceId": "src-fandom-floor3",
+              "locator": {
+                "book": 2,
+                "section": "Timeline"
+              },
+              "confidence": "corroborated"
+            }
+          ],
+          "note": "Third Floor collapse countdown reads 3 days, 16 hours (316,800s) remaining before descent to the Fourth Floor."
+        }
+      ]
+    }
+  ],
   "events": [
     {
       "id": "evt-f3-entered",
@@ -1367,7 +1469,8 @@
         "quantity": {
           "known": true,
           "value": 1
-        }
+        },
+        "owner": "donut"
       },
       "summary": "Donut receives a skill potion for Acute Ears and 5,000 gold from her upgraded Quest Box.",
       "evidence": [
@@ -1392,7 +1495,8 @@
         "quantity": {
           "known": true,
           "value": 1
-        }
+        },
+        "owner": "donut"
       },
       "summary": "Donut receives Enchanted Fang Caps from her upgraded Quest Box.",
       "evidence": [
@@ -1405,8 +1509,8 @@
     },
     {
       "id": "evt-f3-fang-caps-equipped",
-      "type": "ItemEquipped",
-      "itemInstanceId": "inst-f3-fang-caps",
+      "type": "NarrativeEvent",
+      "kind": "other",
       "position": {
         "floor": 3,
         "book": 2,
@@ -1533,6 +1637,7 @@
         "book": 2,
         "chapter": 13
       },
+      "causationId": "evt-f3-achievement-one-quadrillion-views",
       "item": {
         "instanceId": "inst-f3-fan-box-carl",
         "itemId": "item-fan-box",
@@ -1575,13 +1680,15 @@
         "book": 2,
         "chapter": 13
       },
+      "causationId": "evt-f3-achievement-one-quadrillion-views",
       "item": {
         "instanceId": "inst-f3-fan-box-donut",
         "itemId": "item-fan-box",
         "quantity": {
           "known": true,
           "value": 1
-        }
+        },
+        "owner": "donut"
       },
       "summary": "Donut is awarded an audience-voted Gold Fan Box (no corporate sponsor) with a 30-hour temporal lock caused by the One Quadrillion! achievement.",
       "evidence": [
@@ -1636,7 +1743,8 @@
         "quantity": {
           "known": true,
           "value": 1
-        }
+        },
+        "owner": "party"
       },
       "summary": "The party acquires a Magical Pet Carrier on Floor 3.",
       "evidence": [
@@ -1738,6 +1846,44 @@
       "order": 50
     },
     {
+      "id": "evt-f3-fan-box-carl-opened",
+      "type": "ItemDiscarded",
+      "position": {
+        "floor": 3,
+        "book": 2,
+        "chapter": 17
+      },
+      "itemInstanceId": "inst-f3-fan-box-carl",
+      "reason": "opened",
+      "summary": "Carl opens his unlocked Gold Fan Box.",
+      "evidence": [
+        {
+          "sourceId": "src-abooklovers-summary",
+          "confidence": "corroborated"
+        }
+      ],
+      "order": 51
+    },
+    {
+      "id": "evt-f3-fan-box-donut-opened",
+      "type": "ItemDiscarded",
+      "position": {
+        "floor": 3,
+        "book": 2,
+        "chapter": 17
+      },
+      "itemInstanceId": "inst-f3-fan-box-donut",
+      "reason": "opened",
+      "summary": "Donut opens her unlocked Gold Fan Box.",
+      "evidence": [
+        {
+          "sourceId": "src-abooklovers-summary",
+          "confidence": "corroborated"
+        }
+      ],
+      "order": 52
+    },
+    {
       "id": "evt-f3-picture-of-beatrice-acquired",
       "type": "ItemAcquired",
       "position": {
@@ -1751,7 +1897,8 @@
         "quantity": {
           "known": true,
           "value": 1
-        }
+        },
+        "owner": "donut"
       },
       "summary": "Donut receives a framed picture of Beatrice and Brad when her Fan Box unlocks.",
       "evidence": [
@@ -1760,7 +1907,7 @@
           "confidence": "corroborated"
         }
       ],
-      "order": 51
+      "order": 53
     },
     {
       "id": "evt-f3-xistera-acquired",
@@ -1785,7 +1932,7 @@
           "confidence": "corroborated"
         }
       ],
-      "order": 52
+      "order": 54
     },
     {
       "id": "evt-f3-danger-zone-appearance",
@@ -1816,7 +1963,7 @@
           "confidence": "confirmed"
         }
       ],
-      "order": 53
+      "order": 55
     },
     {
       "id": "evt-f3-katia-joined",
@@ -1837,7 +1984,7 @@
           "confidence": "confirmed"
         }
       ],
-      "order": 54
+      "order": 56
     },
     {
       "id": "evt-f3-magistrate-office-destroyed",
@@ -1858,7 +2005,7 @@
           "confidence": "confirmed"
         }
       ],
-      "order": 55
+      "order": 57
     },
     {
       "id": "evt-f3-achievement-ultimate-extreme-power",
@@ -1884,7 +2031,7 @@
         "kind": "achievement",
         "severity": "success"
       },
-      "order": 56
+      "order": 58
     },
     {
       "id": "evt-f3-sex-workers-quest-completed",
@@ -1921,7 +2068,7 @@
         "severity": "success",
         "title": "Quest Completed: Sex Workers Who Fell from the Heavens"
       },
-      "order": 57
+      "order": 59
     },
     {
       "id": "evt-f3-fools-who-broke-the-glass",
@@ -1951,7 +2098,7 @@
         "severity": "critical",
         "title": "Emergency Quest: Fools Who Broke the Glass"
       },
-      "order": 58
+      "order": 60
     },
     {
       "id": "evt-f3-chat-quest-unlocked",
@@ -1994,7 +2141,7 @@
           "confidence": "corroborated"
         }
       ],
-      "order": 59
+      "order": 61
     },
     {
       "id": "evt-f3-sepsis-crown-unequipped",
@@ -2012,7 +2159,7 @@
           "confidence": "corroborated"
         }
       ],
-      "order": 60
+      "order": 62
     },
     {
       "id": "evt-f3-doomsday-scenario-created",
@@ -2044,7 +2191,7 @@
           "confidence": "corroborated"
         }
       ],
-      "order": 61
+      "order": 63
     },
     {
       "id": "evt-f3-wild-magic-potions-autodrunk",
@@ -2062,7 +2209,7 @@
           "confidence": "corroborated"
         }
       ],
-      "order": 62
+      "order": 64
     },
     {
       "id": "evt-f3-remote-detonator-transferred-katia",
@@ -2080,7 +2227,7 @@
           "confidence": "corroborated"
         }
       ],
-      "order": 63
+      "order": 65
     },
     {
       "id": "evt-f3-broadcast-snapshot-pre-descent",
@@ -2111,7 +2258,7 @@
           "confidence": "corroborated"
         }
       ],
-      "order": 64
+      "order": 66
     },
     {
       "id": "evt-f3-floor-4-transition",
@@ -2132,7 +2279,7 @@
           "confidence": "corroborated"
         }
       ],
-      "order": 65
+      "order": 67
     },
     {
       "id": "evt-f3-odette-epilogue",
@@ -2153,7 +2300,7 @@
           "confidence": "corroborated"
         }
       ],
-      "order": 66
+      "order": 68
     },
     {
       "id": "evt-f3-fools-who-broke-the-glass-completed",
@@ -2191,7 +2338,7 @@
         "severity": "success",
         "title": "Quest Completed: Fools Who Broke the Glass"
       },
-      "order": 67
+      "order": 69
     },
     {
       "id": "evt-f3-achievement-bandit",
@@ -2217,7 +2364,7 @@
         "kind": "achievement",
         "severity": "success"
       },
-      "order": 68
+      "order": 70
     },
     {
       "id": "evt-f3-quest-boxes-upgraded-celestial",
@@ -2239,32 +2386,25 @@
           "confidence": "corroborated"
         }
       ],
-      "order": 69
+      "order": 71
     },
     {
       "id": "evt-f3-celestial-box-carl-acquired",
-      "type": "ItemAcquired",
+      "type": "NarrativeEvent",
+      "kind": "other",
       "position": {
         "floor": 3,
         "book": 2,
         "chapter": 26
       },
-      "item": {
-        "instanceId": "inst-f3-celestial-box-carl",
-        "itemId": "item-celestial-quest-box",
-        "quantity": {
-          "known": true,
-          "value": 1
-        }
-      },
-      "summary": "Carl receives one Celestial Quest Box as an inventory-affecting event.",
+      "summary": "Carl is awarded a Celestial Quest Box, which Borant subsequently vetoes before it can be kept.",
       "evidence": [
         {
           "sourceId": "src-sparknotes-ch-sum",
           "confidence": "corroborated"
         }
       ],
-      "order": 70
+      "order": 72
     },
     {
       "id": "evt-f3-celestial-box-quan-ch-acquired",
@@ -2282,7 +2422,7 @@
           "confidence": "confirmed"
         }
       ],
-      "order": 71
+      "order": 73
     },
     {
       "id": "evt-f3-celestial-box-quan-ch-opened",
@@ -2300,7 +2440,7 @@
           "confidence": "confirmed"
         }
       ],
-      "order": 72
+      "order": 74
     },
     {
       "id": "evt-f3-celestial-boxes-vetoed",
@@ -2318,7 +2458,7 @@
           "confidence": "corroborated"
         }
       ],
-      "order": 73
+      "order": 75
     },
     {
       "id": "evt-f3-carl-level-27",
@@ -2336,7 +2476,7 @@
           "confidence": "confirmed"
         }
       ],
-      "order": 74
+      "order": 76
     }
   ]
 }

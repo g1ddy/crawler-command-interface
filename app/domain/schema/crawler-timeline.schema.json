@@ -552,6 +552,14 @@
         },
         "sourceDescription": {
           "type": "string"
+        },
+        "owner": {
+          "type": "string",
+          "enum": [
+            "carl",
+            "donut",
+            "party"
+          ]
         }
       }
     },

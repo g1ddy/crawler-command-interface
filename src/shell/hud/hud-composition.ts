@@ -116,7 +116,7 @@ export interface HudCompositionModel {
 
 export interface DeriveHudCompositionInput {
   projectedObservations: ProjectedObservationsState;
-  projectedState?: Pick<CrawlerState, "crawler">;
+  projectedState?: Pick<CrawlerState, "crawler"> & Partial<Pick<CrawlerState, "causalProvenance">>;
   activeCountdown: ActiveCountdownState | null;
   sequence: number;
   floorHudTitle: string;
@@ -149,10 +149,24 @@ export function deriveHudComposition({
   activeView,
   crawlerLevel,
 }: DeriveHudCompositionInput): HudCompositionModel {
-  const levelNum =
-    crawlerLevel !== undefined
-      ? crawlerLevel
-      : (projectedObservations.xpProgress.level?.value ?? projectedState?.crawler?.level ?? null);
+  const causalLevel = projectedState?.crawler?.level;
+  const causalLevelSeq = projectedState?.causalProvenance?.level;
+  const obsLevel = projectedObservations.xpProgress.level;
+  const obsLevelValue = obsLevel?.value;
+  const obsLevelSeq = obsLevel?.sequence;
+
+  const derivedLevel =
+    causalLevel !== null &&
+    causalLevel !== undefined &&
+    causalLevelSeq !== undefined &&
+    (obsLevelValue === undefined ||
+      obsLevelValue === null ||
+      obsLevelSeq === undefined ||
+      causalLevelSeq >= obsLevelSeq)
+      ? causalLevel
+      : (obsLevelValue ?? causalLevel ?? null);
+
+  const levelNum = crawlerLevel !== undefined ? crawlerLevel : derivedLevel;
 
   const levelValueDisplay = levelNum !== null && levelNum !== undefined ? `LVL ${levelNum}` : "LVL —";
 

@@ -86,6 +86,28 @@ test("persistent level follows selected-sequence source observations without lea
     floorHudTitle: "First Floor",
   });
   assert.equal(initial.progression.valueDisplay, "LVL —");
+
+  const level27Event = rawTimeline.events.find((event) => event.id === "evt-f3-carl-level-27");
+  assert.ok(level27Event, "evt-f3-carl-level-27 exists in compiled timeline");
+
+  const beforeLevel27 = deriveHudComposition({
+    projectedState: projectState(rawTimeline, level27Event.sequence - 1),
+    projectedObservations: projectObservations(rawTimeline, level27Event.sequence - 1),
+    activeCountdown: null,
+    sequence: level27Event.sequence - 1,
+    floorHudTitle: "Over City",
+  });
+  assert.equal(beforeLevel27.progression.valueDisplay, "LVL 13");
+
+  const atLevel27 = deriveHudComposition({
+    projectedState: projectState(rawTimeline, level27Event.sequence),
+    projectedObservations: projectObservations(rawTimeline, level27Event.sequence),
+    activeCountdown: null,
+    sequence: level27Event.sequence,
+    floorHudTitle: "Over City",
+  });
+  assert.equal(atLevel27.progression.level, 27);
+  assert.equal(atLevel27.progression.valueDisplay, "LVL 27");
 });
 
 test("deriveHudComposition exposes active countdown state without inventing urgency policies", () => {

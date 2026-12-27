@@ -478,3 +478,32 @@ test("authored Floor 2 safe-room closure remains distinct and floor scoped", () 
   const floorOneSequence = compiledDoc.events.find((event) => event.position.floor === 1).sequence;
   assert.equal(projectCountdownState({ ...compiledDoc, countdowns: [secondary] }, floorOneSequence, 1), null);
 });
+
+test("Floor 3 collapse countdown projects sourced anchors and covers every Floor 3 sequence", () => {
+  const fullCompiledDoc = JSON.parse(fs.readFileSync("data/compiled-timeline.json", "utf8"));
+  const anchors = [
+    ["evt-f3-entered", 691200, "8d 0h left"],
+    ["evt-f3-broadcast-snapshot-pre-signet", 601200, "6d 23h left"],
+    ["evt-f3-achievement-one-quadrillion-views", 468000, "5d 10h left"],
+    ["evt-f3-broadcast-snapshot-pre-descent", 316800, "3d 16h left"],
+  ];
+
+  for (const [eventId, expectedSeconds, expectedTime] of anchors) {
+    const ev = fullCompiledDoc.events.find((event) => event.id === eventId);
+    assert.ok(ev, `${eventId} exists in compiled timeline`);
+    const state = projectCountdownState(fullCompiledDoc, ev.sequence, 3);
+    assert.ok(state, `countdown projects at ${eventId}`);
+    assert.equal(state.id, "countdown-floor-3-collapse");
+    assert.equal(state.status, "stated");
+    assert.equal(state.remainingSeconds, expectedSeconds);
+    assert.equal(state.formattedTime, expectedTime);
+  }
+
+  const floor3Events = fullCompiledDoc.events.filter((event) => event.position.floor === 3);
+  assert.ok(floor3Events.length > 0);
+  for (const ev of floor3Events) {
+    const state = projectCountdownState(fullCompiledDoc, ev.sequence, 3);
+    assert.ok(state, `Floor 3 sequence #${ev.sequence} (${ev.id}) has an active countdown`);
+    assert.equal(state.id, "countdown-floor-3-collapse");
+  }
+});
