@@ -1,0 +1,642 @@
+schemaVersion: crawler-research/v1
+storyId: dcc
+floor: 4
+sources:
+  - id: src-fandom-assassins-box
+    kind: wiki
+    trust: corroborating
+    title: "Assassin's Box | Dungeon Crawler Carl Wiki"
+    url: https://dungeon-crawler-carl.fandom.com/wiki/Assassin%27s_Box
+  - id: src-fandom-quest-box
+    kind: wiki
+    trust: corroborating
+    title: Quest Box | Dungeon Crawler Carl Wiki
+    url: https://dungeon-crawler-carl.fandom.com/wiki/Quest_Box
+  - id: src-fandom-bandit
+    kind: wiki
+    trust: corroborating
+    title: Bandit Achievement | Dungeon Crawler Carl Wiki
+    url: https://dungeon-crawler-carl.fandom.com/wiki/Bandit_Achievement
+  - id: src-fandom-loot-boxes
+    kind: wiki
+    trust: corroborating
+    title: Loot Boxes | Dungeon Crawler Carl Wiki
+    url: https://dungeon-crawler-carl.fandom.com/wiki/Loot_Boxes
+  - id: src-fandom-royal-palace
+    kind: wiki
+    trust: corroborating
+    title: Royal Palace of Princess Donut | Dungeon Crawler Carl Wiki
+    url: https://dungeon-crawler-carl.fandom.com/wiki/Royal_Palace_of_Princess_Donut
+  - id: src-fandom-they-like-me
+    kind: wiki
+    trust: corroborating
+    title: They like me! They really like me! Achievement | Dungeon Crawler Carl Wiki
+    url: https://dungeon-crawler-carl.fandom.com/wiki/They_like_me!_They_really_like_me!_Achievement
+  - id: src-abld-book3
+    kind: fan-compendium
+    trust: corroborating
+    title: "The Dungeon Anarchist's Cookbook: Dungeon Crawler Carl 3"
+    url: https://www.abookloversdigest.com/post/the-dungeon-anarchist-s-cookbook-dungeon-crawler-carl-3
+  - id: src-abld-quick-ref
+    kind: fan-compendium
+    trust: corroborating
+    title: Dungeon Crawler Carl Quick Reference Guide
+    url: https://www.abookloversdigest.com/post/dungeon-crawler-carl-quick-reference-guide
+  - id: src-fandom-carl
+    kind: wiki
+    trust: corroborating
+    title: Carl | Dungeon Crawler Carl Wiki
+    url: https://dungeon-crawler-carl.fandom.com/wiki/Carl
+  - id: src-fandom-martha-stewart
+    kind: wiki
+    trust: corroborating
+    title: Martha Stewart Achievement | Dungeon Crawler Carl Wiki
+    url: https://dungeon-crawler-carl.fandom.com/wiki/Martha_Stewart_Achievement
+  - id: src-fandom-fourth-floor
+    kind: wiki
+    trust: corroborating
+    title: Fourth Floor | Dungeon Crawler Carl Wiki
+    url: https://dungeon-crawler-carl.fandom.com/wiki/Fourth_Floor
+  - id: src-fandom-locomotive
+    kind: wiki
+    trust: corroborating
+    title: Locomotive Breath Achievement | Dungeon Crawler Carl Wiki
+    url: https://dungeon-crawler-carl.fandom.com/wiki/Locomotive_Breath_Achievement
+  - id: src-fandom-three-cheers
+    kind: wiki
+    trust: corroborating
+    title: Three Cheers for Slaughter Achievement | Dungeon Crawler Carl Wiki
+    url: https://dungeon-crawler-carl.fandom.com/wiki/Three_Cheers_for_Slaughter_Achievement
+  - id: src-fandom-looter-box
+    kind: wiki
+    trust: corroborating
+    title: Looter Box | Dungeon Crawler Carl Wiki
+    url: https://dungeon-crawler-carl.fandom.com/wiki/Looter_Box
+  - id: src-fandom-carl-f4
+    kind: wiki
+    trust: corroborating
+    title: Carl/Floor 4 | Dungeon Crawler Carl Wiki
+    url: https://dungeon-crawler-carl.fandom.com/wiki/Carl/Floor_4
+  - id: src-fandom-donut-f4
+    kind: wiki
+    trust: corroborating
+    title: Donut/Floor 4 | Dungeon Crawler Carl Wiki
+    url: https://dungeon-crawler-carl.fandom.com/wiki/Donut/Floor_4
+  - id: src-fandom-indomitable
+    kind: wiki
+    trust: corroborating
+    title: Indomitable Achievement | Dungeon Crawler Carl Wiki
+    url: https://dungeon-crawler-carl.fandom.com/wiki/Indomitable_Achievement
+  - id: src-fandom-deitys-box
+    kind: wiki
+    trust: corroborating
+    title: "Deity's Box | Dungeon Crawler Carl Wiki"
+    url: https://dungeon-crawler-carl.fandom.com/wiki/Deity%27s_Box
+  - id: src-fandom-player-stats
+    kind: wiki
+    trust: corroborating
+    title: Player Stats | Dungeon Crawler Carl Wiki
+    url: https://dungeon-crawler-carl.fandom.com/wiki/Player_Stats
+  - id: src-fandom-skills
+    kind: wiki
+    trust: corroborating
+    title: Skills | Dungeon Crawler Carl Wiki
+    url: https://dungeon-crawler-carl.fandom.com/wiki/Skills
+claims:
+  - id: F4-BOX-001
+    domain: inventory
+    kind: event
+    claim:
+      summary: "Carl opens his Floor 3 Bronze Assassin's Box cross-floor on Floor 4."
+      detail: "concept: box-opening | recipient: carl | inventoryHolder: carl | boxName: Bronze Assassin's Box | delivery: timeline-event-only-unestablished | Awarded on Floor 3 Chapter 22 via Assassin!; opened on Floor 4."
+    evidence:
+      - sourceId: src-fandom-assassins-box
+        locator:
+          book: 3
+        relationship: supports
+        confidence: confirmed
+      - sourceId: src-abld-quick-ref
+        locator:
+          book: 3
+        relationship: corroborates
+        confidence: confirmed
+    unknowns:
+      - opening_chapter_unrecorded
+      - notification_delivery_unestablished
+  - id: F4-BOX-002
+    domain: inventory
+    kind: event
+    claim:
+      summary: "Carl's Bronze Assassin's Box yields Quiet Slippers and Antidotes."
+      detail: "concept: box-contents | recipient: carl | inventoryHolder: carl | boxName: Bronze Assassin's Box | delivery: timeline-event-only-unestablished | Contents: Quiet Slippers, Antidotes."
+    evidence:
+      - sourceId: src-fandom-assassins-box
+        locator:
+          book: 3
+        relationship: supports
+        confidence: confirmed
+      - sourceId: src-abld-quick-ref
+        locator:
+          book: 3
+        relationship: corroborates
+        confidence: confirmed
+    dependencies:
+      - F4-BOX-001
+    unknowns:
+      - notification_delivery_unestablished
+  - id: F4-BOX-003
+    domain: inventory
+    kind: event
+    claim:
+      summary: Carl opens his Floor 3 Silver Quest Box (CockBlock) cross-floor on Floor 4.
+      detail: "concept: box-opening | recipient: carl | inventoryHolder: carl | boxName: Silver Quest Box | delivery: timeline-event-only-unestablished | Awarded on Floor 3 Chapter 22 via CockBlock; opened on Floor 4."
+    evidence:
+      - sourceId: src-fandom-quest-box
+        locator:
+          book: 3
+        relationship: supports
+        confidence: confirmed
+      - sourceId: src-abld-quick-ref
+        locator:
+          book: 3
+        relationship: corroborates
+        confidence: confirmed
+    unknowns:
+      - opening_chapter_unrecorded
+      - notification_delivery_unestablished
+  - id: F4-BOX-004
+    domain: inventory
+    kind: event
+    claim:
+      summary: "Carl's Silver Quest Box (CockBlock) yields 1,000 gold and three Confusing Fog spell scrolls."
+      detail: "concept: box-contents | recipient: carl | inventoryHolder: carl | boxName: Silver Quest Box | delivery: timeline-event-only-unestablished | Contents: 1,000 gold, (3) Confusing Fog spell scrolls."
+    evidence:
+      - sourceId: src-fandom-quest-box
+        locator:
+          book: 3
+        relationship: supports
+        confidence: confirmed
+      - sourceId: src-abld-quick-ref
+        locator:
+          book: 3
+        relationship: corroborates
+        confidence: confirmed
+    dependencies:
+      - F4-BOX-003
+    unknowns:
+      - notification_delivery_unestablished
+  - id: F4-BOX-005
+    domain: inventory
+    kind: event
+    claim:
+      summary: "Carl, Princess Donut, and Katia each receive a Platinum It's Not My Fault You Fish-Headed Assholes Don't Properly Program Your Quests Box at the start of Floor 4 via Cuck Aquaman."
+      detail: "concept: box-award | recipient: party | inventoryHolder: party | boxName: Platinum It's Not My Fault You Fish-Headed Assholes Don't Properly Program Your Quests Box | triggeredBy: achievement:Cuck Aquaman | delivery: delivered-hud-notice | kind: reward | severity: success | verbatimText: unrecorded | Separate boxes awarded to Carl (delivered-hud-notice), Donut (non-carl-recipient), and Katia (non-carl-recipient) in retaliation for Borant's Floor 3 veto."
+    evidence:
+      - sourceId: src-fandom-bandit
+        locator:
+          book: 3
+        relationship: supports
+        confidence: confirmed
+      - sourceId: src-fandom-loot-boxes
+        locator:
+          book: 3
+        relationship: corroborates
+        confidence: confirmed
+      - sourceId: src-fandom-royal-palace
+        locator:
+          book: 3
+        relationship: corroborates
+        confidence: confirmed
+    unknowns:
+      - award_chapter_unrecorded
+      - verbatim_notice_text_unrecorded
+  - id: F4-BOX-006
+    domain: inventory
+    kind: event
+    claim:
+      summary: Carl, Princess Donut, and Katia open their Cuck Aquaman boxes in the first safe room on Floor 4.
+      detail: "concept: box-opening | recipient: party | inventoryHolder: party | boxName: Platinum It's Not My Fault You Fish-Headed Assholes Don't Properly Program Your Quests Box | delivery: timeline-event-only-unestablished | Opened in the first safe room on Floor 4."
+    evidence:
+      - sourceId: src-fandom-royal-palace
+        locator:
+          book: 3
+        relationship: supports
+        confidence: confirmed
+    dependencies:
+      - F4-BOX-005
+    unknowns:
+      - opening_chapter_unrecorded
+      - notification_delivery_unestablished
+  - id: F4-BOX-007
+    domain: inventory
+    kind: event
+    claim:
+      summary: Each Cuck Aquaman box yields coupons for a free Level-3 Personal Space, 2 Tier-1 environmental upgrades, 2 Tier-1 crafting tables, and 2 table upgrades.
+      detail: "concept: box-contents | recipient: party | inventoryHolder: party | boxName: Platinum It's Not My Fault You Fish-Headed Assholes Don't Properly Program Your Quests Box | delivery: timeline-event-only-unestablished | Contents per box: coupons for free Level-3 Personal Space, 2 Tier-1 environmental upgrades, 2 Tier-1 crafting tables, and 2 table upgrades."
+    evidence:
+      - sourceId: src-fandom-loot-boxes
+        locator:
+          book: 3
+        relationship: supports
+        confidence: confirmed
+      - sourceId: src-fandom-royal-palace
+        locator:
+          book: 3
+        relationship: corroborates
+        confidence: confirmed
+      - sourceId: src-abld-quick-ref
+        locator:
+          book: 3
+        relationship: corroborates
+        confidence: confirmed
+    dependencies:
+      - F4-BOX-006
+    unknowns:
+      - notification_delivery_unestablished
+  - id: F4-BOX-008
+    domain: inventory
+    kind: event
+    claim:
+      summary: Carl is awarded a Platinum Fan Box on Floor 4 upon unlocking They Like Me! They Really Like Me! at 500 trillion followers.
+      detail: "concept: box-award | recipient: carl | inventoryHolder: carl | boxName: Platinum Fan Box | triggeredBy: achievement:They Like Me! They Really Like Me! | delivery: delivered-hud-notice | kind: reward | severity: success | verbatimText: unrecorded | Awarded on Floor 4 for reaching 500 trillion followers."
+    evidence:
+      - sourceId: src-fandom-they-like-me
+        locator:
+          book: 3
+        relationship: supports
+        confidence: confirmed
+    unknowns:
+      - award_chapter_unrecorded
+      - verbatim_notice_text_unrecorded
+  - id: F4-BOX-009
+    domain: inventory
+    kind: event
+    claim:
+      summary: "Carl's Floor 4 Platinum Fan Box is subject to a 30-hour public voting lock for the Prize Carousel."
+      detail: "concept: box-lock-unlock | recipient: carl | inventoryHolder: carl | boxName: Platinum Fan Box | delivery: viewer-broadcast | Standard 30-hour Fan Box voting lock enabling the Prize Carousel."
+    evidence:
+      - sourceId: src-fandom-loot-boxes
+        locator:
+          book: 3
+        relationship: supports
+        confidence: confirmed
+      - sourceId: src-abld-book3
+        locator:
+          book: 3
+        relationship: corroborates
+        confidence: confirmed
+    dependencies:
+      - F4-BOX-008
+    unknowns:
+      - unlock_chapter_unrecorded
+  - id: F4-BOX-010
+    domain: inventory
+    kind: event
+    claim:
+      summary: "Carl's Floor 4 Platinum Fan Box yields The Dungeon Anarchist's Cookbook (24th edition) selected from the Prize Carousel."
+      detail: "concept: box-contents | recipient: carl | inventoryHolder: carl | boxName: Platinum Fan Box | delivery: timeline-event-only-unestablished | Contents: The Dungeon Anarchist's Cookbook (24th edition); opened on Floor 4."
+    evidence:
+      - sourceId: src-abld-book3
+        locator:
+          book: 3
+        relationship: supports
+        confidence: confirmed
+      - sourceId: src-abld-quick-ref
+        locator:
+          book: 3
+        relationship: corroborates
+        confidence: confirmed
+      - sourceId: src-fandom-carl
+        locator:
+          book: 3
+        relationship: corroborates
+        confidence: confirmed
+    dependencies:
+      - F4-BOX-009
+    unknowns:
+      - opening_chapter_unrecorded
+      - notification_delivery_unestablished
+  - id: F4-BOX-011
+    domain: inventory
+    kind: event
+    claim:
+      summary: "Carl is awarded a Bronze Crafter's Box on Floor 4 upon unlocking Martha Stewart for using an Engineer's Table for the first time."
+      detail: "concept: box-award | recipient: carl | inventoryHolder: carl | boxName: Bronze Crafter's Box | triggeredBy: achievement:Martha Stewart | delivery: delivered-hud-notice | kind: reward | severity: success | verbatimText: confirmed-in-source | Categorized as Floor 4; wiki footnote contains a Book 4 Ch. 4 reference discrepancy."
+    evidence:
+      - sourceId: src-fandom-martha-stewart
+        locator:
+          book: 3
+        relationship: supports
+        confidence: confirmed
+        note: Wiki categorizes Martha Stewart on Floor 4 while its footnote cites Book 4 Ch. 4.
+      - sourceId: src-fandom-fourth-floor
+        locator:
+          book: 3
+        relationship: corroborates
+        confidence: confirmed
+    unknowns:
+      - award_chapter_unrecorded
+      - opening_chapter_unrecorded
+      - contents_unrecorded
+  - id: F4-BOX-012
+    domain: inventory
+    kind: event
+    claim:
+      summary: Carl is awarded a Gold Engineering Box on Floor 4 upon unlocking Locomotive Breath for derailing the Ochre Line train.
+      detail: "concept: box-award | recipient: carl | inventoryHolder: carl | boxName: Gold Engineering Box | triggeredBy: achievement:Locomotive Breath | delivery: delivered-hud-notice | kind: reward | severity: success | verbatimText: confirmed-in-source | Awarded on Floor 4."
+    evidence:
+      - sourceId: src-fandom-locomotive
+        locator:
+          book: 3
+        relationship: supports
+        confidence: confirmed
+    unknowns:
+      - award_chapter_unrecorded
+      - opening_chapter_unrecorded
+      - contents_unrecorded
+  - id: F4-BOX-013
+    domain: inventory
+    kind: event
+    claim:
+      summary: Carl is awarded a Platinum Big Daddy Box on Floor 4 upon unlocking Three Cheers for Slaughter for killing 3 neighborhood bosses in one attack with Protective Shell.
+      detail: "concept: box-award | recipient: carl | inventoryHolder: carl | boxName: Platinum Big Daddy Box | triggeredBy: achievement:Three Cheers for Slaughter | delivery: delivered-hud-notice | kind: reward | severity: success | verbatimText: confirmed-in-source | Awarded on Floor 4."
+    evidence:
+      - sourceId: src-fandom-three-cheers
+        locator:
+          book: 3
+        relationship: supports
+        confidence: confirmed
+    unknowns:
+      - award_chapter_unrecorded
+      - opening_chapter_unrecorded
+      - contents_unrecorded
+  - id: F4-BOX-014
+    domain: inventory
+    kind: event
+    claim:
+      summary: Carl is awarded a Quest Box of unrecorded tier on Floor 4 for the Levi Is on the Menu Quest.
+      detail: "concept: box-award | recipient: carl | inventoryHolder: carl | boxName: Quest Box (tier unrecorded) | triggeredBy: quest:Levi Is on the Menu Quest | delivery: timeline-event-only-unestablished | Awarded on Floor 4."
+    evidence:
+      - sourceId: src-fandom-quest-box
+        locator:
+          book: 3
+        relationship: supports
+        confidence: corroborated
+    unknowns:
+      - award_chapter_unrecorded
+      - box_tier_unrecorded
+      - opening_chapter_unrecorded
+      - contents_unrecorded
+      - notification_delivery_unestablished
+  - id: F4-BOX-015
+    domain: inventory
+    kind: event
+    claim:
+      summary: Carl is awarded a Looter Box of unrecorded tier on Floor 4 for an unnamed inventory/looting achievement.
+      detail: "concept: box-award | recipient: carl | inventoryHolder: carl | boxName: Looter Box (tier unrecorded) | triggeredBy: achievement:Unnamed Floor 4 inventory/looting achievement | delivery: timeline-event-only-unestablished | Candidate Carl award on Floor 4."
+    evidence:
+      - sourceId: src-fandom-looter-box
+        locator:
+          book: 3
+        relationship: supports
+        confidence: candidate
+    unknowns:
+      - award_chapter_unrecorded
+      - box_tier_unrecorded
+      - opening_chapter_unrecorded
+      - contents_unrecorded
+      - notification_delivery_unestablished
+  - id: F4-BOX-016
+    domain: inventory
+    kind: event
+    claim:
+      summary: Carl is awarded a Benefactor Box of unrecorded tier from Valtay Corporation on Floor 4.
+      detail: "concept: box-award | recipient: carl | inventoryHolder: carl | boxName: Benefactor Box (Valtay #1, tier unrecorded) | triggeredBy: sponsor:Valtay Corporation | delivery: timeline-event-only-unestablished | Awarded on Floor 4."
+    evidence:
+      - sourceId: src-fandom-carl-f4
+        locator:
+          book: 3
+        relationship: supports
+        confidence: confirmed
+      - sourceId: src-abld-quick-ref
+        locator:
+          book: 3
+        relationship: corroborates
+        confidence: confirmed
+    unknowns:
+      - award_chapter_unrecorded
+      - box_tier_unrecorded
+      - opening_chapter_unrecorded
+      - notification_delivery_unestablished
+  - id: F4-BOX-017
+    domain: inventory
+    kind: event
+    claim:
+      summary: "Carl's Floor 4 Valtay Corporation Benefactor Box yields the Valtay Corp Neural Enhancer."
+      detail: "concept: box-contents | recipient: carl | inventoryHolder: carl | boxName: Benefactor Box (Valtay #1) | delivery: timeline-event-only-unestablished | Contents: Valtay Corp Neural Enhancer (identifies and analyzes subspace portals); opened on Floor 4."
+    evidence:
+      - sourceId: src-fandom-carl-f4
+        locator:
+          book: 3
+        relationship: supports
+        confidence: confirmed
+      - sourceId: src-abld-quick-ref
+        locator:
+          book: 3
+        relationship: corroborates
+        confidence: confirmed
+    dependencies:
+      - F4-BOX-016
+    unknowns:
+      - opening_chapter_unrecorded
+      - notification_delivery_unestablished
+  - id: F4-BOX-018
+    domain: inventory
+    kind: event
+    claim:
+      summary: "Princess Donut is awarded a Benefactor Box of unrecorded tier from Princess D'nadia of the Prism Kingdom on Floor 4."
+      detail: "concept: box-award | recipient: donut | inventoryHolder: donut | boxName: Benefactor Box (Prism Kingdom, tier unrecorded) | triggeredBy: sponsor:Princess D'nadia of the Prism Kingdom | delivery: non-carl-recipient | Awarded on Floor 4 from Level 28+."
+    evidence:
+      - sourceId: src-fandom-donut-f4
+        locator:
+          book: 3
+        relationship: supports
+        confidence: confirmed
+      - sourceId: src-abld-quick-ref
+        locator:
+          book: 3
+        relationship: corroborates
+        confidence: confirmed
+    unknowns:
+      - award_chapter_unrecorded
+      - box_tier_unrecorded
+      - opening_chapter_unrecorded
+  - id: F4-BOX-019
+    domain: inventory
+    kind: event
+    claim:
+      summary: "Princess Donut's Floor 4 Prism Kingdom Benefactor Box yields the Prism Industries Capacitating and Focusing Goggles."
+      detail: "concept: box-contents | recipient: donut | inventoryHolder: donut | boxName: Benefactor Box (Prism Kingdom) | delivery: non-carl-recipient | Contents: Prism Industries Capacitating and Focusing Goggles; opened on Floor 4."
+    evidence:
+      - sourceId: src-fandom-donut-f4
+        locator:
+          book: 3
+        relationship: supports
+        confidence: confirmed
+      - sourceId: src-abld-quick-ref
+        locator:
+          book: 3
+        relationship: corroborates
+        confidence: confirmed
+    dependencies:
+      - F4-BOX-018
+    unknowns:
+      - opening_chapter_unrecorded
+  - id: F4-BOX-020
+    domain: inventory
+    kind: event
+    claim:
+      summary: Katia Grim is awarded a Legendary Bounty Box on Floor 4 for being the first crawler to collect a top-10 leaderboard bounty.
+      detail: "concept: box-award | recipient: katia | inventoryHolder: katia | boxName: Legendary Bounty Box | triggeredBy: system-rule:Top-10 Leaderboard Bounty (first crawler to collect a top-10 bounty) | delivery: non-carl-recipient | Awarded on Floor 4."
+    evidence:
+      - sourceId: src-fandom-loot-boxes
+        locator:
+          book: 3
+        relationship: supports
+        confidence: confirmed
+    unknowns:
+      - award_chapter_unrecorded
+      - opening_chapter_unrecorded
+  - id: F4-BOX-021
+    domain: inventory
+    kind: event
+    claim:
+      summary: "Katia Grim's Floor 4 Legendary Bounty Box yields 500,000 gold."
+      detail: "concept: box-contents | recipient: katia | inventoryHolder: katia | boxName: Legendary Bounty Box | delivery: non-carl-recipient | Contents: 500,000 gold; opened on Floor 4."
+    evidence:
+      - sourceId: src-fandom-loot-boxes
+        locator:
+          book: 3
+        relationship: supports
+        confidence: confirmed
+    dependencies:
+      - F4-BOX-020
+    unknowns:
+      - opening_chapter_unrecorded
+  - id: F4-BOX-022
+    domain: inventory
+    kind: event
+    claim:
+      summary: "Carl is awarded a Legendary Deity's Box on Floor 4 upon unlocking Indomitable after surviving a physical attack by the god Grull."
+      detail: "concept: box-award | recipient: carl | inventoryHolder: carl | boxName: Legendary Deity's Box | triggeredBy: achievement:Indomitable | delivery: delivered-hud-notice | kind: reward | severity: success | verbatimText: unrecorded | Awarded on Floor 4; carried over and opened cross-floor in a Floor 5 safe room."
+    evidence:
+      - sourceId: src-fandom-indomitable
+        locator:
+          book: 3
+        relationship: supports
+        confidence: confirmed
+      - sourceId: src-fandom-deitys-box
+        locator:
+          book: 3
+        relationship: corroborates
+        confidence: confirmed
+    unknowns:
+      - award_chapter_unrecorded
+      - verbatim_notice_text_unrecorded
+  - id: F4-STAT-001
+    domain: crawler
+    kind: observation
+    claim:
+      summary: Carl enters Floor 4 at Level 27 with 24 unallocated stat points and gear-modified STR 30 (33 fist), INT 10, CON 24, DEX 16, CHA 25.
+      detail: "concept: crawler-stats | character: carl | level: 27 | unallocatedStatPoints: 24 | gearSTR: 30 | fistSTR: 33 | gearINT: 10 | gearCON: 24 | gearDEX: 16 | baseCHA: 25 | delivery: timeline-event-only-unestablished | Start of Floor 4 (10 days)."
+    evidence:
+      - sourceId: src-fandom-carl-f4
+        locator:
+          book: 3
+        relationship: supports
+        confidence: confirmed
+    unknowns:
+      - notification_delivery_unestablished
+  - id: F4-STAT-002
+    domain: crawler
+    kind: observation
+    claim:
+      summary: "Mid-Floor 4, Mordecai explicitly states Carl's Strength is greater than 40."
+      detail: "concept: crawler-stats | character: carl | STR: >40 | delivery: timeline-event-only-unestablished | Explicit Strength bound from Mordecai on Floor 4."
+    evidence:
+      - sourceId: src-fandom-carl-f4
+        locator:
+          book: 3
+        relationship: supports
+        confidence: confirmed
+    unknowns:
+      - notification_delivery_unestablished
+  - id: F4-STAT-003
+    domain: crawler
+    kind: observation
+    claim:
+      summary: "Mid-Floor 4, Princess Donut's Charisma is explicitly stated as 94 and later reaches 100, unlocking the Love Vampire skill."
+      detail: "concept: crawler-stats | character: donut | CHA: 94 -> 100 | delivery: non-carl-recipient | Canon text states CHA 94 (2 below calculated 96) before Donut reaches CHA 100 and unlocks Love Vampire; loses Artist Alley Mogul specialty."
+    evidence:
+      - sourceId: src-fandom-donut-f4
+        locator:
+          book: 3
+        relationship: supports
+        confidence: confirmed
+        note: Canon states CHA 94 despite arithmetic sum of 96 from Enhanced Growth Buff.
+      - sourceId: src-fandom-player-stats
+        locator:
+          book: 3
+        relationship: corroborates
+        confidence: confirmed
+      - sourceId: src-fandom-skills
+        locator:
+          book: 3
+        relationship: corroborates
+        confidence: confirmed
+  - id: F4-STAT-004
+    domain: crawler
+    kind: observation
+    claim:
+      summary: Carl finishes Floor 4 at Level 41.
+      detail: "concept: crawler-level | character: carl | level: 41 | delivery: timeline-event-only-unestablished | End-of-Floor-4 level confirmed; rank/bounty disputed (#2 / 500,000 in A Book Lover's Digest vs. #6 / 100,000 on Carl wiki overview)."
+    evidence:
+      - sourceId: src-abld-quick-ref
+        locator:
+          book: 3
+        relationship: supports
+        confidence: confirmed
+        note: Lists Carl at #2 with 500,000 gold bounty at end of Floor 4.
+      - sourceId: src-fandom-carl
+        locator:
+          book: 3
+        relationship: corroborates
+        confidence: disputed
+        note: Confirms Level 41 but lists rank #6 and 100,000 gold bounty, likely conflated with start-of-Floor-4 stats.
+    unknowns:
+      - end_of_floor_rank_and_bounty_disputed
+      - notification_delivery_unestablished
+  - id: F4-STAT-005
+    domain: crawler
+    kind: observation
+    claim:
+      summary: Princess Donut finishes Floor 4 at Level 33, ranked #4 with a 300,000 gold bounty.
+      detail: "concept: crawler-level | character: donut | level: 33 | rank: 4 | bounty: 300000 | delivery: non-carl-recipient | End-of-Floor-4 snapshot."
+    evidence:
+      - sourceId: src-abld-quick-ref
+        locator:
+          book: 3
+        relationship: supports
+        confidence: confirmed
+  - id: F4-STAT-006
+    domain: crawler
+    kind: observation
+    claim:
+      summary: Katia Grim finishes Floor 4 at Level 40, ranked #8 with a 100,000 gold bounty.
+      detail: "concept: crawler-level | character: katia | level: 40 | rank: 8 | bounty: 100000 | delivery: non-carl-recipient | End-of-Floor-4 snapshot."
+    evidence:
+      - sourceId: src-abld-quick-ref
+        locator:
+          book: 3
+        relationship: supports
+        confidence: confirmed

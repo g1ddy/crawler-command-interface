@@ -1,0 +1,291 @@
+schemaVersion: crawler-research/v1
+storyId: dcc
+floor: 1
+sources:
+  - id: src-fandom-trollskin
+    kind: wiki
+    trust: corroborating
+    title: Enchanted Trollskin Shirt of Pummeling | Dungeon Crawler Carl Wiki | Fandom
+    url: https://dungeon-crawler-carl.fandom.com/wiki/Enchanted_Trollskin_Shirt_of_Pummeling
+  - id: src-fandom-nightgaunt
+    kind: wiki
+    trust: corroborating
+    title: Enchanted Nightgaunt Cloak of Stoutness | Dungeon Crawler Carl Wiki | Fandom
+    url: https://dungeon-crawler-carl.fandom.com/wiki/Enchanted_Nightgaunt_Cloak_of_Stoutness
+  - id: src-fandom-silver-ring
+    kind: wiki
+    trust: corroborating
+    title: Silver Ring | Dungeon Crawler Carl Wiki | Fandom
+    url: https://dungeon-crawler-carl.fandom.com/wiki/Silver_Ring
+  - id: src-fandom-kneepads
+    kind: wiki
+    trust: corroborating
+    title: Enchanted Spiked Kneepads of the Shade Gnoll Riot Forces | Dungeon Crawler Carl Wiki | Fandom
+    url: https://dungeon-crawler-carl.fandom.com/wiki/Enchanted_Spiked_Kneepads_of_the_Shade_Gnoll_Riot_Forces
+  - id: src-fandom-war-gauntlet
+    kind: wiki
+    trust: corroborating
+    title: Enchanted War Gauntlet of the Exalted Grull | Dungeon Crawler Carl Wiki | Fandom
+    url: https://dungeon-crawler-carl.fandom.com/wiki/Enchanted_War_Gauntlet_of_the_Exalted_Grull
+  - id: src-fandom-splatter-skunk
+    kind: wiki
+    trust: corroborating
+    title: Enchanted Toe Ring of the Splatter Skunk | Dungeon Crawler Carl Wiki | Fandom
+    url: https://dungeon-crawler-carl.fandom.com/wiki/Enchanted_Toe_Ring_of_the_Splatter_Skunk
+  - id: src-fandom-carl-f1
+    kind: wiki
+    trust: corroborating
+    title: Carl/Floor 1 | Dungeon Crawler Carl Wiki | Fandom
+    url: https://dungeon-crawler-carl.fandom.com/wiki/Carl/Floor_1
+  - id: src-fandom-loot-ach
+    kind: wiki
+    trust: corroborating
+    title: Loot Achievement | Dungeon Crawler Carl Wiki | Fandom
+    url: https://dungeon-crawler-carl.fandom.com/wiki/Loot_Achievement
+  - id: src-fandom-oooh-magic
+    kind: wiki
+    trust: corroborating
+    title: Oooh, Magic Achievement | Dungeon Crawler Carl Wiki | Fandom
+    url: https://dungeon-crawler-carl.fandom.com/wiki/Oooh,_Magic_Achievement
+  - id: src-fandom-scrolls
+    kind: wiki
+    trust: corroborating
+    title: Scrolls | Dungeon Crawler Carl Wiki | Fandom
+    url: https://dungeon-crawler-carl.fandom.com/wiki/Scrolls
+  - id: src-parapith-b1
+    kind: editorial
+    trust: corroborating
+    title: Dungeon Crawler Carl | Parapith Book Summaries
+    url: https://parapith.weebly.com/book-summaries/dungeon-crawler-carl
+  - id: src-cookbook-b1
+    kind: fan-compendium
+    trust: corroborating
+    title: "Book 1 Recap | The Crawler's Cookbook"
+    url: https://crawlerscookbook.com/recaps/book-1/
+claims:
+  - id: F1-EQP-001
+    domain: equipment
+    kind: event
+    claim:
+      summary: Carl equips the Enchanted Toe Ring of the Splatter Skunk on his right index toe in Book 1 Ch. 6.
+      detail: "concept: equipment-lifecycle | owner: carl | inventoryHolder: none | equippedOn: carl | slot: FEET (right index toe) | triggeredBy: achievement:Podophilia! | manifestRef: evt-f1-toe-ring-equipped | delivery: delivered-hud-notice | kind: achievement | severity: info | Carl equips the self-adjusting toe ring from his Gold Shoe Box in the Tutorial Guild Hall, gaining +3 Strength and +3 Powerful Strike."
+    evidence:
+      - sourceId: src-fandom-splatter-skunk
+        locator:
+          book: 1
+          chapter: 6
+        relationship: supports
+        confidence: confirmed
+      - sourceId: src-fandom-carl-f1
+        locator:
+          book: 1
+          chapter: 6
+        relationship: corroborates
+        confidence: confirmed
+    unknowns:
+      - verbatim_notice_text_unrecorded
+  - id: F1-EQP-002
+    domain: equipment
+    kind: event
+    claim:
+      summary: Carl equips the Enchanted Trollskin Shirt of Pummeling beneath his leather jacket in Book 1 Ch. 6.
+      detail: "concept: equipment-lifecycle | owner: carl | inventoryHolder: none | equippedOn: carl | slot: UNDERSHIRT | triggeredBy: achievement:Why Aren't You Wearing Pants? | manifestRef: evt-f1-trollskin-shirt | delivery: delivered-hud-notice | kind: achievement | severity: info | Carl equips the shirt from his Gold Apparel Box (+7 Regeneration, negates melee-based damage debuffs), triggering the Loot! and Oooh, Magic! achievements."
+    evidence:
+      - sourceId: src-fandom-trollskin
+        locator:
+          book: 1
+          chapter: 6
+        relationship: supports
+        confidence: confirmed
+      - sourceId: src-fandom-loot-ach
+        locator:
+          book: 1
+          chapter: 6
+        relationship: corroborates
+        confidence: confirmed
+      - sourceId: src-fandom-oooh-magic
+        locator:
+          book: 1
+          chapter: 6
+        relationship: corroborates
+        confidence: confirmed
+  - id: F1-EQP-003
+    domain: equipment
+    kind: event
+    claim:
+      summary: Carl equips the Enchanted Nightgaunt Cloak of Stoutness in his neck clasp slot in Book 1 Ch. 6.
+      detail: "concept: equipment-lifecycle | owner: carl | inventoryHolder: none | equippedOn: carl | slot: NECK | triggeredBy: achievement:Why Aren't You Wearing Pants? | manifestRef: evt-f1-nightgaunt-cloak | delivery: delivered-hud-notice | kind: achievement | severity: info | Carl equips the cloak from his Gold Apparel Box over his leather jacket (+4 CON, ice/poison resistance, Anti-Piercing Benefit to all worn armor)."
+    evidence:
+      - sourceId: src-fandom-nightgaunt
+        locator:
+          book: 1
+          chapter: 6
+        relationship: supports
+        confidence: confirmed
+      - sourceId: src-fandom-oooh-magic
+        locator:
+          book: 1
+          chapter: 6
+        relationship: corroborates
+        confidence: confirmed
+  - id: F1-EQP-004
+    domain: equipment
+    kind: event
+    claim:
+      summary: Carl equips the Silver Ring of +1 CON in Book 1 Ch. 9.
+      detail: "concept: equipment-lifecycle | owner: carl | inventoryHolder: none | equippedOn: carl | slot: RING (HANDS, unspecified finger) | triggeredBy: loot:Silver Adventurer Box | manifestRef: evt-f1-silver-ring-plus-1-con | delivery: delivered-hud-notice | kind: reward | severity: info | Carl equips the ring from a Silver Adventurer Box, raising his Constitution to 10."
+    evidence:
+      - sourceId: src-fandom-silver-ring
+        locator:
+          book: 1
+          chapter: 9
+        relationship: supports
+        confidence: confirmed
+      - sourceId: src-fandom-carl-f1
+        locator:
+          book: 1
+          chapter: 9
+        relationship: corroborates
+        confidence: confirmed
+    unknowns:
+      - exact_finger_assignment_unstated
+      - verbatim_notice_text_unrecorded
+  - id: F1-EQP-005
+    domain: equipment
+    kind: event
+    claim:
+      summary: Carl equips the Enchanted Spiked Kneepads of the Shade Gnoll Riot Forces in Book 1 Ch. 12.
+      detail: "concept: equipment-lifecycle | owner: carl | inventoryHolder: none | equippedOn: carl | slot: KNEES | triggeredBy: achievement:15+ mob single-dynamite kill (Gold Crowd Control Box) | manifestRef: evt-f1-shade-gnoll-kneepads | delivery: delivered-hud-notice | kind: reward | severity: info | Carl equips the kneepads post-Hoarder (+10% Damage Reflect to all equipped armor, cancels momentum attacks, retractable 8-inch spikes)."
+    evidence:
+      - sourceId: src-fandom-kneepads
+        locator:
+          book: 1
+          chapter: 12
+        relationship: supports
+        confidence: confirmed
+      - sourceId: src-fandom-carl-f1
+        locator:
+          book: 1
+          chapter: 12
+        relationship: corroborates
+        confidence: confirmed
+    unknowns:
+      - verbatim_notice_text_unrecorded
+  - id: F1-EQP-006
+    domain: equipment
+    kind: event
+    claim:
+      summary: Carl equips the Silver Ring of +2 CON on his left ring finger in Book 1 Ch. 19.
+      detail: "concept: equipment-lifecycle | owner: carl | inventoryHolder: none | equippedOn: carl | slot: RING (HANDS, left ring finger) | triggeredBy: loot:Bronze Boss Box (Goblin War Chieftain) | manifestRef: evt-f1-silver-ring-plus-2-con | delivery: delivered-hud-notice | kind: reward | severity: info | Carl equips the ring on his left ring finger, raising his Constitution to 12."
+    evidence:
+      - sourceId: src-fandom-silver-ring
+        locator:
+          book: 1
+          chapter: 19
+        relationship: supports
+        confidence: confirmed
+      - sourceId: src-fandom-carl-f1
+        locator:
+          book: 1
+          chapter: 19
+        relationship: corroborates
+        confidence: confirmed
+    unknowns:
+      - verbatim_notice_text_unrecorded
+  - id: F1-EQP-007
+    domain: equipment
+    kind: event
+    claim:
+      summary: Carl equips the Enchanted War Gauntlet of the Exalted Grull on his right wrist in Book 1 Ch. 25.
+      detail: "concept: equipment-lifecycle | owner: carl | inventoryHolder: none | equippedOn: carl | slot: WRISTS (right wrist) / WEAPON | triggeredBy: loot:Gold Brawler's Box (post-Juicer) | manifestRef: evt-f1-war-gauntlet | delivery: delivered-hud-notice | kind: reward | severity: info | Carl equips the bracer-gauntlet (+3 STR fist mode only, +1 DEX, +2 Iron Punch, +1 Powerful Strike, 2% Stun, 1.5% Grull summon; preserves bare-knuckle bonus)."
+    evidence:
+      - sourceId: src-fandom-war-gauntlet
+        locator:
+          book: 1
+          chapter: 25
+        relationship: supports
+        confidence: confirmed
+      - sourceId: src-fandom-carl-f1
+        locator:
+          book: 1
+          chapter: 25
+        relationship: corroborates
+        confidence: confirmed
+    unknowns:
+      - verbatim_notice_text_unrecorded
+  - id: F1-EQP-008
+    domain: equipment
+    kind: observation
+    claim:
+      summary: Crawlers can wear up to ten finger rings simultaneously, toe rings occupy separate feet slots, and cloaks occupy the neck clasp slot.
+      detail: "concept: slot-rules | owner: party | inventoryHolder: unknown | equippedOn: none | slot: HANDS/FEET/NECK/UNDERSHIRT | delivery: timeline-event-only-unestablished | Finger ring capacity scales to digits (up to 10 for human/Primal crawlers; Donut cannot wear standard finger rings), toe rings occupy separate FEET slots, torso splits into UNDERSHIRT and outer CHEST layers, and cloaks occupy the NECK clasp slot."
+    evidence:
+      - sourceId: src-fandom-silver-ring
+        locator:
+          book: 1
+        relationship: supports
+        confidence: confirmed
+      - sourceId: src-fandom-nightgaunt
+        locator:
+          book: 1
+        relationship: corroborates
+        confidence: confirmed
+    unknowns:
+      - notification_delivery_unestablished
+  - id: F1-CONS-001
+    domain: inventory
+    kind: event
+    claim:
+      summary: Princess Donut consumes the Enhanced Pet Biscuit in Book 1 Ch. 6, transforming into a sapient crawler.
+      detail: "concept: consumable-ticket-lifecycle | owner: donut | inventoryHolder: consumed | equippedOn: none | slot: unstated | triggeredBy: loot:Floor 1 Loot Box | delivery: timeline-event-only-unestablished | Donut snatches and eats the Enhanced Pet Biscuit from Carl's Floor 1 loot box, permanently transforming her into a sapient crawler."
+    evidence:
+      - sourceId: src-parapith-b1
+        locator:
+          book: 1
+          chapter: 6
+        relationship: supports
+        confidence: confirmed
+      - sourceId: src-cookbook-b1
+        locator:
+          book: 1
+          chapter: 6
+        relationship: corroborates
+        confidence: confirmed
+    unknowns:
+      - notification_delivery_unestablished
+  - id: F1-CONS-002
+    domain: inventory
+    kind: event
+    claim:
+      summary: Carl converts a Goblin Pass into his permanent Goblin Pass Tattoo in Book 1 Ch. 6.
+      detail: "concept: consumable-ticket-lifecycle | owner: carl | inventoryHolder: consumed | equippedOn: carl | slot: TATTOO (left inner forearm) | triggeredBy: loot:Floor 1 Loot Box | delivery: timeline-event-only-unestablished | Carl consumes the Goblin Pass to gain the permanent Goblin Pass Tattoo, preventing automatic goblin hostility while increasing damage taken from natural goblin enemies by 20%."
+    evidence:
+      - sourceId: src-parapith-b1
+        locator:
+          book: 1
+          chapter: 6
+        relationship: supports
+        confidence: confirmed
+      - sourceId: src-fandom-carl-f1
+        locator:
+          book: 1
+          chapter: 6
+        relationship: corroborates
+        confidence: confirmed
+    unknowns:
+      - notification_delivery_unestablished
+  - id: F1-CONS-003
+    domain: inventory
+    kind: event
+    claim:
+      summary: Carl consumes a Scroll of Heal Critter on Donut on Floor 1, which evaporates with an error because Donut is a crawler.
+      detail: "concept: consumable-ticket-lifecycle | owner: carl | inventoryHolder: consumed | equippedOn: none | slot: unstated | triggeredBy: loot:Floor 1 Loot Box | delivery: delivered-hud-notice | kind: system | severity: warning | Carl reads the Scroll of Heal Critter targeting Donut; the scroll is consumed and evaporates with an error confirming Donut is classified as a crawler rather than a pet."
+    evidence:
+      - sourceId: src-fandom-scrolls
+        locator:
+          book: 1
+        relationship: supports
+        confidence: confirmed
+    unknowns:
+      - exact_chapter_unstated
+      - verbatim_notice_text_unrecorded

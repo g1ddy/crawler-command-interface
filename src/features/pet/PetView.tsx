@@ -114,6 +114,22 @@ export function PetView({
                   </div>
                 )}
               </div>
+
+              {pet.equippedItems.length > 0 && (
+                <div className={styles.equippedGearSection}>
+                  <p className={styles.fieldLabel}>EQUIPPED GEAR</p>
+                  <ul className={styles.equippedGearList} aria-label={`${pet.displayName} equipped gear`}>
+                    {pet.equippedItems.map((gear) => (
+                      <li key={gear.instanceId ?? gear.name} className={styles.equippedGearItem}>
+                        <span className={styles.equippedGearName}>{gear.name}</span>
+                        {gear.slot && (
+                          <span className={styles.equippedGearSlot}>{gear.slot.toUpperCase()}</span>
+                        )}
+                      </li>
+                    ))}
+                  </ul>
+                </div>
+              )}
             </Panel>
           ))}
         </div>

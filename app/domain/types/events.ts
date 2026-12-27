@@ -220,6 +220,14 @@ export interface PetClassificationChangedEvent extends TimelineEventBase {
   reason?: string;
 }
 
+export interface PetItemEquippedEvent extends TimelineEventBase {
+  type: 'PetItemEquipped';
+  petId: string;
+  itemInstanceId?: string;
+  name: string;
+  slot?: string;
+}
+
 export interface NarrativeEvent extends TimelineEventBase {
   type: 'NarrativeEvent';
   kind: 'floor-entered' | 'floor-exited' | 'floor-collapsed' | 'encounter-started' | 'encounter-resolved' | 'episode-released' | 'rule-changed' | 'location-discovered' | 'dialogue' | 'choice-made' | 'transformation' | 'party-changed' | 'other';
@@ -415,6 +423,7 @@ export type TimelineEvent =
   | PetHostilityChangedEvent
   | PetBondedEvent
   | PetClassificationChangedEvent
+  | PetItemEquippedEvent
   | NarrativeEvent
   | CrawlerRegisteredEvent
   | ChatChannelUnlockedEvent
@@ -466,6 +475,7 @@ export const FLOOR_EVENT_TYPES = [
   'PetHostilityChanged',
   'PetBonded',
   'PetClassificationChanged',
+  'PetItemEquipped',
   'LevelChanged',
   'AttributeModified',
   'ConditionChanged',

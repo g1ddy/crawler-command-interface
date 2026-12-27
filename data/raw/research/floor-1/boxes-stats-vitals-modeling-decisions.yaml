@@ -1,0 +1,140 @@
+schemaVersion: crawler-modeling/v1
+decisions:
+  - claimId: F1-BOX-001
+    disposition: ledger_only
+    rationale: "Retained in Floor 1 boxes-stats-vitals research ledger as canon provenance without duplicating or over-specifying runtime events."
+  - claimId: F1-BOX-002
+    disposition: ledger_only
+    rationale: "Retained in Floor 1 boxes-stats-vitals research ledger as canon provenance without duplicating or over-specifying runtime events."
+  - claimId: F1-BOX-003
+    disposition: ledger_only
+    rationale: "Retained in Floor 1 boxes-stats-vitals research ledger as canon provenance without duplicating or over-specifying runtime events."
+  - claimId: F1-BOX-004
+    disposition: ledger_only
+    rationale: "Retained in Floor 1 boxes-stats-vitals research ledger as canon provenance without duplicating or over-specifying runtime events."
+  - claimId: F1-BOX-005
+    disposition: ledger_only
+    rationale: "Retained in Floor 1 boxes-stats-vitals research ledger as canon provenance without duplicating or over-specifying runtime events."
+  - claimId: F1-BOX-006
+    disposition: ledger_only
+    rationale: "Retained in Floor 1 boxes-stats-vitals research ledger as canon provenance without duplicating or over-specifying runtime events."
+  - claimId: F1-BOX-007
+    disposition: ledger_only
+    rationale: "Retained in Floor 1 boxes-stats-vitals research ledger as canon provenance without duplicating or over-specifying runtime events."
+  - claimId: F1-BOX-008
+    disposition: ledger_only
+    rationale: "Retained in Floor 1 boxes-stats-vitals research ledger as canon provenance without duplicating or over-specifying runtime events."
+  - claimId: F1-BOX-009
+    disposition: ledger_only
+    rationale: "Retained in Floor 1 boxes-stats-vitals research ledger as canon provenance without duplicating or over-specifying runtime events."
+  - claimId: F1-BOX-010
+    disposition: ledger_only
+    rationale: "Retained in Floor 1 boxes-stats-vitals research ledger as canon provenance without duplicating or over-specifying runtime events."
+  - claimId: F1-BOX-011
+    disposition: ledger_only
+    rationale: "Retained in Floor 1 boxes-stats-vitals research ledger as canon provenance without duplicating or over-specifying runtime events."
+  - claimId: F1-BOX-012
+    disposition: ledger_only
+    rationale: "Retained in Floor 1 boxes-stats-vitals research ledger as canon provenance without duplicating or over-specifying runtime events."
+  - claimId: F1-BOX-013
+    disposition: ledger_only
+    rationale: "Retained in Floor 1 boxes-stats-vitals research ledger as canon provenance without duplicating or over-specifying runtime events."
+  - claimId: F1-BOX-014
+    disposition: ledger_only
+    rationale: "Retained in Floor 1 boxes-stats-vitals research ledger as canon provenance without duplicating or over-specifying runtime events."
+  - claimId: F1-BOX-015
+    disposition: ledger_only
+    rationale: "Retained in Floor 1 boxes-stats-vitals research ledger as canon provenance without duplicating or over-specifying runtime events."
+  - claimId: F1-BOX-016
+    disposition: ledger_only
+    rationale: "Retained in Floor 1 boxes-stats-vitals research ledger as canon provenance without duplicating or over-specifying runtime events."
+  - claimId: F1-BOX-017
+    disposition: ledger_only
+    rationale: "Retained in Floor 1 boxes-stats-vitals research ledger as canon provenance without duplicating or over-specifying runtime events."
+  - claimId: F1-BOX-018
+    disposition: ledger_only
+    rationale: "Retained in Floor 1 boxes-stats-vitals research ledger as canon provenance without duplicating or over-specifying runtime events."
+  - claimId: F1-BOX-019
+    disposition: ledger_only
+    rationale: "Retained in Floor 1 boxes-stats-vitals research ledger as canon provenance without duplicating or over-specifying runtime events."
+  - claimId: F1-BOX-020
+    disposition: ledger_only
+    rationale: "Retained in Floor 1 boxes-stats-vitals research ledger as canon provenance without duplicating or over-specifying runtime events."
+  - claimId: F1-BOX-021
+    disposition: ledger_only
+    rationale: "Retained in Floor 1 boxes-stats-vitals research ledger as canon provenance without duplicating or over-specifying runtime events."
+  - claimId: F1-BOX-022
+    disposition: ledger_only
+    rationale: "Retained in Floor 1 boxes-stats-vitals research ledger as canon provenance without duplicating or over-specifying runtime events."
+  - claimId: F1-BOX-023
+    disposition: ledger_only
+    rationale: "Retained in Floor 1 boxes-stats-vitals research ledger as canon provenance without duplicating or over-specifying runtime events."
+  - claimId: F1-BOX-024
+    disposition: ledger_only
+    rationale: "Retained in Floor 1 boxes-stats-vitals research ledger as canon provenance without duplicating or over-specifying runtime events."
+  - claimId: F1-BOX-025
+    disposition: ledger_only
+    rationale: "Retained in Floor 1 boxes-stats-vitals research ledger as canon provenance without duplicating or over-specifying runtime events."
+  - claimId: F1-BOX-026
+    disposition: ledger_only
+    rationale: "Retained in Floor 1 boxes-stats-vitals research ledger as canon provenance without duplicating or over-specifying runtime events."
+  - claimId: F1-BOX-027
+    disposition: ledger_only
+    rationale: "Retained in Floor 1 boxes-stats-vitals research ledger as canon provenance without duplicating or over-specifying runtime events."
+  - claimId: F1-BOX-028
+    disposition: ledger_only
+    rationale: "Retained in Floor 1 boxes-stats-vitals research ledger as canon provenance without duplicating or over-specifying runtime events."
+  - claimId: F1-BOX-029
+    disposition: ledger_only
+    rationale: "Retained in Floor 1 boxes-stats-vitals research ledger as canon provenance without duplicating or over-specifying runtime events."
+  - claimId: F1-BOX-030
+    disposition: ledger_only
+    rationale: "Retained in Floor 1 boxes-stats-vitals research ledger as canon provenance without duplicating or over-specifying runtime events."
+  - claimId: F1-BOX-031
+    disposition: ledger_only
+    rationale: "Retained in Floor 1 boxes-stats-vitals research ledger as canon provenance without duplicating or over-specifying runtime events."
+  - claimId: F1-BOX-032
+    disposition: ledger_only
+    rationale: "Retained in Floor 1 boxes-stats-vitals research ledger as canon provenance without duplicating or over-specifying runtime events."
+  - claimId: F1-BOX-033
+    disposition: ledger_only
+    rationale: "Retained in Floor 1 boxes-stats-vitals research ledger as canon provenance without duplicating or over-specifying runtime events."
+  - claimId: F1-BOX-034
+    disposition: ledger_only
+    rationale: "Retained in Floor 1 boxes-stats-vitals research ledger as canon provenance without duplicating or over-specifying runtime events."
+  - claimId: F1-BOX-035
+    disposition: ledger_only
+    rationale: "Retained in Floor 1 boxes-stats-vitals research ledger as canon provenance without duplicating or over-specifying runtime events."
+  - claimId: F1-BOX-036
+    disposition: ledger_only
+    rationale: "Retained in Floor 1 boxes-stats-vitals research ledger as canon provenance without duplicating or over-specifying runtime events."
+  - claimId: F1-BOX-037
+    disposition: ledger_only
+    rationale: "Retained in Floor 1 boxes-stats-vitals research ledger as canon provenance without duplicating or over-specifying runtime events."
+  - claimId: F1-BOX-038
+    disposition: ledger_only
+    rationale: "Retained in Floor 1 boxes-stats-vitals research ledger as canon provenance without duplicating or over-specifying runtime events."
+  - claimId: F1-BOX-039
+    disposition: ledger_only
+    rationale: "Retained in Floor 1 boxes-stats-vitals research ledger as canon provenance without duplicating or over-specifying runtime events."
+  - claimId: F1-BOX-040
+    disposition: ledger_only
+    rationale: "Retained in Floor 1 boxes-stats-vitals research ledger as canon provenance without duplicating or over-specifying runtime events."
+  - claimId: F1-STAT-001
+    disposition: ledger_only
+    rationale: "Retained in Floor 1 boxes-stats-vitals research ledger as canon provenance without duplicating or over-specifying runtime events."
+  - claimId: F1-STAT-002
+    disposition: ledger_only
+    rationale: "Retained in Floor 1 boxes-stats-vitals research ledger as canon provenance without duplicating or over-specifying runtime events."
+  - claimId: F1-VIT-001
+    disposition: ledger_only
+    rationale: "Retained in Floor 1 boxes-stats-vitals research ledger as canon provenance without duplicating or over-specifying runtime events."
+  - claimId: F1-VIT-002
+    disposition: ledger_only
+    rationale: "Retained in Floor 1 boxes-stats-vitals research ledger as canon provenance without duplicating or over-specifying runtime events."
+  - claimId: F1-VIT-003
+    disposition: ledger_only
+    rationale: "Retained in Floor 1 boxes-stats-vitals research ledger as canon provenance without duplicating or over-specifying runtime events."
+  - claimId: F1-VIT-004
+    disposition: ledger_only
+    rationale: "Retained in Floor 1 boxes-stats-vitals research ledger as canon provenance without duplicating or over-specifying runtime events."

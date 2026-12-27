@@ -1,0 +1,82 @@
+schemaVersion: crawler-research/v1
+storyId: dcc
+floor: 7
+sources:
+  - id: src-fandom-seventh-floor
+    kind: wiki
+    trust: corroborating
+    title: Seventh Floor | Dungeon Crawler Carl Wiki
+    url: https://dungeon-crawler-carl.fandom.com/wiki/Seventh_Floor
+  - id: src-fandom-fuck-this-floor
+    kind: wiki
+    trust: corroborating
+    title: Fuck This Floor Achievement | Dungeon Crawler Carl Wiki
+    url: https://dungeon-crawler-carl.fandom.com/wiki/Fuck_This_Floor_Achievement
+  - id: src-fandom-pacifist
+    kind: wiki
+    trust: corroborating
+    title: Pacifist Achievement | Dungeon Crawler Carl Wiki
+    url: https://dungeon-crawler-carl.fandom.com/wiki/Pacifist_Achievement
+claims:
+  - id: F7-BOX-001
+    domain: inventory
+    kind: event
+    claim:
+      summary: "Carl, Princess Donut, and Katia (along with every surviving Floor 7 crawler) are each awarded a Platinum Here's-Some-Good-Shit-Because-You're-Gonna-Need-It Box upon unlocking Fuck This Floor."
+      detail: "concept: box-award | recipient: party | inventoryHolder: party | boxName: Platinum Here's-Some-Good-Shit-Because-You're-Gonna-Need-It Box | triggeredBy: achievement:Fuck This Floor | delivery: delivered-hud-notice | kind: reward | severity: success | verbatimText: confirmed-in-source | Awarded for descending stairs less than 1 hour after arriving on Floor 7 (delivered-hud-notice for Carl; non-carl-recipient for Donut and Katia); remains unopened through the end of Floor 7."
+    evidence:
+      - sourceId: src-fandom-fuck-this-floor
+        locator:
+          book: 5
+        relationship: supports
+        confidence: confirmed
+      - sourceId: src-fandom-seventh-floor
+        locator:
+          book: 5
+        relationship: corroborates
+        confidence: confirmed
+    unknowns:
+      - unopened_through_floor_7
+  - id: F7-BOX-002
+    domain: inventory
+    kind: event
+    claim:
+      summary: "Carl, Princess Donut, and Katia (along with every surviving Floor 7 crawler) are each awarded a Gold Pacifist's Box upon unlocking Pacifist for surviving Floor 7 without hurting a mob."
+      detail: "concept: box-award | recipient: party | inventoryHolder: party | boxName: Gold Pacifist's Box | triggeredBy: achievement:Pacifist | delivery: delivered-hud-notice | kind: reward | severity: success | verbatimText: unrecorded | Triggered by surviving Floor 7 without hurting a single mob (delivered-hud-notice for Carl; non-carl-recipient for Donut and Katia); remains unopened through the end of Floor 7."
+    evidence:
+      - sourceId: src-fandom-seventh-floor
+        locator:
+          book: 5
+        relationship: supports
+        confidence: confirmed
+        note: States both Fuck This Floor and Pacifist were awarded on Floor 7.
+      - sourceId: src-fandom-pacifist
+        locator:
+          book: 5
+        relationship: corroborates
+        confidence: disputed
+        note: "Minor timing boundary: describes Carl receiving Pacifist at the Floor 7-to-8 transition."
+    unknowns:
+      - unopened_through_floor_7
+      - award_boundary_timing_disputed
+      - verbatim_notice_text_unrecorded
+  - id: F7-STAT-001
+    domain: crawler
+    kind: observation
+    claim:
+      summary: Carl, Princess Donut, and Katia gain zero combat levels on Floor 7 because Prepotente breaks the floor minutes after it opens.
+      detail: "concept: crawler-level | character: party | levelChange: 0 | delivery: timeline-event-only-unestablished | Prepotente pulls all 38,532 crawlers straight into the central exit portals before anyone enters the maze; party levels remain unchanged from Floor 6 end."
+    evidence:
+      - sourceId: src-fandom-seventh-floor
+        locator:
+          book: 5
+        relationship: supports
+        confidence: confirmed
+      - sourceId: src-fandom-pacifist
+        locator:
+          book: 5
+        relationship: corroborates
+        confidence: confirmed
+    unknowns:
+      - exact_floor_6_end_levels_unrecorded
+      - notification_delivery_unestablished

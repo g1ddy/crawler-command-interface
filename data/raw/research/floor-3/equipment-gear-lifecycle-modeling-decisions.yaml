@@ -1,0 +1,83 @@
+schemaVersion: crawler-modeling/v1
+decisions:
+  - claimId: F3-EQP-001
+    disposition: ledger_only
+    rationale: "Retained in Floor 3 equipment-gear-lifecycle research ledger as canon provenance without duplicating or over-specifying runtime events."
+  - claimId: F3-EQP-002
+    disposition: promote
+    target:
+      domain: inventory
+      concept: ItemAcquired
+    rationale: "Tagged evt-f3-enchanted-anklet-acquired with owner: donut (Ch. 6)."
+  - claimId: F3-EQP-003
+    disposition: ledger_only
+    rationale: "Retained in Floor 3 equipment-gear-lifecycle research ledger as canon provenance without duplicating or over-specifying runtime events."
+  - claimId: F3-EQP-004
+    disposition: promote
+    target:
+      domain: equipment
+      concept: ItemEquipped
+    rationale: "Promoted as evt-f3-xistera-equipped (SPECIAL, Ch. 17) with catalog slot SPECIAL."
+  - claimId: F3-EQP-005
+    disposition: ledger_only
+    rationale: "Retained in Floor 3 equipment-gear-lifecycle research ledger as canon provenance without duplicating or over-specifying runtime events."
+  - claimId: F3-EQP-006
+    disposition: ledger_only
+    rationale: "Retained in Floor 3 equipment-gear-lifecycle research ledger as canon provenance without duplicating or over-specifying runtime events."
+  - claimId: F3-PETG-001
+    disposition: ledger_only
+    rationale: "Retained in Floor 3 equipment-gear-lifecycle research ledger as canon provenance without duplicating or over-specifying runtime events."
+  - claimId: F3-PETG-002
+    disposition: promote
+    target:
+      domain: pet
+      concept: PetItemEquipped
+    rationale: "Converted evt-f3-fang-caps-equipped to PetItemEquipped so Fang Caps leave Donut inventory and display on Mongo."
+  - claimId: F3-PETG-003
+    disposition: promote
+    target:
+      domain: pet
+      concept: PetItemEquipped
+    rationale: "Promoted as evt-f3-mongo-location-collar-equipped on Mongo (PET tab)."
+  - claimId: F3-CONS-001
+    disposition: ledger_only
+    rationale: "Retained in Floor 3 equipment-gear-lifecycle research ledger as canon provenance without duplicating or over-specifying runtime events."
+  - claimId: F3-CONS-002
+    disposition: ledger_only
+    rationale: "Retained in Floor 3 equipment-gear-lifecycle research ledger as canon provenance without duplicating or over-specifying runtime events."
+  - claimId: F3-CONS-003
+    disposition: ledger_only
+    rationale: "Retained in Floor 3 equipment-gear-lifecycle research ledger as canon provenance without duplicating or over-specifying runtime events."
+  - claimId: F3-CONS-004
+    disposition: promote
+    target:
+      domain: inventory
+      concept: ItemQuantityChanged
+    rationale: "Converted evt-f3-big-top-tickets-looted into ItemQuantityChanged on inst-f3-big-top-ticket so tickets stack cleanly."
+  - claimId: F3-CONS-005
+    disposition: promote
+    target:
+      domain: inventory
+      concept: ItemConsumed
+    rationale: "Promoted as evt-f3-big-top-ticket-used (Ch. 9) spending 1 Big Top Ticket to enter the circus."
+  - claimId: F3-CONS-006
+    disposition: ledger_only
+    rationale: "Retained in Floor 3 equipment-gear-lifecycle research ledger as canon provenance without duplicating or over-specifying runtime events."
+  - claimId: F3-CONS-007
+    disposition: promote
+    target:
+      domain: inventory
+      concept: ItemConsumed
+    rationale: "Promoted as evt-f3-acute-ears-potion-consumed (Ch. 13) so Donut spent skill potion leaves inventory."
+  - claimId: F3-CONS-008
+    disposition: promote
+    target:
+      domain: inventory
+      concept: ItemConsumed
+    rationale: "Already authored as evt-f3-scroll-of-upgrade-applied (ItemConsumed, Ch. 13)."
+  - claimId: F3-CONS-009
+    disposition: ledger_only
+    rationale: "Retained in Floor 3 equipment-gear-lifecycle research ledger as canon provenance without duplicating or over-specifying runtime events."
+  - claimId: F3-CONS-010
+    disposition: ledger_only
+    rationale: "Retained in Floor 3 equipment-gear-lifecycle research ledger as canon provenance without duplicating or over-specifying runtime events."

@@ -69,8 +69,8 @@ test("Inventory defaults to CARL, separates Donut's Floor 3 items, and hides own
     "Borant-vetoed Celestial Quest Box is excluded from Carl's inventory",
   );
 
-  // Carl has 4 Floor 1 boxes + 1 Floor 3 Gold Fan Box = 5 total awards
-  assert.equal(carlPres.awards.length, 5);
+  // Carl has 4 Floor 1 boxes + 1 Floor 3 Gold Fan Box + 1 Floor 3 Platinum Tyrant's Box = 6 total awards
+  assert.equal(carlPres.awards.length, 6);
   const carlF3Box = carlPres.awards.find((a) => a.id === "inst-f3-fan-box-carl");
   assert.ok(carlF3Box, "Carl's Floor 3 Gold Fan Box appears in AWARDS / BOXES");
   assert.ok(carlF3Box.openedAtSequence !== undefined, "Carl's Floor 3 Gold Fan Box is marked OPENED at live edge");
@@ -85,7 +85,7 @@ test("Inventory defaults to CARL, separates Donut's Floor 3 items, and hides own
   assert.equal(lockedCarlBox.isInInventory, true);
   assert.equal(lockedCarlBox.openedAtSequence, undefined);
 
-  // DONUT view shows Donut's items and Donut's Floor 3 Gold Fan Box, with all live actions disabled
+  // DONUT view shows Donut's remaining items (Fang Caps moved to Mongo, Acute Ears Potion consumed) and Donut's Floor 3 Gold Fan Box, with all live actions disabled
   const donutPres = deriveInventoryPresentation({
     inventory: liveState.inventory,
     equippedSlots: liveState.equippedSlots,
@@ -94,7 +94,7 @@ test("Inventory defaults to CARL, separates Donut's Floor 3 items, and hides own
     filter: "ALL ITEMS",
     search: "",
     sortOrder: "newest",
-    selectedInstanceId: "inst-f3-acute-ears-potion",
+    selectedInstanceId: "inst-f3-enchanted-anklet-fallen-oak",
     awards: liveAwards,
     ownerFilter: "donut",
   });
@@ -102,8 +102,7 @@ test("Inventory defaults to CARL, separates Donut's Floor 3 items, and hides own
   assert.equal(donutPres.effectiveOwnerFilter, "donut");
   const donutIds = donutPres.items.map((item) => item.instanceId).sort();
   assert.deepEqual(donutIds, [
-    "inst-f3-acute-ears-potion",
-    "inst-f3-fang-caps",
+    "inst-f3-enchanted-anklet-fallen-oak",
     "inst-f3-picture-of-beatrice",
   ]);
   assert.deepEqual(donutPres.selectedItemActions, {

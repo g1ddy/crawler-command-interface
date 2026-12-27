@@ -892,6 +892,27 @@
     ]
   },
   {
+    "id": "evt-f1-trollskin-shirt-equipped",
+    "type": "ItemEquipped",
+    "position": {
+      "floor": 1,
+      "book": 1,
+      "chapter": 6
+    },
+    "itemInstanceId": "inst-f1-trollskin-shirt",
+    "slot": "TORSO",
+    "summary": "Carl equips the Enchanted Trollskin Shirt of Pummeling beneath his leather jacket.",
+    "evidence": [
+      {
+        "sourceId": "src-wiki-carl-floor-1",
+        "locator": {
+          "section": "Gear Gained"
+        },
+        "confidence": "corroborated"
+      }
+    ]
+  },
+  {
     "id": "evt-f1-basic-healing-spell",
     "type": "SpellGranted",
     "position": {
@@ -1023,6 +1044,27 @@
     ]
   },
   {
+    "id": "evt-f1-nightgaunt-cloak-equipped",
+    "type": "ItemEquipped",
+    "position": {
+      "floor": 1,
+      "book": 1,
+      "chapter": 6
+    },
+    "itemInstanceId": "inst-f1-nightgaunt-cloak",
+    "slot": "NECK",
+    "summary": "Carl equips the Enchanted Nightgaunt Cloak of Stoutness in his neck clasp slot.",
+    "evidence": [
+      {
+        "sourceId": "src-wiki-carl-floor-1",
+        "locator": {
+          "section": "Gear Gained"
+        },
+        "confidence": "corroborated"
+      }
+    ]
+  },
+  {
     "id": "evt-f1-toe-ring",
     "type": "ItemAcquired",
     "position": {
@@ -1106,6 +1148,27 @@
       }
     },
     "summary": "Carl acquires a Silver Ring of +1 CON.",
+    "evidence": [
+      {
+        "sourceId": "src-wiki-carl-floor-1",
+        "locator": {
+          "section": "Gear Gained"
+        },
+        "confidence": "corroborated"
+      }
+    ]
+  },
+  {
+    "id": "evt-f1-silver-ring-plus-1-con-equipped",
+    "type": "ItemEquipped",
+    "position": {
+      "floor": 1,
+      "book": 1,
+      "chapter": 9
+    },
+    "itemInstanceId": "inst-f1-silver-ring-plus-1-con",
+    "slot": "RING",
+    "summary": "Carl equips the Silver Ring of +1 CON.",
     "evidence": [
       {
         "sourceId": "src-wiki-carl-floor-1",
@@ -1209,6 +1272,27 @@
       }
     },
     "summary": "Carl acquires the Enchanted Spiked Kneepads of the Shade Gnoll Riot Forces after the Hoarder battle.",
+    "evidence": [
+      {
+        "sourceId": "src-wiki-carl-floor-1",
+        "locator": {
+          "section": "Gear Gained"
+        },
+        "confidence": "corroborated"
+      }
+    ]
+  },
+  {
+    "id": "evt-f1-shade-gnoll-kneepads-equipped",
+    "type": "ItemEquipped",
+    "position": {
+      "floor": 1,
+      "book": 1,
+      "chapter": 12
+    },
+    "itemInstanceId": "inst-f1-shade-gnoll-kneepads",
+    "slot": "KNEES",
+    "summary": "Carl equips the Enchanted Spiked Kneepads of the Shade Gnoll Riot Forces.",
     "evidence": [
       {
         "sourceId": "src-wiki-carl-floor-1",
@@ -1498,6 +1582,27 @@
     ]
   },
   {
+    "id": "evt-f1-silver-ring-plus-2-con-equipped",
+    "type": "ItemEquipped",
+    "position": {
+      "floor": 1,
+      "book": 1,
+      "chapter": 19
+    },
+    "itemInstanceId": "inst-f1-silver-ring-plus-2-con",
+    "slot": "RING",
+    "summary": "Carl equips the Silver Ring of +2 CON on his left ring finger.",
+    "evidence": [
+      {
+        "sourceId": "src-wiki-carl-floor-1",
+        "locator": {
+          "section": "Gear Gained"
+        },
+        "confidence": "corroborated"
+      }
+    ]
+  },
+  {
     "id": "evt-f1-level-9",
     "type": "LevelChanged",
     "level": 9,
@@ -1625,6 +1730,27 @@
       }
     },
     "summary": "Carl acquires the Enchanted War Gauntlet of the Exalted Grull.",
+    "evidence": [
+      {
+        "sourceId": "src-wiki-carl-floor-1",
+        "locator": {
+          "section": "Gear Gained"
+        },
+        "confidence": "corroborated"
+      }
+    ]
+  },
+  {
+    "id": "evt-f1-war-gauntlet-equipped",
+    "type": "ItemEquipped",
+    "position": {
+      "floor": 1,
+      "book": 1,
+      "chapter": 25
+    },
+    "itemInstanceId": "inst-f1-war-gauntlet",
+    "slot": "WRISTS",
+    "summary": "Carl equips the Enchanted War Gauntlet of the Exalted Grull on his right wrist.",
     "evidence": [
       {
         "sourceId": "src-wiki-carl-floor-1",

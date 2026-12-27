@@ -2023,7 +2023,8 @@
                     "PetAcquired",
                     "PetHostilityChanged",
                     "PetBonded",
-                    "PetClassificationChanged"
+                    "PetClassificationChanged",
+                    "PetItemEquipped"
                   ]
                 },
                 "channel": {
@@ -2343,6 +2344,13 @@
                 },
                 "petId": {
                   "$ref": "#/$defs/id"
+                },
+                "itemInstanceId": {
+                  "$ref": "#/$defs/id"
+                },
+                "slot": {
+                  "type": "string",
+                  "minLength": 1
                 },
                 "hostility": {
                   "enum": [

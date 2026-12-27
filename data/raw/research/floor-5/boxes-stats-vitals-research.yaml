@@ -1,0 +1,484 @@
+schemaVersion: crawler-research/v1
+storyId: dcc
+floor: 5
+sources:
+  - id: src-fandom-deitys-box
+    kind: wiki
+    trust: corroborating
+    title: "Deity's Box | Dungeon Crawler Carl Wiki"
+    url: https://dungeon-crawler-carl.fandom.com/wiki/Deity%27s_Box
+  - id: src-fandom-carl
+    kind: wiki
+    trust: corroborating
+    title: Carl | Dungeon Crawler Carl Wiki
+    url: https://dungeon-crawler-carl.fandom.com/wiki/Carl
+  - id: src-fandom-carl-f5
+    kind: wiki
+    trust: corroborating
+    title: Carl/Floor 5 | Dungeon Crawler Carl Wiki
+    url: https://dungeon-crawler-carl.fandom.com/wiki/Carl/Floor_5
+  - id: src-abld-quick-ref
+    kind: fan-compendium
+    trust: corroborating
+    title: Dungeon Crawler Carl Quick Reference Guide
+    url: https://www.abookloversdigest.com/post/dungeon-crawler-carl-quick-reference-guide
+  - id: src-abld-book4
+    kind: fan-compendium
+    trust: corroborating
+    title: "Gate of the Feral Gods: Dungeon Crawler Carl 4"
+    url: https://www.abookloversdigest.com/post/gate-of-the-feral-gods-dungeon-crawler-carl-4
+  - id: src-fandom-milquetoast
+    kind: wiki
+    trust: corroborating
+    title: Milquetoast Achievement | Dungeon Crawler Carl Wiki
+    url: https://dungeon-crawler-carl.fandom.com/wiki/Milquetoast_Achievement
+  - id: src-fandom-rock-bottom
+    kind: wiki
+    trust: corroborating
+    title: Rock Bottom Achievement | Dungeon Crawler Carl Wiki
+    url: https://dungeon-crawler-carl.fandom.com/wiki/Rock_Bottom_Achievement
+  - id: src-fandom-fight-the-power
+    kind: wiki
+    trust: corroborating
+    title: Fight the Power Achievement | Dungeon Crawler Carl Wiki
+    url: https://dungeon-crawler-carl.fandom.com/wiki/Fight_the_Power_Achievement
+  - id: src-fandom-disarming
+    kind: wiki
+    trust: corroborating
+    title: Disarming Personality Achievement | Dungeon Crawler Carl Wiki
+    url: https://dungeon-crawler-carl.fandom.com/wiki/Disarming_Personality_Achievement
+  - id: src-fandom-loot-boxes
+    kind: wiki
+    trust: corroborating
+    title: Loot Boxes | Dungeon Crawler Carl Wiki
+    url: https://dungeon-crawler-carl.fandom.com/wiki/Loot_Boxes
+  - id: src-fandom-player-stats
+    kind: wiki
+    trust: corroborating
+    title: Player Stats | Dungeon Crawler Carl Wiki
+    url: https://dungeon-crawler-carl.fandom.com/wiki/Player_Stats
+claims:
+  - id: F5-BOX-001
+    domain: inventory
+    kind: event
+    claim:
+      summary: "Carl opens his carried-over Floor 4 Legendary Deity's Box in a safe room on Floor 5."
+      detail: "concept: box-opening | recipient: carl | inventoryHolder: carl | boxName: Legendary Deity's Box | delivery: timeline-event-only-unestablished | Awarded on Floor 4 via Indomitable; opened cross-floor in a Floor 5 safe room."
+    evidence:
+      - sourceId: src-fandom-deitys-box
+        locator:
+          book: 4
+        relationship: supports
+        confidence: confirmed
+    unknowns:
+      - opening_chapter_unrecorded
+      - contents_unrecorded
+      - notification_delivery_unestablished
+  - id: F5-BOX-002
+    domain: inventory
+    kind: event
+    claim:
+      summary: Carl is awarded a Platinum Spicy Box at the start of Floor 5.
+      detail: "concept: box-award | recipient: carl | inventoryHolder: carl | boxName: Platinum Spicy Box | triggeredBy: achievement:Unnamed / unrecorded trigger | delivery: delivered-hud-notice | kind: reward | severity: success | verbatimText: unrecorded | Awarded at the start of Floor 5."
+    evidence:
+      - sourceId: src-fandom-carl
+        locator:
+          book: 4
+        relationship: supports
+        confidence: confirmed
+      - sourceId: src-fandom-carl-f5
+        locator:
+          book: 4
+        relationship: corroborates
+        confidence: confirmed
+    unknowns:
+      - award_chapter_unrecorded
+      - exact_trigger_name_unrecorded
+      - verbatim_notice_text_unrecorded
+  - id: F5-BOX-003
+    domain: inventory
+    kind: event
+    claim:
+      summary: Carl opens his Platinum Spicy Box at the start of Floor 5.
+      detail: "concept: box-opening | recipient: carl | inventoryHolder: carl | boxName: Platinum Spicy Box | delivery: timeline-event-only-unestablished | Opened at the start of Floor 5."
+    evidence:
+      - sourceId: src-fandom-carl-f5
+        locator:
+          book: 4
+        relationship: supports
+        confidence: confirmed
+    dependencies:
+      - F5-BOX-002
+    unknowns:
+      - opening_chapter_unrecorded
+      - notification_delivery_unestablished
+  - id: F5-BOX-004
+    domain: inventory
+    kind: event
+    claim:
+      summary: "Carl's Floor 5 Platinum Spicy Box yields the Enchanted Toe Ring of the Leprous Bandit."
+      detail: "concept: box-contents | recipient: carl | inventoryHolder: carl | boxName: Platinum Spicy Box | delivery: timeline-event-only-unestablished | Contents: Enchanted Toe Ring of the Leprous Bandit (Sticky Feet and Super Spreader benefits)."
+    evidence:
+      - sourceId: src-fandom-carl
+        locator:
+          book: 4
+        relationship: supports
+        confidence: confirmed
+      - sourceId: src-abld-quick-ref
+        locator:
+          book: 4
+        relationship: corroborates
+        confidence: confirmed
+    dependencies:
+      - F5-BOX-003
+    unknowns:
+      - notification_delivery_unestablished
+  - id: F5-BOX-005
+    domain: inventory
+    kind: event
+    claim:
+      summary: Carl is awarded a Gold Makeup Sex is the Best Sex Box on Floor 5 after pacifying the System AI by stomping spawned mobs.
+      detail: "concept: box-award | recipient: carl | inventoryHolder: carl | boxName: Gold Makeup Sex is the Best Sex Box | triggeredBy: achievement:Unnamed (pacifying System AI after its tantrum by stomping spawned mobs) | delivery: delivered-hud-notice | kind: reward | severity: success | verbatimText: unrecorded | Awarded on Floor 5."
+    evidence:
+      - sourceId: src-abld-quick-ref
+        locator:
+          book: 4
+        relationship: supports
+        confidence: confirmed
+      - sourceId: src-abld-book4
+        locator:
+          book: 4
+        relationship: corroborates
+        confidence: confirmed
+    unknowns:
+      - award_chapter_unrecorded
+      - opening_chapter_unrecorded
+      - verbatim_notice_text_unrecorded
+  - id: F5-BOX-006
+    domain: inventory
+    kind: event
+    claim:
+      summary: "Carl's Gold Makeup Sex is the Best Sex Box yields the Coffee Shop Author Kit."
+      detail: "concept: box-contents | recipient: carl | inventoryHolder: carl | boxName: Gold Makeup Sex is the Best Sex Box | delivery: timeline-event-only-unestablished | Contents: Coffee Shop Author Kit (magical paper linked to interface); opened on Floor 5."
+    evidence:
+      - sourceId: src-abld-quick-ref
+        locator:
+          book: 4
+        relationship: supports
+        confidence: confirmed
+    dependencies:
+      - F5-BOX-005
+    unknowns:
+      - opening_chapter_unrecorded
+      - notification_delivery_unestablished
+  - id: F5-BOX-007
+    domain: inventory
+    kind: event
+    claim:
+      summary: "Carl is awarded a Silver Pacifist's Box on Floor 5 upon unlocking Milquetoast for defeating Mrs. Ghazi without killing her."
+      detail: "concept: box-award | recipient: carl | inventoryHolder: carl | boxName: Silver Pacifist's Box | triggeredBy: achievement:Milquetoast | delivery: delivered-hud-notice | kind: reward | severity: success | verbatimText: unrecorded | Awarded on Floor 5."
+    evidence:
+      - sourceId: src-fandom-milquetoast
+        locator:
+          book: 4
+        relationship: supports
+        confidence: confirmed
+    unknowns:
+      - award_chapter_unrecorded
+      - opening_chapter_unrecorded
+      - verbatim_notice_text_unrecorded
+  - id: F5-BOX-008
+    domain: inventory
+    kind: event
+    claim:
+      summary: "Carl's Silver Pacifist's Box yields a Potion of Bloodlust."
+      detail: "concept: box-contents | recipient: carl | inventoryHolder: carl | boxName: Silver Pacifist's Box | delivery: timeline-event-only-unestablished | Contents: Potion of Bloodlust; opened on Floor 5."
+    evidence:
+      - sourceId: src-fandom-milquetoast
+        locator:
+          book: 4
+        relationship: supports
+        confidence: confirmed
+      - sourceId: src-abld-quick-ref
+        locator:
+          book: 4
+        relationship: corroborates
+        confidence: confirmed
+    dependencies:
+      - F5-BOX-007
+    unknowns:
+      - opening_chapter_unrecorded
+      - notification_delivery_unestablished
+  - id: F5-BOX-009
+    domain: inventory
+    kind: event
+    claim:
+      summary: "Carl is awarded a Gold I'm Wet Box on Floor 5 upon unlocking Rock Bottom."
+      detail: "concept: box-award | recipient: carl | inventoryHolder: carl | boxName: Gold I'm Wet Box | triggeredBy: achievement:Rock Bottom | delivery: delivered-hud-notice | kind: reward | severity: success | verbatimText: unrecorded | Awarded on Floor 5."
+    evidence:
+      - sourceId: src-fandom-rock-bottom
+        locator:
+          book: 4
+        relationship: supports
+        confidence: confirmed
+    unknowns:
+      - award_chapter_unrecorded
+      - opening_chapter_unrecorded
+      - contents_unrecorded
+      - verbatim_notice_text_unrecorded
+  - id: F5-BOX-010
+    domain: inventory
+    kind: event
+    claim:
+      summary: Carl is awarded a Silver Summary Judgement Box on Floor 5 upon unlocking Fight the Power for being codefendants in a lawsuit with the System AI.
+      detail: "concept: box-award | recipient: carl | inventoryHolder: carl | boxName: Silver Summary Judgement Box | triggeredBy: achievement:Fight the Power | delivery: delivered-hud-notice | kind: reward | severity: success | verbatimText: unrecorded | Awarded on Floor 5."
+    evidence:
+      - sourceId: src-fandom-fight-the-power
+        locator:
+          book: 4
+        relationship: supports
+        confidence: confirmed
+    unknowns:
+      - award_chapter_unrecorded
+      - opening_chapter_unrecorded
+      - verbatim_notice_text_unrecorded
+  - id: F5-BOX-011
+    domain: inventory
+    kind: event
+    claim:
+      summary: "Carl's Silver Summary Judgement Box yields 7 Stock Certificates (mothers of lawsuit plaintiffs)."
+      detail: "concept: box-contents | recipient: carl | inventoryHolder: carl | boxName: Silver Summary Judgement Box | delivery: timeline-event-only-unestablished | Corroborated contents match: 7 Stock Certificates (mothers of lawsuit plaintiffs); opened on Floor 5."
+    evidence:
+      - sourceId: src-abld-quick-ref
+        locator:
+          book: 4
+        relationship: supports
+        confidence: corroborated
+    dependencies:
+      - F5-BOX-010
+    unknowns:
+      - opening_chapter_unrecorded
+      - notification_delivery_unestablished
+  - id: F5-BOX-012
+    domain: inventory
+    kind: event
+    claim:
+      summary: "Carl is awarded a Silver Savage Box at the end of Floor 5 upon unlocking Disarming Personality for ripping off Quan Ch's arm."
+      detail: "concept: box-award | recipient: carl | inventoryHolder: carl | boxName: Silver Savage Box | triggeredBy: achievement:Disarming Personality | delivery: delivered-hud-notice | kind: reward | severity: success | verbatimText: unrecorded | Awarded at the end of Floor 5."
+    evidence:
+      - sourceId: src-fandom-disarming
+        locator:
+          book: 4
+        relationship: supports
+        confidence: confirmed
+    unknowns:
+      - award_chapter_unrecorded
+      - opening_chapter_unrecorded
+      - contents_unrecorded
+      - verbatim_notice_text_unrecorded
+  - id: F5-BOX-013
+    domain: inventory
+    kind: event
+    claim:
+      summary: Carl is awarded a second Benefactor Box of unrecorded tier from Valtay Corporation on Floor 5.
+      detail: "concept: box-award | recipient: carl | inventoryHolder: carl | boxName: Benefactor Box (Valtay #2, tier unrecorded) | triggeredBy: sponsor:Valtay Corporation | delivery: timeline-event-only-unestablished | Awarded on Floor 5."
+    evidence:
+      - sourceId: src-abld-quick-ref
+        locator:
+          book: 4
+        relationship: supports
+        confidence: confirmed
+    unknowns:
+      - award_chapter_unrecorded
+      - box_tier_unrecorded
+      - opening_chapter_unrecorded
+      - notification_delivery_unestablished
+  - id: F5-BOX-014
+    domain: inventory
+    kind: event
+    claim:
+      summary: "Carl's Floor 5 Valtay Corporation Benefactor Box yields the Valtay Corp Neural Enhancer Upgrade displaying elevation and airspeed."
+      detail: "concept: box-contents | recipient: carl | inventoryHolder: carl | boxName: Benefactor Box (Valtay #2) | delivery: timeline-event-only-unestablished | Contents: Valtay Corp Neural Enhancer Upgrade (displays elevation and airspeed); opened on Floor 5."
+    evidence:
+      - sourceId: src-abld-quick-ref
+        locator:
+          book: 4
+        relationship: supports
+        confidence: confirmed
+    dependencies:
+      - F5-BOX-013
+    unknowns:
+      - opening_chapter_unrecorded
+      - notification_delivery_unestablished
+  - id: F5-BOX-015
+    domain: inventory
+    kind: event
+    claim:
+      summary: Carl is awarded a Silver Benefactor Box from the Open Intellect Pacifist Action Network (OIPAN) on Floor 5.
+      detail: "concept: box-award | recipient: carl | inventoryHolder: carl | boxName: Silver Benefactor Box (OIPAN #1) | triggeredBy: sponsor:Open Intellect Pacifist Action Network (OIPAN) | delivery: timeline-event-only-unestablished | Awarded on Floor 5."
+    evidence:
+      - sourceId: src-fandom-loot-boxes
+        locator:
+          book: 4
+        relationship: supports
+        confidence: confirmed
+      - sourceId: src-abld-quick-ref
+        locator:
+          book: 4
+        relationship: corroborates
+        confidence: confirmed
+    unknowns:
+      - award_chapter_unrecorded
+      - opening_chapter_unrecorded
+      - notification_delivery_unestablished
+  - id: F5-BOX-016
+    domain: inventory
+    kind: event
+    claim:
+      summary: "Carl's Floor 5 OIPAN Silver Benefactor Box yields a Toraline Root Vegetable."
+      detail: "concept: box-contents | recipient: carl | inventoryHolder: carl | boxName: Silver Benefactor Box (OIPAN #1) | delivery: timeline-event-only-unestablished | Contents: Toraline Root Vegetable; opened on Floor 5."
+    evidence:
+      - sourceId: src-fandom-loot-boxes
+        locator:
+          book: 4
+        relationship: supports
+        confidence: confirmed
+      - sourceId: src-abld-quick-ref
+        locator:
+          book: 4
+        relationship: corroborates
+        confidence: confirmed
+    dependencies:
+      - F5-BOX-015
+    unknowns:
+      - opening_chapter_unrecorded
+      - notification_delivery_unestablished
+  - id: F5-BOX-017
+    domain: inventory
+    kind: event
+    claim:
+      summary: Carl is awarded an Emergency Platinum Benefactor Box from OIPAN at the climax of Floor 5.
+      detail: "concept: box-award | recipient: carl | inventoryHolder: carl | boxName: Emergency Platinum Benefactor Box (OIPAN #2) | triggeredBy: sponsor:Open Intellect Pacifist Action Network (OIPAN) | delivery: timeline-event-only-unestablished | Emergency delivery at Floor 5 climax; believed by Mordecai to be the most expensive box in Crawl history."
+    evidence:
+      - sourceId: src-fandom-loot-boxes
+        locator:
+          book: 4
+        relationship: supports
+        confidence: confirmed
+      - sourceId: src-abld-quick-ref
+        locator:
+          book: 4
+        relationship: corroborates
+        confidence: confirmed
+    unknowns:
+      - award_chapter_unrecorded
+      - notification_delivery_unestablished
+  - id: F5-BOX-018
+    domain: inventory
+    kind: event
+    claim:
+      summary: Carl opens his OIPAN Emergency Platinum Benefactor Box during the Floor 5 climax.
+      detail: "concept: box-opening | recipient: carl | inventoryHolder: carl | boxName: Emergency Platinum Benefactor Box (OIPAN #2) | delivery: timeline-event-only-unestablished | Opened at the climax of Floor 5."
+    evidence:
+      - sourceId: src-fandom-loot-boxes
+        locator:
+          book: 4
+        relationship: supports
+        confidence: confirmed
+    dependencies:
+      - F5-BOX-017
+    unknowns:
+      - opening_chapter_unrecorded
+      - notification_delivery_unestablished
+  - id: F5-BOX-019
+    domain: inventory
+    kind: event
+    claim:
+      summary: "Carl's OIPAN Emergency Platinum Benefactor Box yields an Enchanted Xistera Extension Slot for throwing Samantha's head."
+      detail: "concept: box-contents | recipient: carl | inventoryHolder: carl | boxName: Emergency Platinum Benefactor Box (OIPAN #2) | delivery: timeline-event-only-unestablished | Contents: Enchanted Xistera Extension Slot (curved wicker boomerang attachment for throwing Samantha's head)."
+    evidence:
+      - sourceId: src-fandom-loot-boxes
+        locator:
+          book: 4
+        relationship: supports
+        confidence: confirmed
+      - sourceId: src-abld-quick-ref
+        locator:
+          book: 4
+        relationship: corroborates
+        confidence: confirmed
+    dependencies:
+      - F5-BOX-018
+    unknowns:
+      - notification_delivery_unestablished
+  - id: F5-BOX-020
+    domain: inventory
+    kind: event
+    claim:
+      summary: Katia Grim is awarded an Emergency Benefactor Box of unrecorded tier from Princess Formidable on Floor 5.
+      detail: "concept: box-award | recipient: katia | inventoryHolder: katia | boxName: Emergency Benefactor Box (Princess Formidable, tier unrecorded) | triggeredBy: sponsor:Princess Formidable | delivery: non-carl-recipient | Emergency delivery on Floor 5."
+    evidence:
+      - sourceId: src-abld-quick-ref
+        locator:
+          book: 4
+        relationship: supports
+        confidence: confirmed
+    unknowns:
+      - award_chapter_unrecorded
+      - box_tier_unrecorded
+      - opening_chapter_unrecorded
+  - id: F5-BOX-021
+    domain: inventory
+    kind: event
+    claim:
+      summary: "Katia Grim's Floor 5 Emergency Benefactor Box yields a set of 10 Petrify Rock Class crossbow bolts."
+      detail: "concept: box-contents | recipient: katia | inventoryHolder: katia | boxName: Emergency Benefactor Box (Princess Formidable) | delivery: non-carl-recipient | Contents: set of 10 Petrify Rock Class crossbow bolts; opened on Floor 5."
+    evidence:
+      - sourceId: src-abld-quick-ref
+        locator:
+          book: 4
+        relationship: supports
+        confidence: confirmed
+    dependencies:
+      - F5-BOX-020
+    unknowns:
+      - opening_chapter_unrecorded
+  - id: F5-STAT-001
+    domain: crawler
+    kind: observation
+    claim:
+      summary: Mid-Floor 5, Princess Donut has a Charisma of 120, yielding roughly 3 km range on Scroll of Meat Hooks.
+      detail: "concept: crawler-stats | character: donut | CHA: 120 | delivery: non-carl-recipient | Explicit mid-Floor 5 Charisma snapshot."
+    evidence:
+      - sourceId: src-fandom-player-stats
+        locator:
+          book: 4
+        relationship: supports
+        confidence: confirmed
+  - id: F5-STAT-002
+    domain: crawler
+    kind: observation
+    claim:
+      summary: Carl finishes Floor 5 at Level 47, ranked #1 overall with a doubled 1,000,000 gold bounty.
+      detail: "concept: crawler-level | character: carl | level: 47 | rank: 1 | bounty: 1000000 (x2) | delivery: timeline-event-only-unestablished | Second highest level in the dungeon behind Lucia Mar and Quan Ch tied at 48; Carl wiki overview disputes entering Floor 6 bounty as 3,000,000."
+    evidence:
+      - sourceId: src-abld-quick-ref
+        locator:
+          book: 4
+        relationship: supports
+        confidence: confirmed
+        note: Records 1,000,000 (x2) = 2,000,000 gold bounty at end of Floor 5.
+    unknowns:
+      - notification_delivery_unestablished
+  - id: F5-STAT-003
+    domain: crawler
+    kind: observation
+    claim:
+      summary: Princess Donut finishes Floor 5 at Level 39 with INT 53, CHA 140, ranked #4 with a doubled 300,000 gold bounty.
+      detail: "concept: crawler-stats | character: donut | level: 39 | INT: 53 | CHA: 140 | rank: 4 | bounty: 300000 (x2) | delivery: non-carl-recipient | End-of-Floor-5 snapshot; CHA 140 is her highest stat."
+    evidence:
+      - sourceId: src-abld-quick-ref
+        locator:
+          book: 4
+        relationship: supports
+        confidence: confirmed

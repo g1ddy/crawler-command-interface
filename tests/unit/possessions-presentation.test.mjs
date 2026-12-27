@@ -234,7 +234,7 @@ test("equipment slots do not infer unmodeled items or fake gear", () => {
     isLive: true,
   });
 
-  assert.equal(presentation.slots.length, 10);
+  assert.equal(presentation.slots.length, 11);
   for (const slot of presentation.slots) {
     assert.equal(slot.occupant, undefined);
     assert.equal(slot.observedOccupant, undefined);

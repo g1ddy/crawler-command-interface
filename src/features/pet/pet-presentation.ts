@@ -53,6 +53,7 @@ export interface DerivedPetItem {
   deployment?: string;
   formattedDeployment?: string;
   conditionStatus?: string;
+  equippedItems: Array<{ instanceId?: string; name: string; slot?: string }>;
 }
 
 export interface DerivedPetPresentation {
@@ -164,6 +165,7 @@ export function derivePetPresentation({
       deployment: pet.deployment,
       formattedDeployment: typeof pet.deployment === "string" && pet.deployment.trim() ? formatHumanSlug(pet.deployment) : undefined,
       conditionStatus: pet.condition?.status,
+      equippedItems: pet.equippedItems ? [...pet.equippedItems] : [],
     };
   });
 

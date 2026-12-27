@@ -29,6 +29,13 @@ import type {
   TimelineItem,
 } from './events.ts';
 
+export interface PetEquippedItem {
+  instanceId?: string;
+  name: string;
+  slot?: string;
+  equippedAtSequence?: number;
+}
+
 export interface Pet {
   petId: string;
   name?: string;
@@ -47,6 +54,7 @@ export interface Pet {
     health?: number;
     maxHealth?: number;
   };
+  equippedItems?: PetEquippedItem[];
 }
 import type {
   QuantityObject,

@@ -1,0 +1,250 @@
+schemaVersion: crawler-research/v1
+storyId: dcc
+floor: 5
+sources:
+  - id: src-fandom-carl-f5
+    kind: wiki
+    trust: corroborating
+    title: Carl/Floor 5 | Dungeon Crawler Carl Wiki | Fandom
+    url: https://dungeon-crawler-carl.fandom.com/wiki/Carl/Floor_5
+  - id: src-fandom-leprous-bandit
+    kind: wiki
+    trust: corroborating
+    title: Enchanted Toe Ring of the Leprous Bandit | Dungeon Crawler Carl Wiki | Fandom
+    url: https://dungeon-crawler-carl.fandom.com/wiki/Enchanted_Toe_Ring_of_the_Leprous_Bandit
+  - id: src-fandom-war-gauntlet
+    kind: wiki
+    trust: corroborating
+    title: Enchanted War Gauntlet of the Exalted Grull | Dungeon Crawler Carl Wiki | Fandom
+    url: https://dungeon-crawler-carl.fandom.com/wiki/Enchanted_War_Gauntlet_of_the_Exalted_Grull
+  - id: src-fandom-sharpening-stone
+    kind: wiki
+    trust: corroborating
+    title: Platinum Sharpening Stone | Dungeon Crawler Carl Wiki | Fandom
+    url: https://dungeon-crawler-carl.fandom.com/wiki/Platinum_Sharpening_Stone
+  - id: src-fandom-battle-rattle
+    kind: wiki
+    trust: corroborating
+    title: "Enchanted Anarchist's Battle Rattle | Dungeon Crawler Carl Wiki | Fandom"
+    url: https://dungeon-crawler-carl.fandom.com/wiki/Enchanted_Anarchist%27s_Battle_Rattle
+  - id: src-fandom-earth-patch
+    kind: wiki
+    trust: corroborating
+    title: Earth Upgrade Patch | Dungeon Crawler Carl Wiki | Fandom
+    url: https://dungeon-crawler-carl.fandom.com/wiki/Earth_Upgrade_Patch
+  - id: src-fandom-xistera
+    kind: wiki
+    trust: corroborating
+    title: Xistera | Dungeon Crawler Carl Wiki | Fandom
+    url: https://dungeon-crawler-carl.fandom.com/wiki/Xistera
+  - id: src-fandom-kerchief
+    kind: wiki
+    trust: corroborating
+    title: "Drakea's Enchanted Kerchief of Disorder | Dungeon Crawler Carl Wiki | Fandom"
+    url: https://dungeon-crawler-carl.fandom.com/wiki/Drakea%27s_Enchanted_Kerchief_of_Disorder
+  - id: src-fandom-water-breathing
+    kind: wiki
+    trust: corroborating
+    title: Ring of Water Breathing | Dungeon Crawler Carl Wiki | Fandom
+    url: https://dungeon-crawler-carl.fandom.com/wiki/Ring_of_Water_Breathing
+  - id: src-fandom-rockard
+    kind: wiki
+    trust: corroborating
+    title: "Rockard's Ring of Sniping | Dungeon Crawler Carl Wiki | Fandom"
+    url: https://dungeon-crawler-carl.fandom.com/wiki/Rockard%27s_Ring_of_Sniping
+  - id: src-fandom-silver-ring
+    kind: wiki
+    trust: corroborating
+    title: Silver Ring | Dungeon Crawler Carl Wiki | Fandom
+    url: https://dungeon-crawler-carl.fandom.com/wiki/Silver_Ring
+  - id: src-fandom-mongo
+    kind: wiki
+    trust: corroborating
+    title: Mongo | Dungeon Crawler Carl Wiki | Fandom
+    url: https://dungeon-crawler-carl.fandom.com/wiki/Mongo
+  - id: src-manatoast-fang-caps
+    kind: fan-compendium
+    trust: corroborating
+    title: Speed and Strength Fang Caps | Mana Toast Media
+    url: https://manatoastmedia.com/dcc-speed-strength-fang-caps/
+  - id: src-fandom-mongoliensis
+    kind: wiki
+    trust: corroborating
+    title: Mongoliensis | Dungeon Crawler Carl Wiki | Fandom
+    url: https://dungeon-crawler-carl.fandom.com/wiki/Mongoliensis
+claims:
+  - id: F5-EQP-001
+    domain: equipment
+    kind: event
+    claim:
+      summary: Carl equips the Enchanted Toe Ring of the Leprous Bandit on his left pinky toe on Floor 5.
+      detail: "concept: equipment-lifecycle | owner: carl | inventoryHolder: none | equippedOn: carl | slot: FEET (left pinky toe) | triggeredBy: achievement:Smushed for Daddy (Platinum Spicy Box) | delivery: delivered-hud-notice | kind: achievement | severity: info | Carl equips his second toe ring, gaining Sticky Feet (barefoot wall/ceiling walking) and Super Spreader (hourly debuff copying)."
+    evidence:
+      - sourceId: src-fandom-leprous-bandit
+        locator:
+          book: 4
+        relationship: supports
+        confidence: confirmed
+      - sourceId: src-fandom-carl-f5
+        locator:
+          book: 4
+        relationship: corroborates
+        confidence: confirmed
+    unknowns:
+      - exact_chapter_unstated
+      - verbatim_notice_text_unrecorded
+  - id: F5-EQP-002
+    domain: equipment
+    kind: event
+    claim:
+      summary: Carl upgrades his Enchanted War Gauntlet of the Exalted Grull in Book 4 Ch. 13 using a Platinum Sharpening Stone.
+      detail: "concept: equipment-lifecycle | owner: carl | inventoryHolder: none | equippedOn: carl | slot: WRISTS (right wrist) / WEAPON | triggeredBy: quest:Squeeze out the Juice Box (Platinum Sharpening Stone) | delivery: delivered-hud-notice | kind: progression | severity: info | Upgrading the War Gauntlet boosts it to +4 STR (fist mode), +2 DEX, +2 Iron Punch, +1 Powerful Strike, 2% Stun, and +(2 x current level)% damage to all attacks."
+    evidence:
+      - sourceId: src-fandom-war-gauntlet
+        locator:
+          book: 4
+          chapter: 13
+        relationship: supports
+        confidence: confirmed
+      - sourceId: src-fandom-sharpening-stone
+        locator:
+          book: 4
+          chapter: 13
+        relationship: corroborates
+        confidence: confirmed
+  - id: F5-EQP-003
+    domain: equipment
+    kind: event
+    claim:
+      summary: "Carl equips the Enchanted Anarchist's Battle Rattle, replacing his Earth leather jacket, and Katia sews on the Fleeting Earth Upgrade Patch."
+      detail: "concept: equipment-lifecycle | owner: carl | inventoryHolder: none | equippedOn: carl | slot: CHEST / JACKET | triggeredBy: achievement:Soft Vore (Platinum Spicy Box) | delivery: delivered-hud-notice | kind: achievement | severity: info | Replacing his melted Earth leather jacket, the Battle Rattle (+1 all base stats, +50% thrown explosive range/accuracy) gains the Fleeting Earth Upgrade Patch (+5% STR, cloud-attack immunity, lifting jacket to +2 all base stats)."
+    evidence:
+      - sourceId: src-fandom-battle-rattle
+        locator:
+          book: 4
+        relationship: supports
+        confidence: confirmed
+      - sourceId: src-fandom-earth-patch
+        locator:
+          book: 4
+        relationship: corroborates
+        confidence: confirmed
+    unknowns:
+      - exact_chapter_unstated
+      - verbatim_notice_text_unrecorded
+  - id: F5-EQP-004
+    domain: equipment
+    kind: event
+    claim:
+      summary: Carl acquires and attaches the Enchanted Xistera Extension Slot from the Open Intellect Pacifist Action Network on Floor 5.
+      detail: "concept: equipment-lifecycle | owner: carl | inventoryHolder: none | equippedOn: carl | slot: WEAPON ATTACHMENT (Xistera) | triggeredBy: sponsor:Open Intellect Pacifist Action Network | delivery: delivered-hud-notice | kind: reward | severity: info | The glowing wicker extension prevents Xistera retraction while attached, launches Samantha 500m x Strength, and recalls her when detached."
+    evidence:
+      - sourceId: src-fandom-xistera
+        locator:
+          book: 4
+        relationship: supports
+        confidence: confirmed
+    unknowns:
+      - verbatim_notice_text_unrecorded
+  - id: F5-EQP-005
+    domain: equipment
+    kind: event
+    claim:
+      summary: "Carl equips Drakea's Enchanted Kerchief of Disorder in his HEAD/face-mask slot in Book 4 Ch. 28 because his Nightgaunt Cloak occupies his NECK slot."
+      detail: "concept: equipment-lifecycle | owner: carl | inventoryHolder: none | equippedOn: carl | slot: HEAD (face mask) | triggeredBy: loot:Gold Boss Box (Lusca) | delivery: delivered-hud-notice | kind: reward | severity: info | Forced off the neck slot by his Nightgaunt Cloak, Carl wears the kerchief as a face mask (+5 Detect Trap, mana-free Level 15 Tripper Spell, Remote Detonator Benefit)."
+    evidence:
+      - sourceId: src-fandom-kerchief
+        locator:
+          book: 4
+          chapter: 28
+        relationship: supports
+        confidence: confirmed
+      - sourceId: src-fandom-carl-f5
+        locator:
+          book: 4
+        relationship: corroborates
+        confidence: confirmed
+    unknowns:
+      - verbatim_notice_text_unrecorded
+  - id: F5-EQP-006
+    domain: inventory
+    kind: event
+    claim:
+      summary: Carl acquires a Ring of Water Breathing in Book 4 Ch. 28 and keeps it unequipped in inventory through Floor 7.
+      detail: "concept: equipment-lifecycle | owner: carl | inventoryHolder: carl | equippedOn: none | slot: RING (unequipped) | triggeredBy: loot:Floor 5 Loot | delivery: delivered-hud-notice | kind: reward | severity: info | Carl stores the Ring of Water Breathing (-1 CHA, gills, slimy skin) unequipped in inventory."
+    evidence:
+      - sourceId: src-fandom-water-breathing
+        locator:
+          book: 4
+          chapter: 28
+        relationship: supports
+        confidence: confirmed
+    unknowns:
+      - verbatim_notice_text_unrecorded
+  - id: F5-EQP-007
+    domain: equipment
+    kind: event
+    claim:
+      summary: "Carl loots and equips a third Silver Ring of +2 STR and Rockard's Ring of Sniping from Quan Ch's severed arm in Book 4 Ch. 31-32."
+      detail: "concept: equipment-lifecycle | owner: carl | inventoryHolder: none | equippedOn: carl | slot: RING (HANDS, unspecified fingers) | triggeredBy: loot:Quan Ch's severed arm (Get Orthrus) | delivery: delivered-hud-notice | kind: reward | severity: info | Carl equips his 5th and 6th finger rings: a third Silver Ring of +2 STR and Rockard's Ring of Sniping (Ripe and Loaded map-marking effects)."
+    evidence:
+      - sourceId: src-fandom-rockard
+        locator:
+          book: 4
+          chapter: 31
+        relationship: supports
+        confidence: confirmed
+      - sourceId: src-fandom-silver-ring
+        locator:
+          book: 4
+          chapter: 31
+        relationship: corroborates
+        confidence: confirmed
+    unknowns:
+      - exact_finger_assignment_unstated
+      - verbatim_notice_text_unrecorded
+  - id: F5-PETG-001
+    domain: pet
+    kind: event
+    claim:
+      summary: Mongo equips a second pair of enchanted teeth caps (+15% movement speed, +15% Strength) on Floor 5.
+      detail: "concept: pet-gear | owner: donut | inventoryHolder: none-equipped-on-pet | equippedOn: mongo | slot: PET_TEETH (pair 2 of 6 max) | delivery: timeline-event-only-unestablished | Utilizing Mongoliensis's species capacity for up to 6 pairs of teeth caps, Mongo equips a second pair granting +15% movement speed and +15% Strength through Floor 7."
+    evidence:
+      - sourceId: src-manatoast-fang-caps
+        locator:
+          book: 4
+        relationship: supports
+        confidence: corroborated
+      - sourceId: src-fandom-mongo
+        locator:
+          book: 4
+        relationship: corroborates
+        confidence: corroborated
+      - sourceId: src-fandom-mongoliensis
+        locator:
+          book: 4
+        relationship: context
+        confidence: confirmed
+    unknowns:
+      - notification_delivery_unestablished
+      - exact_acquisition_chapter_and_source_unstated
+  - id: F5-CONS-001
+    domain: inventory
+    kind: event
+    claim:
+      summary: Carl consumes the short-shelf-life Platinum Sharpening Stone in Book 4 Ch. 13 and the Tome of Ping Spell on Floor 5.
+      detail: "concept: consumable-ticket-lifecycle | owner: carl | inventoryHolder: consumed | equippedOn: none | slot: unstated | triggeredBy: quest:Squeeze out the Juice Box (Platinum Quest Box) | delivery: delivered-hud-notice | kind: progression | severity: info | Carl consumes the Platinum Sharpening Stone in Ch. 13 to upgrade his War Gauntlet and reads the Tome of Ping Spell on Floor 5 to gain the Ping spell."
+    evidence:
+      - sourceId: src-fandom-sharpening-stone
+        locator:
+          book: 4
+          chapter: 13
+        relationship: supports
+        confidence: confirmed
+      - sourceId: src-fandom-carl-f5
+        locator:
+          book: 4
+        relationship: corroborates
+        confidence: corroborated
+    unknowns:
+      - verbatim_notice_text_unrecorded

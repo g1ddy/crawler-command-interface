@@ -1,0 +1,87 @@
+schemaVersion: crawler-research/v1
+storyId: dcc
+floor: 2
+sources:
+  - id: src-fandom-bigboi
+    kind: wiki
+    trust: corroborating
+    title: Enchanted BigBoi Boxers | Dungeon Crawler Carl Wiki | Fandom
+    url: https://dungeon-crawler-carl.fandom.com/wiki/Enchanted_BigBoi_Boxers
+  - id: src-fandom-carl-f2
+    kind: wiki
+    trust: corroborating
+    title: Carl/Floor 2 | Dungeon Crawler Carl Wiki | Fandom
+    url: https://dungeon-crawler-carl.fandom.com/wiki/Carl/Floor_2
+  - id: src-fandom-fireball
+    kind: wiki
+    trust: corroborating
+    title: Fireball or Custard? | Dungeon Crawler Carl Wiki | Fandom
+    url: https://dungeon-crawler-carl.fandom.com/wiki/Fireball_or_Custard%3F
+  - id: src-fandom-mongo
+    kind: wiki
+    trust: corroborating
+    title: Mongo | Dungeon Crawler Carl Wiki | Fandom
+    url: https://dungeon-crawler-carl.fandom.com/wiki/Mongo
+  - id: src-cookbook-b1
+    kind: fan-compendium
+    trust: corroborating
+    title: "Book 1 Recap | The Crawler's Cookbook"
+    url: https://crawlerscookbook.com/recaps/book-1/
+claims:
+  - id: F2-EQP-001
+    domain: equipment
+    kind: event
+    claim:
+      summary: Carl equips the Enchanted BigBoi Boxers in Book 1 Ch. 31, replacing his Earth boxers.
+      detail: "concept: equipment-lifecycle | owner: carl | inventoryHolder: none | equippedOn: carl | slot: LEGS | triggeredBy: loot:Bronze Boss Box (Krakaren Clone) | manifestRef: evt-f2-bigboi-boxers | delivery: delivered-hud-notice | kind: reward | severity: info | Carl swaps out his scorched Earth boxers for the Enchanted BigBoi Boxers (+2 CON, mana-free Level 15 Protective Shell on a 30-hour cooldown)."
+    evidence:
+      - sourceId: src-fandom-bigboi
+        locator:
+          book: 1
+          chapter: 31
+        relationship: supports
+        confidence: confirmed
+      - sourceId: src-fandom-carl-f2
+        locator:
+          book: 1
+          chapter: 31
+        relationship: corroborates
+        confidence: confirmed
+    unknowns:
+      - verbatim_notice_text_unrecorded
+  - id: F2-CONS-001
+    domain: inventory
+    kind: event
+    claim:
+      summary: Carl acquires the 5-charge Fireball or Custard? Lottery Ticket in Book 1 Ch. 39.
+      detail: "concept: consumable-ticket-lifecycle | owner: carl | inventoryHolder: carl | equippedOn: none | slot: unstated | triggeredBy: achievement:Like a Moth to the Flame (Platinum Lucky Bastard Box) | delivery: delivered-hud-notice | kind: reward | severity: info | Carl receives the Fireball or Custard? scratch-off lottery ticket containing 5 scratch spots."
+    evidence:
+      - sourceId: src-fandom-fireball
+        locator:
+          book: 1
+          chapter: 39
+        relationship: supports
+        confidence: confirmed
+    unknowns:
+      - verbatim_notice_text_unrecorded
+  - id: F2-CONS-002
+    domain: inventory
+    kind: event
+    claim:
+      summary: The party uses the single-use Pet Reward Room Cage Key in Book 1 Ch. 46 to release Mongo.
+      detail: "concept: consumable-ticket-lifecycle | owner: party | inventoryHolder: consumed | equippedOn: none | slot: unstated | triggeredBy: achievement:Menagerie! | delivery: timeline-event-only-unestablished | The room-scoped cage key opens 1 of 10 cages in the Second Floor pet reward room, releasing Mongo."
+    evidence:
+      - sourceId: src-fandom-mongo
+        locator:
+          book: 1
+          chapter: 46
+        relationship: supports
+        confidence: confirmed
+      - sourceId: src-cookbook-b1
+        locator:
+          book: 1
+          chapter: 46
+        relationship: corroborates
+        confidence: confirmed
+    unknowns:
+      - notification_delivery_unestablished

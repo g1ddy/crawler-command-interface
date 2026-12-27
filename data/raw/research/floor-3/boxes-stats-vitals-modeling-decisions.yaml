@@ -1,0 +1,153 @@
+schemaVersion: crawler-modeling/v1
+decisions:
+  - claimId: F3-BOX-001
+    disposition: ledger_only
+    rationale: "Retained in Floor 3 boxes-stats-vitals research ledger as canon provenance without duplicating or over-specifying runtime events."
+  - claimId: F3-BOX-002
+    disposition: ledger_only
+    rationale: "Retained in Floor 3 boxes-stats-vitals research ledger as canon provenance without duplicating or over-specifying runtime events."
+  - claimId: F3-BOX-003
+    disposition: ledger_only
+    rationale: "Retained in Floor 3 boxes-stats-vitals research ledger as canon provenance without duplicating or over-specifying runtime events."
+  - claimId: F3-BOX-004
+    disposition: ledger_only
+    rationale: "Retained in Floor 3 boxes-stats-vitals research ledger as canon provenance without duplicating or over-specifying runtime events."
+  - claimId: F3-BOX-005
+    disposition: ledger_only
+    rationale: "Retained in Floor 3 boxes-stats-vitals research ledger as canon provenance without duplicating or over-specifying runtime events."
+  - claimId: F3-BOX-006
+    disposition: ledger_only
+    rationale: "Retained in Floor 3 boxes-stats-vitals research ledger as canon provenance without duplicating or over-specifying runtime events."
+  - claimId: F3-BOX-007
+    disposition: ledger_only
+    rationale: "Retained in Floor 3 boxes-stats-vitals research ledger as canon provenance without duplicating or over-specifying runtime events."
+  - claimId: F3-BOX-008
+    disposition: promote
+    target:
+      domain: inventory
+      concept: ItemDiscarded
+    rationale: "Already authored as evt-f3-fan-box-carl-opened (Ch. 17)."
+  - claimId: F3-BOX-009
+    disposition: ledger_only
+    rationale: "Retained in Floor 3 boxes-stats-vitals research ledger as canon provenance without duplicating or over-specifying runtime events."
+  - claimId: F3-BOX-010
+    disposition: ledger_only
+    rationale: "Retained in Floor 3 boxes-stats-vitals research ledger as canon provenance without duplicating or over-specifying runtime events."
+  - claimId: F3-BOX-011
+    disposition: promote
+    target:
+      domain: inventory
+      concept: ItemDiscarded
+    rationale: "Already authored as evt-f3-fan-box-donut-opened (Ch. 17)."
+  - claimId: F3-BOX-012
+    disposition: ledger_only
+    rationale: "Retained in Floor 3 boxes-stats-vitals research ledger as canon provenance without duplicating or over-specifying runtime events."
+  - claimId: F3-BOX-013
+    disposition: ledger_only
+    rationale: "Retained in Floor 3 boxes-stats-vitals research ledger as canon provenance without duplicating or over-specifying runtime events."
+  - claimId: F3-BOX-014
+    disposition: ledger_only
+    rationale: "Retained in Floor 3 boxes-stats-vitals research ledger as canon provenance without duplicating or over-specifying runtime events."
+  - claimId: F3-BOX-015
+    disposition: ledger_only
+    rationale: "Retained in Floor 3 boxes-stats-vitals research ledger as canon provenance without duplicating or over-specifying runtime events."
+  - claimId: F3-BOX-016
+    disposition: ledger_only
+    rationale: "Retained in Floor 3 boxes-stats-vitals research ledger as canon provenance without duplicating or over-specifying runtime events."
+  - claimId: F3-BOX-017
+    disposition: ledger_only
+    rationale: "Retained in Floor 3 boxes-stats-vitals research ledger as canon provenance without duplicating or over-specifying runtime events."
+  - claimId: F3-BOX-018
+    disposition: ledger_only
+    rationale: "Retained in Floor 3 boxes-stats-vitals research ledger as canon provenance without duplicating or over-specifying runtime events."
+  - claimId: F3-BOX-019
+    disposition: ledger_only
+    rationale: "Retained in Floor 3 boxes-stats-vitals research ledger as canon provenance without duplicating or over-specifying runtime events."
+  - claimId: F3-BOX-020
+    disposition: promote
+    target:
+      domain: inventory
+      concept: ItemAcquired
+    rationale: "Promoted as evt-f3-platinum-tyrant-box-awarded linked via causationId to evt-f3-achievement-ultimate-extreme-power."
+  - claimId: F3-BOX-021
+    disposition: ledger_only
+    rationale: "Retained in Floor 3 boxes-stats-vitals research ledger as canon provenance without duplicating or over-specifying runtime events."
+  - claimId: F3-BOX-022
+    disposition: ledger_only
+    rationale: "Retained in Floor 3 boxes-stats-vitals research ledger as canon provenance without duplicating or over-specifying runtime events."
+  - claimId: F3-BOX-023
+    disposition: ledger_only
+    rationale: "Retained in Floor 3 boxes-stats-vitals research ledger as canon provenance without duplicating or over-specifying runtime events."
+  - claimId: F3-BOX-024
+    disposition: ledger_only
+    rationale: "Retained in Floor 3 boxes-stats-vitals research ledger as canon provenance without duplicating or over-specifying runtime events."
+  - claimId: F3-BOX-025
+    disposition: ledger_only
+    rationale: "Retained in Floor 3 boxes-stats-vitals research ledger as canon provenance without duplicating or over-specifying runtime events."
+  - claimId: F3-STAT-001
+    disposition: ledger_only
+    rationale: "Retained in Floor 3 boxes-stats-vitals research ledger as canon provenance without duplicating or over-specifying runtime events."
+  - claimId: F3-STAT-002
+    disposition: ledger_only
+    rationale: "Retained in Floor 3 boxes-stats-vitals research ledger as canon provenance without duplicating or over-specifying runtime events."
+  - claimId: F3-STAT-003
+    disposition: promote
+    target:
+      domain: crawler
+      concept: crawler-attributes
+    rationale: "Promoted as obs-f3-carl-attributes-race-class anchored to evt-f3-carl-race-class-selected."
+  - claimId: F3-STAT-004
+    disposition: ledger_only
+    rationale: "Retained in Floor 3 boxes-stats-vitals research ledger as canon provenance without duplicating or over-specifying runtime events."
+  - claimId: F3-STAT-005
+    disposition: ledger_only
+    rationale: "Retained in Floor 3 boxes-stats-vitals research ledger as canon provenance without duplicating or over-specifying runtime events."
+  - claimId: F3-STAT-006
+    disposition: ledger_only
+    rationale: "Retained in Floor 3 boxes-stats-vitals research ledger as canon provenance without duplicating or over-specifying runtime events."
+  - claimId: F3-STAT-007
+    disposition: ledger_only
+    rationale: "Retained in Floor 3 boxes-stats-vitals research ledger as canon provenance without duplicating or over-specifying runtime events."
+  - claimId: F3-STAT-008
+    disposition: ledger_only
+    rationale: "Retained in Floor 3 boxes-stats-vitals research ledger as canon provenance without duplicating or over-specifying runtime events."
+  - claimId: F3-STAT-009
+    disposition: ledger_only
+    rationale: "Retained in Floor 3 boxes-stats-vitals research ledger as canon provenance without duplicating or over-specifying runtime events."
+  - claimId: F3-STAT-010
+    disposition: promote
+    target:
+      domain: crawler
+      concept: crawler-attributes
+    rationale: "Promoted as obs-f3-carl-attributes-level-18 anchored to evt-f3-achievement-one-quadrillion-views."
+  - claimId: F3-STAT-011
+    disposition: ledger_only
+    rationale: "Retained in Floor 3 boxes-stats-vitals research ledger as canon provenance without duplicating or over-specifying runtime events."
+  - claimId: F3-STAT-012
+    disposition: ledger_only
+    rationale: "Retained in Floor 3 boxes-stats-vitals research ledger as canon provenance without duplicating or over-specifying runtime events."
+  - claimId: F3-STAT-013
+    disposition: promote
+    target:
+      domain: crawler
+      concept: crawler-attributes
+    observationMapping:
+      kind: crawler-attributes
+      anchor:
+        kind: event-id
+        eventId: evt-f3-carl-level-27
+      payload:
+        attributes:
+          Strength: 23
+          Dexterity: 10
+          Constitution: 12
+          Intelligence: 5
+          Charisma: 25
+        availableAttributePoints: 24
+    rationale: "Promoted as obs-f3-carl-attributes-level-27 anchored to evt-f3-carl-level-27 with 24 availableAttributePoints."
+  - claimId: F3-STAT-014
+    disposition: ledger_only
+    rationale: "Retained in Floor 3 boxes-stats-vitals research ledger as canon provenance without duplicating or over-specifying runtime events."
+  - claimId: F3-STAT-015
+    disposition: ledger_only
+    rationale: "Retained in Floor 3 boxes-stats-vitals research ledger as canon provenance without duplicating or over-specifying runtime events."

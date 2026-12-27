@@ -367,10 +367,19 @@ test("presentation exposes allocation eligibility independently of live mode", (
   assert.equal(c2.availablePoints, 0);
   assert.equal(c2.canAllocatePoints, false);
 
-  // observed positive value
+  // observed positive value with causal balance
   const c3 = deriveCrawlerPresentation(baseState, positivePointsObs);
   assert.equal(c3.availablePoints, 3);
   assert.equal(c3.canAllocatePoints, true);
+
+  // observed positive value without causal balance (read-only snapshot)
+  const observationOnlyState = {
+    ...baseState,
+    crawler: { ...baseState.crawler, availableAttributePoints: undefined },
+  };
+  const c4 = deriveCrawlerPresentation(observationOnlyState, positivePointsObs);
+  assert.equal(c4.availablePoints, 3);
+  assert.equal(c4.canAllocatePoints, false);
 });
 
 test("unestablished crawler has no shared attributes evidence", () => {

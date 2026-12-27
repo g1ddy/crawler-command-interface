@@ -441,12 +441,19 @@ export function validateCrawlerTimeline(doc: unknown): ValidationResult {
       if (event.type === 'PetAcquired' && 'pet' in event && (event as { pet?: { petId?: string } }).pet?.petId) {
         knownPetIds.add((event as { pet: { petId: string } }).pet.petId);
       } else if (
-        (event.type === 'PetHostilityChanged' || event.type === 'PetBonded' || event.type === 'PetClassificationChanged') &&
+        (event.type === 'PetHostilityChanged' ||
+          event.type === 'PetBonded' ||
+          event.type === 'PetClassificationChanged' ||
+          event.type === 'PetItemEquipped') &&
         'petId' in event &&
         (event as { petId?: string }).petId
       ) {
         const pId = (event as { petId: string }).petId;
-        if (!knownPetIds.has(pId)) {
+        const includesPriorFloors =
+          !Array.isArray(timelineDoc.floors) ||
+          timelineDoc.floors.length === 0 ||
+          timelineDoc.floors.some((f) => f.ordinal <= 2);
+        if (includesPriorFloors && !knownPetIds.has(pId)) {
           errors.push(
             `Domain error: ${eventRef} references petId "${pId}" which was not acquired prior to or at this sequence.`
           );

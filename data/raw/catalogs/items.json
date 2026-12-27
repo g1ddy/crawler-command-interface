@@ -208,7 +208,8 @@
     "name": "Xistera",
     "category": "weapon",
     "persistent": true,
-    "description": "A Cesta Punta scoop weapon unlocked from Fan Boxes."
+    "description": "A Cesta Punta scoop weapon unlocked from Fan Boxes.",
+    "slot": "SPECIAL"
   },
   {
     "id": "item-kimaris-figure",
@@ -350,5 +351,12 @@
     "slot": "NECK",
     "rarity": "celestial",
     "description": "A Celestial-tier cloak obtained by Quan Ch upon opening his Celestial Quest Box."
+  },
+  {
+    "id": "item-platinum-tyrant-box",
+    "name": "Platinum Tyrant's Box",
+    "category": "box",
+    "rarity": "legendary",
+    "description": "Awarded to Carl upon unlocking Ultimate Extreme Power! after inheriting the town Magistrate title on Floor 3."
   }
 ]

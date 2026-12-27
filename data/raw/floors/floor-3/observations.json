@@ -280,5 +280,75 @@
         "confidence": "corroborated"
       }
     ]
+  },
+  {
+    "id": "obs-f3-carl-attributes-race-class",
+    "kind": "crawler-attributes",
+    "eventId": "evt-f3-carl-race-class-selected",
+    "attributes": {
+      "Strength": 10,
+      "Dexterity": 10,
+      "Constitution": 10,
+      "Intelligence": 5,
+      "Charisma": 25
+    },
+    "note": "Post-Primal & Compensated Anarchist selection plus 36-point allocation at Level 13 (F3-STAT-003).",
+    "evidence": [
+      {
+        "sourceId": "src-fandom-carl-f3",
+        "locator": {
+          "book": 2,
+          "section": "Stats"
+        },
+        "confidence": "confirmed"
+      }
+    ]
+  },
+  {
+    "id": "obs-f3-carl-attributes-level-18",
+    "kind": "crawler-attributes",
+    "eventId": "evt-f3-achievement-one-quadrillion-views",
+    "attributes": {
+      "Strength": 23,
+      "Dexterity": 10,
+      "Constitution": 12,
+      "Intelligence": 5,
+      "Charisma": 25
+    },
+    "note": "Carl base attributes at Level 18 after allocating +10 STR and +2 CON (gear-modified STR 30/33, CON 24, DEX 15/16, INT 10; F3-STAT-010).",
+    "evidence": [
+      {
+        "sourceId": "src-fandom-carl-f3",
+        "locator": {
+          "book": 2,
+          "section": "Stats"
+        },
+        "confidence": "confirmed"
+      }
+    ]
+  },
+  {
+    "id": "obs-f3-carl-attributes-level-27",
+    "kind": "crawler-attributes",
+    "eventId": "evt-f3-carl-level-27",
+    "attributes": {
+      "Strength": 23,
+      "Dexterity": 10,
+      "Constitution": 12,
+      "Intelligence": 5,
+      "Charisma": 25
+    },
+    "availableAttributePoints": 24,
+    "note": "Carl end-of-Floor-3 base attributes at Level 27 with 24 unallocated stat points (gear-modified STR 30/33, INT 10, CON 24, DEX 15/16; F3-STAT-013).",
+    "evidence": [
+      {
+        "sourceId": "src-fandom-carl-f3",
+        "locator": {
+          "book": 2,
+          "section": "Stats"
+        },
+        "confidence": "confirmed"
+      }
+    ]
   }
 ]

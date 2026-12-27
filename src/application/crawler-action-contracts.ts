@@ -16,5 +16,5 @@ export interface InventoryActions {
 export interface SkillActions { assignHotlistSlot(slot: number, skillId: string): ActionResult; }
 export interface ApplicationActions { crawler: CrawlerActions; inventory: InventoryActions; skills: SkillActions; }
 
-export const EQUIPMENT_SLOTS = ["HEAD", "FACE", "NECK", "TORSO", "WRISTS", "RING", "WAIST", "LEGS", "FEET", "SPECIAL"] as const;
+export const EQUIPMENT_SLOTS = ["HEAD", "FACE", "NECK", "TORSO", "WRISTS", "RING", "WAIST", "LEGS", "KNEES", "FEET", "SPECIAL"] as const;
 export type EquipmentSlot = typeof EQUIPMENT_SLOTS[number];

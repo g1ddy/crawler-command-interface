@@ -1,0 +1,157 @@
+schemaVersion: crawler-research/v1
+storyId: dcc
+floor: 6
+sources:
+  - id: src-fandom-carl-f6
+    kind: wiki
+    trust: corroborating
+    title: Carl/Floor 6 | Dungeon Crawler Carl Wiki | Fandom
+    url: https://dungeon-crawler-carl.fandom.com/wiki/Carl/Floor_6
+  - id: src-fandom-divine-suffering
+    kind: wiki
+    trust: corroborating
+    title: "Enchanted Night Wyrm's Ring of Divine Suffering | Dungeon Crawler Carl Wiki | Fandom"
+    url: https://dungeon-crawler-carl.fandom.com/wiki/Enchanted_Night_Wyrm%27s_Ring_of_Divine_Suffering
+  - id: src-fandom-battle-rattle
+    kind: wiki
+    trust: corroborating
+    title: "Enchanted Anarchist's Battle Rattle | Dungeon Crawler Carl Wiki | Fandom"
+    url: https://dungeon-crawler-carl.fandom.com/wiki/Enchanted_Anarchist%27s_Battle_Rattle
+  - id: src-fandom-skyfowl-patch
+    kind: wiki
+    trust: corroborating
+    title: Skyfowl Upgrade Patch | Dungeon Crawler Carl Wiki | Fandom
+    url: https://dungeon-crawler-carl.fandom.com/wiki/Skyfowl_Upgrade_Patch
+  - id: src-fandom-bomb-patch
+    kind: wiki
+    trust: corroborating
+    title: Bomb Upgrade Patch | Dungeon Crawler Carl Wiki | Fandom
+    url: https://dungeon-crawler-carl.fandom.com/wiki/Bomb_Upgrade_Patch
+  - id: src-fandom-midnight-patch
+    kind: wiki
+    trust: corroborating
+    title: Midnight Epicure Upgrade Patch | Dungeon Crawler Carl Wiki | Fandom
+    url: https://dungeon-crawler-carl.fandom.com/wiki/Midnight_Epicure_Upgrade_Patch
+  - id: src-fandom-necklace
+    kind: wiki
+    trust: corroborating
+    title: Enchanted Necklace of Haute Bourgeoisie | Dungeon Crawler Carl Wiki | Fandom
+    url: https://dungeon-crawler-carl.fandom.com/wiki/Enchanted_Necklace_of_Haute_Bourgeoisie
+  - id: src-fandom-mongoliensis
+    kind: wiki
+    trust: corroborating
+    title: Mongoliensis | Dungeon Crawler Carl Wiki | Fandom
+    url: https://dungeon-crawler-carl.fandom.com/wiki/Mongoliensis
+claims:
+  - id: F6-EQP-001
+    domain: equipment
+    kind: event
+    claim:
+      summary: "Carl re-equips the Enchanted Night Wyrm's Ring of Divine Suffering for Floor 6, bringing him to 7 active finger rings."
+      detail: "concept: equipment-lifecycle | owner: carl | inventoryHolder: none | equippedOn: carl | slot: RING (HANDS, unspecified finger) | delivery: viewer-broadcast | After holding the ring up on broadcast at the end of Floor 5 to bait hunters, Carl re-equips it for Floor 6 and actively uses Marked for Death."
+    evidence:
+      - sourceId: src-fandom-divine-suffering
+        locator:
+          book: 5
+        relationship: supports
+        confidence: confirmed
+      - sourceId: src-fandom-carl-f6
+        locator:
+          book: 5
+        relationship: corroborates
+        confidence: confirmed
+    unknowns:
+      - exact_finger_assignment_unstated
+  - id: F6-EQP-002
+    domain: equipment
+    kind: event
+    claim:
+      summary: "Katia Grim sews the Fleeting Skyfowl and Bomb Upgrade Patches onto Carl's Battle Rattle in Book 5 Ch. 36."
+      detail: "concept: equipment-lifecycle | owner: carl | inventoryHolder: none | equippedOn: carl | slot: CHEST / JACKET (Battle Rattle) | triggeredBy: achievement:That's not how you use arrows, dumbass & This Little Piggy Made a Boom Boom! | delivery: delivered-hud-notice | kind: achievement | severity: info | Affixing the Skyfowl (+5% DEX, +5% ranged projectile damage) and Bomb (+11% CON, +6% explosive damage, +2 Dangerous Explosives Handling, +15% Spider Reaper Minion discount) patches upgrades the Battle Rattle."
+    evidence:
+      - sourceId: src-fandom-skyfowl-patch
+        locator:
+          book: 5
+          chapter: 36
+        relationship: supports
+        confidence: confirmed
+      - sourceId: src-fandom-bomb-patch
+        locator:
+          book: 5
+          chapter: 36
+        relationship: supports
+        confidence: confirmed
+      - sourceId: src-fandom-battle-rattle
+        locator:
+          book: 5
+          chapter: 36
+        relationship: corroborates
+        confidence: confirmed
+    unknowns:
+      - verbatim_notice_text_unrecorded
+  - id: F6-EQP-003
+    domain: equipment
+    kind: event
+    claim:
+      summary: Carl sews the Fleeting Midnight Epicure Upgrade Patch onto his Battle Rattle on Floor 6, raising the jacket to +5 all base stats.
+      detail: "concept: equipment-lifecycle | owner: carl | inventoryHolder: none | equippedOn: carl | slot: CHEST / JACKET (Battle Rattle) | triggeredBy: sponsor:the Plenty (Gold Benefactor Box) | delivery: delivered-hud-notice | kind: reward | severity: info | Carl sews the Midnight Epicure patch (Vampirism/Lycanthropy protection, +25% magical damage vs sapient undead) onto his Battle Rattle, bringing it to 4 patches and +5 to all five base stats."
+    evidence:
+      - sourceId: src-fandom-midnight-patch
+        locator:
+          book: 5
+        relationship: supports
+        confidence: confirmed
+      - sourceId: src-fandom-battle-rattle
+        locator:
+          book: 5
+        relationship: corroborates
+        confidence: confirmed
+    unknowns:
+      - exact_chapter_unstated
+      - verbatim_notice_text_unrecorded
+  - id: F6-EQP-004
+    domain: equipment
+    kind: event
+    claim:
+      summary: Carl embeds an Amethyst into his Enchanted Necklace of Haute Bourgeoisie on Floor 6, raising its Dexterity bonus to +8.
+      detail: "concept: equipment-lifecycle | owner: carl | inventoryHolder: none | equippedOn: carl | slot: NECK | triggeredBy: loot:Tyrant's Box (Amethyst) | delivery: delivered-hud-notice | kind: progression | severity: info | Embedding the Amethyst adds +3 DEX to the necklace's existing +5 DEX from the Poor Sapphire, for +8 DEX total."
+    evidence:
+      - sourceId: src-fandom-necklace
+        locator:
+          book: 5
+        relationship: supports
+        confidence: confirmed
+      - sourceId: src-fandom-carl-f6
+        locator:
+          book: 5
+        relationship: corroborates
+        confidence: confirmed
+    unknowns:
+      - exact_chapter_unstated
+      - verbatim_notice_text_unrecorded
+  - id: F6-CONS-001
+    domain: inventory
+    kind: event
+    claim:
+      summary: "Carl transfers Pawna's Tears to Donut on Floor 6, and Donut consumes it to max Laundry Day to Level 15."
+      detail: "concept: consumable-ticket-lifecycle | owner: donut | inventoryHolder: consumed | equippedOn: none | slot: unstated | delivery: non-carl-recipient | Held unused through Floor 5, Pawna's Tears is transferred to Donut and consumed during Floor 6's final battle to max out Laundry Day to Level 15."
+    evidence:
+      - sourceId: src-fandom-carl-f6
+        locator:
+          book: 5
+        relationship: supports
+        confidence: confirmed
+    unknowns:
+      - exact_acquisition_floor_disputed_between_floor_4_and_floor_5
+  - id: F6-CONS-002
+    domain: inventory
+    kind: event
+    claim:
+      summary: Donut consumes a Charm Animal Potion on Floor 6 to temporarily charm the Level 60 Mongoliensis alpha Kiwi and her pack.
+      detail: "concept: consumable-ticket-lifecycle | owner: donut | inventoryHolder: consumed | equippedOn: none | slot: unstated | delivery: non-carl-recipient | Donut uses a Charm Animal Potion to temporarily charm Kiwi and her pack as minions; no equipped pet gear is recorded for Kiwi."
+    evidence:
+      - sourceId: src-fandom-mongoliensis
+        locator:
+          book: 5
+        relationship: supports
+        confidence: confirmed

@@ -538,7 +538,8 @@
       "quantity": {
         "known": true,
         "value": 1
-      }
+      },
+      "owner": "donut"
     },
     "summary": "Princess Donut loots the Enchanted Anklet of the Fallen Oak from Grace Bautista's corpse.",
     "evidence": [
@@ -550,19 +551,19 @@
   },
   {
     "id": "evt-f3-big-top-tickets-looted",
-    "type": "ItemAcquired",
+    "type": "ItemQuantityChanged",
     "position": {
       "floor": 3,
       "book": 2,
       "chapter": 6
     },
-    "item": {
-      "instanceId": "inst-f3-big-top-tickets-looted",
-      "itemId": "item-big-top-ticket",
-      "quantity": {
-        "known": false
-      }
+    "itemInstanceId": "inst-f3-big-top-ticket",
+    "delta": 1,
+    "quantity": {
+      "known": false,
+      "minimum": 2
     },
+    "reason": "looted",
     "summary": "Carl loots additional Big Top Tickets from dead clown sentries.",
     "evidence": [
       {
@@ -674,6 +675,32 @@
     "evidence": [
       {
         "sourceId": "src-parapith-ch-sums",
+        "confidence": "confirmed"
+      }
+    ]
+  },
+  {
+    "id": "evt-f3-big-top-ticket-used",
+    "type": "ItemConsumed",
+    "position": {
+      "floor": 3,
+      "book": 2,
+      "chapter": 9
+    },
+    "itemInstanceId": "inst-f3-big-top-ticket",
+    "quantity": {
+      "known": true,
+      "value": 1
+    },
+    "outcome": "Carl spends 1 Big Top Ticket for safe-passage admission past Clammy the Clown into the Big Top.",
+    "summary": "Carl uses 1 Big Top Ticket to gain safe-passage admission past Clammy the Clown into the Big Top.",
+    "evidence": [
+      {
+        "sourceId": "src-abooklovers-summary",
+        "locator": {
+          "book": 2,
+          "chapter": 9
+        },
         "confidence": "confirmed"
       }
     ]
@@ -839,6 +866,28 @@
     ]
   },
   {
+    "id": "evt-f3-acute-ears-potion-consumed",
+    "type": "ItemConsumed",
+    "position": {
+      "floor": 3,
+      "book": 2,
+      "chapter": 13
+    },
+    "itemInstanceId": "inst-f3-acute-ears-potion",
+    "quantity": {
+      "known": true,
+      "value": 1
+    },
+    "outcome": "Donut consumes Skill Potion: Acute Ears (Level 3).",
+    "summary": "Princess Donut consumes Skill Potion: Acute Ears (Level 3).",
+    "evidence": [
+      {
+        "sourceId": "src-sparknotes-ch-56f65e74",
+        "confidence": "corroborated"
+      }
+    ]
+  },
+  {
     "id": "evt-f3-fang-caps-acquired",
     "type": "ItemAcquired",
     "position": {
@@ -865,14 +914,36 @@
   },
   {
     "id": "evt-f3-fang-caps-equipped",
-    "type": "NarrativeEvent",
-    "kind": "other",
+    "type": "PetItemEquipped",
+    "petId": "pet-mongo",
+    "itemInstanceId": "inst-f3-fang-caps",
+    "name": "Enchanted Fang Caps",
+    "slot": "Fangs",
     "position": {
       "floor": 3,
       "book": 2,
       "chapter": 13
     },
     "summary": "Donut transfers the Enchanted Fang Caps to Mongo, who equips them.",
+    "evidence": [
+      {
+        "sourceId": "src-abooklovers-summary",
+        "confidence": "corroborated"
+      }
+    ]
+  },
+  {
+    "id": "evt-f3-mongo-location-collar-equipped",
+    "type": "PetItemEquipped",
+    "petId": "pet-mongo",
+    "name": "Location Collar",
+    "slot": "Neck",
+    "position": {
+      "floor": 3,
+      "book": 2,
+      "chapter": 13
+    },
+    "summary": "Mongo wears a magical Location Collar on Floor 3 that keeps him visible on the party minimap.",
     "evidence": [
       {
         "sourceId": "src-abooklovers-summary",
@@ -1274,6 +1345,24 @@
     ]
   },
   {
+    "id": "evt-f3-xistera-equipped",
+    "type": "ItemEquipped",
+    "position": {
+      "floor": 3,
+      "book": 2,
+      "chapter": 17
+    },
+    "itemInstanceId": "inst-f3-xistera",
+    "slot": "SPECIAL",
+    "summary": "Carl equips the Xistera on his right wrist/forearm beneath his War Gauntlet.",
+    "evidence": [
+      {
+        "sourceId": "src-abooklovers-summary",
+        "confidence": "corroborated"
+      }
+    ]
+  },
+  {
     "id": "evt-f3-danger-zone-appearance",
     "type": "NarrativeEvent",
     "kind": "episode-released",
@@ -1367,6 +1456,34 @@
       "kind": "achievement",
       "severity": "success"
     }
+  },
+  {
+    "id": "evt-f3-platinum-tyrant-box-awarded",
+    "type": "ItemAcquired",
+    "position": {
+      "floor": 3,
+      "book": 2,
+      "chapter": 22
+    },
+    "causationId": "evt-f3-achievement-ultimate-extreme-power",
+    "item": {
+      "instanceId": "inst-f3-platinum-tyrant-box",
+      "itemId": "item-platinum-tyrant-box",
+      "quantity": {
+        "known": true,
+        "value": 1
+      }
+    },
+    "summary": "Carl is awarded a Platinum Tyrant's Box upon unlocking Ultimate Extreme Power!.",
+    "evidence": [
+      {
+        "sourceId": "src-book-2",
+        "locator": {
+          "chapter": 22
+        },
+        "confidence": "confirmed"
+      }
+    ]
   },
   {
     "id": "evt-f3-sex-workers-quest-completed",

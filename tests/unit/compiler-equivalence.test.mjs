@@ -13,9 +13,10 @@ import { projectState, projectObservations, projectCountdownState } from "../../
 // after removing the fabricated initial crawler identity in PR #302, adding sourced
 // Floor 1 crawler registration (PR #338), sourced Floor 1-2 broadcast & floor-population
 // observations/events (PR #340 / #322), sourced Floor 1-2 chat channel & message events (#127),
-// and audited Floor 1-2 notificationDelivery annotations (#323, including Carl attribution for Trailblazing Crazy Cat Lady).
-const SEMANTIC_TIMELINE_HASH = "5108d8cec3eb2a6a55e5a5173561b95a2205c023a0d05379bf4ed95f9d2ea2df";
-const REPLAY_PROJECTION_HASH = "3d46150793103cc6a02fcc12228eaf01072153e339250be033084a1aa4e6cf5c";
+// and audited Floor 1-2 notificationDelivery annotations (#323, including Carl attribution for Trailblazing Crazy Cat Lady),
+// and sourced Floor 1-2 ItemEquipped events for Carl's gear (#350).
+const SEMANTIC_TIMELINE_HASH = "87609c2a11228ef391de27407cd68822aa8ed2e073127187847feab050494fc2";
+const REPLAY_PROJECTION_HASH = "26ccb32c94f2e21667a717598a49767aba77c7889007448e7141ab5d7cfc0d02";
 
 function canonicalKeyOrder(key, value) {
   if (value && typeof value === "object" && !Array.isArray(value)) {

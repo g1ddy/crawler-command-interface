@@ -188,10 +188,12 @@ test("narrow 360px viewport renders Crawler, Skills, Pet, and Party views withou
   await expect(page.getByRole("heading", { name: "SKILLS", exact: true })).toBeVisible();
   expect(await page.evaluate(() => document.documentElement.scrollWidth <= window.innerWidth)).toBe(true);
 
-  // Scrub to bonded pet sequence 130
+  // Scrub to bonded pet sequence derived from the compiled timeline
+  const petBondedSeq = compiledTimeline.events.find((event: { type: string }) => event.type === "PetBonded")?.sequence;
+  expect(typeof petBondedSeq).toBe("number");
   await enterReplayByScrubbing(page);
   const slider = page.getByRole("slider", { name: "Selected timeline sequence" });
-  await slider.fill("130");
+  await slider.fill(String(petBondedSeq));
   await expect(page.getByTestId("replay-status-badge")).toHaveAttribute("data-live", "false");
 
   // PET tab is available -> navigate to PET
@@ -326,11 +328,14 @@ test("countdown presentation is compact, source-backed, and inspectable on the p
 });
 
 test("production HUD validates mutation gating during replay while preserving stat inspection", async ({ page }) => {
-  // Seed scenario with valid available points observation before navigation
+  // Seed scenario with causal + observed available points before navigation
   await page.addInitScript((timelineDoc) => {
     try {
       const doc = JSON.parse(JSON.stringify(timelineDoc));
       doc.timeline.id = "tl-e2e-mutation-gating";
+      doc.initialState = doc.initialState || {};
+      doc.initialState.crawler = doc.initialState.crawler || {};
+      doc.initialState.crawler.availableAttributePoints = 3;
       if (!doc.observations) doc.observations = [];
       const maxSeq = doc.events?.at(-1)?.sequence ?? 182;
       doc.observations.push({
