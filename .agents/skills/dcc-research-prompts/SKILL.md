@@ -55,8 +55,13 @@ axes explicitly:
 
 ### Causation & Lifecycle Separation
 - Always capture `triggeredBy` (`achievement | quest | sponsor | fan-vote | system-rule`
-  + exact name) on every reward, box, entitlement, skill, or spell claim so raw
-  curation populates `causationId` (required for `INVENTORY → AWARDS / BOXES`).
+  + exact name) in research `claim.detail` for provenance on every reward, box,
+  entitlement, skill, or spell claim. During raw floor curation, populate
+  `causationId` on achievement-awarded boxes pointing to their preceding
+  `AchievementUnlocked` event (`deriveAwardHistory` currently requires an
+  `AchievementUnlocked` target to surface a box in `INVENTORY → AWARDS / BOXES`);
+  keep quest, sponsor, fan-vote, and system-rule triggers in research provenance
+  unless `deriveAwardHistory` is explicitly broadened to support them.
 - Keep **award**, **temporal lock / unlock**, **opening (`ItemDiscarded` with
   `reason: "opened"`)**, and **contents (`ItemAcquired`)** as distinct atomic
   claims with their own chapter anchors — never collapse a Ch. 13 locked box award
