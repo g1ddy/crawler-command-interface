@@ -12,8 +12,9 @@ import { projectState, projectObservations, projectCountdownState } from "../../
 // Note: These hashes act as the approved semantic timeline and replay-projection baselines
 // after removing the fabricated initial crawler identity in PR #302, adding sourced
 // Floor 1 crawler registration (PR #338), sourced Floor 1-2 broadcast & floor-population
-// observations/events (PR #340 / #322), and sourced Floor 1-2 chat channel & message events (#127).
-const SEMANTIC_TIMELINE_HASH = "eac1a8a279799a8441510e8e6aaccbeec3a73161bc4bad55cf8ef54d5fc6db6b";
+// observations/events (PR #340 / #322), sourced Floor 1-2 chat channel & message events (#127),
+// and audited Floor 1-2 notificationDelivery annotations (#323; replay state unchanged).
+const SEMANTIC_TIMELINE_HASH = "78fbc582b05adb6f262761e3cbf4098cf9dc8088ad9f9a613e1452a6456f4ec1";
 const REPLAY_PROJECTION_HASH = "6c6f9958bc9ce64e9535daa3dd92a3e948bac92661ca00608059d034c4a6fc0e";
 
 function canonicalKeyOrder(key, value) {

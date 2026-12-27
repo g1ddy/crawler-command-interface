@@ -1,0 +1,464 @@
+schemaVersion: crawler-research/v1
+storyId: dcc
+floor: 2
+sources:
+  - id: src-book-1
+    kind: official-preview
+    trust: corroborating
+    title: Matt Dinniman — Official Site (Book 1 Reference)
+    url: https://www.mattdinniman.com/
+  - id: src-wiki-second-floor
+    kind: wiki
+    trust: corroborating
+    title: Second Floor — Dungeon Crawler Carl Wiki
+    url: https://dungeon-crawler-carl.fandom.com/wiki/Second_Floor
+  - id: src-wiki-floor-2-achievements
+    kind: wiki
+    trust: corroborating
+    title: Floor 2 Achievements — Dungeon Crawler Carl Wiki
+    url: https://dungeon-crawler-carl.fandom.com/wiki/Floor_2_Achievements
+  - id: src-wiki-carl-floor-2
+    kind: wiki
+    trust: corroborating
+    title: Carl/Floor 2 — Dungeon Crawler Carl Wiki
+    url: https://dungeon-crawler-carl.fandom.com/wiki/Carl/Floor_2
+  - id: src-dcc-database-carl
+    kind: fan-compendium
+    trust: corroborating
+    title: Carl — DCC Database
+    url: https://www.dccdatabase.com/wiki/carl/
+  - id: src-dcc-database-floor-2
+    kind: fan-compendium
+    trust: corroborating
+    title: Second Floor — DCC Database
+    url: https://www.dccdatabase.com/wiki/Second_Floor/
+claims:
+  - id: F2-NOTIF-001
+    domain: crawler
+    kind: event
+    claim:
+      summary: Carl reaches Level 11 on Floor 2, but HUD notification delivery is not explicitly established.
+      detail: "eventId: evt-f2-level-11 | disposition: timeline-event-only-unestablished | action: remove | Level milestone in character summary; HUD notification delivery not explicitly established."
+    evidence:
+      - sourceId: src-dcc-database-carl
+        locator:
+          book: 1
+        relationship: context
+        confidence: corroborated
+    unknowns:
+      - notification_delivery_unestablished
+  - id: F2-NOTIF-002
+    domain: achievement
+    kind: event
+    claim:
+      summary: The Dungeon AI delivers an achievement notification to Carl for Dungeonpreneur.
+      detail: "eventId: evt-f2-achievement-dungeonpreneur | disposition: delivered-hud-notice | action: retain | kind: achievement | severity: success | verbatimText: unrecorded | Dungeon AI announces Dungeonpreneur to Carl in Ch. 35."
+    evidence:
+      - sourceId: src-wiki-floor-2-achievements
+        locator:
+          book: 1
+          chapter: 35
+        relationship: supports
+        confidence: corroborated
+    unknowns:
+      - verbatim_notice_text_unrecorded
+  - id: F2-NOTIF-003
+    domain: crawler
+    kind: event
+    claim:
+      summary: Dungeonpreneur grants Carl a royalty entitlement, but a separate standalone HUD notification is unestablished.
+      detail: "eventId: evt-f2-dungeonpreneur-royalty | disposition: timeline-event-only-unestablished | action: remove | Redundant with evt-f2-achievement-dungeonpreneur; royalty entitlement is part of the achievement reward, not a proven separate HUD notice."
+    evidence:
+      - sourceId: src-book-1
+        locator:
+          book: 1
+          chapter: 33
+        relationship: context
+        confidence: corroborated
+    unknowns:
+      - notification_delivery_unestablished
+  - id: F2-NOTIF-004
+    domain: achievement
+    kind: event
+    claim:
+      summary: The Dungeon AI delivers an achievement notification to Carl for What Goes Up....
+      detail: "eventId: evt-f2-achievement-what-goes-up | disposition: delivered-hud-notice | action: retain | kind: achievement | severity: success | verbatimText: unrecorded | Dungeon AI announces What Goes Up... to Carl in Ch. 39."
+    evidence:
+      - sourceId: src-wiki-floor-2-achievements
+        locator:
+          book: 1
+          chapter: 39
+        relationship: supports
+        confidence: corroborated
+    unknowns:
+      - verbatim_notice_text_unrecorded
+  - id: F2-NOTIF-005
+    domain: achievement
+    kind: event
+    claim:
+      summary: The Dungeon AI delivers an achievement notification to the party (including Carl) for Like a Moth to the Flame.
+      detail: "eventId: evt-f2-achievement-like-a-moth-to-the-flame | disposition: delivered-hud-notice | action: retain | kind: achievement | severity: success | verbatimText: unrecorded | Dungeon AI announces Like a Moth to the Flame to the party (including Carl) in Ch. 39."
+    evidence:
+      - sourceId: src-wiki-floor-2-achievements
+        locator:
+          book: 1
+          chapter: 39
+        relationship: supports
+        confidence: corroborated
+    unknowns:
+      - verbatim_notice_text_unrecorded
+  - id: F2-NOTIF-006
+    domain: achievement
+    kind: event
+    claim:
+      summary: The Dungeon AI delivers an achievement notification to Carl for Grease Monkey!.
+      detail: "eventId: evt-f2-achievement-grease-monkey | disposition: delivered-hud-notice | action: retain | kind: achievement | severity: success | verbatimText: unrecorded | Dungeon AI announces Grease Monkey! to Carl in Ch. 41."
+    evidence:
+      - sourceId: src-wiki-floor-2-achievements
+        locator:
+          book: 1
+          chapter: 41
+        relationship: supports
+        confidence: corroborated
+    unknowns:
+      - verbatim_notice_text_unrecorded
+  - id: F2-NOTIF-007
+    domain: achievement
+    kind: event
+    claim:
+      summary: The Dungeon AI delivers an achievement notification to Carl for You Call That a Trap?.
+      detail: "eventId: evt-f2-achievement-you-call-that-a-trap | disposition: delivered-hud-notice | action: retain | kind: achievement | severity: success | verbatimText: unrecorded | Dungeon AI announces You Call That a Trap? to Carl in Ch. 41."
+    evidence:
+      - sourceId: src-wiki-floor-2-achievements
+        locator:
+          book: 1
+          chapter: 41
+        relationship: supports
+        confidence: corroborated
+    unknowns:
+      - verbatim_notice_text_unrecorded
+  - id: F2-NOTIF-008
+    domain: crawler
+    kind: event
+    claim:
+      summary: Carl reaches Level 12 on Floor 2, but HUD notification delivery is not explicitly established.
+      detail: "eventId: evt-f2-level-12 | disposition: timeline-event-only-unestablished | action: remove | Level milestone in character summary; HUD notification delivery not explicitly established."
+    evidence:
+      - sourceId: src-dcc-database-carl
+        locator:
+          book: 1
+        relationship: context
+        confidence: corroborated
+    unknowns:
+      - notification_delivery_unestablished
+  - id: F2-NOTIF-009
+    domain: achievement
+    kind: event
+    claim:
+      summary: The Dungeon AI delivers an achievement notification to the party (including Carl) for I'll Take the Ceramic Dalmatian, Pat!.
+      detail: "eventId: evt-f2-achievement-ceramic-dalmatian-pat | disposition: delivered-hud-notice | action: retain | kind: achievement | severity: success | verbatimText: unrecorded | Dungeon AI announces I'll Take the Ceramic Dalmatian, Pat! to the party (including Carl) in Ch. 46."
+    evidence:
+      - sourceId: src-wiki-floor-2-achievements
+        locator:
+          book: 1
+          chapter: 46
+        relationship: supports
+        confidence: corroborated
+    unknowns:
+      - verbatim_notice_text_unrecorded
+  - id: F2-NOTIF-010
+    domain: achievement
+    kind: event
+    claim:
+      summary: Menagerie! is unlocked by Princess Donut, not Carl.
+      detail: "eventId: evt-f2-achievement-menagerie | disposition: non-carl-recipient | action: remove | Donut unlocks Menagerie!; no evidence of a Carl HUD notice."
+    evidence:
+      - sourceId: src-wiki-floor-2-achievements
+        locator:
+          book: 1
+          chapter: 46
+        relationship: supports
+        confidence: confirmed
+  - id: F2-NOTIF-011
+    domain: achievement
+    kind: event
+    claim:
+      summary: The Dungeon AI delivers an achievement notification to Carl for PETA Enthusiast!.
+      detail: "eventId: evt-f2-achievement-peta-enthusiast | disposition: delivered-hud-notice | action: retain | kind: achievement | severity: success | verbatimText: unrecorded | Dungeon AI announces PETA Enthusiast! to Carl in Ch. 47."
+    evidence:
+      - sourceId: src-wiki-floor-2-achievements
+        locator:
+          book: 1
+          chapter: 47
+        relationship: supports
+        confidence: corroborated
+    unknowns:
+      - verbatim_notice_text_unrecorded
+  - id: F2-NOTIF-012
+    domain: crawler
+    kind: event
+    claim:
+      summary: Carl reaches Level 13 before leaving Floor 2, but HUD notification delivery is not explicitly established.
+      detail: "eventId: evt-f2-level-13 | disposition: timeline-event-only-unestablished | action: remove | Level milestone in character summary; HUD notification delivery not explicitly established."
+    evidence:
+      - sourceId: src-wiki-carl-floor-2
+        locator:
+          book: 1
+          chapter: 47
+        relationship: context
+        confidence: corroborated
+    unknowns:
+      - notification_delivery_unestablished
+  - id: F2-NOTIF-013
+    domain: floor-system
+    kind: event
+    claim:
+      summary: Early Floor 2 stairwell portal access opens, but an explicit HUD notification is unestablished.
+      detail: "eventId: evt-f2-early-access | disposition: timeline-event-only-unestablished | action: omit | Location/portal access event; no explicit HUD notification established."
+    evidence:
+      - sourceId: src-book-1
+        locator:
+          book: 1
+          chapter: 31
+        relationship: context
+        confidence: corroborated
+    unknowns:
+      - notification_delivery_unestablished
+  - id: F2-NOTIF-014
+    domain: floor-system
+    kind: event
+    claim:
+      summary: Carl and Donut enter the Second Floor, but a discrete HUD popup is unestablished.
+      detail: "eventId: evt-f2-entered | disposition: timeline-event-only-unestablished | action: omit | Narrative floor-entry event; discrete HUD popup not explicitly established."
+    evidence:
+      - sourceId: src-book-1
+        locator:
+          book: 1
+          chapter: 31
+        relationship: context
+        confidence: corroborated
+    unknowns:
+      - notification_delivery_unestablished
+  - id: F2-NOTIF-015
+    domain: floor-system
+    kind: event
+    claim:
+      summary: The formal 6-day Second Floor collapse countdown activates on crawler HUDs including Carl's.
+      detail: "eventId: evt-f2-countdown-start | disposition: delivered-hud-notice | action: add_delivery | kind: floor | severity: warning | verbatimText: unrecorded | Formal 6-day Second Floor collapse countdown activates on crawler HUDs (note: exclude the bundled Episode 4 viewer broadcast recap from notification copy)."
+    evidence:
+      - sourceId: src-book-1
+        locator:
+          book: 1
+          chapter: 31
+        relationship: supports
+        confidence: corroborated
+    unknowns:
+      - verbatim_notice_text_unrecorded
+  - id: F2-NOTIF-016
+    domain: floor-system
+    kind: event
+    claim:
+      summary: Cascadia's Floor 2 introductory announcement is delivered floor-wide to crawlers including Carl.
+      detail: "eventId: evt-f2-cascadia-intro | disposition: delivered-hud-notice | action: add_delivery | kind: system | severity: warning | verbatimText: unrecorded | Cascadia's Floor 2 introductory announcement (ratings/follows, patron limits, bathroom-violation Rage Elemental penalty) is delivered floor-wide to crawlers including Carl."
+    evidence:
+      - sourceId: src-wiki-second-floor
+        locator:
+          book: 1
+        relationship: supports
+        confidence: corroborated
+    unknowns:
+      - verbatim_notice_text_unrecorded
+  - id: F2-NOTIF-017
+    domain: floor-system
+    kind: event
+    claim:
+      summary: The system reports 1,033,992 crawlers remaining on Floor 2, but discrete HUD notification delivery is unestablished.
+      detail: "eventId: evt-f2-crawlers-1033992 | disposition: timeline-event-only-unestablished | action: omit | Crawler count report; discrete HUD notification delivery not explicitly established."
+    evidence:
+      - sourceId: src-dcc-database-floor-2
+        locator:
+          book: 1
+        relationship: context
+        confidence: candidate
+    unknowns:
+      - notification_delivery_unestablished
+  - id: F2-NOTIF-018
+    domain: broadcast
+    kind: event
+    claim:
+      summary: Dungeon Crawler World episode five airs as a viewer broadcast, not a Carl HUD notice.
+      detail: "eventId: evt-f2-episode-5 | disposition: viewer-broadcast | action: omit | Dungeon Crawler World episode five airing (viewer broadcast); not a Carl-targeted HUD notice."
+    evidence:
+      - sourceId: src-dcc-database-floor-2
+        locator:
+          book: 1
+        relationship: supports
+        confidence: corroborated
+  - id: F2-NOTIF-019
+    domain: floor-system
+    kind: event
+    claim:
+      summary: Cascadia's follow-up Floor 2 system patch is delivered to all crawlers including Carl.
+      detail: "eventId: evt-f2-system-patch | disposition: delivered-hud-notice | action: add_delivery | kind: system | severity: warning | verbatimText: unrecorded | Cascadia's follow-up patch (Satan's Lil' Hedgehogs relocation, 1-hour safe room closure rule, and safe-room closure timer) is delivered to all crawlers including Carl."
+    evidence:
+      - sourceId: src-dcc-database-floor-2
+        locator:
+          book: 1
+        relationship: supports
+        confidence: corroborated
+    unknowns:
+      - verbatim_notice_text_unrecorded
+  - id: F2-NOTIF-020
+    domain: other
+    kind: event
+    claim:
+      summary: Carl defeats a Level 93 Rage Elemental, but a standalone HUD notification is unestablished.
+      detail: "eventId: evt-f2-rage-elemental-defeated | disposition: timeline-event-only-unestablished | action: omit | Combat resolution event; no standalone HUD notice established beyond the narrative fact of zero XP awarded."
+    evidence:
+      - sourceId: src-wiki-second-floor
+        locator:
+          book: 1
+        relationship: context
+        confidence: corroborated
+    unknowns:
+      - notification_delivery_unestablished
+  - id: F2-NOTIF-021
+    domain: floor-system
+    kind: event
+    claim:
+      summary: The Meadow Lark residents descend to Floor 3, with no Carl HUD notification established.
+      detail: "eventId: evt-f2-meadow-lark-descended | disposition: timeline-event-only-unestablished | action: omit | Narrative event concerning other crawlers; no Carl HUD notice established."
+    evidence:
+      - sourceId: src-wiki-second-floor
+        locator:
+          book: 1
+        relationship: context
+        confidence: corroborated
+    unknowns:
+      - notification_delivery_unestablished
+  - id: F2-NOTIF-022
+    domain: magic
+    kind: event
+    claim:
+      summary: Enchanted BigBoi Boxers grant Carl Protective Shell, but a separate HUD notification popup is unestablished.
+      detail: "eventId: evt-f2-protective-shell-granted | disposition: timeline-event-only-unestablished | action: omit | Equipment-granted spell from Enchanted BigBoi Boxers; no separate HUD notification popup established."
+    evidence:
+      - sourceId: src-wiki-carl-floor-2
+        locator:
+          book: 1
+          chapter: 31
+        relationship: context
+        confidence: corroborated
+    unknowns:
+      - notification_delivery_unestablished
+  - id: F2-NOTIF-023
+    domain: magic
+    kind: event
+    claim:
+      summary: Second Chance is granted to Princess Donut via the Dungeon Book of the Floor Club, not Carl.
+      detail: "eventId: evt-f2-dungeon-book-club | disposition: non-carl-recipient | action: omit | Recipient is Princess Donut (Second Chance spell); not a Carl HUD notice."
+    evidence:
+      - sourceId: src-book-1
+        locator:
+          book: 1
+          chapter: 31
+        relationship: supports
+        confidence: confirmed
+  - id: F2-NOTIF-024
+    domain: floor-system
+    kind: event
+    claim:
+      summary: Cascadia's daily Floor 2 announcement (990,303 crawlers remaining and balance patches) is delivered to all crawlers including Carl.
+      detail: "eventId: evt-f2-crawlers-990303 | disposition: delivered-hud-notice | action: add_delivery | kind: system | severity: info | verbatimText: unrecorded | Cascadia's daily floor-wide announcement (crawler count, Game Guide race/class permissions, stairwell/mob balance patches) is delivered to all crawlers including Carl."
+    evidence:
+      - sourceId: src-dcc-database-floor-2
+        locator:
+          book: 1
+        relationship: supports
+        confidence: corroborated
+    unknowns:
+      - verbatim_notice_text_unrecorded
+  - id: F2-NOTIF-025
+    domain: other
+    kind: event
+    claim:
+      summary: Agatha reappears alive at the stairwell as a narrative observation, not a HUD notification.
+      detail: "eventId: evt-f2-agatha-reappears | disposition: timeline-event-only-unestablished | action: omit | Narrative observation at the stairwell; not a System/HUD notification."
+    evidence:
+      - sourceId: src-wiki-second-floor
+        locator:
+          book: 1
+        relationship: context
+        confidence: corroborated
+    unknowns:
+      - notification_delivery_unestablished
+  - id: F2-NOTIF-026
+    domain: pet
+    kind: event
+    claim:
+      summary: Mongo bonds to Princess Donut as Royal Steed, not Carl.
+      detail: "eventId: evt-f2-mongo-bonded | disposition: non-carl-recipient | action: omit | Mongo bonds to Princess Donut as Royal Steed; no Carl HUD notification established."
+    evidence:
+      - sourceId: src-book-1
+        locator:
+          book: 1
+          chapter: 47
+        relationship: supports
+        confidence: confirmed
+  - id: F2-NOTIF-027
+    domain: floor-system
+    kind: event
+    claim:
+      summary: Crawlers can descend to Floor 3 without the usual six-hour loss, but delivery as a separate HUD notice is unestablished.
+      detail: "eventId: evt-f2-floor-3-descent | disposition: timeline-event-only-unestablished | action: omit | Rule summary regarding Floor 3 descent without six-hour loss; unestablished whether delivered as a separate HUD notice beyond Cascadia's daily announcement."
+    evidence:
+      - sourceId: src-dcc-database-floor-2
+        locator:
+          book: 1
+        relationship: context
+        confidence: candidate
+    unknowns:
+      - notification_delivery_unestablished
+  - id: F2-NOTIF-028
+    domain: floor-system
+    kind: event
+    claim:
+      summary: Carl, Donut, and Mongo descend to the Third Floor, but a discrete HUD notification is unestablished.
+      detail: "eventId: evt-f2-exit | disposition: timeline-event-only-unestablished | action: omit | Narrative floor-exit event; no discrete HUD notification established."
+    evidence:
+      - sourceId: src-wiki-carl-floor-2
+        locator:
+          book: 1
+          chapter: 47
+        relationship: context
+        confidence: corroborated
+    unknowns:
+      - notification_delivery_unestablished
+  - id: F2-NOTIF-029
+    domain: floor-system
+    kind: event
+    claim:
+      summary: The Second Floor collapse and lifting of the bathroom-violation penalty are delivered system-wide to surviving crawlers including Carl.
+      detail: "eventId: evt-f2-collapse | disposition: delivered-hud-notice | action: add_delivery | kind: floor | severity: critical | verbatimText: unrecorded | Second Floor collapse and lifting of the human-born bathroom-violation penalty delivered system-wide to surviving crawlers including Carl."
+    evidence:
+      - sourceId: src-dcc-database-floor-2
+        locator:
+          book: 1
+        relationship: supports
+        confidence: corroborated
+    unknowns:
+      - verbatim_notice_text_unrecorded
+  - id: F2-NOTIF-030
+    domain: floor-system
+    kind: event
+    claim:
+      summary: The safe-room-only Time to Safe Room Closure HUD countdown/warning triggers prior to the Second Floor collapse.
+      detail: "eventId: NEW | disposition: delivered-hud-notice | action: add_new_event | kind: floor | severity: warning | verbatimText: unrecorded | Safe-room-only Time to Safe Room Closure HUD countdown/warning triggered prior to the Second Floor collapse."
+    evidence:
+      - sourceId: src-dcc-database-floor-2
+        locator:
+          book: 1
+        relationship: supports
+        confidence: candidate
+    unknowns:
+      - verbatim_notice_text_unrecorded

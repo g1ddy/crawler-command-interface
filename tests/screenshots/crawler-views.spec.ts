@@ -12,7 +12,7 @@ async function preparePage(page: Page) {
 
 async function selectTopLevelTab(page: Page, name: "CRAWLER" | "INVENTORY" | "SKILLS" | "MAGIC" | "QUESTS" | "RATINGS" | "PARTY" | "PET" | "MESSAGES" | "NOTIFICATIONS") {
   const navigation = page.getByRole("navigation", { name: "Main Navigation" });
-  const tab = navigation.getByRole("button", { name, exact: true });
+  const tab = navigation.getByRole("button", { name: new RegExp(`^${name}\\b`) });
   await tab.click();
   await expect(tab).toHaveAttribute("aria-pressed", "true");
 }

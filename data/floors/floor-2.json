@@ -620,6 +620,12 @@
           "confidence": "confirmed"
         }
       ],
+      "notificationDelivery": {
+        "delivered": true,
+        "kind": "floor",
+        "severity": "warning",
+        "title": "Second Floor Collapse Countdown Active"
+      },
       "order": 3
     },
     {
@@ -696,6 +702,12 @@
           "confidence": "corroborated"
         }
       ],
+      "notificationDelivery": {
+        "delivered": true,
+        "kind": "system",
+        "severity": "warning",
+        "title": "Second Floor Announcement — Cascadia"
+      },
       "order": 6
     },
     {
@@ -786,6 +798,12 @@
           "confidence": "corroborated"
         }
       ],
+      "notificationDelivery": {
+        "delivered": true,
+        "kind": "system",
+        "severity": "warning",
+        "title": "Second Floor System Patch — Cascadia"
+      },
       "order": 10
     },
     {
@@ -969,11 +987,6 @@
           "confidence": "corroborated"
         }
       ],
-      "notificationDelivery": {
-        "delivered": true,
-        "kind": "progression",
-        "severity": "success"
-      },
       "order": 17
     },
     {
@@ -1053,11 +1066,6 @@
           "confidence": "confirmed"
         }
       ],
-      "notificationDelivery": {
-        "delivered": true,
-        "kind": "reward",
-        "severity": "success"
-      },
       "order": 20
     },
     {
@@ -1126,6 +1134,12 @@
           "confidence": "corroborated"
         }
       ],
+      "notificationDelivery": {
+        "delivered": true,
+        "kind": "system",
+        "severity": "info",
+        "title": "Second Floor Daily Announcement — Cascadia"
+      },
       "order": 23
     },
     {
@@ -1477,11 +1491,6 @@
           "confidence": "corroborated"
         }
       ],
-      "notificationDelivery": {
-        "delivered": true,
-        "kind": "progression",
-        "severity": "success"
-      },
       "order": 36
     },
     {
@@ -1589,11 +1598,6 @@
           "confidence": "corroborated"
         }
       ],
-      "notificationDelivery": {
-        "delivered": true,
-        "kind": "achievement",
-        "severity": "success"
-      },
       "order": 41
     },
     {
@@ -1715,11 +1719,6 @@
           "confidence": "corroborated"
         }
       ],
-      "notificationDelivery": {
-        "delivered": true,
-        "kind": "progression",
-        "severity": "success"
-      },
       "order": 46
     },
     {
@@ -1853,6 +1852,12 @@
           "confidence": "corroborated"
         }
       ],
+      "notificationDelivery": {
+        "delivered": true,
+        "kind": "floor",
+        "severity": "critical",
+        "title": "Second Floor Collapse"
+      },
       "order": 51
     }
   ]

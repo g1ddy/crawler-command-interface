@@ -57,7 +57,13 @@
         },
         "confidence": "confirmed"
       }
-    ]
+    ],
+    "notificationDelivery": {
+      "delivered": true,
+      "kind": "floor",
+      "severity": "warning",
+      "title": "Second Floor Collapse Countdown Active"
+    }
   },
   {
     "id": "evt-f2-goo-inator",
@@ -130,7 +136,13 @@
         },
         "confidence": "corroborated"
       }
-    ]
+    ],
+    "notificationDelivery": {
+      "delivered": true,
+      "kind": "system",
+      "severity": "warning",
+      "title": "Second Floor Announcement — Cascadia"
+    }
   },
   {
     "id": "evt-f2-broadcast-snapshot-early",
@@ -216,7 +228,13 @@
         },
         "confidence": "corroborated"
       }
-    ]
+    ],
+    "notificationDelivery": {
+      "delivered": true,
+      "kind": "system",
+      "severity": "warning",
+      "title": "Second Floor System Patch — Cascadia"
+    }
   },
   {
     "id": "evt-f2-rage-elemental-defeated",
@@ -392,12 +410,7 @@
         },
         "confidence": "corroborated"
       }
-    ],
-    "notificationDelivery": {
-      "delivered": true,
-      "kind": "progression",
-      "severity": "success"
-    }
+    ]
   },
   {
     "id": "evt-f2-jug-o-boom-crafted",
@@ -473,12 +486,7 @@
         },
         "confidence": "confirmed"
       }
-    ],
-    "notificationDelivery": {
-      "delivered": true,
-      "kind": "reward",
-      "severity": "success"
-    }
+    ]
   },
   {
     "id": "evt-f2-proximity-trigger",
@@ -543,7 +551,13 @@
         },
         "confidence": "corroborated"
       }
-    ]
+    ],
+    "notificationDelivery": {
+      "delivered": true,
+      "kind": "system",
+      "severity": "info",
+      "title": "Second Floor Daily Announcement — Cascadia"
+    }
   },
   {
     "id": "evt-f2-chat-admin-pr-unlocked",
@@ -881,12 +895,7 @@
         },
         "confidence": "corroborated"
       }
-    ],
-    "notificationDelivery": {
-      "delivered": true,
-      "kind": "progression",
-      "severity": "success"
-    }
+    ]
   },
   {
     "id": "evt-f2-episode-8",
@@ -988,12 +997,7 @@
         },
         "confidence": "corroborated"
       }
-    ],
-    "notificationDelivery": {
-      "delivered": true,
-      "kind": "achievement",
-      "severity": "success"
-    }
+    ]
   },
   {
     "id": "evt-f2-mongo-acquired",
@@ -1109,12 +1113,7 @@
         },
         "confidence": "corroborated"
       }
-    ],
-    "notificationDelivery": {
-      "delivered": true,
-      "kind": "progression",
-      "severity": "success"
-    }
+    ]
   },
   {
     "id": "evt-f2-floor-3-descent",
@@ -1242,6 +1241,12 @@
         },
         "confidence": "corroborated"
       }
-    ]
+    ],
+    "notificationDelivery": {
+      "delivered": true,
+      "kind": "floor",
+      "severity": "critical",
+      "title": "Second Floor Collapse"
+    }
   }
 ]

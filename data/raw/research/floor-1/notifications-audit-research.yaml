@@ -1,0 +1,927 @@
+schemaVersion: crawler-research/v1
+storyId: dcc
+floor: 1
+sources:
+  - id: src-book-1
+    kind: official-preview
+    trust: corroborating
+    title: Matt Dinniman — Official Site (Book 1 Reference)
+    url: https://www.mattdinniman.com/
+  - id: src-wiki-first-floor
+    kind: wiki
+    trust: corroborating
+    title: First Floor — Dungeon Crawler Carl Wiki
+    url: https://dungeon-crawler-carl.fandom.com/wiki/First_Floor
+  - id: src-wiki-floor-1-achievements
+    kind: wiki
+    trust: corroborating
+    title: Floor 1 Achievements — Dungeon Crawler Carl Wiki
+    url: https://dungeon-crawler-carl.fandom.com/wiki/Floor_1_Achievements
+  - id: src-wiki-carl-floor-1
+    kind: wiki
+    trust: corroborating
+    title: Carl/Floor 1 — Dungeon Crawler Carl Wiki
+    url: https://dungeon-crawler-carl.fandom.com/wiki/Carl/Floor_1
+  - id: src-dcc-database-carl
+    kind: fan-compendium
+    trust: corroborating
+    title: Carl — DCC Database
+    url: https://www.dccdatabase.com/wiki/carl/
+  - id: src-dcc-database-floor-1
+    kind: fan-compendium
+    trust: corroborating
+    title: First Floor — DCC Database
+    url: https://www.dccdatabase.com/wiki/First_Floor/
+  - id: src-booklovers-book-1
+    kind: editorial
+    trust: corroborating
+    title: Dungeon Crawler Carl (Book 1) — A Book Lover's Digest
+    url: https://www.abookloversdigest.com/post/dungeon-crawler-carl-book-1
+  - id: src-bookworm-book-1
+    kind: wiki
+    trust: candidate
+    title: Dungeon Crawler Carl Timeline — Bookworm AI Wiki
+    url: https://wiki.bookwormai.app/dungeon-crawler-carl/timeline
+claims:
+  - id: F1-NOTIF-001
+    domain: achievement
+    kind: event
+    claim:
+      summary: The Dungeon AI delivers an achievement notification to Carl for Crazy Cat Lady.
+      detail: "eventId: evt-f1-achievement-crazy-cat-lady | disposition: delivered-hud-notice | action: retain | kind: achievement | severity: success | verbatimText: unrecorded | Dungeon AI announces Carl's Floor 1 achievement (Crazy Cat Lady) directly to Carl."
+    evidence:
+      - sourceId: src-wiki-first-floor
+        locator:
+          book: 1
+          chapter: 2
+        relationship: supports
+        confidence: corroborated
+    unknowns:
+      - verbatim_notice_text_unrecorded
+  - id: F1-NOTIF-002
+    domain: achievement
+    kind: event
+    claim:
+      summary: Trailblazing Crazy Cat Lady is unlocked by Princess Donut, not Carl.
+      detail: "eventId: evt-f1-achievement-trailblazing-crazy-cat-lady | disposition: non-carl-recipient | action: remove | Donut unlocks Trailblazing Crazy Cat Lady; no evidence of a Carl HUD notice."
+    evidence:
+      - sourceId: src-wiki-floor-1-achievements
+        locator:
+          book: 1
+          chapter: 2
+        relationship: supports
+        confidence: confirmed
+  - id: F1-NOTIF-003
+    domain: achievement
+    kind: event
+    claim:
+      summary: The Dungeon AI delivers an achievement notification to Carl for Early Adopter.
+      detail: "eventId: evt-f1-achievement-early-adopter | disposition: delivered-hud-notice | action: retain | kind: achievement | severity: success | verbatimText: unrecorded | Dungeon AI announces Carl's Early Adopter achievement on Floor 1, Ch. 2."
+    evidence:
+      - sourceId: src-wiki-floor-1-achievements
+        locator:
+          book: 1
+          chapter: 2
+        relationship: supports
+        confidence: corroborated
+    unknowns:
+      - verbatim_notice_text_unrecorded
+  - id: F1-NOTIF-004
+    domain: inventory
+    kind: event
+    claim:
+      summary: Carl receives a Silver Adventurer Box for Early Adopter, but a separate standalone HUD notification is unestablished.
+      detail: "eventId: evt-f1-award-early-adopter-box | disposition: timeline-event-only-unestablished | action: remove | Redundant with evt-f1-achievement-early-adopter; box grant is embedded in the achievement announcement rather than a proven separate HUD notice."
+    evidence:
+      - sourceId: src-book-1
+        locator:
+          book: 1
+          chapter: 2
+        relationship: context
+        confidence: corroborated
+    unknowns:
+      - notification_delivery_unestablished
+  - id: F1-NOTIF-005
+    domain: achievement
+    kind: event
+    claim:
+      summary: The Dungeon AI delivers an achievement notification to Carl for Empty Pockets.
+      detail: "eventId: evt-f1-empty-pockets | disposition: delivered-hud-notice | action: retain | kind: achievement | severity: success | verbatimText: unrecorded | Dungeon AI announces Carl's Empty Pockets achievement on Floor 1, Ch. 2."
+    evidence:
+      - sourceId: src-wiki-floor-1-achievements
+        locator:
+          book: 1
+          chapter: 2
+        relationship: supports
+        confidence: corroborated
+    unknowns:
+      - verbatim_notice_text_unrecorded
+  - id: F1-NOTIF-006
+    domain: inventory
+    kind: event
+    claim:
+      summary: Carl receives a Bronze Adventurer Box for Empty Pockets, but a separate standalone HUD notification is unestablished.
+      detail: "eventId: evt-f1-award-empty-pockets-box | disposition: timeline-event-only-unestablished | action: remove | Redundant with evt-f1-empty-pockets; no separate standalone HUD notice established for the ItemAcquired box event."
+    evidence:
+      - sourceId: src-book-1
+        locator:
+          book: 1
+          chapter: 2
+        relationship: context
+        confidence: corroborated
+    unknowns:
+      - notification_delivery_unestablished
+  - id: F1-NOTIF-007
+    domain: achievement
+    kind: event
+    claim:
+      summary: The Dungeon AI delivers an achievement notification to Carl for Why Aren't You Wearing Pants?.
+      detail: "eventId: evt-f1-no-pants | disposition: delivered-hud-notice | action: retain | kind: achievement | severity: success | verbatimText: unrecorded | Dungeon AI announces Carl's Why Aren't You Wearing Pants? achievement on Floor 1, Ch. 2."
+    evidence:
+      - sourceId: src-wiki-floor-1-achievements
+        locator:
+          book: 1
+          chapter: 2
+        relationship: supports
+        confidence: corroborated
+    unknowns:
+      - verbatim_notice_text_unrecorded
+  - id: F1-NOTIF-008
+    domain: inventory
+    kind: event
+    claim:
+      summary: Carl receives a Gold Apparel Box for Why Aren't You Wearing Pants?, but a separate standalone HUD notification is unestablished.
+      detail: "eventId: evt-f1-award-no-pants-box | disposition: timeline-event-only-unestablished | action: remove | Redundant with evt-f1-no-pants; box reward is part of the parent achievement announcement, not a separate HUD popup."
+    evidence:
+      - sourceId: src-book-1
+        locator:
+          book: 1
+          chapter: 2
+        relationship: context
+        confidence: corroborated
+    unknowns:
+      - notification_delivery_unestablished
+  - id: F1-NOTIF-009
+    domain: achievement
+    kind: event
+    claim:
+      summary: The Dungeon AI delivers an achievement notification to Carl for Unarmed Combat.
+      detail: "eventId: evt-f1-unarmed-combat | disposition: delivered-hud-notice | action: retain | kind: achievement | severity: success | verbatimText: unrecorded | Dungeon AI announces Carl's Unarmed Combat achievement on Floor 1, Ch. 2."
+    evidence:
+      - sourceId: src-wiki-floor-1-achievements
+        locator:
+          book: 1
+          chapter: 2
+        relationship: supports
+        confidence: corroborated
+    unknowns:
+      - verbatim_notice_text_unrecorded
+  - id: F1-NOTIF-010
+    domain: inventory
+    kind: event
+    claim:
+      summary: Carl receives a Bronze Weapon Box for Unarmed Combat, but a separate standalone HUD notification is unestablished.
+      detail: "eventId: evt-f1-award-unarmed-combat-box | disposition: timeline-event-only-unestablished | action: remove | Redundant with evt-f1-unarmed-combat; no separate standalone HUD notice established for box acquisition."
+    evidence:
+      - sourceId: src-book-1
+        locator:
+          book: 1
+          chapter: 2
+        relationship: context
+        confidence: corroborated
+    unknowns:
+      - notification_delivery_unestablished
+  - id: F1-NOTIF-011
+    domain: achievement
+    kind: event
+    claim:
+      summary: The Dungeon AI delivers an achievement notification to Carl for Loner.
+      detail: "eventId: evt-f1-achievement-loner | disposition: delivered-hud-notice | action: retain | kind: achievement | severity: success | verbatimText: unrecorded | Dungeon AI announces Carl's Loner achievement on Floor 1, Ch. 2."
+    evidence:
+      - sourceId: src-wiki-floor-1-achievements
+        locator:
+          book: 1
+          chapter: 2
+        relationship: supports
+        confidence: corroborated
+    unknowns:
+      - verbatim_notice_text_unrecorded
+  - id: F1-NOTIF-012
+    domain: achievement
+    kind: event
+    claim:
+      summary: The Dungeon AI delivers an achievement notification to Carl for Fall into an Obvious Trap.
+      detail: "eventId: evt-f1-achievement-fall-into-obvious-trap | disposition: delivered-hud-notice | action: retain | kind: achievement | severity: success | verbatimText: unrecorded | Dungeon AI announces Carl's Fall into an Obvious Trap achievement on Floor 1, Ch. 2."
+    evidence:
+      - sourceId: src-wiki-floor-1-achievements
+        locator:
+          book: 1
+          chapter: 2
+        relationship: supports
+        confidence: corroborated
+    unknowns:
+      - verbatim_notice_text_unrecorded
+  - id: F1-NOTIF-013
+    domain: achievement
+    kind: event
+    claim:
+      summary: The Dungeon AI delivers an achievement notification to Carl for You've Discovered and Read an Official Dungeon Sign.
+      detail: "eventId: evt-f1-achievement-read-official-dungeon-sign | disposition: delivered-hud-notice | action: retain | kind: achievement | severity: success | verbatimText: unrecorded | Dungeon AI announces You've Discovered and Read an Official Dungeon Sign to Carl in Ch. 5."
+    evidence:
+      - sourceId: src-wiki-floor-1-achievements
+        locator:
+          book: 1
+          chapter: 5
+        relationship: supports
+        confidence: corroborated
+    unknowns:
+      - verbatim_notice_text_unrecorded
+  - id: F1-NOTIF-014
+    domain: achievement
+    kind: event
+    claim:
+      summary: The Dungeon AI delivers an achievement notification to Carl for You've Inflicted Damage on a Mob.
+      detail: "eventId: evt-f1-achievement-inflicted-damage-on-mob | disposition: delivered-hud-notice | action: retain | kind: achievement | severity: success | verbatimText: unrecorded | Dungeon AI announces You've Inflicted Damage on a Mob to Carl in Ch. 5."
+    evidence:
+      - sourceId: src-wiki-floor-1-achievements
+        locator:
+          book: 1
+          chapter: 5
+        relationship: supports
+        confidence: corroborated
+    unknowns:
+      - verbatim_notice_text_unrecorded
+  - id: F1-NOTIF-015
+    domain: achievement
+    kind: event
+    claim:
+      summary: The Dungeon AI delivers an achievement notification to Carl for You've Killed a Mob!.
+      detail: "eventId: evt-f1-achievement-killed-a-mob | disposition: delivered-hud-notice | action: retain | kind: achievement | severity: success | verbatimText: unrecorded | Dungeon AI announces You've Killed a Mob! to Carl in Ch. 5."
+    evidence:
+      - sourceId: src-wiki-floor-1-achievements
+        locator:
+          book: 1
+          chapter: 5
+        relationship: supports
+        confidence: corroborated
+    unknowns:
+      - verbatim_notice_text_unrecorded
+  - id: F1-NOTIF-016
+    domain: achievement
+    kind: event
+    claim:
+      summary: The Dungeon AI delivers an achievement notification to Carl for You've Killed an Armed Mob with Your Bare Fucking Hands!.
+      detail: "eventId: evt-f1-achievement-armed-mob-bare-hands | disposition: delivered-hud-notice | action: retain | kind: achievement | severity: success | verbatimText: unrecorded | Dungeon AI announces You've Killed an Armed Mob with Your Bare Fucking Hands! to Carl in Ch. 5."
+    evidence:
+      - sourceId: src-wiki-floor-1-achievements
+        locator:
+          book: 1
+          chapter: 5
+        relationship: supports
+        confidence: corroborated
+    unknowns:
+      - verbatim_notice_text_unrecorded
+  - id: F1-NOTIF-017
+    domain: achievement
+    kind: event
+    claim:
+      summary: The Dungeon AI delivers an achievement notification to Carl for You've Killed a Mob a Higher Level Than Yourself!.
+      detail: "eventId: evt-f1-achievement-higher-level-mob | disposition: delivered-hud-notice | action: retain | kind: achievement | severity: success | verbatimText: unrecorded | Dungeon AI announces You've Killed a Mob a Higher Level Than Yourself! to Carl in Ch. 5."
+    evidence:
+      - sourceId: src-wiki-floor-1-achievements
+        locator:
+          book: 1
+          chapter: 5
+        relationship: supports
+        confidence: corroborated
+    unknowns:
+      - verbatim_notice_text_unrecorded
+  - id: F1-NOTIF-018
+    domain: achievement
+    kind: event
+    claim:
+      summary: The Dungeon AI delivers an achievement notification to Carl for You've Entered a Guildhall!.
+      detail: "eventId: evt-f1-achievement-entered-a-guildhall | disposition: delivered-hud-notice | action: retain | kind: achievement | severity: success | verbatimText: unrecorded | Dungeon AI announces You've Entered a Guildhall! to Carl in Ch. 5."
+    evidence:
+      - sourceId: src-wiki-floor-1-achievements
+        locator:
+          book: 1
+          chapter: 5
+        relationship: supports
+        confidence: corroborated
+    unknowns:
+      - verbatim_notice_text_unrecorded
+  - id: F1-NOTIF-019
+    domain: achievement
+    kind: event
+    claim:
+      summary: The Dungeon AI delivers an achievement notification to Carl for Podophilia!.
+      detail: "eventId: evt-f1-podophilia | disposition: delivered-hud-notice | action: retain | kind: achievement | severity: success | verbatimText: unrecorded | Dungeon AI announces Podophilia! directly to Carl in Ch. 5."
+    evidence:
+      - sourceId: src-wiki-floor-1-achievements
+        locator:
+          book: 1
+          chapter: 5
+        relationship: supports
+        confidence: corroborated
+    unknowns:
+      - verbatim_notice_text_unrecorded
+  - id: F1-NOTIF-020
+    domain: achievement
+    kind: event
+    claim:
+      summary: The Dungeon AI delivers an achievement notification to Carl for Boom!.
+      detail: "eventId: evt-f1-boom | disposition: delivered-hud-notice | action: retain | kind: achievement | severity: success | verbatimText: unrecorded | Dungeon AI announces Boom! directly to Carl in Ch. 5."
+    evidence:
+      - sourceId: src-wiki-floor-1-achievements
+        locator:
+          book: 1
+          chapter: 5
+        relationship: supports
+        confidence: corroborated
+    unknowns:
+      - verbatim_notice_text_unrecorded
+  - id: F1-NOTIF-021
+    domain: achievement
+    kind: event
+    claim:
+      summary: The Dungeon AI delivers an achievement notification to Carl for Level-Up, Baby!.
+      detail: "eventId: evt-f1-achievement-level-up-baby | disposition: delivered-hud-notice | action: retain | kind: achievement | severity: success | verbatimText: unrecorded | Dungeon AI announces Level-Up, Baby! to Carl in Ch. 5 upon his first level-up."
+    evidence:
+      - sourceId: src-wiki-floor-1-achievements
+        locator:
+          book: 1
+          chapter: 5
+        relationship: supports
+        confidence: corroborated
+    unknowns:
+      - verbatim_notice_text_unrecorded
+  - id: F1-NOTIF-022
+    domain: crawler
+    kind: event
+    claim:
+      summary: Carl reaches Level 2 on Floor 1, but a separate HUD popup beyond Level-Up, Baby! is unestablished.
+      detail: "eventId: evt-f1-level-2 | disposition: timeline-event-only-unestablished | action: remove | Stat/level milestone only; no separate HUD popup established beyond evt-f1-achievement-level-up-baby."
+    evidence:
+      - sourceId: src-dcc-database-carl
+        locator:
+          book: 1
+        relationship: context
+        confidence: corroborated
+    unknowns:
+      - notification_delivery_unestablished
+  - id: F1-NOTIF-023
+    domain: crawler
+    kind: event
+    claim:
+      summary: Carl receives the Goblin Pass Tattoo, but a standalone HUD notification is unestablished.
+      detail: "eventId: evt-f1-goblin-pass | disposition: timeline-event-only-unestablished | action: remove | Entitlement/tattoo grant recorded on wiki; no explicit evidence of a standalone HUD notification distinct from the grant event."
+    evidence:
+      - sourceId: src-wiki-carl-floor-1
+        locator:
+          book: 1
+          chapter: 5
+        relationship: context
+        confidence: candidate
+    unknowns:
+      - notification_delivery_unestablished
+  - id: F1-NOTIF-024
+    domain: achievement
+    kind: event
+    claim:
+      summary: The Dungeon AI delivers an achievement notification to Carl for Loot!.
+      detail: "eventId: evt-f1-achievement-loot | disposition: delivered-hud-notice | action: retain | kind: achievement | severity: success | verbatimText: unrecorded | Dungeon AI announces Loot! to Carl in Ch. 6."
+    evidence:
+      - sourceId: src-wiki-floor-1-achievements
+        locator:
+          book: 1
+          chapter: 6
+        relationship: supports
+        confidence: corroborated
+    unknowns:
+      - verbatim_notice_text_unrecorded
+  - id: F1-NOTIF-025
+    domain: achievement
+    kind: event
+    claim:
+      summary: The Dungeon AI delivers an achievement notification to Carl for Oooh, Magic!.
+      detail: "eventId: evt-f1-first-magic-gear | disposition: delivered-hud-notice | action: retain | kind: achievement | severity: success | verbatimText: unrecorded | Dungeon AI announces Oooh, Magic! to Carl in Ch. 6."
+    evidence:
+      - sourceId: src-wiki-floor-1-achievements
+        locator:
+          book: 1
+          chapter: 6
+        relationship: supports
+        confidence: corroborated
+    unknowns:
+      - verbatim_notice_text_unrecorded
+  - id: F1-NOTIF-026
+    domain: achievement
+    kind: event
+    claim:
+      summary: The Dungeon AI delivers an achievement notification to Carl for Boss Babe.
+      detail: "eventId: evt-f1-achievement-boss-babe | disposition: delivered-hud-notice | action: retain | kind: achievement | severity: success | verbatimText: unrecorded | Dungeon AI announces Boss Babe to Carl in Ch. 11."
+    evidence:
+      - sourceId: src-wiki-floor-1-achievements
+        locator:
+          book: 1
+          chapter: 11
+        relationship: supports
+        confidence: corroborated
+    unknowns:
+      - verbatim_notice_text_unrecorded
+  - id: F1-NOTIF-027
+    domain: crawler
+    kind: event
+    claim:
+      summary: Carl reaches Level 3 on Floor 1, but HUD notification delivery is not explicitly established.
+      detail: "eventId: evt-f1-level-3 | disposition: timeline-event-only-unestablished | action: remove | Level milestone in character summary; HUD notification delivery not explicitly established."
+    evidence:
+      - sourceId: src-dcc-database-carl
+        locator:
+          book: 1
+        relationship: context
+        confidence: corroborated
+    unknowns:
+      - notification_delivery_unestablished
+  - id: F1-NOTIF-028
+    domain: crawler
+    kind: event
+    claim:
+      summary: Carl reaches Level 5 on Floor 1, but HUD notification delivery is not explicitly established.
+      detail: "eventId: evt-f1-level-5 | disposition: timeline-event-only-unestablished | action: remove | Level milestone in character summary; HUD notification delivery not explicitly established."
+    evidence:
+      - sourceId: src-dcc-database-carl
+        locator:
+          book: 1
+        relationship: context
+        confidence: corroborated
+    unknowns:
+      - notification_delivery_unestablished
+  - id: F1-NOTIF-029
+    domain: crawler
+    kind: event
+    claim:
+      summary: Carl reaches Level 7 on Floor 1, but HUD notification delivery is not explicitly established.
+      detail: "eventId: evt-f1-level-7 | disposition: timeline-event-only-unestablished | action: remove | Level milestone in character summary; HUD notification delivery not explicitly established."
+    evidence:
+      - sourceId: src-dcc-database-carl
+        locator:
+          book: 1
+        relationship: context
+        confidence: corroborated
+    unknowns:
+      - notification_delivery_unestablished
+  - id: F1-NOTIF-030
+    domain: crawler
+    kind: event
+    claim:
+      summary: Carl reaches Level 8 on Floor 1, but HUD notification delivery is not explicitly established.
+      detail: "eventId: evt-f1-level-8 | disposition: timeline-event-only-unestablished | action: remove | Level milestone in character summary; HUD notification delivery not explicitly established."
+    evidence:
+      - sourceId: src-dcc-database-carl
+        locator:
+          book: 1
+        relationship: context
+        confidence: corroborated
+    unknowns:
+      - notification_delivery_unestablished
+  - id: F1-NOTIF-031
+    domain: achievement
+    kind: event
+    claim:
+      summary: The Dungeon AI delivers an achievement notification to Carl for You Monster!.
+      detail: "eventId: evt-f1-achievement-you-monster | disposition: delivered-hud-notice | action: retain | kind: achievement | severity: success | verbatimText: unrecorded | Dungeon AI announces You Monster! to Carl in Ch. 19."
+    evidence:
+      - sourceId: src-wiki-floor-1-achievements
+        locator:
+          book: 1
+          chapter: 19
+        relationship: supports
+        confidence: corroborated
+    unknowns:
+      - verbatim_notice_text_unrecorded
+  - id: F1-NOTIF-032
+    domain: achievement
+    kind: event
+    claim:
+      summary: The Dungeon AI delivers an achievement notification to Carl for War Criminal.
+      detail: "eventId: evt-f1-achievement-war-criminal | disposition: delivered-hud-notice | action: retain | kind: achievement | severity: success | verbatimText: unrecorded | Dungeon AI announces War Criminal to Carl in Ch. 19."
+    evidence:
+      - sourceId: src-wiki-floor-1-achievements
+        locator:
+          book: 1
+          chapter: 19
+        relationship: supports
+        confidence: corroborated
+    unknowns:
+      - verbatim_notice_text_unrecorded
+  - id: F1-NOTIF-033
+    domain: crawler
+    kind: event
+    claim:
+      summary: Carl receives the Desperado Pass Tattoo, but a standalone HUD notification is unestablished.
+      detail: "eventId: evt-f1-desperado-pass | disposition: timeline-event-only-unestablished | action: remove | Desperado Pass Tattoo entitlement; no explicit evidence of a standalone HUD notification separate from the achievement/tattoo grant."
+    evidence:
+      - sourceId: src-wiki-carl-floor-1
+        locator:
+          book: 1
+          chapter: 19
+        relationship: context
+        confidence: candidate
+    unknowns:
+      - notification_delivery_unestablished
+  - id: F1-NOTIF-034
+    domain: crawler
+    kind: event
+    claim:
+      summary: Carl reaches Level 9 on Floor 1, but HUD notification delivery is not explicitly established.
+      detail: "eventId: evt-f1-level-9 | disposition: timeline-event-only-unestablished | action: remove | Level milestone in character summary; HUD notification delivery not explicitly established."
+    evidence:
+      - sourceId: src-dcc-database-carl
+        locator:
+          book: 1
+        relationship: context
+        confidence: corroborated
+    unknowns:
+      - notification_delivery_unestablished
+  - id: F1-NOTIF-035
+    domain: crawler
+    kind: event
+    claim:
+      summary: Carl reaches Level 10 on Floor 1, but HUD notification delivery is not explicitly established.
+      detail: "eventId: evt-f1-level-10 | disposition: timeline-event-only-unestablished | action: remove | Level milestone in character summary; HUD notification delivery not explicitly established."
+    evidence:
+      - sourceId: src-dcc-database-carl
+        locator:
+          book: 1
+        relationship: context
+        confidence: corroborated
+    unknowns:
+      - notification_delivery_unestablished
+  - id: F1-NOTIF-036
+    domain: achievement
+    kind: event
+    claim:
+      summary: Bitchmeat is unlocked by another crawler, not Carl.
+      detail: "eventId: evt-f1-achievement-bitchmeat | disposition: non-carl-recipient | action: remove | Another crawler unlocks Bitchmeat; not a Carl-delivered achievement notice."
+    evidence:
+      - sourceId: src-wiki-first-floor
+        locator:
+          book: 1
+        relationship: supports
+        confidence: confirmed
+  - id: F1-NOTIF-037
+    domain: achievement
+    kind: event
+    claim:
+      summary: The Dungeon AI delivers an achievement notification to Carl for Two Chicks at the Same Time.
+      detail: "eventId: evt-f1-achievement-two-chicks-same-time | disposition: delivered-hud-notice | action: retain | kind: achievement | severity: success | verbatimText: unrecorded | Dungeon AI announces Two Chicks at the Same Time to Carl in Ch. 25."
+    evidence:
+      - sourceId: src-wiki-floor-1-achievements
+        locator:
+          book: 1
+          chapter: 25
+        relationship: supports
+        confidence: corroborated
+    unknowns:
+      - verbatim_notice_text_unrecorded
+  - id: F1-NOTIF-038
+    domain: achievement
+    kind: event
+    claim:
+      summary: The Dungeon AI delivers an achievement notification to the party (including Carl) for Borough Boss!.
+      detail: "eventId: evt-f1-achievement-borough-boss | disposition: delivered-hud-notice | action: retain | kind: achievement | severity: success | verbatimText: unrecorded | Dungeon AI announces Borough Boss! to the party (including Carl) in Ch. 30."
+    evidence:
+      - sourceId: src-wiki-floor-1-achievements
+        locator:
+          book: 1
+          chapter: 30
+        relationship: supports
+        confidence: corroborated
+    unknowns:
+      - verbatim_notice_text_unrecorded
+  - id: F1-NOTIF-039
+    domain: achievement
+    kind: event
+    claim:
+      summary: The Dungeon AI delivers an achievement notification to Carl for Bully and a Thief!.
+      detail: "eventId: evt-f1-achievement-bully-and-a-thief | disposition: delivered-hud-notice | action: retain | kind: achievement | severity: success | verbatimText: unrecorded | Dungeon AI announces Bully and a Thief! to Carl in Ch. 30."
+    evidence:
+      - sourceId: src-wiki-floor-1-achievements
+        locator:
+          book: 1
+          chapter: 30
+        relationship: supports
+        confidence: corroborated
+    unknowns:
+      - verbatim_notice_text_unrecorded
+  - id: F1-NOTIF-040
+    domain: achievement
+    kind: event
+    claim:
+      summary: The Dungeon AI delivers an achievement notification to Carl for Battlefield Construction!.
+      detail: "eventId: evt-f1-battlefield-construction | disposition: delivered-hud-notice | action: retain | kind: achievement | severity: success | verbatimText: unrecorded | Dungeon AI announces Battlefield Construction! to Carl in Ch. 30."
+    evidence:
+      - sourceId: src-wiki-floor-1-achievements
+        locator:
+          book: 1
+          chapter: 30
+        relationship: supports
+        confidence: corroborated
+    unknowns:
+      - verbatim_notice_text_unrecorded
+  - id: F1-NOTIF-041
+    domain: achievement
+    kind: event
+    claim:
+      summary: The Dungeon AI delivers an achievement notification to Carl for This Little Piggy Went to Market!.
+      detail: "eventId: evt-f1-achievement-little-piggy-went-to-market | disposition: delivered-hud-notice | action: retain | kind: achievement | severity: success | verbatimText: unrecorded | Dungeon AI announces This Little Piggy Went to Market! to Carl in Ch. 30."
+    evidence:
+      - sourceId: src-wiki-floor-1-achievements
+        locator:
+          book: 1
+          chapter: 30
+        relationship: supports
+        confidence: corroborated
+    unknowns:
+      - verbatim_notice_text_unrecorded
+  - id: F1-NOTIF-042
+    domain: achievement
+    kind: event
+    claim:
+      summary: The Dungeon AI delivers an achievement notification to the party (including Carl) for You Found Stairs!.
+      detail: "eventId: evt-f1-achievement-found-stairs | disposition: delivered-hud-notice | action: retain | kind: achievement | severity: success | verbatimText: unrecorded | Dungeon AI announces You Found Stairs! to the party (including Carl) in Ch. 30."
+    evidence:
+      - sourceId: src-wiki-floor-1-achievements
+        locator:
+          book: 1
+          chapter: 30
+        relationship: supports
+        confidence: corroborated
+    unknowns:
+      - verbatim_notice_text_unrecorded
+  - id: F1-NOTIF-043
+    domain: floor-system
+    kind: event
+    claim:
+      summary: The First Floor five-day collapse countdown notice is displayed to crawlers including Carl.
+      detail: "eventId: evt-f1-countdown-start | disposition: delivered-hud-notice | action: add_delivery | kind: floor | severity: warning | verbatimText: unrecorded | First Floor opens and its five-day collapse countdown is displayed to crawlers including Carl."
+    evidence:
+      - sourceId: src-dcc-database-floor-1
+        locator:
+          book: 1
+        relationship: supports
+        confidence: corroborated
+    unknowns:
+      - verbatim_notice_text_unrecorded
+  - id: F1-NOTIF-044
+    domain: party
+    kind: event
+    claim:
+      summary: Donut forms the Royal Court of Princess Donut with Carl, but a discrete HUD notification popup to Carl is unestablished.
+      detail: "eventId: evt-f1-party-royal-court-formed | disposition: timeline-event-only-unestablished | action: omit | Party formation event; no explicit online attestation of a discrete System HUD notification popup to Carl."
+    evidence:
+      - sourceId: src-book-1
+        locator:
+          book: 1
+          chapter: 2
+        relationship: context
+        confidence: corroborated
+      - sourceId: src-booklovers-book-1
+        locator:
+          book: 1
+        relationship: context
+        confidence: corroborated
+    unknowns:
+      - notification_delivery_unestablished
+  - id: F1-NOTIF-045
+    domain: floor-system
+    kind: event
+    claim:
+      summary: Carl and Donut begin the First Floor tutorial, but HUD notification delivery is unestablished.
+      detail: "eventId: evt-f1-tutorial-start | disposition: timeline-event-only-unestablished | action: omit | Narrative progression milestone; HUD notification delivery not explicitly established."
+    evidence:
+      - sourceId: src-dcc-database-floor-1
+        locator:
+          book: 1
+        relationship: context
+        confidence: corroborated
+    unknowns:
+      - notification_delivery_unestablished
+  - id: F1-NOTIF-046
+    domain: floor-system
+    kind: event
+    claim:
+      summary: Cascadia delivers a floor-wide admin announcement closing surface stairwells and reporting crawler counts to all crawlers including Carl.
+      detail: "eventId: evt-f1-cascadia-announcement | disposition: delivered-hud-notice | action: add_delivery | kind: system | severity: info | verbatimText: unrecorded | Cascadia's floor-wide admin announcement closing surface stairwells and reporting crawler counts is delivered to all crawlers including Carl."
+    evidence:
+      - sourceId: src-dcc-database-floor-1
+        locator:
+          book: 1
+        relationship: supports
+        confidence: corroborated
+      - sourceId: src-wiki-first-floor
+        locator:
+          book: 1
+        relationship: supports
+        confidence: corroborated
+    unknowns:
+      - verbatim_notice_text_unrecorded
+  - id: F1-NOTIF-047
+    domain: floor-system
+    kind: event
+    claim:
+      summary: Carl and Donut complete the First Floor tutorial, but a discrete HUD popup is unestablished.
+      detail: "eventId: evt-f1-tutorial-complete | disposition: timeline-event-only-unestablished | action: omit | Narrative milestone; no explicit HUD popup established."
+    evidence:
+      - sourceId: src-dcc-database-floor-1
+        locator:
+          book: 1
+        relationship: context
+        confidence: corroborated
+    unknowns:
+      - notification_delivery_unestablished
+  - id: F1-NOTIF-048
+    domain: magic
+    kind: event
+    claim:
+      summary: Carl receives the basic healing spell in the Magic menu tutorial, but a separate HUD notification popup is unestablished.
+      detail: "eventId: evt-f1-basic-healing-spell | disposition: timeline-event-only-unestablished | action: omit | Granted inside the Magic menu tutorial; no separate HUD notification popup established."
+    evidence:
+      - sourceId: src-book-1
+        locator:
+          book: 1
+          chapter: 6
+        relationship: context
+        confidence: corroborated
+    unknowns:
+      - notification_delivery_unestablished
+  - id: F1-NOTIF-049
+    domain: floor-system
+    kind: event
+    claim:
+      summary: The system reports 4,322,395 crawlers remaining, but discrete HUD notification delivery is unestablished.
+      detail: "eventId: evt-f1-crawlers-4322395 | disposition: timeline-event-only-unestablished | action: omit | Crawler count report; unestablished whether pushed as a discrete HUD notice vs. passive HUD counter or broadcast stat."
+    evidence:
+      - sourceId: src-dcc-database-floor-1
+        locator:
+          book: 1
+        relationship: context
+        confidence: candidate
+    unknowns:
+      - notification_delivery_unestablished
+  - id: F1-NOTIF-050
+    domain: floor-system
+    kind: event
+    claim:
+      summary: The system reports 4,148,111 crawlers remaining, but discrete HUD notification delivery is unestablished.
+      detail: "eventId: evt-f1-crawlers-4148111 | disposition: timeline-event-only-unestablished | action: omit | Crawler count report; discrete HUD notification delivery not explicitly established."
+    evidence:
+      - sourceId: src-dcc-database-floor-1
+        locator:
+          book: 1
+        relationship: context
+        confidence: candidate
+    unknowns:
+      - notification_delivery_unestablished
+  - id: F1-NOTIF-051
+    domain: floor-system
+    kind: event
+    claim:
+      summary: Cascadia delivers a floor-wide system patch populating Floor 2 stairs and updating floor rules to all crawlers including Carl.
+      detail: "eventId: evt-f1-floor-2-stairs | disposition: delivered-hud-notice | action: add_delivery | kind: system | severity: info | verbatimText: unrecorded | Cascadia's floor-wide system patch populating Floor 2 stairs, announcing head-start rules, and updating combat/bathroom mechanics is delivered to all crawlers including Carl."
+    evidence:
+      - sourceId: src-dcc-database-floor-1
+        locator:
+          book: 1
+        relationship: supports
+        confidence: corroborated
+    unknowns:
+      - verbatim_notice_text_unrecorded
+  - id: F1-NOTIF-052
+    domain: floor-system
+    kind: event
+    claim:
+      summary: The system reports 3,594,517 crawlers remaining, but discrete HUD notification delivery is unestablished.
+      detail: "eventId: evt-f1-crawlers-3594517 | disposition: timeline-event-only-unestablished | action: omit | Crawler count report; discrete HUD notification delivery not explicitly established."
+    evidence:
+      - sourceId: src-dcc-database-floor-1
+        locator:
+          book: 1
+        relationship: context
+        confidence: candidate
+    unknowns:
+      - notification_delivery_unestablished
+  - id: F1-NOTIF-053
+    domain: floor-system
+    kind: event
+    claim:
+      summary: A Floor 1 system patch updating language support, Feral Rabies, and mob levels is delivered to crawlers including Carl.
+      detail: "eventId: evt-f1-system-patch | disposition: delivered-hud-notice | action: add_delivery | kind: system | severity: info | verbatimText: unrecorded | Floor 1 system patch (cross-language support, Feral Rabies cure, mob adjustments) delivered to crawlers including Carl."
+    evidence:
+      - sourceId: src-dcc-database-floor-1
+        locator:
+          book: 1
+        relationship: supports
+        confidence: corroborated
+    unknowns:
+      - verbatim_notice_text_unrecorded
+  - id: F1-NOTIF-054
+    domain: magic
+    kind: event
+    claim:
+      summary: Puddle Jumper is granted to Princess Donut, not Carl.
+      detail: "eventId: evt-f1-puddle-jumper-granted | disposition: non-carl-recipient | action: omit | Recipient is Princess Donut; no evidence of a Carl HUD notification."
+    evidence:
+      - sourceId: src-bookworm-book-1
+        locator:
+          book: 1
+          chapter: 25
+        relationship: supports
+        confidence: confirmed
+  - id: F1-NOTIF-055
+    domain: broadcast
+    kind: event
+    claim:
+      summary: Dungeon Crawler World episode three airs with a crawler count of 2,552,085 as a viewer broadcast, not a Carl HUD notice.
+      detail: "eventId: evt-f1-crawlers-2552085 | disposition: viewer-broadcast | action: omit | Framed as Dungeon Crawler World episode three airing (viewer broadcast); not a Carl-targeted HUD notice."
+    evidence:
+      - sourceId: src-dcc-database-floor-1
+        locator:
+          book: 1
+        relationship: supports
+        confidence: corroborated
+  - id: F1-NOTIF-056
+    domain: floor-system
+    kind: event
+    claim:
+      summary: A late Floor 1 system patch updating spells/mobs and reiterating the hallway-bathroom warning is delivered to crawlers including Carl.
+      detail: "eventId: evt-f1-system-patch-late | disposition: delivered-hud-notice | action: add_delivery | kind: system | severity: warning | verbatimText: unrecorded | Late Floor 1 system patch updating spells/mobs and reiterating the hallway-bathroom warning is delivered to crawlers including Carl."
+    evidence:
+      - sourceId: src-dcc-database-floor-1
+        locator:
+          book: 1
+        relationship: supports
+        confidence: corroborated
+    unknowns:
+      - verbatim_notice_text_unrecorded
+  - id: F1-NOTIF-057
+    domain: floor-system
+    kind: event
+    claim:
+      summary: Carl exits the First Floor, but a separate HUD notice beyond You Found Stairs! is unestablished.
+      detail: "eventId: evt-f1-exit | disposition: timeline-event-only-unestablished | action: omit | Narrative floor-exit event; separate HUD notice beyond evt-f1-achievement-found-stairs is not established."
+    evidence:
+      - sourceId: src-wiki-floor-1-achievements
+        locator:
+          book: 1
+          chapter: 30
+        relationship: context
+        confidence: corroborated
+    unknowns:
+      - notification_delivery_unestablished
+  - id: F1-NOTIF-058
+    domain: floor-system
+    kind: event
+    claim:
+      summary: The First Floor collapse announcement and survivor/casualty report is delivered system-wide to surviving crawlers including Carl.
+      detail: "eventId: evt-f1-floor-collapse | disposition: delivered-hud-notice | action: add_delivery | kind: floor | severity: critical | verbatimText: unrecorded | Floor 1 collapse announcement and survivor/casualty report delivered system-wide to surviving crawlers including Carl."
+    evidence:
+      - sourceId: src-wiki-first-floor
+        locator:
+          book: 1
+        relationship: supports
+        confidence: corroborated
+    unknowns:
+      - verbatim_notice_text_unrecorded
+  - id: F1-NOTIF-059
+    domain: floor-system
+    kind: event
+    claim:
+      summary: The Dungeon AI delivers an initial System welcome notice to Carl upon entering the World Dungeon on Floor 1.
+      detail: "eventId: NEW | disposition: delivered-hud-notice | action: add_new_event | kind: system | severity: info | verbatimText: unrecorded | Initial Dungeon AI / System welcome notice delivered to Carl upon descending the surface stairwell into the World Dungeon."
+    evidence:
+      - sourceId: src-wiki-first-floor
+        locator:
+          book: 1
+          chapter: 2
+        relationship: supports
+        confidence: corroborated
+    unknowns:
+      - verbatim_notice_text_unrecorded
+  - id: F1-NOTIF-060
+    domain: pet
+    kind: event
+    claim:
+      summary: The System delivers a HUD notice registering Princess Donut's transformation into an intelligent crawler.
+      detail: "eventId: NEW | disposition: delivered-hud-notice | action: add_new_event | kind: system | severity: info | verbatimText: unrecorded | System HUD notice registering Princess Donut's transformation into an intelligent crawler after eating the Enhanced Pet Biscuit."
+    evidence:
+      - sourceId: src-booklovers-book-1
+        locator:
+          book: 1
+          chapter: 2
+        relationship: supports
+        confidence: candidate
+    unknowns:
+      - verbatim_notice_text_unrecorded

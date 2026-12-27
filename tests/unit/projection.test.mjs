@@ -545,7 +545,8 @@ test("Awards / Boxes require an explicit, source-backed inventory transition", (
   assert.ok(achievement && award && opened);
   assert.equal(award.type, "ItemAcquired");
   assert.equal(award.causationId, achievement.id);
-  assert.equal(award.notificationDelivery?.kind, "reward");
+  assert.equal(achievement.notificationDelivery?.kind, "achievement");
+  assert.equal(award.notificationDelivery, undefined);
   assert.ok(award.evidence.some((e) => e.sourceId === "src-book-1"));
 
   const beforeAward = projectState(compiledTimeline, achievement.sequence);

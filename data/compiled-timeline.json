@@ -12,7 +12,7 @@
       }
     },
     "createdAt": "2026-09-28T00:55:16.404Z",
-    "updatedAt": "2026-12-26T19:02:10.554Z"
+    "updatedAt": "2026-12-27T03:11:04.231Z"
   },
   "floors": [
     {
@@ -620,7 +620,13 @@
       "crawlerId": "crawler-carl",
       "name": "Carl",
       "crawlerNumber": "4,122",
-      "race": "Human"
+      "race": "Human",
+      "notificationDelivery": {
+        "delivered": true,
+        "kind": "system",
+        "severity": "info",
+        "title": "World Dungeon Entry"
+      }
     },
     {
       "id": "evt-f1-party-royal-court-formed",
@@ -723,11 +729,6 @@
           "confidence": "corroborated"
         }
       ],
-      "notificationDelivery": {
-        "delivered": true,
-        "kind": "achievement",
-        "severity": "success"
-      },
       "achievement": {
         "id": "achievement-trailblazing-crazy-cat-lady",
         "title": "Trailblazing Crazy Cat Lady",
@@ -802,11 +803,6 @@
           "confidence": "confirmed"
         }
       ],
-      "notificationDelivery": {
-        "delivered": true,
-        "kind": "reward",
-        "severity": "success"
-      },
       "item": {
         "instanceId": "inst-f1-award-silver-adventurer-box",
         "itemId": "item-award-silver-adventurer-box",
@@ -880,11 +876,6 @@
           "confidence": "confirmed"
         }
       ],
-      "notificationDelivery": {
-        "delivered": true,
-        "kind": "reward",
-        "severity": "success"
-      },
       "item": {
         "instanceId": "inst-f1-award-bronze-adventurer-box",
         "itemId": "item-award-bronze-adventurer-box",
@@ -958,11 +949,6 @@
           "confidence": "confirmed"
         }
       ],
-      "notificationDelivery": {
-        "delivered": true,
-        "kind": "reward",
-        "severity": "success"
-      },
       "item": {
         "instanceId": "inst-f1-award-gold-apparel-box",
         "itemId": "item-award-gold-apparel-box",
@@ -1036,11 +1022,6 @@
           "confidence": "confirmed"
         }
       ],
-      "notificationDelivery": {
-        "delivered": true,
-        "kind": "reward",
-        "severity": "success"
-      },
       "item": {
         "instanceId": "inst-f1-award-bronze-weapon-box",
         "itemId": "item-award-bronze-weapon-box",
@@ -1225,7 +1206,13 @@
           "confidence": "corroborated"
         }
       ],
-      "kind": "other"
+      "kind": "other",
+      "notificationDelivery": {
+        "delivered": true,
+        "kind": "system",
+        "severity": "info",
+        "title": "Surface Stairwells Closed — Cascadia Announcement"
+      }
     },
     {
       "id": "evt-f1-tutorial-complete",
@@ -1684,12 +1671,7 @@
           "confidence": "corroborated"
         }
       ],
-      "level": 2,
-      "notificationDelivery": {
-        "delivered": true,
-        "kind": "progression",
-        "severity": "success"
-      }
+      "level": 2
     },
     {
       "id": "evt-f1-goblin-pass",
@@ -1714,11 +1696,6 @@
         "id": "entitlement-goblin-pass-tattoo",
         "name": "Goblin Pass Tattoo",
         "location": "left inner forearm"
-      },
-      "notificationDelivery": {
-        "delivered": true,
-        "kind": "reward",
-        "severity": "success"
       }
     },
     {
@@ -2012,12 +1989,7 @@
           "confidence": "corroborated"
         }
       ],
-      "level": 3,
-      "notificationDelivery": {
-        "delivered": true,
-        "kind": "progression",
-        "severity": "success"
-      }
+      "level": 3
     },
     {
       "id": "evt-f1-silver-ring-plus-1-con",
@@ -2073,12 +2045,7 @@
           "confidence": "corroborated"
         }
       ],
-      "level": 5,
-      "notificationDelivery": {
-        "delivered": true,
-        "kind": "progression",
-        "severity": "success"
-      }
+      "level": 5
     },
     {
       "id": "evt-f1-crawlers-4322395",
@@ -2222,7 +2189,13 @@
           "confidence": "corroborated"
         }
       ],
-      "kind": "rule-changed"
+      "kind": "rule-changed",
+      "notificationDelivery": {
+        "delivered": true,
+        "kind": "system",
+        "severity": "info",
+        "title": "Floor 2 Stairwells Populated — System Patch"
+      }
     },
     {
       "id": "evt-f1-level-7",
@@ -2242,12 +2215,7 @@
           "confidence": "corroborated"
         }
       ],
-      "level": 7,
-      "notificationDelivery": {
-        "delivered": true,
-        "kind": "progression",
-        "severity": "success"
-      }
+      "level": 7
     },
     {
       "id": "evt-f1-level-8",
@@ -2267,12 +2235,7 @@
           "confidence": "corroborated"
         }
       ],
-      "level": 8,
-      "notificationDelivery": {
-        "delivered": true,
-        "kind": "progression",
-        "severity": "success"
-      }
+      "level": 8
     },
     {
       "id": "evt-f1-msg-party-first-exchange",
@@ -2471,11 +2434,6 @@
         "id": "entitlement-desperado-pass-tattoo",
         "name": "Desperado Pass Tattoo",
         "location": "neck"
-      },
-      "notificationDelivery": {
-        "delivered": true,
-        "kind": "reward",
-        "severity": "success"
       }
     },
     {
@@ -2532,12 +2490,7 @@
           "confidence": "corroborated"
         }
       ],
-      "level": 9,
-      "notificationDelivery": {
-        "delivered": true,
-        "kind": "progression",
-        "severity": "success"
-      }
+      "level": 9
     },
     {
       "id": "evt-f1-level-10",
@@ -2557,12 +2510,7 @@
           "confidence": "corroborated"
         }
       ],
-      "level": 10,
-      "notificationDelivery": {
-        "delivered": true,
-        "kind": "progression",
-        "severity": "success"
-      }
+      "level": 10
     },
     {
       "id": "evt-f1-episode-2",
@@ -2602,7 +2550,13 @@
           "confidence": "corroborated"
         }
       ],
-      "kind": "rule-changed"
+      "kind": "rule-changed",
+      "notificationDelivery": {
+        "delivered": true,
+        "kind": "system",
+        "severity": "info",
+        "title": "First Floor System Patch"
+      }
     },
     {
       "id": "evt-f1-puddle-jumper-granted",
@@ -2690,11 +2644,6 @@
           "confidence": "corroborated"
         }
       ],
-      "notificationDelivery": {
-        "delivered": true,
-        "kind": "achievement",
-        "severity": "success"
-      },
       "achievement": {
         "id": "achievement-bitchmeat",
         "title": "Bitchmeat",
@@ -2804,7 +2753,13 @@
           "confidence": "corroborated"
         }
       ],
-      "kind": "rule-changed"
+      "kind": "rule-changed",
+      "notificationDelivery": {
+        "delivered": true,
+        "kind": "system",
+        "severity": "warning",
+        "title": "First Floor System Patch & Bathroom Warning"
+      }
     },
     {
       "id": "evt-f1-ball-of-swine",
@@ -3107,7 +3062,13 @@
           "confidence": "corroborated"
         }
       ],
-      "kind": "floor-collapsed"
+      "kind": "floor-collapsed",
+      "notificationDelivery": {
+        "delivered": true,
+        "kind": "floor",
+        "severity": "critical",
+        "title": "First Floor Collapse"
+      }
     },
     {
       "id": "evt-f1-episode-4",
@@ -3190,7 +3151,13 @@
           "confidence": "confirmed"
         }
       ],
-      "kind": "episode-released"
+      "kind": "episode-released",
+      "notificationDelivery": {
+        "delivered": true,
+        "kind": "floor",
+        "severity": "warning",
+        "title": "Second Floor Collapse Countdown Active"
+      }
     },
     {
       "id": "evt-f2-goo-inator",
@@ -3279,7 +3246,13 @@
           "confidence": "corroborated"
         }
       ],
-      "kind": "rule-changed"
+      "kind": "rule-changed",
+      "notificationDelivery": {
+        "delivered": true,
+        "kind": "system",
+        "severity": "warning",
+        "title": "Second Floor Announcement — Cascadia"
+      }
     },
     {
       "id": "evt-f2-broadcast-snapshot-early",
@@ -3369,7 +3342,13 @@
           "confidence": "corroborated"
         }
       ],
-      "kind": "rule-changed"
+      "kind": "rule-changed",
+      "notificationDelivery": {
+        "delivered": true,
+        "kind": "system",
+        "severity": "warning",
+        "title": "Second Floor System Patch — Cascadia"
+      }
     },
     {
       "id": "evt-f2-rage-elemental-defeated",
@@ -3561,12 +3540,7 @@
           "confidence": "corroborated"
         }
       ],
-      "level": 11,
-      "notificationDelivery": {
-        "delivered": true,
-        "kind": "progression",
-        "severity": "success"
-      }
+      "level": 11
     },
     {
       "id": "evt-f2-jug-o-boom-crafted",
@@ -3661,11 +3635,6 @@
         "id": "entitlement-f2-dungeonpreneur-royalty",
         "name": "Dungeonpreneur royalty",
         "description": "Carl receives a gold-coin royalty for kills made with his invention by other crawlers."
-      },
-      "notificationDelivery": {
-        "delivered": true,
-        "kind": "reward",
-        "severity": "success"
       }
     },
     {
@@ -3739,7 +3708,13 @@
           "confidence": "corroborated"
         }
       ],
-      "kind": "rule-changed"
+      "kind": "rule-changed",
+      "notificationDelivery": {
+        "delivered": true,
+        "kind": "system",
+        "severity": "info",
+        "title": "Second Floor Daily Announcement — Cascadia"
+      }
     },
     {
       "id": "evt-f2-chat-admin-pr-unlocked",
@@ -4140,12 +4115,7 @@
           "confidence": "corroborated"
         }
       ],
-      "level": 12,
-      "notificationDelivery": {
-        "delivered": true,
-        "kind": "progression",
-        "severity": "success"
-      }
+      "level": 12
     },
     {
       "id": "evt-f2-episode-8",
@@ -4263,11 +4233,6 @@
           "confidence": "corroborated"
         }
       ],
-      "notificationDelivery": {
-        "delivered": true,
-        "kind": "achievement",
-        "severity": "success"
-      },
       "achievement": {
         "id": "achievement-menagerie",
         "title": "Menagerie!",
@@ -4406,12 +4371,7 @@
           "confidence": "corroborated"
         }
       ],
-      "level": 13,
-      "notificationDelivery": {
-        "delivered": true,
-        "kind": "progression",
-        "severity": "success"
-      }
+      "level": 13
     },
     {
       "id": "evt-f2-floor-3-descent",
@@ -4544,7 +4504,13 @@
           "confidence": "corroborated"
         }
       ],
-      "kind": "floor-collapsed"
+      "kind": "floor-collapsed",
+      "notificationDelivery": {
+        "delivered": true,
+        "kind": "floor",
+        "severity": "critical",
+        "title": "Second Floor Collapse"
+      }
     },
     {
       "id": "evt-f3-entered",
@@ -4782,7 +4748,13 @@
       "questId": "quest-show-must-go-on",
       "title": "The Show Must Go On",
       "urgency": "STANDARD",
-      "status": "active"
+      "status": "active",
+      "notificationDelivery": {
+        "delivered": true,
+        "kind": "quest",
+        "severity": "info",
+        "title": "Quest Started: The Show Must Go On"
+      }
     },
     {
       "id": "evt-f3-big-top-ticket-acquired",
@@ -5372,7 +5344,13 @@
       "questId": "quest-show-must-go-on",
       "title": "The Show Must Go On",
       "urgency": "COMPLETED",
-      "status": "completed"
+      "status": "completed",
+      "notificationDelivery": {
+        "delivered": true,
+        "kind": "quest",
+        "severity": "success",
+        "title": "Quest Completed: The Show Must Go On"
+      }
     },
     {
       "id": "evt-f3-vengeance-of-the-daughter",
@@ -5664,7 +5642,13 @@
       "questId": "quest-sex-workers-from-heavens",
       "title": "Sex Workers Who Fell from the Heavens",
       "urgency": "STANDARD",
-      "status": "active"
+      "status": "active",
+      "notificationDelivery": {
+        "delivered": true,
+        "kind": "quest",
+        "severity": "info",
+        "title": "Quest Started: Sex Workers Who Fell from the Heavens"
+      }
     },
     {
       "id": "evt-f3-achievement-one-quadrillion-views",
@@ -5682,11 +5666,6 @@
           "confidence": "corroborated"
         }
       ],
-      "notificationDelivery": {
-        "delivered": true,
-        "kind": "achievement",
-        "severity": "success"
-      },
       "achievement": {
         "id": "achievement-one-quadrillion-views",
         "title": "One Quadrillion!",
@@ -5988,7 +5967,13 @@
       "questId": "quest-sex-workers-from-heavens",
       "title": "Sex Workers Who Fell from the Heavens",
       "urgency": "COMPLETED",
-      "status": "completed"
+      "status": "completed",
+      "notificationDelivery": {
+        "delivered": true,
+        "kind": "quest",
+        "severity": "success",
+        "title": "Quest Completed: Sex Workers Who Fell from the Heavens"
+      }
     },
     {
       "id": "evt-f3-fools-who-broke-the-glass",
@@ -6012,7 +5997,13 @@
       "questId": "quest-fools-who-broke-the-glass",
       "title": "Fools Who Broke the Glass",
       "urgency": "URGENT",
-      "status": "active"
+      "status": "active",
+      "notificationDelivery": {
+        "delivered": true,
+        "kind": "quest",
+        "severity": "critical",
+        "title": "Emergency Quest: Fools Who Broke the Glass"
+      }
     },
     {
       "id": "evt-f3-chat-quest-unlocked",
@@ -6251,7 +6242,13 @@
       "questId": "quest-fools-who-broke-the-glass",
       "title": "Fools Who Broke the Glass",
       "urgency": "COMPLETED",
-      "status": "completed"
+      "status": "completed",
+      "notificationDelivery": {
+        "delivered": true,
+        "kind": "quest",
+        "severity": "success",
+        "title": "Quest Completed: Fools Who Broke the Glass"
+      }
     },
     {
       "id": "evt-f3-achievement-bandit",

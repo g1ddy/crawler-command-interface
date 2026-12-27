@@ -1017,6 +1017,12 @@
           "confidence": "corroborated"
         }
       ],
+      "notificationDelivery": {
+        "delivered": true,
+        "kind": "system",
+        "severity": "info",
+        "title": "World Dungeon Entry"
+      },
       "order": 2
     },
     {
@@ -1107,11 +1113,6 @@
           "confidence": "corroborated"
         }
       ],
-      "notificationDelivery": {
-        "delivered": true,
-        "kind": "achievement",
-        "severity": "success"
-      },
       "order": 5
     },
     {
@@ -1167,11 +1168,6 @@
           "confidence": "confirmed"
         }
       ],
-      "notificationDelivery": {
-        "delivered": true,
-        "kind": "reward",
-        "severity": "success"
-      },
       "order": 7
     },
     {
@@ -1227,11 +1223,6 @@
           "confidence": "confirmed"
         }
       ],
-      "notificationDelivery": {
-        "delivered": true,
-        "kind": "reward",
-        "severity": "success"
-      },
       "order": 9
     },
     {
@@ -1287,11 +1278,6 @@
           "confidence": "confirmed"
         }
       ],
-      "notificationDelivery": {
-        "delivered": true,
-        "kind": "reward",
-        "severity": "success"
-      },
       "order": 11
     },
     {
@@ -1347,11 +1333,6 @@
           "confidence": "confirmed"
         }
       ],
-      "notificationDelivery": {
-        "delivered": true,
-        "kind": "reward",
-        "severity": "success"
-      },
       "order": 13
     },
     {
@@ -1513,6 +1494,12 @@
           "confidence": "corroborated"
         }
       ],
+      "notificationDelivery": {
+        "delivered": true,
+        "kind": "system",
+        "severity": "info",
+        "title": "Surface Stairwells Closed — Cascadia Announcement"
+      },
       "order": 20
     },
     {
@@ -1854,11 +1841,6 @@
           "confidence": "corroborated"
         }
       ],
-      "notificationDelivery": {
-        "delivered": true,
-        "kind": "progression",
-        "severity": "success"
-      },
       "order": 33
     },
     {
@@ -1884,11 +1866,6 @@
           "confidence": "corroborated"
         }
       ],
-      "notificationDelivery": {
-        "delivered": true,
-        "kind": "reward",
-        "severity": "success"
-      },
       "order": 34
     },
     {
@@ -2123,11 +2100,6 @@
           "confidence": "corroborated"
         }
       ],
-      "notificationDelivery": {
-        "delivered": true,
-        "kind": "progression",
-        "severity": "success"
-      },
       "order": 43
     },
     {
@@ -2176,11 +2148,6 @@
           "confidence": "corroborated"
         }
       ],
-      "notificationDelivery": {
-        "delivered": true,
-        "kind": "progression",
-        "severity": "success"
-      },
       "order": 45
     },
     {
@@ -2316,6 +2283,12 @@
           "confidence": "corroborated"
         }
       ],
+      "notificationDelivery": {
+        "delivered": true,
+        "kind": "system",
+        "severity": "info",
+        "title": "Floor 2 Stairwells Populated — System Patch"
+      },
       "order": 51
     },
     {
@@ -2336,11 +2309,6 @@
           "confidence": "corroborated"
         }
       ],
-      "notificationDelivery": {
-        "delivered": true,
-        "kind": "progression",
-        "severity": "success"
-      },
       "order": 52
     },
     {
@@ -2361,11 +2329,6 @@
           "confidence": "corroborated"
         }
       ],
-      "notificationDelivery": {
-        "delivered": true,
-        "kind": "progression",
-        "severity": "success"
-      },
       "order": 53
     },
     {
@@ -2534,11 +2497,6 @@
           "confidence": "corroborated"
         }
       ],
-      "notificationDelivery": {
-        "delivered": true,
-        "kind": "reward",
-        "severity": "success"
-      },
       "order": 59
     },
     {
@@ -2587,11 +2545,6 @@
           "confidence": "corroborated"
         }
       ],
-      "notificationDelivery": {
-        "delivered": true,
-        "kind": "progression",
-        "severity": "success"
-      },
       "order": 61
     },
     {
@@ -2612,11 +2565,6 @@
           "confidence": "corroborated"
         }
       ],
-      "notificationDelivery": {
-        "delivered": true,
-        "kind": "progression",
-        "severity": "success"
-      },
       "order": 62
     },
     {
@@ -2657,6 +2605,12 @@
           "confidence": "corroborated"
         }
       ],
+      "notificationDelivery": {
+        "delivered": true,
+        "kind": "system",
+        "severity": "info",
+        "title": "First Floor System Patch"
+      },
       "order": 64
     },
     {
@@ -2735,11 +2689,6 @@
           "confidence": "corroborated"
         }
       ],
-      "notificationDelivery": {
-        "delivered": true,
-        "kind": "achievement",
-        "severity": "success"
-      },
       "order": 67
     },
     {
@@ -2826,6 +2775,12 @@
           "confidence": "corroborated"
         }
       ],
+      "notificationDelivery": {
+        "delivered": true,
+        "kind": "system",
+        "severity": "warning",
+        "title": "First Floor System Patch & Bathroom Warning"
+      },
       "order": 71
     },
     {
@@ -3068,6 +3023,12 @@
           "confidence": "corroborated"
         }
       ],
+      "notificationDelivery": {
+        "delivered": true,
+        "kind": "floor",
+        "severity": "critical",
+        "title": "First Floor Collapse"
+      },
       "order": 81
     },
     {
