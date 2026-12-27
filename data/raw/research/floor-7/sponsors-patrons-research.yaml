@@ -1,0 +1,67 @@
+schemaVersion: crawler-research/v1
+storyId: dcc
+floor: 7
+sources:
+  - id: src-fandom-seventh-floor
+    kind: wiki
+    trust: corroborating
+    title: Seventh Floor | Dungeon Crawler Carl Wiki
+    url: https://dungeon-crawler-carl.fandom.com/wiki/Seventh_Floor
+  - id: src-fandom-sponsors
+    kind: wiki
+    trust: corroborating
+    title: Sponsors | Dungeon Crawler Carl Wiki
+    url: https://dungeon-crawler-carl.fandom.com/wiki/Sponsors
+  - id: src-fandom-second-floor
+    kind: wiki
+    trust: corroborating
+    title: Second Floor | Dungeon Crawler Carl Wiki
+    url: https://dungeon-crawler-carl.fandom.com/wiki/Second_Floor
+  - id: src-fandom-book5-summaries
+    kind: wiki
+    trust: corroborating
+    title: Book 5 Chapter Summaries | Dungeon Crawler Carl Wiki
+    url: https://dungeon-crawler-carl.fandom.com/wiki/Book_5_Chapter_Summaries
+claims:
+  - id: F7-PAT-001
+    domain: floor-system
+    kind: state
+    claim:
+      summary: Floor 7 legally unlocks benefactor stake transfers with no fourth patronage slot opening.
+      detail: "concept: patronage-mechanics | delivery: timeline-event-only-unestablished | Under the Floor 2 patronage rules, benefactors may sell or transfer their patronage stakes at their own discretion starting on Floor 7, while the 3-patron cap remains unchanged."
+    evidence:
+      - sourceId: src-fandom-sponsors
+        locator:
+          book: 5
+          section: Seventh Floor Transfers
+        relationship: supports
+        confidence: confirmed
+      - sourceId: src-fandom-second-floor
+        locator:
+          book: 1
+          section: Patronage Rules
+        relationship: corroborates
+        confidence: confirmed
+    unknowns:
+      - notification_delivery_unestablished
+  - id: F7-SPON-001
+    domain: broadcast
+    kind: event
+    claim:
+      summary: Zero sponsorship transitions, stake transfers, Fan Boxes, or Benefactor Boxes occur on Floor 7 due to its immediate destruction by Prepotente.
+      detail: "concept: sponsorship-lifecycle | recipients: Carl, Princess Donut, Katia Grim | slotsUsed: 3 of 3 patronage slots occupied (unchanged from end of Floor 6) | delivery: timeline-event-only-unestablished | Minutes after Floor 7 opens, Prepotente shatters the floor using The Apothecary's routed tools (Enchanted Stick of Cascadia's Screams and Enchanted Hammer of Fast Forward), sending all 38,532 crawlers straight to Floor 8 with their end-of-Floor-6 sponsorship rosters intact."
+    evidence:
+      - sourceId: src-fandom-seventh-floor
+        locator:
+          book: 5
+          section: Summary
+        relationship: supports
+        confidence: confirmed
+      - sourceId: src-fandom-book5-summaries
+        locator:
+          book: 5
+          section: Seventh Floor
+        relationship: corroborates
+        confidence: confirmed
+    unknowns:
+      - notification_delivery_unestablished

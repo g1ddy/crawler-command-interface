@@ -1,0 +1,327 @@
+schemaVersion: crawler-research/v1
+storyId: dcc
+floor: 4
+sources:
+  - id: src-fandom-sponsors
+    kind: wiki
+    trust: corroborating
+    title: Sponsors | Dungeon Crawler Carl Wiki
+    url: https://dungeon-crawler-carl.fandom.com/wiki/Sponsors
+  - id: src-fandom-book3-summaries
+    kind: wiki
+    trust: corroborating
+    title: Book 3 Chapter Summaries | Dungeon Crawler Carl Wiki
+    url: https://dungeon-crawler-carl.fandom.com/wiki/Book_3_Chapter_Summaries
+  - id: src-parapith-book3
+    kind: fan-compendium
+    trust: corroborating
+    title: The Dungeon Anarchist's Cookbook Summary | Parapith
+    url: https://parapith.weebly.com/book-summaries/dungeon-anarchists-cookbook
+  - id: src-fandom-fan-box
+    kind: wiki
+    trust: corroborating
+    title: Fan Box | Dungeon Crawler Carl Wiki
+    url: https://dungeon-crawler-carl.fandom.com/wiki/Fan_Box
+  - id: src-fandom-valtay
+    kind: wiki
+    trust: corroborating
+    title: Valtay Corporation | Dungeon Crawler Carl Wiki
+    url: https://dungeon-crawler-carl.fandom.com/wiki/Valtay_Corporation
+  - id: src-fandom-dnadia
+    kind: wiki
+    trust: corroborating
+    title: D'nadia | Dungeon Crawler Carl Wiki
+    url: https://dungeon-crawler-carl.fandom.com/wiki/D%27nadia
+  - id: src-fandom-skull-empire
+    kind: wiki
+    trust: corroborating
+    title: Skull Empire | Dungeon Crawler Carl Wiki
+    url: https://dungeon-crawler-carl.fandom.com/wiki/Skull_Empire
+  - id: src-fandom-hekla
+    kind: wiki
+    trust: corroborating
+    title: Hekla | Dungeon Crawler Carl Wiki
+    url: https://dungeon-crawler-carl.fandom.com/wiki/Hekla
+  - id: src-fandom-odette
+    kind: wiki
+    trust: corroborating
+    title: Odette | Dungeon Crawler Carl Wiki
+    url: https://dungeon-crawler-carl.fandom.com/wiki/Odette
+  - id: src-manatoast-broadcasts
+    kind: fan-compendium
+    trust: corroborating
+    title: Broadcasts, Sponsorship and Rewards | Mana Toast Media
+    url: https://manatoastmedia.com/broadcasts-sponsorship-rewards/
+  - id: src-abld-quick-ref
+    kind: fan-compendium
+    trust: corroborating
+    title: Dungeon Crawler Carl Quick Reference Guide | A Book Lover's Digest
+    url: https://www.abookloversdigest.com/post/dungeon-crawler-carl-quick-reference-guide
+claims:
+  - id: F4-PAT-001
+    domain: broadcast
+    kind: event
+    claim:
+      summary: Round 1 patronage auction opens upon Floor 4 arrival with a 45-hour countdown.
+      detail: "concept: patronage-mechanics | delivery: delivered-hud-notice | kind: system | severity: info | verbatimText: unrecorded | System Notice opens Round 1 patronage auction with a 45-hour countdown (departing from Borant's Floor 2 one-day estimate). Every surviving crawler secures a Round 1 Patron."
+    evidence:
+      - sourceId: src-fandom-sponsors
+        locator:
+          book: 3
+          section: Fourth Floor Auction
+        relationship: supports
+        confidence: confirmed
+    unknowns:
+      - verbatim_notice_text_unrecorded
+  - id: F4-SPON-001
+    domain: broadcast
+    kind: event
+    claim:
+      summary: The HUD Sponsorship tab unlocks on Floor 4 with one-way crawler-to-sponsor messaging rules.
+      detail: "concept: sponsorship-channel | delivery: timeline-event-only-unestablished | The Sponsorship tab is added to the crawler HUD (anchored to Book 3 Ch. 8 in chapter summaries; described as appearing upon sponsor award on the Sponsors wiki). It displays active sponsors, their Syndicate organizations, and co-sponsored crawlers, and permits one-way notes from crawler to sponsor only."
+    evidence:
+      - sourceId: src-fandom-book3-summaries
+        locator:
+          book: 3
+          chapter: 8
+          section: Chapter 8
+        relationship: supports
+        confidence: corroborated
+        note: States the sponsor tab unlocks in Ch. 8 prior to Carl's Ch. 11 Valtay award.
+      - sourceId: src-parapith-book3
+        locator:
+          book: 3
+          chapter: 8
+          section: Summary
+        relationship: corroborates
+        confidence: corroborated
+      - sourceId: src-fandom-sponsors
+        locator:
+          book: 3
+          section: Sponsorship Tab
+        relationship: supports
+        confidence: confirmed
+        note: States the Sponsorship tab appears once sponsors are awarded and details its three datasets and one-way note rule.
+    unknowns:
+      - notification_delivery_unestablished
+      - sponsorship_tab_ch8_empty_shell_state
+  - id: F4-FBOX-001
+    domain: inventory
+    kind: event
+    claim:
+      summary: Carl receives an audience-voted Platinum Fan Box on Floor 4 that triggers the Prize Carousel and yields The Dungeon Anarchist's Cookbook.
+      detail: "concept: fan-box-sponsor | recipient: Carl | boxTier: Platinum Fan Box | sponsor: audience_voted_no_corporate_sponsor | trigger: They like me! They really like me! Achievement | contents: Prize Carousel (Carl selects The Dungeon Anarchist's Cookbook) | obligation: none to any sponsor | delivery: delivered-hud-notice | kind: achievement | severity: success | verbatimText: unrecorded | Awarded in Book 3 Ch. 2; opened in Ch. 7."
+    evidence:
+      - sourceId: src-fandom-fan-box
+        locator:
+          book: 3
+          chapter: 2
+          section: Notable Fan Boxes
+        relationship: supports
+        confidence: confirmed
+      - sourceId: src-fandom-book3-summaries
+        locator:
+          book: 3
+          chapter: 7
+          section: Chapter 7
+        relationship: corroborates
+        confidence: confirmed
+    unknowns:
+      - verbatim_notice_text_unrecorded
+  - id: F4-FBOX-002
+    domain: inventory
+    kind: event
+    claim:
+      summary: Princess Donut receives an audience-voted Platinum Fan Box on Floor 4 containing the Enchanted Mongoliensis Saddle.
+      detail: "concept: fan-box-sponsor | recipient: Princess Donut | boxTier: Platinum Fan Box | sponsor: audience_voted_no_corporate_sponsor | trigger: They like me! They really like me! Achievement | contents: Enchanted Mongoliensis Saddle for Mongo | obligation: none | delivery: non-carl-recipient | Awarded in Book 3 Ch. 2; opened in Ch. 7; delivered exclusively to Donut."
+    evidence:
+      - sourceId: src-fandom-fan-box
+        locator:
+          book: 3
+          chapter: 2
+          section: Notable Fan Boxes
+        relationship: supports
+        confidence: confirmed
+      - sourceId: src-fandom-book3-summaries
+        locator:
+          book: 3
+          chapter: 7
+          section: Chapter 7
+        relationship: corroborates
+        confidence: confirmed
+  - id: F4-FBOX-003
+    domain: inventory
+    kind: event
+    claim:
+      summary: Katia Grim receives an audience-voted Platinum Fan Box on Floor 4 containing a riot forces shield and baton.
+      detail: "concept: fan-box-sponsor | recipient: Katia Grim | boxTier: Platinum Fan Box | sponsor: audience_voted_no_corporate_sponsor | trigger: Most new followers in a 30-hour period | contents: Enchanted Shade Gnoll Riot Forces Telescoping Crowd Control Baton and shield | obligation: none | delivery: non-carl-recipient | Opened in Book 3 Ch. 29; delivered exclusively to Katia."
+    evidence:
+      - sourceId: src-fandom-fan-box
+        locator:
+          book: 3
+          chapter: 29
+          section: Notable Fan Boxes
+        relationship: supports
+        confidence: confirmed
+      - sourceId: src-fandom-book3-summaries
+        locator:
+          book: 3
+          chapter: 29
+          section: Chapter 29
+        relationship: corroborates
+        confidence: confirmed
+  - id: F4-SPON-002
+    domain: broadcast
+    kind: event
+    claim:
+      summary: Valtay Corporation wins Carl's Slot 1 formal sponsorship on Floor 4 and sends a Bronze Benefactor Box with Neural Enhancer #544.
+      detail: "concept: sponsorship-lifecycle | recipient: Carl | sponsor: Valtay Corporation | slotsUsed: 1 of 3 patronage slots occupied | benefits: Bronze Benefactor Box containing Neural Enhancer #544 (Variant 32.c) for subspace portal analysis | obligations: Valtay commercials air on Carl's feed | delivery: delivered-hud-notice | kind: system | severity: info | verbatimText: unrecorded | Admin Notice names Valtay in Book 3 Ch. 11; Carl sends a one-way thank-you note via the Sponsorship tab; Benefactor Box arrives in Ch. 13."
+    evidence:
+      - sourceId: src-fandom-sponsors
+        locator:
+          book: 3
+          chapter: 11
+          section: Carl's Sponsors
+        relationship: supports
+        confidence: confirmed
+      - sourceId: src-fandom-book3-summaries
+        locator:
+          book: 3
+          chapter: 13
+          section: Chapter 13
+        relationship: corroborates
+        confidence: confirmed
+      - sourceId: src-fandom-valtay
+        locator:
+          book: 3
+          section: Sponsorship
+        relationship: corroborates
+        confidence: confirmed
+      - sourceId: src-manatoast-broadcasts
+        locator:
+          book: 3
+          section: Sponsorship Communications
+        relationship: corroborates
+        confidence: confirmed
+    unknowns:
+      - verbatim_notice_text_unrecorded
+  - id: F4-SPON-003
+    domain: broadcast
+    kind: event
+    claim:
+      summary: Princess D'nadia wins Princess Donut's Slot 1 formal sponsorship on Floor 4 and sends Prism Industries Capacitating and Focusing Goggles.
+      detail: "concept: sponsorship-lifecycle | recipient: Princess Donut | sponsor: Princess D'nadia (Prism Kingdom) | slotsUsed: 1 of 3 patronage slots occupied | benefits: Benefactor Box with unique signed Prism Industries Capacitating and Focusing Goggles | delivery: non-carl-recipient | Awarded in Book 3 Ch. 12 upon Donut reaching Level 28; delivered exclusively to Donut."
+    evidence:
+      - sourceId: src-fandom-dnadia
+        locator:
+          book: 3
+          chapter: 12
+          section: Sponsorship
+        relationship: supports
+        confidence: confirmed
+      - sourceId: src-fandom-book3-summaries
+        locator:
+          book: 3
+          chapter: 12
+          section: Chapter 12
+        relationship: corroborates
+        confidence: confirmed
+      - sourceId: src-abld-quick-ref
+        locator:
+          book: 3
+          section: Donut's Gear
+        relationship: corroborates
+        confidence: confirmed
+  - id: F4-SPON-004
+    domain: broadcast
+    kind: event
+    claim:
+      summary: Princess Formidable wins Katia Grim's Slot 1 formal sponsorship on Floor 4 and sends the Bolt of Ophiotaurus.
+      detail: "concept: sponsorship-lifecycle | recipient: Katia Grim | sponsor: Princess Formidable (Skull Empire) | slotsUsed: 1 of 3 patronage slots occupied | benefits: Benefactor Box (Book 3 Ch. 29) containing Bolt of Ophiotaurus | delivery: non-carl-recipient | Awarded in Book 3 Ch. 12; delivered exclusively to Katia."
+    evidence:
+      - sourceId: src-fandom-book3-summaries
+        locator:
+          book: 3
+          chapter: 12
+          section: Chapter 12
+        relationship: supports
+        confidence: confirmed
+      - sourceId: src-fandom-skull-empire
+        locator:
+          book: 3
+          chapter: 29
+          section: Princess Formidable
+        relationship: corroborates
+        confidence: confirmed
+  - id: F4-SPON-005
+    domain: broadcast
+    kind: state
+    claim:
+      summary: Disclosed Floor 4 rival and ally formal sponsorships include Daniel Bautista (Jaxbrin Amusements) and Hekla/Brynhild's Daughters (Odette's husband's interstellar crab ranch).
+      detail: "concept: sponsorship-lifecycle | recipients: Daniel Bautista, Hekla, Brynhild's Daughters | sponsors: Jaxbrin Amusements (Bautista), Interstellar crab ranch owned by Odette's husband (Hekla and most of Brynhild's Daughters) | benefits: zero Benefactor Boxes sent to Hekla/Daughters | delivery: timeline-event-only-unestablished | Proxy sponsorship of Hekla/Daughters began in Round 1 on Floor 4 prior to Carl learning of it."
+    evidence:
+      - sourceId: src-fandom-sponsors
+        locator:
+          book: 3
+          section: Known Sponsors
+        relationship: supports
+        confidence: confirmed
+      - sourceId: src-fandom-hekla
+        locator:
+          book: 3
+          section: Sponsorship
+        relationship: corroborates
+        confidence: confirmed
+      - sourceId: src-fandom-book3-summaries
+        locator:
+          book: 3
+          chapter: 29
+          section: Chapter 29
+        relationship: corroborates
+        confidence: confirmed
+    unknowns:
+      - notification_delivery_unestablished
+  - id: F4-SPON-006
+    domain: broadcast
+    kind: event
+    claim:
+      summary: Carl learns of the crab ranch sponsorship after Hekla's death and receives Odette's private off-air confession in Book 3 Epilogue.
+      detail: "concept: sponsorship-lifecycle | recipient: Carl (observer) | subject: Hekla and Brynhild's Daughters proxy sponsorship | delivery: timeline-event-only-unestablished | Surviving Daughters reveal the crab ranch sponsorship after Hekla dies (Book 3 Ch. 23-24); in Book 3 Epilogue, Odette publicly blames her husband on air before privately admitting off-air to Carl that the sponsorship was her doing."
+    evidence:
+      - sourceId: src-fandom-odette
+        locator:
+          book: 3
+          section: Book 3 Epilogue
+        relationship: supports
+        confidence: confirmed
+      - sourceId: src-fandom-book3-summaries
+        locator:
+          book: 3
+          section: Epilogue
+        relationship: corroborates
+        confidence: confirmed
+    unknowns:
+      - notification_delivery_unestablished
+  - id: F4-SPON-007
+    domain: broadcast
+    kind: event
+    claim:
+      summary: Trainyard E summon broadcast identifies Prince Maestro as War God Grull's Deity Sponsor.
+      detail: "concept: sponsorship-lifecycle | recipient: War God Grull (Deity Sponsorship, not Crawler Sponsorship) | sponsor: Prince Maestro (Skull Empire) | delivery: viewer-broadcast | Announced via summon broadcast heard by Carl during the Book 3 Ch. 33 Trainyard E battle."
+    evidence:
+      - sourceId: src-fandom-sponsors
+        locator:
+          book: 3
+          chapter: 33
+          section: Deity Sponsorship
+        relationship: supports
+        confidence: confirmed
+      - sourceId: src-fandom-book3-summaries
+        locator:
+          book: 3
+          chapter: 33
+          section: Chapter 33
+        relationship: corroborates
+        confidence: confirmed
+    unknowns:
+      - verbatim_notice_text_unrecorded

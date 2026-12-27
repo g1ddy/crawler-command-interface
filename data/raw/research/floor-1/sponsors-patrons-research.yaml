@@ -1,0 +1,69 @@
+schemaVersion: crawler-research/v1
+storyId: dcc
+floor: 1
+sources:
+  - id: src-manatoast-broadcasts
+    kind: fan-compendium
+    trust: corroborating
+    title: Broadcasts, Sponsorship and Rewards | Mana Toast Media
+    url: https://manatoastmedia.com/broadcasts-sponsorship-rewards/
+  - id: src-fandom-carl-floor2
+    kind: wiki
+    trust: corroborating
+    title: Carl/Floor 2 | Dungeon Crawler Carl Wiki
+    url: https://dungeon-crawler-carl.fandom.com/wiki/Carl/Floor_2
+  - id: src-fandom-benefactor-box
+    kind: wiki
+    trust: corroborating
+    title: Benefactor Box | Dungeon Crawler Carl Wiki
+    url: https://dungeon-crawler-carl.fandom.com/wiki/Benefactor_Box
+  - id: src-manatoast-odette
+    kind: fan-compendium
+    trust: corroborating
+    title: Odette Character Guide | Mana Toast Media
+    url: https://manatoastmedia.com/dcc-odette/
+claims:
+  - id: F1-PAT-001
+    domain: broadcast
+    kind: state
+    claim:
+      summary: Social ratings and patronage mechanics are inactive on Floor 1.
+      detail: "concept: patronage-mechanics | delivery: timeline-event-only-unestablished | On Floor 1, viewers receive only an edited highlight broadcast rather than individual crawler feeds; social ratings and patronage slots are inactive and unreported (not defaulted to 0)."
+    evidence:
+      - sourceId: src-manatoast-broadcasts
+        locator:
+          book: 1
+          section: Broadcasts and Ratings
+        relationship: supports
+        confidence: confirmed
+      - sourceId: src-fandom-carl-floor2
+        locator:
+          book: 1
+          section: Floor 2 Ratings Activation
+        relationship: corroborates
+        confidence: confirmed
+    unknowns:
+      - notification_delivery_unestablished
+      - patron_count_floor_1_inactive_unreported
+  - id: F1-SPON-001
+    domain: broadcast
+    kind: state
+    claim:
+      summary: Formal crawler sponsorship, Fan Boxes, and early bids are completely absent on Floor 1.
+      detail: "concept: sponsorship-lifecycle | delivery: timeline-event-only-unestablished | Zero crawlers hold formal sponsorships, zero Fan Boxes are awarded, and zero named sponsor bids occur on Floor 1. Odette's post-Floor 1 interview provides only meta-economic context."
+    evidence:
+      - sourceId: src-fandom-benefactor-box
+        locator:
+          book: 1
+          section: Availability
+        relationship: supports
+        confidence: confirmed
+      - sourceId: src-manatoast-odette
+        locator:
+          book: 1
+          chapter: 28
+          section: First Interview
+        relationship: context
+        confidence: confirmed
+    unknowns:
+      - notification_delivery_unestablished

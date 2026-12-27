@@ -1,0 +1,267 @@
+schemaVersion: crawler-research/v1
+storyId: dcc
+floor: 6
+sources:
+  - id: src-fandom-sponsors
+    kind: wiki
+    trust: corroborating
+    title: Sponsors | Dungeon Crawler Carl Wiki
+    url: https://dungeon-crawler-carl.fandom.com/wiki/Sponsors
+  - id: src-fandom-book5-summaries
+    kind: wiki
+    trust: corroborating
+    title: Book 5 Chapter Summaries | Dungeon Crawler Carl Wiki
+    url: https://dungeon-crawler-carl.fandom.com/wiki/Book_5_Chapter_Summaries
+  - id: src-fandom-apothecary
+    kind: wiki
+    trust: corroborating
+    title: Apothecary | Dungeon Crawler Carl Wiki
+    url: https://dungeon-crawler-carl.fandom.com/wiki/Apothecary
+  - id: src-fandom-plenty
+    kind: wiki
+    trust: corroborating
+    title: Plenty | Dungeon Crawler Carl Wiki
+    url: https://dungeon-crawler-carl.fandom.com/wiki/Plenty
+  - id: src-fandom-benefactor-box
+    kind: wiki
+    trust: corroborating
+    title: Benefactor Box | Dungeon Crawler Carl Wiki
+    url: https://dungeon-crawler-carl.fandom.com/wiki/Benefactor_Box
+  - id: src-fandom-loot-boxes
+    kind: wiki
+    trust: corroborating
+    title: Loot Boxes | Dungeon Crawler Carl Wiki
+    url: https://dungeon-crawler-carl.fandom.com/wiki/Loot_Boxes
+  - id: src-fandom-fan-box
+    kind: wiki
+    trust: corroborating
+    title: Fan Box | Dungeon Crawler Carl Wiki
+    url: https://dungeon-crawler-carl.fandom.com/wiki/Fan_Box
+  - id: src-fandom-dnadia
+    kind: wiki
+    trust: corroborating
+    title: D'nadia | Dungeon Crawler Carl Wiki
+    url: https://dungeon-crawler-carl.fandom.com/wiki/D%27nadia
+  - id: src-manatoast-broadcasts
+    kind: fan-compendium
+    trust: corroborating
+    title: Broadcasts, Sponsorship and Rewards | Mana Toast Media
+    url: https://manatoastmedia.com/broadcasts-sponsorship-rewards/
+  - id: src-fandom-seventh-floor
+    kind: wiki
+    trust: corroborating
+    title: Seventh Floor | Dungeon Crawler Carl Wiki
+    url: https://dungeon-crawler-carl.fandom.com/wiki/Seventh_Floor
+claims:
+  - id: F6-SPON-001
+    domain: broadcast
+    kind: event
+    claim:
+      summary: The Apothecary wins Slot 3 formal sponsorships for Carl, Donut, Katia, and most top-ten crawlers on Floor 6.
+      detail: "concept: sponsorship-lifecycle | recipients: Carl, Princess Donut, Katia Grim, Prepotente, Miriam Dom, Lucia Mar, Elle McGibbons, Imani, Dmitri Popov, Maxim Popov | sponsor: The Apothecary | slotsUsed: 3 of 3 patronage slots occupied | delivery: delivered-hud-notice | kind: system | severity: info | verbatimText: unrecorded | Awarded in Book 5 Ch. 16. At CrawlCon (Ch. 29-33), an Apothecary spokeswoman invokes Carl's sponsorship contract to force Circe Took to let Carl speak."
+    evidence:
+      - sourceId: src-fandom-book5-summaries
+        locator:
+          book: 5
+          chapter: 16
+          section: Chapter 16
+        relationship: supports
+        confidence: confirmed
+      - sourceId: src-fandom-apothecary
+        locator:
+          book: 5
+          chapter: 16
+          section: Sponsorship
+        relationship: corroborates
+        confidence: confirmed
+      - sourceId: src-fandom-sponsors
+        locator:
+          book: 5
+          section: Sixth Floor Auction
+        relationship: corroborates
+        confidence: confirmed
+    unknowns:
+      - verbatim_notice_text_unrecorded
+  - id: F6-SPON-002
+    domain: broadcast
+    kind: event
+    claim:
+      summary: Valtay Corporation's 51% acquisition of Borant voids Carl's Slot 1 sponsorship mid-Floor 6, triggering a 60-hour replacement auction.
+      detail: "concept: sponsorship-lifecycle | recipient: Carl | sponsor: Valtay Corporation (voided) | slotsUsed: temporarily reduced from 3 of 3 to 2 of 3 patronage slots occupied (OIPAN and The Apothecary retained) | delivery: viewer-broadcast | Announced via planet-wide broadcast during Carl and Donut's appearance on Odette's show (Book 5 Ch. 19). Prior Valtay upgrades remain intact; the initial replacement auction winner defaults, requiring a rerun."
+    evidence:
+      - sourceId: src-fandom-sponsors
+        locator:
+          book: 5
+          chapter: 19
+          section: Conflict of Interest
+        relationship: supports
+        confidence: confirmed
+      - sourceId: src-fandom-book5-summaries
+        locator:
+          book: 5
+          chapter: 19
+          section: Chapter 19
+        relationship: corroborates
+        confidence: confirmed
+      - sourceId: src-manatoast-broadcasts
+        locator:
+          book: 5
+          section: Valtay Voiding
+        relationship: corroborates
+        confidence: confirmed
+    unknowns:
+      - verbatim_notice_text_unrecorded
+      - defaulting_replacement_bidder_identity
+  - id: F6-FBOX-001
+    domain: inventory
+    kind: event
+    claim:
+      summary: Carl receives an audience-voted Platinum Fan Box on Floor 6 granting a non-transferable CrawlCon guest badge and fan booth.
+      detail: "concept: fan-box-sponsor | recipient: Carl | boxTier: Platinum Fan Box | sponsor: audience_voted_no_corporate_sponsor | trigger: Double-Billed Achievement | contents: CrawlCon guest badge and fan booth with three mandatory appearances | obligation: event appearance schedule only (no ongoing corporate sponsorship contract) | delivery: delivered-hud-notice | kind: achievement | severity: success | verbatimText: unrecorded | Received in Book 5 Ch. 21."
+    evidence:
+      - sourceId: src-fandom-fan-box
+        locator:
+          book: 5
+          chapter: 21
+          section: Notable Fan Boxes
+        relationship: supports
+        confidence: confirmed
+      - sourceId: src-fandom-book5-summaries
+        locator:
+          book: 5
+          chapter: 21
+          section: Chapter 21
+        relationship: corroborates
+        confidence: confirmed
+    unknowns:
+      - verbatim_notice_text_unrecorded
+  - id: F6-SPON-003
+    domain: broadcast
+    kind: event
+    claim:
+      summary: The Plenty is revealed as Carl's replacement Slot 1 Patron at CrawlCon, restoring Carl to 3 of 3 active slots.
+      detail: "concept: sponsorship-lifecycle | recipient: Carl | sponsor: The Plenty (also backing Miriam Dom and Prepotente) | slotsUsed: restored to 3 of 3 patronage slots occupied (The Plenty, OIPAN, The Apothecary) | delivery: viewer-broadcast | Previewed by Zev in Book 5 Ch. 40 and publicly revealed at CrawlCon in Ch. 41. Note: Mana Toast Media omits OIPAN in one summary line, but OIPAN remains active and sends a Ch. 55 box."
+    evidence:
+      - sourceId: src-fandom-book5-summaries
+        locator:
+          book: 5
+          chapter: 41
+          section: Chapter 41
+        relationship: supports
+        confidence: confirmed
+      - sourceId: src-fandom-plenty
+        locator:
+          book: 5
+          chapter: 41
+          section: Sponsorship
+        relationship: corroborates
+        confidence: confirmed
+      - sourceId: src-fandom-sponsors
+        locator:
+          book: 5
+          section: The Plenty
+        relationship: corroborates
+        confidence: confirmed
+  - id: F6-SPON-004
+    domain: inventory
+    kind: event
+    claim:
+      summary: The Plenty and The Apothecary send coordinated anti-vampire Gold Benefactor Boxes to Carl and Donut in Book 5 Ch. 43.
+      detail: "concept: sponsorship-lifecycle | recipients: Carl (The Plenty), Princess Donut (The Apothecary) | benefits: Gold Benefactor Boxes with anti-undead patch and Charm Animal potion recipe (Carl) and anti-vampire bracelet (Donut) | delivery: delivered-hud-notice | kind: reward | severity: success | verbatimText: unrecorded | Identical anti-vampirism effects lead Mordecai to deduce sponsor coordination."
+    evidence:
+      - sourceId: src-fandom-book5-summaries
+        locator:
+          book: 5
+          chapter: 43
+          section: Chapter 43
+        relationship: supports
+        confidence: confirmed
+      - sourceId: src-fandom-loot-boxes
+        locator:
+          book: 5
+          chapter: 43
+          section: Benefactor Boxes
+        relationship: corroborates
+        confidence: confirmed
+    unknowns:
+      - verbatim_notice_text_unrecorded
+  - id: F6-SPON-005
+    domain: broadcast
+    kind: event
+    claim:
+      summary: OIPAN sends Carl a Benefactor Box containing Pawna's Cries potion and an AI-encoded written note in Book 5 Ch. 55.
+      detail: "concept: sponsorship-channel | recipient: Carl (with handoff intent for Donut) | sponsor: OIPAN | benefits: Pawna's Cries potion | delivery: personal-message-127 | Sole legal inbound sponsor-to-crawler written channel (billed per character and AI-encoded if too explicit); the coded note instructs Carl to save the toraline, signaling that Circe Took sponsored Diwata and directing handoff to Donut."
+    evidence:
+      - sourceId: src-fandom-benefactor-box
+        locator:
+          book: 5
+          chapter: 55
+          section: Sponsor Notes
+        relationship: supports
+        confidence: confirmed
+      - sourceId: src-fandom-loot-boxes
+        locator:
+          book: 5
+          chapter: 55
+          section: Benefactor Boxes
+        relationship: corroborates
+        confidence: confirmed
+      - sourceId: src-fandom-book5-summaries
+        locator:
+          book: 5
+          chapter: 55
+          section: Chapter 55
+        relationship: corroborates
+        confidence: confirmed
+  - id: F6-SPON-006
+    domain: inventory
+    kind: event
+    claim:
+      summary: Patrons route Benefactor Box items through Prepotente and five Apothecary-sponsored crawlers for handoff to Donut.
+      detail: "concept: sponsorship-lifecycle | recipients: Prepotente (Ch. 57, I Take It All Back potion) and five Apothecary-sponsored crawlers including Imani (Enchanted Hammer of Fast Forward) and Dmitri Popov (Enchanted Stick of Cascadia's Screams) (Ch. 63) -> routed to Princess Donut | sponsors: sponsor_unidentified for Ch. 57 (The Plenty or The Apothecary); The Apothecary for Ch. 63 | delivery: non-carl-recipient | Routed items do not alter Donut's 3-slot sponsor roster."
+    evidence:
+      - sourceId: src-fandom-benefactor-box
+        locator:
+          book: 5
+          chapter: 57
+          section: Routed Boxes
+        relationship: supports
+        confidence: confirmed
+      - sourceId: src-fandom-book5-summaries
+        locator:
+          book: 5
+          chapter: 63
+          section: Chapter 63
+        relationship: corroborates
+        confidence: confirmed
+      - sourceId: src-fandom-seventh-floor
+        locator:
+          book: 5
+          section: Floor 7 Destruction
+        relationship: corroborates
+        confidence: confirmed
+    unknowns:
+      - sponsor_unidentified_prepotente_ch57_potion
+      - three_unlisted_apothecary_routed_crawlers_and_items_ch63
+  - id: F6-SPON-007
+    domain: broadcast
+    kind: observation
+    claim:
+      summary: Direct patron-to-crawler speech breaches sponsorship contracts, as shown by Empress D'nadia at the Butcher's Masquerade.
+      detail: "concept: sponsorship-channel | recipient: Carl (spoken to by Empress D'nadia instead of Donut) | sponsor: Empress D'nadia (ascended from Princess) | delivery: timeline-event-only-unestablished | In Book 5 Ch. 66, D'nadia appears as a contest judge via orbital projection (invoking a production-staff technicality) and speaks to Carl rather than Donut because speaking directly to one's own sponsored crawler breaches the contract."
+    evidence:
+      - sourceId: src-fandom-dnadia
+        locator:
+          book: 5
+          chapter: 66
+          section: Butcher's Masquerade
+        relationship: supports
+        confidence: confirmed
+      - sourceId: src-fandom-sponsors
+        locator:
+          book: 5
+          section: Communication Rules
+        relationship: corroborates
+        confidence: confirmed
+    unknowns:
+      - notification_delivery_unestablished

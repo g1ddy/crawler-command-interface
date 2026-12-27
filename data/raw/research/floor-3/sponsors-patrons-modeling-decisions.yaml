@@ -1,0 +1,20 @@
+schemaVersion: crawler-modeling/v1
+decisions:
+  - claimId: F3-SPON-001
+    disposition: ledger_only
+    rationale: "Confirms early bidding and collective bidding patch open on Floor 3 while zero crawlers hold active formal sponsors prior to Floor 4; preserves Issue #125 deferral on Floors 1-3."
+  - claimId: F3-FBOX-001
+    disposition: promote
+    target:
+      domain: inventory
+      concept: ItemAcquired
+    rationale: "Confirmed 3-source wiki evidence establishes Carl's audience-voted Gold Fan Box (zero corporate sponsor) and the confirmed Dungeon AI HUD achievement notice for One Quadrillion! (evt-f3-achievement-one-quadrillion-views, evt-f3-fan-box-carl-awarded)."
+  - claimId: F3-FBOX-002
+    disposition: ledger_only
+    rationale: "Donut's audience-voted Gold Fan Box (evt-f3-fan-box-donut-awarded) is already authored in floor-3/events.json and is non-Carl for notification delivery; enriched with confirmed wiki sources without creating a duplicate event."
+  - claimId: F3-SPON-002
+    disposition: ledger_only
+    rationale: "Off-air Odette warning about King Rust's Deity Sponsorship (separate market from Crawler Sponsorship) is already noted in Floor 3 epilogue context and does not establish a Carl sponsorship relationship."
+  - claimId: F3-FBOX-003
+    disposition: ledger_only
+    rationale: "Quan Ch's Celestial Quest Box is a non-Carl System Quest reward (not a Fan Box or Benefactor Box); retained as ledger-only disambiguation."

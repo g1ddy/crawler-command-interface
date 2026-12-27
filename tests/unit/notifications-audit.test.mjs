@@ -20,6 +20,7 @@ test("#323 positive: source-backed entry achievement, System, Admin, Floor, and 
     ["evt-f2-cascadia-intro", "system", "warning"],
     ["evt-f2-system-patch", "system", "warning"],
     ["evt-f2-collapse", "floor", "critical"],
+    ["evt-f3-achievement-one-quadrillion-views", "achievement", "success"],
     ["evt-f3-fools-who-broke-the-glass", "quest", "critical"],
     ["evt-f3-fools-who-broke-the-glass-completed", "quest", "success"],
   ];
@@ -45,11 +46,11 @@ test("#323 negative: unestablished events, non-Carl achievements, Messages (#127
     "evt-f1-award-early-adopter-box",
     "evt-f1-goblin-pass",
     "evt-f2-dungeonpreneur-royalty",
+    "evt-f3-fan-box-carl-awarded",
+    "evt-f3-fan-box-donut-awarded",
     // Blanket level-up milestones without established HUD popup delivery
     "evt-f1-level-2",
     "evt-f2-level-13",
-    // Unestablished Floor 3 milestone
-    "evt-f3-achievement-one-quadrillion-views",
     // Viewer broadcasts & #127 personal/chat messages
     "evt-f1-odette-interview",
     "evt-f3-vengeance-of-the-daughter",

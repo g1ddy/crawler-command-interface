@@ -1,0 +1,8 @@
+schemaVersion: crawler-modeling/v1
+decisions:
+  - claimId: F1-PAT-001
+    disposition: ledger_only
+    rationale: "Confirms Patronage and Ratings remain inactive throughout Floor 1; no runtime event or observation is required."
+  - claimId: F1-SPON-001
+    disposition: ledger_only
+    rationale: "Confirms zero formal sponsorships, Fan Boxes, or Sponsor Interest bids occur on Floor 1; preserves Issue #125 deferral on Floors 1-3."
