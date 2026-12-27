@@ -1,10 +1,10 @@
-# Stage 2 Extraction — Fan Box Sponsors, Sponsor Interest, and Patronage (Books 1–3)
+# Stage 2 Extraction — Fan Box Sponsors, Sponsor Interest, and Patronage (Books 1–5 / Floors 1–7)
 
 ## Purpose
 
 Convert the supplied Stage 1 Fan Box Sponsors, Sponsor Interest, and Patronage research report (and any explicitly supplied supplemental evidence notes) into source-backed `crawler-research/v1` YAML claim ledgers for **Issue #321** (*“Add Favorites and Patrons to the Ratings tab”*) and **Issue #125** (*“Add Sponsorship only with explicit relationship state”*).
 
-Because `app/domain/schema/research-claim.schema.json` requires a single `floor: <integer>` per ledger file, emit **one YAML code block per floor** that has supported claims (`floor: 1`, `floor: 2`, `floor: 3`, and/or `floor: 4` — omit any floor with zero supported claims).
+Because `app/domain/schema/research-claim.schema.json` requires a single `floor: <integer>` per ledger file, emit **one YAML code block per floor** that has supported claims (`floor: 1` through `floor: 7` — omit any floor with zero supported claims).
 
 This is structured evidence extraction, not CCI runtime modeling or semantic validation.
 
@@ -40,15 +40,15 @@ This is structured evidence extraction, not CCI runtime modeling or semantic val
 
 ## Required coverage when supported by the supplied material
 
-- Exact canon relationship between `Patrons` (slots vs. unattached audience count) and formal `Sponsorship`.
-- Every sourced Fan Box / sponsor-funded box on Floors 1–4 (recipient, box tier/name, sponsor entity, trigger, contents, anchor).
+- Exact canon relationship between `Patrons` (slots vs. unattached audience count) and formal `Sponsorship` across Floors 1–7.
+- Every sourced Fan Box / sponsor-funded box on Floors 1–7 (recipient, box tier/name, sponsor entity, trigger, contents, anchor).
 - Sponsor Interest signals and pre-sponsorship state on Floors 1–3.
-- Formal Floor 4 Sponsorship lifecycles (Carl/Valtay, Donut/Princess D'nadia, Katia/Princess Formidable, and disclosed rivals) including offers, slot usage, benefits, obligations, proxy/secret revelations, and HUD Sponsorship tab/messaging mechanics.
+- Formal Floors 4–7 Sponsorship lifecycles (Carl/Valtay, Donut/Princess D'nadia, Katia/Princess Formidable, and disclosed rivals) including offers, slot usage, benefits, obligations, proxy/secret revelations, Floors 4–6 → Floor 7 rollover/transitions, and HUD Sponsorship tab/messaging mechanics.
 - Delivery channel classification (`#323` rubric), explicit unknowns, and contradictions.
 
 ## YAML contract
 
-The repository schema (`app/domain/schema/research-claim.schema.json`) is authoritative. Emit one YAML code block per floor (`floor: 1`, `floor: 2`, `floor: 3`, `floor: 4`), labeled with a brief floor heading (e.g., `### Floor 2`, `### Floor 4`) and no other prose:
+The repository schema (`app/domain/schema/research-claim.schema.json`) is authoritative. Emit one YAML code block per floor (`floor: 1`, `floor: 2`, `floor: 3`, `floor: 4`, `floor: 5`, `floor: 6`, `floor: 7`), labeled with a brief floor heading (e.g., `### Floor 2`, `### Floor 4`, `### Floor 5`) and no other prose:
 
 ```yaml
 schemaVersion: crawler-research/v1
