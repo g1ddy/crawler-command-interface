@@ -71,8 +71,10 @@ export interface DeriveInventoryPresentationInput {
   ownerFilter?: InventoryOwnerFilter;
 }
 
-function normalizedOwner(entry: { owner?: "carl" | "donut" }): "carl" | "donut" {
-  return entry.owner === "donut" ? "donut" : "carl";
+function normalizedOwner(entry: { owner?: "carl" | "donut" | "party" }): "carl" | "donut" | "party" {
+  if (entry.owner === "donut") return "donut";
+  if (entry.owner === "party") return "party";
+  return "carl";
 }
 
 export function deriveInventoryPresentation(
@@ -98,9 +100,14 @@ export function deriveInventoryPresentation(
   const donutAwards = awards.filter((award) => normalizedOwner(award) === "donut");
 
   const hasDonutRecords = donutInventory.length > 0 || donutAwards.length > 0;
-  const effectiveOwnerFilter: InventoryOwnerFilter = !hasDonutRecords
-    ? "carl"
-    : ownerFilter;
+  const hasNonCarlRecords =
+    hasDonutRecords ||
+    inventory.some((item) => normalizedOwner(item) === "party") ||
+    awards.some((award) => normalizedOwner(award) === "party");
+  const effectiveOwnerFilter: InventoryOwnerFilter =
+    !hasNonCarlRecords || (ownerFilter === "donut" && !hasDonutRecords)
+      ? "carl"
+      : ownerFilter;
 
   const scopedInventory =
     effectiveOwnerFilter === "carl"
@@ -117,9 +124,9 @@ export function deriveInventoryPresentation(
         : awards;
 
   const ownerTabs: InventoryOwnerTab[] = [
-    { id: "carl", label: `CARL (${carlInventory.length})`, count: carlInventory.length, visible: hasDonutRecords },
+    { id: "carl", label: `CARL (${carlInventory.length})`, count: carlInventory.length, visible: hasNonCarlRecords },
     { id: "donut", label: `DONUT (${donutInventory.length})`, count: donutInventory.length, visible: hasDonutRecords },
-    { id: "all", label: `ALL (${inventory.length})`, count: inventory.length, visible: hasDonutRecords },
+    { id: "all", label: `ALL (${inventory.length})`, count: inventory.length, visible: hasNonCarlRecords },
   ];
 
   const visibleItems = visibleInventoryItems(scopedInventory, filter, search, sortOrder);
@@ -141,11 +148,11 @@ export function deriveInventoryPresentation(
   const isCarlOwned = selectedItem !== undefined && normalizedOwner(selectedItem) === "carl";
 
   const selectedItemActions: InventoryItemActionCapabilities = {
-    canConsume: isLive && Boolean(isConsumable),
+    canConsume: isLive && Boolean(isConsumable) && isCarlOwned,
     canEquip: isLive && Boolean(isEquipment) && isCarlOwned && !selectedItem?.isEquipped && selectedItemRequirements.met,
     canUnequip: isLive && Boolean(isEquipment) && isCarlOwned && Boolean(selectedItem?.isEquipped),
-    canToggleLock: isLive && Boolean(selectedItem),
-    canDiscard: isLive && Boolean(selectedItem) && !selectedItem?.isEquipped && !selectedItem?.isLocked,
+    canToggleLock: isLive && Boolean(selectedItem) && isCarlOwned,
+    canDiscard: isLive && Boolean(selectedItem) && isCarlOwned && !selectedItem?.isEquipped && !selectedItem?.isLocked,
   };
 
   const inventoryByInstanceId = new Map(inventory.map((item) => [item.instanceId, item]));

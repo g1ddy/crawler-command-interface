@@ -12,7 +12,7 @@ export type AwardHistoryEntry = {
   achievementSequence: number;
   openedAtSequence?: number;
   isInInventory: boolean;
-  owner?: "carl" | "donut";
+  owner?: "carl" | "donut" | "party";
 };
 
 export function deriveAwardHistory(
@@ -68,7 +68,9 @@ export function deriveAwardHistory(
       const openedAtSequence =
         openedBy && openedBy.sequence > event.sequence ? openedBy.sequence : undefined;
       const owner =
-        item.owner === "carl" || item.owner === "donut" ? item.owner : undefined;
+        item.owner === "carl" || item.owner === "donut" || item.owner === "party"
+          ? item.owner
+          : undefined;
 
       return [
         {

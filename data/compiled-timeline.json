@@ -12,7 +12,7 @@
       }
     },
     "createdAt": "2026-09-28T00:55:16.404Z",
-    "updatedAt": "2026-12-27T19:08:53.300Z"
+    "updatedAt": "2026-12-27T19:26:51.716Z"
   },
   "floors": [
     {
@@ -5745,7 +5745,8 @@
           "known": true,
           "value": 1
         },
-        "sourceDescription": "Over City"
+        "sourceDescription": "Over City",
+        "owner": "party"
       }
     },
     {

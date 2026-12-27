@@ -87,7 +87,9 @@ export function InventoryView({
     ownerFilter,
   });
 
-  const carlEquipmentInventory = inventory.filter((item) => item.owner !== "donut");
+  const carlEquipmentInventory = inventory.filter(
+    (item) => item.owner !== "donut" && item.owner !== "party",
+  );
 
   const equipmentPresentation = deriveEquipmentPresentation({
     inventory: carlEquipmentInventory,

@@ -950,7 +950,8 @@
                   "type": "string",
                   "enum": [
                     "carl",
-                    "donut"
+                    "donut",
+                    "party"
                   ]
                 }
               }

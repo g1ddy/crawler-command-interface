@@ -54,9 +54,14 @@ test("Inventory defaults to CARL, separates Donut's Floor 3 items, and hides own
     ],
   );
   assert.equal(
-    carlPres.items.some((item) => item.owner === "donut"),
+    carlPres.items.some((item) => item.owner === "donut" || item.owner === "party"),
     false,
-    "CARL view excludes Donut's items",
+    "CARL view excludes Donut's and party-owned items",
+  );
+  assert.equal(
+    carlPres.items.some((item) => item.instanceId === "inst-f3-magical-pet-carrier"),
+    false,
+    "Party-owned Magical Pet Carrier is not attributed to CARL",
   );
   assert.equal(
     carlPres.items.some((item) => item.instanceId === "inst-f3-celestial-box-carl"),
@@ -80,7 +85,7 @@ test("Inventory defaults to CARL, separates Donut's Floor 3 items, and hides own
   assert.equal(lockedCarlBox.isInInventory, true);
   assert.equal(lockedCarlBox.openedAtSequence, undefined);
 
-  // DONUT view shows Donut's items and Donut's Floor 3 Gold Fan Box
+  // DONUT view shows Donut's items and Donut's Floor 3 Gold Fan Box, with all live actions disabled
   const donutPres = deriveInventoryPresentation({
     inventory: liveState.inventory,
     equippedSlots: liveState.equippedSlots,
@@ -89,7 +94,7 @@ test("Inventory defaults to CARL, separates Donut's Floor 3 items, and hides own
     filter: "ALL ITEMS",
     search: "",
     sortOrder: "newest",
-    selectedInstanceId: "inst-f3-fang-caps",
+    selectedInstanceId: "inst-f3-acute-ears-potion",
     awards: liveAwards,
     ownerFilter: "donut",
   });
@@ -101,8 +106,39 @@ test("Inventory defaults to CARL, separates Donut's Floor 3 items, and hides own
     "inst-f3-fang-caps",
     "inst-f3-picture-of-beatrice",
   ]);
-  assert.equal(donutPres.selectedItemActions.canEquip, false, "Donut items cannot be equipped onto Carl's slots");
+  assert.deepEqual(donutPres.selectedItemActions, {
+    canConsume: false,
+    canEquip: false,
+    canUnequip: false,
+    canToggleLock: false,
+    canDiscard: false,
+  });
   assert.equal(donutPres.awards.length, 1);
   assert.equal(donutPres.awards[0].id, "inst-f3-fan-box-donut");
   assert.ok(donutPres.awards[0].openedAtSequence !== undefined);
+
+  // ALL view includes party-owned Magical Pet Carrier with all live actions disabled
+  const allPres = deriveInventoryPresentation({
+    inventory: liveState.inventory,
+    equippedSlots: liveState.equippedSlots,
+    observations: {},
+    crawler: liveState.crawler,
+    filter: "ALL ITEMS",
+    search: "",
+    sortOrder: "newest",
+    selectedInstanceId: "inst-f3-magical-pet-carrier",
+    awards: liveAwards,
+    ownerFilter: "all",
+  });
+  assert.ok(
+    allPres.items.some((item) => item.instanceId === "inst-f3-magical-pet-carrier"),
+    "ALL view includes party-owned Magical Pet Carrier",
+  );
+  assert.deepEqual(allPres.selectedItemActions, {
+    canConsume: false,
+    canEquip: false,
+    canUnequip: false,
+    canToggleLock: false,
+    canDiscard: false,
+  });
 });

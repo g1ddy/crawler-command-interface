@@ -1091,7 +1091,8 @@
       "quantity": {
         "known": true,
         "value": 1
-      }
+      },
+      "owner": "party"
     },
     "summary": "The party acquires a Magical Pet Carrier on Floor 3.",
     "evidence": [
