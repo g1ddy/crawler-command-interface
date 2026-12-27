@@ -427,7 +427,12 @@ export function validateCrawlerTimeline(doc: unknown): ValidationResult {
       ) {
         knownItemInstanceIds.add(event.item.instanceId);
       } else if (
-        (event.type === 'ItemConsumed' || event.type === 'ItemEquipped' || event.type === 'ItemUnequipped' || event.type === 'ItemDiscarded' || event.type === 'ItemQuantityChanged') &&
+        (event.type === 'ItemConsumed' ||
+          event.type === 'ItemEquipped' ||
+          event.type === 'ItemUnequipped' ||
+          event.type === 'ItemDiscarded' ||
+          event.type === 'ItemQuantityChanged' ||
+          event.type === 'PetItemEquipped') &&
         'itemInstanceId' in event &&
         event.itemInstanceId
       ) {

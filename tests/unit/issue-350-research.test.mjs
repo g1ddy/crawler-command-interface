@@ -6,6 +6,7 @@ import { loadModelingDecisionDocument, loadResearchClaimDocument } from "../../a
 import { validateSemanticModelingDecisions, validateTraceCompleteness } from "../../app/domain/research-validator.ts";
 import { projectState } from "../../app/domain/projection.ts";
 import { projectObservations } from "../../app/domain/observations.ts";
+import { validateCrawlerTimeline } from "../../app/domain/validation.ts";
 import { deriveAwardHistory } from "../../src/features/inventory/public.ts";
 
 const compiledTimeline = JSON.parse(fs.readFileSync("data/compiled-timeline.json", "utf8"));
@@ -97,3 +98,18 @@ test("#350: Live edge projects Carl's full Floors 1-3 loadout, Mongo's equipped 
   assert.equal(obs.attributes.Charisma?.value, 25);
   assert.equal(obs.attributes.availableAttributePoints?.value, 24);
 });
+
+test("#350: validateCrawlerTimeline rejects PetItemEquipped referencing an unacquired itemInstanceId", () => {
+  const invalidDoc = structuredClone(compiledTimeline);
+  const fangCapsEvent = invalidDoc.events.find((e) => e.id === "evt-f3-fang-caps-equipped");
+  assert.ok(fangCapsEvent, "evt-f3-fang-caps-equipped exists in compiled timeline");
+  fangCapsEvent.itemInstanceId = "inst-does-not-exist";
+
+  const result = validateCrawlerTimeline(invalidDoc);
+  assert.equal(result.valid, false);
+  assert.ok(
+    result.errors.some((err) => err.includes("inst-does-not-exist") && err.includes("not acquired")),
+    `Expected missing itemInstanceId error, got: ${result.errors.join("; ")}`,
+  );
+});
+
