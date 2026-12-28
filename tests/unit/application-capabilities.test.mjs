@@ -32,7 +32,7 @@ test("Party capability is unavailable before the Royal Court formation boundary 
   assert.equal(capsAfter.party, true, "Party must be available at/after formation event");
 });
 
-test("Pet capability is unavailable before the useful sourced bond boundary, including acquired-but-unbonded state, and available after bonding", () => {
+test("Pet capability is unavailable before acquisition, unlocks at PetAcquired (unbonded), and remains available after bonding", () => {
   const acquiredEvent = compiledTimeline.events.find((e) => e.id === "evt-f2-mongo-acquired");
   const bondedEvent = compiledTimeline.events.find((e) => e.id === "evt-f2-mongo-bonded");
   assert.ok(acquiredEvent && bondedEvent, "Acquisition and bonding events exist in compiled timeline");
@@ -57,7 +57,7 @@ test("Pet capability is unavailable before the useful sourced bond boundary, inc
     events: compiledTimeline.events,
     sequence: acquiredEvent.sequence,
   });
-  assert.equal(capsAtAcq.pet, false, "Pet must remain unavailable when acquired but unbonded");
+  assert.equal(capsAtAcq.pet, true, "Pet unlocks at acquisition so pre-bond mob state is inspectable");
 
   // Bonded
   const stateAtBond = projectState(compiledTimeline, bondedEvent.sequence);
@@ -68,7 +68,7 @@ test("Pet capability is unavailable before the useful sourced bond boundary, inc
     events: compiledTimeline.events,
     sequence: bondedEvent.sequence,
   });
-  assert.equal(capsAtBond.pet, true, "Pet must become available once bonded");
+  assert.equal(capsAtBond.pet, true, "Pet remains available once bonded");
 });
 
 test("Ratings capability is available only when replay-visible broadcast/audience state exists on compiled timeline", () => {

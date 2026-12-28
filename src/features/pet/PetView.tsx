@@ -45,7 +45,7 @@ export function PetView({
           {petPresentation.pets.map((pet) => (
             <Panel
               key={pet.petId}
-              title={`PET · ${pet.displayName.toUpperCase()}`}
+              title={pet.panelTitle}
               ariaLabel={`Pet ${pet.displayName}`}
             >
               <header className={styles.petHeader}>
@@ -73,6 +73,10 @@ export function PetView({
                   </span>
                 </div>
               </header>
+
+              {pet.unbondedNote && (
+                <p className={styles.unbondedNote}>{pet.unbondedNote}</p>
+              )}
 
               <div className={styles.petDetailsGrid}>
                 <div className={styles.detailField}>

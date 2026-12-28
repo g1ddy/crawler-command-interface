@@ -37,7 +37,7 @@ export function evaluateCanonCapabilities(
     quests: state.quests.length > 0,
     ratings: Object.keys(observations.broadcast).length > 0,
     party: Boolean(state.party && state.party.members.length >= 2),
-    pet: Boolean(state.pets && state.pets.some((p) => p.bondState === "bonded")),
+    pet: Boolean(state.pets && state.pets.length > 0),
     messages: Boolean(
       state.messages && (state.messages.channels.length > 0 || state.messages.entries.length > 0),
     ),

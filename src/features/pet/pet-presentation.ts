@@ -32,6 +32,7 @@ export type PetPresentationStatus = "not-established" | "established" | "known-e
 
 export interface DerivedPetItem {
   petId?: string;
+  panelTitle: string;
   displayName: string;
   hasExplicitName: boolean;
   species: string;
@@ -44,6 +45,7 @@ export interface DerivedPetItem {
   hostilityLabel: string;
   bondState: PetBondState;
   bondStateLabel: string;
+  unbondedNote?: string;
   bondHolderCrawlerId?: string;
   bondHolderLabel: string;
   title?: string;
@@ -107,8 +109,14 @@ export function derivePetPresentation({
     ? (hasBeenEstablished ? "unavailable" : "not-established")
     : (hasBeenEstablished ? "known-empty" : "not-established");
 
+  const bondedCount = activePets.filter((p) => p.bondState === "bonded").length;
+  const unbondedCount = petCount - bondedCount;
   const badgeLabel = hasPets
-    ? `${petCount} ${petCount === 1 ? "PET" : "PETS"}`
+    ? bondedCount > 0 && unbondedCount === 0
+      ? `${bondedCount} ${bondedCount === 1 ? "PET" : "PETS"}`
+      : bondedCount === 0
+      ? `${unbondedCount} UNBONDED`
+      : `${bondedCount} BONDED · ${unbondedCount} UNBONDED`
     : status === "unavailable"
     ? "UNAVAILABLE"
     : status === "known-empty"
@@ -132,6 +140,15 @@ export function derivePetPresentation({
     else if (rawBondState === "unbonded") { bondState = "unbonded"; bondStateLabel = "UNBONDED"; }
     else if (typeof rawBondState === "string" && rawBondState.trim()) bondStateLabel = rawBondState.toUpperCase();
 
+    const panelTitle =
+      bondState === "bonded"
+        ? `PET · ${displayName.toUpperCase()}`
+        : `UNBONDED PET-CLASS MOB · ${displayName.toUpperCase()}`;
+    const unbondedNote =
+      bondState === "unbonded"
+        ? "Claimed pet-class mob — bond not yet established."
+        : undefined;
+
     let bondHolderLabel = "UNKNOWN";
     if (pet.bondHolderCrawlerId) bondHolderLabel = resolveBondHolderLabel(pet.bondHolderCrawlerId, party);
     else if (bondState === "unbonded") bondHolderLabel = "NONE (UNBONDED)";
@@ -144,6 +161,7 @@ export function derivePetPresentation({
 
     return {
       petId: pet.petId,
+      panelTitle,
       displayName,
       hasExplicitName,
       species: pet.species ?? "unknown",
@@ -156,6 +174,7 @@ export function derivePetPresentation({
       hostilityLabel,
       bondState,
       bondStateLabel,
+      unbondedNote,
       bondHolderCrawlerId: pet.bondHolderCrawlerId,
       bondHolderLabel,
       title: pet.title,

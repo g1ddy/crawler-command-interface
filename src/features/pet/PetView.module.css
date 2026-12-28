@@ -119,6 +119,17 @@
   color: var(--hud-text-subdued);
 }
 
+.unbondedNote {
+  margin: 0 0 var(--hud-space-md) 0;
+  padding: var(--hud-space-xs) var(--hud-space-sm);
+  background: var(--hud-panel-sunken-bg);
+  border: 1px dashed var(--hud-border-default);
+  border-radius: var(--hud-radius-sm);
+  color: var(--hud-text-secondary);
+  font-size: var(--text-xs);
+  line-height: 1.45;
+}
+
 .petDetailsGrid {
   display: grid;
   grid-template-columns: repeat(auto-fit, minmax(11rem, 1fr));
