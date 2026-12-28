@@ -1,0 +1,384 @@
+[
+  {
+    "id": "evt-f4-entered",
+    "type": "NarrativeEvent",
+    "kind": "floor-entered",
+    "position": {
+      "floor": 4,
+      "book": 3,
+      "chapter": 1
+    },
+    "summary": "Carl, Donut, Katia, and Mongo arrive on Floor 4 (The Iron Tangle) aboard Car 20 of a moving Red Line train approaching Station 83.",
+    "evidence": [
+      {
+        "sourceId": "src-chapter-summaries-b3-f4",
+        "confidence": "confirmed",
+        "locator": {
+          "book": 3,
+          "chapter": 1
+        }
+      },
+      {
+        "sourceId": "src-fandom-book3-chapters-f4",
+        "confidence": "confirmed",
+        "locator": {
+          "book": 3,
+          "chapter": 1
+        }
+      },
+      {
+        "sourceId": "src-fandom-fourth-floor-f4",
+        "confidence": "confirmed",
+        "locator": {
+          "book": 3,
+          "chapter": 1
+        }
+      },
+      {
+        "sourceId": "src-penguin-book1-f4",
+        "confidence": "confirmed",
+        "locator": {
+          "book": 1
+        },
+        "note": "Establishes the dungeon's ceiling-halving stairwell rule yielding 9,375 stairwells on Floor 4."
+      }
+    ],
+    "notificationDelivery": {
+      "delivered": true,
+      "kind": "floor",
+      "severity": "info",
+      "title": "Carl, Donut, Katia, and Mongo arrive on Floor 4 (The Iron Tangle) aboard Car 20 of a moving Red Line train approaching Station 83."
+    }
+  },
+  {
+    "id": "evt-f4-rule-early-descent-lock",
+    "type": "NarrativeEvent",
+    "kind": "rule-changed",
+    "position": {
+      "floor": 4,
+      "book": 3,
+      "chapter": 1
+    },
+    "summary": "Floor 4 imposes a one-floor-only ban on early descent, locking all 9,375 stairwells until 6 hours before collapse.",
+    "evidence": [
+      {
+        "sourceId": "src-fandom-fourth-floor-f4",
+        "confidence": "confirmed",
+        "locator": {
+          "book": 3,
+          "chapter": 1
+        }
+      },
+      {
+        "sourceId": "src-fandom-stairwells-f4",
+        "confidence": "confirmed",
+        "locator": {
+          "book": 3
+        }
+      },
+      {
+        "sourceId": "src-fandom-book3-chapters-f4",
+        "confidence": "confirmed",
+        "locator": {
+          "book": 3,
+          "chapter": 18
+        }
+      }
+    ]
+  },
+  {
+    "id": "evt-f4-rule-spirograph-railway",
+    "type": "NarrativeEvent",
+    "kind": "rule-changed",
+    "position": {
+      "floor": 4,
+      "book": 3,
+      "chapter": 1
+    },
+    "summary": "The Iron Tangle is a double-sided spirograph railway with one-way ascending colored lines (Stations 11–435) and deterministic station-number functions.",
+    "evidence": [
+      {
+        "sourceId": "src-fandom-untangling-f4",
+        "confidence": "confirmed",
+        "locator": {
+          "book": 3
+        }
+      },
+      {
+        "sourceId": "src-fandom-fourth-floor-f4",
+        "confidence": "confirmed",
+        "locator": {
+          "book": 3
+        }
+      }
+    ]
+  },
+  {
+    "id": "evt-f4-rule-return-lines",
+    "type": "NarrativeEvent",
+    "kind": "rule-changed",
+    "position": {
+      "floor": 4,
+      "book": 3,
+      "chapter": 1
+    },
+    "summary": "Crawlers can return to low-numbered stairwell stations only via named loop trains, Robot Room conveyors, the Station 60 switch, or end-of-line portals and souvenir hats.",
+    "evidence": [
+      {
+        "sourceId": "src-fandom-untangling-f4",
+        "confidence": "confirmed",
+        "locator": {
+          "book": 3
+        }
+      },
+      {
+        "sourceId": "src-fandom-fourth-floor-f4",
+        "confidence": "confirmed",
+        "locator": {
+          "book": 3
+        }
+      },
+      {
+        "sourceId": "src-fandom-book3-chapters-f4",
+        "confidence": "confirmed",
+        "locator": {
+          "book": 3,
+          "chapter": 25
+        }
+      }
+    ]
+  },
+  {
+    "id": "evt-f4-rule-stairwells-personal-spaces",
+    "type": "NarrativeEvent",
+    "kind": "rule-changed",
+    "position": {
+      "floor": 4,
+      "book": 3,
+      "chapter": 1
+    },
+    "summary": "Floor 4 permanently activates guarded non-random stairwells, Personal Spaces, Patron Auctions, Leaderboard Bounties, System Protection, and Gods.",
+    "evidence": [
+      {
+        "sourceId": "src-fandom-fourth-floor-f4",
+        "confidence": "confirmed",
+        "locator": {
+          "book": 3
+        }
+      },
+      {
+        "sourceId": "src-fandom-dungeon-f4",
+        "confidence": "confirmed",
+        "locator": {
+          "book": 3
+        }
+      },
+      {
+        "sourceId": "src-fandom-leaderboard-f4",
+        "confidence": "confirmed",
+        "locator": {
+          "book": 3
+        }
+      }
+    ],
+    "notificationDelivery": {
+      "delivered": true,
+      "kind": "system",
+      "severity": "warning",
+      "title": "Floor 4 permanently activates guarded non-random stairwells, Personal Spaces, Patron Auctions, Leaderboard Bounties, System Protection, and Gods."
+    }
+  },
+  {
+    "id": "evt-f4-spine-001",
+    "type": "NarrativeEvent",
+    "kind": "other",
+    "position": {
+      "floor": 4,
+      "book": 3,
+      "chapter": 1
+    },
+    "summary": "In Book 3 Chapters 1–7, Carl's party shelters at Station 83, unlocks a Personal Space, and Carl acquires The Dungeon Anarchist's Cookbook as Mordecai enters a 7-day timeout.",
+    "evidence": [
+      {
+        "sourceId": "src-fandom-book3-chapters-f4",
+        "confidence": "confirmed",
+        "locator": {
+          "book": 3,
+          "chapter": 7
+        }
+      },
+      {
+        "sourceId": "src-chapter-summaries-b3-f4",
+        "confidence": "confirmed",
+        "locator": {
+          "book": 3,
+          "chapter": 7
+        }
+      }
+    ]
+  },
+  {
+    "id": "evt-f4-spine-002",
+    "type": "NarrativeEvent",
+    "kind": "other",
+    "position": {
+      "floor": 4,
+      "book": 3,
+      "chapter": 8
+    },
+    "summary": "In Book 3 Chapters 8–16, Carl gains Valtay sponsorship, Donut kills War Mage Dismember, and Carl befriends Fire Brandy aboard the Nightmare Express.",
+    "evidence": [
+      {
+        "sourceId": "src-fandom-book3-chapters-f4",
+        "confidence": "confirmed",
+        "locator": {
+          "book": 3,
+          "chapter": 16
+        }
+      }
+    ]
+  },
+  {
+    "id": "evt-f4-spine-003",
+    "type": "NarrativeEvent",
+    "kind": "other",
+    "position": {
+      "floor": 4,
+      "book": 3,
+      "chapter": 17
+    },
+    "summary": "In Book 3 Chapters 17–28, Carl locates Station 24 stairwells, survives Hekla's betrayal on the Vermillion Line, and rescues 600 crawlers at the Abyss.",
+    "evidence": [
+      {
+        "sourceId": "src-fandom-book3-chapters-f4",
+        "confidence": "confirmed",
+        "locator": {
+          "book": 3,
+          "chapter": 28
+        }
+      }
+    ]
+  },
+  {
+    "id": "evt-f4-self-destruct",
+    "type": "NarrativeEvent",
+    "kind": "rule-changed",
+    "position": {
+      "floor": 4,
+      "book": 3,
+      "chapter": 28
+    },
+    "summary": "At 1 day remaining, management declares a system breakdown and initiates a Floor 4 self-destruct sequence.",
+    "evidence": [
+      {
+        "sourceId": "src-fandom-fourth-floor-f4",
+        "confidence": "confirmed",
+        "locator": {
+          "book": 3,
+          "chapter": 31
+        }
+      },
+      {
+        "sourceId": "src-fandom-book3-chapters-f4",
+        "confidence": "confirmed",
+        "locator": {
+          "book": 3,
+          "chapter": 31
+        }
+      }
+    ]
+  },
+  {
+    "id": "evt-f4-spine-004",
+    "type": "NarrativeEvent",
+    "kind": "encounter-resolved",
+    "position": {
+      "floor": 4,
+      "book": 3,
+      "chapter": 31
+    },
+    "summary": "In Book 3 Chapters 31–34, Carl diverts the war god Grull and the explosives-packed Nightmare Express into the Abyss to clear Station 36.",
+    "evidence": [
+      {
+        "sourceId": "src-books-of-brilliance-b3-f4",
+        "confidence": "confirmed",
+        "locator": {
+          "book": 3,
+          "chapter": 33
+        }
+      },
+      {
+        "sourceId": "src-fandom-book3-chapters-f4",
+        "confidence": "confirmed",
+        "locator": {
+          "book": 3,
+          "chapter": 31
+        }
+      }
+    ]
+  },
+  {
+    "id": "evt-f4-stairwells-unlocked",
+    "type": "NarrativeEvent",
+    "kind": "rule-changed",
+    "position": {
+      "floor": 4,
+      "book": 3,
+      "chapter": 33
+    },
+    "summary": "Floor 4 stairwells unlock at 6 hours remaining prior to the January 31 collapse.",
+    "evidence": [
+      {
+        "sourceId": "src-fandom-fourth-floor-f4",
+        "confidence": "confirmed",
+        "locator": {
+          "book": 3,
+          "chapter": 33
+        }
+      },
+      {
+        "sourceId": "src-fandom-stairwells-f4",
+        "confidence": "confirmed",
+        "locator": {
+          "book": 3
+        }
+      },
+      {
+        "sourceId": "src-fandom-fifth-floor-f4",
+        "confidence": "confirmed",
+        "locator": {
+          "book": 4,
+          "chapter": 1
+        }
+      }
+    ]
+  },
+  {
+    "id": "evt-f4-descended",
+    "type": "NarrativeEvent",
+    "kind": "floor-exited",
+    "position": {
+      "floor": 4,
+      "book": 3,
+      "chapter": 34
+    },
+    "summary": "Carl, Donut, Katia, and Mongo descend from Station 36 into the Floor 5 staging warehouse at the end of Book 3.",
+    "evidence": [
+      {
+        "sourceId": "src-books-of-brilliance-b3-f4",
+        "confidence": "confirmed",
+        "locator": {
+          "book": 3,
+          "chapter": 34
+        }
+      },
+      {
+        "sourceId": "src-fandom-fourth-floor-f4",
+        "confidence": "confirmed",
+        "locator": {
+          "book": 3
+        }
+      }
+    ]
+  }
+]

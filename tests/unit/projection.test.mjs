@@ -358,8 +358,8 @@ test("cross-floor item provenance is preserved when replaying later events", () 
   assert.equal(shirt.source, "First Floor");
 });
 
-test("the checked-in runtime fixture includes Floor 2 and Floor 3 and preserves Floor 1 inventory", () => {
-  assert.equal(compiledTimeline.floors?.length, 3);
+test("the checked-in runtime fixture includes Floors 2-7 and preserves Floor 1 inventory", () => {
+  assert.equal(compiledTimeline.floors?.length, 7);
   const floor2 = compiledTimeline.floors?.find((floor) => floor.ordinal === 2);
   assert.ok(floor2);
   const endOfFloor2 = projectState(compiledTimeline, floor2.endSequence);

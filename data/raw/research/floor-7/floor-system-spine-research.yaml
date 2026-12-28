@@ -1,0 +1,206 @@
+schemaVersion: crawler-research/v1
+storyId: dcc
+floor: 7
+sources:
+  - id: src-fandom-seventh-floor
+    kind: wiki
+    trust: corroborating
+    title: Seventh Floor — Dungeon Crawler Carl Wiki (Fandom)
+    url: https://dungeon-crawler-carl.fandom.com/wiki/Seventh_Floor
+  - id: src-wikioasis-seventh-floor
+    kind: wiki
+    trust: corroborating
+    title: Seventh Floor — Dungeon Crawler Carl Wiki (WikiOasis)
+    url: https://dungeoncrawlercarl.wikioasis.org/wiki/Seventh_Floor
+  - id: src-fandom-stairwells
+    kind: wiki
+    trust: corroborating
+    title: Stairwells — Dungeon Crawler Carl Wiki (Fandom)
+    url: https://dungeon-crawler-carl.fandom.com/wiki/Stairwells
+  - id: src-youtube-f7
+    kind: discussion
+    trust: candidate
+    title: The Butcher's Masquerade Floor 7 Scene Clip — YouTube
+    url: https://www.youtube.com/watch?v=TKcMxF2dA3w
+claims:
+  - id: F7-FLR-001
+    domain: floor-system
+    kind: event
+    claim:
+      summary: All 38,532 crawlers arrive on Floor 7 (The Seventh Floor / The Great Race) inside pods stacked along a vertical corkscrew shaft containing 1,172 exit portals.
+      detail: "concept: floor-boundary | book: 5 | chapter: unstated | floorName: The Seventh Floor / The Great Race | delivery: timeline-event-only-unestablished | In the Book 5 Epilogue, crawlers spawn inside individual corkscrew pods; Prepotente's merged party (including Carl and Donut) materializes in the lowest Pole Position Chamber."
+    evidence:
+      - sourceId: src-fandom-seventh-floor
+        locator:
+          book: 5
+          section: Epilogue
+        relationship: supports
+        confidence: confirmed
+      - sourceId: src-wikioasis-seventh-floor
+        locator:
+          book: 5
+          section: Epilogue
+        relationship: corroborates
+        confidence: confirmed
+    unknowns:
+      - notification_delivery_unestablished
+  - id: F7-FLR-002
+    domain: floor-system
+    kind: event
+    claim:
+      summary: Prepotente's exploit disintegrates Floor 7 into fine dust, pulling all 38,532 crawlers directly into the 1,172 glowing exit portals toward Floor 8.
+      detail: "concept: floor-boundary | book: 5 | chapter: unstated | delivery: timeline-event-only-unestablished | Mid-broadcast in the Book 5 Epilogue, Floor 7 shatters instantaneously and all 38,532 crawlers are pulled straight into the central column of 1,172 doorless exit portals."
+    evidence:
+      - sourceId: src-fandom-seventh-floor
+        locator:
+          book: 5
+          section: Epilogue
+        relationship: supports
+        confidence: confirmed
+      - sourceId: src-wikioasis-seventh-floor
+        locator:
+          book: 5
+          section: Epilogue
+        relationship: corroborates
+        confidence: confirmed
+      - sourceId: src-youtube-f7
+        locator:
+          book: 5
+          section: Epilogue
+        relationship: corroborates
+        confidence: candidate
+    dependencies:
+      - F7-FLR-001
+      - F7-RULE-002
+    unknowns:
+      - notification_delivery_unestablished
+  - id: F7-TIME-001
+    domain: floor-system
+    kind: observation
+    claim:
+      summary: Floor 7 opens with a scheduled collapse timer of 20 days.
+      detail: "concept: collapse-countdown | book: 5 | chapter: unstated | remaining: 20 days | precision: exact | delivery: timeline-event-only-unestablished | Scheduled floor duration for The Great Race before Prepotente breaks the level."
+    evidence:
+      - sourceId: src-fandom-seventh-floor
+        locator:
+          book: 5
+          section: Epilogue
+        relationship: supports
+        confidence: confirmed
+    unknowns:
+      - notification_delivery_unestablished
+  - id: F7-TIME-002
+    domain: floor-system
+    kind: event
+    claim:
+      summary: Floor 7 collapses within minutes of opening (and seconds of execution) mid-broadcast due to Prepotente's exploit.
+      detail: "concept: collapse-countdown | book: 5 | chapter: unstated | remaining: minutes (shatter completes in seconds) | precision: bounded | delivery: viewer-broadcast | Prepotente triggers the structural cascade failure before Cascadia can finish reading Floor 7's opening rules broadcast."
+    evidence:
+      - sourceId: src-fandom-seventh-floor
+        locator:
+          book: 5
+          section: Epilogue
+        relationship: supports
+        confidence: confirmed
+      - sourceId: src-wikioasis-seventh-floor
+        locator:
+          book: 5
+          section: Epilogue
+        relationship: corroborates
+        confidence: confirmed
+      - sourceId: src-youtube-f7
+        locator:
+          book: 5
+          section: Epilogue
+        relationship: corroborates
+        confidence: candidate
+    dependencies:
+      - F7-TIME-001
+      - F7-RULE-002
+  - id: F7-POP-001
+    domain: crawler
+    kind: observation
+    claim:
+      summary: All 38,532 crawlers entering Floor 7 survive to exit toward Floor 8 with 0 deaths.
+      detail: "concept: floor-population | book: 5 | chapter: unstated | survivingCrawlers: 38532 | precision: exact | delivery: timeline-event-only-unestablished | Zero crawler fatalities occur on Floor 7 (100.0% survival rate)."
+    evidence:
+      - sourceId: src-fandom-seventh-floor
+        locator:
+          book: 5
+          section: Epilogue
+        relationship: supports
+        confidence: confirmed
+      - sourceId: src-wikioasis-seventh-floor
+        locator:
+          book: 5
+          section: Epilogue
+        relationship: corroborates
+        confidence: confirmed
+    dependencies:
+      - F7-FLR-002
+    unknowns:
+      - notification_delivery_unestablished
+  - id: F7-RULE-001
+    domain: floor-system
+    kind: state
+    claim:
+      summary: Borant and Valtay engineered The Great Race as a hundreds-of-kilometers, no-backtrack tube labyrinth modeled on the Kiznet fairytale.
+      detail: "concept: floor-rule | delivery: viewer-broadcast | Intended rules feature dead-end-free maze tubes with no backtracking, pitstop saferooms, single-use danger-free 'zero tubes' at major nodes, path sealing after 10 crawlers or 1 party pass through, prime front placement for final-6-hours Floor 6 descenders, and 1,172 stacked doorless exit portals."
+    evidence:
+      - sourceId: src-fandom-seventh-floor
+        locator:
+          book: 5
+          section: Epilogue
+        relationship: supports
+        confidence: confirmed
+      - sourceId: src-fandom-stairwells
+        locator:
+          book: 5
+        relationship: corroborates
+        confidence: confirmed
+  - id: F7-RULE-002
+    domain: floor-system
+    kind: event
+    claim:
+      summary: Prepotente exploits Floor 7's Prince Rupert's drop tension flaw from the Pole Position Chamber using two Apothecary sponsor tools.
+      detail: "concept: floor-rule | delivery: timeline-event-only-unestablished | Deducing the tension flaw from the Boots of Kiznet's Final Flight, Prepotente uses his Pole Position pod, temporarily leaves the party, softens the rear glass wall with a clear liquid potion, inserts the Enchanted Stick of Cascadia's Screams, and strikes it with the Enchanted Hammer of Fast Forward to shatter the entire floor."
+    evidence:
+      - sourceId: src-fandom-seventh-floor
+        locator:
+          book: 5
+          section: Epilogue
+        relationship: supports
+        confidence: confirmed
+      - sourceId: src-wikioasis-seventh-floor
+        locator:
+          book: 5
+          section: Epilogue
+        relationship: corroborates
+        confidence: confirmed
+    dependencies:
+      - F7-FLR-001
+      - F7-RULE-001
+    unknowns:
+      - notification_delivery_unestablished
+  - id: F7-SPINE-001
+    domain: other
+    kind: event
+    claim:
+      summary: In the Book 5 Epilogue, Prepotente breaks Floor 7 mid-broadcast and drops all 38,532 crawlers straight into the Floor 8 exit portals.
+      detail: "concept: narrative-anchor | book: 5 | chapter: unstated | delivery: viewer-broadcast | Culminating setup from Book 5 Chapters 37, 56, 63, 69, and 77, Prepotente executes his Prince Rupert's drop shatter during Cascadia's opening broadcast in the Epilogue, ending Floor 7 in minutes."
+    evidence:
+      - sourceId: src-fandom-seventh-floor
+        locator:
+          book: 5
+          section: Epilogue
+        relationship: supports
+        confidence: confirmed
+      - sourceId: src-wikioasis-seventh-floor
+        locator:
+          book: 5
+          section: Epilogue
+        relationship: corroborates
+        confidence: confirmed
+    dependencies:
+      - F7-RULE-002
+      - F7-FLR-002

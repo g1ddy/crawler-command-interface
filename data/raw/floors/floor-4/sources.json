@@ -1,0 +1,100 @@
+[
+  {
+    "id": "src-penguin-book1-f4",
+    "kind": "official-preview",
+    "trust": "primary",
+    "title": "Dungeon Crawler Carl (Book 1) — Penguin UK Official Sample PDF",
+    "url": "https://cdn.penguin.co.uk/dam-assets/books/9780241816264/9780241816264-sample.pdf"
+  },
+  {
+    "id": "src-penguin-book3-f4",
+    "kind": "official-preview",
+    "trust": "primary",
+    "title": "The Dungeon Anarchist's Cookbook (Book 3) — Penguin UK Official Sample PDF",
+    "url": "https://cdn.penguin.co.uk/dam-assets/books/9780241816240/9780241816240-sample.pdf"
+  },
+  {
+    "id": "src-penguin-book4-f4",
+    "kind": "official-preview",
+    "trust": "primary",
+    "title": "The Gate of the Feral Gods (Book 4) — Penguin UK Official Sample PDF",
+    "url": "https://cdn.penguin.co.uk/dam-assets/books/9780241829912/9780241829912-sample.pdf"
+  },
+  {
+    "id": "src-prh-book4-f4",
+    "kind": "official-preview",
+    "trust": "primary",
+    "title": "The Gate of the Feral Gods — Penguin Random House Higher Education Excerpt",
+    "url": "https://penguinrandomhousehighereducation.com/book/?isbn=9780593955970"
+  },
+  {
+    "id": "src-fandom-fourth-floor-f4",
+    "kind": "wiki",
+    "trust": "corroborating",
+    "title": "Fourth Floor — Dungeon Crawler Carl Wiki (Fandom)",
+    "url": "https://dungeon-crawler-carl.fandom.com/wiki/Fourth_Floor"
+  },
+  {
+    "id": "src-fandom-untangling-f4",
+    "kind": "wiki",
+    "trust": "corroborating",
+    "title": "Untangling the Iron Tangle — Dungeon Crawler Carl Wiki (Fandom)",
+    "url": "https://dungeon-crawler-carl.fandom.com/wiki/Untangling_the_Iron_Tangle"
+  },
+  {
+    "id": "src-fandom-book3-chapters-f4",
+    "kind": "wiki",
+    "trust": "corroborating",
+    "title": "Book 3 Chapter Summaries — Dungeon Crawler Carl Wiki (Fandom)",
+    "url": "https://dungeon-crawler-carl.fandom.com/wiki/Book_3_Chapter_Summaries"
+  },
+  {
+    "id": "src-fandom-dungeon-f4",
+    "kind": "wiki",
+    "trust": "corroborating",
+    "title": "Dungeon — Dungeon Crawler Carl Wiki (Fandom)",
+    "url": "https://dungeon-crawler-carl.fandom.com/wiki/Dungeon"
+  },
+  {
+    "id": "src-fandom-stairwells-f4",
+    "kind": "wiki",
+    "trust": "corroborating",
+    "title": "Stairwells — Dungeon Crawler Carl Wiki (Fandom)",
+    "url": "https://dungeon-crawler-carl.fandom.com/wiki/Stairwells"
+  },
+  {
+    "id": "src-fandom-leaderboard-f4",
+    "kind": "wiki",
+    "trust": "corroborating",
+    "title": "Leaderboard — Dungeon Crawler Carl Wiki (Fandom)",
+    "url": "https://dungeon-crawler-carl.fandom.com/wiki/Leaderboard"
+  },
+  {
+    "id": "src-fandom-fifth-floor-f4",
+    "kind": "wiki",
+    "trust": "corroborating",
+    "title": "Fifth Floor — Dungeon Crawler Carl Wiki (Fandom)",
+    "url": "https://dungeon-crawler-carl.fandom.com/wiki/Fifth_Floor"
+  },
+  {
+    "id": "src-chapter-summaries-b3-f4",
+    "kind": "editorial",
+    "trust": "corroborating",
+    "title": "The Dungeon Anarchist's Cookbook Chapters — Chapter-Summaries.com",
+    "url": "https://chapter-summaries.com/books/the-dungeon-anarchists-cookbook/chapters/"
+  },
+  {
+    "id": "src-books-of-brilliance-b3-f4",
+    "kind": "editorial",
+    "trust": "corroborating",
+    "title": "The Dungeon Anarchist's Cookbook Recap — Books of Brilliance",
+    "url": "https://booksofbrilliance.com/2026/11/13/the-dungeon-anarchists-cookbook-recap/"
+  },
+  {
+    "id": "src-book-lovers-b3-f4",
+    "kind": "editorial",
+    "trust": "corroborating",
+    "title": "The Dungeon Anarchist's Cookbook: Dungeon Crawler Carl 3 — A Book Lover's Digest",
+    "url": "https://www.abookloversdigest.com/post/the-dungeon-anarchist-s-cookbook-dungeon-crawler-carl-3"
+  }
+]

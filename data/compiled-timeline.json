@@ -2,17 +2,17 @@
   "schemaVersion": "crawler-timeline/v2",
   "timeline": {
     "id": "tl-compiled-dungeon-crawler-carl",
-    "title": "Compiled Crawler Storyline (Floors 1, 2, 3)",
+    "title": "Compiled Crawler Storyline (Floors 1, 2, 3, 4, 5, 6, 7)",
     "story": {
       "id": "dungeon-crawler-carl",
       "title": "World Dungeon Storyline",
       "spoilerScope": {
         "book": 1,
-        "floor": 3
+        "floor": 7
       }
     },
     "createdAt": "2026-09-28T00:55:16.404Z",
-    "updatedAt": "2026-12-27T23:22:35.691Z"
+    "updatedAt": "2026-12-28T06:52:52.578Z"
   },
   "floors": [
     {
@@ -41,6 +41,42 @@
       "bookTitle": "Carl's Doomsday Scenario",
       "startSequence": 141,
       "endSequence": 221
+    },
+    {
+      "id": "floor-4",
+      "ordinal": 4,
+      "title": "The Iron Tangle",
+      "book": 3,
+      "bookTitle": "The Dungeon Anarchist's Cookbook",
+      "startSequence": 222,
+      "endSequence": 233
+    },
+    {
+      "id": "floor-5",
+      "ordinal": 5,
+      "title": "The Bubbles",
+      "book": 4,
+      "bookTitle": "The Gate of the Feral Gods",
+      "startSequence": 234,
+      "endSequence": 245
+    },
+    {
+      "id": "floor-6",
+      "ordinal": 6,
+      "title": "The Hunting Grounds",
+      "book": 5,
+      "bookTitle": "The Butcher's Masquerade",
+      "startSequence": 246,
+      "endSequence": 257
+    },
+    {
+      "id": "floor-7",
+      "ordinal": 7,
+      "title": "The Great Race",
+      "book": 5,
+      "bookTitle": "The Butcher's Masquerade",
+      "startSequence": 258,
+      "endSequence": 262
     }
   ],
   "sources": [
@@ -570,6 +606,314 @@
       "trust": "corroborating",
       "title": "Loot Boxes | Dungeon Crawler Carl Wiki",
       "url": "https://dungeon-crawler-carl.fandom.com/wiki/Loot_Boxes"
+    },
+    {
+      "id": "src-penguin-book1-f4",
+      "kind": "official-preview",
+      "trust": "primary",
+      "title": "Dungeon Crawler Carl (Book 1) — Penguin UK Official Sample PDF",
+      "url": "https://cdn.penguin.co.uk/dam-assets/books/9780241816264/9780241816264-sample.pdf"
+    },
+    {
+      "id": "src-penguin-book3-f4",
+      "kind": "official-preview",
+      "trust": "primary",
+      "title": "The Dungeon Anarchist's Cookbook (Book 3) — Penguin UK Official Sample PDF",
+      "url": "https://cdn.penguin.co.uk/dam-assets/books/9780241816240/9780241816240-sample.pdf"
+    },
+    {
+      "id": "src-penguin-book4-f4",
+      "kind": "official-preview",
+      "trust": "primary",
+      "title": "The Gate of the Feral Gods (Book 4) — Penguin UK Official Sample PDF",
+      "url": "https://cdn.penguin.co.uk/dam-assets/books/9780241829912/9780241829912-sample.pdf"
+    },
+    {
+      "id": "src-prh-book4-f4",
+      "kind": "official-preview",
+      "trust": "primary",
+      "title": "The Gate of the Feral Gods — Penguin Random House Higher Education Excerpt",
+      "url": "https://penguinrandomhousehighereducation.com/book/?isbn=9780593955970"
+    },
+    {
+      "id": "src-fandom-fourth-floor-f4",
+      "kind": "wiki",
+      "trust": "corroborating",
+      "title": "Fourth Floor — Dungeon Crawler Carl Wiki (Fandom)",
+      "url": "https://dungeon-crawler-carl.fandom.com/wiki/Fourth_Floor"
+    },
+    {
+      "id": "src-fandom-untangling-f4",
+      "kind": "wiki",
+      "trust": "corroborating",
+      "title": "Untangling the Iron Tangle — Dungeon Crawler Carl Wiki (Fandom)",
+      "url": "https://dungeon-crawler-carl.fandom.com/wiki/Untangling_the_Iron_Tangle"
+    },
+    {
+      "id": "src-fandom-book3-chapters-f4",
+      "kind": "wiki",
+      "trust": "corroborating",
+      "title": "Book 3 Chapter Summaries — Dungeon Crawler Carl Wiki (Fandom)",
+      "url": "https://dungeon-crawler-carl.fandom.com/wiki/Book_3_Chapter_Summaries"
+    },
+    {
+      "id": "src-fandom-dungeon-f4",
+      "kind": "wiki",
+      "trust": "corroborating",
+      "title": "Dungeon — Dungeon Crawler Carl Wiki (Fandom)",
+      "url": "https://dungeon-crawler-carl.fandom.com/wiki/Dungeon"
+    },
+    {
+      "id": "src-fandom-stairwells-f4",
+      "kind": "wiki",
+      "trust": "corroborating",
+      "title": "Stairwells — Dungeon Crawler Carl Wiki (Fandom)",
+      "url": "https://dungeon-crawler-carl.fandom.com/wiki/Stairwells"
+    },
+    {
+      "id": "src-fandom-leaderboard-f4",
+      "kind": "wiki",
+      "trust": "corroborating",
+      "title": "Leaderboard — Dungeon Crawler Carl Wiki (Fandom)",
+      "url": "https://dungeon-crawler-carl.fandom.com/wiki/Leaderboard"
+    },
+    {
+      "id": "src-fandom-fifth-floor-f4",
+      "kind": "wiki",
+      "trust": "corroborating",
+      "title": "Fifth Floor — Dungeon Crawler Carl Wiki (Fandom)",
+      "url": "https://dungeon-crawler-carl.fandom.com/wiki/Fifth_Floor"
+    },
+    {
+      "id": "src-chapter-summaries-b3-f4",
+      "kind": "editorial",
+      "trust": "corroborating",
+      "title": "The Dungeon Anarchist's Cookbook Chapters — Chapter-Summaries.com",
+      "url": "https://chapter-summaries.com/books/the-dungeon-anarchists-cookbook/chapters/"
+    },
+    {
+      "id": "src-books-of-brilliance-b3-f4",
+      "kind": "editorial",
+      "trust": "corroborating",
+      "title": "The Dungeon Anarchist's Cookbook Recap — Books of Brilliance",
+      "url": "https://booksofbrilliance.com/2026/11/13/the-dungeon-anarchists-cookbook-recap/"
+    },
+    {
+      "id": "src-book-lovers-b3-f4",
+      "kind": "editorial",
+      "trust": "corroborating",
+      "title": "The Dungeon Anarchist's Cookbook: Dungeon Crawler Carl 3 — A Book Lover's Digest",
+      "url": "https://www.abookloversdigest.com/post/the-dungeon-anarchist-s-cookbook-dungeon-crawler-carl-3"
+    },
+    {
+      "id": "src-penguin-book4-f5",
+      "kind": "official-preview",
+      "trust": "primary",
+      "title": "The Gate of the Feral Gods (Book 4) — Penguin UK Official Sample PDF",
+      "url": "https://cdn.penguin.co.uk/dam-assets/books/9780241829912/9780241829912-sample.pdf"
+    },
+    {
+      "id": "src-prh-book4-f5",
+      "kind": "official-preview",
+      "trust": "primary",
+      "title": "The Gate of the Feral Gods — Penguin Random House Higher Education Excerpt",
+      "url": "https://penguinrandomhousehighereducation.com/book/?isbn=9780593955970"
+    },
+    {
+      "id": "src-penguin-book5-f5",
+      "kind": "official-preview",
+      "trust": "primary",
+      "title": "The Butcher's Masquerade (Book 5) — Penguin UK Official Sample PDF",
+      "url": "https://cdn.penguin.co.uk/dam-assets/books/9780241829820/9780241829820-sample.pdf"
+    },
+    {
+      "id": "src-prh-book5-f5",
+      "kind": "official-preview",
+      "trust": "primary",
+      "title": "The Butcher's Masquerade — Penguin Random House Retail Excerpt",
+      "url": "https://www.penguinrandomhouseretail.com/book/?isbn=9780593955994"
+    },
+    {
+      "id": "src-fandom-fifth-floor-f5",
+      "kind": "wiki",
+      "trust": "corroborating",
+      "title": "Fifth Floor — Dungeon Crawler Carl Wiki (Fandom)",
+      "url": "https://dungeon-crawler-carl.fandom.com/wiki/Fifth_Floor"
+    },
+    {
+      "id": "src-fandom-book4-chapters-f5",
+      "kind": "wiki",
+      "trust": "corroborating",
+      "title": "Book 4 Chapter Summaries — Dungeon Crawler Carl Wiki (Fandom)",
+      "url": "https://dungeon-crawler-carl.fandom.com/wiki/Book_4_Chapter_Summaries"
+    },
+    {
+      "id": "src-fandom-gate-artifact-f5",
+      "kind": "wiki",
+      "trust": "corroborating",
+      "title": "Gate of the Feral Gods — Dungeon Crawler Carl Wiki (Fandom)",
+      "url": "https://dungeon-crawler-carl.fandom.com/wiki/Gate_of_the_Feral_Gods"
+    },
+    {
+      "id": "src-fandom-gate-quest-f5",
+      "kind": "wiki",
+      "trust": "corroborating",
+      "title": "Gate of the Feral Gods Quest — Dungeon Crawler Carl Wiki (Fandom)",
+      "url": "https://dungeon-crawler-carl.fandom.com/wiki/Gate_of_the_Feral_Gods_Quest"
+    },
+    {
+      "id": "src-fandom-leaderboard-f5",
+      "kind": "wiki",
+      "trust": "corroborating",
+      "title": "Leaderboard — Dungeon Crawler Carl Wiki (Fandom)",
+      "url": "https://dungeon-crawler-carl.fandom.com/wiki/Leaderboard"
+    },
+    {
+      "id": "src-fandom-carl-f5",
+      "kind": "wiki",
+      "trust": "corroborating",
+      "title": "Carl — Dungeon Crawler Carl Wiki (Fandom)",
+      "url": "https://dungeon-crawler-carl.fandom.com/wiki/Carl"
+    },
+    {
+      "id": "src-fandom-sixth-floor-f5",
+      "kind": "wiki",
+      "trust": "corroborating",
+      "title": "Sixth Floor — Dungeon Crawler Carl Wiki (Fandom)",
+      "url": "https://dungeon-crawler-carl.fandom.com/wiki/Sixth_Floor"
+    },
+    {
+      "id": "src-sparknotes-b4-plot-f5",
+      "kind": "editorial",
+      "trust": "corroborating",
+      "title": "The Gate of the Feral Gods Plot Summary — SparkNotesAI",
+      "url": "https://www.sparknotesai.com/books/27b9accc-a8f0-4f73-9cb8-cd2884345a97"
+    },
+    {
+      "id": "src-sparknotes-b4-ch-f5",
+      "kind": "editorial",
+      "trust": "corroborating",
+      "title": "The Gate of the Feral Gods Chapter Summary — SparkNotesAI",
+      "url": "https://www.sparknotesai.com/books/27b9accc-a8f0-4f73-9cb8-cd2884345a97/chapters/badc8cd2-0760-43f6-9e84-0c115ac22181"
+    },
+    {
+      "id": "src-book-lovers-b4-f5",
+      "kind": "editorial",
+      "trust": "corroborating",
+      "title": "Gate of the Feral Gods: Dungeon Crawler Carl 4 — A Book Lover's Digest",
+      "url": "https://www.abookloversdigest.com/post/gate-of-the-feral-gods-dungeon-crawler-carl-4"
+    },
+    {
+      "id": "src-penguin-book5-f6",
+      "kind": "official-preview",
+      "trust": "primary",
+      "title": "The Butcher's Masquerade (Book 5) — Penguin UK Official Sample PDF",
+      "url": "https://cdn.penguin.co.uk/dam-assets/books/9780241829820/9780241829820-sample.pdf"
+    },
+    {
+      "id": "src-prh-book5-f6",
+      "kind": "official-preview",
+      "trust": "primary",
+      "title": "The Butcher's Masquerade — Penguin Random House Retail Excerpt",
+      "url": "https://www.penguinrandomhouseretail.com/book/?isbn=9780593955994"
+    },
+    {
+      "id": "src-fandom-sixth-floor-f6",
+      "kind": "wiki",
+      "trust": "corroborating",
+      "title": "Sixth Floor — Dungeon Crawler Carl Wiki (Fandom)",
+      "url": "https://dungeon-crawler-carl.fandom.com/wiki/Sixth_Floor"
+    },
+    {
+      "id": "src-fandom-book5-chapters-f6",
+      "kind": "wiki",
+      "trust": "corroborating",
+      "title": "Book 5 Chapter Summaries — Dungeon Crawler Carl Wiki (Fandom)",
+      "url": "https://dungeon-crawler-carl.fandom.com/wiki/Book_5_Chapter_Summaries"
+    },
+    {
+      "id": "src-fandom-creeping-quest-f6",
+      "kind": "wiki",
+      "trust": "corroborating",
+      "title": "Creeping Apocalypse Quest — Dungeon Crawler Carl Wiki (Fandom)",
+      "url": "https://dungeon-crawler-carl.fandom.com/wiki/Creeping_Apocalypse_Quest"
+    },
+    {
+      "id": "src-fandom-masquerade-ball-f6",
+      "kind": "wiki",
+      "trust": "corroborating",
+      "title": "Butcher's Masquerade Ball — Dungeon Crawler Carl Wiki (Fandom)",
+      "url": "https://dungeon-crawler-carl.fandom.com/wiki/Butcher%27s_Masquerade_Ball"
+    },
+    {
+      "id": "src-fandom-masquerade-spell-f6",
+      "kind": "wiki",
+      "trust": "corroborating",
+      "title": "Butcher's Masquerade Spell — Dungeon Crawler Carl Wiki (Fandom)",
+      "url": "https://dungeon-crawler-carl.fandom.com/wiki/Butcher%27s_Masquerade_Spell"
+    },
+    {
+      "id": "src-fandom-seventh-floor-f6",
+      "kind": "wiki",
+      "trust": "corroborating",
+      "title": "Seventh Floor — Dungeon Crawler Carl Wiki (Fandom)",
+      "url": "https://dungeon-crawler-carl.fandom.com/wiki/Seventh_Floor"
+    },
+    {
+      "id": "src-fandom-leaderboard-f6",
+      "kind": "wiki",
+      "trust": "corroborating",
+      "title": "Leaderboard — Dungeon Crawler Carl Wiki (Fandom)",
+      "url": "https://dungeon-crawler-carl.fandom.com/wiki/Leaderboard"
+    },
+    {
+      "id": "src-wikioasis-seventh-floor-f6",
+      "kind": "wiki",
+      "trust": "corroborating",
+      "title": "Seventh Floor — Dungeon Crawler Carl Wiki (WikiOasis)",
+      "url": "https://dungeoncrawlercarl.wikioasis.org/wiki/Seventh_Floor"
+    },
+    {
+      "id": "src-sparknotes-b5-ch37-f6",
+      "kind": "editorial",
+      "trust": "corroborating",
+      "title": "The Butcher's Masquerade Chapter 37 Summary — SparkNotesAI",
+      "url": "https://www.sparknotesai.com/books/bda1df1a-1a5a-40b1-a906-3993f3022bdb/chapters/bb00117f-5155-4bb7-b7e5-6388a2fdd714"
+    },
+    {
+      "id": "src-scribd-b5-f6",
+      "kind": "fan-compendium",
+      "trust": "candidate",
+      "title": "The Butcher's Masquerade (Excerpt Upload) — Scribd",
+      "url": "https://www.scribd.com/document/692136799/The-Butchers-Masquerade-by-Matt-Dinniman-pdfread-net"
+    },
+    {
+      "id": "src-fandom-seventh-floor-f7",
+      "kind": "wiki",
+      "trust": "corroborating",
+      "title": "Seventh Floor — Dungeon Crawler Carl Wiki (Fandom)",
+      "url": "https://dungeon-crawler-carl.fandom.com/wiki/Seventh_Floor"
+    },
+    {
+      "id": "src-wikioasis-seventh-floor-f7",
+      "kind": "wiki",
+      "trust": "corroborating",
+      "title": "Seventh Floor — Dungeon Crawler Carl Wiki (WikiOasis)",
+      "url": "https://dungeoncrawlercarl.wikioasis.org/wiki/Seventh_Floor"
+    },
+    {
+      "id": "src-fandom-stairwells-f7",
+      "kind": "wiki",
+      "trust": "corroborating",
+      "title": "Stairwells — Dungeon Crawler Carl Wiki (Fandom)",
+      "url": "https://dungeon-crawler-carl.fandom.com/wiki/Stairwells"
+    },
+    {
+      "id": "src-youtube-f7-f7",
+      "kind": "discussion",
+      "trust": "candidate",
+      "title": "The Butcher's Masquerade Floor 7 Scene Clip — YouTube",
+      "url": "https://www.youtube.com/watch?v=TKcMxF2dA3w"
     }
   ],
   "initialState": {
@@ -6771,6 +7115,1271 @@
         }
       ],
       "level": 27
+    },
+    {
+      "id": "evt-f4-entered",
+      "sequence": 222,
+      "type": "NarrativeEvent",
+      "position": {
+        "floor": 4,
+        "book": 3,
+        "chapter": 1
+      },
+      "summary": "Carl, Donut, Katia, and Mongo arrive on Floor 4 (The Iron Tangle) aboard Car 20 of a moving Red Line train approaching Station 83.",
+      "evidence": [
+        {
+          "sourceId": "src-chapter-summaries-b3-f4",
+          "confidence": "confirmed",
+          "locator": {
+            "book": 3,
+            "chapter": 1
+          }
+        },
+        {
+          "sourceId": "src-fandom-book3-chapters-f4",
+          "confidence": "confirmed",
+          "locator": {
+            "book": 3,
+            "chapter": 1
+          }
+        },
+        {
+          "sourceId": "src-fandom-fourth-floor-f4",
+          "confidence": "confirmed",
+          "locator": {
+            "book": 3,
+            "chapter": 1
+          }
+        },
+        {
+          "sourceId": "src-penguin-book1-f4",
+          "confidence": "confirmed",
+          "locator": {
+            "book": 1
+          },
+          "note": "Establishes the dungeon's ceiling-halving stairwell rule yielding 9,375 stairwells on Floor 4."
+        }
+      ],
+      "kind": "floor-entered",
+      "notificationDelivery": {
+        "delivered": true,
+        "kind": "floor",
+        "severity": "info",
+        "title": "Carl, Donut, Katia, and Mongo arrive on Floor 4 (The Iron Tangle) aboard Car 20 of a moving Red Line train approaching Station 83."
+      }
+    },
+    {
+      "id": "evt-f4-rule-early-descent-lock",
+      "sequence": 223,
+      "type": "NarrativeEvent",
+      "position": {
+        "floor": 4,
+        "book": 3,
+        "chapter": 1
+      },
+      "summary": "Floor 4 imposes a one-floor-only ban on early descent, locking all 9,375 stairwells until 6 hours before collapse.",
+      "evidence": [
+        {
+          "sourceId": "src-fandom-fourth-floor-f4",
+          "confidence": "confirmed",
+          "locator": {
+            "book": 3,
+            "chapter": 1
+          }
+        },
+        {
+          "sourceId": "src-fandom-stairwells-f4",
+          "confidence": "confirmed",
+          "locator": {
+            "book": 3
+          }
+        },
+        {
+          "sourceId": "src-fandom-book3-chapters-f4",
+          "confidence": "confirmed",
+          "locator": {
+            "book": 3,
+            "chapter": 18
+          }
+        }
+      ],
+      "kind": "rule-changed"
+    },
+    {
+      "id": "evt-f4-rule-spirograph-railway",
+      "sequence": 224,
+      "type": "NarrativeEvent",
+      "position": {
+        "floor": 4,
+        "book": 3,
+        "chapter": 1
+      },
+      "summary": "The Iron Tangle is a double-sided spirograph railway with one-way ascending colored lines (Stations 11–435) and deterministic station-number functions.",
+      "evidence": [
+        {
+          "sourceId": "src-fandom-untangling-f4",
+          "confidence": "confirmed",
+          "locator": {
+            "book": 3
+          }
+        },
+        {
+          "sourceId": "src-fandom-fourth-floor-f4",
+          "confidence": "confirmed",
+          "locator": {
+            "book": 3
+          }
+        }
+      ],
+      "kind": "rule-changed"
+    },
+    {
+      "id": "evt-f4-rule-return-lines",
+      "sequence": 225,
+      "type": "NarrativeEvent",
+      "position": {
+        "floor": 4,
+        "book": 3,
+        "chapter": 1
+      },
+      "summary": "Crawlers can return to low-numbered stairwell stations only via named loop trains, Robot Room conveyors, the Station 60 switch, or end-of-line portals and souvenir hats.",
+      "evidence": [
+        {
+          "sourceId": "src-fandom-untangling-f4",
+          "confidence": "confirmed",
+          "locator": {
+            "book": 3
+          }
+        },
+        {
+          "sourceId": "src-fandom-fourth-floor-f4",
+          "confidence": "confirmed",
+          "locator": {
+            "book": 3
+          }
+        },
+        {
+          "sourceId": "src-fandom-book3-chapters-f4",
+          "confidence": "confirmed",
+          "locator": {
+            "book": 3,
+            "chapter": 25
+          }
+        }
+      ],
+      "kind": "rule-changed"
+    },
+    {
+      "id": "evt-f4-rule-stairwells-personal-spaces",
+      "sequence": 226,
+      "type": "NarrativeEvent",
+      "position": {
+        "floor": 4,
+        "book": 3,
+        "chapter": 1
+      },
+      "summary": "Floor 4 permanently activates guarded non-random stairwells, Personal Spaces, Patron Auctions, Leaderboard Bounties, System Protection, and Gods.",
+      "evidence": [
+        {
+          "sourceId": "src-fandom-fourth-floor-f4",
+          "confidence": "confirmed",
+          "locator": {
+            "book": 3
+          }
+        },
+        {
+          "sourceId": "src-fandom-dungeon-f4",
+          "confidence": "confirmed",
+          "locator": {
+            "book": 3
+          }
+        },
+        {
+          "sourceId": "src-fandom-leaderboard-f4",
+          "confidence": "confirmed",
+          "locator": {
+            "book": 3
+          }
+        }
+      ],
+      "kind": "rule-changed",
+      "notificationDelivery": {
+        "delivered": true,
+        "kind": "system",
+        "severity": "warning",
+        "title": "Floor 4 permanently activates guarded non-random stairwells, Personal Spaces, Patron Auctions, Leaderboard Bounties, System Protection, and Gods."
+      }
+    },
+    {
+      "id": "evt-f4-spine-001",
+      "sequence": 227,
+      "type": "NarrativeEvent",
+      "position": {
+        "floor": 4,
+        "book": 3,
+        "chapter": 1
+      },
+      "summary": "In Book 3 Chapters 1–7, Carl's party shelters at Station 83, unlocks a Personal Space, and Carl acquires The Dungeon Anarchist's Cookbook as Mordecai enters a 7-day timeout.",
+      "evidence": [
+        {
+          "sourceId": "src-fandom-book3-chapters-f4",
+          "confidence": "confirmed",
+          "locator": {
+            "book": 3,
+            "chapter": 7
+          }
+        },
+        {
+          "sourceId": "src-chapter-summaries-b3-f4",
+          "confidence": "confirmed",
+          "locator": {
+            "book": 3,
+            "chapter": 7
+          }
+        }
+      ],
+      "kind": "other"
+    },
+    {
+      "id": "evt-f4-spine-002",
+      "sequence": 228,
+      "type": "NarrativeEvent",
+      "position": {
+        "floor": 4,
+        "book": 3,
+        "chapter": 8
+      },
+      "summary": "In Book 3 Chapters 8–16, Carl gains Valtay sponsorship, Donut kills War Mage Dismember, and Carl befriends Fire Brandy aboard the Nightmare Express.",
+      "evidence": [
+        {
+          "sourceId": "src-fandom-book3-chapters-f4",
+          "confidence": "confirmed",
+          "locator": {
+            "book": 3,
+            "chapter": 16
+          }
+        }
+      ],
+      "kind": "other"
+    },
+    {
+      "id": "evt-f4-spine-003",
+      "sequence": 229,
+      "type": "NarrativeEvent",
+      "position": {
+        "floor": 4,
+        "book": 3,
+        "chapter": 17
+      },
+      "summary": "In Book 3 Chapters 17–28, Carl locates Station 24 stairwells, survives Hekla's betrayal on the Vermillion Line, and rescues 600 crawlers at the Abyss.",
+      "evidence": [
+        {
+          "sourceId": "src-fandom-book3-chapters-f4",
+          "confidence": "confirmed",
+          "locator": {
+            "book": 3,
+            "chapter": 28
+          }
+        }
+      ],
+      "kind": "other"
+    },
+    {
+      "id": "evt-f4-self-destruct",
+      "sequence": 230,
+      "type": "NarrativeEvent",
+      "position": {
+        "floor": 4,
+        "book": 3,
+        "chapter": 28
+      },
+      "summary": "At 1 day remaining, management declares a system breakdown and initiates a Floor 4 self-destruct sequence.",
+      "evidence": [
+        {
+          "sourceId": "src-fandom-fourth-floor-f4",
+          "confidence": "confirmed",
+          "locator": {
+            "book": 3,
+            "chapter": 31
+          }
+        },
+        {
+          "sourceId": "src-fandom-book3-chapters-f4",
+          "confidence": "confirmed",
+          "locator": {
+            "book": 3,
+            "chapter": 31
+          }
+        }
+      ],
+      "kind": "rule-changed"
+    },
+    {
+      "id": "evt-f4-spine-004",
+      "sequence": 231,
+      "type": "NarrativeEvent",
+      "position": {
+        "floor": 4,
+        "book": 3,
+        "chapter": 31
+      },
+      "summary": "In Book 3 Chapters 31–34, Carl diverts the war god Grull and the explosives-packed Nightmare Express into the Abyss to clear Station 36.",
+      "evidence": [
+        {
+          "sourceId": "src-books-of-brilliance-b3-f4",
+          "confidence": "confirmed",
+          "locator": {
+            "book": 3,
+            "chapter": 33
+          }
+        },
+        {
+          "sourceId": "src-fandom-book3-chapters-f4",
+          "confidence": "confirmed",
+          "locator": {
+            "book": 3,
+            "chapter": 31
+          }
+        }
+      ],
+      "kind": "encounter-resolved"
+    },
+    {
+      "id": "evt-f4-stairwells-unlocked",
+      "sequence": 232,
+      "type": "NarrativeEvent",
+      "position": {
+        "floor": 4,
+        "book": 3,
+        "chapter": 33
+      },
+      "summary": "Floor 4 stairwells unlock at 6 hours remaining prior to the January 31 collapse.",
+      "evidence": [
+        {
+          "sourceId": "src-fandom-fourth-floor-f4",
+          "confidence": "confirmed",
+          "locator": {
+            "book": 3,
+            "chapter": 33
+          }
+        },
+        {
+          "sourceId": "src-fandom-stairwells-f4",
+          "confidence": "confirmed",
+          "locator": {
+            "book": 3
+          }
+        },
+        {
+          "sourceId": "src-fandom-fifth-floor-f4",
+          "confidence": "confirmed",
+          "locator": {
+            "book": 4,
+            "chapter": 1
+          }
+        }
+      ],
+      "kind": "rule-changed"
+    },
+    {
+      "id": "evt-f4-descended",
+      "sequence": 233,
+      "type": "NarrativeEvent",
+      "position": {
+        "floor": 4,
+        "book": 3,
+        "chapter": 34
+      },
+      "summary": "Carl, Donut, Katia, and Mongo descend from Station 36 into the Floor 5 staging warehouse at the end of Book 3.",
+      "evidence": [
+        {
+          "sourceId": "src-books-of-brilliance-b3-f4",
+          "confidence": "confirmed",
+          "locator": {
+            "book": 3,
+            "chapter": 34
+          }
+        },
+        {
+          "sourceId": "src-fandom-fourth-floor-f4",
+          "confidence": "confirmed",
+          "locator": {
+            "book": 3
+          }
+        }
+      ],
+      "kind": "floor-exited"
+    },
+    {
+      "id": "evt-f5-entered",
+      "sequence": 234,
+      "type": "NarrativeEvent",
+      "position": {
+        "floor": 5,
+        "book": 4,
+        "chapter": 1
+      },
+      "summary": "Carl, Donut, and Katia enter Floor 5 (The Bubbles) in Bubble #543 (Air Quadrant) out of 1,172 bubbles.",
+      "evidence": [
+        {
+          "sourceId": "src-penguin-book4-f5",
+          "confidence": "confirmed",
+          "locator": {
+            "book": 4,
+            "chapter": 1
+          }
+        },
+        {
+          "sourceId": "src-prh-book4-f5",
+          "confidence": "confirmed",
+          "locator": {
+            "book": 4,
+            "chapter": 1
+          }
+        },
+        {
+          "sourceId": "src-fandom-fifth-floor-f5",
+          "confidence": "confirmed",
+          "locator": {
+            "book": 4,
+            "chapter": 1
+          }
+        }
+      ],
+      "kind": "floor-entered",
+      "notificationDelivery": {
+        "delivered": true,
+        "kind": "floor",
+        "severity": "info",
+        "title": "Carl, Donut, and Katia enter Floor 5 (The Bubbles) in Bubble #543 (Air Quadrant) out of 1,172 bubbles."
+      }
+    },
+    {
+      "id": "evt-f5-rule-bubbles",
+      "sequence": 235,
+      "type": "NarrativeEvent",
+      "position": {
+        "floor": 5,
+        "book": 4,
+        "chapter": 1
+      },
+      "summary": "Floor 5 consists of 1,172 four-quadrant domes (Land, Sea, Air, Subterranean) in the lacuna where conquering all four castles pops the dome and unlocks its four stairwells.",
+      "evidence": [
+        {
+          "sourceId": "src-fandom-fifth-floor-f5",
+          "confidence": "confirmed",
+          "locator": {
+            "book": 4,
+            "chapter": 1
+          }
+        }
+      ],
+      "kind": "rule-changed"
+    },
+    {
+      "id": "evt-f5-rule-bounty-multiplier",
+      "sequence": 236,
+      "type": "NarrativeEvent",
+      "position": {
+        "floor": 5,
+        "book": 4,
+        "chapter": 1
+      },
+      "summary": "Floor 5 doubles consecutive Top-10 leaderboard bounties.",
+      "evidence": [
+        {
+          "sourceId": "src-fandom-leaderboard-f5",
+          "confidence": "confirmed",
+          "locator": {
+            "book": 4
+          }
+        },
+        {
+          "sourceId": "src-fandom-carl-f5",
+          "confidence": "confirmed",
+          "locator": {
+            "book": 4
+          }
+        }
+      ],
+      "kind": "rule-changed"
+    },
+    {
+      "id": "evt-f5-spine-001",
+      "sequence": 237,
+      "type": "NarrativeEvent",
+      "position": {
+        "floor": 5,
+        "book": 4,
+        "chapter": 9
+      },
+      "summary": "In Book 4 Chapters 1–10, Carl's party meets Juice Box, completes the second sponsorship round, defeats Ruckus, and learns Chris liberated the Water Quadrant.",
+      "evidence": [
+        {
+          "sourceId": "src-fandom-book4-chapters-f5",
+          "confidence": "confirmed",
+          "locator": {
+            "book": 4,
+            "chapter": 9
+          }
+        }
+      ],
+      "kind": "other",
+      "notificationDelivery": {
+        "delivered": true,
+        "kind": "floor",
+        "severity": "success",
+        "title": "In Book 4 Chapters 1–10, Carl's party meets Juice Box, completes the second sponsorship round, defeats Ruckus, and learns Chris liberated the Water Quadrant."
+      }
+    },
+    {
+      "id": "evt-f5-rule-gate-feral-gods",
+      "sequence": 238,
+      "type": "NarrativeEvent",
+      "position": {
+        "floor": 5,
+        "book": 4,
+        "chapter": 9
+      },
+      "summary": "The three-part Gate of the Feral Gods tears a one-way portal through the Nothing, unleashing a feral god, and is exploited by Carl and Katia to flood Floor 9's Larracos.",
+      "evidence": [
+        {
+          "sourceId": "src-fandom-gate-artifact-f5",
+          "confidence": "confirmed",
+          "locator": {
+            "book": 4
+          }
+        },
+        {
+          "sourceId": "src-fandom-gate-quest-f5",
+          "confidence": "confirmed",
+          "locator": {
+            "book": 4
+          }
+        },
+        {
+          "sourceId": "src-book-lovers-b4-f5",
+          "confidence": "confirmed",
+          "locator": {
+            "book": 4
+          }
+        }
+      ],
+      "kind": "rule-changed",
+      "notificationDelivery": {
+        "delivered": true,
+        "kind": "quest",
+        "severity": "info",
+        "title": "The three-part Gate of the Feral Gods tears a one-way portal through the Nothing, unleashing a feral god, and is exploited by Carl and Katia to flood Floor 9's Larracos."
+      }
+    },
+    {
+      "id": "evt-f5-rule-emberus-worship",
+      "sequence": 239,
+      "type": "NarrativeEvent",
+      "position": {
+        "floor": 5,
+        "book": 4,
+        "chapter": 10
+      },
+      "summary": "Pledging clerical worship to Emberus on Floor 5 grants boons under strict religious obligations.",
+      "evidence": [
+        {
+          "sourceId": "src-fandom-carl-f5",
+          "confidence": "confirmed",
+          "locator": {
+            "book": 4
+          }
+        },
+        {
+          "sourceId": "src-sparknotes-b4-plot-f5",
+          "confidence": "confirmed",
+          "locator": {
+            "book": 4
+          }
+        }
+      ],
+      "kind": "rule-changed"
+    },
+    {
+      "id": "evt-f5-spine-002",
+      "sequence": 240,
+      "type": "NarrativeEvent",
+      "position": {
+        "floor": 5,
+        "book": 4,
+        "chapter": 16
+      },
+      "summary": "In Book 4 Chapters 11–19, Carl and Donut liberate the Air Quadrant (Ch. 16), kill Loita during an off-dungeon shoot, and undergo interrogation by Orren.",
+      "evidence": [
+        {
+          "sourceId": "src-fandom-book4-chapters-f5",
+          "confidence": "confirmed",
+          "locator": {
+            "book": 4,
+            "chapter": 16
+          }
+        }
+      ],
+      "kind": "encounter-resolved"
+    },
+    {
+      "id": "evt-f5-off-dungeon-gap",
+      "sequence": 241,
+      "type": "NarrativeEvent",
+      "position": {
+        "floor": 5,
+        "book": 4,
+        "chapter": 19
+      },
+      "summary": "Carl and Donut lose 5 elapsed days outside the dungeon during their Veriluxx infomercial and Orren interrogation in Chapters 18–19.",
+      "evidence": [
+        {
+          "sourceId": "src-fandom-book4-chapters-f5",
+          "confidence": "confirmed",
+          "locator": {
+            "book": 4,
+            "chapter": 19
+          }
+        }
+      ],
+      "kind": "other"
+    },
+    {
+      "id": "evt-f5-spine-003",
+      "sequence": 242,
+      "type": "NarrativeEvent",
+      "position": {
+        "floor": 5,
+        "book": 4,
+        "chapter": 24
+      },
+      "summary": "In Book 4 Chapters 20–27, the party conquers the Land Quadrant Sandcastle, awakens Samantha, kills city boss Lusca (Ch. 27), and escapes via the Gate, unleashing a feral god.",
+      "evidence": [
+        {
+          "sourceId": "src-fandom-book4-chapters-f5",
+          "confidence": "confirmed",
+          "locator": {
+            "book": 4,
+            "chapter": 27
+          }
+        },
+        {
+          "sourceId": "src-sparknotes-b4-plot-f5",
+          "confidence": "confirmed",
+          "locator": {
+            "book": 4
+          }
+        }
+      ],
+      "kind": "encounter-resolved"
+    },
+    {
+      "id": "evt-f5-spine-004",
+      "sequence": 243,
+      "type": "NarrativeEvent",
+      "position": {
+        "floor": 5,
+        "book": 4,
+        "chapter": 32
+      },
+      "summary": "In Book 4 Chapters 28–34, Carl resolves the Emberus/Orthrus crisis, eliminates Maggie My, and floods Floor 9's Larracos before descending to Floor 6.",
+      "evidence": [
+        {
+          "sourceId": "src-fandom-book4-chapters-f5",
+          "confidence": "confirmed",
+          "locator": {
+            "book": 4
+          }
+        },
+        {
+          "sourceId": "src-book-lovers-b4-f5",
+          "confidence": "confirmed",
+          "locator": {
+            "book": 4
+          }
+        },
+        {
+          "sourceId": "src-sparknotes-b4-plot-f5",
+          "confidence": "confirmed",
+          "locator": {
+            "book": 4
+          }
+        }
+      ],
+      "kind": "encounter-resolved"
+    },
+    {
+      "id": "evt-f5-final-crystal",
+      "sequence": 244,
+      "type": "NarrativeEvent",
+      "position": {
+        "floor": 5,
+        "book": 4,
+        "chapter": 33
+      },
+      "summary": "Near floor collapse, Tserendolgor messages Carl that the final crystal is being placed to pop Bubble #543.",
+      "evidence": [
+        {
+          "sourceId": "src-sparknotes-b4-ch-f5",
+          "confidence": "corroborated",
+          "locator": {
+            "book": 4
+          }
+        }
+      ],
+      "kind": "other"
+    },
+    {
+      "id": "evt-f5-descended",
+      "sequence": 245,
+      "type": "NarrativeEvent",
+      "position": {
+        "floor": 5,
+        "book": 4,
+        "chapter": 34
+      },
+      "summary": "Bubble #543 pops after all four quadrant castles fall, and Carl's party descends to Floor 6 at the end of Book 4.",
+      "evidence": [
+        {
+          "sourceId": "src-fandom-book4-chapters-f5",
+          "confidence": "confirmed",
+          "locator": {
+            "book": 4
+          },
+          "note": "Fandom's Book 4 Chapter Summaries compresses Ch. 28–34 into a single Ch. 28 block; cross-page footnotes on Fifth_Floor and Sixth_Floor anchor the finale to Ch. 34."
+        },
+        {
+          "sourceId": "src-sparknotes-b4-plot-f5",
+          "confidence": "confirmed",
+          "locator": {
+            "book": 4
+          }
+        }
+      ],
+      "kind": "floor-exited"
+    },
+    {
+      "id": "evt-f6-entered",
+      "sequence": 246,
+      "type": "NarrativeEvent",
+      "position": {
+        "floor": 6,
+        "book": 5,
+        "chapter": 1
+      },
+      "summary": "Carl arrives on Floor 6 (The Hunting Grounds) with a 3,000,000-gold bounty, 2,344 stairwells, and immediate transfer to Orren's office and the subclass staging arena.",
+      "evidence": [
+        {
+          "sourceId": "src-penguin-book5-f6",
+          "confidence": "confirmed",
+          "locator": {
+            "book": 5,
+            "chapter": 1
+          }
+        },
+        {
+          "sourceId": "src-prh-book5-f6",
+          "confidence": "confirmed",
+          "locator": {
+            "book": 5,
+            "chapter": 1
+          }
+        },
+        {
+          "sourceId": "src-fandom-sixth-floor-f6",
+          "confidence": "confirmed",
+          "locator": {
+            "book": 5,
+            "chapter": 1
+          }
+        }
+      ],
+      "kind": "floor-entered",
+      "notificationDelivery": {
+        "delivered": true,
+        "kind": "floor",
+        "severity": "critical",
+        "title": "Carl arrives on Floor 6 (The Hunting Grounds) with a 3,000,000-gold bounty, 2,344 stairwells, and immediate transfer to Orren's office and the subclass staging arena."
+      }
+    },
+    {
+      "id": "evt-f6-rule-hunters",
+      "sequence": 247,
+      "type": "NarrativeEvent",
+      "position": {
+        "floor": 6,
+        "book": 5,
+        "chapter": 1
+      },
+      "summary": "Off-world Hunters on Floor 6 lose tourist immortality, start boosted to Level 50, and are confined to Zockau for 30 hours.",
+      "evidence": [
+        {
+          "sourceId": "src-fandom-sixth-floor-f6",
+          "confidence": "confirmed",
+          "locator": {
+            "book": 5
+          }
+        },
+        {
+          "sourceId": "src-fandom-leaderboard-f6",
+          "confidence": "confirmed",
+          "locator": {
+            "book": 5
+          }
+        }
+      ],
+      "kind": "rule-changed",
+      "notificationDelivery": {
+        "delivered": true,
+        "kind": "system",
+        "severity": "warning",
+        "title": "Off-world Hunters on Floor 6 lose tourist immortality, start boosted to Level 50, and are confined to Zockau for 30 hours."
+      }
+    },
+    {
+      "id": "evt-f6-rule-guild-marketplace",
+      "sequence": 248,
+      "type": "NarrativeEvent",
+      "position": {
+        "floor": 6,
+        "book": 5,
+        "chapter": 1
+      },
+      "summary": "Floor 6 unlocks the Official Guild System, System Marketplace, Tier-2 personal spaces, final patron slot, and zero-cooldown Marked for Death Ring rules.",
+      "evidence": [
+        {
+          "sourceId": "src-fandom-sixth-floor-f6",
+          "confidence": "confirmed",
+          "locator": {
+            "book": 5
+          }
+        }
+      ],
+      "kind": "rule-changed"
+    },
+    {
+      "id": "evt-f6-spine-001",
+      "sequence": 249,
+      "type": "NarrativeEvent",
+      "position": {
+        "floor": 6,
+        "book": 5,
+        "chapter": 1
+      },
+      "summary": "In Book 5 Chapters 1–15, Quasar negotiates Carl's Gate surrender, Carl raids Zockau, Miriam Dom is revealed as a vampire, and Signet initiates Vengeance of the Daughter.",
+      "evidence": [
+        {
+          "sourceId": "src-fandom-book5-chapters-f6",
+          "confidence": "confirmed",
+          "locator": {
+            "book": 5,
+            "chapter": 15
+          }
+        }
+      ],
+      "kind": "other"
+    },
+    {
+      "id": "evt-f6-spine-002",
+      "sequence": 250,
+      "type": "NarrativeEvent",
+      "position": {
+        "floor": 6,
+        "book": 5,
+        "chapter": 17
+      },
+      "summary": "In Book 5 Chapters 17–42, Valtay acquires 51% of Borant, Safehome Yolanda forms, Borant announces the Seventh Floor redesign (Ch. 37), and Carl attends CrawlCon.",
+      "evidence": [
+        {
+          "sourceId": "src-fandom-book5-chapters-f6",
+          "confidence": "confirmed",
+          "locator": {
+            "book": 5,
+            "chapter": 37
+          }
+        },
+        {
+          "sourceId": "src-fandom-seventh-floor-f6",
+          "confidence": "confirmed",
+          "locator": {
+            "book": 5,
+            "chapter": 37
+          }
+        }
+      ],
+      "kind": "other"
+    },
+    {
+      "id": "evt-f6-creeping-apocalypse",
+      "sequence": 251,
+      "type": "NarrativeEvent",
+      "position": {
+        "floor": 6,
+        "book": 5,
+        "chapter": 48
+      },
+      "summary": "In Chapter 48, The Creeping Apocalypse mandatory world quest runs from dawn to sunset before failing.",
+      "evidence": [
+        {
+          "sourceId": "src-fandom-creeping-quest-f6",
+          "confidence": "confirmed",
+          "locator": {
+            "book": 5,
+            "chapter": 48
+          }
+        },
+        {
+          "sourceId": "src-fandom-book5-chapters-f6",
+          "confidence": "confirmed",
+          "locator": {
+            "book": 5,
+            "chapter": 48
+          }
+        }
+      ],
+      "kind": "encounter-started",
+      "notificationDelivery": {
+        "delivered": true,
+        "kind": "quest",
+        "severity": "critical",
+        "title": "In Chapter 48, The Creeping Apocalypse mandatory world quest runs from dawn to sunset before failing."
+      }
+    },
+    {
+      "id": "evt-f6-rule-blood-bar",
+      "sequence": 252,
+      "type": "NarrativeEvent",
+      "position": {
+        "floor": 6,
+        "book": 5,
+        "chapter": 48
+      },
+      "summary": "Failing The Creeping Apocalypse in Chapter 48 permanently activates 10-hour Blood Bar safe-area limits and 4.5 km/hr lethal Gehenna Bramble walls.",
+      "evidence": [
+        {
+          "sourceId": "src-fandom-creeping-quest-f6",
+          "confidence": "confirmed",
+          "locator": {
+            "book": 5,
+            "chapter": 48
+          }
+        },
+        {
+          "sourceId": "src-fandom-sixth-floor-f6",
+          "confidence": "confirmed",
+          "locator": {
+            "book": 5,
+            "chapter": 48
+          }
+        }
+      ],
+      "kind": "rule-changed",
+      "notificationDelivery": {
+        "delivered": true,
+        "kind": "floor",
+        "severity": "critical",
+        "title": "Failing The Creeping Apocalypse in Chapter 48 permanently activates 10-hour Blood Bar safe-area limits and 4.5 km/hr lethal Gehenna Bramble walls."
+      }
+    },
+    {
+      "id": "evt-f6-spine-003",
+      "sequence": 253,
+      "type": "NarrativeEvent",
+      "position": {
+        "floor": 6,
+        "book": 5,
+        "chapter": 48
+      },
+      "summary": "In Book 5 Chapters 47–65, Miriam Dom dies at sunrise triggering The Creeping Apocalypse (Ch. 48), Floor 7 is declared complete (Ch. 56), and Apothecary sponsor boxes arrive (Ch. 63).",
+      "evidence": [
+        {
+          "sourceId": "src-fandom-book5-chapters-f6",
+          "confidence": "confirmed",
+          "locator": {
+            "book": 5,
+            "chapter": 63
+          }
+        },
+        {
+          "sourceId": "src-fandom-seventh-floor-f6",
+          "confidence": "confirmed",
+          "locator": {
+            "book": 5,
+            "chapter": 63
+          }
+        }
+      ],
+      "kind": "encounter-resolved"
+    },
+    {
+      "id": "evt-f6-rule-masquerade",
+      "sequence": 254,
+      "type": "NarrativeEvent",
+      "position": {
+        "floor": 6,
+        "book": 5,
+        "chapter": 66
+      },
+      "summary": "The Butcher's Masquerade traps the Top 50 crawlers, their guests, and all surviving hunters under Apito's celestial peace seal while Chaco runs a hunter-hand Prize Counter.",
+      "evidence": [
+        {
+          "sourceId": "src-fandom-masquerade-ball-f6",
+          "confidence": "confirmed",
+          "locator": {
+            "book": 5
+          }
+        },
+        {
+          "sourceId": "src-fandom-masquerade-spell-f6",
+          "confidence": "confirmed",
+          "locator": {
+            "book": 5
+          }
+        }
+      ],
+      "kind": "rule-changed"
+    },
+    {
+      "id": "evt-f6-masquerade-start",
+      "sequence": 255,
+      "type": "NarrativeEvent",
+      "position": {
+        "floor": 6,
+        "book": 5,
+        "chapter": 66
+      },
+      "summary": "The mandatory Butcher's Masquerade gala begins at 30 hours before collapse and is scheduled to last 4–5 hours.",
+      "evidence": [
+        {
+          "sourceId": "src-fandom-masquerade-ball-f6",
+          "confidence": "confirmed",
+          "locator": {
+            "book": 5,
+            "chapter": 65
+          }
+        },
+        {
+          "sourceId": "src-fandom-sixth-floor-f6",
+          "confidence": "confirmed",
+          "locator": {
+            "book": 5
+          }
+        }
+      ],
+      "kind": "encounter-started"
+    },
+    {
+      "id": "evt-f6-spine-004",
+      "sequence": 256,
+      "type": "NarrativeEvent",
+      "position": {
+        "floor": 6,
+        "book": 5,
+        "chapter": 69
+      },
+      "summary": "In Book 5 Chapters 66–77, Prepotente buys Seventh Floor Pole Position (Ch. 69), Signet shatters the Masquerade peace seal (Ch. 74), all hunters and Queen Imogen die, and the merged party descends.",
+      "evidence": [
+        {
+          "sourceId": "src-fandom-book5-chapters-f6",
+          "confidence": "confirmed",
+          "locator": {
+            "book": 5,
+            "chapter": 74
+          }
+        },
+        {
+          "sourceId": "src-fandom-masquerade-ball-f6",
+          "confidence": "confirmed",
+          "locator": {
+            "book": 5,
+            "chapter": 74
+          }
+        },
+        {
+          "sourceId": "src-fandom-seventh-floor-f6",
+          "confidence": "confirmed",
+          "locator": {
+            "book": 5,
+            "chapter": 69
+          }
+        }
+      ],
+      "kind": "encounter-resolved"
+    },
+    {
+      "id": "evt-f6-descended",
+      "sequence": 257,
+      "type": "NarrativeEvent",
+      "position": {
+        "floor": 6,
+        "book": 5,
+        "chapter": 77
+      },
+      "summary": "Prepotente's merged party (including Carl and Donut) descends early from Floor 6 to Floor 7 in Chapter 77.",
+      "evidence": [
+        {
+          "sourceId": "src-fandom-seventh-floor-f6",
+          "confidence": "confirmed",
+          "locator": {
+            "book": 5,
+            "chapter": 77
+          }
+        }
+      ],
+      "kind": "floor-exited"
+    },
+    {
+      "id": "evt-f7-entered",
+      "sequence": 258,
+      "type": "NarrativeEvent",
+      "position": {
+        "floor": 7,
+        "book": 5
+      },
+      "summary": "All 38,532 crawlers arrive on Floor 7 (The Seventh Floor / The Great Race) inside pods stacked along a vertical corkscrew shaft containing 1,172 exit portals.",
+      "evidence": [
+        {
+          "sourceId": "src-fandom-seventh-floor-f7",
+          "confidence": "confirmed",
+          "locator": {
+            "book": 5,
+            "section": "Epilogue"
+          }
+        },
+        {
+          "sourceId": "src-wikioasis-seventh-floor-f7",
+          "confidence": "confirmed",
+          "locator": {
+            "book": 5,
+            "section": "Epilogue"
+          }
+        }
+      ],
+      "kind": "floor-entered"
+    },
+    {
+      "id": "evt-f7-rule-great-race",
+      "sequence": 259,
+      "type": "NarrativeEvent",
+      "position": {
+        "floor": 7,
+        "book": 5
+      },
+      "summary": "Borant and Valtay engineered The Great Race as a hundreds-of-kilometers, no-backtrack tube labyrinth modeled on the Kiznet fairytale.",
+      "evidence": [
+        {
+          "sourceId": "src-fandom-seventh-floor-f7",
+          "confidence": "confirmed",
+          "locator": {
+            "book": 5,
+            "section": "Epilogue"
+          }
+        },
+        {
+          "sourceId": "src-fandom-stairwells-f7",
+          "confidence": "confirmed",
+          "locator": {
+            "book": 5
+          }
+        }
+      ],
+      "kind": "rule-changed"
+    },
+    {
+      "id": "evt-f7-rule-prepotente-exploit",
+      "sequence": 260,
+      "type": "NarrativeEvent",
+      "position": {
+        "floor": 7,
+        "book": 5
+      },
+      "summary": "Prepotente exploits Floor 7's Prince Rupert's drop tension flaw from the Pole Position Chamber using two Apothecary sponsor tools.",
+      "evidence": [
+        {
+          "sourceId": "src-fandom-seventh-floor-f7",
+          "confidence": "confirmed",
+          "locator": {
+            "book": 5,
+            "section": "Epilogue"
+          }
+        },
+        {
+          "sourceId": "src-wikioasis-seventh-floor-f7",
+          "confidence": "confirmed",
+          "locator": {
+            "book": 5,
+            "section": "Epilogue"
+          }
+        }
+      ],
+      "kind": "rule-changed"
+    },
+    {
+      "id": "evt-f7-spine-001",
+      "sequence": 261,
+      "type": "NarrativeEvent",
+      "position": {
+        "floor": 7,
+        "book": 5
+      },
+      "summary": "In the Book 5 Epilogue, Prepotente breaks Floor 7 mid-broadcast and drops all 38,532 crawlers straight into the Floor 8 exit portals.",
+      "evidence": [
+        {
+          "sourceId": "src-fandom-seventh-floor-f7",
+          "confidence": "confirmed",
+          "locator": {
+            "book": 5,
+            "section": "Epilogue"
+          }
+        },
+        {
+          "sourceId": "src-wikioasis-seventh-floor-f7",
+          "confidence": "confirmed",
+          "locator": {
+            "book": 5,
+            "section": "Epilogue"
+          }
+        }
+      ],
+      "kind": "encounter-resolved"
+    },
+    {
+      "id": "evt-f7-collapsed",
+      "sequence": 262,
+      "type": "NarrativeEvent",
+      "position": {
+        "floor": 7,
+        "book": 5
+      },
+      "summary": "Prepotente's exploit disintegrates Floor 7 into fine dust, pulling all 38,532 crawlers directly into the 1,172 glowing exit portals toward Floor 8.",
+      "evidence": [
+        {
+          "sourceId": "src-fandom-seventh-floor-f7",
+          "confidence": "confirmed",
+          "locator": {
+            "book": 5,
+            "section": "Epilogue"
+          }
+        },
+        {
+          "sourceId": "src-wikioasis-seventh-floor-f7",
+          "confidence": "confirmed",
+          "locator": {
+            "book": 5,
+            "section": "Epilogue"
+          }
+        },
+        {
+          "sourceId": "src-youtube-f7-f7",
+          "confidence": "candidate",
+          "locator": {
+            "book": 5,
+            "section": "Epilogue"
+          }
+        }
+      ],
+      "kind": "floor-collapsed"
     }
   ],
   "countdowns": [
@@ -7375,6 +8984,248 @@
             }
           ],
           "note": "Third Floor collapse countdown reads 3 days, 16 hours (316,800s) remaining before descent to the Fourth Floor."
+        }
+      ]
+    },
+    {
+      "id": "countdown-floor-4-collapse",
+      "title": "Fourth Floor Collapse",
+      "floor": 4,
+      "target": "floor-collapse",
+      "references": [
+        {
+          "sequence": 222,
+          "remainingSeconds": 864000,
+          "activationOffset": 0,
+          "evidence": [
+            {
+              "sourceId": "src-fandom-fourth-floor-f4",
+              "confidence": "confirmed",
+              "locator": {
+                "book": 3,
+                "chapter": 1
+              }
+            },
+            {
+              "sourceId": "src-chapter-summaries-b3-f4",
+              "confidence": "confirmed",
+              "locator": {
+                "book": 3,
+                "chapter": 1
+              }
+            },
+            {
+              "sourceId": "src-fandom-untangling-f4",
+              "confidence": "confirmed",
+              "locator": {
+                "book": 3
+              }
+            }
+          ],
+          "note": "Fourth Floor opens with a 10-day (864,000s) collapse countdown."
+        },
+        {
+          "sequence": 230,
+          "remainingSeconds": 86400,
+          "evidence": [
+            {
+              "sourceId": "src-fandom-fourth-floor-f4",
+              "confidence": "confirmed",
+              "locator": {
+                "book": 3,
+                "chapter": 31
+              }
+            },
+            {
+              "sourceId": "src-fandom-book3-chapters-f4",
+              "confidence": "confirmed",
+              "locator": {
+                "book": 3,
+                "chapter": 31
+              }
+            }
+          ],
+          "note": "At 1 day (86,400s) remaining, management initiates the Floor 4 self-destruct sequence."
+        },
+        {
+          "sequence": 232,
+          "remainingSeconds": 21600,
+          "evidence": [
+            {
+              "sourceId": "src-fandom-fourth-floor-f4",
+              "confidence": "confirmed",
+              "locator": {
+                "book": 3,
+                "chapter": 33
+              }
+            },
+            {
+              "sourceId": "src-fandom-stairwells-f4",
+              "confidence": "confirmed",
+              "locator": {
+                "book": 3
+              }
+            },
+            {
+              "sourceId": "src-fandom-fifth-floor-f4",
+              "confidence": "confirmed",
+              "locator": {
+                "book": 4,
+                "chapter": 1
+              }
+            }
+          ],
+          "note": "Floor 4 stairwells unlock at 6 hours (21,600s) remaining."
+        }
+      ]
+    },
+    {
+      "id": "countdown-floor-5-collapse",
+      "title": "Fifth Floor Collapse",
+      "floor": 5,
+      "target": "floor-collapse",
+      "references": [
+        {
+          "sequence": 234,
+          "remainingSeconds": 1296000,
+          "activationOffset": 0,
+          "evidence": [
+            {
+              "sourceId": "src-fandom-fifth-floor-f5",
+              "confidence": "confirmed",
+              "locator": {
+                "book": 4,
+                "chapter": 1
+              }
+            },
+            {
+              "sourceId": "src-penguin-book4-f5",
+              "confidence": "confirmed",
+              "locator": {
+                "book": 4,
+                "chapter": 1
+              }
+            }
+          ],
+          "note": "Fifth Floor opens with a 15-day (1,296,000s) collapse countdown."
+        }
+      ]
+    },
+    {
+      "id": "countdown-floor-6-collapse",
+      "title": "Sixth Floor Collapse",
+      "floor": 6,
+      "target": "floor-collapse",
+      "references": [
+        {
+          "sequence": 246,
+          "remainingSeconds": 1468800,
+          "activationOffset": 0,
+          "evidence": [
+            {
+              "sourceId": "src-fandom-sixth-floor-f6",
+              "confidence": "confirmed",
+              "locator": {
+                "book": 5,
+                "chapter": 1
+              }
+            },
+            {
+              "sourceId": "src-penguin-book5-f6",
+              "confidence": "confirmed",
+              "locator": {
+                "book": 5,
+                "chapter": 1
+              }
+            },
+            {
+              "sourceId": "src-scribd-b5-f6",
+              "confidence": "candidate",
+              "locator": {
+                "book": 5,
+                "chapter": 1
+              },
+              "note": "Supplies verbatim tail 'They will be released in 30 hours. Run.'"
+            }
+          ],
+          "note": "Sixth Floor opens with a 17-day (1,468,800s) collapse countdown."
+        },
+        {
+          "sequence": 255,
+          "remainingSeconds": 108000,
+          "evidence": [
+            {
+              "sourceId": "src-fandom-masquerade-ball-f6",
+              "confidence": "confirmed",
+              "locator": {
+                "book": 5,
+                "chapter": 65
+              }
+            },
+            {
+              "sourceId": "src-fandom-sixth-floor-f6",
+              "confidence": "confirmed",
+              "locator": {
+                "book": 5
+              }
+            }
+          ],
+          "note": "The Butcher's Masquerade begins at 30 hours (108,000s) remaining before Floor 6 collapse."
+        }
+      ]
+    },
+    {
+      "id": "countdown-floor-7-collapse",
+      "title": "Seventh Floor Collapse",
+      "floor": 7,
+      "target": "floor-collapse",
+      "references": [
+        {
+          "sequence": 258,
+          "remainingSeconds": 1728000,
+          "activationOffset": 0,
+          "evidence": [
+            {
+              "sourceId": "src-fandom-seventh-floor-f7",
+              "confidence": "confirmed",
+              "locator": {
+                "book": 5,
+                "section": "Epilogue"
+              }
+            }
+          ],
+          "note": "Seventh Floor opens with a scheduled 20-day (1,728,000s) collapse countdown."
+        },
+        {
+          "sequence": 262,
+          "remainingSeconds": 0,
+          "evidence": [
+            {
+              "sourceId": "src-fandom-seventh-floor-f7",
+              "confidence": "confirmed",
+              "locator": {
+                "book": 5,
+                "section": "Epilogue"
+              }
+            },
+            {
+              "sourceId": "src-wikioasis-seventh-floor-f7",
+              "confidence": "confirmed",
+              "locator": {
+                "book": 5,
+                "section": "Epilogue"
+              }
+            },
+            {
+              "sourceId": "src-youtube-f7-f7",
+              "confidence": "candidate",
+              "locator": {
+                "book": 5,
+                "section": "Epilogue"
+              }
+            }
+          ],
+          "note": "Prepotente's exploit disintegrates Floor 7 within minutes of opening, collapsing the timer to 0s."
         }
       ]
     }
@@ -8871,6 +10722,463 @@
         }
       ],
       "sequence": 221
+    },
+    {
+      "id": "obs-countdown-floor-4-collapse-entered",
+      "kind": "countdown-remaining",
+      "countdownId": "countdown-floor-4-collapse",
+      "remainingSeconds": 864000,
+      "activationOffset": 0,
+      "note": "Fourth Floor opens with a 10-day (864,000s) collapse countdown.",
+      "evidence": [
+        {
+          "sourceId": "src-fandom-fourth-floor-f4",
+          "confidence": "confirmed",
+          "locator": {
+            "book": 3,
+            "chapter": 1
+          }
+        },
+        {
+          "sourceId": "src-chapter-summaries-b3-f4",
+          "confidence": "confirmed",
+          "locator": {
+            "book": 3,
+            "chapter": 1
+          }
+        },
+        {
+          "sourceId": "src-fandom-untangling-f4",
+          "confidence": "confirmed",
+          "locator": {
+            "book": 3
+          }
+        }
+      ],
+      "sequence": 222
+    },
+    {
+      "id": "obs-f4-pop-entered",
+      "kind": "floor-metrics",
+      "remainingCrawlers": 389441,
+      "evidence": [
+        {
+          "sourceId": "src-fandom-fourth-floor-f4",
+          "confidence": "confirmed",
+          "locator": {
+            "book": 3,
+            "chapter": 1
+          }
+        },
+        {
+          "sourceId": "src-book-lovers-b3-f4",
+          "confidence": "candidate",
+          "locator": {
+            "book": 3
+          },
+          "note": "Prints \"Approximately 389,411\" and mislabels the level as \"3rd floor\" (off-by-one book/floor error and transposed final digit)."
+        }
+      ],
+      "sequence": 222
+    },
+    {
+      "id": "obs-countdown-floor-4-collapse-self-destruct",
+      "kind": "countdown-remaining",
+      "countdownId": "countdown-floor-4-collapse",
+      "remainingSeconds": 86400,
+      "note": "At 1 day (86,400s) remaining, management initiates the Floor 4 self-destruct sequence.",
+      "evidence": [
+        {
+          "sourceId": "src-fandom-fourth-floor-f4",
+          "confidence": "confirmed",
+          "locator": {
+            "book": 3,
+            "chapter": 31
+          }
+        },
+        {
+          "sourceId": "src-fandom-book3-chapters-f4",
+          "confidence": "confirmed",
+          "locator": {
+            "book": 3,
+            "chapter": 31
+          }
+        }
+      ],
+      "sequence": 230
+    },
+    {
+      "id": "obs-countdown-floor-4-collapse-stairwells-unlocked",
+      "kind": "countdown-remaining",
+      "countdownId": "countdown-floor-4-collapse",
+      "remainingSeconds": 21600,
+      "note": "Floor 4 stairwells unlock at 6 hours (21,600s) remaining.",
+      "evidence": [
+        {
+          "sourceId": "src-fandom-fourth-floor-f4",
+          "confidence": "confirmed",
+          "locator": {
+            "book": 3,
+            "chapter": 33
+          }
+        },
+        {
+          "sourceId": "src-fandom-stairwells-f4",
+          "confidence": "confirmed",
+          "locator": {
+            "book": 3
+          }
+        },
+        {
+          "sourceId": "src-fandom-fifth-floor-f4",
+          "confidence": "confirmed",
+          "locator": {
+            "book": 4,
+            "chapter": 1
+          }
+        }
+      ],
+      "sequence": 232
+    },
+    {
+      "id": "obs-f4-pop-exited",
+      "kind": "floor-metrics",
+      "remainingCrawlers": 178887,
+      "evidence": [
+        {
+          "sourceId": "src-penguin-book4-f4",
+          "confidence": "confirmed",
+          "locator": {
+            "book": 4,
+            "chapter": 1
+          }
+        },
+        {
+          "sourceId": "src-prh-book4-f4",
+          "confidence": "confirmed",
+          "locator": {
+            "book": 4,
+            "chapter": 1
+          }
+        },
+        {
+          "sourceId": "src-fandom-fifth-floor-f4",
+          "confidence": "confirmed",
+          "locator": {
+            "book": 4,
+            "chapter": 1
+          }
+        }
+      ],
+      "sequence": 233
+    },
+    {
+      "id": "obs-countdown-floor-5-collapse-entered",
+      "kind": "countdown-remaining",
+      "countdownId": "countdown-floor-5-collapse",
+      "remainingSeconds": 1296000,
+      "activationOffset": 0,
+      "note": "Fifth Floor opens with a 15-day (1,296,000s) collapse countdown.",
+      "evidence": [
+        {
+          "sourceId": "src-fandom-fifth-floor-f5",
+          "confidence": "confirmed",
+          "locator": {
+            "book": 4,
+            "chapter": 1
+          }
+        },
+        {
+          "sourceId": "src-penguin-book4-f5",
+          "confidence": "confirmed",
+          "locator": {
+            "book": 4,
+            "chapter": 1
+          }
+        }
+      ],
+      "sequence": 234
+    },
+    {
+      "id": "obs-f5-pop-entered",
+      "kind": "floor-metrics",
+      "remainingCrawlers": 178887,
+      "evidence": [
+        {
+          "sourceId": "src-penguin-book4-f5",
+          "confidence": "confirmed",
+          "locator": {
+            "book": 4,
+            "chapter": 1
+          }
+        },
+        {
+          "sourceId": "src-prh-book4-f5",
+          "confidence": "confirmed",
+          "locator": {
+            "book": 4,
+            "chapter": 1
+          }
+        }
+      ],
+      "sequence": 234
+    },
+    {
+      "id": "obs-f5-pop-exited",
+      "kind": "floor-metrics",
+      "remainingCrawlers": 85223,
+      "evidence": [
+        {
+          "sourceId": "src-penguin-book5-f5",
+          "confidence": "confirmed",
+          "locator": {
+            "book": 5,
+            "chapter": 1
+          }
+        },
+        {
+          "sourceId": "src-prh-book5-f5",
+          "confidence": "confirmed",
+          "locator": {
+            "book": 5,
+            "chapter": 1
+          }
+        },
+        {
+          "sourceId": "src-fandom-sixth-floor-f5",
+          "confidence": "confirmed",
+          "locator": {
+            "book": 5,
+            "chapter": 1
+          }
+        }
+      ],
+      "sequence": 245
+    },
+    {
+      "id": "obs-countdown-floor-6-collapse-entered",
+      "kind": "countdown-remaining",
+      "countdownId": "countdown-floor-6-collapse",
+      "remainingSeconds": 1468800,
+      "activationOffset": 0,
+      "note": "Sixth Floor opens with a 17-day (1,468,800s) collapse countdown.",
+      "evidence": [
+        {
+          "sourceId": "src-fandom-sixth-floor-f6",
+          "confidence": "confirmed",
+          "locator": {
+            "book": 5,
+            "chapter": 1
+          }
+        },
+        {
+          "sourceId": "src-penguin-book5-f6",
+          "confidence": "confirmed",
+          "locator": {
+            "book": 5,
+            "chapter": 1
+          }
+        },
+        {
+          "sourceId": "src-scribd-b5-f6",
+          "confidence": "candidate",
+          "locator": {
+            "book": 5,
+            "chapter": 1
+          },
+          "note": "Supplies verbatim tail 'They will be released in 30 hours. Run.'"
+        }
+      ],
+      "sequence": 246
+    },
+    {
+      "id": "obs-f6-pop-entered",
+      "kind": "floor-metrics",
+      "remainingCrawlers": 85223,
+      "evidence": [
+        {
+          "sourceId": "src-penguin-book5-f6",
+          "confidence": "confirmed",
+          "locator": {
+            "book": 5,
+            "chapter": 1
+          }
+        },
+        {
+          "sourceId": "src-prh-book5-f6",
+          "confidence": "confirmed",
+          "locator": {
+            "book": 5,
+            "chapter": 1
+          }
+        },
+        {
+          "sourceId": "src-fandom-sixth-floor-f6",
+          "confidence": "confirmed",
+          "locator": {
+            "book": 5,
+            "chapter": 1
+          }
+        }
+      ],
+      "sequence": 246
+    },
+    {
+      "id": "obs-countdown-floor-6-collapse-masquerade",
+      "kind": "countdown-remaining",
+      "countdownId": "countdown-floor-6-collapse",
+      "remainingSeconds": 108000,
+      "note": "The Butcher's Masquerade begins at 30 hours (108,000s) remaining before Floor 6 collapse.",
+      "evidence": [
+        {
+          "sourceId": "src-fandom-masquerade-ball-f6",
+          "confidence": "confirmed",
+          "locator": {
+            "book": 5,
+            "chapter": 65
+          }
+        },
+        {
+          "sourceId": "src-fandom-sixth-floor-f6",
+          "confidence": "confirmed",
+          "locator": {
+            "book": 5
+          }
+        }
+      ],
+      "sequence": 255
+    },
+    {
+      "id": "obs-f6-pop-exited",
+      "kind": "floor-metrics",
+      "remainingCrawlers": 38532,
+      "evidence": [
+        {
+          "sourceId": "src-fandom-seventh-floor-f6",
+          "confidence": "confirmed",
+          "locator": {
+            "book": 5,
+            "chapter": 77
+          }
+        },
+        {
+          "sourceId": "src-wikioasis-seventh-floor-f6",
+          "confidence": "confirmed",
+          "locator": {
+            "book": 5
+          }
+        },
+        {
+          "sourceId": "src-fandom-masquerade-ball-f6",
+          "confidence": "confirmed",
+          "locator": {
+            "book": 5,
+            "chapter": 75
+          }
+        }
+      ],
+      "sequence": 257
+    },
+    {
+      "id": "obs-countdown-floor-7-collapse-entered",
+      "kind": "countdown-remaining",
+      "countdownId": "countdown-floor-7-collapse",
+      "remainingSeconds": 1728000,
+      "activationOffset": 0,
+      "note": "Seventh Floor opens with a scheduled 20-day (1,728,000s) collapse countdown.",
+      "evidence": [
+        {
+          "sourceId": "src-fandom-seventh-floor-f7",
+          "confidence": "confirmed",
+          "locator": {
+            "book": 5,
+            "section": "Epilogue"
+          }
+        }
+      ],
+      "sequence": 258
+    },
+    {
+      "id": "obs-f7-pop-entered",
+      "kind": "floor-metrics",
+      "remainingCrawlers": 38532,
+      "evidence": [
+        {
+          "sourceId": "src-fandom-seventh-floor-f7",
+          "confidence": "confirmed",
+          "locator": {
+            "book": 5,
+            "section": "Epilogue"
+          }
+        },
+        {
+          "sourceId": "src-wikioasis-seventh-floor-f7",
+          "confidence": "confirmed",
+          "locator": {
+            "book": 5,
+            "section": "Epilogue"
+          }
+        }
+      ],
+      "sequence": 258
+    },
+    {
+      "id": "obs-countdown-floor-7-collapse-broken",
+      "kind": "countdown-remaining",
+      "countdownId": "countdown-floor-7-collapse",
+      "remainingSeconds": 0,
+      "note": "Prepotente's exploit disintegrates Floor 7 within minutes of opening, collapsing the timer to 0s.",
+      "evidence": [
+        {
+          "sourceId": "src-fandom-seventh-floor-f7",
+          "confidence": "confirmed",
+          "locator": {
+            "book": 5,
+            "section": "Epilogue"
+          }
+        },
+        {
+          "sourceId": "src-wikioasis-seventh-floor-f7",
+          "confidence": "confirmed",
+          "locator": {
+            "book": 5,
+            "section": "Epilogue"
+          }
+        },
+        {
+          "sourceId": "src-youtube-f7-f7",
+          "confidence": "candidate",
+          "locator": {
+            "book": 5,
+            "section": "Epilogue"
+          }
+        }
+      ],
+      "sequence": 262
+    },
+    {
+      "id": "obs-f7-pop-exited",
+      "kind": "floor-metrics",
+      "remainingCrawlers": 38532,
+      "evidence": [
+        {
+          "sourceId": "src-fandom-seventh-floor-f7",
+          "confidence": "confirmed",
+          "locator": {
+            "book": 5,
+            "section": "Epilogue"
+          }
+        },
+        {
+          "sourceId": "src-wikioasis-seventh-floor-f7",
+          "confidence": "confirmed",
+          "locator": {
+            "book": 5,
+            "section": "Epilogue"
+          }
+        }
+      ],
+      "sequence": 262
     }
   ]
 }

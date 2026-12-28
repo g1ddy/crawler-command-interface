@@ -175,7 +175,7 @@ test("narrow 360px viewport renders Crawler, Skills, Pet, and Party views withou
 
   const persistentHud = page.locator('[data-hud-composition="persistent"]');
   await expect(persistentHud).toBeVisible();
-  await expect(persistentHud).toContainText("FLOOR 3");
+  await expect(persistentHud).toContainText("FLOOR 7");
 
   // Verify CRAWLER view begins with player attributes and progression
   await expect(page.getByText("PLAYER ATTRIBUTES")).toBeVisible();
@@ -380,7 +380,7 @@ test("persistent masthead hierarchy enforces exact 2-row responsibilities", asyn
   await expect(persistentHud).toBeVisible();
 
   // Masthead has Row 1 (Floor title on left, notification bell on right) and Row 2 (Countdown on left, Level on right)
-  await expect(persistentHud).toContainText("FLOOR 3");
+  await expect(persistentHud).toContainText("FLOOR 7");
   await expect(persistentHud).toContainText("LVL 27");
 
   // Masthead must NOT contain Audience telemetry or Live/historical status badge

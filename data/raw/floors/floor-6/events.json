@@ -1,0 +1,360 @@
+[
+  {
+    "id": "evt-f6-entered",
+    "type": "NarrativeEvent",
+    "kind": "floor-entered",
+    "position": {
+      "floor": 6,
+      "book": 5,
+      "chapter": 1
+    },
+    "summary": "Carl arrives on Floor 6 (The Hunting Grounds) with a 3,000,000-gold bounty, 2,344 stairwells, and immediate transfer to Orren's office and the subclass staging arena.",
+    "evidence": [
+      {
+        "sourceId": "src-penguin-book5-f6",
+        "confidence": "confirmed",
+        "locator": {
+          "book": 5,
+          "chapter": 1
+        }
+      },
+      {
+        "sourceId": "src-prh-book5-f6",
+        "confidence": "confirmed",
+        "locator": {
+          "book": 5,
+          "chapter": 1
+        }
+      },
+      {
+        "sourceId": "src-fandom-sixth-floor-f6",
+        "confidence": "confirmed",
+        "locator": {
+          "book": 5,
+          "chapter": 1
+        }
+      }
+    ],
+    "notificationDelivery": {
+      "delivered": true,
+      "kind": "floor",
+      "severity": "critical",
+      "title": "Carl arrives on Floor 6 (The Hunting Grounds) with a 3,000,000-gold bounty, 2,344 stairwells, and immediate transfer to Orren's office and the subclass staging arena."
+    }
+  },
+  {
+    "id": "evt-f6-rule-hunters",
+    "type": "NarrativeEvent",
+    "kind": "rule-changed",
+    "position": {
+      "floor": 6,
+      "book": 5,
+      "chapter": 1
+    },
+    "summary": "Off-world Hunters on Floor 6 lose tourist immortality, start boosted to Level 50, and are confined to Zockau for 30 hours.",
+    "evidence": [
+      {
+        "sourceId": "src-fandom-sixth-floor-f6",
+        "confidence": "confirmed",
+        "locator": {
+          "book": 5
+        }
+      },
+      {
+        "sourceId": "src-fandom-leaderboard-f6",
+        "confidence": "confirmed",
+        "locator": {
+          "book": 5
+        }
+      }
+    ],
+    "notificationDelivery": {
+      "delivered": true,
+      "kind": "system",
+      "severity": "warning",
+      "title": "Off-world Hunters on Floor 6 lose tourist immortality, start boosted to Level 50, and are confined to Zockau for 30 hours."
+    }
+  },
+  {
+    "id": "evt-f6-rule-guild-marketplace",
+    "type": "NarrativeEvent",
+    "kind": "rule-changed",
+    "position": {
+      "floor": 6,
+      "book": 5,
+      "chapter": 1
+    },
+    "summary": "Floor 6 unlocks the Official Guild System, System Marketplace, Tier-2 personal spaces, final patron slot, and zero-cooldown Marked for Death Ring rules.",
+    "evidence": [
+      {
+        "sourceId": "src-fandom-sixth-floor-f6",
+        "confidence": "confirmed",
+        "locator": {
+          "book": 5
+        }
+      }
+    ]
+  },
+  {
+    "id": "evt-f6-spine-001",
+    "type": "NarrativeEvent",
+    "kind": "other",
+    "position": {
+      "floor": 6,
+      "book": 5,
+      "chapter": 1
+    },
+    "summary": "In Book 5 Chapters 1–15, Quasar negotiates Carl's Gate surrender, Carl raids Zockau, Miriam Dom is revealed as a vampire, and Signet initiates Vengeance of the Daughter.",
+    "evidence": [
+      {
+        "sourceId": "src-fandom-book5-chapters-f6",
+        "confidence": "confirmed",
+        "locator": {
+          "book": 5,
+          "chapter": 15
+        }
+      }
+    ]
+  },
+  {
+    "id": "evt-f6-spine-002",
+    "type": "NarrativeEvent",
+    "kind": "other",
+    "position": {
+      "floor": 6,
+      "book": 5,
+      "chapter": 17
+    },
+    "summary": "In Book 5 Chapters 17–42, Valtay acquires 51% of Borant, Safehome Yolanda forms, Borant announces the Seventh Floor redesign (Ch. 37), and Carl attends CrawlCon.",
+    "evidence": [
+      {
+        "sourceId": "src-fandom-book5-chapters-f6",
+        "confidence": "confirmed",
+        "locator": {
+          "book": 5,
+          "chapter": 37
+        }
+      },
+      {
+        "sourceId": "src-fandom-seventh-floor-f6",
+        "confidence": "confirmed",
+        "locator": {
+          "book": 5,
+          "chapter": 37
+        }
+      }
+    ]
+  },
+  {
+    "id": "evt-f6-creeping-apocalypse",
+    "type": "NarrativeEvent",
+    "kind": "encounter-started",
+    "position": {
+      "floor": 6,
+      "book": 5,
+      "chapter": 48
+    },
+    "summary": "In Chapter 48, The Creeping Apocalypse mandatory world quest runs from dawn to sunset before failing.",
+    "evidence": [
+      {
+        "sourceId": "src-fandom-creeping-quest-f6",
+        "confidence": "confirmed",
+        "locator": {
+          "book": 5,
+          "chapter": 48
+        }
+      },
+      {
+        "sourceId": "src-fandom-book5-chapters-f6",
+        "confidence": "confirmed",
+        "locator": {
+          "book": 5,
+          "chapter": 48
+        }
+      }
+    ],
+    "notificationDelivery": {
+      "delivered": true,
+      "kind": "quest",
+      "severity": "critical",
+      "title": "In Chapter 48, The Creeping Apocalypse mandatory world quest runs from dawn to sunset before failing."
+    }
+  },
+  {
+    "id": "evt-f6-rule-blood-bar",
+    "type": "NarrativeEvent",
+    "kind": "rule-changed",
+    "position": {
+      "floor": 6,
+      "book": 5,
+      "chapter": 48
+    },
+    "summary": "Failing The Creeping Apocalypse in Chapter 48 permanently activates 10-hour Blood Bar safe-area limits and 4.5 km/hr lethal Gehenna Bramble walls.",
+    "evidence": [
+      {
+        "sourceId": "src-fandom-creeping-quest-f6",
+        "confidence": "confirmed",
+        "locator": {
+          "book": 5,
+          "chapter": 48
+        }
+      },
+      {
+        "sourceId": "src-fandom-sixth-floor-f6",
+        "confidence": "confirmed",
+        "locator": {
+          "book": 5,
+          "chapter": 48
+        }
+      }
+    ],
+    "notificationDelivery": {
+      "delivered": true,
+      "kind": "floor",
+      "severity": "critical",
+      "title": "Failing The Creeping Apocalypse in Chapter 48 permanently activates 10-hour Blood Bar safe-area limits and 4.5 km/hr lethal Gehenna Bramble walls."
+    }
+  },
+  {
+    "id": "evt-f6-spine-003",
+    "type": "NarrativeEvent",
+    "kind": "encounter-resolved",
+    "position": {
+      "floor": 6,
+      "book": 5,
+      "chapter": 48
+    },
+    "summary": "In Book 5 Chapters 47–65, Miriam Dom dies at sunrise triggering The Creeping Apocalypse (Ch. 48), Floor 7 is declared complete (Ch. 56), and Apothecary sponsor boxes arrive (Ch. 63).",
+    "evidence": [
+      {
+        "sourceId": "src-fandom-book5-chapters-f6",
+        "confidence": "confirmed",
+        "locator": {
+          "book": 5,
+          "chapter": 63
+        }
+      },
+      {
+        "sourceId": "src-fandom-seventh-floor-f6",
+        "confidence": "confirmed",
+        "locator": {
+          "book": 5,
+          "chapter": 63
+        }
+      }
+    ]
+  },
+  {
+    "id": "evt-f6-rule-masquerade",
+    "type": "NarrativeEvent",
+    "kind": "rule-changed",
+    "position": {
+      "floor": 6,
+      "book": 5,
+      "chapter": 66
+    },
+    "summary": "The Butcher's Masquerade traps the Top 50 crawlers, their guests, and all surviving hunters under Apito's celestial peace seal while Chaco runs a hunter-hand Prize Counter.",
+    "evidence": [
+      {
+        "sourceId": "src-fandom-masquerade-ball-f6",
+        "confidence": "confirmed",
+        "locator": {
+          "book": 5
+        }
+      },
+      {
+        "sourceId": "src-fandom-masquerade-spell-f6",
+        "confidence": "confirmed",
+        "locator": {
+          "book": 5
+        }
+      }
+    ]
+  },
+  {
+    "id": "evt-f6-masquerade-start",
+    "type": "NarrativeEvent",
+    "kind": "encounter-started",
+    "position": {
+      "floor": 6,
+      "book": 5,
+      "chapter": 66
+    },
+    "summary": "The mandatory Butcher's Masquerade gala begins at 30 hours before collapse and is scheduled to last 4–5 hours.",
+    "evidence": [
+      {
+        "sourceId": "src-fandom-masquerade-ball-f6",
+        "confidence": "confirmed",
+        "locator": {
+          "book": 5,
+          "chapter": 65
+        }
+      },
+      {
+        "sourceId": "src-fandom-sixth-floor-f6",
+        "confidence": "confirmed",
+        "locator": {
+          "book": 5
+        }
+      }
+    ]
+  },
+  {
+    "id": "evt-f6-spine-004",
+    "type": "NarrativeEvent",
+    "kind": "encounter-resolved",
+    "position": {
+      "floor": 6,
+      "book": 5,
+      "chapter": 69
+    },
+    "summary": "In Book 5 Chapters 66–77, Prepotente buys Seventh Floor Pole Position (Ch. 69), Signet shatters the Masquerade peace seal (Ch. 74), all hunters and Queen Imogen die, and the merged party descends.",
+    "evidence": [
+      {
+        "sourceId": "src-fandom-book5-chapters-f6",
+        "confidence": "confirmed",
+        "locator": {
+          "book": 5,
+          "chapter": 74
+        }
+      },
+      {
+        "sourceId": "src-fandom-masquerade-ball-f6",
+        "confidence": "confirmed",
+        "locator": {
+          "book": 5,
+          "chapter": 74
+        }
+      },
+      {
+        "sourceId": "src-fandom-seventh-floor-f6",
+        "confidence": "confirmed",
+        "locator": {
+          "book": 5,
+          "chapter": 69
+        }
+      }
+    ]
+  },
+  {
+    "id": "evt-f6-descended",
+    "type": "NarrativeEvent",
+    "kind": "floor-exited",
+    "position": {
+      "floor": 6,
+      "book": 5,
+      "chapter": 77
+    },
+    "summary": "Prepotente's merged party (including Carl and Donut) descends early from Floor 6 to Floor 7 in Chapter 77.",
+    "evidence": [
+      {
+        "sourceId": "src-fandom-seventh-floor-f6",
+        "confidence": "confirmed",
+        "locator": {
+          "book": 5,
+          "chapter": 77
+        }
+      }
+    ]
+  }
+]

@@ -1,0 +1,149 @@
+[
+  {
+    "id": "evt-f7-entered",
+    "type": "NarrativeEvent",
+    "kind": "floor-entered",
+    "position": {
+      "floor": 7,
+      "book": 5
+    },
+    "summary": "All 38,532 crawlers arrive on Floor 7 (The Seventh Floor / The Great Race) inside pods stacked along a vertical corkscrew shaft containing 1,172 exit portals.",
+    "evidence": [
+      {
+        "sourceId": "src-fandom-seventh-floor-f7",
+        "confidence": "confirmed",
+        "locator": {
+          "book": 5,
+          "section": "Epilogue"
+        }
+      },
+      {
+        "sourceId": "src-wikioasis-seventh-floor-f7",
+        "confidence": "confirmed",
+        "locator": {
+          "book": 5,
+          "section": "Epilogue"
+        }
+      }
+    ]
+  },
+  {
+    "id": "evt-f7-rule-great-race",
+    "type": "NarrativeEvent",
+    "kind": "rule-changed",
+    "position": {
+      "floor": 7,
+      "book": 5
+    },
+    "summary": "Borant and Valtay engineered The Great Race as a hundreds-of-kilometers, no-backtrack tube labyrinth modeled on the Kiznet fairytale.",
+    "evidence": [
+      {
+        "sourceId": "src-fandom-seventh-floor-f7",
+        "confidence": "confirmed",
+        "locator": {
+          "book": 5,
+          "section": "Epilogue"
+        }
+      },
+      {
+        "sourceId": "src-fandom-stairwells-f7",
+        "confidence": "confirmed",
+        "locator": {
+          "book": 5
+        }
+      }
+    ]
+  },
+  {
+    "id": "evt-f7-rule-prepotente-exploit",
+    "type": "NarrativeEvent",
+    "kind": "rule-changed",
+    "position": {
+      "floor": 7,
+      "book": 5
+    },
+    "summary": "Prepotente exploits Floor 7's Prince Rupert's drop tension flaw from the Pole Position Chamber using two Apothecary sponsor tools.",
+    "evidence": [
+      {
+        "sourceId": "src-fandom-seventh-floor-f7",
+        "confidence": "confirmed",
+        "locator": {
+          "book": 5,
+          "section": "Epilogue"
+        }
+      },
+      {
+        "sourceId": "src-wikioasis-seventh-floor-f7",
+        "confidence": "confirmed",
+        "locator": {
+          "book": 5,
+          "section": "Epilogue"
+        }
+      }
+    ]
+  },
+  {
+    "id": "evt-f7-spine-001",
+    "type": "NarrativeEvent",
+    "kind": "encounter-resolved",
+    "position": {
+      "floor": 7,
+      "book": 5
+    },
+    "summary": "In the Book 5 Epilogue, Prepotente breaks Floor 7 mid-broadcast and drops all 38,532 crawlers straight into the Floor 8 exit portals.",
+    "evidence": [
+      {
+        "sourceId": "src-fandom-seventh-floor-f7",
+        "confidence": "confirmed",
+        "locator": {
+          "book": 5,
+          "section": "Epilogue"
+        }
+      },
+      {
+        "sourceId": "src-wikioasis-seventh-floor-f7",
+        "confidence": "confirmed",
+        "locator": {
+          "book": 5,
+          "section": "Epilogue"
+        }
+      }
+    ]
+  },
+  {
+    "id": "evt-f7-collapsed",
+    "type": "NarrativeEvent",
+    "kind": "floor-collapsed",
+    "position": {
+      "floor": 7,
+      "book": 5
+    },
+    "summary": "Prepotente's exploit disintegrates Floor 7 into fine dust, pulling all 38,532 crawlers directly into the 1,172 glowing exit portals toward Floor 8.",
+    "evidence": [
+      {
+        "sourceId": "src-fandom-seventh-floor-f7",
+        "confidence": "confirmed",
+        "locator": {
+          "book": 5,
+          "section": "Epilogue"
+        }
+      },
+      {
+        "sourceId": "src-wikioasis-seventh-floor-f7",
+        "confidence": "confirmed",
+        "locator": {
+          "book": 5,
+          "section": "Epilogue"
+        }
+      },
+      {
+        "sourceId": "src-youtube-f7-f7",
+        "confidence": "candidate",
+        "locator": {
+          "book": 5,
+          "section": "Epilogue"
+        }
+      }
+    ]
+  }
+]

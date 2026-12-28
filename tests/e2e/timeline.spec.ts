@@ -32,6 +32,8 @@ function eventSequence(id: string) {
 
 const floor1EndSequence = floorEndSequence(1);
 const floor2EndSequence = floorEndSequence(2);
+const floor3EndSequence = floorEndSequence(3);
+const latestFloorOrdinal = (compiledTimeline.floors || []).at(-1)?.ordinal ?? 7;
 const floor2SystemPatchSequence = eventSequence("evt-f2-system-patch");
 
 test.beforeEach(async ({ page }) => {
@@ -45,8 +47,8 @@ test("scrubbing backward removes state that was introduced later", async ({ page
   await expect(page.locator("main[data-mode]")).toHaveAttribute("data-mode", "live");
 
   const hud = page.locator('header[aria-label="Crawler HUD"]');
-  // Persistent HUD contains floor 3 title and level 27 at latest edge, and no audience telemetry
-  await expect(hud).toContainText("FLOOR 3");
+  // Persistent HUD contains latest floor title and level 27 at latest edge, and no audience telemetry
+  await expect(hud).toContainText(`FLOOR ${latestFloorOrdinal}`);
   await expect(hud).toContainText("LVL 27");
   await expect(hud).not.toContainText("212,000,000,000");
   await expect(hud).not.toContainText("AUDIENCE");
@@ -93,6 +95,11 @@ test("floor navigation selects derived floor endpoints", async ({ page }) => {
   await openReplayContext(page);
   await page.getByRole("button", { name: /NEXT FLOOR/ }).click();
   await page.getByRole("button", { name: "Close timeline controls" }).click();
+  await expect(slider).toHaveValue(String(floor3EndSequence));
+
+  await openReplayContext(page);
+  await floors.selectOption(String(latestFloorOrdinal));
+  await page.getByRole("button", { name: "Close timeline controls" }).click();
   await expect(slider).toHaveValue(String(runtimeLatestSequence));
 });
 
@@ -128,7 +135,7 @@ test("Return to Live sequence restores the latest projection", async ({ page }) 
   await slider.fill(String(latestSequence));
 
   await expect(slider).toHaveValue(String(latestSequence));
-  await expect(hud).toContainText("FLOOR 3");
+  await expect(hud).toContainText(`FLOOR ${latestFloorOrdinal}`);
   await expect(hud).toContainText("LVL 27");
   await expect(page.getByTestId("replay-status-badge")).toHaveAttribute("data-live", "true");
 });
@@ -257,7 +264,7 @@ test("static bundle renders its essential HUD at desktop and mobile sizes", asyn
   await expect(page.getByRole("slider", { name: "Selected timeline sequence" })).toBeVisible();
   const hud = page.locator('header[aria-label="Crawler HUD"]');
   await expect(hud).toBeVisible();
-  await expect(hud).toContainText("FLOOR 3");
+  await expect(hud).toContainText(`FLOOR ${latestFloorOrdinal}`);
   await expect(hud).toContainText("LVL 27");
   await expect(hud).not.toContainText("Audience");
   await expect(hud).not.toContainText("212,000,000,000");

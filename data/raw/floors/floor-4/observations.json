@@ -1,0 +1,151 @@
+[
+  {
+    "id": "obs-countdown-floor-4-collapse-entered",
+    "kind": "countdown-remaining",
+    "eventId": "evt-f4-entered",
+    "countdownId": "countdown-floor-4-collapse",
+    "remainingSeconds": 864000,
+    "activationOffset": 0,
+    "note": "Fourth Floor opens with a 10-day (864,000s) collapse countdown.",
+    "evidence": [
+      {
+        "sourceId": "src-fandom-fourth-floor-f4",
+        "confidence": "confirmed",
+        "locator": {
+          "book": 3,
+          "chapter": 1
+        }
+      },
+      {
+        "sourceId": "src-chapter-summaries-b3-f4",
+        "confidence": "confirmed",
+        "locator": {
+          "book": 3,
+          "chapter": 1
+        }
+      },
+      {
+        "sourceId": "src-fandom-untangling-f4",
+        "confidence": "confirmed",
+        "locator": {
+          "book": 3
+        }
+      }
+    ]
+  },
+  {
+    "id": "obs-f4-pop-entered",
+    "kind": "floor-metrics",
+    "eventId": "evt-f4-entered",
+    "remainingCrawlers": 389441,
+    "evidence": [
+      {
+        "sourceId": "src-fandom-fourth-floor-f4",
+        "confidence": "confirmed",
+        "locator": {
+          "book": 3,
+          "chapter": 1
+        }
+      },
+      {
+        "sourceId": "src-book-lovers-b3-f4",
+        "confidence": "candidate",
+        "locator": {
+          "book": 3
+        },
+        "note": "Prints \"Approximately 389,411\" and mislabels the level as \"3rd floor\" (off-by-one book/floor error and transposed final digit)."
+      }
+    ]
+  },
+  {
+    "id": "obs-countdown-floor-4-collapse-self-destruct",
+    "kind": "countdown-remaining",
+    "eventId": "evt-f4-self-destruct",
+    "countdownId": "countdown-floor-4-collapse",
+    "remainingSeconds": 86400,
+    "note": "At 1 day (86,400s) remaining, management initiates the Floor 4 self-destruct sequence.",
+    "evidence": [
+      {
+        "sourceId": "src-fandom-fourth-floor-f4",
+        "confidence": "confirmed",
+        "locator": {
+          "book": 3,
+          "chapter": 31
+        }
+      },
+      {
+        "sourceId": "src-fandom-book3-chapters-f4",
+        "confidence": "confirmed",
+        "locator": {
+          "book": 3,
+          "chapter": 31
+        }
+      }
+    ]
+  },
+  {
+    "id": "obs-countdown-floor-4-collapse-stairwells-unlocked",
+    "kind": "countdown-remaining",
+    "eventId": "evt-f4-stairwells-unlocked",
+    "countdownId": "countdown-floor-4-collapse",
+    "remainingSeconds": 21600,
+    "note": "Floor 4 stairwells unlock at 6 hours (21,600s) remaining.",
+    "evidence": [
+      {
+        "sourceId": "src-fandom-fourth-floor-f4",
+        "confidence": "confirmed",
+        "locator": {
+          "book": 3,
+          "chapter": 33
+        }
+      },
+      {
+        "sourceId": "src-fandom-stairwells-f4",
+        "confidence": "confirmed",
+        "locator": {
+          "book": 3
+        }
+      },
+      {
+        "sourceId": "src-fandom-fifth-floor-f4",
+        "confidence": "confirmed",
+        "locator": {
+          "book": 4,
+          "chapter": 1
+        }
+      }
+    ]
+  },
+  {
+    "id": "obs-f4-pop-exited",
+    "kind": "floor-metrics",
+    "eventId": "evt-f4-descended",
+    "remainingCrawlers": 178887,
+    "evidence": [
+      {
+        "sourceId": "src-penguin-book4-f4",
+        "confidence": "confirmed",
+        "locator": {
+          "book": 4,
+          "chapter": 1
+        }
+      },
+      {
+        "sourceId": "src-prh-book4-f4",
+        "confidence": "confirmed",
+        "locator": {
+          "book": 4,
+          "chapter": 1
+        }
+      },
+      {
+        "sourceId": "src-fandom-fifth-floor-f4",
+        "confidence": "confirmed",
+        "locator": {
+          "book": 4,
+          "chapter": 1
+        }
+      }
+    ]
+  }
+]
