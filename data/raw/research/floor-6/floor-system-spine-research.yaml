@@ -1,0 +1,403 @@
+schemaVersion: crawler-research/v1
+storyId: dcc
+floor: 6
+sources:
+  - id: src-penguin-book5
+    kind: official-preview
+    trust: primary
+    title: The Butcher's Masquerade (Book 5) — Penguin UK Official Sample PDF
+    url: https://cdn.penguin.co.uk/dam-assets/books/9780241829820/9780241829820-sample.pdf
+  - id: src-prh-book5
+    kind: official-preview
+    trust: primary
+    title: The Butcher's Masquerade — Penguin Random House Retail Excerpt
+    url: https://www.penguinrandomhouseretail.com/book/?isbn=9780593955994
+  - id: src-fandom-sixth-floor
+    kind: wiki
+    trust: corroborating
+    title: Sixth Floor — Dungeon Crawler Carl Wiki (Fandom)
+    url: https://dungeon-crawler-carl.fandom.com/wiki/Sixth_Floor
+  - id: src-fandom-book5-chapters
+    kind: wiki
+    trust: corroborating
+    title: Book 5 Chapter Summaries — Dungeon Crawler Carl Wiki (Fandom)
+    url: https://dungeon-crawler-carl.fandom.com/wiki/Book_5_Chapter_Summaries
+  - id: src-fandom-creeping-quest
+    kind: wiki
+    trust: corroborating
+    title: Creeping Apocalypse Quest — Dungeon Crawler Carl Wiki (Fandom)
+    url: https://dungeon-crawler-carl.fandom.com/wiki/Creeping_Apocalypse_Quest
+  - id: src-fandom-masquerade-ball
+    kind: wiki
+    trust: corroborating
+    title: Butcher's Masquerade Ball — Dungeon Crawler Carl Wiki (Fandom)
+    url: https://dungeon-crawler-carl.fandom.com/wiki/Butcher%27s_Masquerade_Ball
+  - id: src-fandom-masquerade-spell
+    kind: wiki
+    trust: corroborating
+    title: Butcher's Masquerade Spell — Dungeon Crawler Carl Wiki (Fandom)
+    url: https://dungeon-crawler-carl.fandom.com/wiki/Butcher%27s_Masquerade_Spell
+  - id: src-fandom-seventh-floor
+    kind: wiki
+    trust: corroborating
+    title: Seventh Floor — Dungeon Crawler Carl Wiki (Fandom)
+    url: https://dungeon-crawler-carl.fandom.com/wiki/Seventh_Floor
+  - id: src-fandom-leaderboard
+    kind: wiki
+    trust: corroborating
+    title: Leaderboard — Dungeon Crawler Carl Wiki (Fandom)
+    url: https://dungeon-crawler-carl.fandom.com/wiki/Leaderboard
+  - id: src-wikioasis-seventh-floor
+    kind: wiki
+    trust: corroborating
+    title: Seventh Floor — Dungeon Crawler Carl Wiki (WikiOasis)
+    url: https://dungeoncrawlercarl.wikioasis.org/wiki/Seventh_Floor
+  - id: src-sparknotes-b5-ch37
+    kind: editorial
+    trust: corroborating
+    title: The Butcher's Masquerade Chapter 37 Summary — SparkNotesAI
+    url: https://www.sparknotesai.com/books/bda1df1a-1a5a-40b1-a906-3993f3022bdb/chapters/bb00117f-5155-4bb7-b7e5-6388a2fdd714
+  - id: src-scribd-b5
+    kind: fan-compendium
+    trust: candidate
+    title: The Butcher's Masquerade (Excerpt Upload) — Scribd
+    url: https://www.scribd.com/document/692136799/The-Butchers-Masquerade-by-Matt-Dinniman-pdfread-net
+claims:
+  - id: F6-FLR-001
+    domain: floor-system
+    kind: event
+    claim:
+      summary: Carl arrives on Floor 6 (The Hunting Grounds) with a 3,000,000-gold bounty, 2,344 stairwells, and immediate transfer to Orren's office and the subclass staging arena.
+      detail: "concept: floor-boundary | book: 5 | chapter: 1 | floorName: The Hunting Grounds | delivery: delivered-hud-notice | kind: floor | severity: critical | Verbatim notice: 'Bounty: 3,000,000 gold. Congrats, Crawler. You have received a Platinum Venison Box. Welcome, Crawler, to the sixth floor. \"The Hunting Grounds.\" Sponsorship bidding initiated on Crawler #4,122. Bidding ends in 45 hours. Remaining Crawlers: 85,223. Remaining Hunters: 360. Grace Period begins now. All hunters have been transferred to the city of Zockau.' Carl selects Agent Provocateur and Donut selects Legendary Diva."
+    evidence:
+      - sourceId: src-penguin-book5
+        locator:
+          book: 5
+          chapter: 1
+        relationship: supports
+        confidence: confirmed
+      - sourceId: src-prh-book5
+        locator:
+          book: 5
+          chapter: 1
+        relationship: corroborates
+        confidence: confirmed
+      - sourceId: src-fandom-sixth-floor
+        locator:
+          book: 5
+          chapter: 1
+        relationship: corroborates
+        confidence: confirmed
+  - id: F6-FLR-002
+    domain: floor-system
+    kind: event
+    claim:
+      summary: Prepotente's merged party (including Carl and Donut) descends early from Floor 6 to Floor 7 in Chapter 77.
+      detail: "concept: floor-boundary | book: 5 | chapter: 77 | delivery: timeline-event-only-unestablished | Immediately following the Butcher's Masquerade, Prepotente insists his merged party descend to Floor 7 without waiting for the final-6-hours prime placement window because his Seventh Floor Pole Position boon makes arrival timing irrelevant."
+    evidence:
+      - sourceId: src-fandom-seventh-floor
+        locator:
+          book: 5
+          chapter: 77
+        relationship: supports
+        confidence: confirmed
+    dependencies:
+      - F6-SPINE-004
+    unknowns:
+      - notification_delivery_unestablished
+  - id: F6-TIME-001
+    domain: floor-system
+    kind: observation
+    claim:
+      summary: Floor 6 opens with a 17-day collapse timer, a 45-hour sponsorship bidding window, and a 30-hour Hunter Grace Period.
+      detail: "concept: collapse-countdown | book: 5 | chapter: 1 | remaining: 17 days (30-hour Hunter Grace Period; 45-hour sponsorship bidding) | precision: exact | delivery: viewer-broadcast | Cascadia's welcome broadcast states a 17-day collapse timer and under 28 hours remaining in the 30-hour Zockau grace period after Carl's time in Orren's office and the staging arena."
+    evidence:
+      - sourceId: src-fandom-sixth-floor
+        locator:
+          book: 5
+          chapter: 1
+        relationship: supports
+        confidence: confirmed
+      - sourceId: src-penguin-book5
+        locator:
+          book: 5
+          chapter: 1
+        relationship: corroborates
+        confidence: confirmed
+      - sourceId: src-scribd-b5
+        locator:
+          book: 5
+          chapter: 1
+        relationship: corroborates
+        confidence: candidate
+        note: Supplies verbatim tail 'They will be released in 30 hours. Run.'
+  - id: F6-TIME-002
+    domain: quest
+    kind: event
+    claim:
+      summary: In Chapter 48, The Creeping Apocalypse mandatory world quest runs from dawn to sunset before failing.
+      detail: "concept: collapse-countdown | book: 5 | chapter: 48 | remaining: dawn to sunset (~1 daylight cycle) | precision: bounded | delivery: delivered-hud-notice | kind: quest | severity: critical | Verbatim header: 'New Quest. The Creeping Apocalypse...' Triggered by Miriam Dom's death at sunrise, the quest orders all crawlers and hunters to slay 50 Odious Creepers before sunset; two survive, triggering 'Quest Failed. The Creeping Apocalypse...'."
+    evidence:
+      - sourceId: src-fandom-creeping-quest
+        locator:
+          book: 5
+          chapter: 48
+        relationship: supports
+        confidence: confirmed
+      - sourceId: src-fandom-book5-chapters
+        locator:
+          book: 5
+          chapter: 48
+        relationship: corroborates
+        confidence: confirmed
+  - id: F6-TIME-003
+    domain: floor-system
+    kind: observation
+    claim:
+      summary: The mandatory Butcher's Masquerade gala begins at 30 hours before collapse and is scheduled to last 4–5 hours.
+      detail: "concept: collapse-countdown | book: 5 | chapter: 65 | remaining: 30 hours | precision: exact | delivery: timeline-event-only-unestablished | Hosted by Queen Imogen at the High Elf Castle 30 hours prior to Floor 6 collapse for a scheduled 4–5 hour duration."
+    evidence:
+      - sourceId: src-fandom-masquerade-ball
+        locator:
+          book: 5
+          chapter: 65
+        relationship: supports
+        confidence: confirmed
+      - sourceId: src-fandom-sixth-floor
+        locator:
+          book: 5
+        relationship: corroborates
+        confidence: confirmed
+    dependencies:
+      - F6-TIME-001
+    unknowns:
+      - notification_delivery_unestablished
+  - id: F6-POP-001
+    domain: crawler
+    kind: observation
+    claim:
+      summary: Exactly 85,223 crawlers and 360 initial hunters enter Floor 6.
+      detail: "concept: floor-population | book: 5 | chapter: 1 | survivingCrawlers: 85223 | precision: exact | delivery: delivered-hud-notice | kind: floor | severity: critical | Verbatim arrival HUD notice states 'Remaining Crawlers: 85,223. Remaining Hunters: 360.' (Cascadia expects late hunter signups to double or triple)."
+    evidence:
+      - sourceId: src-penguin-book5
+        locator:
+          book: 5
+          chapter: 1
+        relationship: supports
+        confidence: confirmed
+      - sourceId: src-prh-book5
+        locator:
+          book: 5
+          chapter: 1
+        relationship: corroborates
+        confidence: confirmed
+      - sourceId: src-fandom-sixth-floor
+        locator:
+          book: 5
+          chapter: 1
+        relationship: corroborates
+        confidence: confirmed
+  - id: F6-POP-002
+    domain: crawler
+    kind: observation
+    claim:
+      summary: A Chapter 37 daily broadcast reports approximately 66,000 crawlers remaining on Floor 6.
+      detail: "concept: floor-population | book: 5 | chapter: 37 | survivingCrawlers: 66000 | precision: approximate | delivery: viewer-broadcast | Mid-floor daily announcement reports roughly 66,000 surviving crawlers alongside the Seventh Floor redesign."
+    evidence:
+      - sourceId: src-sparknotes-b5-ch37
+        locator:
+          book: 5
+          chapter: 37
+        relationship: supports
+        confidence: corroborated
+    dependencies:
+      - F6-POP-001
+  - id: F6-POP-003
+    domain: crawler
+    kind: observation
+    claim:
+      summary: Exactly 38,532 crawlers and 0 hunters survive Floor 6.
+      detail: "concept: floor-population | book: 5 | chapter: 77 | survivingCrawlers: 38532 | precision: exact | delivery: timeline-event-only-unestablished | Total Floor 6 crawler deaths equal 46,691 (45.2% survival); all 264 hunters attending the Masquerade are eliminated, yielding 100% hunter mortality."
+    evidence:
+      - sourceId: src-fandom-seventh-floor
+        locator:
+          book: 5
+          chapter: 77
+        relationship: supports
+        confidence: confirmed
+      - sourceId: src-wikioasis-seventh-floor
+        locator:
+          book: 5
+        relationship: corroborates
+        confidence: confirmed
+      - sourceId: src-fandom-masquerade-ball
+        locator:
+          book: 5
+          chapter: 75
+        relationship: corroborates
+        confidence: confirmed
+    dependencies:
+      - F6-POP-001
+    unknowns:
+      - notification_delivery_unestablished
+  - id: F6-RULE-001
+    domain: floor-system
+    kind: state
+    claim:
+      summary: Off-world Hunters on Floor 6 lose tourist immortality, start boosted to Level 50, and are confined to Zockau for 30 hours.
+      detail: "concept: floor-rule | delivery: delivered-hud-notice | kind: system | severity: warning | Tourist immortality is disabled on Floor 6; hunters start at Level 50, remain confined to Zockau during the 30-hour grace period, and licensed hunters tracking Top-10 crawlers trigger 'System Message: A champion has fallen. A hunter has claimed a bounty.' upon a kill."
+    evidence:
+      - sourceId: src-fandom-sixth-floor
+        locator:
+          book: 5
+        relationship: supports
+        confidence: confirmed
+      - sourceId: src-fandom-leaderboard
+        locator:
+          book: 5
+        relationship: corroborates
+        confidence: confirmed
+  - id: F6-RULE-002
+    domain: floor-system
+    kind: state
+    claim:
+      summary: Floor 6 unlocks the Official Guild System, System Marketplace, Tier-2 personal spaces, final patron slot, and zero-cooldown Marked for Death Ring rules.
+      detail: "concept: floor-rule | delivery: timeline-event-only-unestablished | Guilds allow multi-party shared personal spaces without merging, the System Marketplace opens, the third patron slot is auctioned, and Rings of Divine Suffering gain zero cooldown with instantaneous mark formation against non-dungeon combatants on Floor 6."
+    evidence:
+      - sourceId: src-fandom-sixth-floor
+        locator:
+          book: 5
+        relationship: supports
+        confidence: confirmed
+    unknowns:
+      - notification_delivery_unestablished
+  - id: F6-RULE-003
+    domain: floor-system
+    kind: state
+    claim:
+      summary: Failing The Creeping Apocalypse in Chapter 48 permanently activates 10-hour Blood Bar safe-area limits and 4.5 km/hr lethal Gehenna Bramble walls.
+      detail: "concept: floor-rule | delivery: delivered-hud-notice | kind: floor | severity: critical | Verbatim failure header: 'Quest Failed. The Creeping Apocalypse...' Every crawler and hunter receives a 10-Earth-hour Blood Bar that drains in safe areas (refilled only by killing; hitting zero teleports occupants out), while uncounterable 10-meter Gehenna Bramble walls expand at 4.5 km/hr."
+    evidence:
+      - sourceId: src-fandom-creeping-quest
+        locator:
+          book: 5
+          chapter: 48
+        relationship: supports
+        confidence: confirmed
+      - sourceId: src-fandom-sixth-floor
+        locator:
+          book: 5
+          chapter: 48
+        relationship: corroborates
+        confidence: confirmed
+    dependencies:
+      - F6-TIME-002
+  - id: F6-RULE-004
+    domain: floor-system
+    kind: state
+    claim:
+      summary: The Butcher's Masquerade traps the Top 50 crawlers, their guests, and all surviving hunters under Apito's celestial peace seal while Chaco runs a hunter-hand Prize Counter.
+      detail: "concept: floor-rule | delivery: timeline-event-only-unestablished | Cast by Queen Imogen, the Butcher's Masquerade Spell traps all attendees (73 crawlers and 264 hunters) until the event ends or the seal breaks, sending any peace-breaker into the Nothing; Chaco trades severed hunter hands for prizes until the seal shatters."
+    evidence:
+      - sourceId: src-fandom-masquerade-ball
+        locator:
+          book: 5
+        relationship: supports
+        confidence: confirmed
+      - sourceId: src-fandom-masquerade-spell
+        locator:
+          book: 5
+        relationship: corroborates
+        confidence: confirmed
+    unknowns:
+      - notification_delivery_unestablished
+  - id: F6-SPINE-001
+    domain: other
+    kind: event
+    claim:
+      summary: In Book 5 Chapters 1–15, Quasar negotiates Carl's Gate surrender, Carl raids Zockau, Miriam Dom is revealed as a vampire, and Signet initiates Vengeance of the Daughter.
+      detail: "concept: narrative-anchor | book: 5 | chapter: 15 | delivery: timeline-event-only-unestablished | Attorney Quasar trades temporary Gate surrender for a Floor 9 receipt and cretin mercenaries (Ch. 3); Carl raids Zockau and is rescued by vampire Miriam Dom (Ch. 5–7); Donut becomes Mayor of Point Mongo and Signet outlines her vendetta against Queen Imogen (Ch. 10–15)."
+    evidence:
+      - sourceId: src-fandom-book5-chapters
+        locator:
+          book: 5
+          chapter: 15
+        relationship: supports
+        confidence: confirmed
+    unknowns:
+      - notification_delivery_unestablished
+  - id: F6-SPINE-002
+    domain: other
+    kind: event
+    claim:
+      summary: In Book 5 Chapters 17–42, Valtay acquires 51% of Borant, Safehome Yolanda forms, Borant announces the Seventh Floor redesign (Ch. 37), and Carl attends CrawlCon.
+      detail: "concept: narrative-anchor | book: 5 | chapter: 37 | delivery: viewer-broadcast | Global broadcasts announce Valtay's 51% acquisition of Borant (Ch. 17–20) and the Seventh Floor redesign (Ch. 37); Imani leads guild Safehome Yolanda, Carl kills Fort Freedom boss Claude, and Carl publicly threatens hunter families at CrawlCon (Ch. 40–42)."
+    evidence:
+      - sourceId: src-fandom-book5-chapters
+        locator:
+          book: 5
+          chapter: 37
+        relationship: supports
+        confidence: confirmed
+      - sourceId: src-fandom-seventh-floor
+        locator:
+          book: 5
+          chapter: 37
+        relationship: corroborates
+        confidence: confirmed
+    dependencies:
+      - F6-SPINE-001
+  - id: F6-SPINE-003
+    domain: other
+    kind: event
+    claim:
+      summary: In Book 5 Chapters 47–65, Miriam Dom dies at sunrise triggering The Creeping Apocalypse (Ch. 48), Floor 7 is declared complete (Ch. 56), and Apothecary sponsor boxes arrive (Ch. 63).
+      detail: "concept: narrative-anchor | book: 5 | chapter: 63 | delivery: timeline-event-only-unestablished | Miriam Dom's sunrise death cures vampirism and triggers the failed Creeping Apocalypse quest (Ch. 48); Floor 7 completion and the Masquerade countdown are announced (Ch. 56); Apothecary boxes deliver the Enchanted Hammer of Fast Forward and Enchanted Stick of Cascadia's Screams (Ch. 63)."
+    evidence:
+      - sourceId: src-fandom-book5-chapters
+        locator:
+          book: 5
+          chapter: 63
+        relationship: supports
+        confidence: confirmed
+      - sourceId: src-fandom-seventh-floor
+        locator:
+          book: 5
+          chapter: 63
+        relationship: corroborates
+        confidence: confirmed
+    dependencies:
+      - F6-SPINE-002
+      - F6-RULE-003
+    unknowns:
+      - notification_delivery_unestablished
+  - id: F6-SPINE-004
+    domain: other
+    kind: event
+    claim:
+      summary: In Book 5 Chapters 66–77, Prepotente buys Seventh Floor Pole Position (Ch. 69), Signet shatters the Masquerade peace seal (Ch. 74), all hunters and Queen Imogen die, and the merged party descends.
+      detail: "concept: narrative-anchor | book: 5 | chapter: 74 | delivery: timeline-event-only-unestablished | Prepotente buys Seventh Floor Pole Position for 30 hunter hands (Ch. 69); Signet sacrifices herself to break the peace seal (Ch. 74); all remaining hunters and Queen Imogen are killed in the four-way battle (Ch. 75–76), Eva places the Crown of the Sepsis Whore on Katia, and the merged party descends in Ch. 77."
+    evidence:
+      - sourceId: src-fandom-book5-chapters
+        locator:
+          book: 5
+          chapter: 74
+        relationship: supports
+        confidence: confirmed
+      - sourceId: src-fandom-masquerade-ball
+        locator:
+          book: 5
+          chapter: 74
+        relationship: corroborates
+        confidence: confirmed
+      - sourceId: src-fandom-seventh-floor
+        locator:
+          book: 5
+          chapter: 69
+        relationship: corroborates
+        confidence: confirmed
+    dependencies:
+      - F6-SPINE-003
+      - F6-RULE-004
+    unknowns:
+      - notification_delivery_unestablished

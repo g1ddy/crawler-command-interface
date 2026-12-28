@@ -1,0 +1,424 @@
+schemaVersion: crawler-research/v1
+storyId: dcc
+floor: 4
+sources:
+  - id: src-penguin-book1
+    kind: official-preview
+    trust: primary
+    title: Dungeon Crawler Carl (Book 1) — Penguin UK Official Sample PDF
+    url: https://cdn.penguin.co.uk/dam-assets/books/9780241816264/9780241816264-sample.pdf
+  - id: src-penguin-book3
+    kind: official-preview
+    trust: primary
+    title: The Dungeon Anarchist's Cookbook (Book 3) — Penguin UK Official Sample PDF
+    url: https://cdn.penguin.co.uk/dam-assets/books/9780241816240/9780241816240-sample.pdf
+  - id: src-penguin-book4
+    kind: official-preview
+    trust: primary
+    title: The Gate of the Feral Gods (Book 4) — Penguin UK Official Sample PDF
+    url: https://cdn.penguin.co.uk/dam-assets/books/9780241829912/9780241829912-sample.pdf
+  - id: src-prh-book4
+    kind: official-preview
+    trust: primary
+    title: The Gate of the Feral Gods — Penguin Random House Higher Education Excerpt
+    url: https://penguinrandomhousehighereducation.com/book/?isbn=9780593955970
+  - id: src-fandom-fourth-floor
+    kind: wiki
+    trust: corroborating
+    title: Fourth Floor — Dungeon Crawler Carl Wiki (Fandom)
+    url: https://dungeon-crawler-carl.fandom.com/wiki/Fourth_Floor
+  - id: src-fandom-untangling
+    kind: wiki
+    trust: corroborating
+    title: Untangling the Iron Tangle — Dungeon Crawler Carl Wiki (Fandom)
+    url: https://dungeon-crawler-carl.fandom.com/wiki/Untangling_the_Iron_Tangle
+  - id: src-fandom-book3-chapters
+    kind: wiki
+    trust: corroborating
+    title: Book 3 Chapter Summaries — Dungeon Crawler Carl Wiki (Fandom)
+    url: https://dungeon-crawler-carl.fandom.com/wiki/Book_3_Chapter_Summaries
+  - id: src-fandom-dungeon
+    kind: wiki
+    trust: corroborating
+    title: Dungeon — Dungeon Crawler Carl Wiki (Fandom)
+    url: https://dungeon-crawler-carl.fandom.com/wiki/Dungeon
+  - id: src-fandom-stairwells
+    kind: wiki
+    trust: corroborating
+    title: Stairwells — Dungeon Crawler Carl Wiki (Fandom)
+    url: https://dungeon-crawler-carl.fandom.com/wiki/Stairwells
+  - id: src-fandom-leaderboard
+    kind: wiki
+    trust: corroborating
+    title: Leaderboard — Dungeon Crawler Carl Wiki (Fandom)
+    url: https://dungeon-crawler-carl.fandom.com/wiki/Leaderboard
+  - id: src-fandom-fifth-floor
+    kind: wiki
+    trust: corroborating
+    title: Fifth Floor — Dungeon Crawler Carl Wiki (Fandom)
+    url: https://dungeon-crawler-carl.fandom.com/wiki/Fifth_Floor
+  - id: src-chapter-summaries-b3
+    kind: editorial
+    trust: corroborating
+    title: The Dungeon Anarchist's Cookbook Chapters — Chapter-Summaries.com
+    url: https://chapter-summaries.com/books/the-dungeon-anarchists-cookbook/chapters/
+  - id: src-books-of-brilliance-b3
+    kind: editorial
+    trust: corroborating
+    title: The Dungeon Anarchist's Cookbook Recap — Books of Brilliance
+    url: https://booksofbrilliance.com/2026/11/13/the-dungeon-anarchists-cookbook-recap/
+  - id: src-book-lovers-b3
+    kind: editorial
+    trust: corroborating
+    title: "The Dungeon Anarchist's Cookbook: Dungeon Crawler Carl 3 — A Book Lover's Digest"
+    url: https://www.abookloversdigest.com/post/the-dungeon-anarchist-s-cookbook-dungeon-crawler-carl-3
+claims:
+  - id: F4-FLR-001
+    domain: floor-system
+    kind: event
+    claim:
+      summary: Carl, Donut, Katia, and Mongo arrive on Floor 4 (The Iron Tangle) aboard Car 20 of a moving Red Line train approaching Station 83.
+      detail: "concept: floor-boundary | book: 3 | chapter: 1 | floorName: The Iron Tangle | delivery: delivered-hud-notice | kind: floor | severity: info | Carl's party materializes directly aboard Car 20 of a moving Red Line subway train rather than in a safe room; Floor 4 contains 9,375 stairwells and carries a 100,000-gold leaderboard bounty for Carl."
+    evidence:
+      - sourceId: src-chapter-summaries-b3
+        locator:
+          book: 3
+          chapter: 1
+        relationship: supports
+        confidence: confirmed
+      - sourceId: src-fandom-book3-chapters
+        locator:
+          book: 3
+          chapter: 1
+        relationship: corroborates
+        confidence: confirmed
+      - sourceId: src-fandom-fourth-floor
+        locator:
+          book: 3
+          chapter: 1
+        relationship: corroborates
+        confidence: confirmed
+      - sourceId: src-penguin-book1
+        locator:
+          book: 1
+        relationship: context
+        confidence: confirmed
+        note: Establishes the dungeon's ceiling-halving stairwell rule yielding 9,375 stairwells on Floor 4.
+    unknowns:
+      - verbatim_notice_text_unrecorded
+  - id: F4-FLR-002
+    domain: floor-system
+    kind: state
+    claim:
+      summary: Floor 4 imposes a one-floor-only ban on early descent, locking all 9,375 stairwells until 6 hours before collapse.
+      detail: "concept: floor-boundary | book: 3 | chapter: 1 | delivery: viewer-broadcast | Cascadia's opening broadcast announces that stairwells will not unlock until strictly 6 hours prior to floor collapse; Carl first locates a stairwell chamber at Station 24 in Chapter 18."
+    evidence:
+      - sourceId: src-fandom-fourth-floor
+        locator:
+          book: 3
+          chapter: 1
+        relationship: supports
+        confidence: confirmed
+      - sourceId: src-fandom-stairwells
+        locator:
+          book: 3
+        relationship: corroborates
+        confidence: confirmed
+      - sourceId: src-fandom-book3-chapters
+        locator:
+          book: 3
+          chapter: 18
+        relationship: corroborates
+        confidence: confirmed
+  - id: F4-FLR-003
+    domain: floor-system
+    kind: event
+    claim:
+      summary: Carl, Donut, Katia, and Mongo descend from Station 36 into the Floor 5 staging warehouse at the end of Book 3.
+      detail: "concept: floor-boundary | book: 3 | chapter: 34 | delivery: timeline-event-only-unestablished | After clearing Station 36 and overloading the ghoul generators by sending the explosives-packed Nightmare Express into the Abyss, Carl's party descends the unlocked stairwells minutes before Floor 4 collapses."
+    evidence:
+      - sourceId: src-books-of-brilliance-b3
+        locator:
+          book: 3
+          chapter: 34
+        relationship: supports
+        confidence: confirmed
+      - sourceId: src-fandom-fourth-floor
+        locator:
+          book: 3
+        relationship: corroborates
+        confidence: confirmed
+    dependencies:
+      - F4-FLR-002
+      - F4-SPINE-004
+    unknowns:
+      - notification_delivery_unestablished
+  - id: F4-TIME-001
+    domain: floor-system
+    kind: observation
+    claim:
+      summary: Floor 4 opens on January 21 with an initial collapse countdown of 10 days.
+      detail: "concept: collapse-countdown | book: 3 | chapter: 1 | remaining: 10 days | precision: exact | delivery: delivered-hud-notice | kind: floor | severity: info | Floor 4 begins on January 21 and operates on a 10-day collapse timer."
+    evidence:
+      - sourceId: src-fandom-fourth-floor
+        locator:
+          book: 3
+          chapter: 1
+        relationship: supports
+        confidence: confirmed
+      - sourceId: src-chapter-summaries-b3
+        locator:
+          book: 3
+          chapter: 1
+        relationship: corroborates
+        confidence: confirmed
+      - sourceId: src-fandom-untangling
+        locator:
+          book: 3
+        relationship: corroborates
+        confidence: confirmed
+    unknowns:
+      - verbatim_notice_text_unrecorded
+  - id: F4-TIME-002
+    domain: floor-system
+    kind: event
+    claim:
+      summary: At 1 day remaining, management declares a system breakdown and initiates a Floor 4 self-destruct sequence.
+      detail: "concept: collapse-countdown | book: 3 | chapter: 31 | remaining: 1 day | precision: exact | delivery: viewer-broadcast | Management blames the Krakaren for a system breakdown and activates the self-destruct sequence right as stairwell stations connect with the inverted half of the Tangle."
+    evidence:
+      - sourceId: src-fandom-fourth-floor
+        locator:
+          book: 3
+          chapter: 31
+        relationship: supports
+        confidence: confirmed
+      - sourceId: src-fandom-book3-chapters
+        locator:
+          book: 3
+          chapter: 31
+        relationship: corroborates
+        confidence: confirmed
+    dependencies:
+      - F4-TIME-001
+  - id: F4-TIME-003
+    domain: floor-system
+    kind: event
+    claim:
+      summary: Floor 4 stairwells unlock at 6 hours remaining prior to the January 31 collapse.
+      detail: "concept: collapse-countdown | book: 3 | chapter: 33 | remaining: 6 hours | precision: exact | delivery: viewer-broadcast | Stairwells open strictly 6 hours before Floor 4 collapses on January 31."
+    evidence:
+      - sourceId: src-fandom-fourth-floor
+        locator:
+          book: 3
+          chapter: 33
+        relationship: supports
+        confidence: confirmed
+      - sourceId: src-fandom-stairwells
+        locator:
+          book: 3
+        relationship: corroborates
+        confidence: confirmed
+      - sourceId: src-fandom-fifth-floor
+        locator:
+          book: 4
+          chapter: 1
+        relationship: corroborates
+        confidence: confirmed
+    dependencies:
+      - F4-TIME-001
+      - F4-FLR-002
+  - id: F4-POP-001
+    domain: crawler
+    kind: observation
+    claim:
+      summary: Exactly 389,441 crawlers enter Floor 4.
+      detail: "concept: floor-population | book: 3 | chapter: 1 | survivingCrawlers: 389441 | precision: exact | delivery: timeline-event-only-unestablished | Total crawler population entering the Iron Tangle at the start of Book 3."
+    evidence:
+      - sourceId: src-fandom-fourth-floor
+        locator:
+          book: 3
+          chapter: 1
+        relationship: supports
+        confidence: confirmed
+      - sourceId: src-book-lovers-b3
+        locator:
+          book: 3
+        relationship: context
+        confidence: candidate
+        note: Prints "Approximately 389,411" and mislabels the level as "3rd floor" (off-by-one book/floor error and transposed final digit).
+    unknowns:
+      - notification_delivery_unestablished
+  - id: F4-POP-002
+    domain: crawler
+    kind: observation
+    claim:
+      summary: Exactly 178,887 crawlers survive Floor 4 to enter Floor 5.
+      detail: "concept: floor-population | book: 3 | chapter: 34 | survivingCrawlers: 178887 | precision: exact | delivery: delivered-hud-notice | kind: floor | severity: info | Confirmed upon Floor 5 entry ('Remaining Crawlers: 178,887'), representing 210,554 Floor 4 deaths and a 45.9% survival rate."
+    evidence:
+      - sourceId: src-penguin-book4
+        locator:
+          book: 4
+          chapter: 1
+        relationship: supports
+        confidence: confirmed
+      - sourceId: src-prh-book4
+        locator:
+          book: 4
+          chapter: 1
+        relationship: corroborates
+        confidence: confirmed
+      - sourceId: src-fandom-fifth-floor
+        locator:
+          book: 4
+          chapter: 1
+        relationship: corroborates
+        confidence: confirmed
+    dependencies:
+      - F4-POP-001
+  - id: F4-RULE-001
+    domain: floor-system
+    kind: state
+    claim:
+      summary: The Iron Tangle is a double-sided spirograph railway with one-way ascending colored lines (Stations 11–435) and deterministic station-number functions.
+      detail: "concept: floor-rule | delivery: timeline-event-only-unestablished | Colored lines run one-way from Station 10 trainyards toward the central Abyss (Station 436) with inverted tracks on the opposite face; primes are safe Transfer Stations (ending in 1 = Desperado Club, 9 = Club Vanquisher), Stations 12/24/36/48/72 hold stairwells, Station 60 holds the master switch, Station 75 is the repair depot, and Station 435 dumps trailing cars into the Abyss."
+    evidence:
+      - sourceId: src-fandom-untangling
+        locator:
+          book: 3
+        relationship: supports
+        confidence: confirmed
+      - sourceId: src-fandom-fourth-floor
+        locator:
+          book: 3
+        relationship: corroborates
+        confidence: confirmed
+    unknowns:
+      - notification_delivery_unestablished
+  - id: F4-RULE-002
+    domain: floor-system
+    kind: state
+    claim:
+      summary: Crawlers can return to low-numbered stairwell stations only via named loop trains, Robot Room conveyors, the Station 60 switch, or end-of-line portals and souvenir hats.
+      detail: "concept: floor-rule | delivery: timeline-event-only-unestablished | Because colored trains run strictly upward, downward return requires named loop trains (Nightmare Express, Escape Velocity), Robot Room minecarts, the Station 60 Homeward Bound switch, or Station 435 portals/souvenir hats; repair interdiction carts require two gnoll left hands each."
+    evidence:
+      - sourceId: src-fandom-untangling
+        locator:
+          book: 3
+        relationship: supports
+        confidence: confirmed
+      - sourceId: src-fandom-fourth-floor
+        locator:
+          book: 3
+        relationship: corroborates
+        confidence: confirmed
+      - sourceId: src-fandom-book3-chapters
+        locator:
+          book: 3
+          chapter: 25
+        relationship: corroborates
+        confidence: confirmed
+    dependencies:
+      - F4-RULE-001
+    unknowns:
+      - notification_delivery_unestablished
+  - id: F4-RULE-003
+    domain: floor-system
+    kind: state
+    claim:
+      summary: Floor 4 permanently activates guarded non-random stairwells, Personal Spaces, Patron Auctions, Leaderboard Bounties, System Protection, and Gods.
+      detail: "concept: floor-rule | delivery: delivered-hud-notice | kind: system | severity: warning | From Floor 4 onward, stairwells require quests or boss defeats; Personal Spaces and the first of three Patron Auction slots unlock; Top-10 Leaderboard Bounties pay killers and broadcast 'System Message. A champion has fallen.'; System Protection shields employees/tourists; involuntarily summoned gods stay for (vessel level + god level) seconds."
+    evidence:
+      - sourceId: src-fandom-fourth-floor
+        locator:
+          book: 3
+        relationship: supports
+        confidence: confirmed
+      - sourceId: src-fandom-dungeon
+        locator:
+          book: 3
+        relationship: corroborates
+        confidence: confirmed
+      - sourceId: src-fandom-leaderboard
+        locator:
+          book: 3
+        relationship: corroborates
+        confidence: confirmed
+  - id: F4-SPINE-001
+    domain: other
+    kind: event
+    claim:
+      summary: In Book 3 Chapters 1–7, Carl's party shelters at Station 83, unlocks a Personal Space, and Carl acquires The Dungeon Anarchist's Cookbook as Mordecai enters a 7-day timeout.
+      detail: "concept: narrative-anchor | book: 3 | chapter: 7 | delivery: timeline-event-only-unestablished | After arriving on the Red Line (Ch. 1) and unlocking a Level 5 Personal Space at Station 83 (Ch. 2–3), Carl's fan box triggers the Prize Carousel in Ch. 7, putting Mordecai on a 7-day timeout while Carl selects The Dungeon Anarchist's Cookbook."
+    evidence:
+      - sourceId: src-fandom-book3-chapters
+        locator:
+          book: 3
+          chapter: 7
+        relationship: supports
+        confidence: confirmed
+      - sourceId: src-chapter-summaries-b3
+        locator:
+          book: 3
+          chapter: 7
+        relationship: corroborates
+        confidence: confirmed
+    unknowns:
+      - notification_delivery_unestablished
+  - id: F4-SPINE-002
+    domain: other
+    kind: event
+    claim:
+      summary: In Book 3 Chapters 8–16, Carl gains Valtay sponsorship, Donut kills War Mage Dismember, and Carl befriends Fire Brandy aboard the Nightmare Express.
+      detail: "concept: narrative-anchor | book: 3 | chapter: 16 | delivery: timeline-event-only-unestablished | Following a Desperado Club ambush (Ch. 8–9), Carl kills engineer Gore-Gore and wins Valtay sponsorship (Ch. 10–11), Donut decapitates Dismember (Ch. 12–13), and Carl boards the Nightmare Express to befriend Fire Brandy and deduce souvenir-hat portal safety (Ch. 14–16)."
+    evidence:
+      - sourceId: src-fandom-book3-chapters
+        locator:
+          book: 3
+          chapter: 16
+        relationship: supports
+        confidence: confirmed
+    dependencies:
+      - F4-SPINE-001
+    unknowns:
+      - notification_delivery_unestablished
+  - id: F4-SPINE-003
+    domain: other
+    kind: event
+    claim:
+      summary: In Book 3 Chapters 17–28, Carl locates Station 24 stairwells, survives Hekla's betrayal on the Vermillion Line, and rescues 600 crawlers at the Abyss.
+      detail: "concept: narrative-anchor | book: 3 | chapter: 28 | delivery: timeline-event-only-unestablished | Carl finds stairwells at Station 24 (Ch. 18), Chris kills Frank Q in the Desperado Club (Ch. 19–20), Katia splatters Hekla during the Station 101 rescue (Ch. 21–24), and Carl harvests gnoll left hands to run interdiction carts and rescue 600 crawlers at the Abyss (Ch. 25–28)."
+    evidence:
+      - sourceId: src-fandom-book3-chapters
+        locator:
+          book: 3
+          chapter: 28
+        relationship: supports
+        confidence: confirmed
+    dependencies:
+      - F4-SPINE-002
+    unknowns:
+      - notification_delivery_unestablished
+  - id: F4-SPINE-004
+    domain: other
+    kind: event
+    claim:
+      summary: In Book 3 Chapters 31–34, Carl diverts the war god Grull and the explosives-packed Nightmare Express into the Abyss to clear Station 36.
+      detail: "concept: narrative-anchor | book: 3 | chapter: 33 | delivery: timeline-event-only-unestablished | After Katia deduces the Tangle's inverted topology and self-destruct starts at 1 day left (Ch. 31), Carl summons Grull against the Mimic Rex at Station 36, redirects Grull into the Abyss via a second summoning and portal cart, and sends the Nightmare Express into the Abyss to overload the ghoul generators."
+    evidence:
+      - sourceId: src-books-of-brilliance-b3
+        locator:
+          book: 3
+          chapter: 33
+        relationship: supports
+        confidence: confirmed
+      - sourceId: src-fandom-book3-chapters
+        locator:
+          book: 3
+          chapter: 31
+        relationship: corroborates
+        confidence: confirmed
+    dependencies:
+      - F4-TIME-002
+      - F4-SPINE-003
+    unknowns:
+      - notification_delivery_unestablished

@@ -1,0 +1,362 @@
+schemaVersion: crawler-research/v1
+storyId: dcc
+floor: 5
+sources:
+  - id: src-penguin-book4
+    kind: official-preview
+    trust: primary
+    title: The Gate of the Feral Gods (Book 4) — Penguin UK Official Sample PDF
+    url: https://cdn.penguin.co.uk/dam-assets/books/9780241829912/9780241829912-sample.pdf
+  - id: src-prh-book4
+    kind: official-preview
+    trust: primary
+    title: The Gate of the Feral Gods — Penguin Random House Higher Education Excerpt
+    url: https://penguinrandomhousehighereducation.com/book/?isbn=9780593955970
+  - id: src-penguin-book5
+    kind: official-preview
+    trust: primary
+    title: The Butcher's Masquerade (Book 5) — Penguin UK Official Sample PDF
+    url: https://cdn.penguin.co.uk/dam-assets/books/9780241829820/9780241829820-sample.pdf
+  - id: src-prh-book5
+    kind: official-preview
+    trust: primary
+    title: The Butcher's Masquerade — Penguin Random House Retail Excerpt
+    url: https://www.penguinrandomhouseretail.com/book/?isbn=9780593955994
+  - id: src-fandom-fifth-floor
+    kind: wiki
+    trust: corroborating
+    title: Fifth Floor — Dungeon Crawler Carl Wiki (Fandom)
+    url: https://dungeon-crawler-carl.fandom.com/wiki/Fifth_Floor
+  - id: src-fandom-book4-chapters
+    kind: wiki
+    trust: corroborating
+    title: Book 4 Chapter Summaries — Dungeon Crawler Carl Wiki (Fandom)
+    url: https://dungeon-crawler-carl.fandom.com/wiki/Book_4_Chapter_Summaries
+  - id: src-fandom-gate-artifact
+    kind: wiki
+    trust: corroborating
+    title: Gate of the Feral Gods — Dungeon Crawler Carl Wiki (Fandom)
+    url: https://dungeon-crawler-carl.fandom.com/wiki/Gate_of_the_Feral_Gods
+  - id: src-fandom-gate-quest
+    kind: wiki
+    trust: corroborating
+    title: Gate of the Feral Gods Quest — Dungeon Crawler Carl Wiki (Fandom)
+    url: https://dungeon-crawler-carl.fandom.com/wiki/Gate_of_the_Feral_Gods_Quest
+  - id: src-fandom-leaderboard
+    kind: wiki
+    trust: corroborating
+    title: Leaderboard — Dungeon Crawler Carl Wiki (Fandom)
+    url: https://dungeon-crawler-carl.fandom.com/wiki/Leaderboard
+  - id: src-fandom-carl
+    kind: wiki
+    trust: corroborating
+    title: Carl — Dungeon Crawler Carl Wiki (Fandom)
+    url: https://dungeon-crawler-carl.fandom.com/wiki/Carl
+  - id: src-fandom-sixth-floor
+    kind: wiki
+    trust: corroborating
+    title: Sixth Floor — Dungeon Crawler Carl Wiki (Fandom)
+    url: https://dungeon-crawler-carl.fandom.com/wiki/Sixth_Floor
+  - id: src-sparknotes-b4-plot
+    kind: editorial
+    trust: corroborating
+    title: The Gate of the Feral Gods Plot Summary — SparkNotesAI
+    url: https://www.sparknotesai.com/books/27b9accc-a8f0-4f73-9cb8-cd2884345a97
+  - id: src-sparknotes-b4-ch
+    kind: editorial
+    trust: corroborating
+    title: The Gate of the Feral Gods Chapter Summary — SparkNotesAI
+    url: https://www.sparknotesai.com/books/27b9accc-a8f0-4f73-9cb8-cd2884345a97/chapters/badc8cd2-0760-43f6-9e84-0c115ac22181
+  - id: src-book-lovers-b4
+    kind: editorial
+    trust: corroborating
+    title: "Gate of the Feral Gods: Dungeon Crawler Carl 4 — A Book Lover's Digest"
+    url: https://www.abookloversdigest.com/post/gate-of-the-feral-gods-dungeon-crawler-carl-4
+claims:
+  - id: F5-FLR-001
+    domain: floor-system
+    kind: event
+    claim:
+      summary: "Carl, Donut, and Katia enter Floor 5 (The Bubbles) in Bubble #543 (Air Quadrant) out of 1,172 bubbles."
+      detail: "concept: floor-boundary | book: 4 | chapter: 1 | floorName: The Bubbles | delivery: delivered-hud-notice | kind: floor | severity: info | Verbatim notice: 'Welcome, Crawler, to the fifth floor. \"The Bubbles.\" Sponsorship bidding initiated on Crawler #4,122. Bidding ends in 45 hours. Remaining Crawlers: 178,887. Entering Bubble #543 out of 1,172. Air Quadrant.' Floor 5 contains 4,688 stairwells (1,172 x 4)."
+    evidence:
+      - sourceId: src-penguin-book4
+        locator:
+          book: 4
+          chapter: 1
+        relationship: supports
+        confidence: confirmed
+      - sourceId: src-prh-book4
+        locator:
+          book: 4
+          chapter: 1
+        relationship: corroborates
+        confidence: confirmed
+      - sourceId: src-fandom-fifth-floor
+        locator:
+          book: 4
+          chapter: 1
+        relationship: corroborates
+        confidence: confirmed
+  - id: F5-FLR-002
+    domain: floor-system
+    kind: event
+    claim:
+      summary: "Bubble #543 pops after all four quadrant castles fall, and Carl's party descends to Floor 6 at the end of Book 4."
+      detail: "concept: floor-boundary | book: 4 | chapter: 34 | delivery: timeline-event-only-unestablished | After Morris electrocutes Quetzalcoatlus and Tserendolgor places the final crystal to pop Bubble #543, Carl (Rank #1), Donut, Mongo, Katia, and freed Chris descend the unlocked stairwells to Floor 6."
+    evidence:
+      - sourceId: src-fandom-book4-chapters
+        locator:
+          book: 4
+        relationship: supports
+        confidence: confirmed
+        note: Fandom's Book 4 Chapter Summaries compresses Ch. 28–34 into a single Ch. 28 block; cross-page footnotes on Fifth_Floor and Sixth_Floor anchor the finale to Ch. 34.
+      - sourceId: src-sparknotes-b4-plot
+        locator:
+          book: 4
+        relationship: corroborates
+        confidence: confirmed
+    dependencies:
+      - F5-RULE-001
+      - F5-SPINE-004
+    unknowns:
+      - notification_delivery_unestablished
+  - id: F5-TIME-001
+    domain: floor-system
+    kind: observation
+    claim:
+      summary: Floor 5 opens on January 31 with a 15-day collapse timer and a 45-hour sponsorship bidding window.
+      detail: "concept: collapse-countdown | book: 4 | chapter: 1 | remaining: 15 days | precision: exact | delivery: delivered-hud-notice | kind: floor | severity: info | Floor 5 begins January 31 with 15 days to collapse (3 days longer than the 12 days Mordecai expected) and a 45-hour sponsorship bidding window ('Bidding ends in 45 hours.')."
+    evidence:
+      - sourceId: src-fandom-fifth-floor
+        locator:
+          book: 4
+          chapter: 1
+        relationship: supports
+        confidence: confirmed
+      - sourceId: src-penguin-book4
+        locator:
+          book: 4
+          chapter: 1
+        relationship: corroborates
+        confidence: confirmed
+  - id: F5-TIME-002
+    domain: floor-system
+    kind: event
+    claim:
+      summary: Carl and Donut lose 5 elapsed days outside the dungeon during their Veriluxx infomercial and Orren interrogation in Chapters 18–19.
+      detail: "concept: collapse-countdown | book: 4 | chapter: 19 | remaining: 5 days elapsed (exact remaining clock unstated) | precision: bounded | delivery: timeline-event-only-unestablished | After exploding Robot Donut kills Loita during the Veriluxx shoot and Orren interrogates Carl and Donut, they return to Floor 5 to find 5 days have elapsed."
+    evidence:
+      - sourceId: src-fandom-book4-chapters
+        locator:
+          book: 4
+          chapter: 19
+        relationship: supports
+        confidence: confirmed
+    dependencies:
+      - F5-TIME-001
+    unknowns:
+      - notification_delivery_unestablished
+  - id: F5-TIME-003
+    domain: floor-system
+    kind: observation
+    claim:
+      summary: "Near floor collapse, Tserendolgor messages Carl that the final crystal is being placed to pop Bubble #543."
+      detail: "concept: collapse-countdown | book: 4 | chapter: unstated | remaining: near floor collapse (exact hours/minutes unrecorded) | precision: approximate | delivery: personal-message-127 | Tserendolgor informs Carl via message as the floor nears collapse that the final crystal is about to pop Bubble #543."
+    evidence:
+      - sourceId: src-sparknotes-b4-ch
+        locator:
+          book: 4
+        relationship: supports
+        confidence: corroborated
+    dependencies:
+      - F5-TIME-001
+  - id: F5-POP-001
+    domain: crawler
+    kind: observation
+    claim:
+      summary: Exactly 178,887 crawlers enter Floor 5.
+      detail: "concept: floor-population | book: 4 | chapter: 1 | survivingCrawlers: 178887 | precision: exact | delivery: delivered-hud-notice | kind: floor | severity: info | Verbatim arrival HUD notice states 'Remaining Crawlers: 178,887.' (averaging ~152.6 crawlers per bubble across 1,172 domes)."
+    evidence:
+      - sourceId: src-penguin-book4
+        locator:
+          book: 4
+          chapter: 1
+        relationship: supports
+        confidence: confirmed
+      - sourceId: src-prh-book4
+        locator:
+          book: 4
+          chapter: 1
+        relationship: corroborates
+        confidence: confirmed
+  - id: F5-POP-002
+    domain: crawler
+    kind: observation
+    claim:
+      summary: Exactly 85,223 crawlers survive Floor 5 to enter Floor 6.
+      detail: "concept: floor-population | book: 4 | chapter: 34 | survivingCrawlers: 85223 | precision: exact | delivery: delivered-hud-notice | kind: floor | severity: critical | Confirmed upon Floor 6 entry ('Remaining Crawlers: 85,223.'), representing 93,664 Floor 5 deaths and a 47.6% survival rate."
+    evidence:
+      - sourceId: src-penguin-book5
+        locator:
+          book: 5
+          chapter: 1
+        relationship: supports
+        confidence: confirmed
+      - sourceId: src-prh-book5
+        locator:
+          book: 5
+          chapter: 1
+        relationship: corroborates
+        confidence: confirmed
+      - sourceId: src-fandom-sixth-floor
+        locator:
+          book: 5
+          chapter: 1
+        relationship: corroborates
+        confidence: confirmed
+    dependencies:
+      - F5-POP-001
+  - id: F5-RULE-001
+    domain: floor-system
+    kind: state
+    claim:
+      summary: Floor 5 consists of 1,172 four-quadrant domes (Land, Sea, Air, Subterranean) in the lacuna where conquering all four castles pops the dome and unlocks its four stairwells.
+      detail: "concept: floor-rule | delivery: viewer-broadcast | Cascadia's opening broadcast explains that each bubble holds four castles (4,688 total); conquering a quadrant's castle unlocks transit within the bubble, and conquering all four pops the dome, unlocks all four throne-room stairwells, and opens travel across the lacuna to other popped bubbles."
+    evidence:
+      - sourceId: src-fandom-fifth-floor
+        locator:
+          book: 4
+          chapter: 1
+        relationship: supports
+        confidence: confirmed
+  - id: F5-RULE-002
+    domain: quest
+    kind: state
+    claim:
+      summary: The three-part Gate of the Feral Gods tears a one-way portal through the Nothing, unleashing a feral god, and is exploited by Carl and Katia to flood Floor 9's Larracos.
+      detail: "concept: floor-rule | delivery: delivered-hud-notice | kind: quest | severity: info | Verbatim quest header: 'New Quest. The Gate of the Feral Gods... Reward: Oh boy-oh-boy.' Assembled from Henrik, Commandant Kane, and the Mad Dune Mage, the Gate opens a one-way portal through the Nothing that releases a feral god upon closing; Katia uses it to drain Bubble #543's Water Quadrant into Floor 9's Larracos."
+    evidence:
+      - sourceId: src-fandom-gate-artifact
+        locator:
+          book: 4
+        relationship: supports
+        confidence: confirmed
+      - sourceId: src-fandom-gate-quest
+        locator:
+          book: 4
+        relationship: corroborates
+        confidence: confirmed
+      - sourceId: src-book-lovers-b4
+        locator:
+          book: 4
+        relationship: corroborates
+        confidence: confirmed
+  - id: F5-RULE-003
+    domain: floor-system
+    kind: state
+    claim:
+      summary: Floor 5 doubles consecutive Top-10 leaderboard bounties and introduces Carl's clerical worship rules under Emberus.
+      detail: "concept: floor-rule | delivery: timeline-event-only-unestablished | Consecutive Top-10 floors multiply bounties (x2 on Floor 5, raising Carl's Rank 3 bounty to 800,000 gold); pledging worship to Emberus grants Burn immunity, Club Vanquisher access, and a 5-day boon in exchange for a daily blood drop, 5% gold tithe, no Hellik gear, no harming fellow worshippers, and mandatory church quests."
+    evidence:
+      - sourceId: src-fandom-leaderboard
+        locator:
+          book: 4
+        relationship: supports
+        confidence: confirmed
+      - sourceId: src-fandom-carl
+        locator:
+          book: 4
+        relationship: corroborates
+        confidence: confirmed
+      - sourceId: src-sparknotes-b4-plot
+        locator:
+          book: 4
+        relationship: corroborates
+        confidence: confirmed
+    unknowns:
+      - notification_delivery_unestablished
+  - id: F5-SPINE-001
+    domain: other
+    kind: event
+    claim:
+      summary: In Book 4 Chapters 1–10, Carl's party meets Juice Box, completes the second sponsorship round, defeats Ruckus, and learns Chris liberated the Water Quadrant.
+      detail: "concept: narrative-anchor | book: 4 | chapter: 9 | delivery: delivered-hud-notice | kind: floor | severity: success | After arriving in Bubble #543 (Ch. 1) and winning OIPAN sponsorship (Ch. 4–7), the party defeats borough boss Ruckus in Ch. 9, learns of the Gate of the Feral Gods, and receives system notice that Chris liberated the Water Quadrant."
+    evidence:
+      - sourceId: src-fandom-book4-chapters
+        locator:
+          book: 4
+          chapter: 9
+        relationship: supports
+        confidence: confirmed
+    unknowns:
+      - verbatim_notice_text_unrecorded
+  - id: F5-SPINE-002
+    domain: other
+    kind: event
+    claim:
+      summary: In Book 4 Chapters 11–19, Carl and Donut liberate the Air Quadrant (Ch. 16), kill Loita during an off-dungeon shoot, and undergo interrogation by Orren.
+      detail: "concept: narrative-anchor | book: 4 | chapter: 16 | delivery: timeline-event-only-unestablished | After crashing the Wasteland airship (Ch. 11–12) and exposing Maggie My puppeteering Chris (Ch. 13–14), Carl and Donut defeat Denise to liberate the Air Quadrant (Ch. 16) before Loita pulls them out for a Veriluxx shoot where exploding Robot Donut kills Loita (Ch. 18–19)."
+    evidence:
+      - sourceId: src-fandom-book4-chapters
+        locator:
+          book: 4
+          chapter: 16
+        relationship: supports
+        confidence: confirmed
+    dependencies:
+      - F5-SPINE-001
+      - F5-TIME-002
+    unknowns:
+      - notification_delivery_unestablished
+  - id: F5-SPINE-003
+    domain: other
+    kind: event
+    claim:
+      summary: In Book 4 Chapters 20–27, the party conquers the Land Quadrant Sandcastle, awakens Samantha, kills city boss Lusca (Ch. 27), and escapes via the Gate, unleashing a feral god.
+      detail: "concept: narrative-anchor | book: 4 | chapter: 27 | delivery: timeline-event-only-unestablished | The party defeats Ghazi and the Sand Ooze (Ch. 20–22), hires the awakened Lika doll head Samantha (Ch. 23–24), and dives to the Akula submarine where they kill Level 82 city boss Lusca (Ch. 27) and use the Gate to escape back to Pandinus, releasing a feral god."
+    evidence:
+      - sourceId: src-fandom-book4-chapters
+        locator:
+          book: 4
+          chapter: 27
+        relationship: supports
+        confidence: confirmed
+      - sourceId: src-sparknotes-b4-plot
+        locator:
+          book: 4
+        relationship: corroborates
+        confidence: confirmed
+    dependencies:
+      - F5-SPINE-002
+      - F5-RULE-002
+    unknowns:
+      - notification_delivery_unestablished
+  - id: F5-SPINE-004
+    domain: other
+    kind: event
+    claim:
+      summary: In Book 4 Chapters 28–34, Carl resolves the Emberus/Orthrus crisis, eliminates Maggie My, and floods Floor 9's Larracos before descending to Floor 6.
+      detail: "concept: narrative-anchor | book: 4 | chapter: 34 | delivery: timeline-event-only-unestablished | Carl pledges worship to Emberus to protect Orthrus, Morris dies electrocuting Quetzalcoatlus to pop Bubble #543, Carl kills Maggie My inside Chris, and Katia uses the real Gate to flood Floor 9's Larracos and smuggle Juice Box down before the party descends."
+    evidence:
+      - sourceId: src-fandom-book4-chapters
+        locator:
+          book: 4
+        relationship: supports
+        confidence: confirmed
+      - sourceId: src-book-lovers-b4
+        locator:
+          book: 4
+        relationship: corroborates
+        confidence: confirmed
+      - sourceId: src-sparknotes-b4-plot
+        locator:
+          book: 4
+        relationship: corroborates
+        confidence: confirmed
+    dependencies:
+      - F5-SPINE-003
+      - F5-RULE-002
+      - F5-RULE-003
+    unknowns:
+      - notification_delivery_unestablished
