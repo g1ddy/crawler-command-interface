@@ -20,7 +20,7 @@ This is structured evidence extraction, not CCI runtime modeling or semantic val
 3. **Structured telemetry & chronology in `claim.detail`:**
    - For `collapse-countdown`, explicitly include `remaining: <exact duration or bounded range>` and `precision: <exact|approximate|bounded>`.
    - For `floor-population`, explicitly include `survivingCrawlers: <integer or range>` and `precision: <exact|approximate|bounded>`.
-   - For `floor-boundary` and `narrative-anchor`, explicitly include `book: <3|4|5>` and `chapter: <number or unstated>` in both `evidence[].locator` and `claim.detail`.
+   - For `floor-boundary` and `narrative-anchor`, explicitly include `book: <3|4|5>` and `chapter: <number or unstated>` in `claim.detail`; in `evidence[].locator`, include `book` and a positive integer `chapter` only when known (omit `chapter` from `evidence[].locator` when unknown).
 4. **Keep transitions atomic:** Never merge floor entry, rule announcement, countdown reading, population reading, and stairwell descent into a single claim — emit separate claims with their own chapter anchors.
 5. **Verbatim online URLs mandatory:** Preserve exact source titles, URLs, source kinds/trust, locators, and qualifications supplied by Stage 1. Every emitted `sources` entry must include an exact, accessible URL copied unchanged from Stage 1 — never use guessed URLs, generic homepages, `example.com`, or fabricated book-only records. Omit any claim lacking a URL-backed source in Stage 1.
 6. **Source trust vs. claim confidence:** Keep source `trust` (`primary`, `corroborating`, `candidate`) independent of evidence `confidence` (`confirmed`, `corroborated`, `candidate`, `disputed`).
