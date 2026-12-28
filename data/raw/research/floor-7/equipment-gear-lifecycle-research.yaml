@@ -1,0 +1,24 @@
+schemaVersion: crawler-research/v1
+storyId: dcc
+floor: 7
+sources:
+  - id: src-fandom-carl-f7
+    kind: wiki
+    trust: corroborating
+    title: Carl/Floor 7 | Dungeon Crawler Carl Wiki | Fandom
+    url: https://dungeon-crawler-carl.fandom.com/wiki/Carl/Floor_7
+claims:
+  - id: F7-EQP-001
+    domain: equipment
+    kind: state
+    claim:
+      summary: "Floor 7 enforces a complete loadout freeze when Prepotente shatters the level, leaving Carl's equipped gear unchanged from Floor 6."
+      detail: "concept: equipment-lifecycle | owner: carl | inventoryHolder: none | equippedOn: carl | slot: unstated | delivery: timeline-event-only-unestablished | Prepotente breaks Floor 7 before the Great Race begins, forcing immediate descent to Floor 8; Carl performs zero equips, unequips, upgrades, or replacements on Floor 7."
+    evidence:
+      - sourceId: src-fandom-carl-f7
+        locator:
+          book: 5
+        relationship: supports
+        confidence: confirmed
+    unknowns:
+      - notification_delivery_unestablished

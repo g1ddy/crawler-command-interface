@@ -118,11 +118,14 @@ export function deriveCrawlerPresentation(
     state.causalProvenance.availableAttributePoints,
   );
   const availablePointsObservation = observations.attributes.availableAttributePoints;
-  // Action availability must follow the value the user is actually seeing. If the
-  // selected replay observation says 0, the live causal value must not re-enable
-  // an allocation control. Likewise, an unavailable displayed value is not enough
-  // evidence to offer a state-changing action.
-  const canAllocatePoints = availablePoints != null && availablePoints > 0;
+  // Action availability must follow both the displayed value and causal state.
+  // If the selected replay observation says 0, the live causal value must not
+  // re-enable allocation; conversely, an observation-only snapshot without a
+  // causal point balance cannot be mutated by AttributeModified commands.
+  const canAllocatePoints =
+    availablePoints != null &&
+    availablePoints > 0 &&
+    (crawler.availableAttributePoints ?? 0) > 0;
 
   const xpPercent =
     xp != null && maxXp != null && Number(maxXp) > 0

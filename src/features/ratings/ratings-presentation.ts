@@ -110,7 +110,7 @@ export function deriveRatingsPresentation({
     .filter(group => group.metrics.length > 0);
 
   return {
-    audienceBadgeLabel: `${isLive ? "LIVE AUDIENCE" : "REPLAY AUDIENCE"}${totalViewersFormatted ? ` ${totalViewersFormatted}` : ""}`,
+    audienceBadgeLabel: isLive ? "LIVE AUDIENCE" : "REPLAY AUDIENCE",
     totalViewersFormatted,
     groups,
     hasMetrics,

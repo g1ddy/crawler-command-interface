@@ -3414,6 +3414,61 @@
           "required": [
             "id",
             "type",
+            "petId",
+            "name",
+            "position",
+            "summary",
+            "evidence"
+          ],
+          "properties": {
+            "id": {
+              "$ref": "#/$defs/eventId"
+            },
+            "type": {
+              "const": "PetItemEquipped"
+            },
+            "petId": {
+              "$ref": "#/$defs/id"
+            },
+            "itemInstanceId": {
+              "$ref": "#/$defs/id"
+            },
+            "name": {
+              "type": "string",
+              "minLength": 1
+            },
+            "slot": {
+              "type": "string",
+              "minLength": 1
+            },
+            "position": {
+              "$ref": "#/$defs/position"
+            },
+            "summary": {
+              "type": "string",
+              "minLength": 1
+            },
+            "correlationId": {
+              "$ref": "#/$defs/id"
+            },
+            "causationId": {
+              "$ref": "#/$defs/id"
+            },
+            "evidence": {
+              "type": "array",
+              "minItems": 1,
+              "items": {
+                "$ref": "#/$defs/evidence"
+              }
+            }
+          }
+        },
+        {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "id",
+            "type",
             "position",
             "summary",
             "evidence"

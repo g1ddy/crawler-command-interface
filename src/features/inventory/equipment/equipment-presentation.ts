@@ -22,6 +22,7 @@ export const EQUIPMENT_SLOTS: readonly [EquipmentSlot, string, string][] = [
   ["RING", "💍", "Finger Ring"],
   ["WAIST", "▰", "Belt/Waistband"],
   ["LEGS", "╿", "Leg Armor"],
+  ["KNEES", "▥", "Knee Protection"],
   ["FEET", "▰", "Footwear/Boots"],
   ["SPECIAL", "✦", "Relic/Special"],
 ];

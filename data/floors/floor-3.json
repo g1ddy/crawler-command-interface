@@ -424,7 +424,8 @@
         "name": "Xistera",
         "category": "weapon",
         "persistent": true,
-        "description": "A Cesta Punta scoop weapon unlocked from Fan Boxes."
+        "description": "A Cesta Punta scoop weapon unlocked from Fan Boxes.",
+        "slot": "SPECIAL"
       },
       {
         "id": "item-acute-ears-potion",
@@ -471,6 +472,13 @@
         "slot": "NECK",
         "rarity": "celestial",
         "description": "A Celestial-tier cloak obtained by Quan Ch upon opening his Celestial Quest Box."
+      },
+      {
+        "id": "item-platinum-tyrant-box",
+        "name": "Platinum Tyrant's Box",
+        "category": "box",
+        "rarity": "legendary",
+        "description": "Awarded to Carl upon unlocking Ultimate Extreme Power! after inheriting the town Magistrate title on Floor 3."
       }
     ],
     "achievements": [
@@ -1169,7 +1177,8 @@
         "quantity": {
           "known": true,
           "value": 1
-        }
+        },
+        "owner": "donut"
       },
       "summary": "Princess Donut loots the Enchanted Anklet of the Fallen Oak from Grace Bautista's corpse.",
       "evidence": [
@@ -1182,19 +1191,19 @@
     },
     {
       "id": "evt-f3-big-top-tickets-looted",
-      "type": "ItemAcquired",
+      "type": "ItemQuantityChanged",
       "position": {
         "floor": 3,
         "book": 2,
         "chapter": 6
       },
-      "item": {
-        "instanceId": "inst-f3-big-top-tickets-looted",
-        "itemId": "item-big-top-ticket",
-        "quantity": {
-          "known": false
-        }
+      "itemInstanceId": "inst-f3-big-top-ticket",
+      "delta": 1,
+      "quantity": {
+        "known": false,
+        "minimum": 2
       },
+      "reason": "looted",
       "summary": "Carl loots additional Big Top Tickets from dead clown sentries.",
       "evidence": [
         {
@@ -1316,6 +1325,33 @@
       "order": 30
     },
     {
+      "id": "evt-f3-big-top-ticket-used",
+      "type": "ItemConsumed",
+      "position": {
+        "floor": 3,
+        "book": 2,
+        "chapter": 9
+      },
+      "itemInstanceId": "inst-f3-big-top-ticket",
+      "quantity": {
+        "known": true,
+        "value": 1
+      },
+      "outcome": "Carl spends 1 Big Top Ticket for safe-passage admission past Clammy the Clown into the Big Top.",
+      "summary": "Carl uses 1 Big Top Ticket to gain safe-passage admission past Clammy the Clown into the Big Top.",
+      "evidence": [
+        {
+          "sourceId": "src-abooklovers-summary",
+          "locator": {
+            "book": 2,
+            "chapter": 9
+          },
+          "confidence": "confirmed"
+        }
+      ],
+      "order": 31
+    },
+    {
       "id": "evt-f3-lottery-ticket-custard-consumed",
       "type": "NarrativeEvent",
       "position": {
@@ -1331,7 +1367,7 @@
         }
       ],
       "kind": "other",
-      "order": 31
+      "order": 32
     },
     {
       "id": "evt-f3-heather-custard-healed",
@@ -1353,7 +1389,7 @@
           "confidence": "confirmed"
         }
       ],
-      "order": 32
+      "order": 33
     },
     {
       "id": "evt-f3-wisp-armor-spell-granted",
@@ -1380,7 +1416,7 @@
           "confidence": "corroborated"
         }
       ],
-      "order": 33
+      "order": 34
     },
     {
       "id": "evt-f3-show-must-go-on-completed",
@@ -1414,7 +1450,7 @@
         "severity": "success",
         "title": "Quest Completed: The Show Must Go On"
       },
-      "order": 34
+      "order": 35
     },
     {
       "id": "evt-f3-vengeance-of-the-daughter",
@@ -1453,7 +1489,7 @@
           "confidence": "corroborated"
         }
       ],
-      "order": 35
+      "order": 36
     },
     {
       "id": "evt-f3-acute-ears-potion-acquired",
@@ -1479,7 +1515,30 @@
           "confidence": "corroborated"
         }
       ],
-      "order": 36
+      "order": 37
+    },
+    {
+      "id": "evt-f3-acute-ears-potion-consumed",
+      "type": "ItemConsumed",
+      "position": {
+        "floor": 3,
+        "book": 2,
+        "chapter": 13
+      },
+      "itemInstanceId": "inst-f3-acute-ears-potion",
+      "quantity": {
+        "known": true,
+        "value": 1
+      },
+      "outcome": "Donut consumes Skill Potion: Acute Ears (Level 3).",
+      "summary": "Princess Donut consumes Skill Potion: Acute Ears (Level 3).",
+      "evidence": [
+        {
+          "sourceId": "src-sparknotes-ch-56f65e74",
+          "confidence": "corroborated"
+        }
+      ],
+      "order": 38
     },
     {
       "id": "evt-f3-fang-caps-acquired",
@@ -1505,12 +1564,15 @@
           "confidence": "corroborated"
         }
       ],
-      "order": 37
+      "order": 39
     },
     {
       "id": "evt-f3-fang-caps-equipped",
-      "type": "NarrativeEvent",
-      "kind": "other",
+      "type": "PetItemEquipped",
+      "petId": "pet-mongo",
+      "itemInstanceId": "inst-f3-fang-caps",
+      "name": "Enchanted Fang Caps",
+      "slot": "Fangs",
       "position": {
         "floor": 3,
         "book": 2,
@@ -1523,7 +1585,27 @@
           "confidence": "corroborated"
         }
       ],
-      "order": 38
+      "order": 40
+    },
+    {
+      "id": "evt-f3-mongo-location-collar-equipped",
+      "type": "PetItemEquipped",
+      "petId": "pet-mongo",
+      "name": "Location Collar",
+      "slot": "Neck",
+      "position": {
+        "floor": 3,
+        "book": 2,
+        "chapter": 13
+      },
+      "summary": "Mongo wears a magical Location Collar on Floor 3 that keeps him visible on the party minimap.",
+      "evidence": [
+        {
+          "sourceId": "src-abooklovers-summary",
+          "confidence": "corroborated"
+        }
+      ],
+      "order": 41
     },
     {
       "id": "evt-f3-scroll-of-upgrade-acquired",
@@ -1548,7 +1630,7 @@
           "confidence": "corroborated"
         }
       ],
-      "order": 39
+      "order": 42
     },
     {
       "id": "evt-f3-casino-chip-acquired",
@@ -1573,7 +1655,7 @@
           "confidence": "corroborated"
         }
       ],
-      "order": 40
+      "order": 43
     },
     {
       "id": "evt-f3-scroll-of-upgrade-applied",
@@ -1592,7 +1674,7 @@
           "confidence": "corroborated"
         }
       ],
-      "order": 41
+      "order": 44
     },
     {
       "id": "evt-f3-achievement-one-quadrillion-views",
@@ -1627,7 +1709,7 @@
           "confidence": "confirmed"
         }
       ],
-      "order": 42
+      "order": 45
     },
     {
       "id": "evt-f3-fan-box-carl-awarded",
@@ -1670,7 +1752,7 @@
           "confidence": "confirmed"
         }
       ],
-      "order": 43
+      "order": 46
     },
     {
       "id": "evt-f3-fan-box-donut-awarded",
@@ -1706,7 +1788,7 @@
           "confidence": "confirmed"
         }
       ],
-      "order": 44
+      "order": 47
     },
     {
       "id": "evt-f3-medium-skyfowl-settlement-reached",
@@ -1727,7 +1809,7 @@
           "confidence": "corroborated"
         }
       ],
-      "order": 45
+      "order": 48
     },
     {
       "id": "evt-f3-magical-pet-carrier-acquired",
@@ -1756,7 +1838,7 @@
           "confidence": "confirmed"
         }
       ],
-      "order": 46
+      "order": 49
     },
     {
       "id": "evt-f3-desperado-club-reached",
@@ -1777,7 +1859,7 @@
           "confidence": "confirmed"
         }
       ],
-      "order": 47
+      "order": 50
     },
     {
       "id": "evt-f3-sex-workers-quest-triggered",
@@ -1807,7 +1889,7 @@
         "severity": "info",
         "title": "Quest Started: Sex Workers Who Fell from the Heavens"
       },
-      "order": 48
+      "order": 51
     },
     {
       "id": "evt-f3-fan-box-carl-unlocked",
@@ -1825,7 +1907,7 @@
         }
       ],
       "kind": "other",
-      "order": 49
+      "order": 52
     },
     {
       "id": "evt-f3-fan-box-donut-unlocked",
@@ -1843,7 +1925,7 @@
         }
       ],
       "kind": "other",
-      "order": 50
+      "order": 53
     },
     {
       "id": "evt-f3-fan-box-carl-opened",
@@ -1862,7 +1944,7 @@
           "confidence": "corroborated"
         }
       ],
-      "order": 51
+      "order": 54
     },
     {
       "id": "evt-f3-fan-box-donut-opened",
@@ -1881,7 +1963,7 @@
           "confidence": "corroborated"
         }
       ],
-      "order": 52
+      "order": 55
     },
     {
       "id": "evt-f3-picture-of-beatrice-acquired",
@@ -1907,7 +1989,7 @@
           "confidence": "corroborated"
         }
       ],
-      "order": 53
+      "order": 56
     },
     {
       "id": "evt-f3-xistera-acquired",
@@ -1932,7 +2014,26 @@
           "confidence": "corroborated"
         }
       ],
-      "order": 54
+      "order": 57
+    },
+    {
+      "id": "evt-f3-xistera-equipped",
+      "type": "ItemEquipped",
+      "position": {
+        "floor": 3,
+        "book": 2,
+        "chapter": 17
+      },
+      "itemInstanceId": "inst-f3-xistera",
+      "slot": "SPECIAL",
+      "summary": "Carl equips the Xistera on his right wrist/forearm beneath his War Gauntlet.",
+      "evidence": [
+        {
+          "sourceId": "src-abooklovers-summary",
+          "confidence": "corroborated"
+        }
+      ],
+      "order": 58
     },
     {
       "id": "evt-f3-danger-zone-appearance",
@@ -1963,7 +2064,7 @@
           "confidence": "confirmed"
         }
       ],
-      "order": 55
+      "order": 59
     },
     {
       "id": "evt-f3-katia-joined",
@@ -1984,7 +2085,7 @@
           "confidence": "confirmed"
         }
       ],
-      "order": 56
+      "order": 60
     },
     {
       "id": "evt-f3-magistrate-office-destroyed",
@@ -2005,7 +2106,7 @@
           "confidence": "confirmed"
         }
       ],
-      "order": 57
+      "order": 61
     },
     {
       "id": "evt-f3-achievement-ultimate-extreme-power",
@@ -2031,7 +2132,36 @@
         "kind": "achievement",
         "severity": "success"
       },
-      "order": 58
+      "order": 62
+    },
+    {
+      "id": "evt-f3-platinum-tyrant-box-awarded",
+      "type": "ItemAcquired",
+      "position": {
+        "floor": 3,
+        "book": 2,
+        "chapter": 22
+      },
+      "causationId": "evt-f3-achievement-ultimate-extreme-power",
+      "item": {
+        "instanceId": "inst-f3-platinum-tyrant-box",
+        "itemId": "item-platinum-tyrant-box",
+        "quantity": {
+          "known": true,
+          "value": 1
+        }
+      },
+      "summary": "Carl is awarded a Platinum Tyrant's Box upon unlocking Ultimate Extreme Power!.",
+      "evidence": [
+        {
+          "sourceId": "src-book-2",
+          "locator": {
+            "chapter": 22
+          },
+          "confidence": "confirmed"
+        }
+      ],
+      "order": 63
     },
     {
       "id": "evt-f3-sex-workers-quest-completed",
@@ -2068,7 +2198,7 @@
         "severity": "success",
         "title": "Quest Completed: Sex Workers Who Fell from the Heavens"
       },
-      "order": 59
+      "order": 64
     },
     {
       "id": "evt-f3-fools-who-broke-the-glass",
@@ -2098,7 +2228,7 @@
         "severity": "critical",
         "title": "Emergency Quest: Fools Who Broke the Glass"
       },
-      "order": 60
+      "order": 65
     },
     {
       "id": "evt-f3-chat-quest-unlocked",
@@ -2141,7 +2271,7 @@
           "confidence": "corroborated"
         }
       ],
-      "order": 61
+      "order": 66
     },
     {
       "id": "evt-f3-sepsis-crown-unequipped",
@@ -2159,7 +2289,7 @@
           "confidence": "corroborated"
         }
       ],
-      "order": 62
+      "order": 67
     },
     {
       "id": "evt-f3-doomsday-scenario-created",
@@ -2191,7 +2321,7 @@
           "confidence": "corroborated"
         }
       ],
-      "order": 63
+      "order": 68
     },
     {
       "id": "evt-f3-wild-magic-potions-autodrunk",
@@ -2209,7 +2339,7 @@
           "confidence": "corroborated"
         }
       ],
-      "order": 64
+      "order": 69
     },
     {
       "id": "evt-f3-remote-detonator-transferred-katia",
@@ -2227,7 +2357,7 @@
           "confidence": "corroborated"
         }
       ],
-      "order": 65
+      "order": 70
     },
     {
       "id": "evt-f3-broadcast-snapshot-pre-descent",
@@ -2258,7 +2388,7 @@
           "confidence": "corroborated"
         }
       ],
-      "order": 66
+      "order": 71
     },
     {
       "id": "evt-f3-floor-4-transition",
@@ -2279,7 +2409,7 @@
           "confidence": "corroborated"
         }
       ],
-      "order": 67
+      "order": 72
     },
     {
       "id": "evt-f3-odette-epilogue",
@@ -2300,7 +2430,7 @@
           "confidence": "corroborated"
         }
       ],
-      "order": 68
+      "order": 73
     },
     {
       "id": "evt-f3-fools-who-broke-the-glass-completed",
@@ -2338,7 +2468,7 @@
         "severity": "success",
         "title": "Quest Completed: Fools Who Broke the Glass"
       },
-      "order": 69
+      "order": 74
     },
     {
       "id": "evt-f3-achievement-bandit",
@@ -2364,7 +2494,7 @@
         "kind": "achievement",
         "severity": "success"
       },
-      "order": 70
+      "order": 75
     },
     {
       "id": "evt-f3-quest-boxes-upgraded-celestial",
@@ -2386,7 +2516,7 @@
           "confidence": "corroborated"
         }
       ],
-      "order": 71
+      "order": 76
     },
     {
       "id": "evt-f3-celestial-box-carl-acquired",
@@ -2404,7 +2534,7 @@
           "confidence": "corroborated"
         }
       ],
-      "order": 72
+      "order": 77
     },
     {
       "id": "evt-f3-celestial-box-quan-ch-acquired",
@@ -2422,7 +2552,7 @@
           "confidence": "confirmed"
         }
       ],
-      "order": 73
+      "order": 78
     },
     {
       "id": "evt-f3-celestial-box-quan-ch-opened",
@@ -2440,7 +2570,7 @@
           "confidence": "confirmed"
         }
       ],
-      "order": 74
+      "order": 79
     },
     {
       "id": "evt-f3-celestial-boxes-vetoed",
@@ -2458,7 +2588,7 @@
           "confidence": "corroborated"
         }
       ],
-      "order": 75
+      "order": 80
     },
     {
       "id": "evt-f3-carl-level-27",
@@ -2476,7 +2606,7 @@
           "confidence": "confirmed"
         }
       ],
-      "order": 76
+      "order": 81
     }
   ]
 }

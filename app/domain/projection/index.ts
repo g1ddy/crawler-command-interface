@@ -49,6 +49,7 @@ import {
   applyPetBonded,
   applyPetClassificationChanged,
   applyPetHostilityChanged,
+  applyPetItemEquipped,
 } from './pets.ts';
 import { applyQuestUpdated } from './quests.ts';
 import { applyBroadcastUpdated } from './broadcast.ts';
@@ -102,6 +103,7 @@ const eventReducers: Record<ProjectedEventType, EventReducer> = {
   PetHostilityChanged: (state, event) => applyPetHostilityChanged(state, event),
   PetBonded: (state, event) => applyPetBonded(state, event),
   PetClassificationChanged: (state, event) => applyPetClassificationChanged(state, event),
+  PetItemEquipped: (state, event, sequence) => applyPetItemEquipped(state, event, sequence),
   QuestUpdated: (state, event) => applyQuestUpdated(state, event),
   BroadcastUpdated: (state, event) => applyBroadcastUpdated(state, event),
   ConditionChanged: (state, event, sequence) => applyConditionChanged(state, event, sequence),

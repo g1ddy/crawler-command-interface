@@ -70,18 +70,22 @@ test("Pet and Party domains remain strictly independent", () => {
   assert.equal(memberIds.includes("pet-mongo"), false, "Mongo must never be added to Party roster");
 });
 
-test("Pet navigation capability gates on bonded pet state", () => {
+test("Pet navigation capability gates on pet acquisition and remains unlocked after bonding", () => {
   const compiledTimeline = compileRawFloorFiles(loadAllRawFloorDocuments());
   const acquiredEvent = compiledTimeline.events.find((e) => e.id === "evt-f2-mongo-acquired");
   const bondedEvent = compiledTimeline.events.find((e) => e.id === "evt-f2-mongo-bonded");
 
+  const stateBeforeAcquisition = projectState(compiledTimeline, acquiredEvent.sequence - 1);
+  const capsBeforeAcquisition = evaluateCanonCapabilities({ state: stateBeforeAcquisition, observations: { broadcast: {} }, events: compiledTimeline.events, sequence: acquiredEvent.sequence - 1 });
+  assert.equal(capsBeforeAcquisition.pet, false, "Pet navigation must remain disabled prior to acquisition");
+
   const stateAtAcquisition = projectState(compiledTimeline, acquiredEvent.sequence);
   const capsAcquisition = evaluateCanonCapabilities({ state: stateAtAcquisition, observations: { broadcast: {} }, events: compiledTimeline.events, sequence: acquiredEvent.sequence });
-  assert.equal(capsAcquisition.pet, false, "Pet navigation must remain disabled prior to bonding");
+  assert.equal(capsAcquisition.pet, true, "Pet navigation unlocks on PetAcquired to surface unbonded mob state");
 
   const stateAtBonded = projectState(compiledTimeline, bondedEvent.sequence);
   const capsBonded = evaluateCanonCapabilities({ state: stateAtBonded, observations: { broadcast: {} }, events: compiledTimeline.events, sequence: bondedEvent.sequence });
-  assert.equal(capsBonded.pet, true, "Pet navigation must unlock after a pet is bonded");
+  assert.equal(capsBonded.pet, true, "Pet navigation remains unlocked after a pet is bonded");
 });
 
 test("Pet state reducers correctly handle acquisition, hostility, bonding, and classification changes", () => {

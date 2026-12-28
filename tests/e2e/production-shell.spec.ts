@@ -13,7 +13,7 @@ test.beforeEach(async ({ page }) => {
   await page.goto("/crawler-command-interface/");
 });
 
-for (const [domain, eventType] of [["PARTY", "PartyFormed"], ["PET", "PetBonded"], ["MESSAGES", "ChatChannelUnlocked"]]) {
+for (const [domain, eventType] of [["PARTY", "PartyFormed"], ["PET", "PetAcquired"], ["MESSAGES", "ChatChannelUnlocked"]]) {
   test(`${domain} enters at its sourced boundary and falls back without losing replay`, async ({ page }) => {
     await enterReplayByScrubbing(page);
     const slider = page.getByRole("slider", { name: "Selected timeline sequence" });

@@ -1,0 +1,56 @@
+schemaVersion: crawler-modeling/v1
+decisions:
+  - claimId: F1-EQP-001
+    disposition: promote
+    target:
+      domain: equipment
+      concept: ItemEquipped
+    rationale: "Already authored as evt-f1-toe-ring-equipped (FEET, Ch. 6)."
+  - claimId: F1-EQP-002
+    disposition: promote
+    target:
+      domain: equipment
+      concept: ItemEquipped
+    rationale: "Promoted as evt-f1-trollskin-shirt-equipped (TORSO, Ch. 6)."
+  - claimId: F1-EQP-003
+    disposition: promote
+    target:
+      domain: equipment
+      concept: ItemEquipped
+    rationale: "Promoted as evt-f1-nightgaunt-cloak-equipped (NECK, Ch. 6)."
+  - claimId: F1-EQP-004
+    disposition: promote
+    target:
+      domain: equipment
+      concept: ItemEquipped
+    rationale: "Promoted as evt-f1-silver-ring-plus-1-con-equipped (RING, Ch. 9)."
+  - claimId: F1-EQP-005
+    disposition: promote
+    target:
+      domain: equipment
+      concept: ItemEquipped
+    rationale: "Promoted as evt-f1-shade-gnoll-kneepads-equipped (KNEES, Ch. 12)."
+  - claimId: F1-EQP-006
+    disposition: promote
+    target:
+      domain: equipment
+      concept: ItemEquipped
+    rationale: "Promoted as evt-f1-silver-ring-plus-2-con-equipped (RING, Ch. 19)."
+  - claimId: F1-EQP-007
+    disposition: promote
+    target:
+      domain: equipment
+      concept: ItemEquipped
+    rationale: "Promoted as evt-f1-war-gauntlet-equipped (WRISTS, Ch. 25)."
+  - claimId: F1-EQP-008
+    disposition: ledger_only
+    rationale: "Retained in Floor 1 equipment-gear-lifecycle research ledger as canon provenance without duplicating or over-specifying runtime events."
+  - claimId: F1-CONS-001
+    disposition: ledger_only
+    rationale: "Retained in Floor 1 equipment-gear-lifecycle research ledger as canon provenance without duplicating or over-specifying runtime events."
+  - claimId: F1-CONS-002
+    disposition: ledger_only
+    rationale: "Retained in Floor 1 equipment-gear-lifecycle research ledger as canon provenance without duplicating or over-specifying runtime events."
+  - claimId: F1-CONS-003
+    disposition: ledger_only
+    rationale: "Retained in Floor 1 equipment-gear-lifecycle research ledger as canon provenance without duplicating or over-specifying runtime events."

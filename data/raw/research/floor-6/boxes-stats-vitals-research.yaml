@@ -1,0 +1,603 @@
+schemaVersion: crawler-research/v1
+storyId: dcc
+floor: 6
+sources:
+  - id: src-fandom-sixth-floor
+    kind: wiki
+    trust: corroborating
+    title: Sixth Floor | Dungeon Crawler Carl Wiki
+    url: https://dungeon-crawler-carl.fandom.com/wiki/Sixth_Floor
+  - id: src-fandom-loot-boxes
+    kind: wiki
+    trust: corroborating
+    title: Loot Boxes | Dungeon Crawler Carl Wiki
+    url: https://dungeon-crawler-carl.fandom.com/wiki/Loot_Boxes
+  - id: src-fandom-lucky-bastard-box
+    kind: wiki
+    trust: corroborating
+    title: Lucky Bastard Box | Dungeon Crawler Carl Wiki
+    url: https://dungeon-crawler-carl.fandom.com/wiki/Lucky_Bastard_Box
+  - id: src-fandom-cat-f6
+    kind: wiki
+    trust: corroborating
+    title: Category:Floor 6 | Dungeon Crawler Carl Wiki
+    url: https://dungeon-crawler-carl.fandom.com/wiki/Category:Floor_6
+  - id: src-fandom-royal-palace
+    kind: wiki
+    trust: corroborating
+    title: Royal Palace of Princess Donut | Dungeon Crawler Carl Wiki
+    url: https://dungeon-crawler-carl.fandom.com/wiki/Royal_Palace_of_Princess_Donut
+  - id: src-fandom-fireball-box
+    kind: wiki
+    trust: corroborating
+    title: Did You Really Just Cast Fireball in a Room this Small Box | Dungeon Crawler Carl Wiki
+    url: https://dungeon-crawler-carl.fandom.com/wiki/Did_You_Really_Just_Cast_Fireball_in_a_Room_this_Small_Box
+  - id: src-abld-quick-ref
+    kind: fan-compendium
+    trust: corroborating
+    title: Dungeon Crawler Carl Quick Reference Guide
+    url: https://www.abookloversdigest.com/post/dungeon-crawler-carl-quick-reference-guide
+  - id: src-fandom-comp-anarchist
+    kind: wiki
+    trust: corroborating
+    title: Compensated Anarchist Class | Dungeon Crawler Carl Wiki
+    url: https://dungeon-crawler-carl.fandom.com/wiki/Compensated_Anarchist_Class
+  - id: src-fandom-carl
+    kind: wiki
+    trust: corroborating
+    title: Carl | Dungeon Crawler Carl Wiki
+    url: https://dungeon-crawler-carl.fandom.com/wiki/Carl
+  - id: src-fandom-carl-f6
+    kind: wiki
+    trust: corroborating
+    title: Carl/Floor 6 | Dungeon Crawler Carl Wiki
+    url: https://dungeon-crawler-carl.fandom.com/wiki/Carl/Floor_6
+  - id: src-fandom-book5-summaries
+    kind: wiki
+    trust: corroborating
+    title: Book 5 Chapter Summaries | Dungeon Crawler Carl Wiki
+    url: https://dungeon-crawler-carl.fandom.com/wiki/Book_5_Chapter_Summaries
+  - id: src-fandom-former-child-actor
+    kind: wiki
+    trust: corroborating
+    title: Former Child Actor Class | Dungeon Crawler Carl Wiki
+    url: https://dungeon-crawler-carl.fandom.com/wiki/Former_Child_Actor_Class
+  - id: src-fandom-enhanced-growth
+    kind: wiki
+    trust: corroborating
+    title: Enhanced Growth Buff | Dungeon Crawler Carl Wiki
+    url: https://dungeon-crawler-carl.fandom.com/wiki/Enhanced_Growth_Buff
+claims:
+  - id: F6-BOX-001
+    domain: inventory
+    kind: event
+    claim:
+      summary: "Carl is awarded a Gold Junkie's Box on Floor 6 upon unlocking You Crossed a Line You Didn't Even Know Was There."
+      detail: "concept: box-award | recipient: carl | inventoryHolder: carl | boxName: Gold Junkie's Box | triggeredBy: achievement:You Crossed a Line You Didn't Even Know Was There | delivery: delivered-hud-notice | kind: reward | severity: success | verbatimText: unrecorded | Awarded on Floor 6 for using an artifact of Divine Suffering."
+    evidence:
+      - sourceId: src-fandom-sixth-floor
+        locator:
+          book: 5
+        relationship: supports
+        confidence: confirmed
+    unknowns:
+      - award_chapter_unrecorded
+      - opening_chapter_unrecorded
+      - contents_unrecorded
+      - verbatim_notice_text_unrecorded
+  - id: F6-BOX-002
+    domain: inventory
+    kind: event
+    claim:
+      summary: Carl is awarded a Gold Hunter-Killer Box on Floor 6 upon unlocking Hand that Claws the Master.
+      detail: "concept: box-award | recipient: carl | inventoryHolder: carl | boxName: Gold Hunter-Killer Box | triggeredBy: achievement:Hand that Claws the Master | delivery: delivered-hud-notice | kind: reward | severity: success | verbatimText: unrecorded | Awarded on Floor 6 for permanently killing a non-crawler biological."
+    evidence:
+      - sourceId: src-fandom-sixth-floor
+        locator:
+          book: 5
+        relationship: supports
+        confidence: confirmed
+    unknowns:
+      - award_chapter_unrecorded
+      - opening_chapter_unrecorded
+      - contents_unrecorded
+      - verbatim_notice_text_unrecorded
+  - id: F6-BOX-003
+    domain: inventory
+    kind: event
+    claim:
+      summary: "Carl is awarded a Platinum Asshole's Box on Floor 6 upon unlocking Mass Casualty Event for causing more than 250 non-mob casualties."
+      detail: "concept: box-award | recipient: carl | inventoryHolder: carl | boxName: Platinum Asshole's Box | triggeredBy: achievement:Mass Casualty Event | delivery: delivered-hud-notice | kind: reward | severity: success | verbatimText: unrecorded | Awarded on Floor 6."
+    evidence:
+      - sourceId: src-fandom-sixth-floor
+        locator:
+          book: 5
+        relationship: supports
+        confidence: confirmed
+    unknowns:
+      - award_chapter_unrecorded
+      - opening_chapter_unrecorded
+      - contents_unrecorded
+      - verbatim_notice_text_unrecorded
+  - id: F6-BOX-004
+    domain: inventory
+    kind: event
+    claim:
+      summary: Carl is awarded a Gold Trapmaster Box on Floor 6 upon unlocking Insurgent for killing a target with an explosive trap.
+      detail: "concept: box-award | recipient: carl | inventoryHolder: carl | boxName: Gold Trapmaster Box | triggeredBy: achievement:Insurgent | delivery: delivered-hud-notice | kind: reward | severity: success | verbatimText: unrecorded | Awarded on Floor 6."
+    evidence:
+      - sourceId: src-fandom-sixth-floor
+        locator:
+          book: 5
+        relationship: supports
+        confidence: confirmed
+    unknowns:
+      - award_chapter_unrecorded
+      - opening_chapter_unrecorded
+      - contents_unrecorded
+      - verbatim_notice_text_unrecorded
+  - id: F6-BOX-005
+    domain: inventory
+    kind: event
+    claim:
+      summary: Carl is awarded a Platinum Fan Box on Floor 6 upon unlocking Double-Billed for being among the first five crawlers on two shows at once.
+      detail: "concept: box-award | recipient: carl | inventoryHolder: carl | boxName: Platinum Fan Box | triggeredBy: achievement:Double-Billed | delivery: delivered-hud-notice | kind: reward | severity: success | verbatimText: unrecorded | Donut co-recipient status unconfirmed; subject to standard 30-hour Fan Box voting lock."
+    evidence:
+      - sourceId: src-fandom-sixth-floor
+        locator:
+          book: 5
+        relationship: supports
+        confidence: confirmed
+      - sourceId: src-fandom-loot-boxes
+        locator:
+          book: 5
+        relationship: corroborates
+        confidence: confirmed
+    unknowns:
+      - award_chapter_unrecorded
+      - unlock_chapter_unrecorded
+      - opening_chapter_unrecorded
+      - contents_unrecorded
+      - verbatim_notice_text_unrecorded
+  - id: F6-BOX-006
+    domain: inventory
+    kind: event
+    claim:
+      summary: Carl is awarded a Silver Lucky Bastard Box on Floor 6 upon unlocking Bisected after teleporting into a solid object returning to Alucarda.
+      detail: "concept: box-award | recipient: carl | inventoryHolder: carl | boxName: Silver Lucky Bastard Box | triggeredBy: achievement:Bisected | delivery: delivered-hud-notice | kind: reward | severity: success | verbatimText: unrecorded | Awarded on Floor 6."
+    evidence:
+      - sourceId: src-fandom-sixth-floor
+        locator:
+          book: 5
+        relationship: supports
+        confidence: confirmed
+      - sourceId: src-fandom-lucky-bastard-box
+        locator:
+          book: 5
+        relationship: corroborates
+        confidence: confirmed
+    unknowns:
+      - award_chapter_unrecorded
+      - opening_chapter_unrecorded
+      - verbatim_notice_text_unrecorded
+  - id: F6-BOX-007
+    domain: inventory
+    kind: event
+    claim:
+      summary: "Carl's Floor 6 Silver Lucky Bastard Box yields several Invisibility Potions and a hammer-attack cloak that Carl gives to Firas."
+      detail: "concept: box-contents | recipient: carl | inventoryHolder: carl | boxName: Silver Lucky Bastard Box | delivery: timeline-event-only-unestablished | Contents: several Invisibility Potions plus a hammer-attack cloak (unwearable by Carl, given to Firas); opened on Floor 6."
+    evidence:
+      - sourceId: src-fandom-lucky-bastard-box
+        locator:
+          book: 5
+        relationship: supports
+        confidence: confirmed
+    dependencies:
+      - F6-BOX-006
+    unknowns:
+      - opening_chapter_unrecorded
+      - notification_delivery_unestablished
+  - id: F6-BOX-008
+    domain: inventory
+    kind: event
+    claim:
+      summary: Carl is awarded a Gold Apostate Box on Floor 6 upon unlocking Temple Defiler for defiling a temple shrine.
+      detail: "concept: box-award | recipient: carl | inventoryHolder: carl | boxName: Gold Apostate Box | triggeredBy: achievement:Temple Defiler | delivery: delivered-hud-notice | kind: reward | severity: success | verbatimText: unrecorded | Awarded on Floor 6."
+    evidence:
+      - sourceId: src-fandom-sixth-floor
+        locator:
+          book: 5
+        relationship: supports
+        confidence: confirmed
+    unknowns:
+      - award_chapter_unrecorded
+      - opening_chapter_unrecorded
+      - contents_unrecorded
+      - verbatim_notice_text_unrecorded
+  - id: F6-BOX-009
+    domain: inventory
+    kind: event
+    claim:
+      summary: "Carl is awarded a Gold Ranged Weapon Box on Floor 6 upon unlocking That's Not How You Use Arrows, Dumbass."
+      detail: "concept: box-award | recipient: carl | inventoryHolder: carl | boxName: Gold Ranged Weapon Box | triggeredBy: achievement:That's Not How You Use Arrows, Dumbass | delivery: delivered-hud-notice | kind: reward | severity: success | verbatimText: unrecorded | Awarded on Floor 6 for stabbing someone with an arrow."
+    evidence:
+      - sourceId: src-fandom-sixth-floor
+        locator:
+          book: 5
+        relationship: supports
+        confidence: corroborated
+      - sourceId: src-fandom-cat-f6
+        locator:
+          book: 5
+        relationship: corroborates
+        confidence: corroborated
+    unknowns:
+      - award_chapter_unrecorded
+      - opening_chapter_unrecorded
+      - contents_unrecorded
+      - verbatim_notice_text_unrecorded
+  - id: F6-BOX-010
+    domain: inventory
+    kind: event
+    claim:
+      summary: Carl is awarded a Gold Spicy Box on Floor 6 upon unlocking This Little Piggy Made a Boom Boom! for deploying a bomb with his foot.
+      detail: "concept: box-award | recipient: carl | inventoryHolder: carl | boxName: Gold Spicy Box | triggeredBy: achievement:This Little Piggy Made a Boom Boom! | delivery: delivered-hud-notice | kind: reward | severity: success | verbatimText: unrecorded | Awarded on Floor 6."
+    evidence:
+      - sourceId: src-fandom-sixth-floor
+        locator:
+          book: 5
+        relationship: supports
+        confidence: confirmed
+    unknowns:
+      - award_chapter_unrecorded
+      - opening_chapter_unrecorded
+      - contents_unrecorded
+      - verbatim_notice_text_unrecorded
+  - id: F6-BOX-011
+    domain: inventory
+    kind: event
+    claim:
+      summary: "Carl (or the party) is awarded a Silver Siege Master Box on Floor 6 upon unlocking B'sieging for using siege equipment to attack a boss from afar."
+      detail: "concept: box-award | recipient: carl | inventoryHolder: carl | boxName: Silver Siege Master Box | triggeredBy: achievement:B'sieging | delivery: delivered-hud-notice | kind: reward | severity: success | verbatimText: unrecorded | Awarded on Floor 6."
+    evidence:
+      - sourceId: src-fandom-sixth-floor
+        locator:
+          book: 5
+        relationship: supports
+        confidence: corroborated
+    unknowns:
+      - award_chapter_unrecorded
+      - opening_chapter_unrecorded
+      - contents_unrecorded
+      - verbatim_notice_text_unrecorded
+  - id: F6-BOX-012
+    domain: inventory
+    kind: event
+    claim:
+      summary: Princess Donut is awarded a Platinum Did You Really Just Cast Fireball in a Room this Small Box on Floor 6 for casting Fireball inside a small tavern at Lucia Mar.
+      detail: "concept: box-award | recipient: donut | inventoryHolder: donut | boxName: Platinum Did You Really Just Cast Fireball in a Room this Small Box | triggeredBy: achievement:Unnamed (casting Fireball inside a small tavern at Lucia Mar) | delivery: non-carl-recipient | Awarded on Floor 6."
+    evidence:
+      - sourceId: src-fandom-royal-palace
+        locator:
+          book: 5
+        relationship: supports
+        confidence: confirmed
+      - sourceId: src-fandom-fireball-box
+        locator:
+          book: 5
+        relationship: corroborates
+        confidence: confirmed
+    unknowns:
+      - award_chapter_unrecorded
+      - opening_chapter_unrecorded
+  - id: F6-BOX-013
+    domain: inventory
+    kind: event
+    claim:
+      summary: "Princess Donut's Platinum Did You Really Just Cast Fireball in a Room this Small Box yields the Vocal Coach Training Room (holographic coach Lover Illiana) and has a corroborated link to the Enchanted Obsidian Bracelet of the Raggle Rouser."
+      detail: "concept: box-contents | recipient: donut | inventoryHolder: donut | boxName: Platinum Did You Really Just Cast Fireball in a Room this Small Box | delivery: non-carl-recipient | Confirmed contents: Vocal Coach Training Room (Lover Illiana); corroborated link: Enchanted Obsidian Bracelet of the Raggle Rouser (+10 CON, +5 DEX, +15% Fire res, Fireball); opened on Floor 6."
+    evidence:
+      - sourceId: src-fandom-royal-palace
+        locator:
+          book: 5
+        relationship: supports
+        confidence: confirmed
+      - sourceId: src-abld-quick-ref
+        locator:
+          book: 5
+        relationship: corroborates
+        confidence: corroborated
+        note: Links the Enchanted Obsidian Bracelet of the Raggle Rouser.
+    dependencies:
+      - F6-BOX-012
+    unknowns:
+      - opening_chapter_unrecorded
+  - id: F6-BOX-014
+    domain: inventory
+    kind: event
+    claim:
+      summary: Carl is awarded a Gold Benefactor Box on Floor 6 from The Plenty or The Apothecary as part of a coordinated pair with Donut.
+      detail: "concept: box-award | recipient: carl | inventoryHolder: carl | boxName: Gold Benefactor Box (Coordinated Pair) | triggeredBy: sponsor:The Plenty or The Apothecary | delivery: timeline-event-only-unestablished | Awarded on Floor 6."
+    evidence:
+      - sourceId: src-fandom-loot-boxes
+        locator:
+          book: 5
+        relationship: supports
+        confidence: confirmed
+    unknowns:
+      - award_chapter_unrecorded
+      - opening_chapter_unrecorded
+      - notification_delivery_unestablished
+  - id: F6-BOX-015
+    domain: inventory
+    kind: event
+    claim:
+      summary: "Carl's Floor 6 coordinated Gold Benefactor Box yields an item with vampire/werewolf protection and +25% undead damage (corroborated match: Medium Upgrade Patch)."
+      detail: "concept: box-contents | recipient: carl | inventoryHolder: carl | boxName: Gold Benefactor Box (Coordinated Pair) | delivery: timeline-event-only-unestablished | Contents: item with vampire/werewolf protection and +25% undead damage (corroborated match: Medium Upgrade Patch); opened on Floor 6."
+    evidence:
+      - sourceId: src-fandom-loot-boxes
+        locator:
+          book: 5
+        relationship: supports
+        confidence: confirmed
+      - sourceId: src-abld-quick-ref
+        locator:
+          book: 5
+        relationship: corroborates
+        confidence: corroborated
+    dependencies:
+      - F6-BOX-014
+    unknowns:
+      - opening_chapter_unrecorded
+      - notification_delivery_unestablished
+  - id: F6-BOX-016
+    domain: inventory
+    kind: event
+    claim:
+      summary: Princess Donut is awarded a Gold Benefactor Box on Floor 6 from The Plenty or The Apothecary as part of a coordinated pair with Carl.
+      detail: "concept: box-award | recipient: donut | inventoryHolder: donut | boxName: Gold Benefactor Box (Coordinated Pair) | triggeredBy: sponsor:The Plenty or The Apothecary | delivery: non-carl-recipient | Awarded on Floor 6."
+    evidence:
+      - sourceId: src-fandom-loot-boxes
+        locator:
+          book: 5
+        relationship: supports
+        confidence: confirmed
+    unknowns:
+      - award_chapter_unrecorded
+      - opening_chapter_unrecorded
+  - id: F6-BOX-017
+    domain: inventory
+    kind: event
+    claim:
+      summary: "Princess Donut's Floor 6 coordinated Gold Benefactor Box yields a matching-effect item (corroborated match: Enchanted Silver Bracelet of the Absolar)."
+      detail: "concept: box-contents | recipient: donut | inventoryHolder: donut | boxName: Gold Benefactor Box (Coordinated Pair) | delivery: non-carl-recipient | Contents: matching-effect item (corroborated match: Enchanted Silver Bracelet of the Absolar); opened on Floor 6."
+    evidence:
+      - sourceId: src-fandom-loot-boxes
+        locator:
+          book: 5
+        relationship: supports
+        confidence: confirmed
+      - sourceId: src-abld-quick-ref
+        locator:
+          book: 5
+        relationship: corroborates
+        confidence: corroborated
+    dependencies:
+      - F6-BOX-016
+    unknowns:
+      - opening_chapter_unrecorded
+  - id: F6-BOX-018
+    domain: inventory
+    kind: event
+    claim:
+      summary: Carl is awarded a Benefactor Box of unrecorded tier from OIPAN on Floor 6.
+      detail: "concept: box-award | recipient: carl | inventoryHolder: carl | boxName: Benefactor Box (OIPAN #3, tier unrecorded) | triggeredBy: sponsor:OIPAN | delivery: timeline-event-only-unestablished | Awarded on Floor 6."
+    evidence:
+      - sourceId: src-fandom-loot-boxes
+        locator:
+          book: 5
+        relationship: supports
+        confidence: confirmed
+    unknowns:
+      - award_chapter_unrecorded
+      - box_tier_unrecorded
+      - opening_chapter_unrecorded
+      - notification_delivery_unestablished
+  - id: F6-BOX-019
+    domain: inventory
+    kind: event
+    claim:
+      summary: "Carl's Floor 6 OIPAN Benefactor Box yields a Pawna's Cries potion and a coded sponsor note reading \"Save the toraline\"."
+      detail: "concept: box-contents | recipient: carl | inventoryHolder: carl | boxName: Benefactor Box (OIPAN #3) | delivery: timeline-event-only-unestablished | Contents: Pawna's Cries potion plus coded box-attached sponsor note 'Save the toraline' (secret instruction to give the potion to Donut); opened on Floor 6."
+    evidence:
+      - sourceId: src-fandom-loot-boxes
+        locator:
+          book: 5
+        relationship: supports
+        confidence: confirmed
+    dependencies:
+      - F6-BOX-018
+    unknowns:
+      - opening_chapter_unrecorded
+      - notification_delivery_unestablished
+  - id: F6-BOX-020
+    domain: inventory
+    kind: event
+    claim:
+      summary: Imani and Dimitri receive Floor 6 Benefactor Boxes under secret sponsor coordination containing items intended for Princess Donut.
+      detail: "concept: box-award | recipient: other:Imani and Dimitri | inventoryHolder: other:Imani and Dimitri | boxName: Benefactor Boxes (tier unrecorded) | triggeredBy: sponsor:Secret coordination intending items for Donut | delivery: non-carl-recipient | Held and opened by Imani and Dimitri on Floor 6, not by Donut directly."
+    evidence:
+      - sourceId: src-fandom-loot-boxes
+        locator:
+          book: 5
+        relationship: supports
+        confidence: confirmed
+      - sourceId: src-abld-quick-ref
+        locator:
+          book: 5
+        relationship: corroborates
+        confidence: confirmed
+    unknowns:
+      - award_chapter_unrecorded
+      - box_tier_unrecorded
+      - opening_chapter_unrecorded
+  - id: F6-BOX-021
+    domain: inventory
+    kind: event
+    claim:
+      summary: "Imani's and Dimitri's Floor 6 Benefactor Boxes yield the Enchanted Hammer of Fast Forward and Enchanted Stick of Cascadia's Screams, which they gift to Donut."
+      detail: "concept: box-contents | recipient: other:Imani and Dimitri | inventoryHolder: other:Imani and Dimitri | boxName: Benefactor Boxes | delivery: non-carl-recipient | Contents: Enchanted Hammer of Fast Forward (via Imani) and Enchanted Stick of Cascadia's Screams (via Dimitri), subsequently gifted to Donut."
+    evidence:
+      - sourceId: src-abld-quick-ref
+        locator:
+          book: 5
+        relationship: supports
+        confidence: confirmed
+    dependencies:
+      - F6-BOX-020
+    unknowns:
+      - opening_chapter_unrecorded
+  - id: F6-BOX-022
+    domain: inventory
+    kind: event
+    claim:
+      summary: "Carl is awarded a Legendary Hunter Champion Box late on Floor 6 upon unlocking Scourge for collecting the most hunter hands by the start of the Butcher's Masquerade."
+      detail: "concept: box-award | recipient: carl | inventoryHolder: carl | boxName: Legendary Hunter Champion Box | triggeredBy: achievement:Scourge | delivery: delivered-hud-notice | kind: reward | severity: success | verbatimText: unrecorded | Remains unopened through the end of Floor 7."
+    evidence:
+      - sourceId: src-fandom-sixth-floor
+        locator:
+          book: 5
+        relationship: supports
+        confidence: confirmed
+    unknowns:
+      - award_chapter_unrecorded
+      - unopened_through_floor_7
+      - verbatim_notice_text_unrecorded
+  - id: F6-BOX-023
+    domain: inventory
+    kind: event
+    claim:
+      summary: Carl is awarded a Platinum Apostate Box late on Floor 6 upon unlocking Marked for Life for surviving after a god who marked him for death entered the realm.
+      detail: "concept: box-award | recipient: carl | inventoryHolder: carl | boxName: Platinum Apostate Box | triggeredBy: achievement:Marked for Life | delivery: delivered-hud-notice | kind: reward | severity: success | verbatimText: unrecorded | Remains unopened through the end of Floor 7."
+    evidence:
+      - sourceId: src-fandom-sixth-floor
+        locator:
+          book: 5
+        relationship: supports
+        confidence: confirmed
+    unknowns:
+      - award_chapter_unrecorded
+      - unopened_through_floor_7
+      - verbatim_notice_text_unrecorded
+  - id: F6-BOX-024
+    domain: inventory
+    kind: event
+    claim:
+      summary: Carl is awarded a Celestial Predator Box at the end of Floor 6 upon unlocking Apex Predator for killing the most Hunters including the very last one.
+      detail: "concept: box-award | recipient: carl | inventoryHolder: carl | boxName: Celestial Predator Box | triggeredBy: achievement:Apex Predator | delivery: delivered-hud-notice | kind: reward | severity: success | verbatimText: unrecorded | Carl's first retained Celestial box; remains unopened through the end of Floor 7."
+    evidence:
+      - sourceId: src-fandom-sixth-floor
+        locator:
+          book: 5
+        relationship: supports
+        confidence: confirmed
+      - sourceId: src-fandom-loot-boxes
+        locator:
+          book: 5
+        relationship: corroborates
+        confidence: confirmed
+    unknowns:
+      - award_chapter_unrecorded
+      - unopened_through_floor_7
+      - verbatim_notice_text_unrecorded
+  - id: F6-BOX-025
+    domain: inventory
+    kind: event
+    claim:
+      summary: Carl is awarded a Platinum Guy Box (exact adjective obfuscated in wiki text) at the end of Floor 6 upon unlocking Ménage à Quatro for surviving a four-way boss battle.
+      detail: "concept: box-award | recipient: carl | inventoryHolder: carl | boxName: Platinum [Unverified Adjective] Guy Box | triggeredBy: achievement:Ménage à Quatro | delivery: delivered-hud-notice | kind: reward | severity: success | verbatimText: unrecorded | Remains unopened through the end of Floor 7."
+    evidence:
+      - sourceId: src-fandom-sixth-floor
+        locator:
+          book: 5
+        relationship: supports
+        confidence: confirmed
+        note: "Wiki text obfuscates the adjective as 'Zcrj'; exact adjective unverified."
+    unknowns:
+      - award_chapter_unrecorded
+      - exact_box_adjective_unverified
+      - unopened_through_floor_7
+      - verbatim_notice_text_unrecorded
+  - id: F6-STAT-001
+    domain: crawler
+    kind: event
+    claim:
+      summary: "Entering Floor 6 at Level 47, Carl selects the Agent Provocateur subclass granting +1 INT per level-up, +2 Explosives Handling, +1 Sapper's Table skill, and a Bomb Maker's Workshop."
+      detail: "concept: crawler-stats | character: carl | level: 47 | subclass: Agent Provocateur | levelUpBonus: +1 INT per level-up | rank: 1 | delivery: timeline-event-only-unestablished | Start of Floor 6 (17 days); Carl wiki states 3,000,000 bounty entering Floor 6, disputed against A Book Lover's Digest end-of-Floor-5 2,000,000 bounty."
+    evidence:
+      - sourceId: src-fandom-comp-anarchist
+        locator:
+          book: 5
+        relationship: supports
+        confidence: confirmed
+      - sourceId: src-fandom-carl
+        locator:
+          book: 5
+        relationship: corroborates
+        confidence: confirmed
+        note: States Carl arrived on Floor 6 ranked #1 with a 3,000,000-gold bounty.
+      - sourceId: src-fandom-carl-f6
+        locator:
+          book: 5
+        relationship: corroborates
+        confidence: confirmed
+      - sourceId: src-fandom-book5-summaries
+        locator:
+          book: 5
+        relationship: corroborates
+        confidence: confirmed
+    unknowns:
+      - floor_6_entry_bounty_disputed
+      - notification_delivery_unestablished
+  - id: F6-STAT-002
+    domain: crawler
+    kind: event
+    claim:
+      summary: Entering Floor 6 at Level 39, Princess Donut keeps Former Child Actor and selects the Legendary Diva class upgrade.
+      detail: "concept: crawler-level | character: donut | level: 39 | class: Former Child Actor | classUpgrade: Legendary Diva | delivery: non-carl-recipient | Start of Floor 6."
+    evidence:
+      - sourceId: src-abld-quick-ref
+        locator:
+          book: 5
+        relationship: supports
+        confidence: confirmed
+      - sourceId: src-fandom-former-child-actor
+        locator:
+          book: 5
+        relationship: corroborates
+        confidence: confirmed
+      - sourceId: src-fandom-enhanced-growth
+        locator:
+          book: 5
+        relationship: corroborates
+        confidence: confirmed
+  - id: F6-STAT-003
+    domain: crawler
+    kind: event
+    claim:
+      summary: On Floor 6, Carl surpasses 100 base Strength, unlocking What Big Muscles You Have! and the permanent Swole Upgrade Benefit doubling future Strength point gains.
+      detail: "concept: crawler-stats | character: carl | baseSTR: >100 | permanentBenefit: Swole Upgrade Benefit (every 1 STR point gained becomes 2 points) | delivery: delivered-hud-notice | kind: achievement | severity: success | verbatimText: unrecorded | Explicit Floor 6 base Strength threshold."
+    evidence:
+      - sourceId: src-fandom-sixth-floor
+        locator:
+          book: 5
+        relationship: supports
+        confidence: confirmed
+      - sourceId: src-abld-quick-ref
+        locator:
+          book: 5
+        relationship: corroborates
+        confidence: confirmed
+    unknowns:
+      - chapter_unrecorded
+      - verbatim_notice_text_unrecorded

@@ -1,0 +1,472 @@
+schemaVersion: crawler-research/v1
+storyId: dcc
+floor: 3
+sources:
+  - id: src-fandom-carl-f3
+    kind: wiki
+    trust: corroborating
+    title: Carl/Floor 3 | Dungeon Crawler Carl Wiki | Fandom
+    url: https://dungeon-crawler-carl.fandom.com/wiki/Carl/Floor_3
+  - id: src-fandom-silver-ring
+    kind: wiki
+    trust: corroborating
+    title: Silver Ring | Dungeon Crawler Carl Wiki | Fandom
+    url: https://dungeon-crawler-carl.fandom.com/wiki/Silver_Ring
+  - id: src-fandom-anklet
+    kind: wiki
+    trust: corroborating
+    title: Enchanted Anklet of the Fallen Oak | Dungeon Crawler Carl Wiki | Fandom
+    url: https://dungeon-crawler-carl.fandom.com/wiki/Enchanted_Anklet_of_the_Fallen_Oak
+  - id: src-fandom-fang-caps
+    kind: wiki
+    trust: corroborating
+    title: Enchanted Fang Caps of the Expectorating Tizheruk | Dungeon Crawler Carl Wiki | Fandom
+    url: https://dungeon-crawler-carl.fandom.com/wiki/Enchanted_Fang_Caps_of_the_Expectorating_Tizheruk
+  - id: src-fandom-mongo
+    kind: wiki
+    trust: corroborating
+    title: Mongo | Dungeon Crawler Carl Wiki | Fandom
+    url: https://dungeon-crawler-carl.fandom.com/wiki/Mongo
+  - id: src-fandom-xistera
+    kind: wiki
+    trust: corroborating
+    title: Xistera | Dungeon Crawler Carl Wiki | Fandom
+    url: https://dungeon-crawler-carl.fandom.com/wiki/Xistera
+  - id: src-fandom-cesta-punta
+    kind: wiki
+    trust: corroborating
+    title: Cesta Punta Skill | Dungeon Crawler Carl Wiki | Fandom
+    url: https://dungeon-crawler-carl.fandom.com/wiki/Cesta_Punta_Skill
+  - id: src-fandom-bigboi
+    kind: wiki
+    trust: corroborating
+    title: Enchanted BigBoi Boxers | Dungeon Crawler Carl Wiki | Fandom
+    url: https://dungeon-crawler-carl.fandom.com/wiki/Enchanted_BigBoi_Boxers
+  - id: src-fandom-scroll-upgrade
+    kind: wiki
+    trust: corroborating
+    title: Scroll of Upgrade | Dungeon Crawler Carl Wiki | Fandom
+    url: https://dungeon-crawler-carl.fandom.com/wiki/Scroll_of_Upgrade
+  - id: src-fandom-big-top-ticket
+    kind: wiki
+    trust: corroborating
+    title: Big Top Ticket | Dungeon Crawler Carl Wiki | Fandom
+    url: https://dungeon-crawler-carl.fandom.com/wiki/Big_Top_Ticket
+  - id: src-fandom-clammy
+    kind: wiki
+    trust: corroborating
+    title: Clammy the Clown | Dungeon Crawler Carl Wiki | Fandom
+    url: https://dungeon-crawler-carl.fandom.com/wiki/Clammy_the_Clown
+  - id: src-fandom-acute-ears
+    kind: wiki
+    trust: corroborating
+    title: Acute Ears Skill | Dungeon Crawler Carl Wiki | Fandom
+    url: https://dungeon-crawler-carl.fandom.com/wiki/Acute_Ears_Skill
+  - id: src-fandom-fireball
+    kind: wiki
+    trust: corroborating
+    title: Fireball or Custard? | Dungeon Crawler Carl Wiki | Fandom
+    url: https://dungeon-crawler-carl.fandom.com/wiki/Fireball_or_Custard%3F
+  - id: src-fandom-gate-pass
+    kind: wiki
+    trust: corroborating
+    title: Gate Pass | Dungeon Crawler Carl Wiki | Fandom
+    url: https://dungeon-crawler-carl.fandom.com/wiki/Gate_Pass
+  - id: src-fandom-b2-summaries
+    kind: wiki
+    trust: corroborating
+    title: Book 2 Chapter Summaries | Dungeon Crawler Carl Wiki | Fandom
+    url: https://dungeon-crawler-carl.fandom.com/wiki/Book_2_Chapter_Summaries
+  - id: src-parapith-b2
+    kind: editorial
+    trust: corroborating
+    title: "Carl's Doomsday Scenario | Parapith Book Summaries"
+    url: https://parapith.weebly.com/book-summaries/carls-doomsday-scenario
+  - id: src-fandom-trollskin
+    kind: wiki
+    trust: corroborating
+    title: Enchanted Trollskin Shirt of Pummeling | Dungeon Crawler Carl Wiki | Fandom
+    url: https://dungeon-crawler-carl.fandom.com/wiki/Enchanted_Trollskin_Shirt_of_Pummeling
+  - id: src-fandom-nightgaunt
+    kind: wiki
+    trust: corroborating
+    title: Enchanted Nightgaunt Cloak of Stoutness | Dungeon Crawler Carl Wiki | Fandom
+    url: https://dungeon-crawler-carl.fandom.com/wiki/Enchanted_Nightgaunt_Cloak_of_Stoutness
+  - id: src-fandom-primal
+    kind: wiki
+    trust: corroborating
+    title: Primal | Dungeon Crawler Carl Wiki | Fandom
+    url: https://dungeon-crawler-carl.fandom.com/wiki/Primal
+  - id: src-fandom-terror
+    kind: wiki
+    trust: corroborating
+    title: Terror the Clown | Dungeon Crawler Carl Wiki | Fandom
+    url: https://dungeon-crawler-carl.fandom.com/wiki/Terror_the_Clown
+  - id: src-fandom-skills
+    kind: wiki
+    trust: corroborating
+    title: Skills | Dungeon Crawler Carl Wiki | Fandom
+    url: https://dungeon-crawler-carl.fandom.com/wiki/Skills
+claims:
+  - id: F3-EQP-001
+    domain: equipment
+    kind: event
+    claim:
+      summary: Carl loots and equips two Silver Rings of +2 STR from dead Bautista crawlers in Book 2 Ch. 6.
+      detail: "concept: equipment-lifecycle | owner: carl | inventoryHolder: none | equippedOn: carl | slot: RING (HANDS, unspecified fingers) | triggeredBy: loot:Dead Bautista crawlers | delivery: delivered-hud-notice | kind: progression | severity: info | Carl equips two Silver Rings of +2 STR, bringing his equipped finger rings to 4."
+    evidence:
+      - sourceId: src-fandom-silver-ring
+        locator:
+          book: 2
+          chapter: 6
+        relationship: supports
+        confidence: confirmed
+      - sourceId: src-fandom-carl-f3
+        locator:
+          book: 2
+          chapter: 6
+        relationship: corroborates
+        confidence: confirmed
+    unknowns:
+      - exact_finger_assignment_unstated
+      - verbatim_notice_text_unrecorded
+  - id: F3-EQP-002
+    domain: equipment
+    kind: event
+    claim:
+      summary: Carl loots the Enchanted Anklet of the Fallen Oak in Book 2 Ch. 6 and transfers it to Donut, who equips it on her rear left ankle.
+      detail: "concept: equipment-lifecycle | owner: donut | inventoryHolder: none | equippedOn: donut | slot: ANKLES/BRACELET (rear left leg) | triggeredBy: loot:Corpse of Grace Bautista 3 | manifestRef: evt-f3-enchanted-anklet-acquired | delivery: non-carl-recipient | Carl pries the anklet off Grace Bautista 3 and hands it to Princess Donut, who equips it (+1 DEX, +1 CON, +3 Double Tap); Carl never equips it."
+    evidence:
+      - sourceId: src-fandom-anklet
+        locator:
+          book: 2
+          chapter: 6
+        relationship: supports
+        confidence: confirmed
+  - id: F3-EQP-003
+    domain: equipment
+    kind: event
+    claim:
+      summary: "Carl's Enchanted BigBoi Boxers are upgraded in Book 2 Ch. 13, gaining +5 CON, +5 DEX, +5 INT, and the Freeballing Benefit."
+      detail: "concept: equipment-lifecycle | owner: carl | inventoryHolder: none | equippedOn: carl | slot: LEGS | triggeredBy: quest:The Show Must Go On (Scroll of Upgrade) | manifestRef: evt-f3-scroll-of-upgrade-applied | delivery: delivered-hud-notice | kind: progression | severity: info | The Scroll of Upgrade randomly upgrades Carl's BigBoi Boxers to +5 CON, +5 DEX, +5 INT, Level 15 Protective Shell, and Freeballing Benefit (+100% below-waist attack damage, +20% below-waist skill training speed, single-layer lower-torso garment cap)."
+    evidence:
+      - sourceId: src-fandom-bigboi
+        locator:
+          book: 2
+          chapter: 13
+        relationship: supports
+        confidence: confirmed
+      - sourceId: src-fandom-scroll-upgrade
+        locator:
+          book: 2
+          chapter: 13
+        relationship: corroborates
+        confidence: confirmed
+  - id: F3-EQP-004
+    domain: equipment
+    kind: event
+    claim:
+      summary: Carl equips the Xistera on his right wrist/forearm beneath his War Gauntlet in Book 2 Ch. 17.
+      detail: "concept: equipment-lifecycle | owner: carl | inventoryHolder: none | equippedOn: carl | slot: WRISTS (right wrist/forearm) / WEAPON | triggeredBy: fan-vote:One Quadrillion! Achievement (Gold Fan Box) | manifestRef: evt-f3-xistera-acquired | delivery: delivered-hud-notice | kind: reward | severity: info | Carl equips the Xistera bracer-weapon beneath his War Gauntlet, retiring his Slingshot."
+    evidence:
+      - sourceId: src-fandom-xistera
+        locator:
+          book: 2
+          chapter: 17
+        relationship: supports
+        confidence: confirmed
+      - sourceId: src-fandom-carl-f3
+        locator:
+          book: 2
+          chapter: 17
+        relationship: corroborates
+        confidence: confirmed
+    unknowns:
+      - verbatim_notice_text_unrecorded
+  - id: F3-EQP-005
+    domain: equipment
+    kind: event
+    claim:
+      summary: "Carl temporarily unequips all his magical gear into inventory during Remex's soul-magic precursor bursts in Book 2 Ch. 25."
+      detail: "concept: equipment-lifecycle | owner: carl | inventoryHolder: carl | equippedOn: none | slot: unstated | delivery: timeline-event-only-unestablished | Acting on Mordecai's warning during Fools Who Broke the Glass, Carl unequips his Trollskin Shirt, Nightgaunt Cloak, BigBoi Boxers, rings, kneepads, gauntlet, and toe ring to save them from Remex's pulses, then re-equips them before Floor 4."
+    evidence:
+      - sourceId: src-fandom-b2-summaries
+        locator:
+          book: 2
+          chapter: 25
+        relationship: supports
+        confidence: confirmed
+      - sourceId: src-fandom-trollskin
+        locator:
+          book: 2
+          chapter: 25
+        relationship: corroborates
+        confidence: confirmed
+      - sourceId: src-fandom-nightgaunt
+        locator:
+          book: 2
+          chapter: 25
+        relationship: corroborates
+        confidence: confirmed
+    unknowns:
+      - notification_delivery_unestablished
+      - xistera_unequip_status_ch25_unstated
+  - id: F3-EQP-006
+    domain: equipment
+    kind: observation
+    claim:
+      summary: Primal race imposes no armor bans, Freeballing caps lower-torso coverage to one layer, and the Xistera stacks beneath the War Gauntlet on the right wrist.
+      detail: "concept: slot-rules | owner: carl | inventoryHolder: unknown | equippedOn: carl | slot: LEGS/WRISTS | delivery: timeline-event-only-unestablished | Primal race (-1 all base stats, unlocks skills to Level 20) imposes no footwear or armor bans; Compensated Anarchist imposes -25% bladed-weapon damage; Freeballing restricts lower-torso coverage to one layer; Xistera bracer fits physically beneath the War Gauntlet on the right wrist."
+    evidence:
+      - sourceId: src-fandom-primal
+        locator:
+          book: 2
+          chapter: 2
+        relationship: supports
+        confidence: confirmed
+      - sourceId: src-fandom-bigboi
+        locator:
+          book: 2
+          chapter: 13
+        relationship: corroborates
+        confidence: confirmed
+      - sourceId: src-fandom-xistera
+        locator:
+          book: 2
+          chapter: 17
+        relationship: corroborates
+        confidence: confirmed
+    unknowns:
+      - notification_delivery_unestablished
+  - id: F3-PETG-001
+    domain: pet
+    kind: event
+    claim:
+      summary: Princess Donut acquires the Enchanted Fang Caps of the Expectorating Tizheruk in Book 2 Ch. 13.
+      detail: "concept: pet-gear | owner: donut | inventoryHolder: donut | equippedOn: none | slot: PET_TEETH | triggeredBy: quest:The Show Must Go On (Platinum Quest Box) | manifestRef: evt-f3-fang-caps-acquired | delivery: non-carl-recipient | Donut receives the Fleeting Enchanted Fang Caps of the Expectorating Tizheruk (+50% bite dmg, 25% Level-5 Poison, 10% Level-5 Paralyze) from her upgraded Platinum Quest Box."
+    evidence:
+      - sourceId: src-fandom-fang-caps
+        locator:
+          book: 2
+          chapter: 13
+        relationship: supports
+        confidence: confirmed
+      - sourceId: src-fandom-mongo
+        locator:
+          book: 2
+          chapter: 13
+        relationship: corroborates
+        confidence: confirmed
+  - id: F3-PETG-002
+    domain: pet
+    kind: event
+    claim:
+      summary: "Donut designates the Enchanted Fang Caps for Mongo in Ch. 13 and Carl installs them onto Mongo's incisors prior to Ch. 21."
+      detail: "concept: pet-gear | owner: donut | inventoryHolder: none-equipped-on-pet | equippedOn: mongo | slot: PET_TEETH (2 incisors) | triggeredBy: quest:The Show Must Go On (Platinum Quest Box) | manifestRef: evt-f3-fang-caps-equipped | delivery: timeline-event-only-unestablished | Donut designates the Fleeting Fang Caps for Mongo in Ch. 13 while Mongo sleeps; Carl physically installs them onto two of Mongo's incisors before the Ch. 21 Shadow Leaks fight, where they remain permanently equipped through Floor 7."
+    evidence:
+      - sourceId: src-fandom-fang-caps
+        locator:
+          book: 2
+          chapter: 13
+        relationship: supports
+        confidence: confirmed
+      - sourceId: src-fandom-mongo
+        locator:
+          book: 2
+        relationship: corroborates
+        confidence: confirmed
+    unknowns:
+      - notification_delivery_unestablished
+      - exact_physical_install_chapter_between_13_and_21
+  - id: F3-PETG-003
+    domain: pet
+    kind: state
+    claim:
+      summary: Mongo wears a magical Location Collar starting on Floor 3 that keeps him visible on the party minimap.
+      detail: "concept: pet-gear | owner: party | inventoryHolder: none-equipped-on-pet | equippedOn: mongo | slot: PET_NECK | delivery: timeline-event-only-unestablished | Mongo wears a black magical Location Collar from Floor 3 through Floor 7 so his tracking dot stays visible on the party minimap regardless of distance."
+    evidence:
+      - sourceId: src-fandom-mongo
+        locator:
+          book: 2
+        relationship: supports
+        confidence: corroborated
+    unknowns:
+      - notification_delivery_unestablished
+      - exact_acquisition_chapter_and_source_unstated
+  - id: F3-CONS-001
+    domain: quest
+    kind: event
+    claim:
+      summary: Carl acquires 1 Big Top Ticket after defeating Terror the Clown in Book 2 Ch. 4.
+      detail: "concept: consumable-ticket-lifecycle | owner: carl | inventoryHolder: carl | equippedOn: none | slot: unstated | triggeredBy: loot:Terror the Clown | manifestRef: evt-f3-big-top-ticket-acquired | delivery: delivered-hud-notice | kind: reward | severity: info | Carl loots 1 Big Top Ticket admitting one adult into public areas of Grimaldi's Traveling Circus."
+    evidence:
+      - sourceId: src-fandom-big-top-ticket
+        locator:
+          book: 2
+          chapter: 4
+        relationship: supports
+        confidence: confirmed
+      - sourceId: src-fandom-terror
+        locator:
+          book: 2
+          chapter: 4
+        relationship: corroborates
+        confidence: confirmed
+  - id: F3-CONS-002
+    domain: inventory
+    kind: event
+    claim:
+      summary: Carl consumes an Earth Hobby Potion in Book 2 Ch. 5 and gains the Cesta Punta skill at Level 3.
+      detail: "concept: consumable-ticket-lifecycle | owner: carl | inventoryHolder: consumed | equippedOn: none | slot: unstated | triggeredBy: system-rule:Earth Class selection (Compensated Anarchist) | manifestRef: evt-f3-earth-hobby-potion-carl-consumed | delivery: delivered-hud-notice | kind: skill | severity: info | Carl drinks his Earth Hobby Potion in the first saferoom and receives the notice 'You have gained a skill! You are now Level 3 in the Cesta Punta skill.'"
+    evidence:
+      - sourceId: src-fandom-cesta-punta
+        locator:
+          book: 2
+          chapter: 5
+        relationship: supports
+        confidence: confirmed
+      - sourceId: src-fandom-skills
+        locator:
+          book: 2
+          chapter: 5
+        relationship: corroborates
+        confidence: confirmed
+  - id: F3-CONS-003
+    domain: inventory
+    kind: event
+    claim:
+      summary: Princess Donut consumes an Earth Hobby Potion in Book 2 Ch. 5 and gains the Scutelliphily skill.
+      detail: "concept: consumable-ticket-lifecycle | owner: donut | inventoryHolder: consumed | equippedOn: none | slot: unstated | triggeredBy: system-rule:Earth Class selection (Former Child Actor) | manifestRef: evt-f3-earth-hobby-potion-donut-consumed | delivery: non-carl-recipient | Donut drinks her Earth Hobby Potion in the first saferoom and receives the Scutelliphily skill."
+    evidence:
+      - sourceId: src-parapith-b2
+        locator:
+          book: 2
+          chapter: 5
+        relationship: supports
+        confidence: confirmed
+  - id: F3-CONS-004
+    domain: quest
+    kind: event
+    claim:
+      summary: Carl loots an unspecified quantity of additional Big Top Tickets from dead clown sentries in Book 2 Ch. 6.
+      detail: "concept: consumable-ticket-lifecycle | owner: carl | inventoryHolder: carl | equippedOn: none | slot: unstated | triggeredBy: loot:Dead clown sentries | manifestRef: evt-f3-big-top-tickets-looted | delivery: timeline-event-only-unestablished | Carl loots additional Big Top Tickets from dead clown sentries; exact quantity and post-Floor 3 expiration mechanics are unrecorded."
+    evidence:
+      - sourceId: src-fandom-terror
+        locator:
+          book: 2
+          chapter: 6
+        relationship: supports
+        confidence: corroborated
+    unknowns:
+      - notification_delivery_unestablished
+      - exact_surplus_ticket_quantity_unstated
+      - post_floor_3_ticket_expiration_rule_unstated
+  - id: F3-CONS-005
+    domain: quest
+    kind: event
+    claim:
+      summary: Carl uses 1 Big Top Ticket to gain safe-passage admission past Clammy the Clown into the Big Top in Book 2 Ch. 9.
+      detail: "concept: consumable-ticket-lifecycle | owner: carl | inventoryHolder: unknown | equippedOn: none | slot: unstated | manifestRef: evt-f3-big-top-ticket-acquired | delivery: timeline-event-only-unestablished | Carl presents 1 Big Top Ticket to Clammy the Clown, who smells it and admits Carl alone into the Big Top; physical confiscation is unrecorded, and tickets have no utility after Floor 3."
+    evidence:
+      - sourceId: src-fandom-clammy
+        locator:
+          book: 2
+          chapter: 9
+        relationship: supports
+        confidence: confirmed
+      - sourceId: src-parapith-b2
+        locator:
+          book: 2
+          chapter: 9
+        relationship: corroborates
+        confidence: confirmed
+    unknowns:
+      - notification_delivery_unestablished
+      - whether_clammy_physically_confiscated_ticket
+  - id: F3-CONS-006
+    domain: inventory
+    kind: event
+    claim:
+      summary: Carl spends Charge 1 of his 5-charge Fireball or Custard? Lottery Ticket on Heather the Bear in Book 2 Ch. 9.
+      detail: "concept: consumable-ticket-lifecycle | owner: carl | inventoryHolder: carl | equippedOn: none | slot: unstated | manifestRef: evt-f3-lottery-ticket-custard-consumed | delivery: delivered-hud-notice | kind: system | severity: info | Carl scratches 1 of 5 spots ('Custard. Yummy!') during the Heather the Bear fight, leaving 4 charges remaining."
+    evidence:
+      - sourceId: src-fandom-fireball
+        locator:
+          book: 2
+          chapter: 9
+        relationship: supports
+        confidence: confirmed
+      - sourceId: src-parapith-b2
+        locator:
+          book: 2
+          chapter: 9
+        relationship: corroborates
+        confidence: confirmed
+  - id: F3-CONS-007
+    domain: inventory
+    kind: event
+    claim:
+      summary: "Princess Donut consumes Skill Potion: Acute Ears (Level 3) in Book 2 Ch. 13."
+      detail: "concept: consumable-ticket-lifecycle | owner: donut | inventoryHolder: consumed | equippedOn: none | slot: unstated | triggeredBy: quest:The Show Must Go On (Platinum Quest Box) | manifestRef: evt-f3-acute-ears-potion-acquired | delivery: non-carl-recipient | Donut drinks the Skill Potion in the saferoom immediately upon opening her Platinum Quest Box, permanently gaining Acute Ears at Level 3."
+    evidence:
+      - sourceId: src-fandom-acute-ears
+        locator:
+          book: 2
+          chapter: 13
+        relationship: supports
+        confidence: confirmed
+      - sourceId: src-fandom-b2-summaries
+        locator:
+          book: 2
+          chapter: 13
+        relationship: corroborates
+        confidence: confirmed
+  - id: F3-CONS-008
+    domain: inventory
+    kind: event
+    claim:
+      summary: Carl consumes his first short-shelf-life Scroll of Upgrade in Book 2 Ch. 13.
+      detail: "concept: consumable-ticket-lifecycle | owner: carl | inventoryHolder: consumed | equippedOn: none | slot: unstated | triggeredBy: quest:The Show Must Go On (Platinum Quest Box) | manifestRef: evt-f3-scroll-of-upgrade-applied | delivery: delivered-hud-notice | kind: progression | severity: info | Carl immediately reads the 20-minute short-shelf-life Scroll of Upgrade in the saferoom, consuming it to upgrade his BigBoi Boxers."
+    evidence:
+      - sourceId: src-fandom-scroll-upgrade
+        locator:
+          book: 2
+          chapter: 13
+        relationship: supports
+        confidence: confirmed
+      - sourceId: src-fandom-b2-summaries
+        locator:
+          book: 2
+          chapter: 13
+        relationship: corroborates
+        confidence: confirmed
+    unknowns:
+      - verbatim_notice_text_unrecorded
+  - id: F3-CONS-009
+    domain: quest
+    kind: event
+    claim:
+      summary: Carl uses a township-scoped Gate Pass in Book 2 Ch. 18 after looting it from GumGum in Ch. 17.
+      detail: "concept: consumable-ticket-lifecycle | owner: carl | inventoryHolder: carl | equippedOn: none | slot: unstated | triggeredBy: loot:GumGum's corpse | delivery: timeline-event-only-unestablished | Carl presents the Gate Pass to a Village Guard Swordsman in Ch. 18; the pass is explicitly scoped to the Medium Skyfowl Settlement and is inert after Floor 3."
+    evidence:
+      - sourceId: src-fandom-gate-pass
+        locator:
+          book: 2
+          chapter: 18
+        relationship: supports
+        confidence: confirmed
+    unknowns:
+      - notification_delivery_unestablished
+  - id: F3-CONS-010
+    domain: inventory
+    kind: event
+    claim:
+      summary: Carl spends Charge 2 of his Fireball or Custard? Lottery Ticket on the Krasue nest in Book 2 Ch. 22, leaving 3 charges.
+      detail: "concept: consumable-ticket-lifecycle | owner: carl | inventoryHolder: carl | equippedOn: none | slot: unstated | delivery: delivered-hud-notice | kind: system | severity: info | Carl scratches a second spot ('Fireball. Spicy!'), triggering a Level 15 Fireball on the Krasue nest and entering Floor 4 with 3 spots remaining."
+    evidence:
+      - sourceId: src-fandom-fireball
+        locator:
+          book: 2
+          chapter: 22
+        relationship: supports
+        confidence: confirmed

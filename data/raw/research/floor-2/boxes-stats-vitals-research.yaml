@@ -1,0 +1,272 @@
+schemaVersion: crawler-research/v1
+storyId: dcc
+floor: 2
+sources:
+  - id: src-fandom-f2-achievements
+    kind: wiki
+    trust: corroborating
+    title: Floor 2 Achievements | Dungeon Crawler Carl Wiki
+    url: https://dungeon-crawler-carl.fandom.com/wiki/Floor_2_Achievements
+  - id: src-fandom-like-a-moth
+    kind: wiki
+    trust: corroborating
+    title: Like a Moth to the Flame Achievement | Dungeon Crawler Carl Wiki
+    url: https://dungeon-crawler-carl.fandom.com/wiki/Like_a_Moth_to_the_Flame_Achievement
+  - id: src-fandom-lucky-bastard-box
+    kind: wiki
+    trust: corroborating
+    title: Lucky Bastard Box | Dungeon Crawler Carl Wiki
+    url: https://dungeon-crawler-carl.fandom.com/wiki/Lucky_Bastard_Box
+  - id: src-fandom-mechanics-box
+    kind: wiki
+    trust: corroborating
+    title: "Mechanic's Box | Dungeon Crawler Carl Wiki"
+    url: https://dungeon-crawler-carl.fandom.com/wiki/Mechanic%27s_Box
+  - id: src-fandom-crafting
+    kind: wiki
+    trust: corroborating
+    title: Crafting | Dungeon Crawler Carl Wiki
+    url: https://dungeon-crawler-carl.fandom.com/wiki/Crafting
+  - id: src-fandom-royal-palace
+    kind: wiki
+    trust: corroborating
+    title: Royal Palace of Princess Donut | Dungeon Crawler Carl Wiki
+    url: https://dungeon-crawler-carl.fandom.com/wiki/Royal_Palace_of_Princess_Donut
+  - id: src-fandom-carl
+    kind: wiki
+    trust: corroborating
+    title: Carl | Dungeon Crawler Carl Wiki
+    url: https://dungeon-crawler-carl.fandom.com/wiki/Carl
+  - id: src-fandom-carl-f3
+    kind: wiki
+    trust: corroborating
+    title: Carl/Floor 3 | Dungeon Crawler Carl Wiki
+    url: https://dungeon-crawler-carl.fandom.com/wiki/Carl/Floor_3
+  - id: src-abld-quick-ref
+    kind: fan-compendium
+    trust: corroborating
+    title: Dungeon Crawler Carl Quick Reference Guide
+    url: https://www.abookloversdigest.com/post/dungeon-crawler-carl-quick-reference-guide
+claims:
+  - id: F2-BOX-001
+    domain: inventory
+    kind: event
+    claim:
+      summary: Carl is awarded a Platinum Lucky Bastard Box upon unlocking Like a Moth to the Flame on Floor 2.
+      detail: "concept: box-award | recipient: carl | inventoryHolder: carl | boxName: Platinum Lucky Bastard Box | triggeredBy: achievement:Like a Moth to the Flame | delivery: delivered-hud-notice | kind: reward | severity: success | verbatimText: confirmed-in-source | Awarded on Floor 2 Chapter 39 for damaging a mob more than 75 levels higher."
+    evidence:
+      - sourceId: src-fandom-f2-achievements
+        locator:
+          book: 1
+          chapter: 39
+        relationship: supports
+        confidence: confirmed
+      - sourceId: src-fandom-like-a-moth
+        locator:
+          book: 1
+          chapter: 39
+        relationship: corroborates
+        confidence: confirmed
+    unknowns:
+      - opening_chapter_unrecorded
+  - id: F2-BOX-002
+    domain: inventory
+    kind: event
+    claim:
+      summary: "Carl's Floor 2 Platinum Lucky Bastard Box yields a Fireball or Custard? (Dungeon Gold Rush) 5-spot lottery scratch-off ticket."
+      detail: "concept: box-contents | recipient: carl | inventoryHolder: carl | boxName: Platinum Lucky Bastard Box | delivery: timeline-event-only-unestablished | Contents: Fireball or Custard? (Dungeon Gold Rush) 5-spot lottery scratch-off ticket; opened on Floor 2."
+    evidence:
+      - sourceId: src-fandom-lucky-bastard-box
+        locator:
+          book: 1
+        relationship: supports
+        confidence: confirmed
+      - sourceId: src-abld-quick-ref
+        locator:
+          book: 1
+        relationship: corroborates
+        confidence: confirmed
+    dependencies:
+      - F2-BOX-001
+    unknowns:
+      - opening_chapter_unrecorded
+      - notification_delivery_unestablished
+  - id: F2-BOX-003
+    domain: inventory
+    kind: event
+    claim:
+      summary: Princess Donut is awarded a Platinum Lucky Bastard Box via the party achievement Like a Moth to the Flame on Floor 2.
+      detail: "concept: box-award | recipient: donut | inventoryHolder: donut | boxName: Platinum Lucky Bastard Box | triggeredBy: achievement:Like a Moth to the Flame | delivery: non-carl-recipient | Awarded on Floor 2 Chapter 39."
+    evidence:
+      - sourceId: src-fandom-f2-achievements
+        locator:
+          book: 1
+          chapter: 39
+        relationship: supports
+        confidence: corroborated
+      - sourceId: src-abld-quick-ref
+        locator:
+          book: 1
+        relationship: corroborates
+        confidence: corroborated
+    unknowns:
+      - opening_chapter_unrecorded
+  - id: F2-BOX-004
+    domain: inventory
+    kind: event
+    claim:
+      summary: "Princess Donut's Floor 2 Platinum Lucky Bastard Box yields a Dungeon Gold Rush lottery ticket."
+      detail: "concept: box-contents | recipient: donut | inventoryHolder: donut | boxName: Platinum Lucky Bastard Box | delivery: non-carl-recipient | Contents: Dungeon Gold Rush lottery ticket; opened on Floor 2."
+    evidence:
+      - sourceId: src-abld-quick-ref
+        locator:
+          book: 1
+        relationship: supports
+        confidence: corroborated
+    dependencies:
+      - F2-BOX-003
+    unknowns:
+      - opening_chapter_unrecorded
+  - id: F2-BOX-005
+    domain: inventory
+    kind: event
+    claim:
+      summary: "Carl is awarded a Silver Mechanic's Box upon unlocking Grease Monkey! on Floor 2."
+      detail: "concept: box-award | recipient: carl | inventoryHolder: carl | boxName: Silver Mechanic's Box | triggeredBy: achievement:Grease Monkey! | delivery: delivered-hud-notice | kind: reward | severity: success | verbatimText: unrecorded | Awarded on Floor 2 Chapter 41 for building and deploying a wheeled device."
+    evidence:
+      - sourceId: src-fandom-f2-achievements
+        locator:
+          book: 1
+          chapter: 41
+        relationship: supports
+        confidence: confirmed
+      - sourceId: src-fandom-mechanics-box
+        locator:
+          book: 1
+        relationship: corroborates
+        confidence: confirmed
+      - sourceId: src-fandom-crafting
+        locator:
+          book: 1
+        relationship: corroborates
+        confidence: confirmed
+    unknowns:
+      - verbatim_notice_text_unrecorded
+      - opening_chapter_unrecorded
+  - id: F2-BOX-006
+    domain: inventory
+    kind: event
+    claim:
+      summary: "Carl's Floor 2 Silver Mechanic's Box yields the Gorgon Marital Aid workbench tool."
+      detail: "concept: box-contents | recipient: carl | inventoryHolder: carl | boxName: Silver Mechanic's Box | delivery: timeline-event-only-unestablished | Contents: Gorgon Marital Aid (hardening/dehardening workbench tool); opened on Floor 2."
+    evidence:
+      - sourceId: src-fandom-mechanics-box
+        locator:
+          book: 1
+        relationship: supports
+        confidence: confirmed
+      - sourceId: src-abld-quick-ref
+        locator:
+          book: 1
+        relationship: corroborates
+        confidence: confirmed
+    dependencies:
+      - F2-BOX-005
+    unknowns:
+      - opening_chapter_unrecorded
+      - notification_delivery_unestablished
+  - id: F2-BOX-007
+    domain: inventory
+    kind: event
+    claim:
+      summary: "Carl is awarded a Gold Sapper's Box upon unlocking You Call That a Trap? on Floor 2."
+      detail: "concept: box-award | recipient: carl | inventoryHolder: carl | boxName: Gold Sapper's Box | triggeredBy: achievement:You Call That a Trap? | delivery: delivered-hud-notice | kind: reward | severity: success | verbatimText: unrecorded | Awarded on Floor 2 Chapter 41 for building a trap."
+    evidence:
+      - sourceId: src-fandom-f2-achievements
+        locator:
+          book: 1
+          chapter: 41
+        relationship: supports
+        confidence: confirmed
+      - sourceId: src-fandom-crafting
+        locator:
+          book: 1
+        relationship: corroborates
+        confidence: confirmed
+      - sourceId: src-fandom-carl
+        locator:
+          book: 1
+        relationship: corroborates
+        confidence: confirmed
+    unknowns:
+      - verbatim_notice_text_unrecorded
+      - opening_chapter_unrecorded
+  - id: F2-BOX-008
+    domain: inventory
+    kind: event
+    claim:
+      summary: "Carl's Floor 2 Gold Sapper's Box yields a Sapper's Table and 10 Proximity Triggers."
+      detail: "concept: box-contents | recipient: carl | inventoryHolder: carl | boxName: Gold Sapper's Box | delivery: timeline-event-only-unestablished | Contents: Sapper's Table plus 10 Proximity Triggers; opened on Floor 2."
+    evidence:
+      - sourceId: src-fandom-crafting
+        locator:
+          book: 1
+        relationship: supports
+        confidence: confirmed
+      - sourceId: src-fandom-royal-palace
+        locator:
+          book: 1
+        relationship: corroborates
+        confidence: confirmed
+      - sourceId: src-abld-quick-ref
+        locator:
+          book: 1
+        relationship: corroborates
+        confidence: confirmed
+    dependencies:
+      - F2-BOX-007
+    unknowns:
+      - opening_chapter_unrecorded
+      - notification_delivery_unestablished
+  - id: F2-STAT-001
+    domain: crawler
+    kind: observation
+    claim:
+      summary: "At Level 11 in Book 1, Carl's stats are recorded as STR 6–12, DEX 5–6, CON 14 (gear-modified), INT 3, and CHA 4."
+      detail: "concept: crawler-stats | character: carl | level: 11 | STR: 6-12 | DEX: 5-6 | CON: 14 (gear-modified) | INT: 3 | CHA: 4 | delivery: timeline-event-only-unestablished | Book 1 Level 11 quick-reference snapshot."
+    evidence:
+      - sourceId: src-abld-quick-ref
+        locator:
+          book: 1
+        relationship: supports
+        confidence: corroborated
+    unknowns:
+      - notification_delivery_unestablished
+  - id: F2-STAT-002
+    domain: crawler
+    kind: observation
+    claim:
+      summary: "At Level 11 in Book 1, Princess Donut's stats are recorded as STR 21, DEX 8–12, CON 2–4, INT 21–27, and CHA 45."
+      detail: "concept: crawler-stats | character: donut | level: 11 | STR: 21 | DEX: 8-12 | CON: 2-4 | INT: 21-27 | CHA: 45 | delivery: non-carl-recipient | Book 1 Level 11 quick-reference snapshot."
+    evidence:
+      - sourceId: src-abld-quick-ref
+        locator:
+          book: 1
+        relationship: supports
+        confidence: corroborated
+  - id: F2-STAT-003
+    domain: crawler
+    kind: observation
+    claim:
+      summary: Carl finishes Floor 2 at Level 13 with base stats STR 6, INT 3, CON 5, DEX 5, CHA 4 and gear-modified STR 9 (12 fist), CON 14, DEX 6.
+      detail: "concept: crawler-stats | character: carl | level: 13 | baseSTR: 6 | gearSTR: 9 | fistSTR: 12 | baseINT: 3 | baseCON: 5 | gearCON: 14 | baseDEX: 5 | gearDEX: 6 | baseCHA: 4 | delivery: timeline-event-only-unestablished | End-of-Floor-2 Chapter 47 carryover into Floor 3."
+    evidence:
+      - sourceId: src-fandom-carl-f3
+        locator:
+          book: 1
+          chapter: 47
+        relationship: supports
+        confidence: confirmed
+        note: Main Carl wiki overview erroneously lists Level 21 for Floor 2; detailed Carl/Floor 3 log confirms Level 13 carryover.
+    unknowns:
+      - notification_delivery_unestablished

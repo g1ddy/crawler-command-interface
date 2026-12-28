@@ -78,3 +78,44 @@ export function applyPetClassificationChanged(state: CrawlerState, event: Record
     pet.classification = classification;
   }
 }
+
+export function applyPetItemEquipped(
+  state: CrawlerState,
+  event: Record<string, unknown>,
+  sequence: number
+): void {
+  const petId = event.petId as string | undefined;
+  const name = event.name as string | undefined;
+  const itemInstanceId = typeof event.itemInstanceId === 'string' ? event.itemInstanceId : undefined;
+  const slot = typeof event.slot === 'string' ? event.slot : undefined;
+  if (!petId || !name || !state.pets) return;
+
+  const pet = state.pets.find((p) => p.petId === petId);
+  if (!pet) return;
+
+  if (!pet.equippedItems) {
+    pet.equippedItems = [];
+  }
+
+  const alreadyEquipped = pet.equippedItems.some(
+    (entry) =>
+      (itemInstanceId && entry.instanceId === itemInstanceId) ||
+      entry.name.toLowerCase() === name.toLowerCase()
+  );
+  if (!alreadyEquipped) {
+    pet.equippedItems.push({
+      ...(itemInstanceId ? { instanceId: itemInstanceId } : {}),
+      name,
+      ...(slot ? { slot } : {}),
+      equippedAtSequence: sequence,
+    });
+  }
+
+  // Remove transferred item from crawler inventory once equipped on the pet
+  if (itemInstanceId) {
+    const idx = state.inventory.findIndex((item) => item.instanceId === itemInstanceId);
+    if (idx !== -1) {
+      state.inventory.splice(idx, 1);
+    }
+  }
+}

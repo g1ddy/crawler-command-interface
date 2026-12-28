@@ -1,0 +1,960 @@
+schemaVersion: crawler-research/v1
+storyId: dcc
+floor: 1
+sources:
+  - id: src-fandom-f1-achievements
+    kind: wiki
+    trust: corroborating
+    title: Floor 1 Achievements | Dungeon Crawler Carl Wiki
+    url: https://dungeon-crawler-carl.fandom.com/wiki/Floor_1_Achievements
+  - id: src-fandom-loot-boxes
+    kind: wiki
+    trust: corroborating
+    title: Loot Boxes | Dungeon Crawler Carl Wiki
+    url: https://dungeon-crawler-carl.fandom.com/wiki/Loot_Boxes
+  - id: src-fandom-quest-box
+    kind: wiki
+    trust: corroborating
+    title: Quest Box | Dungeon Crawler Carl Wiki
+    url: https://dungeon-crawler-carl.fandom.com/wiki/Quest_Box
+  - id: src-fandom-achievement
+    kind: wiki
+    trust: corroborating
+    title: Achievement | Dungeon Crawler Carl Wiki
+    url: https://dungeon-crawler-carl.fandom.com/wiki/Achievement
+  - id: src-fandom-carl
+    kind: wiki
+    trust: corroborating
+    title: Carl | Dungeon Crawler Carl Wiki
+    url: https://dungeon-crawler-carl.fandom.com/wiki/Carl
+  - id: src-fandom-donut-f1
+    kind: wiki
+    trust: corroborating
+    title: Donut/Floor 1 | Dungeon Crawler Carl Wiki
+    url: https://dungeon-crawler-carl.fandom.com/wiki/Donut/Floor_1
+  - id: src-fandom-spiked-kneepads
+    kind: wiki
+    trust: corroborating
+    title: Enchanted Spiked Kneepads of the Shade Gnoll Riot Forces | Dungeon Crawler Carl Wiki
+    url: https://dungeon-crawler-carl.fandom.com/wiki/Enchanted_Spiked_Kneepads_of_the_Shade_Gnoll_Riot_Forces
+  - id: src-fandom-looter-box
+    kind: wiki
+    trust: corroborating
+    title: Looter Box | Dungeon Crawler Carl Wiki
+    url: https://dungeon-crawler-carl.fandom.com/wiki/Looter_Box
+  - id: src-fandom-mechanics-box
+    kind: wiki
+    trust: corroborating
+    title: "Mechanic's Box | Dungeon Crawler Carl Wiki"
+    url: https://dungeon-crawler-carl.fandom.com/wiki/Mechanic%27s_Box
+  - id: src-fandom-shoe-box
+    kind: wiki
+    trust: corroborating
+    title: Shoe Box | Dungeon Crawler Carl Wiki
+    url: https://dungeon-crawler-carl.fandom.com/wiki/Shoe_Box
+  - id: src-abld-quick-ref
+    kind: fan-compendium
+    trust: corroborating
+    title: Dungeon Crawler Carl Quick Reference Guide
+    url: https://www.abookloversdigest.com/post/dungeon-crawler-carl-quick-reference-guide
+  - id: src-fandom-player-stats
+    kind: wiki
+    trust: corroborating
+    title: Player Stats | Dungeon Crawler Carl Wiki
+    url: https://dungeon-crawler-carl.fandom.com/wiki/Player_Stats
+  - id: src-fandom-health
+    kind: wiki
+    trust: corroborating
+    title: Health | Dungeon Crawler Carl Wiki
+    url: https://dungeon-crawler-carl.fandom.com/wiki/Health
+  - id: src-fandom-magic-spells
+    kind: wiki
+    trust: corroborating
+    title: Magic & Spells | Dungeon Crawler Carl Wiki
+    url: https://dungeon-crawler-carl.fandom.com/wiki/Magic_%26_Spells
+  - id: src-fandom-enhanced-growth
+    kind: wiki
+    trust: corroborating
+    title: Enhanced Growth Buff | Dungeon Crawler Carl Wiki
+    url: https://dungeon-crawler-carl.fandom.com/wiki/Enhanced_Growth_Buff
+claims:
+  - id: F1-BOX-001
+    domain: inventory
+    kind: event
+    claim:
+      summary: Carl is awarded a Bronze Pet Box upon unlocking Crazy Cat Lady on Floor 1.
+      detail: "concept: box-award | recipient: carl | inventoryHolder: carl | boxName: Bronze Pet Box | triggeredBy: achievement:Crazy Cat Lady | delivery: delivered-hud-notice | kind: reward | severity: success | verbatimText: unrecorded | Awarded on Floor 1 Chapter 2."
+    evidence:
+      - sourceId: src-fandom-f1-achievements
+        locator:
+          book: 1
+          chapter: 2
+        relationship: supports
+        confidence: confirmed
+    unknowns:
+      - verbatim_notice_text_unrecorded
+      - contents_unrecorded
+  - id: F1-BOX-002
+    domain: inventory
+    kind: event
+    claim:
+      summary: Carl opens his Bronze Pet Box in the Tutorial Guild Hall queue prior to opening his Legendary Pet Box.
+      detail: "concept: box-opening | recipient: carl | inventoryHolder: carl | boxName: Bronze Pet Box | delivery: timeline-event-only-unestablished | Safe-room queues open all-or-nothing in ascending tier order, so the Bronze Pet Box opened prior to the Legendary Pet Box in the Tutorial Guild Hall."
+    evidence:
+      - sourceId: src-fandom-loot-boxes
+        locator:
+          book: 1
+        relationship: supports
+        confidence: corroborated
+      - sourceId: src-fandom-quest-box
+        locator:
+          book: 1
+        relationship: corroborates
+        confidence: corroborated
+    dependencies:
+      - F1-BOX-001
+    unknowns:
+      - opening_chapter_unrecorded
+      - contents_unrecorded
+      - notification_delivery_unestablished
+  - id: F1-BOX-003
+    domain: inventory
+    kind: event
+    claim:
+      summary: Carl is awarded a Legendary Pet Box upon unlocking Trailblazing Crazy Cat Lady on Floor 1.
+      detail: "concept: box-award | recipient: carl | inventoryHolder: carl | boxName: Legendary Pet Box | triggeredBy: achievement:Trailblazing Crazy Cat Lady | delivery: delivered-hud-notice | kind: reward | severity: success | verbatimText: unrecorded | Awarded on Floor 1 Chapter 2."
+    evidence:
+      - sourceId: src-fandom-f1-achievements
+        locator:
+          book: 1
+          chapter: 2
+        relationship: supports
+        confidence: confirmed
+      - sourceId: src-fandom-loot-boxes
+        locator:
+          book: 1
+        relationship: corroborates
+        confidence: confirmed
+    unknowns:
+      - verbatim_notice_text_unrecorded
+  - id: F1-BOX-004
+    domain: inventory
+    kind: event
+    claim:
+      summary: Carl opens his Legendary Pet Box in the Tutorial Guild Hall by Chapter 7.
+      detail: "concept: box-opening | recipient: carl | inventoryHolder: carl | boxName: Legendary Pet Box | delivery: timeline-event-only-unestablished | Opened in the Tutorial Guild Hall early in Book 1 by Chapter 7."
+    evidence:
+      - sourceId: src-fandom-loot-boxes
+        locator:
+          book: 1
+        relationship: supports
+        confidence: confirmed
+      - sourceId: src-fandom-donut-f1
+        locator:
+          book: 1
+          chapter: 7
+        relationship: corroborates
+        confidence: confirmed
+    dependencies:
+      - F1-BOX-003
+    unknowns:
+      - exact_opening_chapter_unrecorded
+      - notification_delivery_unestablished
+  - id: F1-BOX-005
+    domain: inventory
+    kind: event
+    claim:
+      summary: "Carl's Legendary Pet Box yields an Enhanced Pet Biscuit, which Princess Donut eats to gain speech and crawler status."
+      detail: "concept: box-contents | recipient: carl | inventoryHolder: carl | boxName: Legendary Pet Box | delivery: timeline-event-only-unestablished | Contents: Enhanced Pet Biscuit (consumed by Princess Donut, granting speech and reclassifying her as a crawler)."
+    evidence:
+      - sourceId: src-fandom-loot-boxes
+        locator:
+          book: 1
+        relationship: supports
+        confidence: confirmed
+      - sourceId: src-fandom-carl
+        locator:
+          book: 1
+        relationship: corroborates
+        confidence: confirmed
+    dependencies:
+      - F1-BOX-004
+    unknowns:
+      - notification_delivery_unestablished
+  - id: F1-BOX-006
+    domain: inventory
+    kind: event
+    claim:
+      summary: "Carl is awarded a Bronze Weapon Box upon unlocking You've Killed an Armed Mob with Your Bare Fucking Hands! on Floor 1."
+      detail: "concept: box-award | recipient: carl | inventoryHolder: carl | boxName: Bronze Weapon Box | triggeredBy: achievement:You've Killed an Armed Mob with Your Bare Fucking Hands! | delivery: delivered-hud-notice | kind: reward | severity: success | verbatimText: unrecorded | Awarded on Floor 1 Chapter 5."
+    evidence:
+      - sourceId: src-fandom-f1-achievements
+        locator:
+          book: 1
+          chapter: 5
+        relationship: supports
+        confidence: confirmed
+    unknowns:
+      - verbatim_notice_text_unrecorded
+      - opening_chapter_unrecorded
+      - contents_unrecorded
+  - id: F1-BOX-007
+    domain: inventory
+    kind: event
+    claim:
+      summary: "Carl is awarded a Bronze Adventurer Box upon unlocking You've Killed a Mob a Higher Level Than Yourself! on Floor 1."
+      detail: "concept: box-award | recipient: carl | inventoryHolder: carl | boxName: Bronze Adventurer Box | triggeredBy: achievement:You've Killed a Mob a Higher Level Than Yourself! | delivery: delivered-hud-notice | kind: reward | severity: success | verbatimText: unrecorded | Awarded on Floor 1 Chapter 5."
+    evidence:
+      - sourceId: src-fandom-f1-achievements
+        locator:
+          book: 1
+          chapter: 5
+        relationship: supports
+        confidence: confirmed
+    unknowns:
+      - verbatim_notice_text_unrecorded
+      - opening_chapter_unrecorded
+      - contents_unrecorded
+  - id: F1-BOX-008
+    domain: inventory
+    kind: event
+    claim:
+      summary: Carl is awarded a Gold Shoe Box upon unlocking Podophilia! on Floor 1.
+      detail: "concept: box-award | recipient: carl | inventoryHolder: carl | boxName: Gold Shoe Box | triggeredBy: achievement:Podophilia! | delivery: delivered-hud-notice | kind: reward | severity: success | verbatimText: unrecorded | Awarded on Floor 1 Chapter 5."
+    evidence:
+      - sourceId: src-fandom-f1-achievements
+        locator:
+          book: 1
+          chapter: 5
+        relationship: supports
+        confidence: confirmed
+      - sourceId: src-fandom-achievement
+        locator:
+          book: 1
+        relationship: corroborates
+        confidence: confirmed
+    unknowns:
+      - verbatim_notice_text_unrecorded
+      - opening_chapter_unrecorded
+      - contents_unrecorded
+  - id: F1-BOX-009
+    domain: inventory
+    kind: event
+    claim:
+      summary: Carl is awarded a Silver Goblin Box upon unlocking Boom! on Floor 1.
+      detail: "concept: box-award | recipient: carl | inventoryHolder: carl | boxName: Silver Goblin Box | triggeredBy: achievement:Boom! | delivery: delivered-hud-notice | kind: reward | severity: success | verbatimText: unrecorded | Awarded on Floor 1 Chapter 5."
+    evidence:
+      - sourceId: src-fandom-f1-achievements
+        locator:
+          book: 1
+          chapter: 5
+        relationship: supports
+        confidence: confirmed
+    unknowns:
+      - verbatim_notice_text_unrecorded
+      - opening_chapter_unrecorded
+      - contents_unrecorded
+  - id: F1-BOX-010
+    domain: inventory
+    kind: event
+    claim:
+      summary: Carl is awarded a Bronze Adventurer Box upon unlocking Oooh, Magic! on Floor 1.
+      detail: "concept: box-award | recipient: carl | inventoryHolder: carl | boxName: Bronze Adventurer Box | triggeredBy: achievement:Oooh, Magic! | delivery: delivered-hud-notice | kind: reward | severity: success | verbatimText: unrecorded | Awarded on Floor 1 Chapter 6."
+    evidence:
+      - sourceId: src-fandom-f1-achievements
+        locator:
+          book: 1
+          chapter: 6
+        relationship: supports
+        confidence: confirmed
+    unknowns:
+      - verbatim_notice_text_unrecorded
+      - opening_chapter_unrecorded
+      - contents_unrecorded
+  - id: F1-BOX-011
+    domain: inventory
+    kind: event
+    claim:
+      summary: Princess Donut is awarded a Legendary Quadruped Box for being the first cat to enter the dungeon.
+      detail: "concept: box-award | recipient: donut | inventoryHolder: donut | boxName: Legendary Quadruped Box | triggeredBy: achievement:Unnamed (first cat to enter the dungeon) | delivery: non-carl-recipient | Awarded on Floor 1 Chapter 7."
+    evidence:
+      - sourceId: src-fandom-f1-achievements
+        locator:
+          book: 1
+          chapter: 7
+        relationship: supports
+        confidence: confirmed
+    unknowns:
+      - opening_chapter_unrecorded
+      - contents_unrecorded
+  - id: F1-BOX-012
+    domain: inventory
+    kind: event
+    claim:
+      summary: Carl is awarded a Bronze Adventurer Box for looting a corpse for the first time on Floor 1.
+      detail: "concept: box-award | recipient: carl | inventoryHolder: carl | boxName: Bronze Adventurer Box | triggeredBy: achievement:Unnamed (looting a corpse for the first time) | delivery: delivered-hud-notice | kind: reward | severity: success | verbatimText: unrecorded | Awarded on Floor 1 Chapter 8."
+    evidence:
+      - sourceId: src-fandom-f1-achievements
+        locator:
+          book: 1
+          chapter: 8
+        relationship: supports
+        confidence: corroborated
+        note: Recipient is listed as candidate Carl in Stage 1.
+    unknowns:
+      - verbatim_notice_text_unrecorded
+      - opening_chapter_unrecorded
+      - contents_unrecorded
+  - id: F1-BOX-013
+    domain: inventory
+    kind: event
+    claim:
+      summary: Carl (or the party) is awarded a Bronze Adventurer Box for sharing experience for the first time on Floor 1.
+      detail: "concept: box-award | recipient: carl | inventoryHolder: carl | boxName: Bronze Adventurer Box | triggeredBy: achievement:Unnamed (sharing experience for the first time) | delivery: delivered-hud-notice | kind: reward | severity: success | verbatimText: unrecorded | Awarded on Floor 1 Chapter 8; may also apply as party award."
+    evidence:
+      - sourceId: src-fandom-f1-achievements
+        locator:
+          book: 1
+          chapter: 8
+        relationship: supports
+        confidence: corroborated
+    unknowns:
+      - verbatim_notice_text_unrecorded
+      - opening_chapter_unrecorded
+      - contents_unrecorded
+  - id: F1-BOX-014
+    domain: inventory
+    kind: event
+    claim:
+      summary: Princess Donut is awarded a Gold Magic Item Box for being among the first 100 crawlers to reach Magic Missile Level 3.
+      detail: "concept: box-award | recipient: donut | inventoryHolder: donut | boxName: Gold Magic Item Box | triggeredBy: achievement:Unnamed (one of first 100 crawlers to reach Magic Missile Lv. 3) | delivery: non-carl-recipient | Awarded on Floor 1 Chapter 9."
+    evidence:
+      - sourceId: src-fandom-f1-achievements
+        locator:
+          book: 1
+          chapter: 9
+        relationship: supports
+        confidence: confirmed
+      - sourceId: src-fandom-donut-f1
+        locator:
+          book: 1
+          chapter: 9
+        relationship: corroborates
+        confidence: confirmed
+    unknowns:
+      - opening_chapter_unrecorded
+      - contents_unrecorded
+  - id: F1-BOX-015
+    domain: inventory
+    kind: event
+    claim:
+      summary: Carl (or the party) is awarded a Silver Adventurer Box for finding a safe room for the first time on Floor 1.
+      detail: "concept: box-award | recipient: carl | inventoryHolder: carl | boxName: Silver Adventurer Box | triggeredBy: achievement:Unnamed (finding a safe room for the first time) | delivery: delivered-hud-notice | kind: reward | severity: success | verbatimText: unrecorded | Awarded on Floor 1 Chapter 9."
+    evidence:
+      - sourceId: src-fandom-f1-achievements
+        locator:
+          book: 1
+          chapter: 9
+        relationship: supports
+        confidence: corroborated
+    unknowns:
+      - verbatim_notice_text_unrecorded
+      - opening_chapter_unrecorded
+      - contents_unrecorded
+  - id: F1-BOX-016
+    domain: inventory
+    kind: event
+    claim:
+      summary: Carl is awarded a Silver Goblin Box for killing more than 10 mobs with an explosive on Floor 1.
+      detail: "concept: box-award | recipient: carl | inventoryHolder: carl | boxName: Silver Goblin Box | triggeredBy: achievement:Unnamed (killing >10 mobs with an explosive) | delivery: delivered-hud-notice | kind: reward | severity: success | verbatimText: unrecorded | Awarded on Floor 1 Chapter 11."
+    evidence:
+      - sourceId: src-fandom-f1-achievements
+        locator:
+          book: 1
+          chapter: 11
+        relationship: supports
+        confidence: confirmed
+    unknowns:
+      - verbatim_notice_text_unrecorded
+      - opening_chapter_unrecorded
+      - contents_unrecorded
+  - id: F1-BOX-017
+    domain: inventory
+    kind: event
+    claim:
+      summary: "Carl is awarded a Gold Crowd Control Box for killing more than 15 mobs with one attack in the Hoarder's lair."
+      detail: "concept: box-award | recipient: carl | inventoryHolder: carl | boxName: Gold Crowd Control Box | triggeredBy: achievement:Unnamed (killing >15 mobs with one attack — Hoarder's lair) | delivery: delivered-hud-notice | kind: reward | severity: success | verbatimText: unrecorded | Awarded on Floor 1 Chapter 11."
+    evidence:
+      - sourceId: src-fandom-f1-achievements
+        locator:
+          book: 1
+          chapter: 11
+        relationship: supports
+        confidence: confirmed
+      - sourceId: src-fandom-spiked-kneepads
+        locator:
+          book: 1
+        relationship: corroborates
+        confidence: confirmed
+    unknowns:
+      - verbatim_notice_text_unrecorded
+      - opening_chapter_unrecorded
+  - id: F1-BOX-018
+    domain: inventory
+    kind: event
+    claim:
+      summary: "Carl's Gold Crowd Control Box yields the Enchanted Spiked Kneepads of the Shade Gnoll Riot Forces."
+      detail: "concept: box-contents | recipient: carl | inventoryHolder: carl | boxName: Gold Crowd Control Box | delivery: timeline-event-only-unestablished | Contents: Enchanted Spiked Kneepads of the Shade Gnoll Riot Forces."
+    evidence:
+      - sourceId: src-fandom-spiked-kneepads
+        locator:
+          book: 1
+        relationship: supports
+        confidence: confirmed
+    dependencies:
+      - F1-BOX-017
+    unknowns:
+      - opening_chapter_unrecorded
+      - notification_delivery_unestablished
+  - id: F1-BOX-019
+    domain: inventory
+    kind: event
+    claim:
+      summary: "Carl is awarded a Bronze Asshole's Box upon unlocking You Monster! on Floor 1."
+      detail: "concept: box-award | recipient: carl | inventoryHolder: carl | boxName: Bronze Asshole's Box | triggeredBy: achievement:You Monster! | delivery: delivered-hud-notice | kind: reward | severity: success | verbatimText: unrecorded | Awarded on Floor 1 Chapter 19."
+    evidence:
+      - sourceId: src-fandom-f1-achievements
+        locator:
+          book: 1
+          chapter: 19
+        relationship: supports
+        confidence: confirmed
+      - sourceId: src-fandom-loot-boxes
+        locator:
+          book: 1
+        relationship: corroborates
+        confidence: confirmed
+    unknowns:
+      - verbatim_notice_text_unrecorded
+      - opening_chapter_unrecorded
+      - contents_unrecorded
+  - id: F1-BOX-020
+    domain: inventory
+    kind: event
+    claim:
+      summary: "Princess Donut is awarded a Bronze Asshole's Box upon unlocking You Monster! on Floor 1."
+      detail: "concept: box-award | recipient: donut | inventoryHolder: donut | boxName: Bronze Asshole's Box | triggeredBy: achievement:You Monster! | delivery: non-carl-recipient | Awarded on Floor 1 Chapter 19."
+    evidence:
+      - sourceId: src-fandom-f1-achievements
+        locator:
+          book: 1
+          chapter: 19
+        relationship: supports
+        confidence: confirmed
+      - sourceId: src-fandom-loot-boxes
+        locator:
+          book: 1
+        relationship: corroborates
+        confidence: confirmed
+    unknowns:
+      - opening_chapter_unrecorded
+      - contents_unrecorded
+  - id: F1-BOX-021
+    domain: inventory
+    kind: event
+    claim:
+      summary: "Carl is awarded a Gold Asshole's Box upon unlocking War Criminal on Floor 1."
+      detail: "concept: box-award | recipient: carl | inventoryHolder: carl | boxName: Gold Asshole's Box | triggeredBy: achievement:War Criminal | delivery: delivered-hud-notice | kind: reward | severity: success | verbatimText: unrecorded | Awarded on Floor 1 Chapter 19."
+    evidence:
+      - sourceId: src-fandom-f1-achievements
+        locator:
+          book: 1
+          chapter: 19
+        relationship: supports
+        confidence: confirmed
+      - sourceId: src-fandom-loot-boxes
+        locator:
+          book: 1
+        relationship: corroborates
+        confidence: confirmed
+    unknowns:
+      - verbatim_notice_text_unrecorded
+      - opening_chapter_unrecorded
+      - contents_unrecorded
+  - id: F1-BOX-022
+    domain: inventory
+    kind: event
+    claim:
+      summary: "Princess Donut is awarded a Gold Asshole's Box upon unlocking War Criminal on Floor 1."
+      detail: "concept: box-award | recipient: donut | inventoryHolder: donut | boxName: Gold Asshole's Box | triggeredBy: achievement:War Criminal | delivery: non-carl-recipient | Awarded on Floor 1 Chapter 19."
+    evidence:
+      - sourceId: src-fandom-f1-achievements
+        locator:
+          book: 1
+          chapter: 19
+        relationship: supports
+        confidence: confirmed
+      - sourceId: src-fandom-loot-boxes
+        locator:
+          book: 1
+        relationship: corroborates
+        confidence: confirmed
+    unknowns:
+      - opening_chapter_unrecorded
+      - contents_unrecorded
+  - id: F1-BOX-023
+    domain: inventory
+    kind: event
+    claim:
+      summary: Carl is awarded a Goblin Box of unspecified tier for miscellaneous explosive-based actions on Floor 1.
+      detail: "concept: box-award | recipient: carl | inventoryHolder: carl | boxName: Goblin Box (tier unspecified) | triggeredBy: achievement:Unnamed (miscellaneous explosive-based actions) | delivery: delivered-hud-notice | kind: reward | severity: success | verbatimText: unrecorded | Awarded on Floor 1 Chapter 19."
+    evidence:
+      - sourceId: src-fandom-f1-achievements
+        locator:
+          book: 1
+          chapter: 19
+        relationship: supports
+        confidence: corroborated
+    unknowns:
+      - box_tier_unrecorded
+      - verbatim_notice_text_unrecorded
+      - opening_chapter_unrecorded
+      - contents_unrecorded
+  - id: F1-BOX-024
+    domain: inventory
+    kind: event
+    claim:
+      summary: Carl is awarded a Gold Looter Box for storing more than 1 ton in inventory on Floor 1.
+      detail: "concept: box-award | recipient: carl | inventoryHolder: carl | boxName: Gold Looter Box | triggeredBy: achievement:Unnamed (storing >1 ton in inventory) | delivery: delivered-hud-notice | kind: reward | severity: success | verbatimText: unrecorded | Awarded on Floor 1 Chapter 19."
+    evidence:
+      - sourceId: src-fandom-f1-achievements
+        locator:
+          book: 1
+          chapter: 19
+        relationship: supports
+        confidence: corroborated
+      - sourceId: src-fandom-looter-box
+        locator:
+          book: 1
+        relationship: corroborates
+        confidence: corroborated
+    unknowns:
+      - verbatim_notice_text_unrecorded
+      - opening_chapter_unrecorded
+      - contents_unrecorded
+  - id: F1-BOX-025
+    domain: inventory
+    kind: event
+    claim:
+      summary: "Carl is awarded a Gold Brawler's Box upon unlocking Two Chicks at the Same Time on Floor 1."
+      detail: "concept: box-award | recipient: carl | inventoryHolder: carl | boxName: Gold Brawler's Box | triggeredBy: achievement:Two Chicks at the Same Time | delivery: delivered-hud-notice | kind: reward | severity: success | verbatimText: unrecorded | Awarded on Floor 1 Chapter 25."
+    evidence:
+      - sourceId: src-fandom-f1-achievements
+        locator:
+          book: 1
+          chapter: 25
+        relationship: supports
+        confidence: confirmed
+    unknowns:
+      - verbatim_notice_text_unrecorded
+      - opening_chapter_unrecorded
+      - contents_unrecorded
+  - id: F1-BOX-026
+    domain: inventory
+    kind: event
+    claim:
+      summary: Princess Donut is awarded a Silver Adventurer Box for dealing melee damage for the first time during the Juicer fight.
+      detail: "concept: box-award | recipient: donut | inventoryHolder: donut | boxName: Silver Adventurer Box | triggeredBy: achievement:Unnamed (dealing melee damage for the first time — Juicer fight) | delivery: non-carl-recipient | Awarded on Floor 1 Chapter 25."
+    evidence:
+      - sourceId: src-fandom-f1-achievements
+        locator:
+          book: 1
+          chapter: 25
+        relationship: supports
+        confidence: confirmed
+      - sourceId: src-fandom-donut-f1
+        locator:
+          book: 1
+          chapter: 25
+        relationship: corroborates
+        confidence: confirmed
+    unknowns:
+      - opening_chapter_unrecorded
+  - id: F1-BOX-027
+    domain: inventory
+    kind: event
+    claim:
+      summary: "Princess Donut's Silver Adventurer Box (Melee) yields an unnamed +2 DEX bracelet worn on her front leg."
+      detail: "concept: box-contents | recipient: donut | inventoryHolder: donut | boxName: Silver Adventurer Box | delivery: non-carl-recipient | Contents: unnamed +2 DEX bracelet worn on Donut's front leg; opened on Floor 1."
+    evidence:
+      - sourceId: src-fandom-donut-f1
+        locator:
+          book: 1
+        relationship: supports
+        confidence: confirmed
+    dependencies:
+      - F1-BOX-026
+    unknowns:
+      - opening_chapter_unrecorded
+  - id: F1-BOX-028
+    domain: inventory
+    kind: event
+    claim:
+      summary: "Princess Donut is awarded a Silver Survivor's Box for ending the Juicer boss battle below 5% health."
+      detail: "concept: box-award | recipient: donut | inventoryHolder: donut | boxName: Silver Survivor's Box | triggeredBy: achievement:Unnamed (ending boss battle below 5% health — Juicer fight) | delivery: non-carl-recipient | Awarded on Floor 1 Chapter 25."
+    evidence:
+      - sourceId: src-fandom-f1-achievements
+        locator:
+          book: 1
+          chapter: 25
+        relationship: supports
+        confidence: confirmed
+      - sourceId: src-fandom-donut-f1
+        locator:
+          book: 1
+          chapter: 25
+        relationship: corroborates
+        confidence: confirmed
+    unknowns:
+      - opening_chapter_unrecorded
+  - id: F1-BOX-029
+    domain: inventory
+    kind: event
+    claim:
+      summary: "Princess Donut's Silver Survivor's Box yields 12 Heal scrolls."
+      detail: "concept: box-contents | recipient: donut | inventoryHolder: donut | boxName: Silver Survivor's Box | delivery: non-carl-recipient | Contents: 12 Heal scrolls; opened on Floor 1."
+    evidence:
+      - sourceId: src-fandom-donut-f1
+        locator:
+          book: 1
+        relationship: supports
+        confidence: confirmed
+    dependencies:
+      - F1-BOX-028
+    unknowns:
+      - opening_chapter_unrecorded
+  - id: F1-BOX-030
+    domain: inventory
+    kind: event
+    claim:
+      summary: "Princess Donut is awarded a Bronze Survivor's Box for ending a boss battle below 10% health on Floor 1."
+      detail: "concept: box-award | recipient: donut | inventoryHolder: donut | boxName: Bronze Survivor's Box | triggeredBy: achievement:Unnamed (ending boss battle below 10% health) | delivery: non-carl-recipient | Awarded on Floor 1 Chapter 25; Donut custody noted as candidate."
+    evidence:
+      - sourceId: src-fandom-f1-achievements
+        locator:
+          book: 1
+          chapter: 25
+        relationship: supports
+        confidence: corroborated
+    unknowns:
+      - opening_chapter_unrecorded
+      - contents_unrecorded
+  - id: F1-BOX-031
+    domain: inventory
+    kind: event
+    claim:
+      summary: Princess Donut is awarded a Bronze Boss Box for killing the Juicer Neighborhood Boss on Floor 1.
+      detail: "concept: box-award | recipient: donut | inventoryHolder: donut | boxName: Bronze Boss Box | triggeredBy: boss-kill:Juicer (Neighborhood Boss) | delivery: non-carl-recipient | Awarded on Floor 1 Chapter 25."
+    evidence:
+      - sourceId: src-fandom-loot-boxes
+        locator:
+          book: 1
+        relationship: supports
+        confidence: confirmed
+      - sourceId: src-fandom-donut-f1
+        locator:
+          book: 1
+          chapter: 25
+        relationship: corroborates
+        confidence: confirmed
+    unknowns:
+      - opening_chapter_unrecorded
+  - id: F1-BOX-032
+    domain: inventory
+    kind: event
+    claim:
+      summary: "Princess Donut's Bronze Boss Box from the Juicer yields the Puddle Jumper spell."
+      detail: "concept: box-contents | recipient: donut | inventoryHolder: donut | boxName: Bronze Boss Box | delivery: non-carl-recipient | Contents: Puddle Jumper spell; opened on Floor 1."
+    evidence:
+      - sourceId: src-fandom-donut-f1
+        locator:
+          book: 1
+        relationship: supports
+        confidence: confirmed
+    dependencies:
+      - F1-BOX-031
+    unknowns:
+      - opening_chapter_unrecorded
+  - id: F1-BOX-033
+    domain: inventory
+    kind: event
+    claim:
+      summary: Carl is awarded a Gold Looter Box for storing more than 10 tons in inventory on Floor 1.
+      detail: "concept: box-award | recipient: carl | inventoryHolder: carl | boxName: Gold Looter Box | triggeredBy: achievement:Unnamed (storing >10 tons in inventory) | delivery: delivered-hud-notice | kind: reward | severity: success | verbatimText: unrecorded | Awarded on Floor 1 Chapter 25."
+    evidence:
+      - sourceId: src-fandom-f1-achievements
+        locator:
+          book: 1
+          chapter: 25
+        relationship: supports
+        confidence: corroborated
+      - sourceId: src-fandom-looter-box
+        locator:
+          book: 1
+        relationship: corroborates
+        confidence: corroborated
+    unknowns:
+      - verbatim_notice_text_unrecorded
+      - opening_chapter_unrecorded
+      - contents_unrecorded
+  - id: F1-BOX-034
+    domain: inventory
+    kind: event
+    claim:
+      summary: "Carl is awarded a Bronze Asshole's Box upon unlocking Bully and a Thief! on Floor 1."
+      detail: "concept: box-award | recipient: carl | inventoryHolder: carl | boxName: Bronze Asshole's Box | triggeredBy: achievement:Bully and a Thief! | delivery: delivered-hud-notice | kind: reward | severity: success | verbatimText: unrecorded | Awarded on Floor 1 Chapter 30."
+    evidence:
+      - sourceId: src-fandom-f1-achievements
+        locator:
+          book: 1
+          chapter: 30
+        relationship: supports
+        confidence: confirmed
+    unknowns:
+      - verbatim_notice_text_unrecorded
+      - opening_chapter_unrecorded
+      - contents_unrecorded
+  - id: F1-BOX-035
+    domain: inventory
+    kind: event
+    claim:
+      summary: "Carl is awarded a Silver Mechanic's Box upon unlocking Battlefield Construction! on Floor 1."
+      detail: "concept: box-award | recipient: carl | inventoryHolder: carl | boxName: Silver Mechanic's Box | triggeredBy: achievement:Battlefield Construction! | delivery: delivered-hud-notice | kind: reward | severity: success | verbatimText: unrecorded | Awarded on Floor 1 Chapter 30."
+    evidence:
+      - sourceId: src-fandom-f1-achievements
+        locator:
+          book: 1
+          chapter: 30
+        relationship: supports
+        confidence: confirmed
+      - sourceId: src-fandom-mechanics-box
+        locator:
+          book: 1
+        relationship: corroborates
+        confidence: confirmed
+    unknowns:
+      - verbatim_notice_text_unrecorded
+      - opening_chapter_unrecorded
+  - id: F1-BOX-036
+    domain: inventory
+    kind: event
+    claim:
+      summary: "Carl's Floor 1 Silver Mechanic's Box yields the Goo-Inator 3000 workbench shaping tool."
+      detail: "concept: box-contents | recipient: carl | inventoryHolder: carl | boxName: Silver Mechanic's Box | delivery: timeline-event-only-unestablished | Contents: Goo-Inator 3000 (workbench shaping tool); opened on Floor 1."
+    evidence:
+      - sourceId: src-fandom-mechanics-box
+        locator:
+          book: 1
+        relationship: supports
+        confidence: confirmed
+      - sourceId: src-abld-quick-ref
+        locator:
+          book: 1
+        relationship: corroborates
+        confidence: confirmed
+    dependencies:
+      - F1-BOX-035
+    unknowns:
+      - opening_chapter_unrecorded
+      - notification_delivery_unestablished
+  - id: F1-BOX-037
+    domain: inventory
+    kind: event
+    claim:
+      summary: Carl is awarded a Platinum Shoe Box upon unlocking This Little Piggy Went to Market! on Floor 1.
+      detail: "concept: box-award | recipient: carl | inventoryHolder: carl | boxName: Platinum Shoe Box | triggeredBy: achievement:This Little Piggy Went to Market! | delivery: delivered-hud-notice | kind: reward | severity: success | verbatimText: unrecorded | Carl's first Platinum box, awarded on Floor 1 Chapter 30."
+    evidence:
+      - sourceId: src-fandom-f1-achievements
+        locator:
+          book: 1
+          chapter: 30
+        relationship: supports
+        confidence: confirmed
+      - sourceId: src-fandom-shoe-box
+        locator:
+          book: 1
+        relationship: corroborates
+        confidence: confirmed
+    unknowns:
+      - verbatim_notice_text_unrecorded
+      - opening_chapter_unrecorded
+  - id: F1-BOX-038
+    domain: inventory
+    kind: event
+    claim:
+      summary: "Carl's Floor 1 Platinum Shoe Box possibly yields the Enchanted Pedicure Kit of the Sylph."
+      detail: "concept: box-contents | recipient: carl | inventoryHolder: carl | boxName: Platinum Shoe Box | delivery: timeline-event-only-unestablished | Wiki entry truncates after 'Enchanted...'; candidate match to Enchanted Pedicure Kit of the Sylph."
+    evidence:
+      - sourceId: src-fandom-shoe-box
+        locator:
+          book: 1
+        relationship: supports
+        confidence: candidate
+        note: "Wiki text truncates immediately after 'Loot: Enchanted...'."
+      - sourceId: src-abld-quick-ref
+        locator:
+          book: 1
+        relationship: context
+        confidence: candidate
+    dependencies:
+      - F1-BOX-037
+    unknowns:
+      - opening_chapter_unrecorded
+      - exact_item_contents_unverified
+      - notification_delivery_unestablished
+  - id: F1-BOX-039
+    domain: inventory
+    kind: event
+    claim:
+      summary: Carl and Princess Donut each receive a Silver Boss Box for killing a Borough Boss on Floor 1.
+      detail: "concept: box-award | recipient: party | inventoryHolder: party | boxName: Silver Boss Box | triggeredBy: boss-kill:Killing a Borough Boss | delivery: delivered-hud-notice | kind: reward | severity: success | verbatimText: unrecorded | Separate party awards to Carl and Donut on Floor 1 Chapter 30."
+    evidence:
+      - sourceId: src-fandom-f1-achievements
+        locator:
+          book: 1
+          chapter: 30
+        relationship: supports
+        confidence: confirmed
+      - sourceId: src-fandom-loot-boxes
+        locator:
+          book: 1
+        relationship: corroborates
+        confidence: confirmed
+    unknowns:
+      - verbatim_notice_text_unrecorded
+      - opening_chapter_unrecorded
+      - contents_unrecorded
+  - id: F1-BOX-040
+    domain: inventory
+    kind: event
+    claim:
+      summary: Princess Donut is awarded a Gold Beguiler Box for charming multiple dungeon mobs on Floor 1.
+      detail: "concept: box-award | recipient: donut | inventoryHolder: donut | boxName: Gold Beguiler Box | triggeredBy: achievement:Unnamed (charming multiple dungeon mobs) | delivery: non-carl-recipient | Chapter unrecorded on Floor 1."
+    evidence:
+      - sourceId: src-fandom-f1-achievements
+        locator:
+          book: 1
+        relationship: supports
+        confidence: candidate
+    unknowns:
+      - award_chapter_unrecorded
+      - opening_chapter_unrecorded
+      - contents_unrecorded
+  - id: F1-STAT-001
+    domain: crawler
+    kind: observation
+    claim:
+      summary: On Floor 1, Carl has a Strength of 9, allowing him to lift and swing a roughly 250-pound loaded barbell.
+      detail: "concept: crawler-stats | character: carl | STR: 9 | delivery: timeline-event-only-unestablished | Explicit Floor 1 Strength reading enabling Carl to lift and swing a ~250-pound loaded barbell."
+    evidence:
+      - sourceId: src-fandom-player-stats
+        locator:
+          book: 1
+        relationship: supports
+        confidence: confirmed
+    unknowns:
+      - notification_delivery_unestablished
+  - id: F1-STAT-002
+    domain: crawler
+    kind: observation
+    claim:
+      summary: "Princess Donut's post-biscuit Floor 1 baseline includes Strength 18, Base Constitution 2, Base Dexterity 8, Intelligence 17, and the Enhanced Growth Buff."
+      detail: "concept: crawler-stats | character: donut | STR: 18 | baseCON: 2 | baseDEX: 8 | INT: 17 | delivery: non-carl-recipient | Enhanced Growth Buff automatically distributes +1 STR, +1 INT, and +2 CHA per level-up with zero manually allocatable points."
+    evidence:
+      - sourceId: src-fandom-player-stats
+        locator:
+          book: 1
+        relationship: supports
+        confidence: confirmed
+      - sourceId: src-fandom-donut-f1
+        locator:
+          book: 1
+        relationship: corroborates
+        confidence: confirmed
+      - sourceId: src-fandom-enhanced-growth
+        locator:
+          book: 1
+        relationship: corroborates
+        confidence: confirmed
+  - id: F1-VIT-001
+    domain: crawler
+    kind: state
+    claim:
+      summary: The Dungeon HUD tracks Health via a color-shifting bar and percentage thresholds without raw integer HP pools, and subsumes Stamina under Constitution.
+      detail: "concept: crawler-vitals | character: party | healthDisplay: percentage-bar-only | lowHealthAlert: DANGER LOW HEALTH | stamina: subsumed-under-CON-no-numeric-pool | delivery: delivered-hud-notice | kind: system | severity: critical | verbatimText: DANGER LOW HEALTH | Heal spell restores ~20% health for 2 MP; Standard Healing Potions restore at least 50% health; internal bleeding continues draining Carl's bar even at 6% health."
+    evidence:
+      - sourceId: src-fandom-health
+        locator:
+          book: 1
+        relationship: supports
+        confidence: confirmed
+      - sourceId: src-fandom-player-stats
+        locator:
+          book: 1
+        relationship: corroborates
+        confidence: confirmed
+  - id: F1-VIT-002
+    domain: crawler
+    kind: observation
+    claim:
+      summary: On Floor 1, Carl has 3/3 Mana regenerating at roughly 1 MP per hour and a potion cooldown of roughly 15 seconds.
+      detail: "concept: crawler-vitals | character: carl | mana: 3/3 | manaRegen: ~1 MP/hour | potionCooldown: ~15 seconds | delivery: timeline-event-only-unestablished | Mana pool tracks Intelligence (~1:1 at INT 3); Constitution governs potion cooldown."
+    evidence:
+      - sourceId: src-fandom-player-stats
+        locator:
+          book: 1
+        relationship: supports
+        confidence: confirmed
+      - sourceId: src-fandom-magic-spells
+        locator:
+          book: 1
+        relationship: corroborates
+        confidence: confirmed
+    unknowns:
+      - notification_delivery_unestablished
+  - id: F1-VIT-003
+    domain: crawler
+    kind: observation
+    claim:
+      summary: On Floor 1 after eating the Enhanced Pet Biscuit, Princess Donut has 17/17 Mana regenerating at roughly 1 MP per minute and a potion cooldown of roughly 2 minutes.
+      detail: "concept: crawler-vitals | character: donut | mana: 17/17 | manaRegen: ~1 MP/minute | potionCooldown: ~2 minutes | delivery: non-carl-recipient | Mana pool tracks Intelligence (~1:1 at INT 17)."
+    evidence:
+      - sourceId: src-fandom-player-stats
+        locator:
+          book: 1
+        relationship: supports
+        confidence: confirmed
+      - sourceId: src-fandom-magic-spells
+        locator:
+          book: 1
+        relationship: corroborates
+        confidence: confirmed
+  - id: F1-VIT-004
+    domain: crawler
+    kind: observation
+    claim:
+      summary: Princess Donut ends the Floor 1 Chapter 25 Juicer boss battle below 5% Health.
+      detail: "concept: crawler-vitals | character: donut | healthPercent: <5% | delivery: non-carl-recipient | Explicit percentage bound triggering Donut's Silver Survivor's Box."
+    evidence:
+      - sourceId: src-fandom-f1-achievements
+        locator:
+          book: 1
+          chapter: 25
+        relationship: supports
+        confidence: confirmed
+      - sourceId: src-fandom-donut-f1
+        locator:
+          book: 1
+          chapter: 25
+        relationship: corroborates
+        confidence: confirmed

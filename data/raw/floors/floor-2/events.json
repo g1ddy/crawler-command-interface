@@ -334,6 +334,27 @@
     ]
   },
   {
+    "id": "evt-f2-bigboi-boxers-equipped",
+    "type": "ItemEquipped",
+    "position": {
+      "floor": 2,
+      "book": 1,
+      "chapter": 31
+    },
+    "itemInstanceId": "inst-f2-bigboi-boxers",
+    "slot": "LEGS",
+    "summary": "Carl equips the Enchanted BigBoi Boxers, replacing his Earth boxers.",
+    "evidence": [
+      {
+        "sourceId": "src-wiki-carl-floor-2",
+        "locator": {
+          "section": "Gear Gained"
+        },
+        "confidence": "corroborated"
+      }
+    ]
+  },
+  {
     "id": "evt-f2-protective-shell-granted",
     "type": "SpellGranted",
     "position": {

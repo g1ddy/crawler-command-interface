@@ -95,10 +95,12 @@ test("derivePetPresentation formats acquired pet before bonding/naming", () => {
   const pres = derivePetPresentation({ pets: [acquiredPet] });
   assert.equal(pres.hasPets, true);
   assert.equal(pres.petCount, 1);
-  assert.equal(pres.badgeLabel, "1 PET");
+  assert.equal(pres.badgeLabel, "1 UNBONDED");
 
   const [pet] = pres.pets;
   assert.equal(pet.petId, "pet-mongo");
+  assert.equal(pet.panelTitle, "UNBONDED PET-CLASS MOB · MONGOLIENSIS");
+  assert.equal(pet.unbondedNote, "Claimed pet-class mob — bond not yet established.");
   assert.equal(pet.displayName, "mongoliensis");
   assert.equal(pet.hasExplicitName, false);
   assert.equal(pet.speciesLabel, "Species: Mongoliensis");
@@ -127,8 +129,11 @@ test("derivePetPresentation formats bonded and named pet with title", () => {
   };
 
   const pres = derivePetPresentation({ pets: [bondedPet] });
+  assert.equal(pres.badgeLabel, "1 PET");
   const [pet] = pres.pets;
 
+  assert.equal(pet.panelTitle, "PET · MONGO");
+  assert.equal(pet.unbondedNote, undefined);
   assert.equal(pet.displayName, "Mongo");
   assert.equal(pet.hasExplicitName, true);
   assert.equal(pet.formattedTitle, "«Royal Steed»");

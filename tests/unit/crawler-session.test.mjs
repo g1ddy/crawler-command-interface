@@ -10,14 +10,15 @@ test("CrawlerSessionController manages state and commands cleanly", () => {
     storageAdapter: null,
   });
 
-  const sequence = 117; // Replay sequence where pet is acquired but not bonded
+  const acquiredEvent = compiledTimeline.events.find((e) => e.id === "evt-f2-mongo-acquired");
+  const sequence = acquiredEvent ? acquiredEvent.sequence - 1 : 100;
 
-  // Step to sequence 117
+  // Step to pre-pet-acquisition sequence
   controller.selectSequence(sequence);
   const snapshotSeq = controller.getSnapshot();
 
   assert.strictEqual(snapshotSeq.isLive, false);
-  assert.strictEqual(snapshotSeq.currentSeq, 117);
+  assert.strictEqual(snapshotSeq.currentSeq, sequence);
   assert.strictEqual(snapshotSeq.capabilities.pet, false);
   assert.strictEqual(snapshotSeq.capabilities.party, true);
 

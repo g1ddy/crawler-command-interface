@@ -1,0 +1,223 @@
+schemaVersion: crawler-research/v1
+storyId: dcc
+floor: 4
+sources:
+  - id: src-fandom-carl-f4
+    kind: wiki
+    trust: corroborating
+    title: Carl/Floor 4 | Dungeon Crawler Carl Wiki | Fandom
+    url: https://dungeon-crawler-carl.fandom.com/wiki/Carl/Floor_4
+  - id: src-fandom-necklace
+    kind: wiki
+    trust: corroborating
+    title: Enchanted Necklace of Haute Bourgeoisie | Dungeon Crawler Carl Wiki | Fandom
+    url: https://dungeon-crawler-carl.fandom.com/wiki/Enchanted_Necklace_of_Haute_Bourgeoisie
+  - id: src-fandom-trollskin
+    kind: wiki
+    trust: corroborating
+    title: Enchanted Trollskin Shirt of Pummeling | Dungeon Crawler Carl Wiki | Fandom
+    url: https://dungeon-crawler-carl.fandom.com/wiki/Enchanted_Trollskin_Shirt_of_Pummeling
+  - id: src-fandom-splatter-skunk
+    kind: wiki
+    trust: corroborating
+    title: Enchanted Toe Ring of the Splatter Skunk | Dungeon Crawler Carl Wiki | Fandom
+    url: https://dungeon-crawler-carl.fandom.com/wiki/Enchanted_Toe_Ring_of_the_Splatter_Skunk
+  - id: src-fandom-scroll-upgrade
+    kind: wiki
+    trust: corroborating
+    title: Scroll of Upgrade | Dungeon Crawler Carl Wiki | Fandom
+    url: https://dungeon-crawler-carl.fandom.com/wiki/Scroll_of_Upgrade
+  - id: src-fandom-divine-suffering
+    kind: wiki
+    trust: corroborating
+    title: "Enchanted Night Wyrm's Ring of Divine Suffering | Dungeon Crawler Carl Wiki | Fandom"
+    url: https://dungeon-crawler-carl.fandom.com/wiki/Enchanted_Night_Wyrm%27s_Ring_of_Divine_Suffering
+  - id: src-fandom-auto-buckler
+    kind: wiki
+    trust: corroborating
+    title: Enchanted Auto Buckler of the Peach Pit | Dungeon Crawler Carl Wiki | Fandom
+    url: https://dungeon-crawler-carl.fandom.com/wiki/Enchanted_Auto_Buckler_of_the_Peach_Pit
+  - id: src-fandom-cookbook
+    kind: wiki
+    trust: corroborating
+    title: "Dungeon Anarchist's Cookbook (Item) | Dungeon Crawler Carl Wiki | Fandom"
+    url: https://dungeon-crawler-carl.fandom.com/wiki/Dungeon_Anarchist%27s_Cookbook_(Item)
+  - id: src-fandom-saddle
+    kind: wiki
+    trust: corroborating
+    title: Enchanted Mongoliensis Saddle | Dungeon Crawler Carl Wiki | Fandom
+    url: https://dungeon-crawler-carl.fandom.com/wiki/Enchanted_Mongoliensis_Saddle
+  - id: src-fandom-mongo
+    kind: wiki
+    trust: corroborating
+    title: Mongo | Dungeon Crawler Carl Wiki | Fandom
+    url: https://dungeon-crawler-carl.fandom.com/wiki/Mongo
+  - id: src-fandom-engineers-key
+    kind: wiki
+    trust: corroborating
+    title: "Engineer's Key | Dungeon Crawler Carl Wiki | Fandom"
+    url: https://dungeon-crawler-carl.fandom.com/wiki/Engineer%27s_Key
+  - id: src-fandom-pvp-coupon
+    kind: wiki
+    trust: corroborating
+    title: PVP Coupon | Dungeon Crawler Carl Wiki | Fandom
+    url: https://dungeon-crawler-carl.fandom.com/wiki/PVP_Coupon
+claims:
+  - id: F4-EQP-001
+    domain: equipment
+    kind: event
+    claim:
+      summary: Carl equips the Enchanted Necklace of Haute Bourgeoisie at the start of Floor 4 alongside his Nightgaunt Cloak.
+      detail: "concept: equipment-lifecycle | owner: carl | inventoryHolder: none | equippedOn: carl | slot: NECK | triggeredBy: loot:Platinum Tyrant Box (Medium Skyfowl Settlement) | delivery: delivered-hud-notice | kind: reward | severity: info | Carl equips the necklace with its embedded Poor Sapphire (+5 DEX, Talon Strike Level 5, 432 Gold settlement taxes every 10 days) concurrently with his Nightgaunt Cloak."
+    evidence:
+      - sourceId: src-fandom-necklace
+        locator:
+          book: 3
+        relationship: supports
+        confidence: confirmed
+      - sourceId: src-fandom-carl-f4
+        locator:
+          book: 3
+        relationship: corroborates
+        confidence: confirmed
+    unknowns:
+      - verbatim_notice_text_unrecorded
+  - id: F4-EQP-002
+    domain: inventory
+    kind: event
+    claim:
+      summary: "Carl acquires The Dungeon Anarchist's Cookbook (24th Edition) on Floor 4 and carries it in inventory rather than an equipment slot."
+      detail: "concept: equipment-lifecycle | owner: carl | inventoryHolder: carl | equippedOn: none | slot: unstated | triggeredBy: fan-vote:Fan Box Prize Carousel | delivery: delivered-hud-notice | kind: reward | severity: info | Carl selects The Dungeon Anarchist's Cookbook from his Fan Box Prize Carousel and keeps it in inventory to access its hidden scratchpad archive."
+    evidence:
+      - sourceId: src-fandom-cookbook
+        locator:
+          book: 3
+        relationship: supports
+        confidence: confirmed
+    unknowns:
+      - verbatim_notice_text_unrecorded
+  - id: F4-EQP-003
+    domain: equipment
+    kind: event
+    claim:
+      summary: Carl upgrades his Enchanted Trollskin Shirt of Pummeling (+3 DEX) using a Scroll of Upgrade in Book 3 Ch. 10-15.
+      detail: "concept: equipment-lifecycle | owner: carl | inventoryHolder: none | equippedOn: carl | slot: UNDERSHIRT | triggeredBy: loot:Bronze Boss Box (Nightmare Express Scroll of Upgrade) | delivery: delivered-hud-notice | kind: progression | severity: info | Reading the short-shelf-life Scroll of Upgrade adds +3 Dexterity to Carl's Trollskin Shirt."
+    evidence:
+      - sourceId: src-fandom-trollskin
+        locator:
+          book: 3
+        relationship: supports
+        confidence: confirmed
+      - sourceId: src-fandom-scroll-upgrade
+        locator:
+          book: 3
+        relationship: corroborates
+        confidence: confirmed
+    unknowns:
+      - verbatim_notice_text_unrecorded
+  - id: F4-EQP-004
+    domain: equipment
+    kind: event
+    claim:
+      summary: Carl upgrades his Enchanted Toe Ring of the Splatter Skunk (+10 STR, +5 Powerful Strike) using a Scroll of Upgrade won at the Desperado Club Casino.
+      detail: "concept: equipment-lifecycle | owner: carl | inventoryHolder: none | equippedOn: carl | slot: FEET (right index toe) | triggeredBy: shop:Desperado Club Casino Wheel of Fortune (Scroll of Upgrade) | delivery: delivered-hud-notice | kind: progression | severity: info | Using his Floor 3 100,000-gold comp chip, Carl wins a Scroll of Upgrade that boosts his Splatter Skunk Toe Ring to +10 STR and +5 Powerful Strike."
+    evidence:
+      - sourceId: src-fandom-splatter-skunk
+        locator:
+          book: 3
+        relationship: supports
+        confidence: confirmed
+      - sourceId: src-fandom-scroll-upgrade
+        locator:
+          book: 3
+        relationship: corroborates
+        confidence: confirmed
+    unknowns:
+      - exact_chapter_unstated
+      - verbatim_notice_text_unrecorded
+  - id: F4-EQP-005
+    domain: equipment
+    kind: event
+    claim:
+      summary: "Carl receives and briefly equips the Enchanted Night Wyrm's Ring of Divine Suffering from Frank Q in Book 3 Ch. 18, then unequips it on Mordecai's warning."
+      detail: "concept: equipment-lifecycle | owner: carl | inventoryHolder: carl | equippedOn: none | slot: RING (HANDS) | triggeredBy: loot:Transfer from Frank Q | delivery: delivered-hud-notice | kind: system | severity: warning | Carl equips the unique ring (+5% all stats, Marked for Death; max 1 per crawler) for its stat bonus before unequipping it into inventory after Mordecai warns that bearers are targeted by Sixth Floor hunters."
+    evidence:
+      - sourceId: src-fandom-divine-suffering
+        locator:
+          book: 3
+          chapter: 18
+        relationship: supports
+        confidence: confirmed
+      - sourceId: src-fandom-carl-f4
+        locator:
+          book: 3
+        relationship: corroborates
+        confidence: confirmed
+    unknowns:
+      - verbatim_notice_text_unrecorded
+  - id: F4-EQP-006
+    domain: equipment
+    kind: event
+    claim:
+      summary: Katia Grim transfers the Enchanted Auto Buckler of the Peach Pit to Carl in Book 3 Ch. 29, and Carl equips it on his left wrist.
+      detail: "concept: equipment-lifecycle | owner: carl | inventoryHolder: none | equippedOn: carl | slot: WRISTS (left wrist) / ACCESSORY | triggeredBy: loot:Transfer from Katia Grim | delivery: delivered-hud-notice | kind: system | severity: info | Carl equips Katia's Auto Buckler on his left wrist (metallic buckler on command; Shatter enchantment with 1.5% disarm chance)."
+    evidence:
+      - sourceId: src-fandom-auto-buckler
+        locator:
+          book: 3
+          chapter: 29
+        relationship: supports
+        confidence: confirmed
+      - sourceId: src-fandom-carl-f4
+        locator:
+          book: 3
+        relationship: corroborates
+        confidence: confirmed
+    unknowns:
+      - verbatim_notice_text_unrecorded
+  - id: F4-PETG-001
+    domain: pet
+    kind: event
+    claim:
+      summary: Donut acquires and equips the Enchanted Mongoliensis Saddle onto Mongo in Book 3 Ch. 7-10.
+      detail: "concept: pet-gear | owner: donut | inventoryHolder: none-equipped-on-pet | equippedOn: mongo | slot: PET_TORSO / MOUNT | triggeredBy: fan-vote:Platinum Fan Box | delivery: non-carl-recipient | Tailored to Cat species and affixed once Mongo reaches Level 15 pony size; grants Mongo +20% CON and +20% melee damage while occupied and grants Donut +15% offensive spell damage and Anti-Piercing Resistance."
+    evidence:
+      - sourceId: src-fandom-saddle
+        locator:
+          book: 3
+          chapter: 10
+        relationship: supports
+        confidence: confirmed
+      - sourceId: src-fandom-mongo
+        locator:
+          book: 3
+        relationship: corroborates
+        confidence: confirmed
+  - id: F4-CONS-001
+    domain: quest
+    kind: event
+    claim:
+      summary: "Carl loots and uses the Floor 4-scoped Engineer's Key from Mantaur engineer Gore-Gore."
+      detail: "concept: consumable-ticket-lifecycle | owner: carl | inventoryHolder: carl | equippedOn: none | slot: unstated | triggeredBy: loot:Mantaur engineer Gore-Gore | delivery: timeline-event-only-unestablished | The Engineer's Key grants access to Iron Tangle engineer compartments and Abyss Station Portals to Trainyards and is scoped strictly to Floor 4."
+    evidence:
+      - sourceId: src-fandom-engineers-key
+        locator:
+          book: 3
+        relationship: supports
+        confidence: confirmed
+    unknowns:
+      - notification_delivery_unestablished
+      - exact_loot_chapter_unstated
+  - id: F4-CONS-002
+    domain: inventory
+    kind: event
+    claim:
+      summary: "Donut receives the party's PVP Coupons in Book 3 Ch. 18 and disposes of Carl's and Katia's coupons without redeeming them."
+      detail: "concept: consumable-ticket-lifecycle | owner: donut | inventoryHolder: none | equippedOn: none | slot: unstated | triggeredBy: system-rule:First party member with Player Killer Skull | delivery: non-carl-recipient | Donut receives the fire-indestructible PVP Coupons for the party and disposes of Carl's and Katia's coupons by Ch. 18-20; Carl is only the named target, not the owner."
+    evidence:
+      - sourceId: src-fandom-pvp-coupon
+        locator:
+          book: 3
+          chapter: 18
+        relationship: supports
+        confidence: confirmed

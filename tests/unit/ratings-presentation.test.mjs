@@ -11,13 +11,13 @@ test("deriveRatingsPresentation handles empty or unobserved broadcast telemetry 
   assert.equal(result.totalViewersFormatted, undefined);
 });
 
-test("deriveRatingsPresentation formats audience badge correctly with viewers", () => {
+test("deriveRatingsPresentation keeps audience badge concise without duplicating viewer count", () => {
   const obs = {
     viewers: { sequence: 5, key: "viewers", value: 1250, status: "stated", basis: "exact-observation", evidence: [], referenceObservationIds: [] },
   };
 
   const result = deriveRatingsPresentation({ observations: obs, isLive: true });
-  assert.equal(result.audienceBadgeLabel, "LIVE AUDIENCE 1,250");
+  assert.equal(result.audienceBadgeLabel, "LIVE AUDIENCE");
   assert.equal(result.totalViewersFormatted, "1,250");
 });
 
