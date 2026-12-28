@@ -1,0 +1,86 @@
+[
+  {
+    "id": "src-penguin-book5-f6",
+    "kind": "official-preview",
+    "trust": "primary",
+    "title": "The Butcher's Masquerade (Book 5) — Penguin UK Official Sample PDF",
+    "url": "https://cdn.penguin.co.uk/dam-assets/books/9780241829820/9780241829820-sample.pdf"
+  },
+  {
+    "id": "src-prh-book5-f6",
+    "kind": "official-preview",
+    "trust": "primary",
+    "title": "The Butcher's Masquerade — Penguin Random House Retail Excerpt",
+    "url": "https://www.penguinrandomhouseretail.com/book/?isbn=9780593955994"
+  },
+  {
+    "id": "src-fandom-sixth-floor-f6",
+    "kind": "wiki",
+    "trust": "corroborating",
+    "title": "Sixth Floor — Dungeon Crawler Carl Wiki (Fandom)",
+    "url": "https://dungeon-crawler-carl.fandom.com/wiki/Sixth_Floor"
+  },
+  {
+    "id": "src-fandom-book5-chapters-f6",
+    "kind": "wiki",
+    "trust": "corroborating",
+    "title": "Book 5 Chapter Summaries — Dungeon Crawler Carl Wiki (Fandom)",
+    "url": "https://dungeon-crawler-carl.fandom.com/wiki/Book_5_Chapter_Summaries"
+  },
+  {
+    "id": "src-fandom-creeping-quest-f6",
+    "kind": "wiki",
+    "trust": "corroborating",
+    "title": "Creeping Apocalypse Quest — Dungeon Crawler Carl Wiki (Fandom)",
+    "url": "https://dungeon-crawler-carl.fandom.com/wiki/Creeping_Apocalypse_Quest"
+  },
+  {
+    "id": "src-fandom-masquerade-ball-f6",
+    "kind": "wiki",
+    "trust": "corroborating",
+    "title": "Butcher's Masquerade Ball — Dungeon Crawler Carl Wiki (Fandom)",
+    "url": "https://dungeon-crawler-carl.fandom.com/wiki/Butcher%27s_Masquerade_Ball"
+  },
+  {
+    "id": "src-fandom-masquerade-spell-f6",
+    "kind": "wiki",
+    "trust": "corroborating",
+    "title": "Butcher's Masquerade Spell — Dungeon Crawler Carl Wiki (Fandom)",
+    "url": "https://dungeon-crawler-carl.fandom.com/wiki/Butcher%27s_Masquerade_Spell"
+  },
+  {
+    "id": "src-fandom-seventh-floor-f6",
+    "kind": "wiki",
+    "trust": "corroborating",
+    "title": "Seventh Floor — Dungeon Crawler Carl Wiki (Fandom)",
+    "url": "https://dungeon-crawler-carl.fandom.com/wiki/Seventh_Floor"
+  },
+  {
+    "id": "src-fandom-leaderboard-f6",
+    "kind": "wiki",
+    "trust": "corroborating",
+    "title": "Leaderboard — Dungeon Crawler Carl Wiki (Fandom)",
+    "url": "https://dungeon-crawler-carl.fandom.com/wiki/Leaderboard"
+  },
+  {
+    "id": "src-wikioasis-seventh-floor-f6",
+    "kind": "wiki",
+    "trust": "corroborating",
+    "title": "Seventh Floor — Dungeon Crawler Carl Wiki (WikiOasis)",
+    "url": "https://dungeoncrawlercarl.wikioasis.org/wiki/Seventh_Floor"
+  },
+  {
+    "id": "src-sparknotes-b5-ch37-f6",
+    "kind": "editorial",
+    "trust": "corroborating",
+    "title": "The Butcher's Masquerade Chapter 37 Summary — SparkNotesAI",
+    "url": "https://www.sparknotesai.com/books/bda1df1a-1a5a-40b1-a906-3993f3022bdb/chapters/bb00117f-5155-4bb7-b7e5-6388a2fdd714"
+  },
+  {
+    "id": "src-scribd-b5-f6",
+    "kind": "fan-compendium",
+    "trust": "candidate",
+    "title": "The Butcher's Masquerade (Excerpt Upload) — Scribd",
+    "url": "https://www.scribd.com/document/692136799/The-Butchers-Masquerade-by-Matt-Dinniman-pdfread-net"
+  }
+]

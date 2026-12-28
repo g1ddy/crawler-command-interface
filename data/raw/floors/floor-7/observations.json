@@ -1,0 +1,103 @@
+[
+  {
+    "id": "obs-countdown-floor-7-collapse-entered",
+    "kind": "countdown-remaining",
+    "eventId": "evt-f7-entered",
+    "countdownId": "countdown-floor-7-collapse",
+    "remainingSeconds": 1728000,
+    "activationOffset": 0,
+    "note": "Seventh Floor opens with a scheduled 20-day (1,728,000s) collapse countdown.",
+    "evidence": [
+      {
+        "sourceId": "src-fandom-seventh-floor-f7",
+        "confidence": "confirmed",
+        "locator": {
+          "book": 5,
+          "section": "Epilogue"
+        }
+      }
+    ]
+  },
+  {
+    "id": "obs-f7-pop-entered",
+    "kind": "floor-metrics",
+    "eventId": "evt-f7-entered",
+    "remainingCrawlers": 38532,
+    "evidence": [
+      {
+        "sourceId": "src-fandom-seventh-floor-f7",
+        "confidence": "confirmed",
+        "locator": {
+          "book": 5,
+          "section": "Epilogue"
+        }
+      },
+      {
+        "sourceId": "src-wikioasis-seventh-floor-f7",
+        "confidence": "confirmed",
+        "locator": {
+          "book": 5,
+          "section": "Epilogue"
+        }
+      }
+    ]
+  },
+  {
+    "id": "obs-countdown-floor-7-collapse-broken",
+    "kind": "countdown-remaining",
+    "eventId": "evt-f7-collapsed",
+    "countdownId": "countdown-floor-7-collapse",
+    "remainingSeconds": 0,
+    "note": "Prepotente's exploit disintegrates Floor 7 within minutes of opening, collapsing the timer to 0s.",
+    "evidence": [
+      {
+        "sourceId": "src-fandom-seventh-floor-f7",
+        "confidence": "confirmed",
+        "locator": {
+          "book": 5,
+          "section": "Epilogue"
+        }
+      },
+      {
+        "sourceId": "src-wikioasis-seventh-floor-f7",
+        "confidence": "confirmed",
+        "locator": {
+          "book": 5,
+          "section": "Epilogue"
+        }
+      },
+      {
+        "sourceId": "src-youtube-f7-f7",
+        "confidence": "candidate",
+        "locator": {
+          "book": 5,
+          "section": "Epilogue"
+        }
+      }
+    ]
+  },
+  {
+    "id": "obs-f7-pop-exited",
+    "kind": "floor-metrics",
+    "eventId": "evt-f7-collapsed",
+    "remainingCrawlers": 38532,
+    "evidence": [
+      {
+        "sourceId": "src-fandom-seventh-floor-f7",
+        "confidence": "confirmed",
+        "locator": {
+          "book": 5,
+          "section": "Epilogue"
+        }
+      },
+      {
+        "sourceId": "src-wikioasis-seventh-floor-f7",
+        "confidence": "confirmed",
+        "locator": {
+          "book": 5,
+          "section": "Epilogue"
+        }
+      }
+    ]
+  }
+]

@@ -1,0 +1,126 @@
+[
+  {
+    "id": "obs-countdown-floor-6-collapse-entered",
+    "kind": "countdown-remaining",
+    "eventId": "evt-f6-entered",
+    "countdownId": "countdown-floor-6-collapse",
+    "remainingSeconds": 1468800,
+    "activationOffset": 0,
+    "note": "Sixth Floor opens with a 17-day (1,468,800s) collapse countdown.",
+    "evidence": [
+      {
+        "sourceId": "src-fandom-sixth-floor-f6",
+        "confidence": "confirmed",
+        "locator": {
+          "book": 5,
+          "chapter": 1
+        }
+      },
+      {
+        "sourceId": "src-penguin-book5-f6",
+        "confidence": "confirmed",
+        "locator": {
+          "book": 5,
+          "chapter": 1
+        }
+      },
+      {
+        "sourceId": "src-scribd-b5-f6",
+        "confidence": "candidate",
+        "locator": {
+          "book": 5,
+          "chapter": 1
+        },
+        "note": "Supplies verbatim tail 'They will be released in 30 hours. Run.'"
+      }
+    ]
+  },
+  {
+    "id": "obs-f6-pop-entered",
+    "kind": "floor-metrics",
+    "eventId": "evt-f6-entered",
+    "remainingCrawlers": 85223,
+    "evidence": [
+      {
+        "sourceId": "src-penguin-book5-f6",
+        "confidence": "confirmed",
+        "locator": {
+          "book": 5,
+          "chapter": 1
+        }
+      },
+      {
+        "sourceId": "src-prh-book5-f6",
+        "confidence": "confirmed",
+        "locator": {
+          "book": 5,
+          "chapter": 1
+        }
+      },
+      {
+        "sourceId": "src-fandom-sixth-floor-f6",
+        "confidence": "confirmed",
+        "locator": {
+          "book": 5,
+          "chapter": 1
+        }
+      }
+    ]
+  },
+  {
+    "id": "obs-countdown-floor-6-collapse-masquerade",
+    "kind": "countdown-remaining",
+    "eventId": "evt-f6-masquerade-start",
+    "countdownId": "countdown-floor-6-collapse",
+    "remainingSeconds": 108000,
+    "note": "The Butcher's Masquerade begins at 30 hours (108,000s) remaining before Floor 6 collapse.",
+    "evidence": [
+      {
+        "sourceId": "src-fandom-masquerade-ball-f6",
+        "confidence": "confirmed",
+        "locator": {
+          "book": 5,
+          "chapter": 65
+        }
+      },
+      {
+        "sourceId": "src-fandom-sixth-floor-f6",
+        "confidence": "confirmed",
+        "locator": {
+          "book": 5
+        }
+      }
+    ]
+  },
+  {
+    "id": "obs-f6-pop-exited",
+    "kind": "floor-metrics",
+    "eventId": "evt-f6-descended",
+    "remainingCrawlers": 38532,
+    "evidence": [
+      {
+        "sourceId": "src-fandom-seventh-floor-f6",
+        "confidence": "confirmed",
+        "locator": {
+          "book": 5,
+          "chapter": 77
+        }
+      },
+      {
+        "sourceId": "src-wikioasis-seventh-floor-f6",
+        "confidence": "confirmed",
+        "locator": {
+          "book": 5
+        }
+      },
+      {
+        "sourceId": "src-fandom-masquerade-ball-f6",
+        "confidence": "confirmed",
+        "locator": {
+          "book": 5,
+          "chapter": 75
+        }
+      }
+    ]
+  }
+]

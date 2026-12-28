@@ -1,0 +1,17 @@
+{
+  "authoringVersion": "crawler-floor-raw/v1",
+  "storyId": "dungeon-crawler-carl",
+  "floor": {
+    "id": "floor-5",
+    "ordinal": 5,
+    "title": "The Bubbles",
+    "book": 4,
+    "bookTitle": "The Gate of the Feral Gods",
+    "continuity": "canonical",
+    "coverage": {
+      "kind": "curated-critical",
+      "statement": "Layer-by-domain Floor 5 spine (floor boundaries, rules, collapse countdowns, crawler population telemetry, and major chapter anchors). Additional domain layers (party/pets, skills/magic, achievements/quests, equipment/boxes, broadcasts/messages) are layered incrementally prior to the #361 chronology audit.",
+      "completeness": "partial"
+    }
+  }
+}

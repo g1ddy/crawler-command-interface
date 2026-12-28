@@ -1,0 +1,262 @@
+{
+  "$schema": "https://g1ddy.github.io/crawler-command-interface/schema/crawler-floor.v2.schema.json",
+  "authoringVersion": "crawler-floor/v2",
+  "storyId": "dungeon-crawler-carl",
+  "floor": {
+    "id": "floor-7",
+    "ordinal": 7,
+    "title": "The Great Race",
+    "book": 5,
+    "bookTitle": "The Butcher's Masquerade",
+    "continuity": "canonical",
+    "coverage": {
+      "kind": "curated-critical",
+      "statement": "Layer-by-domain Floor 7 spine (floor boundaries, rules, collapse countdowns, crawler population telemetry, and major chapter anchors). Additional domain layers (party/pets, skills/magic, achievements/quests, equipment/boxes, broadcasts/messages) are layered incrementally prior to the #361 chronology audit.",
+      "completeness": "partial"
+    }
+  },
+  "sources": [
+    {
+      "id": "src-fandom-seventh-floor-f7",
+      "kind": "wiki",
+      "trust": "corroborating",
+      "title": "Seventh Floor — Dungeon Crawler Carl Wiki (Fandom)",
+      "url": "https://dungeon-crawler-carl.fandom.com/wiki/Seventh_Floor"
+    },
+    {
+      "id": "src-wikioasis-seventh-floor-f7",
+      "kind": "wiki",
+      "trust": "corroborating",
+      "title": "Seventh Floor — Dungeon Crawler Carl Wiki (WikiOasis)",
+      "url": "https://dungeoncrawlercarl.wikioasis.org/wiki/Seventh_Floor"
+    },
+    {
+      "id": "src-fandom-stairwells-f7",
+      "kind": "wiki",
+      "trust": "corroborating",
+      "title": "Stairwells — Dungeon Crawler Carl Wiki (Fandom)",
+      "url": "https://dungeon-crawler-carl.fandom.com/wiki/Stairwells"
+    },
+    {
+      "id": "src-youtube-f7-f7",
+      "kind": "discussion",
+      "trust": "candidate",
+      "title": "The Butcher's Masquerade Floor 7 Scene Clip — YouTube",
+      "url": "https://www.youtube.com/watch?v=TKcMxF2dA3w"
+    }
+  ],
+  "catalog": {
+    "items": [],
+    "achievements": []
+  },
+  "countdowns": [
+    {
+      "id": "countdown-floor-7-collapse",
+      "title": "Seventh Floor Collapse",
+      "target": "floor-collapse",
+      "references": [
+        {
+          "anchorEventId": "evt-f7-entered",
+          "remainingSeconds": 1728000,
+          "activationOffset": 0,
+          "evidence": [
+            {
+              "sourceId": "src-fandom-seventh-floor-f7",
+              "confidence": "confirmed",
+              "locator": {
+                "book": 5,
+                "section": "Epilogue"
+              }
+            }
+          ],
+          "note": "Seventh Floor opens with a scheduled 20-day (1,728,000s) collapse countdown."
+        },
+        {
+          "anchorEventId": "evt-f7-collapsed",
+          "remainingSeconds": 0,
+          "evidence": [
+            {
+              "sourceId": "src-fandom-seventh-floor-f7",
+              "confidence": "confirmed",
+              "locator": {
+                "book": 5,
+                "section": "Epilogue"
+              }
+            },
+            {
+              "sourceId": "src-wikioasis-seventh-floor-f7",
+              "confidence": "confirmed",
+              "locator": {
+                "book": 5,
+                "section": "Epilogue"
+              }
+            },
+            {
+              "sourceId": "src-youtube-f7-f7",
+              "confidence": "candidate",
+              "locator": {
+                "book": 5,
+                "section": "Epilogue"
+              }
+            }
+          ],
+          "note": "Prepotente's exploit disintegrates Floor 7 within minutes of opening, collapsing the timer to 0s."
+        }
+      ]
+    }
+  ],
+  "events": [
+    {
+      "id": "evt-f7-entered",
+      "type": "NarrativeEvent",
+      "kind": "floor-entered",
+      "position": {
+        "floor": 7,
+        "book": 5
+      },
+      "summary": "All 38,532 crawlers arrive on Floor 7 (The Seventh Floor / The Great Race) inside pods stacked along a vertical corkscrew shaft containing 1,172 exit portals.",
+      "evidence": [
+        {
+          "sourceId": "src-fandom-seventh-floor-f7",
+          "confidence": "confirmed",
+          "locator": {
+            "book": 5,
+            "section": "Epilogue"
+          }
+        },
+        {
+          "sourceId": "src-wikioasis-seventh-floor-f7",
+          "confidence": "confirmed",
+          "locator": {
+            "book": 5,
+            "section": "Epilogue"
+          }
+        }
+      ],
+      "order": 1
+    },
+    {
+      "id": "evt-f7-rule-great-race",
+      "type": "NarrativeEvent",
+      "kind": "rule-changed",
+      "position": {
+        "floor": 7,
+        "book": 5
+      },
+      "summary": "Borant and Valtay engineered The Great Race as a hundreds-of-kilometers, no-backtrack tube labyrinth modeled on the Kiznet fairytale.",
+      "evidence": [
+        {
+          "sourceId": "src-fandom-seventh-floor-f7",
+          "confidence": "confirmed",
+          "locator": {
+            "book": 5,
+            "section": "Epilogue"
+          }
+        },
+        {
+          "sourceId": "src-fandom-stairwells-f7",
+          "confidence": "confirmed",
+          "locator": {
+            "book": 5
+          }
+        }
+      ],
+      "order": 2
+    },
+    {
+      "id": "evt-f7-rule-prepotente-exploit",
+      "type": "NarrativeEvent",
+      "kind": "rule-changed",
+      "position": {
+        "floor": 7,
+        "book": 5
+      },
+      "summary": "Prepotente exploits Floor 7's Prince Rupert's drop tension flaw from the Pole Position Chamber using two Apothecary sponsor tools.",
+      "evidence": [
+        {
+          "sourceId": "src-fandom-seventh-floor-f7",
+          "confidence": "confirmed",
+          "locator": {
+            "book": 5,
+            "section": "Epilogue"
+          }
+        },
+        {
+          "sourceId": "src-wikioasis-seventh-floor-f7",
+          "confidence": "confirmed",
+          "locator": {
+            "book": 5,
+            "section": "Epilogue"
+          }
+        }
+      ],
+      "order": 3
+    },
+    {
+      "id": "evt-f7-spine-001",
+      "type": "NarrativeEvent",
+      "kind": "encounter-resolved",
+      "position": {
+        "floor": 7,
+        "book": 5
+      },
+      "summary": "In the Book 5 Epilogue, Prepotente breaks Floor 7 mid-broadcast and drops all 38,532 crawlers straight into the Floor 8 exit portals.",
+      "evidence": [
+        {
+          "sourceId": "src-fandom-seventh-floor-f7",
+          "confidence": "confirmed",
+          "locator": {
+            "book": 5,
+            "section": "Epilogue"
+          }
+        },
+        {
+          "sourceId": "src-wikioasis-seventh-floor-f7",
+          "confidence": "confirmed",
+          "locator": {
+            "book": 5,
+            "section": "Epilogue"
+          }
+        }
+      ],
+      "order": 4
+    },
+    {
+      "id": "evt-f7-collapsed",
+      "type": "NarrativeEvent",
+      "kind": "floor-collapsed",
+      "position": {
+        "floor": 7,
+        "book": 5
+      },
+      "summary": "Prepotente's exploit disintegrates Floor 7 into fine dust, pulling all 38,532 crawlers directly into the 1,172 glowing exit portals toward Floor 8.",
+      "evidence": [
+        {
+          "sourceId": "src-fandom-seventh-floor-f7",
+          "confidence": "confirmed",
+          "locator": {
+            "book": 5,
+            "section": "Epilogue"
+          }
+        },
+        {
+          "sourceId": "src-wikioasis-seventh-floor-f7",
+          "confidence": "confirmed",
+          "locator": {
+            "book": 5,
+            "section": "Epilogue"
+          }
+        },
+        {
+          "sourceId": "src-youtube-f7-f7",
+          "confidence": "candidate",
+          "locator": {
+            "book": 5,
+            "section": "Epilogue"
+          }
+        }
+      ],
+      "order": 5
+    }
+  ]
+}

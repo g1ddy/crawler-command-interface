@@ -1,0 +1,17 @@
+{
+  "authoringVersion": "crawler-floor-raw/v1",
+  "storyId": "dungeon-crawler-carl",
+  "floor": {
+    "id": "floor-4",
+    "ordinal": 4,
+    "title": "The Iron Tangle",
+    "book": 3,
+    "bookTitle": "The Dungeon Anarchist's Cookbook",
+    "continuity": "canonical",
+    "coverage": {
+      "kind": "curated-critical",
+      "statement": "Layer-by-domain Floor 4 spine (floor boundaries, rules, collapse countdowns, crawler population telemetry, and major chapter anchors). Additional domain layers (party/pets, skills/magic, achievements/quests, equipment/boxes, broadcasts/messages) are layered incrementally prior to the #361 chronology audit.",
+      "completeness": "partial"
+    }
+  }
+}

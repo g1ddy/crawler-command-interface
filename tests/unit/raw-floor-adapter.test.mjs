@@ -6,7 +6,7 @@ import { compiledTimeline } from "../../app/domain/fixtures/compiled-timeline.ts
 import { projectCountdownState, projectObservationValue, projectObservations, projectState } from "../../app/domain/projection.ts";
 import { adaptRawFloorDocument, adaptRawFloorObservations } from "../../app/domain/raw-adapter.ts";
 import { compileRawFloorFiles } from "../../app/domain/raw-compiler.ts";
-import { loadRawFloorDocument } from "../../app/domain/raw-loader.ts";
+import { loadAllRawFloorDocuments, loadRawFloorDocument } from "../../app/domain/raw-loader.ts";
 import { validateCrawlerFloor, validateRawCrawlerFloor, validateCrawlerTimeline } from "../../app/domain/validation.ts";
 
 const legacyFloor1 = JSON.parse(fs.readFileSync("data/floors/floor-1.json", "utf8"));
@@ -65,7 +65,7 @@ test("raw authoring rejects duplicated numeric order", () => {
 });
 
 test("raw adapter preserves every compiled timeline projection and countdown result", () => {
-  const allRaw = [rawFloor1, rawFloor2, loadRawFloorDocument("floor-3")];
+  const allRaw = loadAllRawFloorDocuments();
   const legacyTimeline = compileFloorFiles(allRaw.map((raw) => adaptRawFloorDocument(raw)));
   const rawTimeline = compileRawFloorFiles(allRaw);
 

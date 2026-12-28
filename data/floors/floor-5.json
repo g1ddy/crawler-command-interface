@@ -1,0 +1,506 @@
+{
+  "$schema": "https://g1ddy.github.io/crawler-command-interface/schema/crawler-floor.v2.schema.json",
+  "authoringVersion": "crawler-floor/v2",
+  "storyId": "dungeon-crawler-carl",
+  "floor": {
+    "id": "floor-5",
+    "ordinal": 5,
+    "title": "The Bubbles",
+    "book": 4,
+    "bookTitle": "The Gate of the Feral Gods",
+    "continuity": "canonical",
+    "coverage": {
+      "kind": "curated-critical",
+      "statement": "Layer-by-domain Floor 5 spine (floor boundaries, rules, collapse countdowns, crawler population telemetry, and major chapter anchors). Additional domain layers (party/pets, skills/magic, achievements/quests, equipment/boxes, broadcasts/messages) are layered incrementally prior to the #361 chronology audit.",
+      "completeness": "partial"
+    }
+  },
+  "sources": [
+    {
+      "id": "src-penguin-book4-f5",
+      "kind": "official-preview",
+      "trust": "primary",
+      "title": "The Gate of the Feral Gods (Book 4) — Penguin UK Official Sample PDF",
+      "url": "https://cdn.penguin.co.uk/dam-assets/books/9780241829912/9780241829912-sample.pdf"
+    },
+    {
+      "id": "src-prh-book4-f5",
+      "kind": "official-preview",
+      "trust": "primary",
+      "title": "The Gate of the Feral Gods — Penguin Random House Higher Education Excerpt",
+      "url": "https://penguinrandomhousehighereducation.com/book/?isbn=9780593955970"
+    },
+    {
+      "id": "src-penguin-book5-f5",
+      "kind": "official-preview",
+      "trust": "primary",
+      "title": "The Butcher's Masquerade (Book 5) — Penguin UK Official Sample PDF",
+      "url": "https://cdn.penguin.co.uk/dam-assets/books/9780241829820/9780241829820-sample.pdf"
+    },
+    {
+      "id": "src-prh-book5-f5",
+      "kind": "official-preview",
+      "trust": "primary",
+      "title": "The Butcher's Masquerade — Penguin Random House Retail Excerpt",
+      "url": "https://www.penguinrandomhouseretail.com/book/?isbn=9780593955994"
+    },
+    {
+      "id": "src-fandom-fifth-floor-f5",
+      "kind": "wiki",
+      "trust": "corroborating",
+      "title": "Fifth Floor — Dungeon Crawler Carl Wiki (Fandom)",
+      "url": "https://dungeon-crawler-carl.fandom.com/wiki/Fifth_Floor"
+    },
+    {
+      "id": "src-fandom-book4-chapters-f5",
+      "kind": "wiki",
+      "trust": "corroborating",
+      "title": "Book 4 Chapter Summaries — Dungeon Crawler Carl Wiki (Fandom)",
+      "url": "https://dungeon-crawler-carl.fandom.com/wiki/Book_4_Chapter_Summaries"
+    },
+    {
+      "id": "src-fandom-gate-artifact-f5",
+      "kind": "wiki",
+      "trust": "corroborating",
+      "title": "Gate of the Feral Gods — Dungeon Crawler Carl Wiki (Fandom)",
+      "url": "https://dungeon-crawler-carl.fandom.com/wiki/Gate_of_the_Feral_Gods"
+    },
+    {
+      "id": "src-fandom-gate-quest-f5",
+      "kind": "wiki",
+      "trust": "corroborating",
+      "title": "Gate of the Feral Gods Quest — Dungeon Crawler Carl Wiki (Fandom)",
+      "url": "https://dungeon-crawler-carl.fandom.com/wiki/Gate_of_the_Feral_Gods_Quest"
+    },
+    {
+      "id": "src-fandom-leaderboard-f5",
+      "kind": "wiki",
+      "trust": "corroborating",
+      "title": "Leaderboard — Dungeon Crawler Carl Wiki (Fandom)",
+      "url": "https://dungeon-crawler-carl.fandom.com/wiki/Leaderboard"
+    },
+    {
+      "id": "src-fandom-carl-f5",
+      "kind": "wiki",
+      "trust": "corroborating",
+      "title": "Carl — Dungeon Crawler Carl Wiki (Fandom)",
+      "url": "https://dungeon-crawler-carl.fandom.com/wiki/Carl"
+    },
+    {
+      "id": "src-fandom-sixth-floor-f5",
+      "kind": "wiki",
+      "trust": "corroborating",
+      "title": "Sixth Floor — Dungeon Crawler Carl Wiki (Fandom)",
+      "url": "https://dungeon-crawler-carl.fandom.com/wiki/Sixth_Floor"
+    },
+    {
+      "id": "src-sparknotes-b4-plot-f5",
+      "kind": "editorial",
+      "trust": "corroborating",
+      "title": "The Gate of the Feral Gods Plot Summary — SparkNotesAI",
+      "url": "https://www.sparknotesai.com/books/27b9accc-a8f0-4f73-9cb8-cd2884345a97"
+    },
+    {
+      "id": "src-sparknotes-b4-ch-f5",
+      "kind": "editorial",
+      "trust": "corroborating",
+      "title": "The Gate of the Feral Gods Chapter Summary — SparkNotesAI",
+      "url": "https://www.sparknotesai.com/books/27b9accc-a8f0-4f73-9cb8-cd2884345a97/chapters/badc8cd2-0760-43f6-9e84-0c115ac22181"
+    },
+    {
+      "id": "src-book-lovers-b4-f5",
+      "kind": "editorial",
+      "trust": "corroborating",
+      "title": "Gate of the Feral Gods: Dungeon Crawler Carl 4 — A Book Lover's Digest",
+      "url": "https://www.abookloversdigest.com/post/gate-of-the-feral-gods-dungeon-crawler-carl-4"
+    }
+  ],
+  "catalog": {
+    "items": [],
+    "achievements": []
+  },
+  "countdowns": [
+    {
+      "id": "countdown-floor-5-collapse",
+      "title": "Fifth Floor Collapse",
+      "target": "floor-collapse",
+      "references": [
+        {
+          "anchorEventId": "evt-f5-entered",
+          "remainingSeconds": 1296000,
+          "activationOffset": 0,
+          "evidence": [
+            {
+              "sourceId": "src-fandom-fifth-floor-f5",
+              "confidence": "confirmed",
+              "locator": {
+                "book": 4,
+                "chapter": 1
+              }
+            },
+            {
+              "sourceId": "src-penguin-book4-f5",
+              "confidence": "confirmed",
+              "locator": {
+                "book": 4,
+                "chapter": 1
+              }
+            }
+          ],
+          "note": "Fifth Floor opens with a 15-day (1,296,000s) collapse countdown."
+        }
+      ]
+    }
+  ],
+  "events": [
+    {
+      "id": "evt-f5-entered",
+      "type": "NarrativeEvent",
+      "kind": "floor-entered",
+      "position": {
+        "floor": 5,
+        "book": 4,
+        "chapter": 1
+      },
+      "summary": "Carl, Donut, and Katia enter Floor 5 (The Bubbles) in Bubble #543 (Air Quadrant) out of 1,172 bubbles.",
+      "evidence": [
+        {
+          "sourceId": "src-penguin-book4-f5",
+          "confidence": "confirmed",
+          "locator": {
+            "book": 4,
+            "chapter": 1
+          }
+        },
+        {
+          "sourceId": "src-prh-book4-f5",
+          "confidence": "confirmed",
+          "locator": {
+            "book": 4,
+            "chapter": 1
+          }
+        },
+        {
+          "sourceId": "src-fandom-fifth-floor-f5",
+          "confidence": "confirmed",
+          "locator": {
+            "book": 4,
+            "chapter": 1
+          }
+        }
+      ],
+      "notificationDelivery": {
+        "delivered": true,
+        "kind": "floor",
+        "severity": "info",
+        "title": "Carl, Donut, and Katia enter Floor 5 (The Bubbles) in Bubble #543 (Air Quadrant) out of 1,172 bubbles."
+      },
+      "order": 1
+    },
+    {
+      "id": "evt-f5-rule-bubbles",
+      "type": "NarrativeEvent",
+      "kind": "rule-changed",
+      "position": {
+        "floor": 5,
+        "book": 4,
+        "chapter": 1
+      },
+      "summary": "Floor 5 consists of 1,172 four-quadrant domes (Land, Sea, Air, Subterranean) in the lacuna where conquering all four castles pops the dome and unlocks its four stairwells.",
+      "evidence": [
+        {
+          "sourceId": "src-fandom-fifth-floor-f5",
+          "confidence": "confirmed",
+          "locator": {
+            "book": 4,
+            "chapter": 1
+          }
+        }
+      ],
+      "order": 2
+    },
+    {
+      "id": "evt-f5-rule-bounty-multiplier",
+      "type": "NarrativeEvent",
+      "kind": "rule-changed",
+      "position": {
+        "floor": 5,
+        "book": 4,
+        "chapter": 1
+      },
+      "summary": "Floor 5 doubles consecutive Top-10 leaderboard bounties.",
+      "evidence": [
+        {
+          "sourceId": "src-fandom-leaderboard-f5",
+          "confidence": "confirmed",
+          "locator": {
+            "book": 4
+          }
+        },
+        {
+          "sourceId": "src-fandom-carl-f5",
+          "confidence": "confirmed",
+          "locator": {
+            "book": 4
+          }
+        }
+      ],
+      "order": 3
+    },
+    {
+      "id": "evt-f5-spine-001",
+      "type": "NarrativeEvent",
+      "kind": "other",
+      "position": {
+        "floor": 5,
+        "book": 4,
+        "chapter": 9
+      },
+      "summary": "In Book 4 Chapters 1–10, Carl's party meets Juice Box, completes the second sponsorship round, defeats Ruckus, and learns Chris liberated the Water Quadrant.",
+      "evidence": [
+        {
+          "sourceId": "src-fandom-book4-chapters-f5",
+          "confidence": "confirmed",
+          "locator": {
+            "book": 4,
+            "chapter": 9
+          }
+        }
+      ],
+      "notificationDelivery": {
+        "delivered": true,
+        "kind": "floor",
+        "severity": "success",
+        "title": "In Book 4 Chapters 1–10, Carl's party meets Juice Box, completes the second sponsorship round, defeats Ruckus, and learns Chris liberated the Water Quadrant."
+      },
+      "order": 4
+    },
+    {
+      "id": "evt-f5-rule-gate-feral-gods",
+      "type": "NarrativeEvent",
+      "kind": "rule-changed",
+      "position": {
+        "floor": 5,
+        "book": 4,
+        "chapter": 9
+      },
+      "summary": "The three-part Gate of the Feral Gods tears a one-way portal through the Nothing, unleashing a feral god, and is exploited by Carl and Katia to flood Floor 9's Larracos.",
+      "evidence": [
+        {
+          "sourceId": "src-fandom-gate-artifact-f5",
+          "confidence": "confirmed",
+          "locator": {
+            "book": 4
+          }
+        },
+        {
+          "sourceId": "src-fandom-gate-quest-f5",
+          "confidence": "confirmed",
+          "locator": {
+            "book": 4
+          }
+        },
+        {
+          "sourceId": "src-book-lovers-b4-f5",
+          "confidence": "confirmed",
+          "locator": {
+            "book": 4
+          }
+        }
+      ],
+      "notificationDelivery": {
+        "delivered": true,
+        "kind": "quest",
+        "severity": "info",
+        "title": "The three-part Gate of the Feral Gods tears a one-way portal through the Nothing, unleashing a feral god, and is exploited by Carl and Katia to flood Floor 9's Larracos."
+      },
+      "order": 5
+    },
+    {
+      "id": "evt-f5-rule-emberus-worship",
+      "type": "NarrativeEvent",
+      "kind": "rule-changed",
+      "position": {
+        "floor": 5,
+        "book": 4,
+        "chapter": 10
+      },
+      "summary": "Pledging clerical worship to Emberus on Floor 5 grants boons under strict religious obligations.",
+      "evidence": [
+        {
+          "sourceId": "src-fandom-carl-f5",
+          "confidence": "confirmed",
+          "locator": {
+            "book": 4
+          }
+        },
+        {
+          "sourceId": "src-sparknotes-b4-plot-f5",
+          "confidence": "confirmed",
+          "locator": {
+            "book": 4
+          }
+        }
+      ],
+      "order": 6
+    },
+    {
+      "id": "evt-f5-spine-002",
+      "type": "NarrativeEvent",
+      "kind": "encounter-resolved",
+      "position": {
+        "floor": 5,
+        "book": 4,
+        "chapter": 16
+      },
+      "summary": "In Book 4 Chapters 11–19, Carl and Donut liberate the Air Quadrant (Ch. 16), kill Loita during an off-dungeon shoot, and undergo interrogation by Orren.",
+      "evidence": [
+        {
+          "sourceId": "src-fandom-book4-chapters-f5",
+          "confidence": "confirmed",
+          "locator": {
+            "book": 4,
+            "chapter": 16
+          }
+        }
+      ],
+      "order": 7
+    },
+    {
+      "id": "evt-f5-off-dungeon-gap",
+      "type": "NarrativeEvent",
+      "kind": "other",
+      "position": {
+        "floor": 5,
+        "book": 4,
+        "chapter": 19
+      },
+      "summary": "Carl and Donut lose 5 elapsed days outside the dungeon during their Veriluxx infomercial and Orren interrogation in Chapters 18–19.",
+      "evidence": [
+        {
+          "sourceId": "src-fandom-book4-chapters-f5",
+          "confidence": "confirmed",
+          "locator": {
+            "book": 4,
+            "chapter": 19
+          }
+        }
+      ],
+      "order": 8
+    },
+    {
+      "id": "evt-f5-spine-003",
+      "type": "NarrativeEvent",
+      "kind": "encounter-resolved",
+      "position": {
+        "floor": 5,
+        "book": 4,
+        "chapter": 24
+      },
+      "summary": "In Book 4 Chapters 20–27, the party conquers the Land Quadrant Sandcastle, awakens Samantha, kills city boss Lusca (Ch. 27), and escapes via the Gate, unleashing a feral god.",
+      "evidence": [
+        {
+          "sourceId": "src-fandom-book4-chapters-f5",
+          "confidence": "confirmed",
+          "locator": {
+            "book": 4,
+            "chapter": 27
+          }
+        },
+        {
+          "sourceId": "src-sparknotes-b4-plot-f5",
+          "confidence": "confirmed",
+          "locator": {
+            "book": 4
+          }
+        }
+      ],
+      "order": 9
+    },
+    {
+      "id": "evt-f5-spine-004",
+      "type": "NarrativeEvent",
+      "kind": "encounter-resolved",
+      "position": {
+        "floor": 5,
+        "book": 4,
+        "chapter": 32
+      },
+      "summary": "In Book 4 Chapters 28–34, Carl resolves the Emberus/Orthrus crisis, eliminates Maggie My, and floods Floor 9's Larracos before descending to Floor 6.",
+      "evidence": [
+        {
+          "sourceId": "src-fandom-book4-chapters-f5",
+          "confidence": "confirmed",
+          "locator": {
+            "book": 4
+          }
+        },
+        {
+          "sourceId": "src-book-lovers-b4-f5",
+          "confidence": "confirmed",
+          "locator": {
+            "book": 4
+          }
+        },
+        {
+          "sourceId": "src-sparknotes-b4-plot-f5",
+          "confidence": "confirmed",
+          "locator": {
+            "book": 4
+          }
+        }
+      ],
+      "order": 10
+    },
+    {
+      "id": "evt-f5-final-crystal",
+      "type": "NarrativeEvent",
+      "kind": "other",
+      "position": {
+        "floor": 5,
+        "book": 4,
+        "chapter": 33
+      },
+      "summary": "Near floor collapse, Tserendolgor messages Carl that the final crystal is being placed to pop Bubble #543.",
+      "evidence": [
+        {
+          "sourceId": "src-sparknotes-b4-ch-f5",
+          "confidence": "corroborated",
+          "locator": {
+            "book": 4
+          }
+        }
+      ],
+      "order": 11
+    },
+    {
+      "id": "evt-f5-descended",
+      "type": "NarrativeEvent",
+      "kind": "floor-exited",
+      "position": {
+        "floor": 5,
+        "book": 4,
+        "chapter": 34
+      },
+      "summary": "Bubble #543 pops after all four quadrant castles fall, and Carl's party descends to Floor 6 at the end of Book 4.",
+      "evidence": [
+        {
+          "sourceId": "src-fandom-book4-chapters-f5",
+          "confidence": "confirmed",
+          "locator": {
+            "book": 4
+          },
+          "note": "Fandom's Book 4 Chapter Summaries compresses Ch. 28–34 into a single Ch. 28 block; cross-page footnotes on Fifth_Floor and Sixth_Floor anchor the finale to Ch. 34."
+        },
+        {
+          "sourceId": "src-sparknotes-b4-plot-f5",
+          "confidence": "confirmed",
+          "locator": {
+            "book": 4
+          }
+        }
+      ],
+      "order": 12
+    }
+  ]
+}

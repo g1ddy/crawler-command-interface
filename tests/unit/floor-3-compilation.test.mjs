@@ -49,10 +49,10 @@ test("Floor 3 raw document adapts into a valid CrawlerFloorDocument compatibilit
 
 test("loadAllRawFloorDocuments includes Floor 3 sorted after Floor 1 and Floor 2", () => {
   const allFloors = loadAllRawFloorDocuments();
-  assert.equal(allFloors.length, 3);
+  assert.equal(allFloors.length, 7);
   assert.deepEqual(
     allFloors.map((doc) => doc.floor.ordinal),
-    [1, 2, 3]
+    [1, 2, 3, 4, 5, 6, 7]
   );
 });
 
@@ -63,7 +63,7 @@ test("compileRawFloorFiles compiles Floor 3 in global sequence order without com
   const timelineValidation = validateCrawlerTimeline(compiledTimeline);
   assert.equal(timelineValidation.valid, true, timelineValidation.errors.join("; "));
 
-  assert.equal(compiledTimeline.floors.length, 3);
+  assert.equal(compiledTimeline.floors.length, 7);
 
   const [floor1, floor2, floor3] = compiledTimeline.floors;
   assert.equal(floor1.ordinal, 1);

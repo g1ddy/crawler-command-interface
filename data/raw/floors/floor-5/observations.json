@@ -1,0 +1,85 @@
+[
+  {
+    "id": "obs-countdown-floor-5-collapse-entered",
+    "kind": "countdown-remaining",
+    "eventId": "evt-f5-entered",
+    "countdownId": "countdown-floor-5-collapse",
+    "remainingSeconds": 1296000,
+    "activationOffset": 0,
+    "note": "Fifth Floor opens with a 15-day (1,296,000s) collapse countdown.",
+    "evidence": [
+      {
+        "sourceId": "src-fandom-fifth-floor-f5",
+        "confidence": "confirmed",
+        "locator": {
+          "book": 4,
+          "chapter": 1
+        }
+      },
+      {
+        "sourceId": "src-penguin-book4-f5",
+        "confidence": "confirmed",
+        "locator": {
+          "book": 4,
+          "chapter": 1
+        }
+      }
+    ]
+  },
+  {
+    "id": "obs-f5-pop-entered",
+    "kind": "floor-metrics",
+    "eventId": "evt-f5-entered",
+    "remainingCrawlers": 178887,
+    "evidence": [
+      {
+        "sourceId": "src-penguin-book4-f5",
+        "confidence": "confirmed",
+        "locator": {
+          "book": 4,
+          "chapter": 1
+        }
+      },
+      {
+        "sourceId": "src-prh-book4-f5",
+        "confidence": "confirmed",
+        "locator": {
+          "book": 4,
+          "chapter": 1
+        }
+      }
+    ]
+  },
+  {
+    "id": "obs-f5-pop-exited",
+    "kind": "floor-metrics",
+    "eventId": "evt-f5-descended",
+    "remainingCrawlers": 85223,
+    "evidence": [
+      {
+        "sourceId": "src-penguin-book5-f5",
+        "confidence": "confirmed",
+        "locator": {
+          "book": 5,
+          "chapter": 1
+        }
+      },
+      {
+        "sourceId": "src-prh-book5-f5",
+        "confidence": "confirmed",
+        "locator": {
+          "book": 5,
+          "chapter": 1
+        }
+      },
+      {
+        "sourceId": "src-fandom-sixth-floor-f5",
+        "confidence": "confirmed",
+        "locator": {
+          "book": 5,
+          "chapter": 1
+        }
+      }
+    ]
+  }
+]

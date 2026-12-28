@@ -256,8 +256,8 @@ claims:
     domain: floor-system
     kind: state
     claim:
-      summary: Floor 5 doubles consecutive Top-10 leaderboard bounties and introduces Carl's clerical worship rules under Emberus.
-      detail: "concept: floor-rule | delivery: timeline-event-only-unestablished | Consecutive Top-10 floors multiply bounties (x2 on Floor 5, raising Carl's Rank 3 bounty to 800,000 gold); pledging worship to Emberus grants Burn immunity, Club Vanquisher access, and a 5-day boon in exchange for a daily blood drop, 5% gold tithe, no Hellik gear, no harming fellow worshippers, and mandatory church quests."
+      summary: Floor 5 doubles consecutive Top-10 leaderboard bounties.
+      detail: "concept: floor-rule | delivery: timeline-event-only-unestablished | Consecutive Top-10 floors multiply bounties (x2 on Floor 5, raising Carl's Rank 3 bounty to 800,000 gold)."
     evidence:
       - sourceId: src-fandom-leaderboard
         locator:
@@ -268,6 +268,20 @@ claims:
         locator:
           book: 4
         relationship: corroborates
+        confidence: confirmed
+    unknowns:
+      - notification_delivery_unestablished
+  - id: F5-RULE-004
+    domain: floor-system
+    kind: state
+    claim:
+      summary: Pledging clerical worship to Emberus on Floor 5 grants boons under strict religious obligations.
+      detail: "concept: floor-rule | delivery: timeline-event-only-unestablished | Pledging worship to Emberus grants Burn immunity, Club Vanquisher access, and a 5-day boon in exchange for a daily blood drop, 5% gold tithe, no Hellik gear, no harming fellow worshippers, and mandatory church quests."
+    evidence:
+      - sourceId: src-fandom-carl
+        locator:
+          book: 4
+        relationship: supports
         confidence: confirmed
       - sourceId: src-sparknotes-b4-plot
         locator:
