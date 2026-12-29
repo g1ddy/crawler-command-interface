@@ -51,6 +51,67 @@
     }
   },
   {
+    "id": "evt-f4-katia-party-joined",
+    "type": "PartyMemberJoined",
+    "member": {
+      "crawlerId": "crawler-katia",
+      "name": "Katia Grim",
+      "role": "member"
+    },
+    "position": {
+      "floor": 4,
+      "book": 3,
+      "chapter": 1
+    },
+    "summary": "Katia Grim enters Floor 4 already holding formal membership in The Royal Court of Princess Donut.",
+    "evidence": [
+      {
+        "sourceId": "src-fandom-royal-court-p355-f4",
+        "confidence": "confirmed",
+        "locator": {
+          "book": 3,
+          "chapter": 1
+        }
+      },
+      {
+        "sourceId": "src-fandom-katia-p355-f4",
+        "confidence": "confirmed",
+        "locator": {
+          "book": 3,
+          "chapter": 1
+        }
+      }
+    ]
+  },
+  {
+    "id": "evt-f4-mordecai-grulke",
+    "type": "NarrativeEvent",
+    "kind": "transformation",
+    "position": {
+      "floor": 4,
+      "book": 3,
+      "chapter": 1
+    },
+    "summary": "Mordecai shifts into a Grulke Infantry on Floor 4 as Donut's bound Manager and gains full Manager system protections.",
+    "evidence": [
+      {
+        "sourceId": "src-fandom-mordecai-p355-f4",
+        "confidence": "confirmed",
+        "locator": {
+          "book": 3,
+          "section": "Fourth Floor"
+        }
+      },
+      {
+        "sourceId": "src-fandom-grulke-p355-f4",
+        "confidence": "confirmed",
+        "locator": {
+          "book": 3
+        }
+      }
+    ]
+  },
+  {
     "id": "evt-f4-rule-early-descent-lock",
     "type": "NarrativeEvent",
     "kind": "rule-changed",
@@ -218,6 +279,117 @@
     ]
   },
   {
+    "id": "evt-f4-mongo-level-14",
+    "type": "PetUpdated",
+    "petId": "pet-mongo",
+    "level": 14,
+    "position": {
+      "floor": 4,
+      "book": 3
+    },
+    "summary": "Mongo reaches Level 14 fighting cornets on Floor 4.",
+    "evidence": [
+      {
+        "sourceId": "src-fandom-mongo-p355-f4",
+        "confidence": "corroborated",
+        "locator": {
+          "book": 3,
+          "section": "Fourth Floor"
+        }
+      }
+    ]
+  },
+  {
+    "id": "evt-f4-mongo-level-15",
+    "type": "PetUpdated",
+    "petId": "pet-mongo",
+    "level": 15,
+    "position": {
+      "floor": 4,
+      "book": 3,
+      "chapter": 7
+    },
+    "summary": "Mongo reaches Level 15 by Book 3, Chapter 7 and hits his Mongoliensis physical growth cap.",
+    "evidence": [
+      {
+        "sourceId": "src-fandom-mongo-p355-f4",
+        "confidence": "confirmed",
+        "locator": {
+          "book": 3,
+          "chapter": 7
+        }
+      },
+      {
+        "sourceId": "src-sparknotes-bk3-ch7-p355-f4",
+        "confidence": "candidate",
+        "locator": {
+          "book": 3,
+          "chapter": 7
+        }
+      }
+    ]
+  },
+  {
+    "id": "evt-f4-mongo-saddle-equipped",
+    "type": "PetItemEquipped",
+    "petId": "pet-mongo",
+    "name": "Enchanted Mongoliensis Saddle",
+    "slot": "BACK",
+    "position": {
+      "floor": 4,
+      "book": 3
+    },
+    "summary": "Mongo is equipped with the Enchanted Mongoliensis Saddle on Floor 4 and initially bucks Donut before later accepting her as rider.",
+    "evidence": [
+      {
+        "sourceId": "src-fandom-mongo-p355-f4",
+        "confidence": "confirmed",
+        "locator": {
+          "book": 3
+        }
+      },
+      {
+        "sourceId": "src-sparknotes-bk3-ch7-p355-f4",
+        "confidence": "candidate",
+        "locator": {
+          "book": 3
+        }
+      }
+    ]
+  },
+  {
+    "id": "evt-f4-royal-palace-merged",
+    "type": "NarrativeEvent",
+    "kind": "party-changed",
+    "position": {
+      "floor": 4,
+      "book": 3
+    },
+    "summary": "Carl, Donut, and Katia merge their three Level-3 personal spaces into the Level-5 Royal Palace of Princess Donut.",
+    "evidence": [
+      {
+        "sourceId": "src-fandom-royal-palace-p355-f4",
+        "confidence": "confirmed",
+        "locator": {
+          "book": 3
+        }
+      },
+      {
+        "sourceId": "src-fandom-royal-court-p355-f4",
+        "confidence": "confirmed",
+        "locator": {
+          "book": 3
+        }
+      }
+    ],
+    "notificationDelivery": {
+      "delivered": true,
+      "kind": "achievement",
+      "severity": "success",
+      "title": "Carl, Donut, and Katia merge their three Level-3 personal spaces into the Level-5 Royal Palace of Princess Donut."
+    }
+  },
+  {
     "id": "evt-f4-spine-002",
     "type": "NarrativeEvent",
     "kind": "other",
@@ -260,6 +432,56 @@
     ]
   },
   {
+    "id": "evt-f4-mongo-level-23",
+    "type": "PetUpdated",
+    "petId": "pet-mongo",
+    "level": 23,
+    "position": {
+      "floor": 4,
+      "book": 3
+    },
+    "summary": "Mongo reaches Level 23 on Floor 4.",
+    "evidence": [
+      {
+        "sourceId": "src-fandom-mongo-p355-f4",
+        "confidence": "corroborated",
+        "locator": {
+          "book": 3,
+          "section": "Fourth Floor"
+        }
+      }
+    ]
+  },
+  {
+    "id": "evt-f4-katia-permanent-member",
+    "type": "NarrativeEvent",
+    "kind": "party-changed",
+    "position": {
+      "floor": 4,
+      "book": 3,
+      "chapter": 25
+    },
+    "summary": "Carl comes to regard Katia Grim as a permanent member of the Royal Court after she kills Hekla.",
+    "evidence": [
+      {
+        "sourceId": "src-fandom-royal-court-p355-f4",
+        "confidence": "confirmed",
+        "locator": {
+          "book": 3,
+          "chapter": 25
+        }
+      },
+      {
+        "sourceId": "src-fandom-bk3-summaries-p355-f4",
+        "confidence": "confirmed",
+        "locator": {
+          "book": 3,
+          "chapter": 25
+        }
+      }
+    ]
+  },
+  {
     "id": "evt-f4-self-destruct",
     "type": "NarrativeEvent",
     "kind": "rule-changed",
@@ -284,6 +506,69 @@
         "locator": {
           "book": 3,
           "chapter": 31
+        }
+      }
+    ]
+  },
+  {
+    "id": "evt-f4-mordecai-chaco-timeout",
+    "type": "NarrativeEvent",
+    "kind": "other",
+    "position": {
+      "floor": 4,
+      "book": 3,
+      "chapter": 29
+    },
+    "summary": "Mordecai attacks Prize Carousel host Chaco in a saferoom and is removed from the dungeon for a 7-day system timeout.",
+    "evidence": [
+      {
+        "sourceId": "src-fandom-mordecai-p355-f4",
+        "confidence": "confirmed",
+        "locator": {
+          "book": 3
+        }
+      },
+      {
+        "sourceId": "src-fandom-chaco-p355-f4",
+        "confidence": "confirmed",
+        "locator": {
+          "book": 3
+        }
+      },
+      {
+        "sourceId": "src-fandom-bk3-summaries-p355-f4",
+        "confidence": "confirmed",
+        "locator": {
+          "book": 3,
+          "chapter": 29
+        }
+      },
+      {
+        "sourceId": "src-booklovers-bk3-p355-f4",
+        "confidence": "confirmed",
+        "locator": {
+          "book": 3
+        }
+      }
+    ]
+  },
+  {
+    "id": "evt-f4-mongo-level-26",
+    "type": "PetUpdated",
+    "petId": "pet-mongo",
+    "level": 26,
+    "position": {
+      "floor": 4,
+      "book": 3
+    },
+    "summary": "Mongo reaches Level 26 fighting octopus monsters on Floor 4.",
+    "evidence": [
+      {
+        "sourceId": "src-fandom-mongo-p355-f4",
+        "confidence": "corroborated",
+        "locator": {
+          "book": 3,
+          "section": "Fourth Floor"
         }
       }
     ]

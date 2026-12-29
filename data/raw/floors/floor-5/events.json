@@ -43,6 +43,41 @@
     }
   },
   {
+    "id": "evt-f5-mordecai-skyfowl",
+    "type": "NarrativeEvent",
+    "kind": "transformation",
+    "position": {
+      "floor": 5,
+      "book": 4,
+      "chapter": 1
+    },
+    "summary": "Mordecai shifts into a Rock Edge Skyfowl on Floor 5 as Donut's Manager.",
+    "evidence": [
+      {
+        "sourceId": "src-fandom-mordecai-p355-f5",
+        "confidence": "confirmed",
+        "locator": {
+          "book": 4,
+          "section": "Fifth Floor"
+        }
+      },
+      {
+        "sourceId": "src-fandom-skyfowl-p355-f5",
+        "confidence": "confirmed",
+        "locator": {
+          "book": 4
+        }
+      },
+      {
+        "sourceId": "src-parapith-bk4-p355-f5",
+        "confidence": "confirmed",
+        "locator": {
+          "book": 4
+        }
+      }
+    ]
+  },
+  {
     "id": "evt-f5-rule-bubbles",
     "type": "NarrativeEvent",
     "kind": "rule-changed",
@@ -206,6 +241,27 @@
     ]
   },
   {
+    "id": "evt-f5-mongo-level-29",
+    "type": "PetUpdated",
+    "petId": "pet-mongo",
+    "level": 29,
+    "position": {
+      "floor": 5,
+      "book": 4
+    },
+    "summary": "Mongo reaches Level 29 on Floor 5.",
+    "evidence": [
+      {
+        "sourceId": "src-fandom-mongo-p355-f5",
+        "confidence": "corroborated",
+        "locator": {
+          "book": 4,
+          "section": "Fifth Floor"
+        }
+      }
+    ]
+  },
+  {
     "id": "evt-f5-off-dungeon-gap",
     "type": "NarrativeEvent",
     "kind": "other",
@@ -225,6 +281,40 @@
         }
       }
     ]
+  },
+  {
+    "id": "evt-f5-samantha-recovered",
+    "type": "NarrativeEvent",
+    "kind": "other",
+    "position": {
+      "floor": 5,
+      "book": 4,
+      "chapter": 21
+    },
+    "summary": "Carl recovers the crystallized Lika doll head in Ghazi's castle in Book 4, Chapter 21.",
+    "evidence": [
+      {
+        "sourceId": "src-fandom-samantha-p355-f5",
+        "confidence": "confirmed",
+        "locator": {
+          "book": 4,
+          "chapter": 21
+        }
+      },
+      {
+        "sourceId": "src-booklovers-bk4-p355-f5",
+        "confidence": "confirmed",
+        "locator": {
+          "book": 4
+        }
+      }
+    ],
+    "notificationDelivery": {
+      "delivered": true,
+      "kind": "system",
+      "severity": "info",
+      "title": "Carl recovers the crystallized Lika doll head in Ghazi's castle in Book 4, Chapter 21."
+    }
   },
   {
     "id": "evt-f5-spine-003",
@@ -250,6 +340,111 @@
         "confidence": "confirmed",
         "locator": {
           "book": 4
+        }
+      }
+    ]
+  },
+  {
+    "id": "evt-f5-samantha-awakened",
+    "type": "NarrativeEvent",
+    "kind": "transformation",
+    "position": {
+      "floor": 5,
+      "book": 4,
+      "chapter": 24
+    },
+    "summary": "The Lika doll head awakens as the Withering Spirit of Psamathe and is renamed Samantha in Book 4, Chapter 24.",
+    "evidence": [
+      {
+        "sourceId": "src-fandom-samantha-p355-f5",
+        "confidence": "confirmed",
+        "locator": {
+          "book": 4,
+          "chapter": 24
+        }
+      },
+      {
+        "sourceId": "src-sfc-lika-head-p355-f5",
+        "confidence": "confirmed",
+        "locator": {
+          "book": 4,
+          "chapter": 24
+        }
+      }
+    ],
+    "notificationDelivery": {
+      "delivered": true,
+      "kind": "system",
+      "severity": "info",
+      "title": "The Lika doll head awakens as the Withering Spirit of Psamathe and is renamed Samantha in Book 4, Chapter 24."
+    }
+  },
+  {
+    "id": "evt-f5-samantha-hired-trainer",
+    "type": "NarrativeEvent",
+    "kind": "party-changed",
+    "position": {
+      "floor": 5,
+      "book": 4,
+      "chapter": 28
+    },
+    "summary": "Donut hires Samantha as the Royal Palace's Trainer (non-crawler NPC staff), unlocking cross-floor travel and party chat.",
+    "evidence": [
+      {
+        "sourceId": "src-fandom-samantha-p355-f5",
+        "confidence": "confirmed",
+        "locator": {
+          "book": 4,
+          "chapter": 28
+        }
+      },
+      {
+        "sourceId": "src-fandom-royal-court-p355-f5",
+        "confidence": "confirmed",
+        "locator": {
+          "book": 4
+        }
+      }
+    ]
+  },
+  {
+    "id": "evt-f5-mongo-shrapnel-injury",
+    "type": "PetUpdated",
+    "petId": "pet-mongo",
+    "conditionStatus": "Injured (shrapnel)",
+    "position": {
+      "floor": 5,
+      "book": 4
+    },
+    "summary": "Mongo sustains shrapnel injuries when Clockwork Triplicate copies dispel prematurely against a magic-blocking boss.",
+    "evidence": [
+      {
+        "sourceId": "src-fandom-clockwork-triplicate-p355-f5",
+        "confidence": "corroborated",
+        "locator": {
+          "book": 4
+        }
+      }
+    ]
+  },
+  {
+    "id": "evt-f5-mongo-level-33",
+    "type": "PetUpdated",
+    "petId": "pet-mongo",
+    "level": 33,
+    "conditionStatus": "Healthy",
+    "position": {
+      "floor": 5,
+      "book": 4
+    },
+    "summary": "Mongo reaches Level 33 following the battle against Denise, the Feral Goose Mother.",
+    "evidence": [
+      {
+        "sourceId": "src-fandom-mongo-p355-f5",
+        "confidence": "corroborated",
+        "locator": {
+          "book": 4,
+          "section": "Fifth Floor"
         }
       }
     ]
@@ -304,6 +499,35 @@
         "confidence": "corroborated",
         "locator": {
           "book": 4
+        }
+      }
+    ]
+  },
+  {
+    "id": "evt-f5-samantha-launched-slit",
+    "type": "NarrativeEvent",
+    "kind": "encounter-resolved",
+    "position": {
+      "floor": 5,
+      "book": 4,
+      "chapter": 34
+    },
+    "summary": "Carl launches Samantha over 50 km via his Xistera when feral demon Slit hunts her, prompting a multi-armed deity to kill Slit.",
+    "evidence": [
+      {
+        "sourceId": "src-fandom-samantha-p355-f5",
+        "confidence": "confirmed",
+        "locator": {
+          "book": 4,
+          "chapter": 34
+        }
+      },
+      {
+        "sourceId": "src-fandom-bk4-summaries-p355-f5",
+        "confidence": "confirmed",
+        "locator": {
+          "book": 4,
+          "chapter": 34
         }
       }
     ]

@@ -43,6 +43,41 @@
       "trust": "candidate",
       "title": "The Butcher's Masquerade Floor 7 Scene Clip — YouTube",
       "url": "https://www.youtube.com/watch?v=TKcMxF2dA3w"
+    },
+    {
+      "id": "src-fandom-royal-court-p355-f7",
+      "kind": "wiki",
+      "trust": "corroborating",
+      "title": "Royal Court of Princess Donut | Dungeon Crawler Carl Wiki",
+      "url": "https://dungeon-crawler-carl.fandom.com/wiki/Royal_Court_of_Princess_Donut"
+    },
+    {
+      "id": "src-fandom-carl-f7-p355-f7",
+      "kind": "wiki",
+      "trust": "corroborating",
+      "title": "Carl/Floor 7 | Dungeon Crawler Carl Wiki",
+      "url": "https://dungeon-crawler-carl.fandom.com/wiki/Carl/Floor_7"
+    },
+    {
+      "id": "src-fandom-seventh-floor-p355-f7",
+      "kind": "wiki",
+      "trust": "corroborating",
+      "title": "Seventh Floor | Dungeon Crawler Carl Wiki",
+      "url": "https://dungeon-crawler-carl.fandom.com/wiki/Seventh_Floor"
+    },
+    {
+      "id": "src-fandom-mordecai-p355-f7",
+      "kind": "wiki",
+      "trust": "corroborating",
+      "title": "Mordecai | Dungeon Crawler Carl Wiki",
+      "url": "https://dungeon-crawler-carl.fandom.com/wiki/Mordecai"
+    },
+    {
+      "id": "src-sparknotes-bk5-end-p355-f7",
+      "kind": "fan-compendium",
+      "trust": "candidate",
+      "title": "The Butcher's Masquerade Chapter Summary (End of Floor 6) | SparkNotes AI",
+      "url": "https://www.sparknotesai.com/books/bda1df1a-1a5a-40b1-a906-3993f3022bdb/chapters/e2853cf5-0ea1-4bea-ad2e-7554adab4fc5"
     }
   ],
   "catalog": {
@@ -136,6 +171,62 @@
       "order": 1
     },
     {
+      "id": "evt-f7-mordecai-slime",
+      "type": "NarrativeEvent",
+      "kind": "transformation",
+      "position": {
+        "floor": 7,
+        "book": 5
+      },
+      "summary": "Mordecai shifts into an armless Slime on Floor 7 for the roughly ten minutes before the floor is destroyed.",
+      "evidence": [
+        {
+          "sourceId": "src-fandom-mordecai-p355-f7",
+          "confidence": "confirmed",
+          "locator": {
+            "book": 5,
+            "section": "Seventh Floor"
+          }
+        }
+      ],
+      "order": 2
+    },
+    {
+      "id": "evt-f7-prepotente-party-left",
+      "type": "PartyMemberLeft",
+      "crawlerId": "crawler-prepotente",
+      "newLeaderCrawlerId": "crawler-donut",
+      "position": {
+        "floor": 7,
+        "book": 5
+      },
+      "summary": "Prepotente formally leaves The Royal Court of Princess Donut minutes into Floor 7, reverting Party Leader status to Princess Donut.",
+      "evidence": [
+        {
+          "sourceId": "src-fandom-royal-court-p355-f7",
+          "confidence": "confirmed",
+          "locator": {
+            "book": 5,
+            "chapter": 77
+          }
+        },
+        {
+          "sourceId": "src-fandom-carl-f7-p355-f7",
+          "confidence": "confirmed",
+          "locator": {
+            "book": 5
+          }
+        }
+      ],
+      "notificationDelivery": {
+        "delivered": true,
+        "kind": "system",
+        "severity": "info",
+        "title": "Prepotente formally leaves The Royal Court of Princess Donut minutes into Floor 7, reverting Party Leader status to Princess Donut."
+      },
+      "order": 3
+    },
+    {
       "id": "evt-f7-rule-great-race",
       "type": "NarrativeEvent",
       "kind": "rule-changed",
@@ -161,7 +252,7 @@
           }
         }
       ],
-      "order": 2
+      "order": 4
     },
     {
       "id": "evt-f7-rule-prepotente-exploit",
@@ -190,7 +281,7 @@
           }
         }
       ],
-      "order": 3
+      "order": 5
     },
     {
       "id": "evt-f7-spine-001",
@@ -219,7 +310,7 @@
           }
         }
       ],
-      "order": 4
+      "order": 6
     },
     {
       "id": "evt-f7-collapsed",
@@ -256,7 +347,7 @@
           }
         }
       ],
-      "order": 5
+      "order": 7
     }
   ]
 }

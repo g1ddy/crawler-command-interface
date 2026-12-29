@@ -28,6 +28,60 @@
     ]
   },
   {
+    "id": "evt-f7-mordecai-slime",
+    "type": "NarrativeEvent",
+    "kind": "transformation",
+    "position": {
+      "floor": 7,
+      "book": 5
+    },
+    "summary": "Mordecai shifts into an armless Slime on Floor 7 for the roughly ten minutes before the floor is destroyed.",
+    "evidence": [
+      {
+        "sourceId": "src-fandom-mordecai-p355-f7",
+        "confidence": "confirmed",
+        "locator": {
+          "book": 5,
+          "section": "Seventh Floor"
+        }
+      }
+    ]
+  },
+  {
+    "id": "evt-f7-prepotente-party-left",
+    "type": "PartyMemberLeft",
+    "crawlerId": "crawler-prepotente",
+    "newLeaderCrawlerId": "crawler-donut",
+    "position": {
+      "floor": 7,
+      "book": 5
+    },
+    "summary": "Prepotente formally leaves The Royal Court of Princess Donut minutes into Floor 7, reverting Party Leader status to Princess Donut.",
+    "evidence": [
+      {
+        "sourceId": "src-fandom-royal-court-p355-f7",
+        "confidence": "confirmed",
+        "locator": {
+          "book": 5,
+          "chapter": 77
+        }
+      },
+      {
+        "sourceId": "src-fandom-carl-f7-p355-f7",
+        "confidence": "confirmed",
+        "locator": {
+          "book": 5
+        }
+      }
+    ],
+    "notificationDelivery": {
+      "delivered": true,
+      "kind": "system",
+      "severity": "info",
+      "title": "Prepotente formally leaves The Royal Court of Princess Donut minutes into Floor 7, reverting Party Leader status to Princess Donut."
+    }
+  },
+  {
     "id": "evt-f7-rule-great-race",
     "type": "NarrativeEvent",
     "kind": "rule-changed",

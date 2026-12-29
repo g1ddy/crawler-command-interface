@@ -42,10 +42,12 @@ test("#350: All 6 Floors 1-3 modeling-decision files pass semantic validation an
   }
 });
 
-test("#350: Live edge projects Carl's full Floors 1-3 loadout, Mongo's equipped gear, single Big Top Ticket stack, Floor 3 awards, and Level 27 attributes", () => {
-  const maxSeq = Math.max(...compiledTimeline.events.map((e) => e.sequence));
-  const state = projectState(compiledTimeline, maxSeq);
-  const obs = projectObservations(compiledTimeline, maxSeq);
+test("#350: Floor 3 endpoint projects Carl's full Floors 1-3 loadout, Mongo's Floor 3 gear, single Big Top Ticket stack, Floor 3 awards, and Level 27 attributes", () => {
+  const floor3 = compiledTimeline.floors.find((f) => f.ordinal === 3);
+  assert.ok(floor3, "Floor 3 segment exists in compiled timeline");
+  const floor3EndSeq = floor3.endSequence;
+  const state = projectState(compiledTimeline, floor3EndSeq);
+  const obs = projectObservations(compiledTimeline, floor3EndSeq);
 
   // Carl's equipped slots across Floors 1-3
   assert.equal(state.equippedSlots.TORSO, "inst-f1-trollskin-shirt");
@@ -84,7 +86,7 @@ test("#350: Live edge projects Carl's full Floors 1-3 loadout, Mongo's equipped 
   assert.equal(anklet?.owner, "donut");
 
   // Carl's Floor 3 Platinum Tyrant's Box appears in AWARDS / BOXES
-  const awards = deriveAwardHistory(compiledTimeline.events, maxSeq, state.inventory);
+  const awards = deriveAwardHistory(compiledTimeline.events, floor3EndSeq, state.inventory);
   assert.ok(
     awards.some((a) => a.id === "inst-f3-platinum-tyrant-box"),
     "Platinum Tyrant's Box appears in Carl's AWARDS / BOXES history",

@@ -1,0 +1,413 @@
+schemaVersion: crawler-research/v1
+storyId: dcc
+floor: 4
+sources:
+  - id: src-fandom-royal-court
+    kind: wiki
+    trust: corroborating
+    title: Royal Court of Princess Donut | Dungeon Crawler Carl Wiki
+    url: https://dungeon-crawler-carl.fandom.com/wiki/Royal_Court_of_Princess_Donut
+  - id: src-fandom-katia
+    kind: wiki
+    trust: corroborating
+    title: Katia Grim | Dungeon Crawler Carl Wiki
+    url: https://dungeon-crawler-carl.fandom.com/wiki/Katia_Grim
+  - id: src-fandom-royal-palace
+    kind: wiki
+    trust: corroborating
+    title: Royal Palace of Princess Donut | Dungeon Crawler Carl Wiki
+    url: https://dungeon-crawler-carl.fandom.com/wiki/Royal_Palace_of_Princess_Donut
+  - id: src-fandom-brynhild
+    kind: wiki
+    trust: corroborating
+    title: Brynhild's Daughters | Dungeon Crawler Carl Wiki
+    url: https://dungeon-crawler-carl.fandom.com/wiki/Brynhild%27s_Daughters
+  - id: src-fandom-bk3-summaries
+    kind: wiki
+    trust: corroborating
+    title: Book 3 Chapter Summaries | Dungeon Crawler Carl Wiki
+    url: https://dungeon-crawler-carl.fandom.com/wiki/Book_3_Chapter_Summaries
+  - id: src-fandom-mongo
+    kind: wiki
+    trust: corroborating
+    title: Mongo | Dungeon Crawler Carl Wiki
+    url: https://dungeon-crawler-carl.fandom.com/wiki/Mongo
+  - id: src-fandom-donut
+    kind: wiki
+    trust: corroborating
+    title: Donut | Dungeon Crawler Carl Wiki
+    url: https://dungeon-crawler-carl.fandom.com/wiki/Donut
+  - id: src-fandom-pets
+    kind: wiki
+    trust: corroborating
+    title: Pets & Dungeon Familiars | Dungeon Crawler Carl Wiki
+    url: https://dungeon-crawler-carl.fandom.com/wiki/Pets_%26_Dungeon_Familiars
+  - id: src-sparknotes-bk3-ch7
+    kind: fan-compendium
+    trust: candidate
+    title: The Dungeon Anarchist's Cookbook Summary (Station 131 /Prize Carousel) | SparkNotes AI
+    url: https://www.sparknotesai.com/books/9980b4a8-7f05-4739-9c93-2d6fdfb0537b/chapters/56f5facb-0395-4dec-bb41-955ca662c643
+  - id: src-fandom-prepotente
+    kind: wiki
+    trust: corroborating
+    title: Prepotente | Dungeon Crawler Carl Wiki
+    url: https://dungeon-crawler-carl.fandom.com/wiki/Prepotente
+  - id: src-fandom-pet-biscuit
+    kind: wiki
+    trust: corroborating
+    title: Enhanced Pet Biscuit | Dungeon Crawler Carl Wiki
+    url: https://dungeon-crawler-carl.fandom.com/wiki/Enhanced_Pet_Biscuit
+  - id: src-fandom-bautista
+    kind: wiki
+    trust: corroborating
+    title: Bautista | Dungeon Crawler Carl Wiki
+    url: https://dungeon-crawler-carl.fandom.com/wiki/Bautista
+  - id: src-fandom-tserendolgor
+    kind: wiki
+    trust: corroborating
+    title: Tserendolgor | Dungeon Crawler Carl Wiki
+    url: https://dungeon-crawler-carl.fandom.com/wiki/Tserendolgor
+  - id: src-fandom-mordecai
+    kind: wiki
+    trust: corroborating
+    title: Mordecai | Dungeon Crawler Carl Wiki
+    url: https://dungeon-crawler-carl.fandom.com/wiki/Mordecai
+  - id: src-fandom-grulke
+    kind: wiki
+    trust: corroborating
+    title: Grulke | Dungeon Crawler Carl Wiki
+    url: https://dungeon-crawler-carl.fandom.com/wiki/Grulke
+  - id: src-fandom-chaco
+    kind: wiki
+    trust: corroborating
+    title: Chaco | Dungeon Crawler Carl Wiki
+    url: https://dungeon-crawler-carl.fandom.com/wiki/Chaco
+  - id: src-booklovers-bk3
+    kind: editorial
+    trust: corroborating
+    title: "The Dungeon Anarchist's Cookbook: Dungeon Crawler Carl 3 | A Book Lover's Digest"
+    url: https://www.abookloversdigest.com/post/the-dungeon-anarchist-s-cookbook-dungeon-crawler-carl-3
+claims:
+  - id: F4-PTY-001
+    domain: party
+    kind: state
+    claim:
+      summary: Katia Grim enters Floor 4 already holding formal membership in The Royal Court of Princess Donut.
+      detail: "concept: party-roster | subject: Katia Grim | classification: formal-party-member | owner: party | witness: carl, donut, katia | triggeredBy: party-invite:Floor 3 One-Eyed Narwhal join | book: 3 | chapter: 1 | delivery: timeline-event-only-unestablished | Katia Grim formally joined The Royal Court of Princess Donut on Floor 3 (Book 2, Chapter 21) and enters Floor 4 as an active formal member alongside Princess Donut (Party Leader), Carl (Royal Bodyguard), and Mongo."
+    evidence:
+      - sourceId: src-fandom-royal-court
+        locator:
+          book: 3
+          chapter: 1
+        relationship: supports
+        confidence: confirmed
+      - sourceId: src-fandom-katia
+        locator:
+          book: 3
+          chapter: 1
+        relationship: corroborates
+        confidence: confirmed
+    unknowns:
+      - notification_delivery_unestablished
+  - id: F4-PTY-002
+    domain: party
+    kind: event
+    claim:
+      summary: Carl, Donut, and Katia merge their three Level-3 personal spaces into the Level-5 Royal Palace of Princess Donut.
+      detail: "concept: party-roster | subject: The Royal Court of Princess Donut | classification: formal-party-member | owner: party | witness: carl, donut, katia, other:Mordecai | triggeredBy: item:Cuck Aquaman personal space coupons and 10,000 gold | book: 3 | chapter: unstated | delivery: delivered-hud-notice | kind: achievement | severity: success | In Book 3, Chapters 2-3, Carl, Donut, and Katia merge three Level-3 spaces into a Level-5 Personal Space renamed the Royal Palace of Princess Donut, triggering Carl's 'Welcome to the Neighborhood!' achievement and creating a party-retention dependency for Mordecai's private Manager room."
+    evidence:
+      - sourceId: src-fandom-royal-palace
+        locator:
+          book: 3
+        relationship: supports
+        confidence: confirmed
+      - sourceId: src-fandom-royal-court
+        locator:
+          book: 3
+        relationship: corroborates
+        confidence: confirmed
+    unknowns:
+      - verbatim_notice_text_unrecorded
+  - id: F4-PTY-003
+    domain: party
+    kind: event
+    claim:
+      summary: Carl comes to regard Katia Grim as a permanent member of the Royal Court after she kills Hekla.
+      detail: "concept: party-roster | subject: Katia Grim | classification: formal-party-member | owner: party | witness: carl, donut | triggeredBy: combat:Katia kills Hekla with Rush during Vermillion Line Rescue | book: 3 | chapter: 25 | delivery: timeline-event-only-unestablished | Following Hekla's betrayal and accidental death during the Vermillion Line Rescue, Carl comes to regard Katia as a permanent member of the Royal Court; formal crawler roster membership does not change on Floor 4."
+    evidence:
+      - sourceId: src-fandom-royal-court
+        locator:
+          book: 3
+          chapter: 25
+        relationship: supports
+        confidence: confirmed
+      - sourceId: src-fandom-bk3-summaries
+        locator:
+          book: 3
+          chapter: 25
+        relationship: corroborates
+        confidence: confirmed
+    unknowns:
+      - notification_delivery_unestablished
+  - id: F4-PTY-004
+    domain: party
+    kind: observation
+    claim:
+      summary: Hekla is a hostile temporary mission partner on Floor 4 and never joins The Royal Court of Princess Donut.
+      detail: "concept: ally-boundary | subject: Hekla | classification: ally-not-party | owner: none | witness: carl, donut, katia | triggeredBy: quest:Vermillion Line Rescue | book: 3 | chapter: 21 | delivery: timeline-event-only-unestablished | Hekla (leader of Brynhild's Daughters) partners temporarily with the Royal Court for the Vermillion Line Rescue while secretly plotting to kill Katia and recruit Donut; she is never a formal Royal Court member."
+    evidence:
+      - sourceId: src-fandom-brynhild
+        locator:
+          book: 3
+        relationship: supports
+        confidence: confirmed
+      - sourceId: src-fandom-bk3-summaries
+        locator:
+          book: 3
+          chapter: 21
+        relationship: corroborates
+        confidence: confirmed
+    unknowns:
+      - notification_delivery_unestablished
+  - id: F4-PTY-005
+    domain: party
+    kind: observation
+    claim:
+      summary: Daniel Bautista, Tserendolgor, Miriam Dom, and Prepotente act as independent allies on Floor 4 without joining the Royal Court.
+      detail: "concept: ally-boundary | subject: Daniel Bautista, Tserendolgor, Miriam Dom, Prepotente | classification: ally-not-party | owner: none | witness: carl, donut | book: 3 | chapter: unstated | delivery: timeline-event-only-unestablished | Bautista leads crawlers to station 433, Tserendolgor leads her own 7-8 crawler party (Book 3, Ch. 31), and Miriam Dom and Prepotente operate as a separate two-crawler party (Book 3, Ch. 32); none join The Royal Court of Princess Donut on Floor 4."
+    evidence:
+      - sourceId: src-fandom-bk3-summaries
+        locator:
+          book: 3
+          chapter: 31
+        relationship: supports
+        confidence: confirmed
+      - sourceId: src-fandom-tserendolgor
+        locator:
+          book: 3
+        relationship: corroborates
+        confidence: confirmed
+      - sourceId: src-fandom-bautista
+        locator:
+          book: 3
+        relationship: corroborates
+        confidence: confirmed
+      - sourceId: src-fandom-prepotente
+        locator:
+          book: 3
+        relationship: corroborates
+        confidence: confirmed
+    unknowns:
+      - notification_delivery_unestablished
+  - id: F4-PET-001
+    domain: pet
+    kind: event
+    claim:
+      summary: Mongo reaches Level 14 fighting cornets on Floor 4.
+      detail: "concept: pet-progression | subject: Mongo | classification: bonded-pet | bondHolder: donut | owner: donut | witness: carl, donut | triggeredBy: combat:Cornet fight | book: 3 | chapter: unstated | delivery: non-carl-recipient | Entering Floor 4 from his last recorded Floor 3 level of 12, Mongo leads attacks against cornets (unaffected by their nausea-inducing auditory attacks) and reaches Level 14."
+    evidence:
+      - sourceId: src-fandom-mongo
+        locator:
+          book: 3
+          section: Fourth Floor
+        relationship: supports
+        confidence: corroborated
+  - id: F4-PET-002
+    domain: pet
+    kind: event
+    claim:
+      summary: Mongo reaches Level 15 by Book 3, Chapter 7 and hits his Mongoliensis physical growth cap.
+      detail: "concept: pet-progression | subject: Mongo | classification: bonded-pet | bondHolder: donut | owner: donut | witness: carl, donut, katia | triggeredBy: system-rule:Mongoliensis Level 15 growth cap | book: 3 | chapter: 7 | delivery: non-carl-recipient | At Level 15, Mongo reaches his full physical size ceiling of approximately 13 feet from beak to tail tip and pony height just below Carl's shoulders."
+    evidence:
+      - sourceId: src-fandom-mongo
+        locator:
+          book: 3
+          chapter: 7
+        relationship: supports
+        confidence: confirmed
+      - sourceId: src-sparknotes-bk3-ch7
+        locator:
+          book: 3
+          chapter: 7
+        relationship: corroborates
+        confidence: candidate
+  - id: F4-PET-003
+    domain: pet
+    kind: event
+    claim:
+      summary: Mongo unlocks the Earthquake special leap attack at Level 15.
+      detail: "concept: pet-progression | subject: Mongo | classification: bonded-pet | bondHolder: donut | owner: donut | witness: carl, donut, katia | triggeredBy: system-rule:Level 15 pet skill unlock | book: 3 | chapter: 7 | delivery: non-carl-recipient | Reaching Level 15 unlocks Mongo's Earthquake special attack, giving his leap attacks a chance to knock nearby enemies off their feet."
+    evidence:
+      - sourceId: src-fandom-mongo
+        locator:
+          book: 3
+          chapter: 7
+        relationship: supports
+        confidence: confirmed
+      - sourceId: src-sparknotes-bk3-ch7
+        locator:
+          book: 3
+          chapter: 7
+        relationship: corroborates
+        confidence: candidate
+    dependencies:
+      - F4-PET-002
+  - id: F4-PET-004
+    domain: pet
+    kind: event
+    claim:
+      summary: Mongo is equipped with the Enchanted Mongoliensis Saddle on Floor 4 and initially bucks Donut before later accepting her as rider.
+      detail: "concept: pet-progression | subject: Mongo | classification: bonded-pet | bondHolder: donut | owner: donut | witness: carl, donut, katia | triggeredBy: item:Enchanted Mongoliensis Saddle | book: 3 | chapter: unstated | delivery: timeline-event-only-unestablished | Donut receives the Enchanted Mongoliensis Saddle from a fan box (+20% Constitution and +20% melee damage for Mongo while ridden); Mongo strongly dislikes it and throws Donut across the room on her first mount attempt, though she later rides him in combat."
+    evidence:
+      - sourceId: src-fandom-mongo
+        locator:
+          book: 3
+        relationship: supports
+        confidence: confirmed
+      - sourceId: src-sparknotes-bk3-ch7
+        locator:
+          book: 3
+        relationship: corroborates
+        confidence: candidate
+    unknowns:
+      - notification_delivery_unestablished
+  - id: F4-PET-005
+    domain: pet
+    kind: state
+    claim:
+      summary: Mongo gains party-buff combat synergy via Donut's Mascot skill on Floor 4.
+      detail: "concept: pet-progression | subject: Mongo | classification: bonded-pet | bondHolder: donut | owner: donut | witness: carl, donut, katia | triggeredBy: class-benefit:Football Hooligan Mascot skill | book: 3 | chapter: unstated | delivery: non-carl-recipient | Selecting the Football Hooligan specialty grants Donut the Mascot skill, turning every hit Mongo lands into a party-wide Dexterity and Constitution buff."
+    evidence:
+      - sourceId: src-fandom-mongo
+        locator:
+          book: 3
+        relationship: supports
+        confidence: confirmed
+      - sourceId: src-fandom-donut
+        locator:
+          book: 3
+        relationship: corroborates
+        confidence: confirmed
+  - id: F4-PET-006
+    domain: pet
+    kind: event
+    claim:
+      summary: Mongo reaches Level 23 on Floor 4.
+      detail: "concept: pet-progression | subject: Mongo | classification: bonded-pet | bondHolder: donut | owner: donut | witness: carl, donut | triggeredBy: combat:Floor 4 combat | book: 3 | chapter: unstated | delivery: non-carl-recipient | Mongo advances to Level 23 during Floor 4 combat."
+    evidence:
+      - sourceId: src-fandom-mongo
+        locator:
+          book: 3
+          section: Fourth Floor
+        relationship: supports
+        confidence: corroborated
+  - id: F4-PET-007
+    domain: pet
+    kind: event
+    claim:
+      summary: Mongo reaches Level 26 fighting octopus monsters on Floor 4.
+      detail: "concept: pet-progression | subject: Mongo | classification: bonded-pet | bondHolder: donut | owner: donut | witness: carl, donut | triggeredBy: combat:Octopus monsters | book: 3 | chapter: unstated | delivery: non-carl-recipient | Mongo climbs from Level 23 to Level 26 while fighting octopus monsters on Floor 4."
+    evidence:
+      - sourceId: src-fandom-mongo
+        locator:
+          book: 3
+          section: Fourth Floor
+        relationship: supports
+        confidence: corroborated
+    dependencies:
+      - F4-PET-006
+  - id: F4-PET-008
+    domain: crawler
+    kind: observation
+    claim:
+      summary: Prepotente is a sapient bipedal Caprid crawler rather than a dungeon pet, while Bianca is Miriam Dom's Hellspawn Familiar pet.
+      detail: "concept: ally-boundary | subject: Prepotente | classification: ally-not-party | owner: none | witness: carl, donut | triggeredBy: item:Enhanced Pet Biscuit Smarty-Pants benefit | book: 3 | chapter: 32 | delivery: timeline-event-only-unestablished | Prepotente gained sapience as a bipedal Caprid crawler via the Smarty-Pants benefit on the Enhanced Pet Biscuit Party Companion subtree and tells Donut on Floor 4 that only the two of them remain among Earth animals to achieve true sapience, distinguishing him from Miriam Dom's Hellspawn Familiar pet Bianca."
+    evidence:
+      - sourceId: src-fandom-prepotente
+        locator:
+          book: 3
+        relationship: supports
+        confidence: confirmed
+      - sourceId: src-fandom-pet-biscuit
+        locator:
+          book: 3
+        relationship: corroborates
+        confidence: confirmed
+      - sourceId: src-fandom-pets
+        locator:
+          book: 3
+        relationship: corroborates
+        confidence: confirmed
+    unknowns:
+      - notification_delivery_unestablished
+  - id: F4-PET-009
+    domain: other
+    kind: observation
+    claim:
+      summary: Daniel Bautista's 1,000+ stuffed plush figures operate as item-driven combat summons rather than bonded dungeon pets.
+      detail: "concept: ally-boundary | subject: Daniel Bautista's Jaxbrin babies | classification: ally-not-party | owner: other:Daniel Bautista | witness: carl | triggeredBy: item:Stuffed plush figures looted on Floor 3 | book: 3 | chapter: 29 | delivery: timeline-event-only-unestablished | Discussed with Carl in Book 3, Chapter 29, Bautista's 1,000+ stuffed plush figures ('Jaxbrin babies') function as item-driven combat summons rather than bonded dungeon pets."
+    evidence:
+      - sourceId: src-fandom-bautista
+        locator:
+          book: 3
+        relationship: supports
+        confidence: confirmed
+      - sourceId: src-fandom-bk3-summaries
+        locator:
+          book: 3
+          chapter: 29
+        relationship: corroborates
+        confidence: confirmed
+    unknowns:
+      - notification_delivery_unestablished
+  - id: F4-COMP-001
+    domain: other
+    kind: state
+    claim:
+      summary: Mordecai shifts into a Grulke Infantry on Floor 4 as Donut's bound Manager and gains full Manager system protections.
+      detail: "concept: companion-manager | subject: Mordecai | classification: manager | owner: donut | witness: carl, donut, katia | triggeredBy: class-benefit:Former Child Actor Manager Benefit and system-rule:floor descent morph | book: 3 | chapter: 1 | delivery: timeline-event-only-unestablished | On Floor 4, Mordecai (Level 50 Non-Combatant NPC) transforms into a 5-foot mud-colored warty toad (Grulke Infantry), activating full Manager protections while remaining barred from direct mob combat and outside the formal crawler roster."
+    evidence:
+      - sourceId: src-fandom-mordecai
+        locator:
+          book: 3
+          section: Fourth Floor
+        relationship: supports
+        confidence: confirmed
+      - sourceId: src-fandom-grulke
+        locator:
+          book: 3
+        relationship: corroborates
+        confidence: confirmed
+    unknowns:
+      - notification_delivery_unestablished
+  - id: F4-COMP-002
+    domain: other
+    kind: event
+    claim:
+      summary: Mordecai attacks Prize Carousel host Chaco in a saferoom and is removed from the dungeon for a 7-day system timeout.
+      detail: "concept: companion-manager | subject: Mordecai | classification: manager | owner: donut | witness: carl, donut, katia, other:Chaco | triggeredBy: combat:Saferoom attack on Chaco and system-rule:Manager timeout | book: 3 | chapter: 29 | delivery: timeline-event-only-unestablished | After attacking Prize Carousel host Chaco inside a saferoom on Floor 4, Mordecai is removed by the system for a 7-day timeout, returning to the party in Book 3, Chapter 29 at station 59."
+    evidence:
+      - sourceId: src-fandom-mordecai
+        locator:
+          book: 3
+        relationship: supports
+        confidence: confirmed
+      - sourceId: src-fandom-chaco
+        locator:
+          book: 3
+        relationship: corroborates
+        confidence: confirmed
+      - sourceId: src-fandom-bk3-summaries
+        locator:
+          book: 3
+          chapter: 29
+        relationship: corroborates
+        confidence: confirmed
+      - sourceId: src-booklovers-bk3
+        locator:
+          book: 3
+        relationship: corroborates
+        confidence: confirmed
+    unknowns:
+      - notification_delivery_unestablished
+      - exact_timeout_start_chapter_unconfirmed

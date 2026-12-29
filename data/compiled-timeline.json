@@ -12,7 +12,7 @@
       }
     },
     "createdAt": "2026-09-28T00:55:16.404Z",
-    "updatedAt": "2026-12-28T06:52:52.578Z"
+    "updatedAt": "2026-12-29T02:30:56.987Z"
   },
   "floors": [
     {
@@ -49,7 +49,7 @@
       "book": 3,
       "bookTitle": "The Dungeon Anarchist's Cookbook",
       "startSequence": 222,
-      "endSequence": 233
+      "endSequence": 243
     },
     {
       "id": "floor-5",
@@ -57,8 +57,8 @@
       "title": "The Bubbles",
       "book": 4,
       "bookTitle": "The Gate of the Feral Gods",
-      "startSequence": 234,
-      "endSequence": 245
+      "startSequence": 244,
+      "endSequence": 263
     },
     {
       "id": "floor-6",
@@ -66,8 +66,8 @@
       "title": "The Hunting Grounds",
       "book": 5,
       "bookTitle": "The Butcher's Masquerade",
-      "startSequence": 246,
-      "endSequence": 257
+      "startSequence": 264,
+      "endSequence": 289
     },
     {
       "id": "floor-7",
@@ -75,8 +75,8 @@
       "title": "The Great Race",
       "book": 5,
       "bookTitle": "The Butcher's Masquerade",
-      "startSequence": 258,
-      "endSequence": 262
+      "startSequence": 290,
+      "endSequence": 296
     }
   ],
   "sources": [
@@ -706,6 +706,125 @@
       "url": "https://www.abookloversdigest.com/post/the-dungeon-anarchist-s-cookbook-dungeon-crawler-carl-3"
     },
     {
+      "id": "src-fandom-royal-court-p355-f4",
+      "kind": "wiki",
+      "trust": "corroborating",
+      "title": "Royal Court of Princess Donut | Dungeon Crawler Carl Wiki",
+      "url": "https://dungeon-crawler-carl.fandom.com/wiki/Royal_Court_of_Princess_Donut"
+    },
+    {
+      "id": "src-fandom-katia-p355-f4",
+      "kind": "wiki",
+      "trust": "corroborating",
+      "title": "Katia Grim | Dungeon Crawler Carl Wiki",
+      "url": "https://dungeon-crawler-carl.fandom.com/wiki/Katia_Grim"
+    },
+    {
+      "id": "src-fandom-royal-palace-p355-f4",
+      "kind": "wiki",
+      "trust": "corroborating",
+      "title": "Royal Palace of Princess Donut | Dungeon Crawler Carl Wiki",
+      "url": "https://dungeon-crawler-carl.fandom.com/wiki/Royal_Palace_of_Princess_Donut"
+    },
+    {
+      "id": "src-fandom-brynhild-p355-f4",
+      "kind": "wiki",
+      "trust": "corroborating",
+      "title": "Brynhild's Daughters | Dungeon Crawler Carl Wiki",
+      "url": "https://dungeon-crawler-carl.fandom.com/wiki/Brynhild%27s_Daughters"
+    },
+    {
+      "id": "src-fandom-bk3-summaries-p355-f4",
+      "kind": "wiki",
+      "trust": "corroborating",
+      "title": "Book 3 Chapter Summaries | Dungeon Crawler Carl Wiki",
+      "url": "https://dungeon-crawler-carl.fandom.com/wiki/Book_3_Chapter_Summaries"
+    },
+    {
+      "id": "src-fandom-mongo-p355-f4",
+      "kind": "wiki",
+      "trust": "corroborating",
+      "title": "Mongo | Dungeon Crawler Carl Wiki",
+      "url": "https://dungeon-crawler-carl.fandom.com/wiki/Mongo"
+    },
+    {
+      "id": "src-fandom-donut-p355-f4",
+      "kind": "wiki",
+      "trust": "corroborating",
+      "title": "Donut | Dungeon Crawler Carl Wiki",
+      "url": "https://dungeon-crawler-carl.fandom.com/wiki/Donut"
+    },
+    {
+      "id": "src-fandom-pets-p355-f4",
+      "kind": "wiki",
+      "trust": "corroborating",
+      "title": "Pets & Dungeon Familiars | Dungeon Crawler Carl Wiki",
+      "url": "https://dungeon-crawler-carl.fandom.com/wiki/Pets_%26_Dungeon_Familiars"
+    },
+    {
+      "id": "src-sparknotes-bk3-ch7-p355-f4",
+      "kind": "fan-compendium",
+      "trust": "candidate",
+      "title": "The Dungeon Anarchist's Cookbook Summary (Station 131 /Prize Carousel) | SparkNotes AI",
+      "url": "https://www.sparknotesai.com/books/9980b4a8-7f05-4739-9c93-2d6fdfb0537b/chapters/56f5facb-0395-4dec-bb41-955ca662c643"
+    },
+    {
+      "id": "src-fandom-prepotente-p355-f4",
+      "kind": "wiki",
+      "trust": "corroborating",
+      "title": "Prepotente | Dungeon Crawler Carl Wiki",
+      "url": "https://dungeon-crawler-carl.fandom.com/wiki/Prepotente"
+    },
+    {
+      "id": "src-fandom-pet-biscuit-p355-f4",
+      "kind": "wiki",
+      "trust": "corroborating",
+      "title": "Enhanced Pet Biscuit | Dungeon Crawler Carl Wiki",
+      "url": "https://dungeon-crawler-carl.fandom.com/wiki/Enhanced_Pet_Biscuit"
+    },
+    {
+      "id": "src-fandom-bautista-p355-f4",
+      "kind": "wiki",
+      "trust": "corroborating",
+      "title": "Bautista | Dungeon Crawler Carl Wiki",
+      "url": "https://dungeon-crawler-carl.fandom.com/wiki/Bautista"
+    },
+    {
+      "id": "src-fandom-tserendolgor-p355-f4",
+      "kind": "wiki",
+      "trust": "corroborating",
+      "title": "Tserendolgor | Dungeon Crawler Carl Wiki",
+      "url": "https://dungeon-crawler-carl.fandom.com/wiki/Tserendolgor"
+    },
+    {
+      "id": "src-fandom-mordecai-p355-f4",
+      "kind": "wiki",
+      "trust": "corroborating",
+      "title": "Mordecai | Dungeon Crawler Carl Wiki",
+      "url": "https://dungeon-crawler-carl.fandom.com/wiki/Mordecai"
+    },
+    {
+      "id": "src-fandom-grulke-p355-f4",
+      "kind": "wiki",
+      "trust": "corroborating",
+      "title": "Grulke | Dungeon Crawler Carl Wiki",
+      "url": "https://dungeon-crawler-carl.fandom.com/wiki/Grulke"
+    },
+    {
+      "id": "src-fandom-chaco-p355-f4",
+      "kind": "wiki",
+      "trust": "corroborating",
+      "title": "Chaco | Dungeon Crawler Carl Wiki",
+      "url": "https://dungeon-crawler-carl.fandom.com/wiki/Chaco"
+    },
+    {
+      "id": "src-booklovers-bk3-p355-f4",
+      "kind": "editorial",
+      "trust": "corroborating",
+      "title": "The Dungeon Anarchist's Cookbook: Dungeon Crawler Carl 3 | A Book Lover's Digest",
+      "url": "https://www.abookloversdigest.com/post/the-dungeon-anarchist-s-cookbook-dungeon-crawler-carl-3"
+    },
+    {
       "id": "src-penguin-book4-f5",
       "kind": "official-preview",
       "trust": "primary",
@@ -804,6 +923,90 @@
       "url": "https://www.abookloversdigest.com/post/gate-of-the-feral-gods-dungeon-crawler-carl-4"
     },
     {
+      "id": "src-fandom-royal-court-p355-f5",
+      "kind": "wiki",
+      "trust": "corroborating",
+      "title": "Royal Court of Princess Donut | Dungeon Crawler Carl Wiki",
+      "url": "https://dungeon-crawler-carl.fandom.com/wiki/Royal_Court_of_Princess_Donut"
+    },
+    {
+      "id": "src-fandom-bk4-summaries-p355-f5",
+      "kind": "wiki",
+      "trust": "corroborating",
+      "title": "Book 4 Chapter Summaries | Dungeon Crawler Carl Wiki",
+      "url": "https://dungeon-crawler-carl.fandom.com/wiki/Book_4_Chapter_Summaries"
+    },
+    {
+      "id": "src-parapith-bk4-p355-f5",
+      "kind": "fan-compendium",
+      "trust": "corroborating",
+      "title": "The Gate of the Feral Gods | Parapith Book Summaries",
+      "url": "https://parapith.weebly.com/book-summaries/the-gate-of-the-feral-gods"
+    },
+    {
+      "id": "src-booklovers-bk4-p355-f5",
+      "kind": "editorial",
+      "trust": "corroborating",
+      "title": "Gate of the Feral Gods: Dungeon Crawler Carl 4 | A Book Lover's Digest",
+      "url": "https://www.abookloversdigest.com/post/gate-of-the-feral-gods-dungeon-crawler-carl-4"
+    },
+    {
+      "id": "src-fandom-juice-box-p355-f5",
+      "kind": "wiki",
+      "trust": "corroborating",
+      "title": "Juice Box | Dungeon Crawler Carl Wiki",
+      "url": "https://dungeon-crawler-carl.fandom.com/wiki/Juice_Box"
+    },
+    {
+      "id": "src-fandom-mongo-p355-f5",
+      "kind": "wiki",
+      "trust": "corroborating",
+      "title": "Mongo | Dungeon Crawler Carl Wiki",
+      "url": "https://dungeon-crawler-carl.fandom.com/wiki/Mongo"
+    },
+    {
+      "id": "src-fandom-clockwork-triplicate-p355-f5",
+      "kind": "wiki",
+      "trust": "corroborating",
+      "title": "Clockwork Triplicate | Dungeon Crawler Carl Wiki",
+      "url": "https://dungeon-crawler-carl.fandom.com/wiki/Clockwork_Triplicate"
+    },
+    {
+      "id": "src-fandom-mordecai-p355-f5",
+      "kind": "wiki",
+      "trust": "corroborating",
+      "title": "Mordecai | Dungeon Crawler Carl Wiki",
+      "url": "https://dungeon-crawler-carl.fandom.com/wiki/Mordecai"
+    },
+    {
+      "id": "src-fandom-skyfowl-p355-f5",
+      "kind": "wiki",
+      "trust": "corroborating",
+      "title": "Skyfowl | Dungeon Crawler Carl Wiki",
+      "url": "https://dungeon-crawler-carl.fandom.com/wiki/Skyfowl"
+    },
+    {
+      "id": "src-fandom-desperado-p355-f5",
+      "kind": "wiki",
+      "trust": "corroborating",
+      "title": "Desperado Club | Dungeon Crawler Carl Wiki",
+      "url": "https://dungeon-crawler-carl.fandom.com/wiki/Desperado_Club"
+    },
+    {
+      "id": "src-fandom-samantha-p355-f5",
+      "kind": "wiki",
+      "trust": "corroborating",
+      "title": "Samantha | Dungeon Crawler Carl Wiki",
+      "url": "https://dungeon-crawler-carl.fandom.com/wiki/Samantha"
+    },
+    {
+      "id": "src-sfc-lika-head-p355-f5",
+      "kind": "fan-compendium",
+      "trust": "corroborating",
+      "title": "Lika Love Doll Head | Spoiler-Free Carl",
+      "url": "http://www.spoilerfreecarl.com/item/lika-love-doll-head/"
+    },
+    {
       "id": "src-penguin-book5-f6",
       "kind": "official-preview",
       "trust": "primary",
@@ -888,6 +1091,188 @@
       "url": "https://www.scribd.com/document/692136799/The-Butchers-Masquerade-by-Matt-Dinniman-pdfread-net"
     },
     {
+      "id": "src-fandom-royal-court-p355-f6",
+      "kind": "wiki",
+      "trust": "corroborating",
+      "title": "Royal Court of Princess Donut | Dungeon Crawler Carl Wiki",
+      "url": "https://dungeon-crawler-carl.fandom.com/wiki/Royal_Court_of_Princess_Donut"
+    },
+    {
+      "id": "src-fandom-safehome-yolanda-p355-f6",
+      "kind": "wiki",
+      "trust": "corroborating",
+      "title": "Safehome Yolanda | Dungeon Crawler Carl Wiki",
+      "url": "https://dungeon-crawler-carl.fandom.com/wiki/Safehome_Yolanda"
+    },
+    {
+      "id": "src-fandom-royal-palace-p355-f6",
+      "kind": "wiki",
+      "trust": "corroborating",
+      "title": "Royal Palace of Princess Donut | Dungeon Crawler Carl Wiki",
+      "url": "https://dungeon-crawler-carl.fandom.com/wiki/Royal_Palace_of_Princess_Donut"
+    },
+    {
+      "id": "src-fandom-katia-p355-f6",
+      "kind": "wiki",
+      "trust": "corroborating",
+      "title": "Katia Grim | Dungeon Crawler Carl Wiki",
+      "url": "https://dungeon-crawler-carl.fandom.com/wiki/Katia_Grim"
+    },
+    {
+      "id": "src-fandom-bk5-summaries-p355-f6",
+      "kind": "wiki",
+      "trust": "corroborating",
+      "title": "Book 5 Chapter Summaries | Dungeon Crawler Carl Wiki",
+      "url": "https://dungeon-crawler-carl.fandom.com/wiki/Book_5_Chapter_Summaries"
+    },
+    {
+      "id": "src-crawlerscookbook-floors-p355-f6",
+      "kind": "fan-compendium",
+      "trust": "corroborating",
+      "title": "Dungeon Crawler Carl Floors | Crawler's Cookbook",
+      "url": "https://crawlerscookbook.com/floors/"
+    },
+    {
+      "id": "src-fandom-crown-p355-f6",
+      "kind": "wiki",
+      "trust": "corroborating",
+      "title": "Enchanted Crown of the Sepsis Whore | Dungeon Crawler Carl Wiki",
+      "url": "https://dungeon-crawler-carl.fandom.com/wiki/Enchanted_Crown_of_the_Sepsis_Whore"
+    },
+    {
+      "id": "src-fandom-eva-p355-f6",
+      "kind": "wiki",
+      "trust": "corroborating",
+      "title": "Eva | Dungeon Crawler Carl Wiki",
+      "url": "https://dungeon-crawler-carl.fandom.com/wiki/Eva"
+    },
+    {
+      "id": "src-booklovers-bk5-p355-f6",
+      "kind": "editorial",
+      "trust": "corroborating",
+      "title": "The Butcher's Masquerade: Dungeon Crawler Carl 5 | A Book Lover's Digest",
+      "url": "https://www.abookloversdigest.com/post/the-butcher-s-masquerade-dungeon-crawler-carl-5"
+    },
+    {
+      "id": "src-sparknotes-bk5-end-p355-f6",
+      "kind": "fan-compendium",
+      "trust": "candidate",
+      "title": "The Butcher's Masquerade Chapter Summary (End of Floor 6) | SparkNotes AI",
+      "url": "https://www.sparknotesai.com/books/bda1df1a-1a5a-40b1-a906-3993f3022bdb/chapters/e2853cf5-0ea1-4bea-ad2e-7554adab4fc5"
+    },
+    {
+      "id": "src-fandom-chris-p355-f6",
+      "kind": "wiki",
+      "trust": "corroborating",
+      "title": "Chris Andrews | Dungeon Crawler Carl Wiki",
+      "url": "https://dungeon-crawler-carl.fandom.com/wiki/Chris_Andrews"
+    },
+    {
+      "id": "src-fandom-meadow-lark-p355-f6",
+      "kind": "wiki",
+      "trust": "corroborating",
+      "title": "Meadow Lark | Dungeon Crawler Carl Wiki",
+      "url": "https://dungeon-crawler-carl.fandom.com/wiki/Meadow_Lark"
+    },
+    {
+      "id": "src-fandom-team-katia-p355-f6",
+      "kind": "wiki",
+      "trust": "corroborating",
+      "title": "Team Katia | Dungeon Crawler Carl Wiki",
+      "url": "https://dungeon-crawler-carl.fandom.com/wiki/Team_Katia"
+    },
+    {
+      "id": "src-fandom-mongo-p355-f6",
+      "kind": "wiki",
+      "trust": "corroborating",
+      "title": "Mongo | Dungeon Crawler Carl Wiki",
+      "url": "https://dungeon-crawler-carl.fandom.com/wiki/Mongo"
+    },
+    {
+      "id": "src-fandom-big-tina-p355-f6",
+      "kind": "wiki",
+      "trust": "corroborating",
+      "title": "Big Tina | Dungeon Crawler Carl Wiki",
+      "url": "https://dungeon-crawler-carl.fandom.com/wiki/Big_Tina"
+    },
+    {
+      "id": "src-fandom-miriam-p355-f6",
+      "kind": "wiki",
+      "trust": "corroborating",
+      "title": "Miriam Dom | Dungeon Crawler Carl Wiki",
+      "url": "https://dungeon-crawler-carl.fandom.com/wiki/Miriam_Dom"
+    },
+    {
+      "id": "src-fandom-zerzura-p355-f6",
+      "kind": "wiki",
+      "trust": "corroborating",
+      "title": "Zerzura Spell | Dungeon Crawler Carl Wiki",
+      "url": "https://dungeon-crawler-carl.fandom.com/wiki/Zerzura_Spell"
+    },
+    {
+      "id": "src-fandom-ferdinand-p355-f6",
+      "kind": "wiki",
+      "trust": "corroborating",
+      "title": "Ferdinand | Dungeon Crawler Carl Wiki",
+      "url": "https://dungeon-crawler-carl.fandom.com/wiki/Ferdinand"
+    },
+    {
+      "id": "src-fandom-tserendolgor-p355-f6",
+      "kind": "wiki",
+      "trust": "corroborating",
+      "title": "Tserendolgor | Dungeon Crawler Carl Wiki",
+      "url": "https://dungeon-crawler-carl.fandom.com/wiki/Tserendolgor"
+    },
+    {
+      "id": "src-fandom-garret-p355-f6",
+      "kind": "wiki",
+      "trust": "corroborating",
+      "title": "Garret | Dungeon Crawler Carl Wiki",
+      "url": "https://dungeon-crawler-carl.fandom.com/wiki/Garret"
+    },
+    {
+      "id": "src-fandom-mordecai-p355-f6",
+      "kind": "wiki",
+      "trust": "corroborating",
+      "title": "Mordecai | Dungeon Crawler Carl Wiki",
+      "url": "https://dungeon-crawler-carl.fandom.com/wiki/Mordecai"
+    },
+    {
+      "id": "src-fandom-bomo-p355-f6",
+      "kind": "wiki",
+      "trust": "corroborating",
+      "title": "Bomo | Dungeon Crawler Carl Wiki",
+      "url": "https://dungeon-crawler-carl.fandom.com/wiki/Bomo"
+    },
+    {
+      "id": "src-fandom-clayton-p355-f6",
+      "kind": "wiki",
+      "trust": "corroborating",
+      "title": "Clay-ton | Dungeon Crawler Carl Wiki",
+      "url": "https://dungeon-crawler-carl.fandom.com/wiki/Clay-ton"
+    },
+    {
+      "id": "src-fandom-very-sullen-p355-f6",
+      "kind": "wiki",
+      "trust": "corroborating",
+      "title": "Very Sullen | Dungeon Crawler Carl Wiki",
+      "url": "https://dungeon-crawler-carl.fandom.com/wiki/Very_Sullen"
+    },
+    {
+      "id": "src-fandom-sledge-p355-f6",
+      "kind": "wiki",
+      "trust": "corroborating",
+      "title": "Sledge | Dungeon Crawler Carl Wiki",
+      "url": "https://dungeon-crawler-carl.fandom.com/wiki/Sledge"
+    },
+    {
+      "id": "src-fandom-samantha-p355-f6",
+      "kind": "wiki",
+      "trust": "corroborating",
+      "title": "Samantha | Dungeon Crawler Carl Wiki",
+      "url": "https://dungeon-crawler-carl.fandom.com/wiki/Samantha"
+    },
+    {
       "id": "src-fandom-seventh-floor-f7",
       "kind": "wiki",
       "trust": "corroborating",
@@ -914,6 +1299,41 @@
       "trust": "candidate",
       "title": "The Butcher's Masquerade Floor 7 Scene Clip — YouTube",
       "url": "https://www.youtube.com/watch?v=TKcMxF2dA3w"
+    },
+    {
+      "id": "src-fandom-royal-court-p355-f7",
+      "kind": "wiki",
+      "trust": "corroborating",
+      "title": "Royal Court of Princess Donut | Dungeon Crawler Carl Wiki",
+      "url": "https://dungeon-crawler-carl.fandom.com/wiki/Royal_Court_of_Princess_Donut"
+    },
+    {
+      "id": "src-fandom-carl-f7-p355-f7",
+      "kind": "wiki",
+      "trust": "corroborating",
+      "title": "Carl/Floor 7 | Dungeon Crawler Carl Wiki",
+      "url": "https://dungeon-crawler-carl.fandom.com/wiki/Carl/Floor_7"
+    },
+    {
+      "id": "src-fandom-seventh-floor-p355-f7",
+      "kind": "wiki",
+      "trust": "corroborating",
+      "title": "Seventh Floor | Dungeon Crawler Carl Wiki",
+      "url": "https://dungeon-crawler-carl.fandom.com/wiki/Seventh_Floor"
+    },
+    {
+      "id": "src-fandom-mordecai-p355-f7",
+      "kind": "wiki",
+      "trust": "corroborating",
+      "title": "Mordecai | Dungeon Crawler Carl Wiki",
+      "url": "https://dungeon-crawler-carl.fandom.com/wiki/Mordecai"
+    },
+    {
+      "id": "src-sparknotes-bk5-end-p355-f7",
+      "kind": "fan-compendium",
+      "trust": "candidate",
+      "title": "The Butcher's Masquerade Chapter Summary (End of Floor 6) | SparkNotes AI",
+      "url": "https://www.sparknotesai.com/books/bda1df1a-1a5a-40b1-a906-3993f3022bdb/chapters/e2853cf5-0ea1-4bea-ad2e-7554adab4fc5"
     }
   ],
   "initialState": {
@@ -7169,8 +7589,71 @@
       }
     },
     {
-      "id": "evt-f4-rule-early-descent-lock",
+      "id": "evt-f4-katia-party-joined",
       "sequence": 223,
+      "type": "PartyMemberJoined",
+      "position": {
+        "floor": 4,
+        "book": 3,
+        "chapter": 1
+      },
+      "summary": "Katia Grim enters Floor 4 already holding formal membership in The Royal Court of Princess Donut.",
+      "evidence": [
+        {
+          "sourceId": "src-fandom-royal-court-p355-f4",
+          "confidence": "confirmed",
+          "locator": {
+            "book": 3,
+            "chapter": 1
+          }
+        },
+        {
+          "sourceId": "src-fandom-katia-p355-f4",
+          "confidence": "confirmed",
+          "locator": {
+            "book": 3,
+            "chapter": 1
+          }
+        }
+      ],
+      "member": {
+        "crawlerId": "crawler-katia",
+        "name": "Katia Grim",
+        "role": "member"
+      }
+    },
+    {
+      "id": "evt-f4-mordecai-grulke",
+      "sequence": 224,
+      "type": "NarrativeEvent",
+      "position": {
+        "floor": 4,
+        "book": 3,
+        "chapter": 1
+      },
+      "summary": "Mordecai shifts into a Grulke Infantry on Floor 4 as Donut's bound Manager and gains full Manager system protections.",
+      "evidence": [
+        {
+          "sourceId": "src-fandom-mordecai-p355-f4",
+          "confidence": "confirmed",
+          "locator": {
+            "book": 3,
+            "section": "Fourth Floor"
+          }
+        },
+        {
+          "sourceId": "src-fandom-grulke-p355-f4",
+          "confidence": "confirmed",
+          "locator": {
+            "book": 3
+          }
+        }
+      ],
+      "kind": "transformation"
+    },
+    {
+      "id": "evt-f4-rule-early-descent-lock",
+      "sequence": 225,
       "type": "NarrativeEvent",
       "position": {
         "floor": 4,
@@ -7207,7 +7690,7 @@
     },
     {
       "id": "evt-f4-rule-spirograph-railway",
-      "sequence": 224,
+      "sequence": 226,
       "type": "NarrativeEvent",
       "position": {
         "floor": 4,
@@ -7235,7 +7718,7 @@
     },
     {
       "id": "evt-f4-rule-return-lines",
-      "sequence": 225,
+      "sequence": 227,
       "type": "NarrativeEvent",
       "position": {
         "floor": 4,
@@ -7271,7 +7754,7 @@
     },
     {
       "id": "evt-f4-rule-stairwells-personal-spaces",
-      "sequence": 226,
+      "sequence": 228,
       "type": "NarrativeEvent",
       "position": {
         "floor": 4,
@@ -7312,7 +7795,7 @@
     },
     {
       "id": "evt-f4-spine-001",
-      "sequence": 227,
+      "sequence": 229,
       "type": "NarrativeEvent",
       "position": {
         "floor": 4,
@@ -7341,8 +7824,123 @@
       "kind": "other"
     },
     {
+      "id": "evt-f4-mongo-level-14",
+      "sequence": 230,
+      "type": "PetUpdated",
+      "position": {
+        "floor": 4,
+        "book": 3
+      },
+      "summary": "Mongo reaches Level 14 fighting cornets on Floor 4.",
+      "evidence": [
+        {
+          "sourceId": "src-fandom-mongo-p355-f4",
+          "confidence": "corroborated",
+          "locator": {
+            "book": 3,
+            "section": "Fourth Floor"
+          }
+        }
+      ],
+      "petId": "pet-mongo",
+      "level": 14
+    },
+    {
+      "id": "evt-f4-mongo-level-15",
+      "sequence": 231,
+      "type": "PetUpdated",
+      "position": {
+        "floor": 4,
+        "book": 3,
+        "chapter": 7
+      },
+      "summary": "Mongo reaches Level 15 by Book 3, Chapter 7 and hits his Mongoliensis physical growth cap.",
+      "evidence": [
+        {
+          "sourceId": "src-fandom-mongo-p355-f4",
+          "confidence": "confirmed",
+          "locator": {
+            "book": 3,
+            "chapter": 7
+          }
+        },
+        {
+          "sourceId": "src-sparknotes-bk3-ch7-p355-f4",
+          "confidence": "candidate",
+          "locator": {
+            "book": 3,
+            "chapter": 7
+          }
+        }
+      ],
+      "petId": "pet-mongo",
+      "level": 15
+    },
+    {
+      "id": "evt-f4-mongo-saddle-equipped",
+      "sequence": 232,
+      "type": "PetItemEquipped",
+      "position": {
+        "floor": 4,
+        "book": 3
+      },
+      "summary": "Mongo is equipped with the Enchanted Mongoliensis Saddle on Floor 4 and initially bucks Donut before later accepting her as rider.",
+      "evidence": [
+        {
+          "sourceId": "src-fandom-mongo-p355-f4",
+          "confidence": "confirmed",
+          "locator": {
+            "book": 3
+          }
+        },
+        {
+          "sourceId": "src-sparknotes-bk3-ch7-p355-f4",
+          "confidence": "candidate",
+          "locator": {
+            "book": 3
+          }
+        }
+      ],
+      "petId": "pet-mongo",
+      "name": "Enchanted Mongoliensis Saddle",
+      "slot": "BACK"
+    },
+    {
+      "id": "evt-f4-royal-palace-merged",
+      "sequence": 233,
+      "type": "NarrativeEvent",
+      "position": {
+        "floor": 4,
+        "book": 3
+      },
+      "summary": "Carl, Donut, and Katia merge their three Level-3 personal spaces into the Level-5 Royal Palace of Princess Donut.",
+      "evidence": [
+        {
+          "sourceId": "src-fandom-royal-palace-p355-f4",
+          "confidence": "confirmed",
+          "locator": {
+            "book": 3
+          }
+        },
+        {
+          "sourceId": "src-fandom-royal-court-p355-f4",
+          "confidence": "confirmed",
+          "locator": {
+            "book": 3
+          }
+        }
+      ],
+      "kind": "party-changed",
+      "notificationDelivery": {
+        "delivered": true,
+        "kind": "achievement",
+        "severity": "success",
+        "title": "Carl, Donut, and Katia merge their three Level-3 personal spaces into the Level-5 Royal Palace of Princess Donut."
+      }
+    },
+    {
       "id": "evt-f4-spine-002",
-      "sequence": 228,
+      "sequence": 234,
       "type": "NarrativeEvent",
       "position": {
         "floor": 4,
@@ -7364,7 +7962,7 @@
     },
     {
       "id": "evt-f4-spine-003",
-      "sequence": 229,
+      "sequence": 235,
       "type": "NarrativeEvent",
       "position": {
         "floor": 4,
@@ -7385,8 +7983,60 @@
       "kind": "other"
     },
     {
+      "id": "evt-f4-mongo-level-23",
+      "sequence": 236,
+      "type": "PetUpdated",
+      "position": {
+        "floor": 4,
+        "book": 3
+      },
+      "summary": "Mongo reaches Level 23 on Floor 4.",
+      "evidence": [
+        {
+          "sourceId": "src-fandom-mongo-p355-f4",
+          "confidence": "corroborated",
+          "locator": {
+            "book": 3,
+            "section": "Fourth Floor"
+          }
+        }
+      ],
+      "petId": "pet-mongo",
+      "level": 23
+    },
+    {
+      "id": "evt-f4-katia-permanent-member",
+      "sequence": 237,
+      "type": "NarrativeEvent",
+      "position": {
+        "floor": 4,
+        "book": 3,
+        "chapter": 25
+      },
+      "summary": "Carl comes to regard Katia Grim as a permanent member of the Royal Court after she kills Hekla.",
+      "evidence": [
+        {
+          "sourceId": "src-fandom-royal-court-p355-f4",
+          "confidence": "confirmed",
+          "locator": {
+            "book": 3,
+            "chapter": 25
+          }
+        },
+        {
+          "sourceId": "src-fandom-bk3-summaries-p355-f4",
+          "confidence": "confirmed",
+          "locator": {
+            "book": 3,
+            "chapter": 25
+          }
+        }
+      ],
+      "kind": "party-changed"
+    },
+    {
       "id": "evt-f4-self-destruct",
-      "sequence": 230,
+      "sequence": 238,
       "type": "NarrativeEvent",
       "position": {
         "floor": 4,
@@ -7415,8 +8065,73 @@
       "kind": "rule-changed"
     },
     {
+      "id": "evt-f4-mordecai-chaco-timeout",
+      "sequence": 239,
+      "type": "NarrativeEvent",
+      "position": {
+        "floor": 4,
+        "book": 3,
+        "chapter": 29
+      },
+      "summary": "Mordecai attacks Prize Carousel host Chaco in a saferoom and is removed from the dungeon for a 7-day system timeout.",
+      "evidence": [
+        {
+          "sourceId": "src-fandom-mordecai-p355-f4",
+          "confidence": "confirmed",
+          "locator": {
+            "book": 3
+          }
+        },
+        {
+          "sourceId": "src-fandom-chaco-p355-f4",
+          "confidence": "confirmed",
+          "locator": {
+            "book": 3
+          }
+        },
+        {
+          "sourceId": "src-fandom-bk3-summaries-p355-f4",
+          "confidence": "confirmed",
+          "locator": {
+            "book": 3,
+            "chapter": 29
+          }
+        },
+        {
+          "sourceId": "src-booklovers-bk3-p355-f4",
+          "confidence": "confirmed",
+          "locator": {
+            "book": 3
+          }
+        }
+      ],
+      "kind": "other"
+    },
+    {
+      "id": "evt-f4-mongo-level-26",
+      "sequence": 240,
+      "type": "PetUpdated",
+      "position": {
+        "floor": 4,
+        "book": 3
+      },
+      "summary": "Mongo reaches Level 26 fighting octopus monsters on Floor 4.",
+      "evidence": [
+        {
+          "sourceId": "src-fandom-mongo-p355-f4",
+          "confidence": "corroborated",
+          "locator": {
+            "book": 3,
+            "section": "Fourth Floor"
+          }
+        }
+      ],
+      "petId": "pet-mongo",
+      "level": 26
+    },
+    {
       "id": "evt-f4-spine-004",
-      "sequence": 231,
+      "sequence": 241,
       "type": "NarrativeEvent",
       "position": {
         "floor": 4,
@@ -7446,7 +8161,7 @@
     },
     {
       "id": "evt-f4-stairwells-unlocked",
-      "sequence": 232,
+      "sequence": 242,
       "type": "NarrativeEvent",
       "position": {
         "floor": 4,
@@ -7483,7 +8198,7 @@
     },
     {
       "id": "evt-f4-descended",
-      "sequence": 233,
+      "sequence": 243,
       "type": "NarrativeEvent",
       "position": {
         "floor": 4,
@@ -7512,7 +8227,7 @@
     },
     {
       "id": "evt-f5-entered",
-      "sequence": 234,
+      "sequence": 244,
       "type": "NarrativeEvent",
       "position": {
         "floor": 5,
@@ -7555,8 +8270,44 @@
       }
     },
     {
+      "id": "evt-f5-mordecai-skyfowl",
+      "sequence": 245,
+      "type": "NarrativeEvent",
+      "position": {
+        "floor": 5,
+        "book": 4,
+        "chapter": 1
+      },
+      "summary": "Mordecai shifts into a Rock Edge Skyfowl on Floor 5 as Donut's Manager.",
+      "evidence": [
+        {
+          "sourceId": "src-fandom-mordecai-p355-f5",
+          "confidence": "confirmed",
+          "locator": {
+            "book": 4,
+            "section": "Fifth Floor"
+          }
+        },
+        {
+          "sourceId": "src-fandom-skyfowl-p355-f5",
+          "confidence": "confirmed",
+          "locator": {
+            "book": 4
+          }
+        },
+        {
+          "sourceId": "src-parapith-bk4-p355-f5",
+          "confidence": "confirmed",
+          "locator": {
+            "book": 4
+          }
+        }
+      ],
+      "kind": "transformation"
+    },
+    {
       "id": "evt-f5-rule-bubbles",
-      "sequence": 235,
+      "sequence": 246,
       "type": "NarrativeEvent",
       "position": {
         "floor": 5,
@@ -7578,7 +8329,7 @@
     },
     {
       "id": "evt-f5-rule-bounty-multiplier",
-      "sequence": 236,
+      "sequence": 247,
       "type": "NarrativeEvent",
       "position": {
         "floor": 5,
@@ -7606,7 +8357,7 @@
     },
     {
       "id": "evt-f5-spine-001",
-      "sequence": 237,
+      "sequence": 248,
       "type": "NarrativeEvent",
       "position": {
         "floor": 5,
@@ -7634,7 +8385,7 @@
     },
     {
       "id": "evt-f5-rule-gate-feral-gods",
-      "sequence": 238,
+      "sequence": 249,
       "type": "NarrativeEvent",
       "position": {
         "floor": 5,
@@ -7675,7 +8426,7 @@
     },
     {
       "id": "evt-f5-rule-emberus-worship",
-      "sequence": 239,
+      "sequence": 250,
       "type": "NarrativeEvent",
       "position": {
         "floor": 5,
@@ -7703,7 +8454,7 @@
     },
     {
       "id": "evt-f5-spine-002",
-      "sequence": 240,
+      "sequence": 251,
       "type": "NarrativeEvent",
       "position": {
         "floor": 5,
@@ -7724,8 +8475,30 @@
       "kind": "encounter-resolved"
     },
     {
+      "id": "evt-f5-mongo-level-29",
+      "sequence": 252,
+      "type": "PetUpdated",
+      "position": {
+        "floor": 5,
+        "book": 4
+      },
+      "summary": "Mongo reaches Level 29 on Floor 5.",
+      "evidence": [
+        {
+          "sourceId": "src-fandom-mongo-p355-f5",
+          "confidence": "corroborated",
+          "locator": {
+            "book": 4,
+            "section": "Fifth Floor"
+          }
+        }
+      ],
+      "petId": "pet-mongo",
+      "level": 29
+    },
+    {
       "id": "evt-f5-off-dungeon-gap",
-      "sequence": 241,
+      "sequence": 253,
       "type": "NarrativeEvent",
       "position": {
         "floor": 5,
@@ -7746,8 +8519,43 @@
       "kind": "other"
     },
     {
+      "id": "evt-f5-samantha-recovered",
+      "sequence": 254,
+      "type": "NarrativeEvent",
+      "position": {
+        "floor": 5,
+        "book": 4,
+        "chapter": 21
+      },
+      "summary": "Carl recovers the crystallized Lika doll head in Ghazi's castle in Book 4, Chapter 21.",
+      "evidence": [
+        {
+          "sourceId": "src-fandom-samantha-p355-f5",
+          "confidence": "confirmed",
+          "locator": {
+            "book": 4,
+            "chapter": 21
+          }
+        },
+        {
+          "sourceId": "src-booklovers-bk4-p355-f5",
+          "confidence": "confirmed",
+          "locator": {
+            "book": 4
+          }
+        }
+      ],
+      "kind": "other",
+      "notificationDelivery": {
+        "delivered": true,
+        "kind": "system",
+        "severity": "info",
+        "title": "Carl recovers the crystallized Lika doll head in Ghazi's castle in Book 4, Chapter 21."
+      }
+    },
+    {
       "id": "evt-f5-spine-003",
-      "sequence": 242,
+      "sequence": 255,
       "type": "NarrativeEvent",
       "position": {
         "floor": 5,
@@ -7775,8 +8583,117 @@
       "kind": "encounter-resolved"
     },
     {
+      "id": "evt-f5-samantha-awakened",
+      "sequence": 256,
+      "type": "NarrativeEvent",
+      "position": {
+        "floor": 5,
+        "book": 4,
+        "chapter": 24
+      },
+      "summary": "The Lika doll head awakens as the Withering Spirit of Psamathe and is renamed Samantha in Book 4, Chapter 24.",
+      "evidence": [
+        {
+          "sourceId": "src-fandom-samantha-p355-f5",
+          "confidence": "confirmed",
+          "locator": {
+            "book": 4,
+            "chapter": 24
+          }
+        },
+        {
+          "sourceId": "src-sfc-lika-head-p355-f5",
+          "confidence": "confirmed",
+          "locator": {
+            "book": 4,
+            "chapter": 24
+          }
+        }
+      ],
+      "kind": "transformation",
+      "notificationDelivery": {
+        "delivered": true,
+        "kind": "system",
+        "severity": "info",
+        "title": "The Lika doll head awakens as the Withering Spirit of Psamathe and is renamed Samantha in Book 4, Chapter 24."
+      }
+    },
+    {
+      "id": "evt-f5-samantha-hired-trainer",
+      "sequence": 257,
+      "type": "NarrativeEvent",
+      "position": {
+        "floor": 5,
+        "book": 4,
+        "chapter": 28
+      },
+      "summary": "Donut hires Samantha as the Royal Palace's Trainer (non-crawler NPC staff), unlocking cross-floor travel and party chat.",
+      "evidence": [
+        {
+          "sourceId": "src-fandom-samantha-p355-f5",
+          "confidence": "confirmed",
+          "locator": {
+            "book": 4,
+            "chapter": 28
+          }
+        },
+        {
+          "sourceId": "src-fandom-royal-court-p355-f5",
+          "confidence": "confirmed",
+          "locator": {
+            "book": 4
+          }
+        }
+      ],
+      "kind": "party-changed"
+    },
+    {
+      "id": "evt-f5-mongo-shrapnel-injury",
+      "sequence": 258,
+      "type": "PetUpdated",
+      "position": {
+        "floor": 5,
+        "book": 4
+      },
+      "summary": "Mongo sustains shrapnel injuries when Clockwork Triplicate copies dispel prematurely against a magic-blocking boss.",
+      "evidence": [
+        {
+          "sourceId": "src-fandom-clockwork-triplicate-p355-f5",
+          "confidence": "corroborated",
+          "locator": {
+            "book": 4
+          }
+        }
+      ],
+      "petId": "pet-mongo",
+      "conditionStatus": "Injured (shrapnel)"
+    },
+    {
+      "id": "evt-f5-mongo-level-33",
+      "sequence": 259,
+      "type": "PetUpdated",
+      "position": {
+        "floor": 5,
+        "book": 4
+      },
+      "summary": "Mongo reaches Level 33 following the battle against Denise, the Feral Goose Mother.",
+      "evidence": [
+        {
+          "sourceId": "src-fandom-mongo-p355-f5",
+          "confidence": "corroborated",
+          "locator": {
+            "book": 4,
+            "section": "Fifth Floor"
+          }
+        }
+      ],
+      "petId": "pet-mongo",
+      "level": 33,
+      "conditionStatus": "Healthy"
+    },
+    {
       "id": "evt-f5-spine-004",
-      "sequence": 243,
+      "sequence": 260,
       "type": "NarrativeEvent",
       "position": {
         "floor": 5,
@@ -7811,7 +8728,7 @@
     },
     {
       "id": "evt-f5-final-crystal",
-      "sequence": 244,
+      "sequence": 261,
       "type": "NarrativeEvent",
       "position": {
         "floor": 5,
@@ -7831,8 +8748,38 @@
       "kind": "other"
     },
     {
+      "id": "evt-f5-samantha-launched-slit",
+      "sequence": 262,
+      "type": "NarrativeEvent",
+      "position": {
+        "floor": 5,
+        "book": 4,
+        "chapter": 34
+      },
+      "summary": "Carl launches Samantha over 50 km via his Xistera when feral demon Slit hunts her, prompting a multi-armed deity to kill Slit.",
+      "evidence": [
+        {
+          "sourceId": "src-fandom-samantha-p355-f5",
+          "confidence": "confirmed",
+          "locator": {
+            "book": 4,
+            "chapter": 34
+          }
+        },
+        {
+          "sourceId": "src-fandom-bk4-summaries-p355-f5",
+          "confidence": "confirmed",
+          "locator": {
+            "book": 4,
+            "chapter": 34
+          }
+        }
+      ],
+      "kind": "encounter-resolved"
+    },
+    {
       "id": "evt-f5-descended",
-      "sequence": 245,
+      "sequence": 263,
       "type": "NarrativeEvent",
       "position": {
         "floor": 5,
@@ -7861,7 +8808,7 @@
     },
     {
       "id": "evt-f6-entered",
-      "sequence": 246,
+      "sequence": 264,
       "type": "NarrativeEvent",
       "position": {
         "floor": 6,
@@ -7904,8 +8851,126 @@
       }
     },
     {
+      "id": "evt-f6-mordecai-pocket-kuma",
+      "sequence": 265,
+      "type": "NarrativeEvent",
+      "position": {
+        "floor": 6,
+        "book": 5,
+        "chapter": 1
+      },
+      "summary": "Mordecai shifts into a Pocket Kuma on Floor 6 and retains quarters via Safehome Yolanda's Manager's Headquarters.",
+      "evidence": [
+        {
+          "sourceId": "src-fandom-mordecai-p355-f6",
+          "confidence": "confirmed",
+          "locator": {
+            "book": 5,
+            "section": "Sixth Floor"
+          }
+        },
+        {
+          "sourceId": "src-fandom-safehome-yolanda-p355-f6",
+          "confidence": "confirmed",
+          "locator": {
+            "book": 5,
+            "chapter": 21
+          }
+        }
+      ],
+      "kind": "transformation"
+    },
+    {
+      "id": "evt-f6-cretin-mercenaries-hired",
+      "sequence": 266,
+      "type": "NarrativeEvent",
+      "position": {
+        "floor": 6,
+        "book": 5,
+        "chapter": 3
+      },
+      "summary": "Four cretin mercenaries (Bomo, The Sledge, Clay-ton, and Very Sullen) are contracted to the Royal Court for Floors 6-8 in Book 5, Chapter 3.",
+      "evidence": [
+        {
+          "sourceId": "src-fandom-royal-court-p355-f6",
+          "confidence": "confirmed",
+          "locator": {
+            "book": 5,
+            "chapter": 3
+          }
+        },
+        {
+          "sourceId": "src-fandom-bk5-summaries-p355-f6",
+          "confidence": "confirmed",
+          "locator": {
+            "book": 5,
+            "chapter": 3
+          }
+        },
+        {
+          "sourceId": "src-fandom-bomo-p355-f6",
+          "confidence": "confirmed",
+          "locator": {
+            "book": 5
+          }
+        },
+        {
+          "sourceId": "src-fandom-sledge-p355-f6",
+          "confidence": "confirmed",
+          "locator": {
+            "book": 5
+          }
+        },
+        {
+          "sourceId": "src-fandom-clayton-p355-f6",
+          "confidence": "confirmed",
+          "locator": {
+            "book": 5
+          }
+        },
+        {
+          "sourceId": "src-fandom-very-sullen-p355-f6",
+          "confidence": "confirmed",
+          "locator": {
+            "book": 5
+          }
+        }
+      ],
+      "kind": "party-changed"
+    },
+    {
+      "id": "evt-f6-mongo-mates-kiwi",
+      "sequence": 267,
+      "type": "NarrativeEvent",
+      "position": {
+        "floor": 6,
+        "book": 5,
+        "chapter": 11
+      },
+      "summary": "Mongo mates with wild Level-60 Mongoliensis Pack Leader Kiwi at Level 33 in Book 5, Chapter 11.",
+      "evidence": [
+        {
+          "sourceId": "src-fandom-mongo-p355-f6",
+          "confidence": "confirmed",
+          "locator": {
+            "book": 5,
+            "chapter": 11
+          }
+        },
+        {
+          "sourceId": "src-fandom-bk5-summaries-p355-f6",
+          "confidence": "confirmed",
+          "locator": {
+            "book": 5,
+            "chapter": 11
+          }
+        }
+      ],
+      "kind": "other"
+    },
+    {
       "id": "evt-f6-rule-hunters",
-      "sequence": 247,
+      "sequence": 268,
       "type": "NarrativeEvent",
       "position": {
         "floor": 6,
@@ -7939,7 +9004,7 @@
     },
     {
       "id": "evt-f6-rule-guild-marketplace",
-      "sequence": 248,
+      "sequence": 269,
       "type": "NarrativeEvent",
       "position": {
         "floor": 6,
@@ -7960,7 +9025,7 @@
     },
     {
       "id": "evt-f6-spine-001",
-      "sequence": 249,
+      "sequence": 270,
       "type": "NarrativeEvent",
       "position": {
         "floor": 6,
@@ -7982,7 +9047,7 @@
     },
     {
       "id": "evt-f6-spine-002",
-      "sequence": 250,
+      "sequence": 271,
       "type": "NarrativeEvent",
       "position": {
         "floor": 6,
@@ -8011,8 +9076,153 @@
       "kind": "other"
     },
     {
+      "id": "evt-f6-safehome-yolanda-founded",
+      "sequence": 272,
+      "type": "NarrativeEvent",
+      "position": {
+        "floor": 6,
+        "book": 5,
+        "chapter": 20
+      },
+      "summary": "Safehome Yolanda is founded in Book 5, Chapter 20 with Imani as Guildmaster, separate from formal party membership.",
+      "evidence": [
+        {
+          "sourceId": "src-fandom-safehome-yolanda-p355-f6",
+          "confidence": "confirmed",
+          "locator": {
+            "book": 5,
+            "chapter": 20
+          }
+        },
+        {
+          "sourceId": "src-fandom-bk5-summaries-p355-f6",
+          "confidence": "confirmed",
+          "locator": {
+            "book": 5,
+            "chapter": 20
+          }
+        }
+      ],
+      "kind": "party-changed"
+    },
+    {
+      "id": "evt-f6-royal-court-joins-guild",
+      "sequence": 273,
+      "type": "NarrativeEvent",
+      "position": {
+        "floor": 6,
+        "book": 5,
+        "chapter": 21
+      },
+      "summary": "The Royal Court of Princess Donut joins Safehome Yolanda in Book 5, Chapter 21.",
+      "evidence": [
+        {
+          "sourceId": "src-fandom-royal-court-p355-f6",
+          "confidence": "confirmed",
+          "locator": {
+            "book": 5,
+            "chapter": 21
+          }
+        },
+        {
+          "sourceId": "src-fandom-safehome-yolanda-p355-f6",
+          "confidence": "confirmed",
+          "locator": {
+            "book": 5,
+            "chapter": 21
+          }
+        },
+        {
+          "sourceId": "src-fandom-royal-palace-p355-f6",
+          "confidence": "confirmed",
+          "locator": {
+            "book": 5,
+            "chapter": 21
+          }
+        }
+      ],
+      "kind": "party-changed",
+      "notificationDelivery": {
+        "delivered": true,
+        "kind": "system",
+        "severity": "info",
+        "title": "The Royal Court of Princess Donut joins Safehome Yolanda in Book 5, Chapter 21."
+      }
+    },
+    {
+      "id": "evt-f6-katia-party-left",
+      "sequence": 274,
+      "type": "PartyMemberLeft",
+      "position": {
+        "floor": 6,
+        "book": 5,
+        "chapter": 21
+      },
+      "summary": "Katia Grim formally leaves The Royal Court of Princess Donut in Book 5, Chapter 21 to lead Team Katia.",
+      "evidence": [
+        {
+          "sourceId": "src-fandom-royal-court-p355-f6",
+          "confidence": "confirmed",
+          "locator": {
+            "book": 5,
+            "chapter": 21
+          }
+        },
+        {
+          "sourceId": "src-fandom-katia-p355-f6",
+          "confidence": "confirmed",
+          "locator": {
+            "book": 5,
+            "chapter": 21
+          }
+        },
+        {
+          "sourceId": "src-fandom-bk5-summaries-p355-f6",
+          "confidence": "confirmed",
+          "locator": {
+            "book": 5,
+            "chapter": 21
+          }
+        },
+        {
+          "sourceId": "src-fandom-team-katia-p355-f6",
+          "confidence": "confirmed",
+          "locator": {
+            "book": 5
+          }
+        }
+      ],
+      "crawlerId": "crawler-katia",
+      "notificationDelivery": {
+        "delivered": true,
+        "kind": "system",
+        "severity": "warning",
+        "title": "Katia Grim formally leaves The Royal Court of Princess Donut in Book 5, Chapter 21 to lead Team Katia."
+      }
+    },
+    {
+      "id": "evt-f6-kiwi-charmed-minion",
+      "sequence": 275,
+      "type": "NarrativeEvent",
+      "position": {
+        "floor": 6,
+        "book": 5
+      },
+      "summary": "Donut converts wild Pack Leader Kiwi into a temporary minion using the Charm Mongoliensis potion.",
+      "evidence": [
+        {
+          "sourceId": "src-fandom-mongo-p355-f6",
+          "confidence": "confirmed",
+          "locator": {
+            "book": 5
+          }
+        }
+      ],
+      "kind": "other"
+    },
+    {
       "id": "evt-f6-creeping-apocalypse",
-      "sequence": 251,
+      "sequence": 276,
       "type": "NarrativeEvent",
       "position": {
         "floor": 6,
@@ -8048,7 +9258,7 @@
     },
     {
       "id": "evt-f6-rule-blood-bar",
-      "sequence": 252,
+      "sequence": 277,
       "type": "NarrativeEvent",
       "position": {
         "floor": 6,
@@ -8084,7 +9294,7 @@
     },
     {
       "id": "evt-f6-spine-003",
-      "sequence": 253,
+      "sequence": 278,
       "type": "NarrativeEvent",
       "position": {
         "floor": 6,
@@ -8114,7 +9324,7 @@
     },
     {
       "id": "evt-f6-rule-masquerade",
-      "sequence": 254,
+      "sequence": 279,
       "type": "NarrativeEvent",
       "position": {
         "floor": 6,
@@ -8142,7 +9352,7 @@
     },
     {
       "id": "evt-f6-masquerade-start",
-      "sequence": 255,
+      "sequence": 280,
       "type": "NarrativeEvent",
       "position": {
         "floor": 6,
@@ -8170,8 +9380,189 @@
       "kind": "encounter-started"
     },
     {
+      "id": "evt-f6-mongo-level-34",
+      "sequence": 281,
+      "type": "PetUpdated",
+      "position": {
+        "floor": 6,
+        "book": 5,
+        "chapter": 70
+      },
+      "summary": "Mongo reaches Level 34 by the Butcher's Masquerade pet pageant in Book 5, Chapter 70.",
+      "evidence": [
+        {
+          "sourceId": "src-fandom-mongo-p355-f6",
+          "confidence": "confirmed",
+          "locator": {
+            "book": 5,
+            "chapter": 70
+          }
+        },
+        {
+          "sourceId": "src-fandom-bk5-summaries-p355-f6",
+          "confidence": "confirmed",
+          "locator": {
+            "book": 5,
+            "chapter": 70
+          }
+        }
+      ],
+      "petId": "pet-mongo",
+      "level": 34
+    },
+    {
+      "id": "evt-f6-ferdinand-charmed-minion",
+      "sequence": 282,
+      "type": "NarrativeEvent",
+      "position": {
+        "floor": 6,
+        "book": 5,
+        "chapter": 74
+      },
+      "summary": "Donut charms Ferdinand into becoming her minion (Sir Ferdinand) attached to the Royal Court.",
+      "evidence": [
+        {
+          "sourceId": "src-fandom-royal-court-p355-f6",
+          "confidence": "corroborated",
+          "locator": {
+            "book": 5,
+            "chapter": 74
+          }
+        },
+        {
+          "sourceId": "src-fandom-bk5-summaries-p355-f6",
+          "confidence": "corroborated",
+          "locator": {
+            "book": 5,
+            "chapter": 74
+          },
+          "note": "Chapter 72 records initial charisma lure; Chapter 74 records charm-potion minion binding."
+        },
+        {
+          "sourceId": "src-fandom-ferdinand-p355-f6",
+          "confidence": "corroborated",
+          "locator": {
+            "book": 5
+          }
+        }
+      ],
+      "kind": "other"
+    },
+    {
+      "id": "evt-f6-kiwi-reverted",
+      "sequence": 283,
+      "type": "NarrativeEvent",
+      "position": {
+        "floor": 6,
+        "book": 5,
+        "chapter": 75
+      },
+      "summary": "Donut reverts Kiwi to her Ursine form in Book 5, Chapter 75, ending her minion status, completing the Recital quest, and teleporting Kiwi and Big Tina via Zerzura.",
+      "evidence": [
+        {
+          "sourceId": "src-fandom-big-tina-p355-f6",
+          "confidence": "confirmed",
+          "locator": {
+            "book": 5
+          }
+        },
+        {
+          "sourceId": "src-fandom-bk5-summaries-p355-f6",
+          "confidence": "confirmed",
+          "locator": {
+            "book": 5,
+            "chapter": 75
+          }
+        },
+        {
+          "sourceId": "src-fandom-zerzura-p355-f6",
+          "confidence": "confirmed",
+          "locator": {
+            "book": 5
+          }
+        }
+      ],
+      "kind": "other",
+      "notificationDelivery": {
+        "delivered": true,
+        "kind": "quest",
+        "severity": "success",
+        "title": "Donut reverts Kiwi to her Ursine form in Book 5, Chapter 75, ending her minion status, completing the Recital quest, and teleporting Kiwi and Big Tina via Zerzura."
+      }
+    },
+    {
+      "id": "evt-f6-katia-crown-sepsis-whore",
+      "sequence": 284,
+      "type": "NarrativeEvent",
+      "position": {
+        "floor": 6,
+        "book": 5
+      },
+      "summary": "Eva Sigrid forces the Enchanted Crown of the Sepsis Whore onto Katia Grim at the end of Floor 6, creating a Blood Sultanate succession conflict with Donut.",
+      "evidence": [
+        {
+          "sourceId": "src-fandom-crown-p355-f6",
+          "confidence": "confirmed",
+          "locator": {
+            "book": 5
+          }
+        },
+        {
+          "sourceId": "src-fandom-eva-p355-f6",
+          "confidence": "confirmed",
+          "locator": {
+            "book": 5
+          }
+        },
+        {
+          "sourceId": "src-fandom-katia-p355-f6",
+          "confidence": "confirmed",
+          "locator": {
+            "book": 5
+          }
+        },
+        {
+          "sourceId": "src-booklovers-bk5-p355-f6",
+          "confidence": "confirmed",
+          "locator": {
+            "book": 5
+          }
+        }
+      ],
+      "kind": "party-changed"
+    },
+    {
+      "id": "evt-f6-samantha-masquerade-flight",
+      "sequence": 285,
+      "type": "NarrativeEvent",
+      "position": {
+        "floor": 6,
+        "book": 5
+      },
+      "summary": "Samantha achieves independent flight on Floor 6, detonates soul crystals against Diwata at the Masquerade, and flies off independently.",
+      "evidence": [
+        {
+          "sourceId": "src-fandom-bk5-summaries-p355-f6",
+          "confidence": "confirmed",
+          "locator": {
+            "book": 5,
+            "chapter": 72
+          }
+        },
+        {
+          "sourceId": "src-fandom-samantha-p355-f6",
+          "confidence": "confirmed",
+          "locator": {
+            "book": 5
+          },
+          "note": "Samantha wiki erroneously cites Chapter 26 (Fort Freedom) for the Masquerade control-room climax."
+        }
+      ],
+      "kind": "encounter-resolved"
+    },
+    {
       "id": "evt-f6-spine-004",
-      "sequence": 256,
+      "sequence": 286,
       "type": "NarrativeEvent",
       "position": {
         "floor": 6,
@@ -8208,8 +9599,72 @@
       "kind": "encounter-resolved"
     },
     {
+      "id": "evt-f6-prepotente-party-joined",
+      "sequence": 287,
+      "type": "PartyMemberJoined",
+      "position": {
+        "floor": 6,
+        "book": 5,
+        "chapter": 77
+      },
+      "summary": "Prepotente formally joins The Royal Court of Princess Donut in Book 5, Chapter 77 and automatically assumes Party Leader.",
+      "evidence": [
+        {
+          "sourceId": "src-fandom-royal-court-p355-f6",
+          "confidence": "confirmed",
+          "locator": {
+            "book": 5,
+            "chapter": 77
+          }
+        },
+        {
+          "sourceId": "src-sparknotes-bk5-end-p355-f6",
+          "confidence": "candidate",
+          "locator": {
+            "book": 5,
+            "chapter": 77
+          }
+        }
+      ],
+      "member": {
+        "crawlerId": "crawler-prepotente",
+        "name": "Prepotente",
+        "role": "leader"
+      },
+      "promoteToLeader": true,
+      "notificationDelivery": {
+        "delivered": true,
+        "kind": "system",
+        "severity": "info",
+        "title": "Prepotente formally joins The Royal Court of Princess Donut in Book 5, Chapter 77 and automatically assumes Party Leader."
+      }
+    },
+    {
+      "id": "evt-f6-mongo-stowed-carrier",
+      "sequence": 288,
+      "type": "PetUpdated",
+      "position": {
+        "floor": 6,
+        "book": 5,
+        "chapter": 77
+      },
+      "summary": "Prepotente orders everyone to stow their pets in carriers for immediate descent at the end of Floor 6.",
+      "evidence": [
+        {
+          "sourceId": "src-sparknotes-bk5-end-p355-f6",
+          "confidence": "candidate",
+          "locator": {
+            "book": 5,
+            "chapter": 77
+          }
+        }
+      ],
+      "petId": "pet-mongo",
+      "deployment": "stored"
+    },
+    {
       "id": "evt-f6-descended",
-      "sequence": 257,
+      "sequence": 289,
       "type": "NarrativeEvent",
       "position": {
         "floor": 6,
@@ -8231,7 +9686,7 @@
     },
     {
       "id": "evt-f7-entered",
-      "sequence": 258,
+      "sequence": 290,
       "type": "NarrativeEvent",
       "position": {
         "floor": 7,
@@ -8259,8 +9714,64 @@
       "kind": "floor-entered"
     },
     {
+      "id": "evt-f7-mordecai-slime",
+      "sequence": 291,
+      "type": "NarrativeEvent",
+      "position": {
+        "floor": 7,
+        "book": 5
+      },
+      "summary": "Mordecai shifts into an armless Slime on Floor 7 for the roughly ten minutes before the floor is destroyed.",
+      "evidence": [
+        {
+          "sourceId": "src-fandom-mordecai-p355-f7",
+          "confidence": "confirmed",
+          "locator": {
+            "book": 5,
+            "section": "Seventh Floor"
+          }
+        }
+      ],
+      "kind": "transformation"
+    },
+    {
+      "id": "evt-f7-prepotente-party-left",
+      "sequence": 292,
+      "type": "PartyMemberLeft",
+      "position": {
+        "floor": 7,
+        "book": 5
+      },
+      "summary": "Prepotente formally leaves The Royal Court of Princess Donut minutes into Floor 7, reverting Party Leader status to Princess Donut.",
+      "evidence": [
+        {
+          "sourceId": "src-fandom-royal-court-p355-f7",
+          "confidence": "confirmed",
+          "locator": {
+            "book": 5,
+            "chapter": 77
+          }
+        },
+        {
+          "sourceId": "src-fandom-carl-f7-p355-f7",
+          "confidence": "confirmed",
+          "locator": {
+            "book": 5
+          }
+        }
+      ],
+      "crawlerId": "crawler-prepotente",
+      "newLeaderCrawlerId": "crawler-donut",
+      "notificationDelivery": {
+        "delivered": true,
+        "kind": "system",
+        "severity": "info",
+        "title": "Prepotente formally leaves The Royal Court of Princess Donut minutes into Floor 7, reverting Party Leader status to Princess Donut."
+      }
+    },
+    {
       "id": "evt-f7-rule-great-race",
-      "sequence": 259,
+      "sequence": 293,
       "type": "NarrativeEvent",
       "position": {
         "floor": 7,
@@ -8288,7 +9799,7 @@
     },
     {
       "id": "evt-f7-rule-prepotente-exploit",
-      "sequence": 260,
+      "sequence": 294,
       "type": "NarrativeEvent",
       "position": {
         "floor": 7,
@@ -8317,7 +9828,7 @@
     },
     {
       "id": "evt-f7-spine-001",
-      "sequence": 261,
+      "sequence": 295,
       "type": "NarrativeEvent",
       "position": {
         "floor": 7,
@@ -8346,7 +9857,7 @@
     },
     {
       "id": "evt-f7-collapsed",
-      "sequence": 262,
+      "sequence": 296,
       "type": "NarrativeEvent",
       "position": {
         "floor": 7,
@@ -9025,7 +10536,7 @@
           "note": "Fourth Floor opens with a 10-day (864,000s) collapse countdown."
         },
         {
-          "sequence": 230,
+          "sequence": 238,
           "remainingSeconds": 86400,
           "evidence": [
             {
@@ -9048,7 +10559,7 @@
           "note": "At 1 day (86,400s) remaining, management initiates the Floor 4 self-destruct sequence."
         },
         {
-          "sequence": 232,
+          "sequence": 242,
           "remainingSeconds": 21600,
           "evidence": [
             {
@@ -9086,7 +10597,7 @@
       "target": "floor-collapse",
       "references": [
         {
-          "sequence": 234,
+          "sequence": 244,
           "remainingSeconds": 1296000,
           "activationOffset": 0,
           "evidence": [
@@ -9118,7 +10629,7 @@
       "target": "floor-collapse",
       "references": [
         {
-          "sequence": 246,
+          "sequence": 264,
           "remainingSeconds": 1468800,
           "activationOffset": 0,
           "evidence": [
@@ -9151,7 +10662,7 @@
           "note": "Sixth Floor opens with a 17-day (1,468,800s) collapse countdown."
         },
         {
-          "sequence": 255,
+          "sequence": 280,
           "remainingSeconds": 108000,
           "evidence": [
             {
@@ -9181,7 +10692,7 @@
       "target": "floor-collapse",
       "references": [
         {
-          "sequence": 258,
+          "sequence": 290,
           "remainingSeconds": 1728000,
           "activationOffset": 0,
           "evidence": [
@@ -9197,7 +10708,7 @@
           "note": "Seventh Floor opens with a scheduled 20-day (1,728,000s) collapse countdown."
         },
         {
-          "sequence": 262,
+          "sequence": 296,
           "remainingSeconds": 0,
           "evidence": [
             {
@@ -10805,7 +12316,7 @@
           }
         }
       ],
-      "sequence": 230
+      "sequence": 238
     },
     {
       "id": "obs-countdown-floor-4-collapse-stairwells-unlocked",
@@ -10838,7 +12349,7 @@
           }
         }
       ],
-      "sequence": 232
+      "sequence": 242
     },
     {
       "id": "obs-f4-pop-exited",
@@ -10870,7 +12381,7 @@
           }
         }
       ],
-      "sequence": 233
+      "sequence": 243
     },
     {
       "id": "obs-countdown-floor-5-collapse-entered",
@@ -10897,7 +12408,7 @@
           }
         }
       ],
-      "sequence": 234
+      "sequence": 244
     },
     {
       "id": "obs-f5-pop-entered",
@@ -10921,7 +12432,7 @@
           }
         }
       ],
-      "sequence": 234
+      "sequence": 244
     },
     {
       "id": "obs-f5-pop-exited",
@@ -10953,7 +12464,7 @@
           }
         }
       ],
-      "sequence": 245
+      "sequence": 263
     },
     {
       "id": "obs-countdown-floor-6-collapse-entered",
@@ -10989,7 +12500,7 @@
           "note": "Supplies verbatim tail 'They will be released in 30 hours. Run.'"
         }
       ],
-      "sequence": 246
+      "sequence": 264
     },
     {
       "id": "obs-f6-pop-entered",
@@ -11021,7 +12532,7 @@
           }
         }
       ],
-      "sequence": 246
+      "sequence": 264
     },
     {
       "id": "obs-countdown-floor-6-collapse-masquerade",
@@ -11046,7 +12557,7 @@
           }
         }
       ],
-      "sequence": 255
+      "sequence": 280
     },
     {
       "id": "obs-f6-pop-exited",
@@ -11077,7 +12588,7 @@
           }
         }
       ],
-      "sequence": 257
+      "sequence": 289
     },
     {
       "id": "obs-countdown-floor-7-collapse-entered",
@@ -11096,7 +12607,7 @@
           }
         }
       ],
-      "sequence": 258
+      "sequence": 290
     },
     {
       "id": "obs-f7-pop-entered",
@@ -11120,7 +12631,7 @@
           }
         }
       ],
-      "sequence": 258
+      "sequence": 290
     },
     {
       "id": "obs-countdown-floor-7-collapse-broken",
@@ -11154,7 +12665,7 @@
           }
         }
       ],
-      "sequence": 262
+      "sequence": 296
     },
     {
       "id": "obs-f7-pop-exited",
@@ -11178,7 +12689,7 @@
           }
         }
       ],
-      "sequence": 262
+      "sequence": 296
     }
   ]
 }

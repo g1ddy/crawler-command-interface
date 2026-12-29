@@ -449,7 +449,8 @@ export function validateCrawlerTimeline(doc: unknown): ValidationResult {
         (event.type === 'PetHostilityChanged' ||
           event.type === 'PetBonded' ||
           event.type === 'PetClassificationChanged' ||
-          event.type === 'PetItemEquipped') &&
+          event.type === 'PetItemEquipped' ||
+          event.type === 'PetUpdated') &&
         'petId' in event &&
         (event as { petId?: string }).petId
       ) {

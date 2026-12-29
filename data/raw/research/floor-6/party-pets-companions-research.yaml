@@ -1,0 +1,664 @@
+schemaVersion: crawler-research/v1
+storyId: dcc
+floor: 6
+sources:
+  - id: src-fandom-royal-court
+    kind: wiki
+    trust: corroborating
+    title: Royal Court of Princess Donut | Dungeon Crawler Carl Wiki
+    url: https://dungeon-crawler-carl.fandom.com/wiki/Royal_Court_of_Princess_Donut
+  - id: src-fandom-safehome-yolanda
+    kind: wiki
+    trust: corroborating
+    title: Safehome Yolanda | Dungeon Crawler Carl Wiki
+    url: https://dungeon-crawler-carl.fandom.com/wiki/Safehome_Yolanda
+  - id: src-fandom-royal-palace
+    kind: wiki
+    trust: corroborating
+    title: Royal Palace of Princess Donut | Dungeon Crawler Carl Wiki
+    url: https://dungeon-crawler-carl.fandom.com/wiki/Royal_Palace_of_Princess_Donut
+  - id: src-fandom-katia
+    kind: wiki
+    trust: corroborating
+    title: Katia Grim | Dungeon Crawler Carl Wiki
+    url: https://dungeon-crawler-carl.fandom.com/wiki/Katia_Grim
+  - id: src-fandom-bk5-summaries
+    kind: wiki
+    trust: corroborating
+    title: Book 5 Chapter Summaries | Dungeon Crawler Carl Wiki
+    url: https://dungeon-crawler-carl.fandom.com/wiki/Book_5_Chapter_Summaries
+  - id: src-crawlerscookbook-floors
+    kind: fan-compendium
+    trust: corroborating
+    title: Dungeon Crawler Carl Floors | Crawler's Cookbook
+    url: https://crawlerscookbook.com/floors/
+  - id: src-fandom-crown
+    kind: wiki
+    trust: corroborating
+    title: Enchanted Crown of the Sepsis Whore | Dungeon Crawler Carl Wiki
+    url: https://dungeon-crawler-carl.fandom.com/wiki/Enchanted_Crown_of_the_Sepsis_Whore
+  - id: src-fandom-eva
+    kind: wiki
+    trust: corroborating
+    title: Eva | Dungeon Crawler Carl Wiki
+    url: https://dungeon-crawler-carl.fandom.com/wiki/Eva
+  - id: src-booklovers-bk5
+    kind: editorial
+    trust: corroborating
+    title: "The Butcher's Masquerade: Dungeon Crawler Carl 5 | A Book Lover's Digest"
+    url: https://www.abookloversdigest.com/post/the-butcher-s-masquerade-dungeon-crawler-carl-5
+  - id: src-sparknotes-bk5-end
+    kind: fan-compendium
+    trust: candidate
+    title: The Butcher's Masquerade Chapter Summary (End of Floor 6) | SparkNotes AI
+    url: https://www.sparknotesai.com/books/bda1df1a-1a5a-40b1-a906-3993f3022bdb/chapters/e2853cf5-0ea1-4bea-ad2e-7554adab4fc5
+  - id: src-fandom-chris
+    kind: wiki
+    trust: corroborating
+    title: Chris Andrews | Dungeon Crawler Carl Wiki
+    url: https://dungeon-crawler-carl.fandom.com/wiki/Chris_Andrews
+  - id: src-fandom-meadow-lark
+    kind: wiki
+    trust: corroborating
+    title: Meadow Lark | Dungeon Crawler Carl Wiki
+    url: https://dungeon-crawler-carl.fandom.com/wiki/Meadow_Lark
+  - id: src-fandom-team-katia
+    kind: wiki
+    trust: corroborating
+    title: Team Katia | Dungeon Crawler Carl Wiki
+    url: https://dungeon-crawler-carl.fandom.com/wiki/Team_Katia
+  - id: src-fandom-mongo
+    kind: wiki
+    trust: corroborating
+    title: Mongo | Dungeon Crawler Carl Wiki
+    url: https://dungeon-crawler-carl.fandom.com/wiki/Mongo
+  - id: src-fandom-big-tina
+    kind: wiki
+    trust: corroborating
+    title: Big Tina | Dungeon Crawler Carl Wiki
+    url: https://dungeon-crawler-carl.fandom.com/wiki/Big_Tina
+  - id: src-fandom-miriam
+    kind: wiki
+    trust: corroborating
+    title: Miriam Dom | Dungeon Crawler Carl Wiki
+    url: https://dungeon-crawler-carl.fandom.com/wiki/Miriam_Dom
+  - id: src-fandom-zerzura
+    kind: wiki
+    trust: corroborating
+    title: Zerzura Spell | Dungeon Crawler Carl Wiki
+    url: https://dungeon-crawler-carl.fandom.com/wiki/Zerzura_Spell
+  - id: src-fandom-ferdinand
+    kind: wiki
+    trust: corroborating
+    title: Ferdinand | Dungeon Crawler Carl Wiki
+    url: https://dungeon-crawler-carl.fandom.com/wiki/Ferdinand
+  - id: src-fandom-tserendolgor
+    kind: wiki
+    trust: corroborating
+    title: Tserendolgor | Dungeon Crawler Carl Wiki
+    url: https://dungeon-crawler-carl.fandom.com/wiki/Tserendolgor
+  - id: src-fandom-garret
+    kind: wiki
+    trust: corroborating
+    title: Garret | Dungeon Crawler Carl Wiki
+    url: https://dungeon-crawler-carl.fandom.com/wiki/Garret
+  - id: src-fandom-mordecai
+    kind: wiki
+    trust: corroborating
+    title: Mordecai | Dungeon Crawler Carl Wiki
+    url: https://dungeon-crawler-carl.fandom.com/wiki/Mordecai
+  - id: src-fandom-bomo
+    kind: wiki
+    trust: corroborating
+    title: Bomo | Dungeon Crawler Carl Wiki
+    url: https://dungeon-crawler-carl.fandom.com/wiki/Bomo
+  - id: src-fandom-clayton
+    kind: wiki
+    trust: corroborating
+    title: Clay-ton | Dungeon Crawler Carl Wiki
+    url: https://dungeon-crawler-carl.fandom.com/wiki/Clay-ton
+  - id: src-fandom-very-sullen
+    kind: wiki
+    trust: corroborating
+    title: Very Sullen | Dungeon Crawler Carl Wiki
+    url: https://dungeon-crawler-carl.fandom.com/wiki/Very_Sullen
+  - id: src-fandom-sledge
+    kind: wiki
+    trust: corroborating
+    title: Sledge | Dungeon Crawler Carl Wiki
+    url: https://dungeon-crawler-carl.fandom.com/wiki/Sledge
+  - id: src-fandom-samantha
+    kind: wiki
+    trust: corroborating
+    title: Samantha | Dungeon Crawler Carl Wiki
+    url: https://dungeon-crawler-carl.fandom.com/wiki/Samantha
+claims:
+  - id: F6-PTY-001
+    domain: floor-system
+    kind: event
+    claim:
+      summary: Borant caps ordinary crawler parties at 30 crawlers and opens the Official Guild System at the start of Floor 6.
+      detail: "concept: party-roster | subject: All Crawlers | classification: formal-party-member | owner: none | witness: carl, donut, katia | triggeredBy: system-rule:Borant Floor 6 rule update | book: 5 | chapter: 1 | delivery: delivered-hud-notice | kind: floor | severity: info | At the start of Floor 6, Borant announces a 30-crawler cap on ordinary parties alongside the launch of the Official Guild System."
+    evidence:
+      - sourceId: src-fandom-safehome-yolanda
+        locator:
+          book: 5
+          chapter: 1
+        relationship: supports
+        confidence: confirmed
+      - sourceId: src-crawlerscookbook-floors
+        locator:
+          book: 5
+        relationship: corroborates
+        confidence: confirmed
+    unknowns:
+      - verbatim_notice_text_unrecorded
+  - id: F6-PTY-002
+    domain: party
+    kind: event
+    claim:
+      summary: Safehome Yolanda is founded in Book 5, Chapter 20 with Imani as Guildmaster, separate from formal party membership.
+      detail: "concept: guild-boundary | subject: Safehome Yolanda | classification: guild-member | owner: other:Imani | witness: carl, donut, katia, other:Imani | triggeredBy: system-rule:Official Guild charter | book: 5 | chapter: 20 | delivery: timeline-event-only-unestablished | Proposed by Katia after Carl and Donut decline leadership, Safehome Yolanda is founded with Imani as Guildmaster; guilds provide shared common areas and upgrades without default XP sharing or quest duplication."
+    evidence:
+      - sourceId: src-fandom-safehome-yolanda
+        locator:
+          book: 5
+          chapter: 20
+        relationship: supports
+        confidence: confirmed
+      - sourceId: src-fandom-bk5-summaries
+        locator:
+          book: 5
+          chapter: 20
+        relationship: corroborates
+        confidence: confirmed
+    dependencies:
+      - F6-PTY-001
+    unknowns:
+      - notification_delivery_unestablished
+  - id: F6-PTY-003
+    domain: party
+    kind: event
+    claim:
+      summary: The Royal Court of Princess Donut joins Safehome Yolanda in Book 5, Chapter 21.
+      detail: "concept: guild-boundary | subject: The Royal Court of Princess Donut | classification: guild-member | owner: other:Imani | witness: carl, donut, katia, other:Imani | triggeredBy: system-rule:Guild invite acceptance | book: 5 | chapter: 21 | delivery: delivered-hud-notice | kind: system | severity: info | In Book 5, Chapter 21, the Royal Court joins Safehome Yolanda (then Level 7 with 6 parties and 63 crawlers) and pools gold so Donut can buy a guild Manager's Headquarters to preserve Mordecai's quarters."
+    evidence:
+      - sourceId: src-fandom-royal-court
+        locator:
+          book: 5
+          chapter: 21
+        relationship: supports
+        confidence: confirmed
+      - sourceId: src-fandom-safehome-yolanda
+        locator:
+          book: 5
+          chapter: 21
+        relationship: corroborates
+        confidence: confirmed
+      - sourceId: src-fandom-royal-palace
+        locator:
+          book: 5
+          chapter: 21
+        relationship: corroborates
+        confidence: confirmed
+    dependencies:
+      - F6-PTY-002
+    unknowns:
+      - verbatim_notice_text_unrecorded
+  - id: F6-PTY-004
+    domain: party
+    kind: event
+    claim:
+      summary: Katia Grim formally leaves The Royal Court of Princess Donut in Book 5, Chapter 21 to lead Team Katia.
+      detail: "concept: party-roster | subject: Katia Grim | classification: formal-party-member | owner: none | witness: carl, donut, katia | triggeredBy: system-rule:Party departure and quest duplication | book: 5 | chapter: 21 | delivery: delivered-hud-notice | kind: party | severity: warning | Katia Grim formally exits the Royal Court (accelerated by Donut's quests duplicating onto her) to lead Team Katia (Katia, Bautista, Louis, Firas, Britney, and Florin) inside Safehome Yolanda, dropping the Royal Palace from Level 5 to Level 4."
+    evidence:
+      - sourceId: src-fandom-royal-court
+        locator:
+          book: 5
+          chapter: 21
+        relationship: supports
+        confidence: confirmed
+      - sourceId: src-fandom-katia
+        locator:
+          book: 5
+          chapter: 21
+        relationship: corroborates
+        confidence: confirmed
+      - sourceId: src-fandom-bk5-summaries
+        locator:
+          book: 5
+          chapter: 21
+        relationship: corroborates
+        confidence: confirmed
+      - sourceId: src-fandom-team-katia
+        locator:
+          book: 5
+        relationship: corroborates
+        confidence: confirmed
+    dependencies:
+      - F6-PTY-003
+    unknowns:
+      - verbatim_notice_text_unrecorded
+  - id: F6-PTY-005
+    domain: crawler
+    kind: event
+    claim:
+      summary: Katia Grim adds the HAZMAT endorsement to her Monster Truck Driver class at the start of Floor 6.
+      detail: "concept: party-roster | subject: Katia Grim | classification: formal-party-member | owner: katia | witness: katia | triggeredBy: class-benefit:HAZMAT endorsement | book: 5 | chapter: 1 | delivery: non-carl-recipient | At the start of Floor 6, Katia adds the HAZMAT endorsement to her Monster Truck Driver class."
+    evidence:
+      - sourceId: src-fandom-katia
+        locator:
+          book: 5
+        relationship: supports
+        confidence: confirmed
+  - id: F6-PTY-006
+    domain: party
+    kind: event
+    claim:
+      summary: Eva Sigrid forces the Enchanted Crown of the Sepsis Whore onto Katia Grim at the end of Floor 6, creating a Blood Sultanate succession conflict with Donut.
+      detail: "concept: party-roster | subject: Katia Grim | classification: guild-member | owner: katia | witness: katia, other:Eva Sigrid | triggeredBy: item:Enchanted Crown of the Sepsis Whore and combat:Eva's dying act | book: 5 | chapter: unstated | delivery: non-carl-recipient | After Katia kills Eva at the Butcher's Masquerade, Eva equips the re-spawned Enchanted Crown of the Sepsis Whore onto Katia's head; because Donut already holds permanent Blood Sultanate royal succession status from Floor 1, only one of Donut or Katia will be permitted to descend from Floor 9 to Floor 10."
+    evidence:
+      - sourceId: src-fandom-crown
+        locator:
+          book: 5
+        relationship: supports
+        confidence: confirmed
+      - sourceId: src-fandom-eva
+        locator:
+          book: 5
+        relationship: corroborates
+        confidence: confirmed
+      - sourceId: src-fandom-katia
+        locator:
+          book: 5
+        relationship: corroborates
+        confidence: confirmed
+      - sourceId: src-booklovers-bk5
+        locator:
+          book: 5
+        relationship: corroborates
+        confidence: confirmed
+  - id: F6-PTY-007
+    domain: party
+    kind: event
+    claim:
+      summary: Prepotente formally joins The Royal Court of Princess Donut in Book 5, Chapter 77 and automatically assumes Party Leader.
+      detail: "concept: party-roster | subject: Prepotente | classification: formal-party-member | owner: party | witness: carl, donut, other:Prepotente | triggeredBy: party-merge:Floor 6-7 descent merge and system-rule:automatic Party Leader transfer | book: 5 | chapter: 77 | delivery: delivered-hud-notice | kind: party | severity: info | At the close of Floor 6 (Book 5, Chapter 77), Prepotente formally joins The Royal Court of Princess Donut for the descent to Floor 7 and automatically takes over as Party Leader, replacing Princess Donut."
+    evidence:
+      - sourceId: src-fandom-royal-court
+        locator:
+          book: 5
+          chapter: 77
+        relationship: supports
+        confidence: confirmed
+      - sourceId: src-sparknotes-bk5-end
+        locator:
+          book: 5
+          chapter: 77
+        relationship: corroborates
+        confidence: candidate
+    unknowns:
+      - verbatim_notice_text_unrecorded
+  - id: F6-PTY-008
+    domain: party
+    kind: observation
+    claim:
+      summary: Chris Andrews's formal membership in The Royal Court of Princess Donut on early Floor 6 is disputed across wiki rosters.
+      detail: "concept: ally-boundary | subject: Chris Andrews | classification: ally-not-party | owner: none | witness: carl, donut | book: 5 | chapter: unstated | delivery: timeline-event-only-unestablished | Safehome Yolanda's wiki table lists Chris inside the Royal Court of Princess Donut, whereas the Royal Court wiki omits him, Meadow Lark notes he traveled with Katia's group to reunite with Meadow Lark, and Chris Andrews's wiki places him with Team Li Na by mid-Floor 6."
+    evidence:
+      - sourceId: src-fandom-safehome-yolanda
+        locator:
+          book: 5
+        relationship: supports
+        confidence: disputed
+        note: Lists Chris inside the Royal Court of Princess Donut.
+      - sourceId: src-fandom-royal-court
+        locator:
+          book: 5
+        relationship: contradicts
+        confidence: disputed
+        note: Omits Chris from all formal Royal Court rosters.
+      - sourceId: src-fandom-meadow-lark
+        locator:
+          book: 5
+        relationship: contradicts
+        confidence: disputed
+      - sourceId: src-fandom-chris
+        locator:
+          book: 5
+        relationship: contradicts
+        confidence: disputed
+    unknowns:
+      - notification_delivery_unestablished
+  - id: F6-PTY-009
+    domain: party
+    kind: observation
+    claim:
+      summary: Safehome Yolanda guildmates and independent Floor 6 allies are not formal members of The Royal Court of Princess Donut.
+      detail: "concept: ally-boundary | subject: Imani, Elle McGibbons, Daniel Bautista, Louis, Firas, Tserendolgor, Miriam Dom | classification: guild-member | owner: none | witness: carl, donut | book: 5 | chapter: unstated | delivery: timeline-event-only-unestablished | Imani and Elle (Team Meadowlark), Bautista, Louis, Firas, Britney, and Florin (Team Katia), Gwen and Tran (Team Gwen), and Li Na, Li Jun, and Zhang (Team Li Na) are Safehome Yolanda guildmates rather than Royal Court members; Tserendolgor and Miriam Dom remain independent allies."
+    evidence:
+      - sourceId: src-fandom-safehome-yolanda
+        locator:
+          book: 5
+        relationship: supports
+        confidence: confirmed
+      - sourceId: src-fandom-tserendolgor
+        locator:
+          book: 5
+        relationship: corroborates
+        confidence: confirmed
+      - sourceId: src-fandom-miriam
+        locator:
+          book: 5
+        relationship: corroborates
+        confidence: confirmed
+    unknowns:
+      - notification_delivery_unestablished
+  - id: F6-PET-001
+    domain: pet
+    kind: event
+    claim:
+      summary: Mongo mates with wild Level-60 Mongoliensis Pack Leader Kiwi at Level 33 in Book 5, Chapter 11.
+      detail: "concept: pet-progression | subject: Mongo | classification: bonded-pet | bondHolder: donut | owner: donut | witness: donut | book: 5 | chapter: 11 | delivery: timeline-event-only-unestablished | Immediately after Donut takes over and renames an Ursine town Point Mongo, Mongo bolts with Donut on his back, encounters a pack of ~40 wild mongoliensis led by Level-60 Pack Leader Kiwi, and mates with Kiwi at Level 33."
+    evidence:
+      - sourceId: src-fandom-mongo
+        locator:
+          book: 5
+          chapter: 11
+        relationship: supports
+        confidence: confirmed
+      - sourceId: src-fandom-bk5-summaries
+        locator:
+          book: 5
+          chapter: 11
+        relationship: corroborates
+        confidence: confirmed
+    unknowns:
+      - notification_delivery_unestablished
+  - id: F6-PET-002
+    domain: pet
+    kind: event
+    claim:
+      summary: Mongo is sedated on Floor 6 to draw one liter of his blood for a Charm Mongoliensis potion.
+      detail: "concept: pet-progression | subject: Mongo | classification: bonded-pet | bondHolder: donut | owner: donut | witness: carl, donut, other:Mordecai | triggeredBy: item:Charm Mongoliensis potion crafting | book: 5 | chapter: unstated | delivery: timeline-event-only-unestablished | Donut reluctantly consents to have Mongo sedated so the team can draw one liter of his blood to brew a Charm Mongoliensis potion."
+    evidence:
+      - sourceId: src-fandom-mongo
+        locator:
+          book: 5
+          section: Sixth Floor
+        relationship: supports
+        confidence: corroborated
+    dependencies:
+      - F6-PET-001
+    unknowns:
+      - notification_delivery_unestablished
+      - exact_blood_draw_chapter_unrecorded
+  - id: F6-PET-003
+    domain: pet
+    kind: event
+    claim:
+      summary: Donut converts wild Pack Leader Kiwi into a temporary minion using the Charm Mongoliensis potion.
+      detail: "concept: pet-acquisition | subject: Kiwi | classification: unbonded-pet | bondHolder: donut | owner: donut | witness: carl, donut | triggeredBy: item:Charm Mongoliensis potion | book: 5 | chapter: unstated | delivery: non-carl-recipient | Using the Mongo-blood Charm Mongoliensis potion, Donut converts Level-60 Mongoliensis Pack Leader Kiwi into a temporary minion, bringing Kiwi's ~40-raptor pack under Donut's command through the Butcher's Masquerade."
+    evidence:
+      - sourceId: src-fandom-mongo
+        locator:
+          book: 5
+        relationship: supports
+        confidence: confirmed
+    dependencies:
+      - F6-PET-002
+  - id: F6-PET-004
+    domain: pet
+    kind: state
+    claim:
+      summary: Joining Safehome Yolanda in Book 5, Chapter 21 unlocks guild pet stables for Mongo.
+      detail: "concept: pet-progression | subject: Mongo | classification: bonded-pet | bondHolder: donut | owner: donut | witness: carl, donut | triggeredBy: system-rule:Guild join upgrade | book: 5 | chapter: 21 | delivery: delivered-hud-notice | kind: system | severity: info | Joining Safehome Yolanda adds barn doors beside the Royal Palace's guild exit, unlocking shared pet stables for Mongo."
+    evidence:
+      - sourceId: src-fandom-safehome-yolanda
+        locator:
+          book: 5
+          chapter: 21
+        relationship: supports
+        confidence: confirmed
+    dependencies:
+      - F6-PTY-003
+    unknowns:
+      - verbatim_notice_text_unrecorded
+  - id: F6-PET-005
+    domain: pet
+    kind: event
+    claim:
+      summary: Mongo reaches Level 34 by the Butcher's Masquerade pet pageant in Book 5, Chapter 70.
+      detail: "concept: pet-progression | subject: Mongo | classification: bonded-pet | bondHolder: donut | owner: donut | witness: carl, donut | triggeredBy: combat:Floor 6 progression and quest:Butcher's Masquerade pet pageant | book: 5 | chapter: 70 | delivery: viewer-broadcast | Mongo reaches Level 34 by the Masquerade pet pageant (losing Best in Show to Tserendolgor's pet Garret) and later leaps into battle alongside Kiwi to kill hunter Vrah."
+    evidence:
+      - sourceId: src-fandom-mongo
+        locator:
+          book: 5
+          chapter: 70
+        relationship: supports
+        confidence: confirmed
+      - sourceId: src-fandom-bk5-summaries
+        locator:
+          book: 5
+          chapter: 70
+        relationship: corroborates
+        confidence: confirmed
+    unknowns:
+      - exact_level_34_transition_chapter_unrecorded
+  - id: F6-PET-006
+    domain: other
+    kind: observation
+    claim:
+      summary: Big Tina is an independent Level-80 Immortalized City Boss and Recital quest target, not a bonded pet or minion.
+      detail: "concept: ally-boundary | subject: Big Tina | classification: non-pet-companion | owner: none | witness: carl, donut, other:Samantha | triggeredBy: quest:Recital quest update | book: 5 | chapter: 28 | delivery: delivered-hud-notice | kind: quest | severity: info | Identified in Book 5, Chapter 28 as an independent Level-80 Immortalized Allosaurus City Boss with no crawler owner, Big Tina (Kiwi's transformed Ursine daughter) is infected with vampirism by Miriam Dom and later cured upon Miriam's death."
+    evidence:
+      - sourceId: src-fandom-big-tina
+        locator:
+          book: 5
+        relationship: supports
+        confidence: confirmed
+      - sourceId: src-fandom-bk5-summaries
+        locator:
+          book: 5
+          chapter: 28
+        relationship: corroborates
+        confidence: confirmed
+      - sourceId: src-fandom-miriam
+        locator:
+          book: 5
+        relationship: corroborates
+        confidence: confirmed
+    unknowns:
+      - verbatim_notice_text_unrecorded
+  - id: F6-PET-007
+    domain: pet
+    kind: event
+    claim:
+      summary: Donut reverts Kiwi to her Ursine form in Book 5, Chapter 75, ending her minion status, completing the Recital quest, and teleporting Kiwi and Big Tina via Zerzura.
+      detail: "concept: pet-progression | subject: Kiwi, Big Tina | classification: non-pet-companion | owner: none | witness: carl, donut, other:The Sledge | triggeredBy: item:I Take It All Back Potion and combat:Zerzura spell | book: 5 | chapter: 75 | delivery: delivered-hud-notice | kind: quest | severity: success | Obeying Prepotente's note, Donut gives the I Take It All Back Potion to Kiwi, restoring Kiwi's Ursine form (ending her dinosaur-minion status) and completing the Recital quest before The Sledge's Zerzura spell teleports Kiwi and Big Tina with the castle to the Ninth Floor."
+    evidence:
+      - sourceId: src-fandom-big-tina
+        locator:
+          book: 5
+        relationship: supports
+        confidence: confirmed
+      - sourceId: src-fandom-bk5-summaries
+        locator:
+          book: 5
+          chapter: 75
+        relationship: corroborates
+        confidence: confirmed
+      - sourceId: src-fandom-zerzura
+        locator:
+          book: 5
+        relationship: corroborates
+        confidence: confirmed
+    dependencies:
+      - F6-PET-003
+      - F6-PET-006
+    unknowns:
+      - verbatim_notice_text_unrecorded
+  - id: F6-PET-008
+    domain: pet
+    kind: event
+    claim:
+      summary: Ferdinand (Gravy Boat) appears at the Butcher's Masquerade in Book 5, Chapter 71 as a Level-100 Province Boss Familiar to Queen Imogen.
+      detail: "concept: pet-acquisition | subject: Ferdinand | classification: bonded-pet | bondHolder: other:Queen Imogen | owner: other:Queen Imogen | witness: carl, donut | triggeredBy: quest:Butcher's Masquerade event | book: 5 | chapter: 71 | delivery: timeline-event-only-unestablished | Beatrice's half-feral cat Ferdinand (Gravy Boat) appears at the Masquerade as a Level-100 Province Boss serving as Familiar to Queen Imogen and initially fires a lightning bolt at Mongo that Donut intercepts."
+    evidence:
+      - sourceId: src-fandom-ferdinand
+        locator:
+          book: 5
+        relationship: supports
+        confidence: confirmed
+      - sourceId: src-fandom-bk5-summaries
+        locator:
+          book: 5
+          chapter: 71
+        relationship: corroborates
+        confidence: confirmed
+    unknowns:
+      - notification_delivery_unestablished
+  - id: F6-PET-009
+    domain: pet
+    kind: event
+    claim:
+      summary: Donut charms Ferdinand into becoming her minion (Sir Ferdinand) attached to the Royal Court.
+      detail: "concept: pet-acquisition | subject: Sir Ferdinand | classification: unbonded-pet | bondHolder: donut | owner: donut | witness: carl, donut | triggeredBy: item:Charm potion and enhanced charisma | book: 5 | chapter: 74 | delivery: non-carl-recipient | After luring Ferdinand through the air ducts with enhanced charisma (Chapter 72), Donut uses a charm potion during her talent show (Chapter 74) to bind him as her minion (Sir Ferdinand) attached to the Royal Court."
+    evidence:
+      - sourceId: src-fandom-royal-court
+        locator:
+          book: 5
+          chapter: 74
+        relationship: supports
+        confidence: corroborated
+      - sourceId: src-fandom-bk5-summaries
+        locator:
+          book: 5
+          chapter: 74
+        relationship: corroborates
+        confidence: corroborated
+        note: Chapter 72 records initial charisma lure; Chapter 74 records charm-potion minion binding.
+      - sourceId: src-fandom-ferdinand
+        locator:
+          book: 5
+        relationship: corroborates
+        confidence: corroborated
+    dependencies:
+      - F6-PET-008
+  - id: F6-PET-010
+    domain: pet
+    kind: event
+    claim:
+      summary: Tserendolgor's Level-20 Tummy Acher pet Garret is introduced in Book 5, Chapter 64 and wins Best in Show at the Masquerade.
+      detail: "concept: pet-acquisition | subject: Garret | classification: bonded-pet | bondHolder: other:Tserendolgor | owner: other:Tserendolgor | witness: carl, donut, other:Tserendolgor | triggeredBy: quest:CrawlCon gift and Masquerade pet pageant | book: 5 | chapter: 64 | delivery: viewer-broadcast | Ally Tserendolgor introduces Garret (Level 20 Tummy Acher, pet-class mob received as a CrawlCon gift) in Chapter 64; Garret defeats Mongo to win Best in Show at the Chapter 70 Masquerade pageant."
+    evidence:
+      - sourceId: src-fandom-garret
+        locator:
+          book: 5
+        relationship: supports
+        confidence: confirmed
+      - sourceId: src-fandom-tserendolgor
+        locator:
+          book: 5
+        relationship: corroborates
+        confidence: confirmed
+  - id: F6-PET-011
+    domain: pet
+    kind: event
+    claim:
+      summary: Prepotente orders everyone to stow their pets in carriers for immediate descent at the end of Floor 6.
+      detail: "concept: pet-progression | subject: Mongo | classification: bonded-pet | bondHolder: donut | owner: donut | witness: carl, donut, other:Prepotente | triggeredBy: item:Magical Pet Carrier | book: 5 | chapter: 77 | delivery: timeline-event-only-unestablished | Upon assuming Party Leader at the end of Floor 6, Prepotente instructs everyone to stow their pets in carriers for immediate descent to Floor 7."
+    evidence:
+      - sourceId: src-sparknotes-bk5-end
+        locator:
+          book: 5
+          chapter: 77
+        relationship: supports
+        confidence: candidate
+    dependencies:
+      - F6-PTY-007
+    unknowns:
+      - notification_delivery_unestablished
+  - id: F6-COMP-001
+    domain: other
+    kind: state
+    claim:
+      summary: Mordecai shifts into a Pocket Kuma on Floor 6 and retains quarters via Safehome Yolanda's Manager's Headquarters.
+      detail: "concept: companion-manager | subject: Mordecai | classification: manager | owner: donut | witness: carl, donut | triggeredBy: class-benefit:Former Child Actor Manager Benefit and system-rule:floor descent morph | book: 5 | chapter: 1 | delivery: timeline-event-only-unestablished | On Floor 6, Mordecai transforms into a knee-height bipedal bear (Pocket Kuma), adds a Magic Workshop, and preserves his private quarters after Katia's Chapter 21 exit via Safehome Yolanda's guild Manager's Headquarters."
+    evidence:
+      - sourceId: src-fandom-mordecai
+        locator:
+          book: 5
+          section: Sixth Floor
+        relationship: supports
+        confidence: confirmed
+      - sourceId: src-fandom-safehome-yolanda
+        locator:
+          book: 5
+          chapter: 21
+        relationship: corroborates
+        confidence: confirmed
+    unknowns:
+      - notification_delivery_unestablished
+  - id: F6-COMP-002
+    domain: other
+    kind: event
+    claim:
+      summary: Four cretin mercenaries (Bomo, The Sledge, Clay-ton, and Very Sullen) are contracted to the Royal Court for Floors 6-8 in Book 5, Chapter 3.
+      detail: "concept: companion-manager | subject: Bomo, The Sledge, Clay-ton, Very Sullen | classification: non-pet-companion | owner: party | witness: carl, donut, other:Quasar | triggeredBy: system-rule:Borant Gate of the Feral Gods trade deal | book: 5 | chapter: 3 | delivery: timeline-event-only-unestablished | Lawyer Quasar trades temporary custody of the Gate of the Feral Gods for a Mercenary Quarters upgrade and four contracted cretin mercenaries valid for Floors 6-8; they are contracted mercenary NPCs/minions rather than formal crawler party members."
+    evidence:
+      - sourceId: src-fandom-royal-court
+        locator:
+          book: 5
+          chapter: 3
+        relationship: supports
+        confidence: confirmed
+      - sourceId: src-fandom-bk5-summaries
+        locator:
+          book: 5
+          chapter: 3
+        relationship: corroborates
+        confidence: confirmed
+      - sourceId: src-fandom-bomo
+        locator:
+          book: 5
+        relationship: corroborates
+        confidence: confirmed
+      - sourceId: src-fandom-sledge
+        locator:
+          book: 5
+        relationship: corroborates
+        confidence: confirmed
+      - sourceId: src-fandom-clayton
+        locator:
+          book: 5
+        relationship: corroborates
+        confidence: confirmed
+      - sourceId: src-fandom-very-sullen
+        locator:
+          book: 5
+        relationship: corroborates
+        confidence: confirmed
+    unknowns:
+      - notification_delivery_unestablished
+  - id: F6-COMP-003
+    domain: other
+    kind: event
+    claim:
+      summary: Samantha achieves independent flight on Floor 6, detonates soul crystals against Diwata at the Masquerade, and flies off independently.
+      detail: "concept: companion-manager | subject: Samantha | classification: non-pet-companion | owner: party | witness: carl, donut | triggeredBy: combat:Butcher's Masquerade security control room | book: 5 | chapter: unstated | delivery: timeline-event-only-unestablished | Progressing from rolling to full independent flight on Floor 6, Samantha navigates the Masquerade air ducts (Book 5, Chapters 72-75), bites soul crystals to knock out goddess Diwata (burning off her hair), urges Carl to store Princess Lunette's flesh golem, and flies off independently."
+    evidence:
+      - sourceId: src-fandom-bk5-summaries
+        locator:
+          book: 5
+          chapter: 72
+        relationship: supports
+        confidence: confirmed
+      - sourceId: src-fandom-samantha
+        locator:
+          book: 5
+        relationship: corroborates
+        confidence: confirmed
+        note: Samantha wiki erroneously cites Chapter 26 (Fort Freedom) for the Masquerade control-room climax.
+    unknowns:
+      - notification_delivery_unestablished
