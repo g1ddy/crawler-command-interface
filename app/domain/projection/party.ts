@@ -39,7 +39,7 @@ export function applyPartyMemberLeft(state: CrawlerState, event: Record<string, 
 
   state.party.members = state.party.members.filter((m) => m.crawlerId !== crawlerId);
 
-  if (newLeaderCrawlerId) {
+  if (newLeaderCrawlerId && state.party.members.some((m) => m.crawlerId === newLeaderCrawlerId)) {
     for (const member of state.party.members) {
       member.role = member.crawlerId === newLeaderCrawlerId ? 'leader' : 'member';
     }

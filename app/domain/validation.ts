@@ -377,6 +377,15 @@ export function validateCrawlerTimeline(doc: unknown): ValidationResult {
     }
   }
 
+  const knownPartyMemberIds = new Set<string>();
+  if (timelineDoc.initialState?.party?.members) {
+    for (const member of timelineDoc.initialState.party.members) {
+      if (member.crawlerId) {
+        knownPartyMemberIds.add(member.crawlerId);
+      }
+    }
+  }
+
   if (Array.isArray(timelineDoc.events)) {
     for (let i = 0; i < timelineDoc.events.length; i++) {
       const event = timelineDoc.events[i];
@@ -462,6 +471,36 @@ export function validateCrawlerTimeline(doc: unknown): ValidationResult {
         if (includesPriorFloors && !knownPetIds.has(pId)) {
           errors.push(
             `Domain error: ${eventRef} references petId "${pId}" which was not acquired prior to or at this sequence.`
+          );
+        }
+      }
+
+      if (event.type === 'PartyFormed' && 'party' in event) {
+        const party = (event as { party?: { members?: Array<{ crawlerId?: string }> } }).party;
+        knownPartyMemberIds.clear();
+        for (const member of party?.members ?? []) {
+          if (member.crawlerId) {
+            knownPartyMemberIds.add(member.crawlerId);
+          }
+        }
+      } else if (event.type === 'PartyMemberJoined' && 'member' in event) {
+        const member = (event as { member?: { crawlerId?: string } }).member;
+        if (member?.crawlerId) {
+          knownPartyMemberIds.add(member.crawlerId);
+        }
+      } else if (event.type === 'PartyMemberLeft') {
+        const departingId = (event as { crawlerId?: string }).crawlerId;
+        const newLeaderId = (event as { newLeaderCrawlerId?: string }).newLeaderCrawlerId;
+        if (departingId) {
+          knownPartyMemberIds.delete(departingId);
+        }
+        const includesPartyOrigin =
+          !Array.isArray(timelineDoc.floors) ||
+          timelineDoc.floors.length === 0 ||
+          timelineDoc.floors.some((f) => f.ordinal <= 1);
+        if (includesPartyOrigin && newLeaderId && !knownPartyMemberIds.has(newLeaderId)) {
+          errors.push(
+            `Domain error: ${eventRef} references newLeaderCrawlerId "${newLeaderId}" who is not a remaining party member after departure.`
           );
         }
       }

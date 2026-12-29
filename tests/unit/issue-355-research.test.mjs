@@ -116,3 +116,47 @@ test("#355: Compiled Floors 4-7 project Mongo's level progression, saddle equipm
     ["Enchanted Fang Caps", "Location Collar", "Enchanted Mongoliensis Saddle"],
   );
 });
+
+test("#355: PartyMemberLeft rejects unknown newLeaderCrawlerId in validation and preserves leader role in reducer", async () => {
+  const { validateCrawlerTimeline } = await import("../../app/domain/validation.ts");
+  const { applyPartyMemberLeft } = await import("../../app/domain/projection/party.ts");
+
+  // 1. Reducer guard: invalid newLeaderCrawlerId does not demote existing leader
+  const state = {
+    party: {
+      partyId: "party-royal-court",
+      name: "The Royal Court of Princess Donut",
+      members: [
+        { crawlerId: "crawler-donut", name: "Princess Donut", role: "leader" },
+        { crawlerId: "crawler-carl", name: "Carl", role: "member" },
+        { crawlerId: "crawler-katia", name: "Katia Grim", role: "member" },
+      ],
+    },
+  };
+  applyPartyMemberLeft(state, {
+    type: "PartyMemberLeft",
+    crawlerId: "crawler-katia",
+    newLeaderCrawlerId: "crawler-ghost",
+  });
+  assert.deepEqual(
+    state.party.members.map((m) => [m.crawlerId, m.role]),
+    [
+      ["crawler-donut", "leader"],
+      ["crawler-carl", "member"],
+    ],
+  );
+
+  // 2. Domain validation rejects PartyMemberLeft pointing to a non-remaining member
+  const invalidDoc = structuredClone(compiledTimeline);
+  const leaveEvent = invalidDoc.events.find((e) => e.id === "evt-f7-prepotente-party-left");
+  assert.ok(leaveEvent, "evt-f7-prepotente-party-left exists in compiled timeline");
+  leaveEvent.newLeaderCrawlerId = "crawler-ghost";
+
+  const result = validateCrawlerTimeline(invalidDoc);
+  assert.equal(result.valid, false);
+  assert.ok(
+    result.errors.some((err) => err.includes("crawler-ghost") && err.includes("newLeaderCrawlerId")),
+    `Expected invalid newLeaderCrawlerId error, got: ${result.errors.join("; ")}`,
+  );
+});
+
