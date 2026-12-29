@@ -20,7 +20,7 @@ This is structured evidence extraction, not CCI runtime modeling or semantic val
    - `concept: guild-boundary` (Floor 6+ Official Guild formation/membership kept distinct from formal Party membership)
 3. **Structured attribution & chronology in `claim.detail`:**
    - Explicitly include `subject: <crawler/pet/companion name>` and `classification: <formal-party-member|bonded-pet|unbonded-pet|manager|non-pet-companion|ally-not-party|guild-member>` on every claim.
-   - When applicable, include `bondHolder: <carl|donut|katia|none|other:...>` and `triggeredBy: <party-invite|party-merge|pet-bond|class-benefit|item|quest|system-rule|combat>:<detail>`.
+   - When applicable, preserve `bondHolder: <carl|donut|katia|none|other:...>`, `owner: <carl|donut|katia|party|none|other:...>`, `witness: <carl|donut|katia|other:...>`, and `triggeredBy: <party-invite|party-merge|pet-bond|class-benefit|item|quest|system-rule|combat>:<detail>`.
    - Include `book: <3|4|5>` and `chapter: <number or unstated>` in `claim.detail`; in `evidence[].locator`, include `book` and a positive integer `chapter` **only when known** (omit `chapter` from `evidence[].locator` when unknown).
 4. **Keep transitions atomic:** Never merge acquisition, hostility change, bonding, level-up, condition change, or party join/leave into a single claim — emit separate claims with their own chapter anchors.
 5. **Verbatim online URLs mandatory:** Preserve exact source titles, URLs, source kinds/trust, locators, and qualifications supplied by Stage 1. Every emitted `sources` entry must include an exact, accessible URL copied unchanged from Stage 1 — never use guessed URLs, generic homepages, `example.com`, or fabricated book-only records. Omit any claim lacking a URL-backed source in Stage 1.
@@ -53,6 +53,11 @@ sources:
     trust: corroborating
     title: Katia Grim | Dungeon Crawler Carl Wiki
     url: https://dungeon-crawler-carl.fandom.com/wiki/Katia_Grim
+  - id: src-fandom-mordecai
+    kind: wiki
+    trust: corroborating
+    title: Mordecai | Dungeon Crawler Carl Wiki
+    url: https://dungeon-crawler-carl.fandom.com/wiki/Mordecai
 claims:
   - id: F4-PTY-001
     domain: party
@@ -74,14 +79,14 @@ claims:
     domain: other
     kind: state
     claim:
-      summary: Mordecai serves as Donut's Manager on Floor 4 rather than a formal party member or pet.
-      detail: "concept: companion-manager | subject: Mordecai | classification: manager | bondHolder: donut | triggeredBy: class-benefit:Manager Benefit | book: 3 | chapter: unstated | delivery: timeline-event-only-unestablished | Mordecai's Manager form shifts for Floor 4 while remaining confined to safe rooms and outside the formal crawler party roster."
+      summary: Mordecai serves as Donut's Manager on Floor 4 outside the formal crawler party roster.
+      detail: "concept: companion-manager | subject: Mordecai | classification: manager | owner: donut | triggeredBy: class-benefit:Manager Benefit | book: 3 | chapter: unstated | delivery: timeline-event-only-unestablished | Mordecai remains Donut's Manager on Floor 4 and is not a formal crawler party member or dungeon pet."
     evidence:
-      - sourceId: src-fandom-katia
+      - sourceId: src-fandom-mordecai
         locator:
           book: 3
           section: Fourth Floor
-        relationship: context
+        relationship: supports
         confidence: corroborated
     unknowns:
       - notification_delivery_unestablished
