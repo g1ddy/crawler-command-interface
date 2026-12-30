@@ -279,6 +279,182 @@
     ]
   },
   {
+    "id": "evt-f4-skill-donut-mascot",
+    "type": "SkillGranted",
+    "skillId": "skill-mascot",
+    "name": "Mascot",
+    "owner": "donut",
+    "category": "utility",
+    "description": "Granted by Princess Donut’s Football Hooligan class selection on Floor 4 via Character Actor.",
+    "position": {
+      "floor": 4,
+      "book": 3,
+      "chapter": 1
+    },
+    "summary": "Princess Donut gains the Mascot skill upon selecting the Football Hooligan class on Floor 4 via Character Actor.",
+    "notificationDelivery": {
+      "delivered": true,
+      "kind": "skill",
+      "severity": "success",
+      "title": "New Skill: Mascot",
+      "message": "Princess Donut unlocked Mascot via the Football Hooligan class."
+    },
+    "evidence": [
+      {
+        "sourceId": "src-fandom-donut-p355-f4",
+        "confidence": "confirmed",
+        "locator": {
+          "book": 3,
+          "chapter": 1
+        }
+      },
+      {
+        "sourceId": "src-fandom-character-actor",
+        "confidence": "confirmed",
+        "locator": {
+          "book": 3,
+          "chapter": 1
+        }
+      },
+      {
+        "sourceId": "src-fandom-bk3-summaries-p355-f4",
+        "confidence": "confirmed",
+        "locator": {
+          "book": 3,
+          "chapter": 1
+        }
+      }
+    ]
+  },
+  {
+    "id": "evt-f4-skill-donut-guinness",
+    "type": "SkillGranted",
+    "skillId": "skill-guinness",
+    "name": "Guinness",
+    "owner": "donut",
+    "category": "utility",
+    "description": "Alcohol-themed class skill granted by Princess Donut’s Football Hooligan class selection on Floor 4.",
+    "position": {
+      "floor": 4,
+      "book": 3,
+      "chapter": 1
+    },
+    "summary": "Princess Donut gains the Guinness skill upon selecting the Football Hooligan class on Floor 4.",
+    "notificationDelivery": {
+      "delivered": true,
+      "kind": "skill",
+      "severity": "success",
+      "title": "New Skill: Guinness",
+      "message": "Princess Donut unlocked Guinness via the Football Hooligan class."
+    },
+    "evidence": [
+      {
+        "sourceId": "src-fandom-donut-p355-f4",
+        "confidence": "confirmed",
+        "locator": {
+          "book": 3,
+          "chapter": 1
+        }
+      },
+      {
+        "sourceId": "src-fandom-character-actor",
+        "confidence": "confirmed",
+        "locator": {
+          "book": 3,
+          "chapter": 1
+        }
+      },
+      {
+        "sourceId": "src-fandom-bk3-summaries-p355-f4",
+        "confidence": "confirmed",
+        "locator": {
+          "book": 3,
+          "chapter": 1
+        }
+      }
+    ]
+  },
+  {
+    "id": "evt-f4-skill-donut-hover",
+    "type": "SkillGranted",
+    "skillId": "skill-hover",
+    "name": "Hover",
+    "owner": "donut",
+    "category": "utility",
+    "description": "Allows Princess Donut to hover above the ground; granted by the Dragonfly Tiara equipped on Floor 4.",
+    "position": {
+      "floor": 4,
+      "book": 3,
+      "chapter": 2
+    },
+    "summary": "Princess Donut gains the Hover skill from equipping the Dragonfly Tiara on Floor 4.",
+    "evidence": [
+      {
+        "sourceId": "src-fandom-donut-p355-f4",
+        "confidence": "confirmed",
+        "locator": {
+          "book": 3,
+          "chapter": 2
+        }
+      },
+      {
+        "sourceId": "src-fandom-bk3-summaries-p355-f4",
+        "confidence": "confirmed",
+        "locator": {
+          "book": 3,
+          "chapter": 2
+        }
+      }
+    ]
+  },
+  {
+    "id": "evt-f4-spell-hole-lvl1",
+    "type": "SpellGranted",
+    "spell": {
+      "spellId": "spell-hole",
+      "name": "Hole",
+      "owner": "donut",
+      "abilityKind": "spell",
+      "level": 1,
+      "acquisitionSource": {
+        "kind": "dungeon-book",
+        "name": "Floor 4 Dungeon Book of the Floor Club"
+      },
+      "description": "Opens a destructive hole through surfaces; permanently learned via tome."
+    },
+    "position": {
+      "floor": 4,
+      "book": 3,
+      "chapter": 2
+    },
+    "summary": "Princess Donut permanently learns the Hole spell at Level 1 via her Floor 4 Dungeon Book of the Floor Club tome.",
+    "notificationDelivery": {
+      "delivered": true,
+      "kind": "skill",
+      "severity": "success",
+      "title": "New Spell Learned: Hole (Level 1)",
+      "message": "Princess Donut permanently learned Hole (Level 1) from her Dungeon Book of the Floor Club tome."
+    },
+    "evidence": [
+      {
+        "sourceId": "src-fandom-hole",
+        "confidence": "confirmed",
+        "locator": {
+          "book": 3,
+          "chapter": 2
+        }
+      },
+      {
+        "sourceId": "src-fandom-bk3-summaries-p355-f4",
+        "confidence": "confirmed",
+        "locator": {
+          "book": 3,
+          "chapter": 2
+        }
+      }
+    ]
+  },
+  {
     "id": "evt-f4-leaderboard-ep16",
     "type": "LeaderboardPublished",
     "status": "official",
@@ -389,6 +565,43 @@
     ]
   },
   {
+    "id": "evt-f4-crafting-studio-upgrade",
+    "type": "NarrativeEvent",
+    "kind": "other",
+    "position": {
+      "floor": 4,
+      "book": 3,
+      "chapter": 4
+    },
+    "summary": "Carl upgrades the Royal Palace’s crafting workspace into an Enhanced Crafting Studio on Floor 4, enabling advanced bomb and gear fabrication.",
+    "evidence": [
+      {
+        "sourceId": "src-fandom-crafting",
+        "confidence": "confirmed",
+        "locator": {
+          "book": 3,
+          "chapter": 4
+        }
+      },
+      {
+        "sourceId": "src-fandom-royal-palace-p355-f4",
+        "confidence": "confirmed",
+        "locator": {
+          "book": 3,
+          "chapter": 4
+        }
+      },
+      {
+        "sourceId": "src-fandom-bk3-summaries-p355-f4",
+        "confidence": "confirmed",
+        "locator": {
+          "book": 3,
+          "chapter": 4
+        }
+      }
+    ]
+  },
+  {
     "id": "evt-f4-mongo-level-15",
     "type": "PetUpdated",
     "petId": "pet-mongo",
@@ -479,6 +692,43 @@
     }
   },
   {
+    "id": "evt-f4-cookbook-acquired",
+    "type": "NarrativeEvent",
+    "kind": "other",
+    "position": {
+      "floor": 4,
+      "book": 3,
+      "chapter": 7
+    },
+    "summary": "Carl acquires the Dungeon Anarchist’s Cookbook (25th Edition) from the Prize Carousel in Book 3, Chapter 7, unlocking hidden multi-edition crawler recipes and notes.",
+    "evidence": [
+      {
+        "sourceId": "src-fandom-cookbook",
+        "confidence": "confirmed",
+        "locator": {
+          "book": 3,
+          "chapter": 7
+        }
+      },
+      {
+        "sourceId": "src-fandom-prize-carousel",
+        "confidence": "confirmed",
+        "locator": {
+          "book": 3,
+          "chapter": 7
+        }
+      },
+      {
+        "sourceId": "src-fandom-chaco-p355-f4",
+        "confidence": "confirmed",
+        "locator": {
+          "book": 3,
+          "chapter": 7
+        }
+      }
+    ]
+  },
+  {
     "id": "evt-f4-spine-002",
     "type": "NarrativeEvent",
     "kind": "other",
@@ -495,6 +745,64 @@
         "locator": {
           "book": 3,
           "chapter": 16
+        }
+      }
+    ]
+  },
+  {
+    "id": "evt-f4-cookbook-secrecy-protocol",
+    "type": "NarrativeEvent",
+    "kind": "other",
+    "position": {
+      "floor": 4,
+      "book": 3,
+      "chapter": 8
+    },
+    "summary": "Carl reads the Dungeon Anarchist’s Cookbook secrecy protocol in Book 3, Chapter 8: its true contents are hidden from showrunners and must never be spoken aloud.",
+    "evidence": [
+      {
+        "sourceId": "src-fandom-cookbook",
+        "confidence": "confirmed",
+        "locator": {
+          "book": 3,
+          "chapter": 8
+        }
+      },
+      {
+        "sourceId": "src-fandom-bk3-summaries-p355-f4",
+        "confidence": "confirmed",
+        "locator": {
+          "book": 3,
+          "chapter": 8
+        }
+      }
+    ]
+  },
+  {
+    "id": "evt-f4-crafting-train-landmines",
+    "type": "NarrativeEvent",
+    "kind": "other",
+    "position": {
+      "floor": 4,
+      "book": 3,
+      "chapter": 11
+    },
+    "summary": "Carl crafts improvised train-derailing landmines on Floor 4 to ambush pursuing Abyssal Iron Tangle trains.",
+    "evidence": [
+      {
+        "sourceId": "src-fandom-crafting",
+        "confidence": "confirmed",
+        "locator": {
+          "book": 3,
+          "chapter": 11
+        }
+      },
+      {
+        "sourceId": "src-fandom-bk3-summaries-p355-f4",
+        "confidence": "confirmed",
+        "locator": {
+          "book": 3,
+          "chapter": 11
         }
       }
     ]
@@ -552,6 +860,206 @@
           "section": "Mid-Floor Leaderboard Update"
         },
         "confidence": "corroborated"
+      }
+    ]
+  },
+  {
+    "id": "evt-f4-spell-hole-lvl2",
+    "type": "SpellGranted",
+    "spell": {
+      "spellId": "spell-hole",
+      "name": "Hole",
+      "owner": "donut",
+      "abilityKind": "spell",
+      "level": 2,
+      "acquisitionSource": {
+        "kind": "dungeon-book",
+        "name": "Floor 4 Dungeon Book of the Floor Club"
+      },
+      "description": "Opens a larger destructive hole through surfaces; upgraded to Level 2 through repeated Floor 4 casts."
+    },
+    "position": {
+      "floor": 4,
+      "book": 3,
+      "chapter": 12
+    },
+    "summary": "Princess Donut levels up the Hole spell to Level 2 on Floor 4.",
+    "notificationDelivery": {
+      "delivered": true,
+      "kind": "progression",
+      "severity": "info",
+      "title": "Spell Level Up: Hole (Level 2)",
+      "message": "Princess Donut’s Hole spell increased to Level 2."
+    },
+    "evidence": [
+      {
+        "sourceId": "src-fandom-hole",
+        "confidence": "confirmed",
+        "locator": {
+          "book": 3,
+          "chapter": 12
+        }
+      }
+    ]
+  },
+  {
+    "id": "evt-f4-crafting-sappers-table-lvl3",
+    "type": "NarrativeEvent",
+    "kind": "other",
+    "position": {
+      "floor": 4,
+      "book": 3,
+      "chapter": 13
+    },
+    "summary": "Carl upgrades his Sapper’s Table to Level 3 on Floor 4, unlocking higher-tier explosive recipes and safer component handling.",
+    "evidence": [
+      {
+        "sourceId": "src-fandom-sappers-table",
+        "confidence": "confirmed",
+        "locator": {
+          "book": 3,
+          "chapter": 13
+        }
+      },
+      {
+        "sourceId": "src-fandom-bk3-summaries-p355-f4",
+        "confidence": "confirmed",
+        "locator": {
+          "book": 3,
+          "chapter": 13
+        }
+      }
+    ]
+  },
+  {
+    "id": "evt-f4-spell-hole-lvl3",
+    "type": "SpellGranted",
+    "spell": {
+      "spellId": "spell-hole",
+      "name": "Hole",
+      "owner": "donut",
+      "abilityKind": "spell",
+      "level": 3,
+      "acquisitionSource": {
+        "kind": "dungeon-book",
+        "name": "Floor 4 Dungeon Book of the Floor Club"
+      },
+      "description": "Opens a major breach through reinforced dungeon structures; upgraded to Level 3 on Floor 4."
+    },
+    "position": {
+      "floor": 4,
+      "book": 3,
+      "chapter": 14
+    },
+    "summary": "Princess Donut levels up the Hole spell to Level 3 on Floor 4.",
+    "notificationDelivery": {
+      "delivered": true,
+      "kind": "progression",
+      "severity": "info",
+      "title": "Spell Level Up: Hole (Level 3)",
+      "message": "Princess Donut’s Hole spell increased to Level 3."
+    },
+    "evidence": [
+      {
+        "sourceId": "src-fandom-hole",
+        "confidence": "confirmed",
+        "locator": {
+          "book": 3,
+          "chapter": 14
+        }
+      }
+    ]
+  },
+  {
+    "id": "evt-f4-skill-donut-love-vampire",
+    "type": "SkillGranted",
+    "skillId": "skill-love-vampire",
+    "name": "Love Vampire",
+    "owner": "donut",
+    "category": "passive",
+    "description": "Passive Charisma milestone benefit unlocked when Princess Donut reaches 100 Charisma on Floor 4.",
+    "position": {
+      "floor": 4,
+      "book": 3,
+      "chapter": 15
+    },
+    "summary": "Princess Donut unlocks the Love Vampire benefit upon crossing 100 Charisma on Floor 4.",
+    "notificationDelivery": {
+      "delivered": true,
+      "kind": "skill",
+      "severity": "success",
+      "title": "Charisma Milestone: Love Vampire",
+      "message": "Princess Donut reached 100 Charisma and unlocked Love Vampire."
+    },
+    "evidence": [
+      {
+        "sourceId": "src-fandom-donut-p355-f4",
+        "confidence": "confirmed",
+        "locator": {
+          "book": 3,
+          "chapter": 15
+        }
+      },
+      {
+        "sourceId": "src-fandom-bk3-summaries-p355-f4",
+        "confidence": "confirmed",
+        "locator": {
+          "book": 3,
+          "chapter": 15
+        }
+      }
+    ]
+  },
+  {
+    "id": "evt-f4-katia-skills-floor4",
+    "type": "NarrativeEvent",
+    "kind": "other",
+    "position": {
+      "floor": 4,
+      "book": 3,
+      "chapter": 16
+    },
+    "summary": "Katia Grim develops her Floor 4 Doppelganger toolkit including Find Crawler, Catcher, Rooted in Place, and Crowd Blast to anchor the party’s train battles.",
+    "evidence": [
+      {
+        "sourceId": "src-fandom-katia-p355-f4",
+        "confidence": "corroborated",
+        "locator": {
+          "book": 3,
+          "chapter": 16
+        }
+      },
+      {
+        "sourceId": "src-fandom-find-crawler",
+        "confidence": "corroborated",
+        "locator": {
+          "book": 3,
+          "chapter": 16
+        }
+      },
+      {
+        "sourceId": "src-fandom-catcher",
+        "confidence": "corroborated",
+        "locator": {
+          "book": 3,
+          "chapter": 16
+        }
+      },
+      {
+        "sourceId": "src-fandom-rooted-in-place",
+        "confidence": "corroborated",
+        "locator": {
+          "book": 3,
+          "chapter": 16
+        }
+      },
+      {
+        "sourceId": "src-fandom-crowd-blast",
+        "confidence": "corroborated",
+        "locator": {
+          "book": 3,
+          "chapter": 16
+        }
       }
     ]
   },
@@ -716,6 +1224,47 @@
     ]
   },
   {
+    "id": "evt-f4-skill-carl-explosives-lvl11",
+    "type": "SkillGranted",
+    "skillId": "skill-explosives-handling",
+    "name": "Explosives Handling",
+    "owner": "carl",
+    "rank": "Level 11",
+    "category": "combat",
+    "description": "Improves explosive crafting reliability, blast control, and handling safety; reaches Level 11 on Floor 4.",
+    "position": {
+      "floor": 4,
+      "book": 3,
+      "chapter": 27
+    },
+    "summary": "Carl levels Explosives Handling to Level 11 during the late Floor 4 train battles.",
+    "notificationDelivery": {
+      "delivered": true,
+      "kind": "progression",
+      "severity": "info",
+      "title": "Skill Level Up: Explosives Handling (Level 11)",
+      "message": "Carl’s Explosives Handling skill reached Level 11."
+    },
+    "evidence": [
+      {
+        "sourceId": "src-fandom-explosives-handling",
+        "confidence": "confirmed",
+        "locator": {
+          "book": 3,
+          "chapter": 27
+        }
+      },
+      {
+        "sourceId": "src-fandom-bk3-summaries-p355-f4",
+        "confidence": "confirmed",
+        "locator": {
+          "book": 3,
+          "chapter": 27
+        }
+      }
+    ]
+  },
+  {
     "id": "evt-f4-self-destruct",
     "type": "NarrativeEvent",
     "kind": "rule-changed",
@@ -868,6 +1417,52 @@
         "locator": {
           "book": 4,
           "chapter": 1
+        }
+      }
+    ]
+  },
+  {
+    "id": "evt-f4-skill-carl-marked-for-death",
+    "type": "SkillGranted",
+    "skillId": "skill-marked-for-death",
+    "name": "Marked for Death",
+    "owner": "carl",
+    "category": "combat",
+    "description": "Active skill granted by the Ring of Divine Suffering; marks a target so killing them siphons stat points while inflicting severe left-to-fester debuffs.",
+    "position": {
+      "floor": 4,
+      "book": 3
+    },
+    "summary": "Carl gains access to the Marked for Death skill via the Ring of Divine Suffering on Floor 4.",
+    "evidence": [
+      {
+        "sourceId": "src-fandom-carl",
+        "confidence": "corroborated",
+        "locator": {
+          "book": 3
+        }
+      }
+    ]
+  },
+  {
+    "id": "evt-f4-skill-donut-queasy-resistance",
+    "type": "SkillGranted",
+    "skillId": "skill-queasy-resistance",
+    "name": "Queasy Resistance",
+    "owner": "donut",
+    "category": "passive",
+    "description": "Passive resistance against nausea and motion sickness gained while navigating the Iron Tangle’s trains.",
+    "position": {
+      "floor": 4,
+      "book": 3
+    },
+    "summary": "Princess Donut develops Queasy Resistance while riding the Abyssal Iron Tangle trains on Floor 4.",
+    "evidence": [
+      {
+        "sourceId": "src-fandom-donut-p355-f4",
+        "confidence": "corroborated",
+        "locator": {
+          "book": 3
         }
       }
     ]

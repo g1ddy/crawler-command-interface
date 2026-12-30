@@ -72,6 +72,169 @@
     ]
   },
   {
+    "id": "evt-f6-skill-carl-explosives-agent-provocateur",
+    "type": "SkillGranted",
+    "skillId": "skill-explosives-handling",
+    "name": "Explosives Handling",
+    "owner": "carl",
+    "rank": "Level 11",
+    "modifier": "+2",
+    "category": "combat",
+    "description": "Carl’s Floor 6 Agent Provocateur class specialization grants a permanent +2 bonus to Explosives Handling.",
+    "position": {
+      "floor": 6,
+      "book": 5,
+      "chapter": 1
+    },
+    "summary": "Carl’s Agent Provocateur specialization on Floor 6 grants a +2 bonus to Explosives Handling.",
+    "notificationDelivery": {
+      "delivered": true,
+      "kind": "skill",
+      "severity": "success",
+      "title": "Class Bonus: Explosives Handling (+2)",
+      "message": "Agent Provocateur specialization boosted Carl’s Explosives Handling by +2."
+    },
+    "evidence": [
+      {
+        "sourceId": "src-fandom-explosives-handling",
+        "confidence": "confirmed",
+        "locator": {
+          "book": 5,
+          "chapter": 1
+        }
+      },
+      {
+        "sourceId": "src-fandom-compensated-anarchist",
+        "confidence": "confirmed",
+        "locator": {
+          "book": 5,
+          "chapter": 1
+        }
+      }
+    ]
+  },
+  {
+    "id": "evt-f6-spell-donut-standing-ovation",
+    "type": "SpellGranted",
+    "spell": {
+      "spellId": "spell-standing-ovation",
+      "name": "Standing Ovation",
+      "owner": "donut",
+      "abilityKind": "spell",
+      "acquisitionSource": {
+        "kind": "crawler-menu",
+        "name": "Legendary Diva Class Selection"
+      },
+      "description": "Signature Legendary Diva spell that rallies allies and amplifies performance-based buffs."
+    },
+    "position": {
+      "floor": 6,
+      "book": 5,
+      "chapter": 1
+    },
+    "summary": "Princess Donut unlocks the Standing Ovation spell upon advancing to the Legendary Diva class on Floor 6.",
+    "notificationDelivery": {
+      "delivered": true,
+      "kind": "skill",
+      "severity": "success",
+      "title": "New Class Spell: Standing Ovation",
+      "message": "Princess Donut unlocked Standing Ovation via Legendary Diva."
+    },
+    "evidence": [
+      {
+        "sourceId": "src-fandom-standing-ovation",
+        "confidence": "confirmed",
+        "locator": {
+          "book": 5,
+          "chapter": 1
+        }
+      },
+      {
+        "sourceId": "src-fandom-donut",
+        "confidence": "confirmed",
+        "locator": {
+          "book": 5,
+          "chapter": 1
+        }
+      }
+    ]
+  },
+  {
+    "id": "evt-f6-spell-donut-encore",
+    "type": "SpellGranted",
+    "spell": {
+      "spellId": "spell-encore",
+      "name": "Encore",
+      "owner": "donut",
+      "abilityKind": "spell",
+      "acquisitionSource": {
+        "kind": "crawler-menu",
+        "name": "Legendary Diva Class Selection"
+      },
+      "description": "Legendary Diva class spell that replays or extends the effects of a recently cast performance ability."
+    },
+    "position": {
+      "floor": 6,
+      "book": 5,
+      "chapter": 1
+    },
+    "summary": "Princess Donut unlocks the Encore spell upon advancing to the Legendary Diva class on Floor 6.",
+    "notificationDelivery": {
+      "delivered": true,
+      "kind": "skill",
+      "severity": "success",
+      "title": "New Class Spell: Encore",
+      "message": "Princess Donut unlocked Encore via Legendary Diva."
+    },
+    "evidence": [
+      {
+        "sourceId": "src-fandom-encore",
+        "confidence": "confirmed",
+        "locator": {
+          "book": 5,
+          "chapter": 1
+        }
+      },
+      {
+        "sourceId": "src-fandom-donut",
+        "confidence": "confirmed",
+        "locator": {
+          "book": 5,
+          "chapter": 1
+        }
+      }
+    ]
+  },
+  {
+    "id": "evt-f6-crafting-sappers-table-lvl5",
+    "type": "NarrativeEvent",
+    "kind": "other",
+    "position": {
+      "floor": 6,
+      "book": 5,
+      "chapter": 1
+    },
+    "summary": "Carl upgrades his Sapper’s Table to Level 5 on Floor 6, unlocking guild-scale ordnance and Doomsday Scenario-adjacent explosive crafting.",
+    "evidence": [
+      {
+        "sourceId": "src-fandom-sappers-table",
+        "confidence": "confirmed",
+        "locator": {
+          "book": 5,
+          "chapter": 1
+        }
+      },
+      {
+        "sourceId": "src-fandom-carl-floor6",
+        "confidence": "confirmed",
+        "locator": {
+          "book": 5,
+          "chapter": 1
+        }
+      }
+    ]
+  },
+  {
     "id": "evt-f6-cretin-mercenaries-hired",
     "type": "NarrativeEvent",
     "kind": "party-changed",
@@ -124,6 +287,45 @@
         "confidence": "confirmed",
         "locator": {
           "book": 5
+        }
+      }
+    ]
+  },
+  {
+    "id": "evt-f6-spell-donut-laundry-day-lvl1",
+    "type": "SpellGranted",
+    "spell": {
+      "spellId": "spell-laundry-day",
+      "name": "Laundry Day",
+      "owner": "donut",
+      "abilityKind": "spell",
+      "level": 1,
+      "acquisitionSource": {
+        "kind": "dungeon-book",
+        "name": "Floor 6 Dungeon Book of the Floor Club"
+      },
+      "description": "Strips magical enchantments, curses, and active item effects off targeted enemies or gear."
+    },
+    "position": {
+      "floor": 6,
+      "book": 5,
+      "chapter": 10
+    },
+    "summary": "Princess Donut learns the Laundry Day spell at Level 1 on Floor 6.",
+    "notificationDelivery": {
+      "delivered": true,
+      "kind": "skill",
+      "severity": "success",
+      "title": "New Spell Learned: Laundry Day (Level 1)",
+      "message": "Princess Donut learned Laundry Day (Level 1) on Floor 6."
+    },
+    "evidence": [
+      {
+        "sourceId": "src-fandom-laundry-day",
+        "confidence": "confirmed",
+        "locator": {
+          "book": 5,
+          "chapter": 10
         }
       }
     ]
@@ -402,6 +604,114 @@
     ]
   },
   {
+    "id": "evt-f6-spell-donut-fireball-lvl10",
+    "type": "SpellGranted",
+    "spell": {
+      "spellId": "spell-fireball",
+      "name": "Fireball",
+      "owner": "donut",
+      "abilityKind": "spell",
+      "level": 10,
+      "manaCost": "0 MP",
+      "cooldown": "20 minutes",
+      "acquisitionSource": {
+        "kind": "equipment",
+        "name": "Enchanted Obsidian Bracelet of the Raggle Rouser"
+      },
+      "description": "High-level area-of-effect Fireball spell granted at Level 10 by the Enchanted Obsidian Bracelet of the Raggle Rouser (0 MP, 20-minute cooldown)."
+    },
+    "position": {
+      "floor": 6,
+      "book": 5,
+      "chapter": 23
+    },
+    "summary": "Princess Donut gains access to Level 10 Fireball via the Enchanted Obsidian Bracelet of the Raggle Rouser in Book 5, Chapter 23.",
+    "evidence": [
+      {
+        "sourceId": "src-fandom-fireball",
+        "confidence": "confirmed",
+        "locator": {
+          "book": 5,
+          "chapter": 23
+        }
+      },
+      {
+        "sourceId": "src-fandom-bk5-summaries-p355-f6",
+        "confidence": "confirmed",
+        "locator": {
+          "book": 5,
+          "chapter": 23
+        }
+      }
+    ]
+  },
+  {
+    "id": "evt-f6-skill-carl-dangerous-explosives",
+    "type": "SkillGranted",
+    "skillId": "skill-dangerous-explosives-handling",
+    "name": "Dangerous Explosives Handling",
+    "owner": "carl",
+    "modifier": "+2",
+    "category": "combat",
+    "description": "Specialized explosive handling skill boosted by +2 from Carl’s Bomb Upgrade Patch on Floor 6.",
+    "position": {
+      "floor": 6,
+      "book": 5,
+      "chapter": 30
+    },
+    "summary": "Carl’s Bomb Upgrade Patch grants a +2 boost to Dangerous Explosives Handling on Floor 6.",
+    "evidence": [
+      {
+        "sourceId": "src-fandom-bomb-patch",
+        "confidence": "confirmed",
+        "locator": {
+          "book": 5,
+          "chapter": 30
+        }
+      },
+      {
+        "sourceId": "src-fandom-carl",
+        "confidence": "confirmed",
+        "locator": {
+          "book": 5,
+          "chapter": 30
+        }
+      }
+    ]
+  },
+  {
+    "id": "evt-f6-spell-donut-laundry-day-lvl9",
+    "type": "SpellGranted",
+    "spell": {
+      "spellId": "spell-laundry-day",
+      "name": "Laundry Day",
+      "owner": "donut",
+      "abilityKind": "spell",
+      "level": 9,
+      "acquisitionSource": {
+        "kind": "dungeon-book",
+        "name": "Floor 6 Dungeon Book of the Floor Club"
+      },
+      "description": "Rapidly leveled enchantment-stripping spell reaching Level 9 mid-Floor 6."
+    },
+    "position": {
+      "floor": 6,
+      "book": 5,
+      "chapter": 45
+    },
+    "summary": "Princess Donut rapidly levels Laundry Day to Level 9 during mid-Floor 6 Hunter skirmishes.",
+    "evidence": [
+      {
+        "sourceId": "src-fandom-laundry-day",
+        "confidence": "confirmed",
+        "locator": {
+          "book": 5,
+          "chapter": 45
+        }
+      }
+    ]
+  },
+  {
     "id": "evt-f6-creeping-apocalypse",
     "type": "NarrativeEvent",
     "kind": "encounter-started",
@@ -501,6 +811,119 @@
     ]
   },
   {
+    "id": "evt-f6-spell-donut-laundry-day-lvl12",
+    "type": "SpellGranted",
+    "spell": {
+      "spellId": "spell-laundry-day",
+      "name": "Laundry Day",
+      "owner": "donut",
+      "abilityKind": "spell",
+      "level": 12,
+      "acquisitionSource": {
+        "kind": "dungeon-book",
+        "name": "Floor 6 Dungeon Book of the Floor Club"
+      },
+      "description": "Reaches Level 12 in Book 5, Chapter 55, allowing Donut to strip high-tier Hunter gear enchantments."
+    },
+    "position": {
+      "floor": 6,
+      "book": 5,
+      "chapter": 55
+    },
+    "summary": "Princess Donut levels Laundry Day to Level 12 in Book 5, Chapter 55.",
+    "notificationDelivery": {
+      "delivered": true,
+      "kind": "progression",
+      "severity": "info",
+      "title": "Spell Level Up: Laundry Day (Level 12)",
+      "message": "Princess Donut’s Laundry Day spell reached Level 12."
+    },
+    "evidence": [
+      {
+        "sourceId": "src-fandom-laundry-day",
+        "confidence": "confirmed",
+        "locator": {
+          "book": 5,
+          "chapter": 55
+        }
+      },
+      {
+        "sourceId": "src-fandom-skills",
+        "confidence": "confirmed",
+        "locator": {
+          "book": 5,
+          "chapter": 55
+        }
+      }
+    ]
+  },
+  {
+    "id": "evt-f6-katia-floor6-skills-spells",
+    "type": "NarrativeEvent",
+    "kind": "other",
+    "position": {
+      "floor": 6,
+      "book": 5,
+      "chapter": 58
+    },
+    "summary": "Katia Grim uses Steely Skin and her I Need My Personal Space spell during the Floor 6 Hunter campaigns.",
+    "evidence": [
+      {
+        "sourceId": "src-fandom-steely-skin",
+        "confidence": "corroborated",
+        "locator": {
+          "book": 5,
+          "chapter": 58
+        }
+      },
+      {
+        "sourceId": "src-fandom-katia-p355-f6",
+        "confidence": "corroborated",
+        "locator": {
+          "book": 5,
+          "chapter": 58
+        }
+      },
+      {
+        "sourceId": "src-fandom-personal-space",
+        "confidence": "corroborated",
+        "locator": {
+          "book": 5,
+          "chapter": 58
+        }
+      }
+    ]
+  },
+  {
+    "id": "evt-f6-cookbook-masquerade-plans",
+    "type": "NarrativeEvent",
+    "kind": "other",
+    "position": {
+      "floor": 6,
+      "book": 5,
+      "chapter": 64
+    },
+    "summary": "Carl drafts new Dungeon Anarchist’s Cookbook entries and explosive contingencies ahead of The Butcher’s Masquerade.",
+    "evidence": [
+      {
+        "sourceId": "src-fandom-cookbook-entries",
+        "confidence": "confirmed",
+        "locator": {
+          "book": 5,
+          "chapter": 64
+        }
+      },
+      {
+        "sourceId": "src-fandom-cookbook",
+        "confidence": "confirmed",
+        "locator": {
+          "book": 5,
+          "chapter": 64
+        }
+      }
+    ]
+  },
+  {
     "id": "evt-f6-rule-masquerade",
     "type": "NarrativeEvent",
     "kind": "rule-changed",
@@ -551,6 +974,46 @@
         "confidence": "confirmed",
         "locator": {
           "book": 5
+        }
+      }
+    ]
+  },
+  {
+    "id": "evt-f6-spell-donut-all-eyes-on-me",
+    "type": "SpellGranted",
+    "spell": {
+      "spellId": "spell-all-eyes-on-me",
+      "name": "All Eyes on Me",
+      "owner": "donut",
+      "abilityKind": "spell",
+      "manaCost": "0 MP",
+      "acquisitionSource": {
+        "kind": "dungeon-book",
+        "name": "Sheet Music (Flawless Performance)"
+      },
+      "description": "Draws intense focus and magical attention onto Princess Donut at The Butcher’s Masquerade; mastered via flawless sheet music performance (0 MP)."
+    },
+    "position": {
+      "floor": 6,
+      "book": 5,
+      "chapter": 69
+    },
+    "summary": "Princess Donut masters and performs All Eyes on Me from sheet music during The Butcher’s Masquerade in Book 5, Chapter 69.",
+    "evidence": [
+      {
+        "sourceId": "src-fandom-all-eyes-on-me",
+        "confidence": "confirmed",
+        "locator": {
+          "book": 5,
+          "chapter": 69
+        }
+      },
+      {
+        "sourceId": "src-fandom-magic",
+        "confidence": "confirmed",
+        "locator": {
+          "book": 5,
+          "chapter": 69
         }
       }
     ]
@@ -764,6 +1227,53 @@
         "locator": {
           "book": 5,
           "chapter": 69
+        }
+      }
+    ]
+  },
+  {
+    "id": "evt-f6-spell-donut-laundry-day-lvl15",
+    "type": "SpellGranted",
+    "spell": {
+      "spellId": "spell-laundry-day",
+      "name": "Laundry Day",
+      "owner": "donut",
+      "abilityKind": "spell",
+      "level": 15,
+      "acquisitionSource": {
+        "kind": "dungeon-book",
+        "name": "Floor 6 Dungeon Book of the Floor Club"
+      },
+      "description": "Reaches Level 15 during the climax of The Butcher’s Masquerade, capable of stripping legendary-grade magical protections."
+    },
+    "position": {
+      "floor": 6,
+      "book": 5,
+      "chapter": 76
+    },
+    "summary": "Princess Donut levels Laundry Day to Level 15 during the Butcher’s Masquerade climax in Book 5, Chapter 76.",
+    "notificationDelivery": {
+      "delivered": true,
+      "kind": "progression",
+      "severity": "success",
+      "title": "Spell Milestone: Laundry Day (Level 15)",
+      "message": "Princess Donut’s Laundry Day spell reached Level 15!"
+    },
+    "evidence": [
+      {
+        "sourceId": "src-fandom-laundry-day",
+        "confidence": "confirmed",
+        "locator": {
+          "book": 5,
+          "chapter": 76
+        }
+      },
+      {
+        "sourceId": "src-fandom-bk5-summaries-p355-f6",
+        "confidence": "confirmed",
+        "locator": {
+          "book": 5,
+          "chapter": 76
         }
       }
     ]

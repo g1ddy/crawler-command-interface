@@ -1,0 +1,437 @@
+schemaVersion: crawler-research/v1
+storyId: dcc
+floor: 5
+sources:
+  - id: src-fandom-skills
+    kind: wiki
+    trust: corroborating
+    title: Skills
+    url: https://dungeon-crawler-carl.fandom.com/wiki/Skills
+  - id: src-fandom-carl
+    kind: wiki
+    trust: corroborating
+    title: Carl
+    url: https://dungeon-crawler-carl.fandom.com/wiki/Carl
+  - id: src-fandom-donut
+    kind: wiki
+    trust: corroborating
+    title: Donut
+    url: https://dungeon-crawler-carl.fandom.com/wiki/Donut
+  - id: src-fandom-katia
+    kind: wiki
+    trust: corroborating
+    title: Katia Grim
+    url: https://dungeon-crawler-carl.fandom.com/wiki/Katia_Grim
+  - id: src-fandom-book4
+    kind: wiki
+    trust: corroborating
+    title: Book 4 Chapter Summaries
+    url: https://dungeon-crawler-carl.fandom.com/wiki/Book_4_Chapter_Summaries
+  - id: src-parapith-book4
+    kind: fan-compendium
+    trust: candidate
+    title: The Gate of the Feral Gods (Parapith)
+    url: https://parapith.weebly.com/book-summaries/the-gate-of-the-feral-gods
+  - id: src-fandom-explosives-handling
+    kind: wiki
+    trust: corroborating
+    title: Explosives Handling Skill
+    url: https://dungeon-crawler-carl.fandom.com/wiki/Explosives_Handling_Skill
+  - id: src-fandom-emberus
+    kind: wiki
+    trust: corroborating
+    title: Emberus
+    url: https://dungeon-crawler-carl.fandom.com/wiki/Emberus
+  - id: src-fandom-astral-paw
+    kind: wiki
+    trust: corroborating
+    title: Astral Paw Spell
+    url: https://dungeon-crawler-carl.fandom.com/wiki/Astral_Paw_Spell
+  - id: src-fandom-book-club
+    kind: wiki
+    trust: corroborating
+    title: Dungeon Book of the Floor Club
+    url: https://dungeon-crawler-carl.fandom.com/wiki/Dungeon_Book_of_the_Floor_Club
+  - id: src-fandom-wall-of-fire
+    kind: wiki
+    trust: corroborating
+    title: Wall of Fire Spell
+    url: https://dungeon-crawler-carl.fandom.com/wiki/Wall_of_Fire_Spell
+  - id: src-fandom-hole
+    kind: wiki
+    trust: corroborating
+    title: Hole Spell
+    url: https://dungeon-crawler-carl.fandom.com/wiki/Hole_Spell
+  - id: src-fandom-clockwork-triplicate
+    kind: wiki
+    trust: corroborating
+    title: Clockwork Triplicate
+    url: https://dungeon-crawler-carl.fandom.com/wiki/Clockwork_Triplicate
+  - id: src-fandom-protective-shell
+    kind: wiki
+    trust: corroborating
+    title: Protective Shell Spell
+    url: https://dungeon-crawler-carl.fandom.com/wiki/Protective_Shell_Spell
+  - id: src-fandom-hanzo
+    kind: wiki
+    trust: candidate
+    title: Hanzo Spell
+    url: https://dungeon-crawler-carl.fandom.com/wiki/Hanzo_Spell
+  - id: src-fandom-surefire
+    kind: wiki
+    trust: corroborating
+    title: Surefire
+    url: https://dungeon-crawler-carl.fandom.com/wiki/Surefire
+  - id: src-fandom-cookbook
+    kind: wiki
+    trust: corroborating
+    title: Dungeon Anarchist's Cookbook (Item)
+    url: https://dungeon-crawler-carl.fandom.com/wiki/Dungeon_Anarchist%27s_Cookbook_(Item)
+claims:
+  - id: F5-SKL-001
+    domain: skills
+    kind: event
+    claim:
+      summary: Princess Donut selects the Glass Cannon temporary class upon descending to Floor 5 via Character Actor.
+      detail: "concept: skill-grant | subject: Glass Cannon | owner: donut | witness: carl, katia | triggeredBy: class-selection:Character Actor | book: 4 | chapter: 1 | delivery: non-carl-recipient | Grants all Glass Cannon spell-amplification benefits except the +15 Constitution bonus, significantly strengthening Donut's spells including Hole."
+    evidence:
+      - sourceId: src-fandom-donut
+        locator:
+          book: 4
+          chapter: 1
+        relationship: supports
+        confidence: confirmed
+      - sourceId: src-fandom-book4
+        locator:
+          book: 4
+          chapter: 1
+        relationship: corroborates
+        confidence: confirmed
+  - id: F5-SKL-002
+    domain: skills
+    kind: event
+    claim:
+      summary: Carl obtains a Pawna's Tears skill-booster potion (+5 to any skill or spell) in Book 4 Chapter 2.
+      detail: "concept: skill-rules | subject: Pawna's Tears | owner: carl | triggeredBy: achievement:Floor transition achievement/loot boxes | book: 4 | chapter: 2 | delivery: delivered-hud-notice | kind: reward | severity: success | Grants +5 levels to any chosen skill or spell and can be stored indefinitely; Carl saves it until Floor 6 Chapter 76."
+    evidence:
+      - sourceId: src-fandom-skills
+        locator:
+          book: 4
+          chapter: 2
+        relationship: supports
+        confidence: confirmed
+      - sourceId: src-parapith-book4
+        locator:
+          book: 4
+          chapter: 2
+        relationship: corroborates
+        confidence: confirmed
+    unknowns:
+      - verbatim_notice_text_unrecorded
+  - id: F5-SKL-003
+    domain: skills
+    kind: observation
+    claim:
+      summary: Carl's Powerful Strike stalls for extended periods on Floor 5 despite continuous combat practice.
+      detail: "concept: skill-rules | subject: Powerful Strike | owner: carl | triggeredBy: practice:Natural leveling plateau | book: 4 | chapter: 2 | delivery: timeline-event-only-unestablished | Catch-all skills such as Powerful Strike stall for prolonged periods despite regular combat use and are exceptionally difficult to advance past Level 15."
+    evidence:
+      - sourceId: src-fandom-skills
+        locator:
+          book: 4
+          chapter: 2
+        relationship: supports
+        confidence: confirmed
+    unknowns:
+      - notification_delivery_unestablished
+  - id: F5-SKL-004
+    domain: skills
+    kind: event
+    claim:
+      summary: Carl acquires the Sticky Feet Benefit from the Enchanted Toe Ring of the Leprous Bandit on Floor 5.
+      detail: "concept: skill-grant | subject: Sticky Feet Benefit | owner: carl | triggeredBy: item:Enchanted Toe Ring of the Leprous Bandit (Platinum Spicy Box) | book: 4 | chapter: unstated | delivery: delivered-hud-notice | kind: progression | severity: info | Non-levelable passive Benefit granted by Carl's equipped toe ring."
+    evidence:
+      - sourceId: src-fandom-carl
+        locator:
+          book: 4
+        relationship: supports
+        confidence: corroborated
+    unknowns:
+      - verbatim_notice_text_unrecorded
+  - id: F5-SKL-005
+    domain: skills
+    kind: event
+    claim:
+      summary: Carl acquires the Super Spreader Benefit from the Enchanted Toe Ring of the Leprous Bandit on Floor 5.
+      detail: "concept: skill-grant | subject: Super Spreader Benefit | owner: carl | triggeredBy: item:Enchanted Toe Ring of the Leprous Bandit (Platinum Spicy Box) | book: 4 | chapter: unstated | delivery: delivered-hud-notice | kind: progression | severity: info | Non-levelable passive Benefit granted by Carl's equipped toe ring."
+    evidence:
+      - sourceId: src-fandom-carl
+        locator:
+          book: 4
+        relationship: supports
+        confidence: corroborated
+    unknowns:
+      - verbatim_notice_text_unrecorded
+  - id: F5-SKL-006
+    domain: skills
+    kind: event
+    claim:
+      summary: Carl becomes an Acolyte of Emberus in Book 4 Chapter 31, receiving Emberus Tattoos, a 30-hour Constitution boon, and a Sun Shrine.
+      detail: "concept: skill-grant | subject: Emberus Worship (Acolyte Rank and 30-Hr CON Boon) | owner: carl | witness: donut, other:Quan Ch | triggeredBy: deity:Worshipping and summoning Emberus via celestial grenade | duration: 30 hours (CON boon) | book: 4 | chapter: 31 | delivery: delivered-hud-notice | kind: quest | severity: critical | Grants temporary invulnerability during summoning, Acolyte status (capped at Devotee without cleric/paladin class), Emberus Tattoos on both hands, a 30-hour Constitution boon, a Personal Space Sun Shrine, and two standing quests."
+    evidence:
+      - sourceId: src-fandom-emberus
+        locator:
+          book: 4
+          chapter: 31
+        relationship: supports
+        confidence: confirmed
+      - sourceId: src-fandom-book4
+        locator:
+          book: 4
+          chapter: 31
+        relationship: corroborates
+        confidence: confirmed
+      - sourceId: src-fandom-carl
+        locator:
+          book: 4
+          chapter: 31
+        relationship: corroborates
+        confidence: confirmed
+    unknowns:
+      - verbatim_notice_text_unrecorded
+  - id: F5-SKL-007
+    domain: skills
+    kind: event
+    claim:
+      summary: Katia's Catcher skill levels up to Level 11 on Floor 5.
+      detail: "concept: skill-progression | subject: Catcher | owner: katia | witness: carl | triggeredBy: training:Practice and training progression | level: 11 | book: 4 | chapter: unstated | delivery: non-carl-recipient | Katia raises her Catcher skill to Level 11 during Floor 5."
+    evidence:
+      - sourceId: src-fandom-katia
+        locator:
+          book: 4
+        relationship: supports
+        confidence: corroborated
+  - id: F5-SPL-001
+    domain: magic
+    kind: event
+    claim:
+      summary: Princess Donut permanently learns the Astral Paw spell via her Floor 5 Dungeon Book of the Floor Club tome.
+      detail: "concept: spell-grant | subject: Astral Paw | owner: donut | witness: carl | grantType: permanent | triggeredBy: tome:Dungeon Book of the Floor Club | level: 1 | book: 4 | chapter: unstated | delivery: non-carl-recipient | Telekinesis/attack spell hitting harder than Astral Hand with less fine motor control; thresholds grow claws at Lvl 5, enlarge at Lvl 10, and translate caster skills into the paw at Lvl 15."
+    evidence:
+      - sourceId: src-fandom-astral-paw
+        locator:
+          book: 4
+        relationship: supports
+        confidence: confirmed
+        note: "Bottom wiki category tag erroneously lists Floor 4, but article body text and Dungeon_Book_of_the_Floor_Club confirm Floor 5."
+      - sourceId: src-fandom-book-club
+        locator:
+          book: 4
+        relationship: corroborates
+        confidence: confirmed
+    unknowns:
+      - mana_cost_unstated
+      - cooldown_unstated
+      - duration_unstated
+  - id: F5-SPL-002
+    domain: magic
+    kind: event
+    claim:
+      summary: Princess Donut permanently learns the Wall of Fire spell on Floor 5.
+      detail: "concept: spell-grant | subject: Wall of Fire | owner: donut | witness: carl | grantType: permanent | triggeredBy: tome:Floor 5 drop (exact source unstated) | level: 1 | manaCost: 15 MP | book: 4 | chapter: unstated | delivery: non-carl-recipient | Creates a 10m-long, 2m-high wall of magical fire at Level 1; flammable surfaces catch fire upon expiration."
+    evidence:
+      - sourceId: src-fandom-wall-of-fire
+        locator:
+          book: 4
+        relationship: supports
+        confidence: confirmed
+    unknowns:
+      - cooldown_unstated
+      - duration_unstated
+      - exact_tome_source_unstated
+  - id: F5-SPL-003
+    domain: magic
+    kind: observation
+    claim:
+      summary: Princess Donut's Glass Cannon class amplifies Hole to roughly 8 inches deep and up to 1.5 meters wide on Floor 5.
+      detail: "concept: spell-progression | subject: Hole | owner: donut | witness: carl, katia | grantType: permanent | triggeredBy: class-selection:Glass Cannon amplification | duration: ~5 minutes (snappable) | book: 4 | chapter: 14 | delivery: timeline-event-only-unestablished | Glass Cannon increases Hole's effective depth to ~8 inches and permits widening up to 1.5 meters (wider equals shallower); used in Ch. 14 to trap petrified Chris-Maggie."
+    evidence:
+      - sourceId: src-fandom-hole
+        locator:
+          book: 4
+          chapter: 14
+        relationship: supports
+        confidence: confirmed
+      - sourceId: src-fandom-book4
+        locator:
+          book: 4
+          chapter: 14
+        relationship: corroborates
+        confidence: confirmed
+    dependencies:
+      - F5-SKL-001
+    unknowns:
+      - notification_delivery_unestablished
+      - spell_level_unstated
+      - mana_cost_unstated
+      - cooldown_unstated
+  - id: F5-SPL-004
+    domain: magic
+    kind: event
+    claim:
+      summary: Princess Donut consumes a single-use Meat Hooks scroll on Orthrus in Book 4 Chapter 30.
+      detail: "concept: spell-grant | subject: Meat Hooks | owner: donut | witness: carl | grantType: scroll | triggeredBy: item:Meat Hooks Scroll (obtained Floor 3) | manaCost: 0 MP | book: 4 | chapter: 30 | delivery: timeline-event-only-unestablished | Single-use Intelligence-scaled scroll compelling the giant two-headed puppy Orthrus to follow Carl and Donut's biplane."
+    evidence:
+      - sourceId: src-fandom-donut
+        locator:
+          book: 4
+          chapter: 30
+        relationship: supports
+        confidence: confirmed
+      - sourceId: src-fandom-book4
+        locator:
+          book: 4
+          chapter: 30
+        relationship: corroborates
+        confidence: confirmed
+    unknowns:
+      - notification_delivery_unestablished
+      - duration_unstated
+  - id: F5-SPL-005
+    domain: magic
+    kind: observation
+    claim:
+      summary: Carl's Level 15 Protective Shell expands to roughly 12 meters in diameter by the Floor 5 Lusca fight.
+      detail: "concept: spell-progression | subject: Protective Shell | owner: carl | witness: donut | grantType: item-granted | triggeredBy: item:Enchanted BigBoi Boxers | level: 15 | manaCost: 0 MP | cooldown: 30 hours | duration: 20 seconds | book: 4 | chapter: unstated | delivery: timeline-event-only-unestablished | Higher Intelligence expands Protective Shell's diameter to ~12 meters (~6m radius); casting inside a moving giant mob turns the immobile shell into a tearing wall."
+    evidence:
+      - sourceId: src-fandom-protective-shell
+        locator:
+          book: 4
+        relationship: supports
+        confidence: confirmed
+    unknowns:
+      - notification_delivery_unestablished
+  - id: F5-SPL-006
+    domain: magic
+    kind: observation
+    claim:
+      summary: Early dispelling of Clockwork Triplicate copies causes them to explode on Floor 5, injuring nearby targets.
+      detail: "concept: spell-progression | subject: Clockwork Triplicate | owner: donut | witness: carl | grantType: permanent | triggeredBy: practice:Floor 5 combat observation | book: 4 | chapter: unstated | delivery: timeline-event-only-unestablished | Copies inherit the target's wounds, cannot pass barriers blocking crawler-controlled units, and explode if dispelled early; the Second Chance combo is formally named play 'Hekla'."
+    evidence:
+      - sourceId: src-fandom-clockwork-triplicate
+        locator:
+          book: 4
+        relationship: supports
+        confidence: confirmed
+    unknowns:
+      - notification_delivery_unestablished
+      - spell_level_unstated
+      - mana_cost_unstated
+      - cooldown_unstated
+      - duration_unstated
+  - id: F5-SPL-007
+    domain: magic
+    kind: event
+    claim:
+      summary: Katia acquires the Hanzo pull/aggro spell on Floor 5.
+      detail: "concept: spell-grant | subject: Hanzo | owner: katia | grantType: permanent | triggeredBy: practice:unstated | book: 4 | chapter: unstated | delivery: non-carl-recipient | Pull/aggro utility spell that brings mobs close to Katia; exact acquisition trigger, permanence type, level, mana cost, cooldown, and duration are silent in sourced records."
+    evidence:
+      - sourceId: src-fandom-hanzo
+        locator:
+          book: 4
+        relationship: supports
+        confidence: candidate
+      - sourceId: src-fandom-katia
+        locator:
+          book: 4
+        relationship: corroborates
+        confidence: candidate
+    unknowns:
+      - grant_type_unstated
+      - spell_level_unstated
+      - mana_cost_unstated
+      - cooldown_unstated
+      - duration_unstated
+  - id: F5-CRFT-001
+    domain: skills
+    kind: event
+    claim:
+      summary: Carl acquires the Surefire crafting modifier from a Sniper's Box in Book 4 Chapter 2.
+      detail: "concept: cookbook-crafting | subject: Surefire | owner: carl | triggeredBy: item:Sniper's Box | book: 4 | chapter: 2 | delivery: delivered-hud-notice | kind: reward | severity: info | Adds 'Guided' seeking status to projectiles or unlocks extra trap options across multiple crafting tables."
+    evidence:
+      - sourceId: src-fandom-surefire
+        locator:
+          book: 4
+          chapter: 2
+        relationship: supports
+        confidence: confirmed
+      - sourceId: src-parapith-book4
+        locator:
+          book: 4
+          chapter: 2
+        relationship: corroborates
+        confidence: confirmed
+    unknowns:
+      - verbatim_notice_text_unrecorded
+  - id: F5-CRFT-002
+    domain: skills
+    kind: event
+    claim:
+      summary: Carl acquires the Coffee Shop Author Kit in Book 4 Chapter 13, shifting his hidden Cookbook scratchpad to Tab 3.
+      detail: "concept: cookbook-crafting | subject: Coffee Shop Author Kit | owner: carl | triggeredBy: achievement:Floor 5 reward | book: 4 | chapter: 13 | delivery: delivered-hud-notice | kind: reward | severity: info | Shifts Carl's hidden Cookbook scratchpad from Tab 2 to Tab 3 in his messaging menu and is later used to share tactical drafts privately with allies."
+    evidence:
+      - sourceId: src-fandom-cookbook
+        locator:
+          book: 4
+          chapter: 13
+        relationship: supports
+        confidence: confirmed
+      - sourceId: src-fandom-book4
+        locator:
+          book: 4
+          chapter: 13
+        relationship: corroborates
+        confidence: confirmed
+    unknowns:
+      - verbatim_notice_text_unrecorded
+  - id: F5-CRFT-003
+    domain: skills
+    kind: event
+    claim:
+      summary: Carl modifies Robot Donut at his Sapper's Table using Coolie's 19th Edition Cookbook notes to assassinate Loita in Book 4 Chapters 18–19.
+      detail: "concept: cookbook-crafting | subject: Robot Donut Explosive Trap | owner: carl | witness: donut, other:Loita, other:Orren | triggeredBy: cookbook:Coolie's 19th Edition notes on off-world programs and forcefields | book: 4 | chapter: 18 | delivery: timeline-event-only-unestablished | Carl uses Coolie's Cookbook notes and his Sapper's Table (where Agent Orren notes bomb yields can grow through table and Explosives Handling synergy) to bypass off-world protections and kill Loita."
+    evidence:
+      - sourceId: src-fandom-cookbook
+        locator:
+          book: 4
+          chapter: 18
+        relationship: supports
+        confidence: confirmed
+      - sourceId: src-fandom-explosives-handling
+        locator:
+          book: 4
+          chapter: 19
+        relationship: corroborates
+        confidence: confirmed
+      - sourceId: src-fandom-book4
+        locator:
+          book: 4
+          chapter: 18
+        relationship: corroborates
+        confidence: confirmed
+    unknowns:
+      - notification_delivery_unestablished
+  - id: F5-CRFT-004
+    domain: skills
+    kind: event
+    claim:
+      summary: Carl writes a Floor 5 entry into the 25th Edition Cookbook dedicated to Coolie following Loita's assassination.
+      detail: "concept: cookbook-crafting | subject: 25th Edition Floor 5 Cookbook Entry | owner: carl | triggeredBy: cookbook:Hidden scratchpad | book: 4 | chapter: 19 | delivery: personal-message-127 | Carl records a private entry in his hidden Cookbook scratchpad dedicated to 19th Edition author Coolie after the successful Loita assassination."
+    evidence:
+      - sourceId: src-fandom-cookbook
+        locator:
+          book: 4
+          chapter: 19
+        relationship: supports
+        confidence: confirmed
+    dependencies:
+      - F5-CRFT-003

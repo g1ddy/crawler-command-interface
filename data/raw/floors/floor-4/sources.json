@@ -222,5 +222,138 @@
     "trust": "corroborating",
     "title": "Leaderboard | Dungeon Crawler Carl Wiki",
     "url": "https://dungeon-crawler-carl.fandom.com/wiki/Leaderboard"
+  },
+  {
+    "id": "src-fandom-skills",
+    "kind": "wiki",
+    "trust": "corroborating",
+    "title": "Skills",
+    "url": "https://dungeon-crawler-carl.fandom.com/wiki/Skills"
+  },
+  {
+    "id": "src-fandom-magic",
+    "kind": "wiki",
+    "trust": "corroborating",
+    "title": "Magic & Spells",
+    "url": "https://dungeon-crawler-carl.fandom.com/wiki/Magic_%26_Spells"
+  },
+  {
+    "id": "src-fandom-carl",
+    "kind": "wiki",
+    "trust": "corroborating",
+    "title": "Carl",
+    "url": "https://dungeon-crawler-carl.fandom.com/wiki/Carl"
+  },
+  {
+    "id": "src-fandom-character-actor",
+    "kind": "wiki",
+    "trust": "corroborating",
+    "title": "Character Actor Skill",
+    "url": "https://dungeon-crawler-carl.fandom.com/wiki/Character_Actor_Skill"
+  },
+  {
+    "id": "src-fandom-explosives-handling",
+    "kind": "wiki",
+    "trust": "corroborating",
+    "title": "Explosives Handling Skill",
+    "url": "https://dungeon-crawler-carl.fandom.com/wiki/Explosives_Handling_Skill"
+  },
+  {
+    "id": "src-fandom-walk-in-their-shoes",
+    "kind": "wiki",
+    "trust": "corroborating",
+    "title": "Walk in Their Shoes Skill",
+    "url": "https://dungeon-crawler-carl.fandom.com/wiki/Walk_in_Their_Shoes_Skill"
+  },
+  {
+    "id": "src-fandom-catcher",
+    "kind": "wiki",
+    "trust": "candidate",
+    "title": "Catcher Skill",
+    "url": "https://dungeon-crawler-carl.fandom.com/wiki/Catcher_Skill"
+  },
+  {
+    "id": "src-fandom-rooted-in-place",
+    "kind": "wiki",
+    "trust": "corroborating",
+    "title": "Rooted in Place Skill",
+    "url": "https://dungeon-crawler-carl.fandom.com/wiki/Rooted_in_Place_Skill"
+  },
+  {
+    "id": "src-fandom-crowd-blast",
+    "kind": "wiki",
+    "trust": "corroborating",
+    "title": "Crowd Blast Skill",
+    "url": "https://dungeon-crawler-carl.fandom.com/wiki/Crowd_Blast_Skill"
+  },
+  {
+    "id": "src-fandom-rush",
+    "kind": "wiki",
+    "trust": "corroborating",
+    "title": "Rush Skill",
+    "url": "https://dungeon-crawler-carl.fandom.com/wiki/Rush_Skill"
+  },
+  {
+    "id": "src-fandom-find-crawler",
+    "kind": "wiki",
+    "trust": "corroborating",
+    "title": "Find Crawler Skill",
+    "url": "https://dungeon-crawler-carl.fandom.com/wiki/Find_Crawler_Skill"
+  },
+  {
+    "id": "src-fandom-hole",
+    "kind": "wiki",
+    "trust": "corroborating",
+    "title": "Hole Spell",
+    "url": "https://dungeon-crawler-carl.fandom.com/wiki/Hole_Spell"
+  },
+  {
+    "id": "src-fandom-protective-shell",
+    "kind": "wiki",
+    "trust": "corroborating",
+    "title": "Protective Shell Spell",
+    "url": "https://dungeon-crawler-carl.fandom.com/wiki/Protective_Shell_Spell"
+  },
+  {
+    "id": "src-fandom-clockwork-triplicate",
+    "kind": "wiki",
+    "trust": "corroborating",
+    "title": "Clockwork Triplicate",
+    "url": "https://dungeon-crawler-carl.fandom.com/wiki/Clockwork_Triplicate"
+  },
+  {
+    "id": "src-fandom-cookbook",
+    "kind": "wiki",
+    "trust": "corroborating",
+    "title": "Dungeon Anarchist's Cookbook (Item)",
+    "url": "https://dungeon-crawler-carl.fandom.com/wiki/Dungeon_Anarchist%27s_Cookbook_(Item)"
+  },
+  {
+    "id": "src-fandom-prize-carousel",
+    "kind": "wiki",
+    "trust": "corroborating",
+    "title": "Prize Carousel",
+    "url": "https://dungeon-crawler-carl.fandom.com/wiki/Prize_Carousel"
+  },
+  {
+    "id": "src-fandom-crafting",
+    "kind": "wiki",
+    "trust": "corroborating",
+    "title": "Crafting",
+    "url": "https://dungeon-crawler-carl.fandom.com/wiki/Crafting"
+  },
+  {
+    "id": "src-fandom-sappers-table",
+    "kind": "wiki",
+    "trust": "corroborating",
+    "title": "Sapper's Table",
+    "url": "https://dungeon-crawler-carl.fandom.com/wiki/Sapper%27s_Table"
+  },
+  {
+    "id": "src-fandom-cookbook-entries",
+    "kind": "wiki",
+    "trust": "corroborating",
+    "title": "Carl/Cookbook Entries",
+    "url": "https://dungeon-crawler-carl.fandom.com/wiki/Carl/Cookbook_Entries"
   }
 ]
