@@ -86,3 +86,42 @@ test("#364: Top-10 Leaderboard is absent before Floor 3 Epilogue and projects dr
   assert.equal(postLeaveKatia?.isPartyMember, false);
   assert.equal(postLeaveDonut?.isPartyMember, true);
 });
+
+test("#364: Episode 18 partial update supersedes stale Ep. 16 #9/#10 rows without fabricating unstated ranks", () => {
+  const ep18Seq = seqOf("evt-f4-leaderboard-ep18");
+  const atEp18 = projectState(compiledTimeline, ep18Seq);
+  const pres = deriveRatingsPresentation({
+    observations: projectObservations(compiledTimeline, ep18Seq).broadcast,
+    leaderboard: atEp18.leaderboard,
+    party: atEp18.party,
+    isLive: false,
+    sequence: ep18Seq,
+  });
+
+  assert.equal(pres.leaderboard?.status, "official");
+  assert.equal(pres.leaderboard?.entries.length, 7);
+  assert.equal(pres.leaderboard?.entries.some((e) => e.crawlerName === "Li Jun"), false);
+  const elle = pres.leaderboard.entries.find((e) => e.crawlerName === "Elle McGibbons");
+  assert.equal(elle?.rank, 8);
+  assert.match(pres.leaderboard.note ?? "", /Quan Ch/);
+});
+
+test("#364: validateCrawlerTimeline rejects LeaderboardPublished events missing entries", async () => {
+  const { validateCrawlerTimeline } = await import("../../app/domain/validation.ts");
+
+  const missingEntriesDoc = structuredClone(compiledTimeline);
+  const lbEvent = missingEntriesDoc.events.find((e) => e.id === "evt-f3-leaderboard-draft");
+  assert.ok(lbEvent, "evt-f3-leaderboard-draft exists");
+  delete lbEvent.entries;
+
+  const missingRes = validateCrawlerTimeline(missingEntriesDoc);
+  assert.equal(missingRes.valid, false);
+
+  const emptyEntriesDoc = structuredClone(compiledTimeline);
+  const lbEvent2 = emptyEntriesDoc.events.find((e) => e.id === "evt-f3-leaderboard-draft");
+  lbEvent2.entries = [];
+
+  const emptyRes = validateCrawlerTimeline(emptyEntriesDoc);
+  assert.equal(emptyRes.valid, false);
+});
+

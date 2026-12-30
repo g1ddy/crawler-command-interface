@@ -500,6 +500,62 @@
     ]
   },
   {
+    "id": "evt-f4-leaderboard-ep18",
+    "type": "LeaderboardPublished",
+    "status": "official",
+    "label": "Episode 18 · Mid-Floor Update (Partial)",
+    "note": "Partial snapshot preserved online (post-Ch. 12): Ranks #1–#6 hold steady, Elle McGibbons rises to #8, and Quan Ch (Lvl 31) enters replacing Li Jun; exact ordering among #7, #9, and #10 (Princess Donut, Ifechi, Quan Ch) is unstated.",
+    "entries": [
+      {
+        "rank": 1,
+        "crawlerName": "Lucia Mar"
+      },
+      {
+        "rank": 2,
+        "crawlerName": "Hekla"
+      },
+      {
+        "rank": 3,
+        "crawlerName": "Prepotente",
+        "crawlerId": "crawler-prepotente"
+      },
+      {
+        "rank": 4,
+        "crawlerName": "Florin"
+      },
+      {
+        "rank": 5,
+        "crawlerName": "Miriam Dom"
+      },
+      {
+        "rank": 6,
+        "crawlerName": "Carl",
+        "crawlerId": "crawler-carl"
+      },
+      {
+        "rank": 8,
+        "crawlerName": "Elle McGibbons"
+      }
+    ],
+    "position": {
+      "floor": 4,
+      "book": 3,
+      "chapter": 12
+    },
+    "summary": "Episode 18 publishes a partial Mid-Floor Official Leaderboard update: Ranks #1–#6 hold steady, Elle McGibbons rises from #10 to #8, and Quan Ch (Level 31) enters replacing Li Jun.",
+    "evidence": [
+      {
+        "sourceId": "src-fandom-leaderboard-lb-f4",
+        "locator": {
+          "book": 3,
+          "chapter": 12,
+          "section": "Mid-Floor Leaderboard Update"
+        },
+        "confidence": "corroborated"
+      }
+    ]
+  },
+  {
     "id": "evt-f4-spine-003",
     "type": "NarrativeEvent",
     "kind": "other",

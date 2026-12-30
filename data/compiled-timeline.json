@@ -12,7 +12,7 @@
       }
     },
     "createdAt": "2026-09-28T00:55:16.404Z",
-    "updatedAt": "2026-12-30T01:05:17.733Z"
+    "updatedAt": "2026-12-30T03:45:46.747Z"
   },
   "floors": [
     {
@@ -49,7 +49,7 @@
       "book": 3,
       "bookTitle": "The Dungeon Anarchist's Cookbook",
       "startSequence": 223,
-      "endSequence": 246
+      "endSequence": 247
     },
     {
       "id": "floor-5",
@@ -57,8 +57,8 @@
       "title": "The Bubbles",
       "book": 4,
       "bookTitle": "The Gate of the Feral Gods",
-      "startSequence": 247,
-      "endSequence": 266
+      "startSequence": 248,
+      "endSequence": 267
     },
     {
       "id": "floor-6",
@@ -66,8 +66,8 @@
       "title": "The Hunting Grounds",
       "book": 5,
       "bookTitle": "The Butcher's Masquerade",
-      "startSequence": 267,
-      "endSequence": 292
+      "startSequence": 268,
+      "endSequence": 293
     },
     {
       "id": "floor-7",
@@ -75,8 +75,8 @@
       "title": "The Great Race",
       "book": 5,
       "bookTitle": "The Butcher's Masquerade",
-      "startSequence": 293,
-      "endSequence": 299
+      "startSequence": 294,
+      "endSequence": 300
     }
   ],
   "sources": [
@@ -8136,8 +8136,65 @@
       "kind": "other"
     },
     {
-      "id": "evt-f4-spine-003",
+      "id": "evt-f4-leaderboard-ep18",
       "sequence": 237,
+      "type": "LeaderboardPublished",
+      "position": {
+        "floor": 4,
+        "book": 3,
+        "chapter": 12
+      },
+      "summary": "Episode 18 publishes a partial Mid-Floor Official Leaderboard update: Ranks #1–#6 hold steady, Elle McGibbons rises from #10 to #8, and Quan Ch (Level 31) enters replacing Li Jun.",
+      "evidence": [
+        {
+          "sourceId": "src-fandom-leaderboard-lb-f4",
+          "locator": {
+            "book": 3,
+            "chapter": 12,
+            "section": "Mid-Floor Leaderboard Update"
+          },
+          "confidence": "corroborated"
+        }
+      ],
+      "status": "official",
+      "label": "Episode 18 · Mid-Floor Update (Partial)",
+      "note": "Partial snapshot preserved online (post-Ch. 12): Ranks #1–#6 hold steady, Elle McGibbons rises to #8, and Quan Ch (Lvl 31) enters replacing Li Jun; exact ordering among #7, #9, and #10 (Princess Donut, Ifechi, Quan Ch) is unstated.",
+      "entries": [
+        {
+          "rank": 1,
+          "crawlerName": "Lucia Mar"
+        },
+        {
+          "rank": 2,
+          "crawlerName": "Hekla"
+        },
+        {
+          "rank": 3,
+          "crawlerName": "Prepotente",
+          "crawlerId": "crawler-prepotente"
+        },
+        {
+          "rank": 4,
+          "crawlerName": "Florin"
+        },
+        {
+          "rank": 5,
+          "crawlerName": "Miriam Dom"
+        },
+        {
+          "rank": 6,
+          "crawlerName": "Carl",
+          "crawlerId": "crawler-carl"
+        },
+        {
+          "rank": 8,
+          "crawlerName": "Elle McGibbons"
+        }
+      ]
+    },
+    {
+      "id": "evt-f4-spine-003",
+      "sequence": 238,
       "type": "NarrativeEvent",
       "position": {
         "floor": 4,
@@ -8159,7 +8216,7 @@
     },
     {
       "id": "evt-f4-mongo-level-23",
-      "sequence": 238,
+      "sequence": 239,
       "type": "PetUpdated",
       "position": {
         "floor": 4,
@@ -8181,7 +8238,7 @@
     },
     {
       "id": "evt-f4-katia-permanent-member",
-      "sequence": 239,
+      "sequence": 240,
       "type": "NarrativeEvent",
       "position": {
         "floor": 4,
@@ -8211,7 +8268,7 @@
     },
     {
       "id": "evt-f4-leaderboard-ep21",
-      "sequence": 240,
+      "sequence": 241,
       "type": "LeaderboardPublished",
       "position": {
         "floor": 4,
@@ -8301,7 +8358,7 @@
     },
     {
       "id": "evt-f4-self-destruct",
-      "sequence": 241,
+      "sequence": 242,
       "type": "NarrativeEvent",
       "position": {
         "floor": 4,
@@ -8331,7 +8388,7 @@
     },
     {
       "id": "evt-f4-mordecai-chaco-timeout",
-      "sequence": 242,
+      "sequence": 243,
       "type": "NarrativeEvent",
       "position": {
         "floor": 4,
@@ -8374,7 +8431,7 @@
     },
     {
       "id": "evt-f4-mongo-level-26",
-      "sequence": 243,
+      "sequence": 244,
       "type": "PetUpdated",
       "position": {
         "floor": 4,
@@ -8396,7 +8453,7 @@
     },
     {
       "id": "evt-f4-spine-004",
-      "sequence": 244,
+      "sequence": 245,
       "type": "NarrativeEvent",
       "position": {
         "floor": 4,
@@ -8426,7 +8483,7 @@
     },
     {
       "id": "evt-f4-stairwells-unlocked",
-      "sequence": 245,
+      "sequence": 246,
       "type": "NarrativeEvent",
       "position": {
         "floor": 4,
@@ -8463,7 +8520,7 @@
     },
     {
       "id": "evt-f4-descended",
-      "sequence": 246,
+      "sequence": 247,
       "type": "NarrativeEvent",
       "position": {
         "floor": 4,
@@ -8492,7 +8549,7 @@
     },
     {
       "id": "evt-f5-entered",
-      "sequence": 247,
+      "sequence": 248,
       "type": "NarrativeEvent",
       "position": {
         "floor": 5,
@@ -8536,7 +8593,7 @@
     },
     {
       "id": "evt-f5-mordecai-skyfowl",
-      "sequence": 248,
+      "sequence": 249,
       "type": "NarrativeEvent",
       "position": {
         "floor": 5,
@@ -8572,7 +8629,7 @@
     },
     {
       "id": "evt-f5-rule-bubbles",
-      "sequence": 249,
+      "sequence": 250,
       "type": "NarrativeEvent",
       "position": {
         "floor": 5,
@@ -8594,7 +8651,7 @@
     },
     {
       "id": "evt-f5-rule-bounty-multiplier",
-      "sequence": 250,
+      "sequence": 251,
       "type": "NarrativeEvent",
       "position": {
         "floor": 5,
@@ -8622,7 +8679,7 @@
     },
     {
       "id": "evt-f5-spine-001",
-      "sequence": 251,
+      "sequence": 252,
       "type": "NarrativeEvent",
       "position": {
         "floor": 5,
@@ -8650,7 +8707,7 @@
     },
     {
       "id": "evt-f5-rule-gate-feral-gods",
-      "sequence": 252,
+      "sequence": 253,
       "type": "NarrativeEvent",
       "position": {
         "floor": 5,
@@ -8691,7 +8748,7 @@
     },
     {
       "id": "evt-f5-rule-emberus-worship",
-      "sequence": 253,
+      "sequence": 254,
       "type": "NarrativeEvent",
       "position": {
         "floor": 5,
@@ -8719,7 +8776,7 @@
     },
     {
       "id": "evt-f5-spine-002",
-      "sequence": 254,
+      "sequence": 255,
       "type": "NarrativeEvent",
       "position": {
         "floor": 5,
@@ -8741,7 +8798,7 @@
     },
     {
       "id": "evt-f5-mongo-level-29",
-      "sequence": 255,
+      "sequence": 256,
       "type": "PetUpdated",
       "position": {
         "floor": 5,
@@ -8763,7 +8820,7 @@
     },
     {
       "id": "evt-f5-off-dungeon-gap",
-      "sequence": 256,
+      "sequence": 257,
       "type": "NarrativeEvent",
       "position": {
         "floor": 5,
@@ -8785,7 +8842,7 @@
     },
     {
       "id": "evt-f5-samantha-recovered",
-      "sequence": 257,
+      "sequence": 258,
       "type": "NarrativeEvent",
       "position": {
         "floor": 5,
@@ -8820,7 +8877,7 @@
     },
     {
       "id": "evt-f5-spine-003",
-      "sequence": 258,
+      "sequence": 259,
       "type": "NarrativeEvent",
       "position": {
         "floor": 5,
@@ -8849,7 +8906,7 @@
     },
     {
       "id": "evt-f5-samantha-awakened",
-      "sequence": 259,
+      "sequence": 260,
       "type": "NarrativeEvent",
       "position": {
         "floor": 5,
@@ -8885,7 +8942,7 @@
     },
     {
       "id": "evt-f5-samantha-hired-trainer",
-      "sequence": 260,
+      "sequence": 261,
       "type": "NarrativeEvent",
       "position": {
         "floor": 5,
@@ -8914,7 +8971,7 @@
     },
     {
       "id": "evt-f5-mongo-shrapnel-injury",
-      "sequence": 261,
+      "sequence": 262,
       "type": "PetUpdated",
       "position": {
         "floor": 5,
@@ -8935,7 +8992,7 @@
     },
     {
       "id": "evt-f5-mongo-level-33",
-      "sequence": 262,
+      "sequence": 263,
       "type": "PetUpdated",
       "position": {
         "floor": 5,
@@ -8958,7 +9015,7 @@
     },
     {
       "id": "evt-f5-spine-004",
-      "sequence": 263,
+      "sequence": 264,
       "type": "NarrativeEvent",
       "position": {
         "floor": 5,
@@ -8993,7 +9050,7 @@
     },
     {
       "id": "evt-f5-final-crystal",
-      "sequence": 264,
+      "sequence": 265,
       "type": "NarrativeEvent",
       "position": {
         "floor": 5,
@@ -9014,7 +9071,7 @@
     },
     {
       "id": "evt-f5-samantha-launched-slit",
-      "sequence": 265,
+      "sequence": 266,
       "type": "NarrativeEvent",
       "position": {
         "floor": 5,
@@ -9044,7 +9101,7 @@
     },
     {
       "id": "evt-f5-descended",
-      "sequence": 266,
+      "sequence": 267,
       "type": "NarrativeEvent",
       "position": {
         "floor": 5,
@@ -9073,7 +9130,7 @@
     },
     {
       "id": "evt-f6-entered",
-      "sequence": 267,
+      "sequence": 268,
       "type": "NarrativeEvent",
       "position": {
         "floor": 6,
@@ -9117,7 +9174,7 @@
     },
     {
       "id": "evt-f6-mordecai-pocket-kuma",
-      "sequence": 268,
+      "sequence": 269,
       "type": "NarrativeEvent",
       "position": {
         "floor": 6,
@@ -9147,7 +9204,7 @@
     },
     {
       "id": "evt-f6-cretin-mercenaries-hired",
-      "sequence": 269,
+      "sequence": 270,
       "type": "NarrativeEvent",
       "position": {
         "floor": 6,
@@ -9205,7 +9262,7 @@
     },
     {
       "id": "evt-f6-mongo-mates-kiwi",
-      "sequence": 270,
+      "sequence": 271,
       "type": "NarrativeEvent",
       "position": {
         "floor": 6,
@@ -9235,7 +9292,7 @@
     },
     {
       "id": "evt-f6-rule-hunters",
-      "sequence": 271,
+      "sequence": 272,
       "type": "NarrativeEvent",
       "position": {
         "floor": 6,
@@ -9269,7 +9326,7 @@
     },
     {
       "id": "evt-f6-rule-guild-marketplace",
-      "sequence": 272,
+      "sequence": 273,
       "type": "NarrativeEvent",
       "position": {
         "floor": 6,
@@ -9290,7 +9347,7 @@
     },
     {
       "id": "evt-f6-spine-001",
-      "sequence": 273,
+      "sequence": 274,
       "type": "NarrativeEvent",
       "position": {
         "floor": 6,
@@ -9312,7 +9369,7 @@
     },
     {
       "id": "evt-f6-spine-002",
-      "sequence": 274,
+      "sequence": 275,
       "type": "NarrativeEvent",
       "position": {
         "floor": 6,
@@ -9342,7 +9399,7 @@
     },
     {
       "id": "evt-f6-safehome-yolanda-founded",
-      "sequence": 275,
+      "sequence": 276,
       "type": "NarrativeEvent",
       "position": {
         "floor": 6,
@@ -9372,7 +9429,7 @@
     },
     {
       "id": "evt-f6-royal-court-joins-guild",
-      "sequence": 276,
+      "sequence": 277,
       "type": "NarrativeEvent",
       "position": {
         "floor": 6,
@@ -9416,7 +9473,7 @@
     },
     {
       "id": "evt-f6-katia-party-left",
-      "sequence": 277,
+      "sequence": 278,
       "type": "PartyMemberLeft",
       "position": {
         "floor": 6,
@@ -9467,7 +9524,7 @@
     },
     {
       "id": "evt-f6-kiwi-charmed-minion",
-      "sequence": 278,
+      "sequence": 279,
       "type": "NarrativeEvent",
       "position": {
         "floor": 6,
@@ -9487,7 +9544,7 @@
     },
     {
       "id": "evt-f6-creeping-apocalypse",
-      "sequence": 279,
+      "sequence": 280,
       "type": "NarrativeEvent",
       "position": {
         "floor": 6,
@@ -9523,7 +9580,7 @@
     },
     {
       "id": "evt-f6-rule-blood-bar",
-      "sequence": 280,
+      "sequence": 281,
       "type": "NarrativeEvent",
       "position": {
         "floor": 6,
@@ -9559,7 +9616,7 @@
     },
     {
       "id": "evt-f6-spine-003",
-      "sequence": 281,
+      "sequence": 282,
       "type": "NarrativeEvent",
       "position": {
         "floor": 6,
@@ -9589,7 +9646,7 @@
     },
     {
       "id": "evt-f6-rule-masquerade",
-      "sequence": 282,
+      "sequence": 283,
       "type": "NarrativeEvent",
       "position": {
         "floor": 6,
@@ -9617,7 +9674,7 @@
     },
     {
       "id": "evt-f6-masquerade-start",
-      "sequence": 283,
+      "sequence": 284,
       "type": "NarrativeEvent",
       "position": {
         "floor": 6,
@@ -9646,7 +9703,7 @@
     },
     {
       "id": "evt-f6-mongo-level-34",
-      "sequence": 284,
+      "sequence": 285,
       "type": "PetUpdated",
       "position": {
         "floor": 6,
@@ -9677,7 +9734,7 @@
     },
     {
       "id": "evt-f6-ferdinand-charmed-minion",
-      "sequence": 285,
+      "sequence": 286,
       "type": "NarrativeEvent",
       "position": {
         "floor": 6,
@@ -9715,7 +9772,7 @@
     },
     {
       "id": "evt-f6-kiwi-reverted",
-      "sequence": 286,
+      "sequence": 287,
       "type": "NarrativeEvent",
       "position": {
         "floor": 6,
@@ -9757,7 +9814,7 @@
     },
     {
       "id": "evt-f6-katia-crown-sepsis-whore",
-      "sequence": 287,
+      "sequence": 288,
       "type": "NarrativeEvent",
       "position": {
         "floor": 6,
@@ -9798,7 +9855,7 @@
     },
     {
       "id": "evt-f6-samantha-masquerade-flight",
-      "sequence": 288,
+      "sequence": 289,
       "type": "NarrativeEvent",
       "position": {
         "floor": 6,
@@ -9827,7 +9884,7 @@
     },
     {
       "id": "evt-f6-spine-004",
-      "sequence": 289,
+      "sequence": 290,
       "type": "NarrativeEvent",
       "position": {
         "floor": 6,
@@ -9865,7 +9922,7 @@
     },
     {
       "id": "evt-f6-prepotente-party-joined",
-      "sequence": 290,
+      "sequence": 291,
       "type": "PartyMemberJoined",
       "position": {
         "floor": 6,
@@ -9906,7 +9963,7 @@
     },
     {
       "id": "evt-f6-mongo-stowed-carrier",
-      "sequence": 291,
+      "sequence": 292,
       "type": "PetUpdated",
       "position": {
         "floor": 6,
@@ -9929,7 +9986,7 @@
     },
     {
       "id": "evt-f6-descended",
-      "sequence": 292,
+      "sequence": 293,
       "type": "NarrativeEvent",
       "position": {
         "floor": 6,
@@ -9951,7 +10008,7 @@
     },
     {
       "id": "evt-f7-entered",
-      "sequence": 293,
+      "sequence": 294,
       "type": "NarrativeEvent",
       "position": {
         "floor": 7,
@@ -9980,7 +10037,7 @@
     },
     {
       "id": "evt-f7-mordecai-slime",
-      "sequence": 294,
+      "sequence": 295,
       "type": "NarrativeEvent",
       "position": {
         "floor": 7,
@@ -10001,7 +10058,7 @@
     },
     {
       "id": "evt-f7-prepotente-party-left",
-      "sequence": 295,
+      "sequence": 296,
       "type": "PartyMemberLeft",
       "position": {
         "floor": 7,
@@ -10036,7 +10093,7 @@
     },
     {
       "id": "evt-f7-rule-great-race",
-      "sequence": 296,
+      "sequence": 297,
       "type": "NarrativeEvent",
       "position": {
         "floor": 7,
@@ -10064,7 +10121,7 @@
     },
     {
       "id": "evt-f7-rule-prepotente-exploit",
-      "sequence": 297,
+      "sequence": 298,
       "type": "NarrativeEvent",
       "position": {
         "floor": 7,
@@ -10093,7 +10150,7 @@
     },
     {
       "id": "evt-f7-spine-001",
-      "sequence": 298,
+      "sequence": 299,
       "type": "NarrativeEvent",
       "position": {
         "floor": 7,
@@ -10122,7 +10179,7 @@
     },
     {
       "id": "evt-f7-collapsed",
-      "sequence": 299,
+      "sequence": 300,
       "type": "NarrativeEvent",
       "position": {
         "floor": 7,
@@ -10801,7 +10858,7 @@
           "note": "Fourth Floor opens with a 10-day (864,000s) collapse countdown."
         },
         {
-          "sequence": 241,
+          "sequence": 242,
           "remainingSeconds": 86400,
           "evidence": [
             {
@@ -10824,7 +10881,7 @@
           "note": "At 1 day (86,400s) remaining, management initiates the Floor 4 self-destruct sequence."
         },
         {
-          "sequence": 245,
+          "sequence": 246,
           "remainingSeconds": 21600,
           "evidence": [
             {
@@ -10862,7 +10919,7 @@
       "target": "floor-collapse",
       "references": [
         {
-          "sequence": 247,
+          "sequence": 248,
           "remainingSeconds": 1296000,
           "activationOffset": 0,
           "evidence": [
@@ -10894,7 +10951,7 @@
       "target": "floor-collapse",
       "references": [
         {
-          "sequence": 267,
+          "sequence": 268,
           "remainingSeconds": 1468800,
           "activationOffset": 0,
           "evidence": [
@@ -10927,7 +10984,7 @@
           "note": "Sixth Floor opens with a 17-day (1,468,800s) collapse countdown."
         },
         {
-          "sequence": 283,
+          "sequence": 284,
           "remainingSeconds": 108000,
           "evidence": [
             {
@@ -10957,7 +11014,7 @@
       "target": "floor-collapse",
       "references": [
         {
-          "sequence": 293,
+          "sequence": 294,
           "remainingSeconds": 1728000,
           "activationOffset": 0,
           "evidence": [
@@ -10973,7 +11030,7 @@
           "note": "Seventh Floor opens with a scheduled 20-day (1,728,000s) collapse countdown."
         },
         {
-          "sequence": 299,
+          "sequence": 300,
           "remainingSeconds": 0,
           "evidence": [
             {
@@ -12581,7 +12638,7 @@
           }
         }
       ],
-      "sequence": 241
+      "sequence": 242
     },
     {
       "id": "obs-countdown-floor-4-collapse-stairwells-unlocked",
@@ -12614,7 +12671,7 @@
           }
         }
       ],
-      "sequence": 245
+      "sequence": 246
     },
     {
       "id": "obs-f4-pop-exited",
@@ -12646,7 +12703,7 @@
           }
         }
       ],
-      "sequence": 246
+      "sequence": 247
     },
     {
       "id": "obs-f4-bc-ep16",
@@ -12681,7 +12738,7 @@
           "confidence": "confirmed"
         }
       ],
-      "sequence": 240
+      "sequence": 241
     },
     {
       "id": "obs-countdown-floor-5-collapse-entered",
@@ -12708,7 +12765,7 @@
           }
         }
       ],
-      "sequence": 247
+      "sequence": 248
     },
     {
       "id": "obs-f5-pop-entered",
@@ -12732,7 +12789,7 @@
           }
         }
       ],
-      "sequence": 247
+      "sequence": 248
     },
     {
       "id": "obs-f5-pop-exited",
@@ -12764,7 +12821,7 @@
           }
         }
       ],
-      "sequence": 266
+      "sequence": 267
     },
     {
       "id": "obs-countdown-floor-6-collapse-entered",
@@ -12800,7 +12857,7 @@
           "note": "Supplies verbatim tail 'They will be released in 30 hours. Run.'"
         }
       ],
-      "sequence": 267
+      "sequence": 268
     },
     {
       "id": "obs-f6-pop-entered",
@@ -12832,7 +12889,7 @@
           }
         }
       ],
-      "sequence": 267
+      "sequence": 268
     },
     {
       "id": "obs-countdown-floor-6-collapse-masquerade",
@@ -12857,7 +12914,7 @@
           }
         }
       ],
-      "sequence": 283
+      "sequence": 284
     },
     {
       "id": "obs-f6-pop-exited",
@@ -12888,7 +12945,7 @@
           }
         }
       ],
-      "sequence": 292
+      "sequence": 293
     },
     {
       "id": "obs-countdown-floor-7-collapse-entered",
@@ -12907,7 +12964,7 @@
           }
         }
       ],
-      "sequence": 293
+      "sequence": 294
     },
     {
       "id": "obs-f7-pop-entered",
@@ -12931,7 +12988,7 @@
           }
         }
       ],
-      "sequence": 293
+      "sequence": 294
     },
     {
       "id": "obs-countdown-floor-7-collapse-broken",
@@ -12965,7 +13022,7 @@
           }
         }
       ],
-      "sequence": 299
+      "sequence": 300
     },
     {
       "id": "obs-f7-pop-exited",
@@ -12989,7 +13046,7 @@
           }
         }
       ],
-      "sequence": 299
+      "sequence": 300
     }
   ]
 }
