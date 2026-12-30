@@ -12,7 +12,7 @@
       }
     },
     "createdAt": "2026-09-28T00:55:16.404Z",
-    "updatedAt": "2026-12-30T04:55:21.943Z"
+    "updatedAt": "2026-12-30T05:52:30.935Z"
   },
   "floors": [
     {
@@ -9779,7 +9779,7 @@
         "book": 4,
         "chapter": 10
       },
-      "summary": "Princess Donut unlocks and deploys the Wall of Fire spell on Floor 5.",
+      "summary": "Princess Donut learns Wall of Fire (Level 1) from a Floor 5 spell tome drop and deploys it in combat.",
       "evidence": [
         {
           "sourceId": "src-fandom-wall-of-fire",
@@ -9795,9 +9795,11 @@
         "name": "Wall of Fire",
         "owner": "donut",
         "abilityKind": "spell",
+        "level": 1,
+        "manaCost": "15 MP",
         "acquisitionSource": {
-          "kind": "crawler-menu",
-          "name": "Floor 5 Spell Progression"
+          "kind": "dungeon-book",
+          "name": "Floor 5 Spell Tome Drop"
         },
         "description": "Raises a blazing barrier of fire across the battlefield to block and incinerate advancing enemies."
       }
@@ -10982,7 +10984,7 @@
         "book": 5,
         "chapter": 23
       },
-      "summary": "Princess Donut gains access to Level 10 Fireball via Floor 6 equipment in Book 5, Chapter 23.",
+      "summary": "Princess Donut gains access to Level 10 Fireball via the Enchanted Obsidian Bracelet of the Raggle Rouser in Book 5, Chapter 23.",
       "evidence": [
         {
           "sourceId": "src-fandom-fireball",
@@ -11007,11 +11009,13 @@
         "owner": "donut",
         "abilityKind": "spell",
         "level": 10,
+        "manaCost": "0 MP",
+        "cooldown": "20 minutes",
         "acquisitionSource": {
           "kind": "equipment",
-          "name": "Floor 6 Fireball-Granting Equipment"
+          "name": "Enchanted Obsidian Bracelet of the Raggle Rouser"
         },
-        "description": "High-level area-of-effect Fireball spell granted at Level 10 via Floor 6 equipment."
+        "description": "High-level area-of-effect Fireball spell granted at Level 10 by the Enchanted Obsidian Bracelet of the Raggle Rouser (0 MP, 20-minute cooldown)."
       }
     },
     {
@@ -11366,7 +11370,7 @@
         "book": 5,
         "chapter": 69
       },
-      "summary": "Princess Donut unlocks and uses the All Eyes on Me spell during The Butcher’s Masquerade in Book 5, Chapter 69.",
+      "summary": "Princess Donut masters and performs All Eyes on Me from sheet music during The Butcher’s Masquerade in Book 5, Chapter 69.",
       "evidence": [
         {
           "sourceId": "src-fandom-all-eyes-on-me",
@@ -11390,11 +11394,12 @@
         "name": "All Eyes on Me",
         "owner": "donut",
         "abilityKind": "spell",
+        "manaCost": "0 MP",
         "acquisitionSource": {
-          "kind": "crawler-menu",
-          "name": "Floor 6 Legendary Diva Progression"
+          "kind": "dungeon-book",
+          "name": "Sheet Music (Flawless Performance)"
         },
-        "description": "Draws intense focus and magical attention onto Princess Donut at The Butcher’s Masquerade."
+        "description": "Draws intense focus and magical attention onto Princess Donut at The Butcher’s Masquerade; mastered via flawless sheet music performance (0 MP)."
       }
     },
     {

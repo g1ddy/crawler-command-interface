@@ -12,7 +12,7 @@ export function applySkillGranted(state: CrawlerState, event: Record<string, unk
     if (typeof event.cooldown === 'string') existing.cooldown = event.cooldown;
     if (category) existing.category = category;
     if (typeof event.cost === 'string') existing.cost = event.cost;
-    if (Array.isArray(event.synergies)) existing.synergies = event.synergies as string[];
+    if (Array.isArray(event.synergies)) existing.synergies = [...(event.synergies as string[])];
     if (typeof event.modifier === 'string') existing.modifier = event.modifier;
     if (typeof event.levelsGained === 'number') existing.levelsGained = Number(event.levelsGained);
     return;
@@ -28,7 +28,7 @@ export function applySkillGranted(state: CrawlerState, event: Record<string, unk
     cooldown: typeof event.cooldown === 'string' ? event.cooldown : undefined,
     category: category || undefined,
     cost: typeof event.cost === 'string' ? event.cost : undefined,
-    synergies: Array.isArray(event.synergies) ? (event.synergies as string[]) : undefined,
+    synergies: Array.isArray(event.synergies) ? [...(event.synergies as string[])] : undefined,
     modifier: typeof event.modifier === 'string' ? event.modifier : undefined,
     levelsGained: typeof event.levelsGained === 'number' ? Number(event.levelsGained) : undefined,
   });

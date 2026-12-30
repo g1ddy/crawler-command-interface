@@ -155,6 +155,18 @@ test("#356: Compiled Floors 4-7 project Donut spell level-up progressions via up
   }
   const fireball = liveSpells.find((s) => s.spellId === "spell-fireball" && s.owner === "donut");
   assert.equal(fireball.level, 10);
+  assert.equal(fireball.acquisitionSource.name, "Enchanted Obsidian Bracelet of the Raggle Rouser");
+  assert.equal(fireball.manaCost, "0 MP");
+  assert.equal(fireball.cooldown, "20 minutes");
+
+  const wallOfFire = liveSpells.find((s) => s.spellId === "spell-wall-of-fire" && s.owner === "donut");
+  assert.equal(wallOfFire.level, 1);
+  assert.equal(wallOfFire.manaCost, "15 MP");
+  assert.equal(wallOfFire.acquisitionSource.kind, "dungeon-book");
+
+  const allEyesOnMe = liveSpells.find((s) => s.spellId === "spell-all-eyes-on-me" && s.owner === "donut");
+  assert.equal(allEyesOnMe.manaCost, "0 MP");
+  assert.equal(allEyesOnMe.acquisitionSource.name, "Sheet Music (Flawless Performance)");
 });
 
 test("#356: Compiled Floors 4-6 include Cookbook & Crafting milestones", () => {

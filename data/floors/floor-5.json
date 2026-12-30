@@ -640,9 +640,11 @@
         "name": "Wall of Fire",
         "owner": "donut",
         "abilityKind": "spell",
+        "level": 1,
+        "manaCost": "15 MP",
         "acquisitionSource": {
-          "kind": "crawler-menu",
-          "name": "Floor 5 Spell Progression"
+          "kind": "dungeon-book",
+          "name": "Floor 5 Spell Tome Drop"
         },
         "description": "Raises a blazing barrier of fire across the battlefield to block and incinerate advancing enemies."
       },
@@ -651,7 +653,7 @@
         "book": 4,
         "chapter": 10
       },
-      "summary": "Princess Donut unlocks and deploys the Wall of Fire spell on Floor 5.",
+      "summary": "Princess Donut learns Wall of Fire (Level 1) from a Floor 5 spell tome drop and deploys it in combat.",
       "evidence": [
         {
           "sourceId": "src-fandom-wall-of-fire",
