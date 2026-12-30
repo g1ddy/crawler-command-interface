@@ -113,6 +113,90 @@
       "trust": "corroborating",
       "title": "Gate of the Feral Gods: Dungeon Crawler Carl 4 — A Book Lover's Digest",
       "url": "https://www.abookloversdigest.com/post/gate-of-the-feral-gods-dungeon-crawler-carl-4"
+    },
+    {
+      "id": "src-fandom-royal-court-p355-f5",
+      "kind": "wiki",
+      "trust": "corroborating",
+      "title": "Royal Court of Princess Donut | Dungeon Crawler Carl Wiki",
+      "url": "https://dungeon-crawler-carl.fandom.com/wiki/Royal_Court_of_Princess_Donut"
+    },
+    {
+      "id": "src-fandom-bk4-summaries-p355-f5",
+      "kind": "wiki",
+      "trust": "corroborating",
+      "title": "Book 4 Chapter Summaries | Dungeon Crawler Carl Wiki",
+      "url": "https://dungeon-crawler-carl.fandom.com/wiki/Book_4_Chapter_Summaries"
+    },
+    {
+      "id": "src-parapith-bk4-p355-f5",
+      "kind": "fan-compendium",
+      "trust": "corroborating",
+      "title": "The Gate of the Feral Gods | Parapith Book Summaries",
+      "url": "https://parapith.weebly.com/book-summaries/the-gate-of-the-feral-gods"
+    },
+    {
+      "id": "src-booklovers-bk4-p355-f5",
+      "kind": "editorial",
+      "trust": "corroborating",
+      "title": "Gate of the Feral Gods: Dungeon Crawler Carl 4 | A Book Lover's Digest",
+      "url": "https://www.abookloversdigest.com/post/gate-of-the-feral-gods-dungeon-crawler-carl-4"
+    },
+    {
+      "id": "src-fandom-juice-box-p355-f5",
+      "kind": "wiki",
+      "trust": "corroborating",
+      "title": "Juice Box | Dungeon Crawler Carl Wiki",
+      "url": "https://dungeon-crawler-carl.fandom.com/wiki/Juice_Box"
+    },
+    {
+      "id": "src-fandom-mongo-p355-f5",
+      "kind": "wiki",
+      "trust": "corroborating",
+      "title": "Mongo | Dungeon Crawler Carl Wiki",
+      "url": "https://dungeon-crawler-carl.fandom.com/wiki/Mongo"
+    },
+    {
+      "id": "src-fandom-clockwork-triplicate-p355-f5",
+      "kind": "wiki",
+      "trust": "corroborating",
+      "title": "Clockwork Triplicate | Dungeon Crawler Carl Wiki",
+      "url": "https://dungeon-crawler-carl.fandom.com/wiki/Clockwork_Triplicate"
+    },
+    {
+      "id": "src-fandom-mordecai-p355-f5",
+      "kind": "wiki",
+      "trust": "corroborating",
+      "title": "Mordecai | Dungeon Crawler Carl Wiki",
+      "url": "https://dungeon-crawler-carl.fandom.com/wiki/Mordecai"
+    },
+    {
+      "id": "src-fandom-skyfowl-p355-f5",
+      "kind": "wiki",
+      "trust": "corroborating",
+      "title": "Skyfowl | Dungeon Crawler Carl Wiki",
+      "url": "https://dungeon-crawler-carl.fandom.com/wiki/Skyfowl"
+    },
+    {
+      "id": "src-fandom-desperado-p355-f5",
+      "kind": "wiki",
+      "trust": "corroborating",
+      "title": "Desperado Club | Dungeon Crawler Carl Wiki",
+      "url": "https://dungeon-crawler-carl.fandom.com/wiki/Desperado_Club"
+    },
+    {
+      "id": "src-fandom-samantha-p355-f5",
+      "kind": "wiki",
+      "trust": "corroborating",
+      "title": "Samantha | Dungeon Crawler Carl Wiki",
+      "url": "https://dungeon-crawler-carl.fandom.com/wiki/Samantha"
+    },
+    {
+      "id": "src-sfc-lika-head-p355-f5",
+      "kind": "fan-compendium",
+      "trust": "corroborating",
+      "title": "Lika Love Doll Head | Spoiler-Free Carl",
+      "url": "http://www.spoilerfreecarl.com/item/lika-love-doll-head/"
     }
   ],
   "catalog": {
@@ -198,6 +282,42 @@
       "order": 1
     },
     {
+      "id": "evt-f5-mordecai-skyfowl",
+      "type": "NarrativeEvent",
+      "kind": "transformation",
+      "position": {
+        "floor": 5,
+        "book": 4,
+        "chapter": 1
+      },
+      "summary": "Mordecai shifts into a Rock Edge Skyfowl on Floor 5 as Donut's Manager.",
+      "evidence": [
+        {
+          "sourceId": "src-fandom-mordecai-p355-f5",
+          "confidence": "confirmed",
+          "locator": {
+            "book": 4,
+            "section": "Fifth Floor"
+          }
+        },
+        {
+          "sourceId": "src-fandom-skyfowl-p355-f5",
+          "confidence": "confirmed",
+          "locator": {
+            "book": 4
+          }
+        },
+        {
+          "sourceId": "src-parapith-bk4-p355-f5",
+          "confidence": "confirmed",
+          "locator": {
+            "book": 4
+          }
+        }
+      ],
+      "order": 2
+    },
+    {
       "id": "evt-f5-rule-bubbles",
       "type": "NarrativeEvent",
       "kind": "rule-changed",
@@ -217,7 +337,7 @@
           }
         }
       ],
-      "order": 2
+      "order": 3
     },
     {
       "id": "evt-f5-rule-bounty-multiplier",
@@ -245,7 +365,7 @@
           }
         }
       ],
-      "order": 3
+      "order": 4
     },
     {
       "id": "evt-f5-spine-001",
@@ -273,7 +393,7 @@
         "severity": "success",
         "title": "In Book 4 Chapters 1–10, Carl's party meets Juice Box, completes the second sponsorship round, defeats Ruckus, and learns Chris liberated the Water Quadrant."
       },
-      "order": 4
+      "order": 5
     },
     {
       "id": "evt-f5-rule-gate-feral-gods",
@@ -314,7 +434,7 @@
         "severity": "info",
         "title": "The three-part Gate of the Feral Gods tears a one-way portal through the Nothing, unleashing a feral god, and is exploited by Carl and Katia to flood Floor 9's Larracos."
       },
-      "order": 5
+      "order": 6
     },
     {
       "id": "evt-f5-rule-emberus-worship",
@@ -342,7 +462,7 @@
           }
         }
       ],
-      "order": 6
+      "order": 7
     },
     {
       "id": "evt-f5-spine-002",
@@ -364,7 +484,29 @@
           }
         }
       ],
-      "order": 7
+      "order": 8
+    },
+    {
+      "id": "evt-f5-mongo-level-29",
+      "type": "PetUpdated",
+      "petId": "pet-mongo",
+      "level": 29,
+      "position": {
+        "floor": 5,
+        "book": 4
+      },
+      "summary": "Mongo reaches Level 29 on Floor 5.",
+      "evidence": [
+        {
+          "sourceId": "src-fandom-mongo-p355-f5",
+          "confidence": "corroborated",
+          "locator": {
+            "book": 4,
+            "section": "Fifth Floor"
+          }
+        }
+      ],
+      "order": 9
     },
     {
       "id": "evt-f5-off-dungeon-gap",
@@ -386,7 +528,42 @@
           }
         }
       ],
-      "order": 8
+      "order": 10
+    },
+    {
+      "id": "evt-f5-samantha-recovered",
+      "type": "NarrativeEvent",
+      "kind": "other",
+      "position": {
+        "floor": 5,
+        "book": 4,
+        "chapter": 21
+      },
+      "summary": "Carl recovers the crystallized Lika doll head in Ghazi's castle in Book 4, Chapter 21.",
+      "evidence": [
+        {
+          "sourceId": "src-fandom-samantha-p355-f5",
+          "confidence": "confirmed",
+          "locator": {
+            "book": 4,
+            "chapter": 21
+          }
+        },
+        {
+          "sourceId": "src-booklovers-bk4-p355-f5",
+          "confidence": "confirmed",
+          "locator": {
+            "book": 4
+          }
+        }
+      ],
+      "notificationDelivery": {
+        "delivered": true,
+        "kind": "system",
+        "severity": "info",
+        "title": "Carl recovers the crystallized Lika doll head in Ghazi's castle in Book 4, Chapter 21."
+      },
+      "order": 11
     },
     {
       "id": "evt-f5-spine-003",
@@ -415,7 +592,116 @@
           }
         }
       ],
-      "order": 9
+      "order": 12
+    },
+    {
+      "id": "evt-f5-samantha-awakened",
+      "type": "NarrativeEvent",
+      "kind": "transformation",
+      "position": {
+        "floor": 5,
+        "book": 4,
+        "chapter": 24
+      },
+      "summary": "The Lika doll head awakens as the Withering Spirit of Psamathe and is renamed Samantha in Book 4, Chapter 24.",
+      "evidence": [
+        {
+          "sourceId": "src-fandom-samantha-p355-f5",
+          "confidence": "confirmed",
+          "locator": {
+            "book": 4,
+            "chapter": 24
+          }
+        },
+        {
+          "sourceId": "src-sfc-lika-head-p355-f5",
+          "confidence": "confirmed",
+          "locator": {
+            "book": 4,
+            "chapter": 24
+          }
+        }
+      ],
+      "notificationDelivery": {
+        "delivered": true,
+        "kind": "system",
+        "severity": "info",
+        "title": "The Lika doll head awakens as the Withering Spirit of Psamathe and is renamed Samantha in Book 4, Chapter 24."
+      },
+      "order": 13
+    },
+    {
+      "id": "evt-f5-samantha-hired-trainer",
+      "type": "NarrativeEvent",
+      "kind": "party-changed",
+      "position": {
+        "floor": 5,
+        "book": 4,
+        "chapter": 28
+      },
+      "summary": "Donut hires Samantha as the Royal Palace's Trainer (non-crawler NPC staff), unlocking cross-floor travel and party chat.",
+      "evidence": [
+        {
+          "sourceId": "src-fandom-samantha-p355-f5",
+          "confidence": "confirmed",
+          "locator": {
+            "book": 4,
+            "chapter": 28
+          }
+        },
+        {
+          "sourceId": "src-fandom-royal-court-p355-f5",
+          "confidence": "confirmed",
+          "locator": {
+            "book": 4
+          }
+        }
+      ],
+      "order": 14
+    },
+    {
+      "id": "evt-f5-mongo-shrapnel-injury",
+      "type": "PetUpdated",
+      "petId": "pet-mongo",
+      "conditionStatus": "Injured (shrapnel)",
+      "position": {
+        "floor": 5,
+        "book": 4
+      },
+      "summary": "Mongo sustains shrapnel injuries when Clockwork Triplicate copies dispel prematurely against a magic-blocking boss.",
+      "evidence": [
+        {
+          "sourceId": "src-fandom-clockwork-triplicate-p355-f5",
+          "confidence": "corroborated",
+          "locator": {
+            "book": 4
+          }
+        }
+      ],
+      "order": 15
+    },
+    {
+      "id": "evt-f5-mongo-level-33",
+      "type": "PetUpdated",
+      "petId": "pet-mongo",
+      "level": 33,
+      "conditionStatus": "Healthy",
+      "position": {
+        "floor": 5,
+        "book": 4
+      },
+      "summary": "Mongo reaches Level 33 following the battle against Denise, the Feral Goose Mother.",
+      "evidence": [
+        {
+          "sourceId": "src-fandom-mongo-p355-f5",
+          "confidence": "corroborated",
+          "locator": {
+            "book": 4,
+            "section": "Fifth Floor"
+          }
+        }
+      ],
+      "order": 16
     },
     {
       "id": "evt-f5-spine-004",
@@ -450,7 +736,7 @@
           }
         }
       ],
-      "order": 10
+      "order": 17
     },
     {
       "id": "evt-f5-final-crystal",
@@ -471,7 +757,37 @@
           }
         }
       ],
-      "order": 11
+      "order": 18
+    },
+    {
+      "id": "evt-f5-samantha-launched-slit",
+      "type": "NarrativeEvent",
+      "kind": "encounter-resolved",
+      "position": {
+        "floor": 5,
+        "book": 4,
+        "chapter": 34
+      },
+      "summary": "Carl launches Samantha over 50 km via his Xistera when feral demon Slit hunts her, prompting a multi-armed deity to kill Slit.",
+      "evidence": [
+        {
+          "sourceId": "src-fandom-samantha-p355-f5",
+          "confidence": "confirmed",
+          "locator": {
+            "book": 4,
+            "chapter": 34
+          }
+        },
+        {
+          "sourceId": "src-fandom-bk4-summaries-p355-f5",
+          "confidence": "confirmed",
+          "locator": {
+            "book": 4,
+            "chapter": 34
+          }
+        }
+      ],
+      "order": 19
     },
     {
       "id": "evt-f5-descended",
@@ -500,7 +816,7 @@
           }
         }
       ],
-      "order": 12
+      "order": 20
     }
   ]
 }

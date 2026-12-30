@@ -113,6 +113,125 @@
       "trust": "corroborating",
       "title": "The Dungeon Anarchist's Cookbook: Dungeon Crawler Carl 3 — A Book Lover's Digest",
       "url": "https://www.abookloversdigest.com/post/the-dungeon-anarchist-s-cookbook-dungeon-crawler-carl-3"
+    },
+    {
+      "id": "src-fandom-royal-court-p355-f4",
+      "kind": "wiki",
+      "trust": "corroborating",
+      "title": "Royal Court of Princess Donut | Dungeon Crawler Carl Wiki",
+      "url": "https://dungeon-crawler-carl.fandom.com/wiki/Royal_Court_of_Princess_Donut"
+    },
+    {
+      "id": "src-fandom-katia-p355-f4",
+      "kind": "wiki",
+      "trust": "corroborating",
+      "title": "Katia Grim | Dungeon Crawler Carl Wiki",
+      "url": "https://dungeon-crawler-carl.fandom.com/wiki/Katia_Grim"
+    },
+    {
+      "id": "src-fandom-royal-palace-p355-f4",
+      "kind": "wiki",
+      "trust": "corroborating",
+      "title": "Royal Palace of Princess Donut | Dungeon Crawler Carl Wiki",
+      "url": "https://dungeon-crawler-carl.fandom.com/wiki/Royal_Palace_of_Princess_Donut"
+    },
+    {
+      "id": "src-fandom-brynhild-p355-f4",
+      "kind": "wiki",
+      "trust": "corroborating",
+      "title": "Brynhild's Daughters | Dungeon Crawler Carl Wiki",
+      "url": "https://dungeon-crawler-carl.fandom.com/wiki/Brynhild%27s_Daughters"
+    },
+    {
+      "id": "src-fandom-bk3-summaries-p355-f4",
+      "kind": "wiki",
+      "trust": "corroborating",
+      "title": "Book 3 Chapter Summaries | Dungeon Crawler Carl Wiki",
+      "url": "https://dungeon-crawler-carl.fandom.com/wiki/Book_3_Chapter_Summaries"
+    },
+    {
+      "id": "src-fandom-mongo-p355-f4",
+      "kind": "wiki",
+      "trust": "corroborating",
+      "title": "Mongo | Dungeon Crawler Carl Wiki",
+      "url": "https://dungeon-crawler-carl.fandom.com/wiki/Mongo"
+    },
+    {
+      "id": "src-fandom-donut-p355-f4",
+      "kind": "wiki",
+      "trust": "corroborating",
+      "title": "Donut | Dungeon Crawler Carl Wiki",
+      "url": "https://dungeon-crawler-carl.fandom.com/wiki/Donut"
+    },
+    {
+      "id": "src-fandom-pets-p355-f4",
+      "kind": "wiki",
+      "trust": "corroborating",
+      "title": "Pets & Dungeon Familiars | Dungeon Crawler Carl Wiki",
+      "url": "https://dungeon-crawler-carl.fandom.com/wiki/Pets_%26_Dungeon_Familiars"
+    },
+    {
+      "id": "src-sparknotes-bk3-ch7-p355-f4",
+      "kind": "fan-compendium",
+      "trust": "candidate",
+      "title": "The Dungeon Anarchist's Cookbook Summary (Station 131 /Prize Carousel) | SparkNotes AI",
+      "url": "https://www.sparknotesai.com/books/9980b4a8-7f05-4739-9c93-2d6fdfb0537b/chapters/56f5facb-0395-4dec-bb41-955ca662c643"
+    },
+    {
+      "id": "src-fandom-prepotente-p355-f4",
+      "kind": "wiki",
+      "trust": "corroborating",
+      "title": "Prepotente | Dungeon Crawler Carl Wiki",
+      "url": "https://dungeon-crawler-carl.fandom.com/wiki/Prepotente"
+    },
+    {
+      "id": "src-fandom-pet-biscuit-p355-f4",
+      "kind": "wiki",
+      "trust": "corroborating",
+      "title": "Enhanced Pet Biscuit | Dungeon Crawler Carl Wiki",
+      "url": "https://dungeon-crawler-carl.fandom.com/wiki/Enhanced_Pet_Biscuit"
+    },
+    {
+      "id": "src-fandom-bautista-p355-f4",
+      "kind": "wiki",
+      "trust": "corroborating",
+      "title": "Bautista | Dungeon Crawler Carl Wiki",
+      "url": "https://dungeon-crawler-carl.fandom.com/wiki/Bautista"
+    },
+    {
+      "id": "src-fandom-tserendolgor-p355-f4",
+      "kind": "wiki",
+      "trust": "corroborating",
+      "title": "Tserendolgor | Dungeon Crawler Carl Wiki",
+      "url": "https://dungeon-crawler-carl.fandom.com/wiki/Tserendolgor"
+    },
+    {
+      "id": "src-fandom-mordecai-p355-f4",
+      "kind": "wiki",
+      "trust": "corroborating",
+      "title": "Mordecai | Dungeon Crawler Carl Wiki",
+      "url": "https://dungeon-crawler-carl.fandom.com/wiki/Mordecai"
+    },
+    {
+      "id": "src-fandom-grulke-p355-f4",
+      "kind": "wiki",
+      "trust": "corroborating",
+      "title": "Grulke | Dungeon Crawler Carl Wiki",
+      "url": "https://dungeon-crawler-carl.fandom.com/wiki/Grulke"
+    },
+    {
+      "id": "src-fandom-chaco-p355-f4",
+      "kind": "wiki",
+      "trust": "corroborating",
+      "title": "Chaco | Dungeon Crawler Carl Wiki",
+      "url": "https://dungeon-crawler-carl.fandom.com/wiki/Chaco"
+    },
+    {
+      "id": "src-booklovers-bk3-p355-f4",
+      "kind": "editorial",
+      "trust": "corroborating",
+      "title": "The Dungeon Anarchist's Cookbook: Dungeon Crawler Carl 3 | A Book Lover's Digest",
+      "url": "https://www.abookloversdigest.com/post/the-dungeon-anarchist-s-cookbook-dungeon-crawler-carl-3"
     }
   ],
   "catalog": {
@@ -266,6 +385,69 @@
       "order": 1
     },
     {
+      "id": "evt-f4-katia-party-joined",
+      "type": "PartyMemberJoined",
+      "member": {
+        "crawlerId": "crawler-katia",
+        "name": "Katia Grim",
+        "role": "member"
+      },
+      "position": {
+        "floor": 4,
+        "book": 3,
+        "chapter": 1
+      },
+      "summary": "Katia Grim enters Floor 4 already holding formal membership in The Royal Court of Princess Donut.",
+      "evidence": [
+        {
+          "sourceId": "src-fandom-royal-court-p355-f4",
+          "confidence": "confirmed",
+          "locator": {
+            "book": 3,
+            "chapter": 1
+          }
+        },
+        {
+          "sourceId": "src-fandom-katia-p355-f4",
+          "confidence": "confirmed",
+          "locator": {
+            "book": 3,
+            "chapter": 1
+          }
+        }
+      ],
+      "order": 2
+    },
+    {
+      "id": "evt-f4-mordecai-grulke",
+      "type": "NarrativeEvent",
+      "kind": "transformation",
+      "position": {
+        "floor": 4,
+        "book": 3,
+        "chapter": 1
+      },
+      "summary": "Mordecai shifts into a Grulke Infantry on Floor 4 as Donut's bound Manager and gains full Manager system protections.",
+      "evidence": [
+        {
+          "sourceId": "src-fandom-mordecai-p355-f4",
+          "confidence": "confirmed",
+          "locator": {
+            "book": 3,
+            "section": "Fourth Floor"
+          }
+        },
+        {
+          "sourceId": "src-fandom-grulke-p355-f4",
+          "confidence": "confirmed",
+          "locator": {
+            "book": 3
+          }
+        }
+      ],
+      "order": 3
+    },
+    {
       "id": "evt-f4-rule-early-descent-lock",
       "type": "NarrativeEvent",
       "kind": "rule-changed",
@@ -300,7 +482,7 @@
           }
         }
       ],
-      "order": 2
+      "order": 4
     },
     {
       "id": "evt-f4-rule-spirograph-railway",
@@ -328,7 +510,7 @@
           }
         }
       ],
-      "order": 3
+      "order": 5
     },
     {
       "id": "evt-f4-rule-return-lines",
@@ -364,7 +546,7 @@
           }
         }
       ],
-      "order": 4
+      "order": 6
     },
     {
       "id": "evt-f4-rule-stairwells-personal-spaces",
@@ -405,7 +587,7 @@
         "severity": "warning",
         "title": "Floor 4 permanently activates guarded non-random stairwells, Personal Spaces, Patron Auctions, Leaderboard Bounties, System Protection, and Gods."
       },
-      "order": 5
+      "order": 7
     },
     {
       "id": "evt-f4-spine-001",
@@ -435,7 +617,122 @@
           }
         }
       ],
-      "order": 6
+      "order": 8
+    },
+    {
+      "id": "evt-f4-mongo-level-14",
+      "type": "PetUpdated",
+      "petId": "pet-mongo",
+      "level": 14,
+      "position": {
+        "floor": 4,
+        "book": 3
+      },
+      "summary": "Mongo reaches Level 14 fighting cornets on Floor 4.",
+      "evidence": [
+        {
+          "sourceId": "src-fandom-mongo-p355-f4",
+          "confidence": "corroborated",
+          "locator": {
+            "book": 3,
+            "section": "Fourth Floor"
+          }
+        }
+      ],
+      "order": 9
+    },
+    {
+      "id": "evt-f4-mongo-level-15",
+      "type": "PetUpdated",
+      "petId": "pet-mongo",
+      "level": 15,
+      "position": {
+        "floor": 4,
+        "book": 3,
+        "chapter": 7
+      },
+      "summary": "Mongo reaches Level 15 by Book 3, Chapter 7 and hits his Mongoliensis physical growth cap.",
+      "evidence": [
+        {
+          "sourceId": "src-fandom-mongo-p355-f4",
+          "confidence": "confirmed",
+          "locator": {
+            "book": 3,
+            "chapter": 7
+          }
+        },
+        {
+          "sourceId": "src-sparknotes-bk3-ch7-p355-f4",
+          "confidence": "candidate",
+          "locator": {
+            "book": 3,
+            "chapter": 7
+          }
+        }
+      ],
+      "order": 10
+    },
+    {
+      "id": "evt-f4-mongo-saddle-equipped",
+      "type": "PetItemEquipped",
+      "petId": "pet-mongo",
+      "name": "Enchanted Mongoliensis Saddle",
+      "slot": "BACK",
+      "position": {
+        "floor": 4,
+        "book": 3
+      },
+      "summary": "Mongo is equipped with the Enchanted Mongoliensis Saddle on Floor 4 and initially bucks Donut before later accepting her as rider.",
+      "evidence": [
+        {
+          "sourceId": "src-fandom-mongo-p355-f4",
+          "confidence": "confirmed",
+          "locator": {
+            "book": 3
+          }
+        },
+        {
+          "sourceId": "src-sparknotes-bk3-ch7-p355-f4",
+          "confidence": "candidate",
+          "locator": {
+            "book": 3
+          }
+        }
+      ],
+      "order": 11
+    },
+    {
+      "id": "evt-f4-royal-palace-merged",
+      "type": "NarrativeEvent",
+      "kind": "party-changed",
+      "position": {
+        "floor": 4,
+        "book": 3
+      },
+      "summary": "Carl, Donut, and Katia merge their three Level-3 personal spaces into the Level-5 Royal Palace of Princess Donut.",
+      "evidence": [
+        {
+          "sourceId": "src-fandom-royal-palace-p355-f4",
+          "confidence": "confirmed",
+          "locator": {
+            "book": 3
+          }
+        },
+        {
+          "sourceId": "src-fandom-royal-court-p355-f4",
+          "confidence": "confirmed",
+          "locator": {
+            "book": 3
+          }
+        }
+      ],
+      "notificationDelivery": {
+        "delivered": true,
+        "kind": "achievement",
+        "severity": "success",
+        "title": "Carl, Donut, and Katia merge their three Level-3 personal spaces into the Level-5 Royal Palace of Princess Donut."
+      },
+      "order": 12
     },
     {
       "id": "evt-f4-spine-002",
@@ -457,7 +754,7 @@
           }
         }
       ],
-      "order": 7
+      "order": 13
     },
     {
       "id": "evt-f4-spine-003",
@@ -479,7 +776,59 @@
           }
         }
       ],
-      "order": 8
+      "order": 14
+    },
+    {
+      "id": "evt-f4-mongo-level-23",
+      "type": "PetUpdated",
+      "petId": "pet-mongo",
+      "level": 23,
+      "position": {
+        "floor": 4,
+        "book": 3
+      },
+      "summary": "Mongo reaches Level 23 on Floor 4.",
+      "evidence": [
+        {
+          "sourceId": "src-fandom-mongo-p355-f4",
+          "confidence": "corroborated",
+          "locator": {
+            "book": 3,
+            "section": "Fourth Floor"
+          }
+        }
+      ],
+      "order": 15
+    },
+    {
+      "id": "evt-f4-katia-permanent-member",
+      "type": "NarrativeEvent",
+      "kind": "party-changed",
+      "position": {
+        "floor": 4,
+        "book": 3,
+        "chapter": 25
+      },
+      "summary": "Carl comes to regard Katia Grim as a permanent member of the Royal Court after she kills Hekla.",
+      "evidence": [
+        {
+          "sourceId": "src-fandom-royal-court-p355-f4",
+          "confidence": "confirmed",
+          "locator": {
+            "book": 3,
+            "chapter": 25
+          }
+        },
+        {
+          "sourceId": "src-fandom-bk3-summaries-p355-f4",
+          "confidence": "confirmed",
+          "locator": {
+            "book": 3,
+            "chapter": 25
+          }
+        }
+      ],
+      "order": 16
     },
     {
       "id": "evt-f4-self-destruct",
@@ -509,7 +858,72 @@
           }
         }
       ],
-      "order": 9
+      "order": 17
+    },
+    {
+      "id": "evt-f4-mordecai-chaco-timeout",
+      "type": "NarrativeEvent",
+      "kind": "other",
+      "position": {
+        "floor": 4,
+        "book": 3,
+        "chapter": 29
+      },
+      "summary": "Mordecai attacks Prize Carousel host Chaco in a saferoom and is removed from the dungeon for a 7-day system timeout.",
+      "evidence": [
+        {
+          "sourceId": "src-fandom-mordecai-p355-f4",
+          "confidence": "confirmed",
+          "locator": {
+            "book": 3
+          }
+        },
+        {
+          "sourceId": "src-fandom-chaco-p355-f4",
+          "confidence": "confirmed",
+          "locator": {
+            "book": 3
+          }
+        },
+        {
+          "sourceId": "src-fandom-bk3-summaries-p355-f4",
+          "confidence": "confirmed",
+          "locator": {
+            "book": 3,
+            "chapter": 29
+          }
+        },
+        {
+          "sourceId": "src-booklovers-bk3-p355-f4",
+          "confidence": "confirmed",
+          "locator": {
+            "book": 3
+          }
+        }
+      ],
+      "order": 18
+    },
+    {
+      "id": "evt-f4-mongo-level-26",
+      "type": "PetUpdated",
+      "petId": "pet-mongo",
+      "level": 26,
+      "position": {
+        "floor": 4,
+        "book": 3
+      },
+      "summary": "Mongo reaches Level 26 fighting octopus monsters on Floor 4.",
+      "evidence": [
+        {
+          "sourceId": "src-fandom-mongo-p355-f4",
+          "confidence": "corroborated",
+          "locator": {
+            "book": 3,
+            "section": "Fourth Floor"
+          }
+        }
+      ],
+      "order": 19
     },
     {
       "id": "evt-f4-spine-004",
@@ -539,7 +953,7 @@
           }
         }
       ],
-      "order": 10
+      "order": 20
     },
     {
       "id": "evt-f4-stairwells-unlocked",
@@ -576,7 +990,7 @@
           }
         }
       ],
-      "order": 11
+      "order": 21
     },
     {
       "id": "evt-f4-descended",
@@ -605,7 +1019,7 @@
           }
         }
       ],
-      "order": 12
+      "order": 22
     }
   ]
 }

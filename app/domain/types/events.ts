@@ -177,6 +177,18 @@ export interface PartyFormedEvent extends TimelineEventBase {
   party: Party;
 }
 
+export interface PartyMemberJoinedEvent extends TimelineEventBase {
+  type: 'PartyMemberJoined';
+  member: PartyMember;
+  promoteToLeader?: boolean;
+}
+
+export interface PartyMemberLeftEvent extends TimelineEventBase {
+  type: 'PartyMemberLeft';
+  crawlerId: string;
+  newLeaderCrawlerId?: string;
+}
+
 export type PetOrigin = 'surface-origin' | 'dungeon-origin';
 export type PetClassification = 'pet-class' | 'dungeon-familiar' | 'crawler' | 'animal-companion';
 export type PetHostility = 'hostile' | 'non-hostile';
@@ -226,6 +238,15 @@ export interface PetItemEquippedEvent extends TimelineEventBase {
   itemInstanceId?: string;
   name: string;
   slot?: string;
+}
+
+export interface PetUpdatedEvent extends TimelineEventBase {
+  type: 'PetUpdated';
+  petId: string;
+  level?: number;
+  deployment?: 'active' | 'contained' | 'stored' | 'unknown';
+  conditionStatus?: string;
+  title?: string;
 }
 
 export interface NarrativeEvent extends TimelineEventBase {
@@ -419,11 +440,14 @@ export type TimelineEvent =
   | SkillGrantedEvent
   | SpellGrantedEvent
   | PartyFormedEvent
+  | PartyMemberJoinedEvent
+  | PartyMemberLeftEvent
   | PetAcquiredEvent
   | PetHostilityChangedEvent
   | PetBondedEvent
   | PetClassificationChangedEvent
   | PetItemEquippedEvent
+  | PetUpdatedEvent
   | NarrativeEvent
   | CrawlerRegisteredEvent
   | ChatChannelUnlockedEvent
@@ -471,11 +495,14 @@ export const FLOOR_EVENT_TYPES = [
   'PermanentEntitlementGranted',
   'SpellGranted',
   'PartyFormed',
+  'PartyMemberJoined',
+  'PartyMemberLeft',
   'PetAcquired',
   'PetHostilityChanged',
   'PetBonded',
   'PetClassificationChanged',
   'PetItemEquipped',
+  'PetUpdated',
   'LevelChanged',
   'AttributeModified',
   'ConditionChanged',

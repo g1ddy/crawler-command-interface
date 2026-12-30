@@ -119,3 +119,29 @@ export function applyPetItemEquipped(
     }
   }
 }
+
+export function applyPetUpdated(state: CrawlerState, event: Record<string, unknown>): void {
+  const petId = typeof event.petId === 'string' ? event.petId : undefined;
+  if (!petId || !state.pets) return;
+
+  const pet = state.pets.find((p) => p.petId === petId);
+  if (!pet) return;
+
+  if (typeof event.level === 'number' && Number.isInteger(event.level) && event.level > 0) {
+    pet.level = event.level;
+  }
+  if (
+    event.deployment === 'active' ||
+    event.deployment === 'contained' ||
+    event.deployment === 'stored' ||
+    event.deployment === 'unknown'
+  ) {
+    pet.deployment = event.deployment;
+  }
+  if (typeof event.conditionStatus === 'string') {
+    pet.condition = { ...(pet.condition ?? {}), status: event.conditionStatus };
+  }
+  if (typeof event.title === 'string') {
+    pet.title = event.title;
+  }
+}

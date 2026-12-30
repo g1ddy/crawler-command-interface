@@ -43,6 +43,121 @@
     }
   },
   {
+    "id": "evt-f6-mordecai-pocket-kuma",
+    "type": "NarrativeEvent",
+    "kind": "transformation",
+    "position": {
+      "floor": 6,
+      "book": 5,
+      "chapter": 1
+    },
+    "summary": "Mordecai shifts into a Pocket Kuma on Floor 6 and retains quarters via Safehome Yolanda's Manager's Headquarters.",
+    "evidence": [
+      {
+        "sourceId": "src-fandom-mordecai-p355-f6",
+        "confidence": "confirmed",
+        "locator": {
+          "book": 5,
+          "section": "Sixth Floor"
+        }
+      },
+      {
+        "sourceId": "src-fandom-safehome-yolanda-p355-f6",
+        "confidence": "confirmed",
+        "locator": {
+          "book": 5,
+          "chapter": 21
+        }
+      }
+    ]
+  },
+  {
+    "id": "evt-f6-cretin-mercenaries-hired",
+    "type": "NarrativeEvent",
+    "kind": "party-changed",
+    "position": {
+      "floor": 6,
+      "book": 5,
+      "chapter": 3
+    },
+    "summary": "Four cretin mercenaries (Bomo, The Sledge, Clay-ton, and Very Sullen) are contracted to the Royal Court for Floors 6-8 in Book 5, Chapter 3.",
+    "evidence": [
+      {
+        "sourceId": "src-fandom-royal-court-p355-f6",
+        "confidence": "confirmed",
+        "locator": {
+          "book": 5,
+          "chapter": 3
+        }
+      },
+      {
+        "sourceId": "src-fandom-bk5-summaries-p355-f6",
+        "confidence": "confirmed",
+        "locator": {
+          "book": 5,
+          "chapter": 3
+        }
+      },
+      {
+        "sourceId": "src-fandom-bomo-p355-f6",
+        "confidence": "confirmed",
+        "locator": {
+          "book": 5
+        }
+      },
+      {
+        "sourceId": "src-fandom-sledge-p355-f6",
+        "confidence": "confirmed",
+        "locator": {
+          "book": 5
+        }
+      },
+      {
+        "sourceId": "src-fandom-clayton-p355-f6",
+        "confidence": "confirmed",
+        "locator": {
+          "book": 5
+        }
+      },
+      {
+        "sourceId": "src-fandom-very-sullen-p355-f6",
+        "confidence": "confirmed",
+        "locator": {
+          "book": 5
+        }
+      }
+    ]
+  },
+  {
+    "id": "evt-f6-mongo-mates-kiwi",
+    "type": "NarrativeEvent",
+    "kind": "other",
+    "position": {
+      "floor": 6,
+      "book": 5,
+      "chapter": 11
+    },
+    "summary": "Mongo mates with wild Level-60 Mongoliensis Pack Leader Kiwi at Level 33 in Book 5, Chapter 11.",
+    "evidence": [
+      {
+        "sourceId": "src-fandom-mongo-p355-f6",
+        "confidence": "confirmed",
+        "locator": {
+          "book": 5,
+          "chapter": 11
+        }
+      },
+      {
+        "sourceId": "src-fandom-bk5-summaries-p355-f6",
+        "confidence": "confirmed",
+        "locator": {
+          "book": 5,
+          "chapter": 11
+        }
+      }
+    ]
+  },
+  {
     "id": "evt-f6-rule-hunters",
     "type": "NarrativeEvent",
     "kind": "rule-changed",
@@ -141,6 +256,147 @@
         "locator": {
           "book": 5,
           "chapter": 37
+        }
+      }
+    ]
+  },
+  {
+    "id": "evt-f6-safehome-yolanda-founded",
+    "type": "NarrativeEvent",
+    "kind": "party-changed",
+    "position": {
+      "floor": 6,
+      "book": 5,
+      "chapter": 20
+    },
+    "summary": "Safehome Yolanda is founded in Book 5, Chapter 20 with Imani as Guildmaster, separate from formal party membership.",
+    "evidence": [
+      {
+        "sourceId": "src-fandom-safehome-yolanda-p355-f6",
+        "confidence": "confirmed",
+        "locator": {
+          "book": 5,
+          "chapter": 20
+        }
+      },
+      {
+        "sourceId": "src-fandom-bk5-summaries-p355-f6",
+        "confidence": "confirmed",
+        "locator": {
+          "book": 5,
+          "chapter": 20
+        }
+      }
+    ]
+  },
+  {
+    "id": "evt-f6-royal-court-joins-guild",
+    "type": "NarrativeEvent",
+    "kind": "party-changed",
+    "position": {
+      "floor": 6,
+      "book": 5,
+      "chapter": 21
+    },
+    "summary": "The Royal Court of Princess Donut joins Safehome Yolanda in Book 5, Chapter 21.",
+    "evidence": [
+      {
+        "sourceId": "src-fandom-royal-court-p355-f6",
+        "confidence": "confirmed",
+        "locator": {
+          "book": 5,
+          "chapter": 21
+        }
+      },
+      {
+        "sourceId": "src-fandom-safehome-yolanda-p355-f6",
+        "confidence": "confirmed",
+        "locator": {
+          "book": 5,
+          "chapter": 21
+        }
+      },
+      {
+        "sourceId": "src-fandom-royal-palace-p355-f6",
+        "confidence": "confirmed",
+        "locator": {
+          "book": 5,
+          "chapter": 21
+        }
+      }
+    ],
+    "notificationDelivery": {
+      "delivered": true,
+      "kind": "system",
+      "severity": "info",
+      "title": "The Royal Court of Princess Donut joins Safehome Yolanda in Book 5, Chapter 21."
+    }
+  },
+  {
+    "id": "evt-f6-katia-party-left",
+    "type": "PartyMemberLeft",
+    "crawlerId": "crawler-katia",
+    "position": {
+      "floor": 6,
+      "book": 5,
+      "chapter": 21
+    },
+    "summary": "Katia Grim formally leaves The Royal Court of Princess Donut in Book 5, Chapter 21 to lead Team Katia.",
+    "evidence": [
+      {
+        "sourceId": "src-fandom-royal-court-p355-f6",
+        "confidence": "confirmed",
+        "locator": {
+          "book": 5,
+          "chapter": 21
+        }
+      },
+      {
+        "sourceId": "src-fandom-katia-p355-f6",
+        "confidence": "confirmed",
+        "locator": {
+          "book": 5,
+          "chapter": 21
+        }
+      },
+      {
+        "sourceId": "src-fandom-bk5-summaries-p355-f6",
+        "confidence": "confirmed",
+        "locator": {
+          "book": 5,
+          "chapter": 21
+        }
+      },
+      {
+        "sourceId": "src-fandom-team-katia-p355-f6",
+        "confidence": "confirmed",
+        "locator": {
+          "book": 5
+        }
+      }
+    ],
+    "notificationDelivery": {
+      "delivered": true,
+      "kind": "system",
+      "severity": "warning",
+      "title": "Katia Grim formally leaves The Royal Court of Princess Donut in Book 5, Chapter 21 to lead Team Katia."
+    }
+  },
+  {
+    "id": "evt-f6-kiwi-charmed-minion",
+    "type": "NarrativeEvent",
+    "kind": "other",
+    "position": {
+      "floor": 6,
+      "book": 5
+    },
+    "summary": "Donut converts wild Pack Leader Kiwi into a temporary minion using the Charm Mongoliensis potion.",
+    "evidence": [
+      {
+        "sourceId": "src-fandom-mongo-p355-f6",
+        "confidence": "confirmed",
+        "locator": {
+          "book": 5
         }
       }
     ]
@@ -300,6 +556,182 @@
     ]
   },
   {
+    "id": "evt-f6-mongo-level-34",
+    "type": "PetUpdated",
+    "petId": "pet-mongo",
+    "level": 34,
+    "position": {
+      "floor": 6,
+      "book": 5,
+      "chapter": 70
+    },
+    "summary": "Mongo reaches Level 34 by the Butcher's Masquerade pet pageant in Book 5, Chapter 70.",
+    "evidence": [
+      {
+        "sourceId": "src-fandom-mongo-p355-f6",
+        "confidence": "confirmed",
+        "locator": {
+          "book": 5,
+          "chapter": 70
+        }
+      },
+      {
+        "sourceId": "src-fandom-bk5-summaries-p355-f6",
+        "confidence": "confirmed",
+        "locator": {
+          "book": 5,
+          "chapter": 70
+        }
+      }
+    ]
+  },
+  {
+    "id": "evt-f6-ferdinand-charmed-minion",
+    "type": "NarrativeEvent",
+    "kind": "other",
+    "position": {
+      "floor": 6,
+      "book": 5,
+      "chapter": 74
+    },
+    "summary": "Donut charms Ferdinand into becoming her minion (Sir Ferdinand) attached to the Royal Court.",
+    "evidence": [
+      {
+        "sourceId": "src-fandom-royal-court-p355-f6",
+        "confidence": "corroborated",
+        "locator": {
+          "book": 5,
+          "chapter": 74
+        }
+      },
+      {
+        "sourceId": "src-fandom-bk5-summaries-p355-f6",
+        "confidence": "corroborated",
+        "locator": {
+          "book": 5,
+          "chapter": 74
+        },
+        "note": "Chapter 72 records initial charisma lure; Chapter 74 records charm-potion minion binding."
+      },
+      {
+        "sourceId": "src-fandom-ferdinand-p355-f6",
+        "confidence": "corroborated",
+        "locator": {
+          "book": 5
+        }
+      }
+    ]
+  },
+  {
+    "id": "evt-f6-kiwi-reverted",
+    "type": "NarrativeEvent",
+    "kind": "other",
+    "position": {
+      "floor": 6,
+      "book": 5,
+      "chapter": 75
+    },
+    "summary": "Donut reverts Kiwi to her Ursine form in Book 5, Chapter 75, ending her minion status, completing the Recital quest, and teleporting Kiwi and Big Tina via Zerzura.",
+    "evidence": [
+      {
+        "sourceId": "src-fandom-big-tina-p355-f6",
+        "confidence": "confirmed",
+        "locator": {
+          "book": 5
+        }
+      },
+      {
+        "sourceId": "src-fandom-bk5-summaries-p355-f6",
+        "confidence": "confirmed",
+        "locator": {
+          "book": 5,
+          "chapter": 75
+        }
+      },
+      {
+        "sourceId": "src-fandom-zerzura-p355-f6",
+        "confidence": "confirmed",
+        "locator": {
+          "book": 5
+        }
+      }
+    ],
+    "notificationDelivery": {
+      "delivered": true,
+      "kind": "quest",
+      "severity": "success",
+      "title": "Donut reverts Kiwi to her Ursine form in Book 5, Chapter 75, ending her minion status, completing the Recital quest, and teleporting Kiwi and Big Tina via Zerzura."
+    }
+  },
+  {
+    "id": "evt-f6-katia-crown-sepsis-whore",
+    "type": "NarrativeEvent",
+    "kind": "party-changed",
+    "position": {
+      "floor": 6,
+      "book": 5
+    },
+    "summary": "Eva Sigrid forces the Enchanted Crown of the Sepsis Whore onto Katia Grim at the end of Floor 6, creating a Blood Sultanate succession conflict with Donut.",
+    "evidence": [
+      {
+        "sourceId": "src-fandom-crown-p355-f6",
+        "confidence": "confirmed",
+        "locator": {
+          "book": 5
+        }
+      },
+      {
+        "sourceId": "src-fandom-eva-p355-f6",
+        "confidence": "confirmed",
+        "locator": {
+          "book": 5
+        }
+      },
+      {
+        "sourceId": "src-fandom-katia-p355-f6",
+        "confidence": "confirmed",
+        "locator": {
+          "book": 5
+        }
+      },
+      {
+        "sourceId": "src-booklovers-bk5-p355-f6",
+        "confidence": "confirmed",
+        "locator": {
+          "book": 5
+        }
+      }
+    ]
+  },
+  {
+    "id": "evt-f6-samantha-masquerade-flight",
+    "type": "NarrativeEvent",
+    "kind": "encounter-resolved",
+    "position": {
+      "floor": 6,
+      "book": 5
+    },
+    "summary": "Samantha achieves independent flight on Floor 6, detonates soul crystals against Diwata at the Masquerade, and flies off independently.",
+    "evidence": [
+      {
+        "sourceId": "src-fandom-bk5-summaries-p355-f6",
+        "confidence": "confirmed",
+        "locator": {
+          "book": 5,
+          "chapter": 72
+        }
+      },
+      {
+        "sourceId": "src-fandom-samantha-p355-f6",
+        "confidence": "confirmed",
+        "locator": {
+          "book": 5
+        },
+        "note": "Samantha wiki erroneously cites Chapter 26 (Fort Freedom) for the Masquerade control-room climax."
+      }
+    ]
+  },
+  {
     "id": "evt-f6-spine-004",
     "type": "NarrativeEvent",
     "kind": "encounter-resolved",
@@ -332,6 +764,68 @@
         "locator": {
           "book": 5,
           "chapter": 69
+        }
+      }
+    ]
+  },
+  {
+    "id": "evt-f6-prepotente-party-joined",
+    "type": "PartyMemberJoined",
+    "member": {
+      "crawlerId": "crawler-prepotente",
+      "name": "Prepotente",
+      "role": "leader"
+    },
+    "promoteToLeader": true,
+    "position": {
+      "floor": 6,
+      "book": 5,
+      "chapter": 77
+    },
+    "summary": "Prepotente formally joins The Royal Court of Princess Donut in Book 5, Chapter 77 and automatically assumes Party Leader.",
+    "evidence": [
+      {
+        "sourceId": "src-fandom-royal-court-p355-f6",
+        "confidence": "confirmed",
+        "locator": {
+          "book": 5,
+          "chapter": 77
+        }
+      },
+      {
+        "sourceId": "src-sparknotes-bk5-end-p355-f6",
+        "confidence": "candidate",
+        "locator": {
+          "book": 5,
+          "chapter": 77
+        }
+      }
+    ],
+    "notificationDelivery": {
+      "delivered": true,
+      "kind": "system",
+      "severity": "info",
+      "title": "Prepotente formally joins The Royal Court of Princess Donut in Book 5, Chapter 77 and automatically assumes Party Leader."
+    }
+  },
+  {
+    "id": "evt-f6-mongo-stowed-carrier",
+    "type": "PetUpdated",
+    "petId": "pet-mongo",
+    "deployment": "stored",
+    "position": {
+      "floor": 6,
+      "book": 5,
+      "chapter": 77
+    },
+    "summary": "Prepotente orders everyone to stow their pets in carriers for immediate descent at the end of Floor 6.",
+    "evidence": [
+      {
+        "sourceId": "src-sparknotes-bk5-end-p355-f6",
+        "confidence": "candidate",
+        "locator": {
+          "book": 5,
+          "chapter": 77
         }
       }
     ]

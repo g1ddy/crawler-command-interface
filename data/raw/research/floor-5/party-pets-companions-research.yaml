@@ -1,0 +1,313 @@
+schemaVersion: crawler-research/v1
+storyId: dcc
+floor: 5
+sources:
+  - id: src-fandom-royal-court
+    kind: wiki
+    trust: corroborating
+    title: Royal Court of Princess Donut | Dungeon Crawler Carl Wiki
+    url: https://dungeon-crawler-carl.fandom.com/wiki/Royal_Court_of_Princess_Donut
+  - id: src-fandom-bk4-summaries
+    kind: wiki
+    trust: corroborating
+    title: Book 4 Chapter Summaries | Dungeon Crawler Carl Wiki
+    url: https://dungeon-crawler-carl.fandom.com/wiki/Book_4_Chapter_Summaries
+  - id: src-parapith-bk4
+    kind: fan-compendium
+    trust: corroborating
+    title: The Gate of the Feral Gods | Parapith Book Summaries
+    url: https://parapith.weebly.com/book-summaries/the-gate-of-the-feral-gods
+  - id: src-booklovers-bk4
+    kind: editorial
+    trust: corroborating
+    title: "Gate of the Feral Gods: Dungeon Crawler Carl 4 | A Book Lover's Digest"
+    url: https://www.abookloversdigest.com/post/gate-of-the-feral-gods-dungeon-crawler-carl-4
+  - id: src-fandom-juice-box
+    kind: wiki
+    trust: corroborating
+    title: Juice Box | Dungeon Crawler Carl Wiki
+    url: https://dungeon-crawler-carl.fandom.com/wiki/Juice_Box
+  - id: src-fandom-mongo
+    kind: wiki
+    trust: corroborating
+    title: Mongo | Dungeon Crawler Carl Wiki
+    url: https://dungeon-crawler-carl.fandom.com/wiki/Mongo
+  - id: src-fandom-clockwork-triplicate
+    kind: wiki
+    trust: corroborating
+    title: Clockwork Triplicate | Dungeon Crawler Carl Wiki
+    url: https://dungeon-crawler-carl.fandom.com/wiki/Clockwork_Triplicate
+  - id: src-fandom-mordecai
+    kind: wiki
+    trust: corroborating
+    title: Mordecai | Dungeon Crawler Carl Wiki
+    url: https://dungeon-crawler-carl.fandom.com/wiki/Mordecai
+  - id: src-fandom-skyfowl
+    kind: wiki
+    trust: corroborating
+    title: Skyfowl | Dungeon Crawler Carl Wiki
+    url: https://dungeon-crawler-carl.fandom.com/wiki/Skyfowl
+  - id: src-fandom-desperado
+    kind: wiki
+    trust: corroborating
+    title: Desperado Club | Dungeon Crawler Carl Wiki
+    url: https://dungeon-crawler-carl.fandom.com/wiki/Desperado_Club
+  - id: src-fandom-samantha
+    kind: wiki
+    trust: corroborating
+    title: Samantha | Dungeon Crawler Carl Wiki
+    url: https://dungeon-crawler-carl.fandom.com/wiki/Samantha
+  - id: src-sfc-lika-head
+    kind: fan-compendium
+    trust: corroborating
+    title: Lika Love Doll Head | Spoiler-Free Carl
+    url: http://www.spoilerfreecarl.com/item/lika-love-doll-head/
+claims:
+  - id: F5-PTY-001
+    domain: party
+    kind: state
+    claim:
+      summary: Formal crawler membership of The Royal Court of Princess Donut remains unchanged across Floor 5.
+      detail: "concept: party-roster | subject: The Royal Court of Princess Donut | classification: formal-party-member | owner: party | witness: carl, donut, katia | book: 4 | chapter: unstated | delivery: timeline-event-only-unestablished | Princess Donut (Party Leader), Carl, and Katia Grim (plus Mongo) remain the sole formal crawler roster throughout Floor 5, though Katia decides near floor's end to form her own protective party on Floor 6."
+    evidence:
+      - sourceId: src-fandom-bk4-summaries
+        locator:
+          book: 4
+        relationship: supports
+        confidence: confirmed
+      - sourceId: src-parapith-bk4
+        locator:
+          book: 4
+        relationship: corroborates
+        confidence: confirmed
+    unknowns:
+      - notification_delivery_unestablished
+  - id: F5-PTY-002
+    domain: party
+    kind: observation
+    claim:
+      summary: Elle McGibbons, Imani, Louis, Firas, Daniel Bautista, and Tserendolgor act as Floor 5 allies outside the Royal Court.
+      detail: "concept: ally-boundary | subject: Elle McGibbons, Imani, Louis, Firas, Daniel Bautista, Tserendolgor | classification: ally-not-party | owner: none | witness: carl, donut | book: 4 | chapter: unstated | delivery: timeline-event-only-unestablished | Elle (water quadrant), Louis and Firas (air quadrant), Imani, Bautista (clearing his own bubble), and Tserendolgor (Bubble 18) collaborate with Carl and Donut on Floor 5 without joining The Royal Court of Princess Donut."
+    evidence:
+      - sourceId: src-parapith-bk4
+        locator:
+          book: 4
+        relationship: supports
+        confidence: confirmed
+      - sourceId: src-fandom-bk4-summaries
+        locator:
+          book: 4
+        relationship: corroborates
+        confidence: confirmed
+    unknowns:
+      - notification_delivery_unestablished
+  - id: F5-PTY-003
+    domain: party
+    kind: observation
+    claim:
+      summary: Juice Box is an allied Changeling NPC on Floor 5, not a formal party member.
+      detail: "concept: ally-boundary | subject: Juice Box | classification: non-pet-companion | owner: none | witness: carl, donut | book: 4 | chapter: unstated | delivery: timeline-event-only-unestablished | Juice Box (Hump Town Changeling NPC) serves as an informant and shelters in the Royal Palace before Carl sends her through a portal to Floor 9 at the end of Floor 5; she is never a formal Royal Court member."
+    evidence:
+      - sourceId: src-fandom-juice-box
+        locator:
+          book: 4
+        relationship: supports
+        confidence: confirmed
+      - sourceId: src-booklovers-bk4
+        locator:
+          book: 4
+        relationship: corroborates
+        confidence: confirmed
+    unknowns:
+      - notification_delivery_unestablished
+  - id: F5-PET-001
+    domain: pet
+    kind: event
+    claim:
+      summary: Mongo reaches Level 29 on Floor 5.
+      detail: "concept: pet-progression | subject: Mongo | classification: bonded-pet | bondHolder: donut | owner: donut | witness: carl, donut | triggeredBy: combat:Floor 5 combat | book: 4 | chapter: unstated | delivery: non-carl-recipient | Mongo advances from his Floor 4 level of 26 to Level 29 on Floor 5."
+    evidence:
+      - sourceId: src-fandom-mongo
+        locator:
+          book: 4
+          section: Fifth Floor
+        relationship: supports
+        confidence: corroborated
+  - id: F5-PET-002
+    domain: pet
+    kind: state
+    claim:
+      summary: Mordecai bans Donut from riding Mongo into battle on Floor 5 until she acquires better armor.
+      detail: "concept: pet-progression | subject: Mongo | classification: bonded-pet | bondHolder: donut | owner: donut | witness: carl, donut, other:Mordecai | book: 4 | chapter: unstated | delivery: timeline-event-only-unestablished | On Floor 5, Mordecai prohibits Donut from riding Mongo into combat until she obtains better armor; Donut instead supports Mongo with the Twinkle Toes speed spell and his second pair of fang caps."
+    evidence:
+      - sourceId: src-fandom-mongo
+        locator:
+          book: 4
+          section: Fifth Floor
+        relationship: supports
+        confidence: corroborated
+    unknowns:
+      - notification_delivery_unestablished
+  - id: F5-PET-003
+    domain: pet
+    kind: event
+    claim:
+      summary: Mongo sustains shrapnel injuries when Clockwork Triplicate copies dispel prematurely against a magic-blocking boss.
+      detail: "concept: pet-progression | subject: Mongo | classification: bonded-pet | bondHolder: donut | owner: donut | witness: carl, donut | triggeredBy: combat:Magic-blocking boss dispel of Clockwork Triplicate | book: 4 | chapter: unstated | delivery: timeline-event-only-unestablished | During a Floor 5 fight against a magic-blocking boss, Donut's Clockwork Triplicate copies of Mongo dispel early and detonate, injuring the real Mongo with shrapnel."
+    evidence:
+      - sourceId: src-fandom-clockwork-triplicate
+        locator:
+          book: 4
+        relationship: supports
+        confidence: corroborated
+    unknowns:
+      - notification_delivery_unestablished
+  - id: F5-PET-004
+    domain: pet
+    kind: event
+    claim:
+      summary: Mongo reaches Level 33 following the battle against Denise, the Feral Goose Mother.
+      detail: "concept: pet-progression | subject: Mongo | classification: bonded-pet | bondHolder: donut | owner: donut | witness: carl, donut | triggeredBy: combat:Denise, the Feral Goose Mother | book: 4 | chapter: unstated | delivery: non-carl-recipient | Mongo ignores Donut's commands to leap at Denise, the Feral Goose Mother, and advances to Level 33 after the fight."
+    evidence:
+      - sourceId: src-fandom-mongo
+        locator:
+          book: 4
+          section: Fifth Floor
+        relationship: supports
+        confidence: corroborated
+    dependencies:
+      - F5-PET-001
+  - id: F5-COMP-001
+    domain: other
+    kind: state
+    claim:
+      summary: Mordecai shifts into a Rock Edge Skyfowl on Floor 5 as Donut's Manager.
+      detail: "concept: companion-manager | subject: Mordecai | classification: manager | owner: donut | witness: carl, donut, katia | triggeredBy: class-benefit:Former Child Actor Manager Benefit and system-rule:floor descent morph | book: 4 | chapter: 1 | delivery: timeline-event-only-unestablished | On Floor 5, Mordecai transforms into a Rock Edge Skyfowl (eagle-headed humanoid in a cleric's body with clipped wings permitting only short flights)."
+    evidence:
+      - sourceId: src-fandom-mordecai
+        locator:
+          book: 4
+          section: Fifth Floor
+        relationship: supports
+        confidence: confirmed
+      - sourceId: src-fandom-skyfowl
+        locator:
+          book: 4
+        relationship: corroborates
+        confidence: confirmed
+      - sourceId: src-parapith-bk4
+        locator:
+          book: 4
+        relationship: corroborates
+        confidence: confirmed
+    unknowns:
+      - notification_delivery_unestablished
+  - id: F5-COMP-002
+    domain: other
+    kind: event
+    claim:
+      summary: Sources conflict on whether Mordecai suffered a 5-day Syndicate liaison hold on Floor 5 or whether Carl and Donut were detained for 5 days by Orren.
+      detail: "concept: companion-manager | subject: Mordecai | classification: manager | owner: donut | witness: carl, donut, katia | triggeredBy: system-rule:Syndicate liaison hold | book: 4 | chapter: 19 | delivery: timeline-event-only-unestablished | The Mordecai wiki reports a 5-day Syndicate liaison hold removing Mordecai on Floor 5, whereas Book 4 Chapter Summaries (Ch. 19) and Desperado Club attribute the 5-day absence to Syndicate liaison Orren detaining Carl and Donut after Administrator Loita's death."
+    evidence:
+      - sourceId: src-fandom-mordecai
+        locator:
+          book: 4
+        relationship: supports
+        confidence: disputed
+        note: Reports Mordecai was removed for 5 days by a Syndicate liaison hold.
+      - sourceId: src-fandom-bk4-summaries
+        locator:
+          book: 4
+          chapter: 19
+        relationship: contradicts
+        confidence: disputed
+        note: Reports Carl and Donut were detained for 5 days in Orren's office while Katia held down the fort.
+      - sourceId: src-fandom-desperado
+        locator:
+          book: 4
+        relationship: contradicts
+        confidence: disputed
+    unknowns:
+      - notification_delivery_unestablished
+  - id: F5-COMP-003
+    domain: other
+    kind: event
+    claim:
+      summary: Carl recovers the crystallized Lika doll head in Ghazi's castle in Book 4, Chapter 21.
+      detail: "concept: companion-manager | subject: Samantha | classification: non-pet-companion | owner: carl | witness: carl, donut, katia | triggeredBy: item:Loot pickup after Mongo shatters statue | book: 4 | chapter: 21 | delivery: delivered-hud-notice | kind: system | severity: info | After Mongo knocks over a crystallized statue in Ghazi's glass castle, Carl picks up the severed head, displaying the tooltip 'Decapitated glass head depicting Lika from Troubadour's Bounty. It's sticky.' before updating to 'Decapitated Lika Jvo Doll Head'."
+    evidence:
+      - sourceId: src-fandom-samantha
+        locator:
+          book: 4
+          chapter: 21
+        relationship: supports
+        confidence: confirmed
+      - sourceId: src-booklovers-bk4
+        locator:
+          book: 4
+        relationship: corroborates
+        confidence: confirmed
+  - id: F5-COMP-004
+    domain: other
+    kind: event
+    claim:
+      summary: The Lika doll head awakens as the Withering Spirit of Psamathe and is renamed Samantha in Book 4, Chapter 24.
+      detail: "concept: companion-manager | subject: Samantha | classification: non-pet-companion | owner: party | witness: carl, donut, katia, other:Mordecai | triggeredBy: item:Crystallization spell break | book: 4 | chapter: 24 | delivery: delivered-hud-notice | kind: system | severity: info | Reverting to soft latex inside the Royal Palace, the head speaks and updates to 'Lika Love Doll Head' inhabited by the Withering Spirit of Psamathe (banished minor deity, 1 HP, indestructible, poison-immune); Carl renames her Samantha."
+    evidence:
+      - sourceId: src-fandom-samantha
+        locator:
+          book: 4
+          chapter: 24
+        relationship: supports
+        confidence: confirmed
+      - sourceId: src-sfc-lika-head
+        locator:
+          book: 4
+          chapter: 24
+        relationship: corroborates
+        confidence: confirmed
+    dependencies:
+      - F5-COMP-003
+  - id: F5-COMP-005
+    domain: other
+    kind: event
+    claim:
+      summary: Donut hires Samantha as the Royal Palace's Trainer (non-crawler NPC staff), unlocking cross-floor travel and party chat.
+      detail: "concept: companion-manager | subject: Samantha | classification: non-pet-companion | owner: donut | witness: carl, donut, other:Mordecai | triggeredBy: system-rule:Personal Space NPC hire menu | book: 4 | chapter: 28 | delivery: non-carl-recipient | On Mordecai's advice (Book 4, Chapters 24 and 28), Donut hires Samantha via the personal space menu as Royal Palace Trainer—explicitly non-crawler staff rather than a dungeon pet or formal party member—allowing her to survive floor collapses and granting party-chat access by Chapter 34."
+    evidence:
+      - sourceId: src-fandom-samantha
+        locator:
+          book: 4
+          chapter: 28
+        relationship: supports
+        confidence: confirmed
+      - sourceId: src-fandom-royal-court
+        locator:
+          book: 4
+        relationship: corroborates
+        confidence: confirmed
+    dependencies:
+      - F5-COMP-004
+  - id: F5-COMP-006
+    domain: other
+    kind: event
+    claim:
+      summary: Carl launches Samantha over 50 km via his Xistera when feral demon Slit hunts her, prompting a multi-armed deity to kill Slit.
+      detail: "concept: companion-manager | subject: Samantha | classification: non-pet-companion | owner: party | witness: carl, donut, other:Juice Box | triggeredBy: item:Enchanted Xistera Extension Slot and combat:Slit pursuit | book: 4 | chapter: 34 | delivery: timeline-event-only-unestablished | When feral demon Slit hunts Samantha in Book 4, Chapter 34, Carl mounts her to his Xistera and launches her over 50 km away, triggering a massive multi-armed deity (whom Samantha claims is her mother) to manifest and tear Slit in half."
+    evidence:
+      - sourceId: src-fandom-samantha
+        locator:
+          book: 4
+          chapter: 34
+        relationship: supports
+        confidence: confirmed
+      - sourceId: src-fandom-bk4-summaries
+        locator:
+          book: 4
+          chapter: 34
+        relationship: corroborates
+        confidence: confirmed
+    dependencies:
+      - F5-COMP-005
+    unknowns:
+      - notification_delivery_unestablished

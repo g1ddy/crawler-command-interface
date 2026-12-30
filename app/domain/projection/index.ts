@@ -43,13 +43,18 @@ import {
   applySkillGranted,
   applySpellGranted,
 } from './magic.ts';
-import { applyPartyFormed } from './party.ts';
+import {
+  applyPartyFormed,
+  applyPartyMemberJoined,
+  applyPartyMemberLeft,
+} from './party.ts';
 import {
   applyPetAcquired,
   applyPetBonded,
   applyPetClassificationChanged,
   applyPetHostilityChanged,
   applyPetItemEquipped,
+  applyPetUpdated,
 } from './pets.ts';
 import { applyQuestUpdated } from './quests.ts';
 import { applyBroadcastUpdated } from './broadcast.ts';
@@ -99,11 +104,14 @@ const eventReducers: Record<ProjectedEventType, EventReducer> = {
   SkillGranted: (state, event) => applySkillGranted(state, event),
   SpellGranted: (state, event) => applySpellGranted(state, event),
   PartyFormed: (state, event) => applyPartyFormed(state, event),
+  PartyMemberJoined: (state, event) => applyPartyMemberJoined(state, event),
+  PartyMemberLeft: (state, event) => applyPartyMemberLeft(state, event),
   PetAcquired: (state, event) => applyPetAcquired(state, event),
   PetHostilityChanged: (state, event) => applyPetHostilityChanged(state, event),
   PetBonded: (state, event) => applyPetBonded(state, event),
   PetClassificationChanged: (state, event) => applyPetClassificationChanged(state, event),
   PetItemEquipped: (state, event, sequence) => applyPetItemEquipped(state, event, sequence),
+  PetUpdated: (state, event) => applyPetUpdated(state, event),
   QuestUpdated: (state, event) => applyQuestUpdated(state, event),
   BroadcastUpdated: (state, event) => applyBroadcastUpdated(state, event),
   ConditionChanged: (state, event, sequence) => applyConditionChanged(state, event, sequence),

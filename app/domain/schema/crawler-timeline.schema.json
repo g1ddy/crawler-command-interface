@@ -2024,7 +2024,10 @@
                     "PetHostilityChanged",
                     "PetBonded",
                     "PetClassificationChanged",
-                    "PetItemEquipped"
+                    "PetItemEquipped",
+                    "PartyMemberJoined",
+                    "PartyMemberLeft",
+                    "PetUpdated"
                   ]
                 },
                 "channel": {
@@ -2349,6 +2352,30 @@
                   "$ref": "#/$defs/id"
                 },
                 "slot": {
+                  "type": "string",
+                  "minLength": 1
+                },
+                "member": {
+                  "type": "object",
+                  "additionalProperties": false,
+                  "required": ["crawlerId", "name", "role"],
+                  "properties": {
+                    "crawlerId": { "$ref": "#/$defs/id" },
+                    "name": { "type": "string", "minLength": 1 },
+                    "role": { "type": "string", "enum": ["leader", "member"] }
+                  }
+                },
+                "promoteToLeader": {
+                  "type": "boolean"
+                },
+                "newLeaderCrawlerId": {
+                  "$ref": "#/$defs/id"
+                },
+                "deployment": {
+                  "type": "string",
+                  "enum": ["active", "contained", "stored", "unknown"]
+                },
+                "conditionStatus": {
                   "type": "string",
                   "minLength": 1
                 },

@@ -1,0 +1,108 @@
+schemaVersion: crawler-research/v1
+storyId: dcc
+floor: 7
+sources:
+  - id: src-fandom-royal-court
+    kind: wiki
+    trust: corroborating
+    title: Royal Court of Princess Donut | Dungeon Crawler Carl Wiki
+    url: https://dungeon-crawler-carl.fandom.com/wiki/Royal_Court_of_Princess_Donut
+  - id: src-fandom-carl-f7
+    kind: wiki
+    trust: corroborating
+    title: Carl/Floor 7 | Dungeon Crawler Carl Wiki
+    url: https://dungeon-crawler-carl.fandom.com/wiki/Carl/Floor_7
+  - id: src-fandom-seventh-floor
+    kind: wiki
+    trust: corroborating
+    title: Seventh Floor | Dungeon Crawler Carl Wiki
+    url: https://dungeon-crawler-carl.fandom.com/wiki/Seventh_Floor
+  - id: src-fandom-mordecai
+    kind: wiki
+    trust: corroborating
+    title: Mordecai | Dungeon Crawler Carl Wiki
+    url: https://dungeon-crawler-carl.fandom.com/wiki/Mordecai
+  - id: src-sparknotes-bk5-end
+    kind: fan-compendium
+    trust: candidate
+    title: The Butcher's Masquerade Chapter Summary (End of Floor 6) | SparkNotes AI
+    url: https://www.sparknotesai.com/books/bda1df1a-1a5a-40b1-a906-3993f3022bdb/chapters/e2853cf5-0ea1-4bea-ad2e-7554adab4fc5
+claims:
+  - id: F7-PTY-001
+    domain: party
+    kind: event
+    claim:
+      summary: Prepotente formally leaves The Royal Court of Princess Donut minutes into Floor 7, reverting Party Leader status to Princess Donut.
+      detail: "concept: party-roster | subject: Prepotente | classification: formal-party-member | owner: party | witness: carl, donut, other:Prepotente | triggeredBy: system-rule:Party departure and leadership reversion | book: 5 | chapter: 77 | delivery: delivered-hud-notice | kind: party | severity: info | Immediately after descending onto Floor 7, Prepotente formally departs The Royal Court of Princess Donut—reverting Party Leader status to Princess Donut—before shattering Floor 7 within roughly ten minutes."
+    evidence:
+      - sourceId: src-fandom-royal-court
+        locator:
+          book: 5
+          chapter: 77
+        relationship: supports
+        confidence: confirmed
+      - sourceId: src-fandom-carl-f7
+        locator:
+          book: 5
+        relationship: corroborates
+        confidence: confirmed
+    unknowns:
+      - verbatim_notice_text_unrecorded
+  - id: F7-PTY-002
+    domain: party
+    kind: event
+    claim:
+      summary: Carl and Princess Donut form a two-member squad with Donut as squad leader before descending to Floor 8.
+      detail: "concept: party-roster | subject: Carl, Princess Donut | classification: formal-party-member | owner: party | witness: carl, donut | triggeredBy: system-rule:Floor 8 squad formation | book: 5 | chapter: unstated | delivery: delivered-hud-notice | kind: party | severity: info | In the Book 5 Epilogue following Floor 7's destruction, Carl and Donut form a two-member squad with Princess Donut as squad leader before descending to Floor 8."
+    evidence:
+      - sourceId: src-fandom-royal-court
+        locator:
+          book: 5
+          section: Epilogue
+        relationship: supports
+        confidence: confirmed
+      - sourceId: src-fandom-carl-f7
+        locator:
+          book: 5
+          section: Epilogue
+        relationship: corroborates
+        confidence: confirmed
+    dependencies:
+      - F7-PTY-001
+    unknowns:
+      - verbatim_notice_text_unrecorded
+  - id: F7-PET-001
+    domain: pet
+    kind: state
+    claim:
+      summary: Mongo remains stowed in his Magical Pet Carrier during Floor 7 with zero recorded level or condition changes.
+      detail: "concept: pet-progression | subject: Mongo | classification: bonded-pet | bondHolder: donut | owner: donut | witness: carl, donut | triggeredBy: item:Magical Pet Carrier | book: 5 | chapter: 77 | delivery: timeline-event-only-unestablished | Because Prepotente destroys Floor 7 within roughly ten minutes before combat or gameplay opens, Mongo remains stowed inside his Magical Pet Carrier with zero recorded level gains, injuries, or condition changes."
+    evidence:
+      - sourceId: src-fandom-seventh-floor
+        locator:
+          book: 5
+        relationship: supports
+        confidence: confirmed
+      - sourceId: src-sparknotes-bk5-end
+        locator:
+          book: 5
+          chapter: 77
+        relationship: corroborates
+        confidence: candidate
+    unknowns:
+      - notification_delivery_unestablished
+  - id: F7-COMP-001
+    domain: other
+    kind: state
+    claim:
+      summary: Mordecai shifts into an armless Slime on Floor 7 for the roughly ten minutes before the floor is destroyed.
+      detail: "concept: companion-manager | subject: Mordecai | classification: manager | owner: donut | witness: carl, donut | triggeredBy: class-benefit:Former Child Actor Manager Benefit and system-rule:floor descent morph | book: 5 | chapter: 77 | delivery: timeline-event-only-unestablished | Upon descent to Floor 7, Mordecai transforms into an armless Slime, holding that form for only the ~10 minutes Floor 7 exists before Prepotente shatters it."
+    evidence:
+      - sourceId: src-fandom-mordecai
+        locator:
+          book: 5
+          section: Seventh Floor
+        relationship: supports
+        confidence: confirmed
+    unknowns:
+      - notification_delivery_unestablished
