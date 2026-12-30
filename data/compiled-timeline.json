@@ -12,7 +12,7 @@
       }
     },
     "createdAt": "2026-09-28T00:55:16.404Z",
-    "updatedAt": "2026-12-29T02:30:56.987Z"
+    "updatedAt": "2026-12-30T01:05:17.733Z"
   },
   "floors": [
     {
@@ -40,7 +40,7 @@
       "book": 2,
       "bookTitle": "Carl's Doomsday Scenario",
       "startSequence": 141,
-      "endSequence": 221
+      "endSequence": 222
     },
     {
       "id": "floor-4",
@@ -48,8 +48,8 @@
       "title": "The Iron Tangle",
       "book": 3,
       "bookTitle": "The Dungeon Anarchist's Cookbook",
-      "startSequence": 222,
-      "endSequence": 243
+      "startSequence": 223,
+      "endSequence": 246
     },
     {
       "id": "floor-5",
@@ -57,8 +57,8 @@
       "title": "The Bubbles",
       "book": 4,
       "bookTitle": "The Gate of the Feral Gods",
-      "startSequence": 244,
-      "endSequence": 263
+      "startSequence": 247,
+      "endSequence": 266
     },
     {
       "id": "floor-6",
@@ -66,8 +66,8 @@
       "title": "The Hunting Grounds",
       "book": 5,
       "bookTitle": "The Butcher's Masquerade",
-      "startSequence": 264,
-      "endSequence": 289
+      "startSequence": 267,
+      "endSequence": 292
     },
     {
       "id": "floor-7",
@@ -75,8 +75,8 @@
       "title": "The Great Race",
       "book": 5,
       "bookTitle": "The Butcher's Masquerade",
-      "startSequence": 290,
-      "endSequence": 296
+      "startSequence": 293,
+      "endSequence": 299
     }
   ],
   "sources": [
@@ -823,6 +823,13 @@
       "trust": "corroborating",
       "title": "The Dungeon Anarchist's Cookbook: Dungeon Crawler Carl 3 | A Book Lover's Digest",
       "url": "https://www.abookloversdigest.com/post/the-dungeon-anarchist-s-cookbook-dungeon-crawler-carl-3"
+    },
+    {
+      "id": "src-fandom-leaderboard-lb-f4",
+      "kind": "wiki",
+      "trust": "corroborating",
+      "title": "Leaderboard | Dungeon Crawler Carl Wiki",
+      "url": "https://dungeon-crawler-carl.fandom.com/wiki/Leaderboard"
     },
     {
       "id": "src-penguin-book4-f5",
@@ -7355,8 +7362,86 @@
       "kind": "dialogue"
     },
     {
-      "id": "evt-f3-fools-who-broke-the-glass-completed",
+      "id": "evt-f3-leaderboard-draft",
       "sequence": 214,
+      "type": "LeaderboardPublished",
+      "position": {
+        "floor": 3,
+        "book": 2
+      },
+      "summary": "Odette displays a tentative leaked draft Top-10 Leaderboard on air ranking Carl #6 (Level 27) and Princess Donut #7 (Level 26).",
+      "evidence": [
+        {
+          "sourceId": "src-fandom-leaderboard",
+          "locator": {
+            "book": 2,
+            "section": "Leaked Draft Leaderboard"
+          },
+          "confidence": "corroborated"
+        }
+      ],
+      "status": "draft",
+      "label": "Odette's Leaked Draft Top-10",
+      "note": "Tentative working copy aired on Odette's Book 2 Epilogue show prior to official Borant publication.",
+      "entries": [
+        {
+          "rank": 1,
+          "crawlerName": "Lucia Mar",
+          "level": 29
+        },
+        {
+          "rank": 2,
+          "crawlerName": "Hekla",
+          "level": 28
+        },
+        {
+          "rank": 3,
+          "crawlerName": "Prepotente",
+          "crawlerId": "crawler-prepotente",
+          "level": 27
+        },
+        {
+          "rank": 4,
+          "crawlerName": "Florin",
+          "level": 24
+        },
+        {
+          "rank": 5,
+          "crawlerName": "Miriam Dom",
+          "level": 27
+        },
+        {
+          "rank": 6,
+          "crawlerName": "Carl",
+          "crawlerId": "crawler-carl",
+          "level": 27
+        },
+        {
+          "rank": 7,
+          "crawlerName": "Princess Donut",
+          "crawlerId": "crawler-donut",
+          "level": 26
+        },
+        {
+          "rank": 8,
+          "crawlerName": "Ifechi",
+          "level": 18
+        },
+        {
+          "rank": 9,
+          "crawlerName": "Li Jun",
+          "level": 25
+        },
+        {
+          "rank": 10,
+          "crawlerName": "Elle McGibbons",
+          "level": 13
+        }
+      ]
+    },
+    {
+      "id": "evt-f3-fools-who-broke-the-glass-completed",
+      "sequence": 215,
       "type": "QuestUpdated",
       "position": {
         "floor": 3,
@@ -7394,7 +7479,7 @@
     },
     {
       "id": "evt-f3-achievement-bandit",
-      "sequence": 215,
+      "sequence": 216,
       "type": "AchievementUnlocked",
       "position": {
         "floor": 3,
@@ -7426,7 +7511,7 @@
     },
     {
       "id": "evt-f3-quest-boxes-upgraded-celestial",
-      "sequence": 216,
+      "sequence": 217,
       "type": "NarrativeEvent",
       "position": {
         "floor": 3,
@@ -7448,7 +7533,7 @@
     },
     {
       "id": "evt-f3-celestial-box-carl-acquired",
-      "sequence": 217,
+      "sequence": 218,
       "type": "NarrativeEvent",
       "position": {
         "floor": 3,
@@ -7466,7 +7551,7 @@
     },
     {
       "id": "evt-f3-celestial-box-quan-ch-acquired",
-      "sequence": 218,
+      "sequence": 219,
       "type": "NarrativeEvent",
       "position": {
         "floor": 3,
@@ -7484,7 +7569,7 @@
     },
     {
       "id": "evt-f3-celestial-box-quan-ch-opened",
-      "sequence": 219,
+      "sequence": 220,
       "type": "NarrativeEvent",
       "position": {
         "floor": 3,
@@ -7502,7 +7587,7 @@
     },
     {
       "id": "evt-f3-celestial-boxes-vetoed",
-      "sequence": 220,
+      "sequence": 221,
       "type": "NarrativeEvent",
       "position": {
         "floor": 3,
@@ -7520,7 +7605,7 @@
     },
     {
       "id": "evt-f3-carl-level-27",
-      "sequence": 221,
+      "sequence": 222,
       "type": "LevelChanged",
       "position": {
         "floor": 3,
@@ -7538,7 +7623,7 @@
     },
     {
       "id": "evt-f4-entered",
-      "sequence": 222,
+      "sequence": 223,
       "type": "NarrativeEvent",
       "position": {
         "floor": 4,
@@ -7590,7 +7675,7 @@
     },
     {
       "id": "evt-f4-katia-party-joined",
-      "sequence": 223,
+      "sequence": 224,
       "type": "PartyMemberJoined",
       "position": {
         "floor": 4,
@@ -7624,7 +7709,7 @@
     },
     {
       "id": "evt-f4-mordecai-grulke",
-      "sequence": 224,
+      "sequence": 225,
       "type": "NarrativeEvent",
       "position": {
         "floor": 4,
@@ -7653,7 +7738,7 @@
     },
     {
       "id": "evt-f4-rule-early-descent-lock",
-      "sequence": 225,
+      "sequence": 226,
       "type": "NarrativeEvent",
       "position": {
         "floor": 4,
@@ -7690,7 +7775,7 @@
     },
     {
       "id": "evt-f4-rule-spirograph-railway",
-      "sequence": 226,
+      "sequence": 227,
       "type": "NarrativeEvent",
       "position": {
         "floor": 4,
@@ -7718,7 +7803,7 @@
     },
     {
       "id": "evt-f4-rule-return-lines",
-      "sequence": 227,
+      "sequence": 228,
       "type": "NarrativeEvent",
       "position": {
         "floor": 4,
@@ -7754,7 +7839,7 @@
     },
     {
       "id": "evt-f4-rule-stairwells-personal-spaces",
-      "sequence": 228,
+      "sequence": 229,
       "type": "NarrativeEvent",
       "position": {
         "floor": 4,
@@ -7795,7 +7880,7 @@
     },
     {
       "id": "evt-f4-spine-001",
-      "sequence": 229,
+      "sequence": 230,
       "type": "NarrativeEvent",
       "position": {
         "floor": 4,
@@ -7824,8 +7909,98 @@
       "kind": "other"
     },
     {
+      "id": "evt-f4-leaderboard-ep16",
+      "sequence": 231,
+      "type": "LeaderboardPublished",
+      "position": {
+        "floor": 4,
+        "book": 3,
+        "chapter": 3
+      },
+      "summary": "Episode 16 publishes the First Official Top-10 Leaderboard, ranking Carl #6 (Level 27, 100,000g bounty) and Princess Donut #7 (Level 26, 100,000g bounty).",
+      "evidence": [
+        {
+          "sourceId": "src-fandom-leaderboard-lb-f4",
+          "locator": {
+            "book": 3,
+            "chapter": 3,
+            "section": "First Official Leaderboard"
+          },
+          "confidence": "confirmed"
+        }
+      ],
+      "status": "official",
+      "label": "Episode 16 · First Official Top-10",
+      "note": "First official Borant Top-10 Leaderboard with Floor 4 bounties; survivors receive 10% of their own bounty upon floor collapse.",
+      "entries": [
+        {
+          "rank": 1,
+          "crawlerName": "Lucia Mar",
+          "level": 30,
+          "bountyGold": 1000000
+        },
+        {
+          "rank": 2,
+          "crawlerName": "Hekla",
+          "level": 28,
+          "bountyGold": 500000
+        },
+        {
+          "rank": 3,
+          "crawlerName": "Prepotente",
+          "crawlerId": "crawler-prepotente",
+          "level": 27,
+          "bountyGold": 400000
+        },
+        {
+          "rank": 4,
+          "crawlerName": "Florin",
+          "level": 24,
+          "bountyGold": 300000
+        },
+        {
+          "rank": 5,
+          "crawlerName": "Miriam Dom",
+          "level": 27,
+          "bountyGold": 200000
+        },
+        {
+          "rank": 6,
+          "crawlerName": "Carl",
+          "crawlerId": "crawler-carl",
+          "level": 27,
+          "bountyGold": 100000
+        },
+        {
+          "rank": 7,
+          "crawlerName": "Princess Donut",
+          "crawlerId": "crawler-donut",
+          "level": 26,
+          "bountyGold": 100000
+        },
+        {
+          "rank": 8,
+          "crawlerName": "Ifechi",
+          "level": 18,
+          "bountyGold": 100000
+        },
+        {
+          "rank": 9,
+          "crawlerName": "Li Jun",
+          "level": 25,
+          "bountyGold": 100000
+        },
+        {
+          "rank": 10,
+          "crawlerName": "Elle McGibbons",
+          "level": 17,
+          "bountyGold": 100000
+        }
+      ]
+    },
+    {
       "id": "evt-f4-mongo-level-14",
-      "sequence": 230,
+      "sequence": 232,
       "type": "PetUpdated",
       "position": {
         "floor": 4,
@@ -7847,7 +8022,7 @@
     },
     {
       "id": "evt-f4-mongo-level-15",
-      "sequence": 231,
+      "sequence": 233,
       "type": "PetUpdated",
       "position": {
         "floor": 4,
@@ -7878,7 +8053,7 @@
     },
     {
       "id": "evt-f4-mongo-saddle-equipped",
-      "sequence": 232,
+      "sequence": 234,
       "type": "PetItemEquipped",
       "position": {
         "floor": 4,
@@ -7907,7 +8082,7 @@
     },
     {
       "id": "evt-f4-royal-palace-merged",
-      "sequence": 233,
+      "sequence": 235,
       "type": "NarrativeEvent",
       "position": {
         "floor": 4,
@@ -7940,7 +8115,7 @@
     },
     {
       "id": "evt-f4-spine-002",
-      "sequence": 234,
+      "sequence": 236,
       "type": "NarrativeEvent",
       "position": {
         "floor": 4,
@@ -7962,7 +8137,7 @@
     },
     {
       "id": "evt-f4-spine-003",
-      "sequence": 235,
+      "sequence": 237,
       "type": "NarrativeEvent",
       "position": {
         "floor": 4,
@@ -7984,7 +8159,7 @@
     },
     {
       "id": "evt-f4-mongo-level-23",
-      "sequence": 236,
+      "sequence": 238,
       "type": "PetUpdated",
       "position": {
         "floor": 4,
@@ -8006,7 +8181,7 @@
     },
     {
       "id": "evt-f4-katia-permanent-member",
-      "sequence": 237,
+      "sequence": 239,
       "type": "NarrativeEvent",
       "position": {
         "floor": 4,
@@ -8035,8 +8210,98 @@
       "kind": "party-changed"
     },
     {
+      "id": "evt-f4-leaderboard-ep21",
+      "sequence": 240,
+      "type": "LeaderboardPublished",
+      "position": {
+        "floor": 4,
+        "book": 3
+      },
+      "summary": "Episode 21 publishes the reshuffled Late-Floor Official Top-10 Leaderboard: Carl climbs to #3 (Level 34, 400,000g), Princess Donut to #4 (Level 32, 300,000g), and Katia Grim debuts at #8 (Level 37, 100,000g).",
+      "evidence": [
+        {
+          "sourceId": "src-fandom-leaderboard-lb-f4",
+          "locator": {
+            "book": 3,
+            "section": "Late-Floor Official Leaderboard"
+          },
+          "confidence": "confirmed"
+        }
+      ],
+      "status": "official",
+      "label": "Episode 21 · Late-Floor Top-10",
+      "note": "Reshuffled following Hekla's death (~3d 3h remaining): Katia Grim and Dmitri & Maxim Popov (tied) debut in the Top 10.",
+      "entries": [
+        {
+          "rank": 1,
+          "crawlerName": "Lucia Mar",
+          "level": 35,
+          "bountyGold": 1000000
+        },
+        {
+          "rank": 2,
+          "crawlerName": "Prepotente",
+          "crawlerId": "crawler-prepotente",
+          "level": 34,
+          "bountyGold": 500000
+        },
+        {
+          "rank": 3,
+          "crawlerName": "Carl",
+          "crawlerId": "crawler-carl",
+          "level": 34,
+          "bountyGold": 400000
+        },
+        {
+          "rank": 4,
+          "crawlerName": "Princess Donut",
+          "crawlerId": "crawler-donut",
+          "level": 32,
+          "bountyGold": 300000
+        },
+        {
+          "rank": 5,
+          "crawlerName": "Quan Ch",
+          "level": 38,
+          "bountyGold": 200000
+        },
+        {
+          "rank": 6,
+          "crawlerName": "Florin",
+          "level": 32,
+          "bountyGold": 100000
+        },
+        {
+          "rank": 7,
+          "crawlerName": "Miriam Dom",
+          "level": 30,
+          "bountyGold": 100000
+        },
+        {
+          "rank": 8,
+          "crawlerName": "Katia Grim",
+          "crawlerId": "crawler-katia",
+          "level": 37,
+          "bountyGold": 100000
+        },
+        {
+          "rank": 9,
+          "crawlerName": "Dmitri & Maxim Popov",
+          "level": 30,
+          "bountyGold": 100000,
+          "tied": true
+        },
+        {
+          "rank": 10,
+          "crawlerName": "Ifechi",
+          "level": 29,
+          "bountyGold": 100000
+        }
+      ]
+    },
+    {
       "id": "evt-f4-self-destruct",
-      "sequence": 238,
+      "sequence": 241,
       "type": "NarrativeEvent",
       "position": {
         "floor": 4,
@@ -8066,7 +8331,7 @@
     },
     {
       "id": "evt-f4-mordecai-chaco-timeout",
-      "sequence": 239,
+      "sequence": 242,
       "type": "NarrativeEvent",
       "position": {
         "floor": 4,
@@ -8109,7 +8374,7 @@
     },
     {
       "id": "evt-f4-mongo-level-26",
-      "sequence": 240,
+      "sequence": 243,
       "type": "PetUpdated",
       "position": {
         "floor": 4,
@@ -8131,7 +8396,7 @@
     },
     {
       "id": "evt-f4-spine-004",
-      "sequence": 241,
+      "sequence": 244,
       "type": "NarrativeEvent",
       "position": {
         "floor": 4,
@@ -8161,7 +8426,7 @@
     },
     {
       "id": "evt-f4-stairwells-unlocked",
-      "sequence": 242,
+      "sequence": 245,
       "type": "NarrativeEvent",
       "position": {
         "floor": 4,
@@ -8198,7 +8463,7 @@
     },
     {
       "id": "evt-f4-descended",
-      "sequence": 243,
+      "sequence": 246,
       "type": "NarrativeEvent",
       "position": {
         "floor": 4,
@@ -8227,7 +8492,7 @@
     },
     {
       "id": "evt-f5-entered",
-      "sequence": 244,
+      "sequence": 247,
       "type": "NarrativeEvent",
       "position": {
         "floor": 5,
@@ -8271,7 +8536,7 @@
     },
     {
       "id": "evt-f5-mordecai-skyfowl",
-      "sequence": 245,
+      "sequence": 248,
       "type": "NarrativeEvent",
       "position": {
         "floor": 5,
@@ -8307,7 +8572,7 @@
     },
     {
       "id": "evt-f5-rule-bubbles",
-      "sequence": 246,
+      "sequence": 249,
       "type": "NarrativeEvent",
       "position": {
         "floor": 5,
@@ -8329,7 +8594,7 @@
     },
     {
       "id": "evt-f5-rule-bounty-multiplier",
-      "sequence": 247,
+      "sequence": 250,
       "type": "NarrativeEvent",
       "position": {
         "floor": 5,
@@ -8357,7 +8622,7 @@
     },
     {
       "id": "evt-f5-spine-001",
-      "sequence": 248,
+      "sequence": 251,
       "type": "NarrativeEvent",
       "position": {
         "floor": 5,
@@ -8385,7 +8650,7 @@
     },
     {
       "id": "evt-f5-rule-gate-feral-gods",
-      "sequence": 249,
+      "sequence": 252,
       "type": "NarrativeEvent",
       "position": {
         "floor": 5,
@@ -8426,7 +8691,7 @@
     },
     {
       "id": "evt-f5-rule-emberus-worship",
-      "sequence": 250,
+      "sequence": 253,
       "type": "NarrativeEvent",
       "position": {
         "floor": 5,
@@ -8454,7 +8719,7 @@
     },
     {
       "id": "evt-f5-spine-002",
-      "sequence": 251,
+      "sequence": 254,
       "type": "NarrativeEvent",
       "position": {
         "floor": 5,
@@ -8476,7 +8741,7 @@
     },
     {
       "id": "evt-f5-mongo-level-29",
-      "sequence": 252,
+      "sequence": 255,
       "type": "PetUpdated",
       "position": {
         "floor": 5,
@@ -8498,7 +8763,7 @@
     },
     {
       "id": "evt-f5-off-dungeon-gap",
-      "sequence": 253,
+      "sequence": 256,
       "type": "NarrativeEvent",
       "position": {
         "floor": 5,
@@ -8520,7 +8785,7 @@
     },
     {
       "id": "evt-f5-samantha-recovered",
-      "sequence": 254,
+      "sequence": 257,
       "type": "NarrativeEvent",
       "position": {
         "floor": 5,
@@ -8555,7 +8820,7 @@
     },
     {
       "id": "evt-f5-spine-003",
-      "sequence": 255,
+      "sequence": 258,
       "type": "NarrativeEvent",
       "position": {
         "floor": 5,
@@ -8584,7 +8849,7 @@
     },
     {
       "id": "evt-f5-samantha-awakened",
-      "sequence": 256,
+      "sequence": 259,
       "type": "NarrativeEvent",
       "position": {
         "floor": 5,
@@ -8620,7 +8885,7 @@
     },
     {
       "id": "evt-f5-samantha-hired-trainer",
-      "sequence": 257,
+      "sequence": 260,
       "type": "NarrativeEvent",
       "position": {
         "floor": 5,
@@ -8649,7 +8914,7 @@
     },
     {
       "id": "evt-f5-mongo-shrapnel-injury",
-      "sequence": 258,
+      "sequence": 261,
       "type": "PetUpdated",
       "position": {
         "floor": 5,
@@ -8670,7 +8935,7 @@
     },
     {
       "id": "evt-f5-mongo-level-33",
-      "sequence": 259,
+      "sequence": 262,
       "type": "PetUpdated",
       "position": {
         "floor": 5,
@@ -8693,7 +8958,7 @@
     },
     {
       "id": "evt-f5-spine-004",
-      "sequence": 260,
+      "sequence": 263,
       "type": "NarrativeEvent",
       "position": {
         "floor": 5,
@@ -8728,7 +8993,7 @@
     },
     {
       "id": "evt-f5-final-crystal",
-      "sequence": 261,
+      "sequence": 264,
       "type": "NarrativeEvent",
       "position": {
         "floor": 5,
@@ -8749,7 +9014,7 @@
     },
     {
       "id": "evt-f5-samantha-launched-slit",
-      "sequence": 262,
+      "sequence": 265,
       "type": "NarrativeEvent",
       "position": {
         "floor": 5,
@@ -8779,7 +9044,7 @@
     },
     {
       "id": "evt-f5-descended",
-      "sequence": 263,
+      "sequence": 266,
       "type": "NarrativeEvent",
       "position": {
         "floor": 5,
@@ -8808,7 +9073,7 @@
     },
     {
       "id": "evt-f6-entered",
-      "sequence": 264,
+      "sequence": 267,
       "type": "NarrativeEvent",
       "position": {
         "floor": 6,
@@ -8852,7 +9117,7 @@
     },
     {
       "id": "evt-f6-mordecai-pocket-kuma",
-      "sequence": 265,
+      "sequence": 268,
       "type": "NarrativeEvent",
       "position": {
         "floor": 6,
@@ -8882,7 +9147,7 @@
     },
     {
       "id": "evt-f6-cretin-mercenaries-hired",
-      "sequence": 266,
+      "sequence": 269,
       "type": "NarrativeEvent",
       "position": {
         "floor": 6,
@@ -8940,7 +9205,7 @@
     },
     {
       "id": "evt-f6-mongo-mates-kiwi",
-      "sequence": 267,
+      "sequence": 270,
       "type": "NarrativeEvent",
       "position": {
         "floor": 6,
@@ -8970,7 +9235,7 @@
     },
     {
       "id": "evt-f6-rule-hunters",
-      "sequence": 268,
+      "sequence": 271,
       "type": "NarrativeEvent",
       "position": {
         "floor": 6,
@@ -9004,7 +9269,7 @@
     },
     {
       "id": "evt-f6-rule-guild-marketplace",
-      "sequence": 269,
+      "sequence": 272,
       "type": "NarrativeEvent",
       "position": {
         "floor": 6,
@@ -9025,7 +9290,7 @@
     },
     {
       "id": "evt-f6-spine-001",
-      "sequence": 270,
+      "sequence": 273,
       "type": "NarrativeEvent",
       "position": {
         "floor": 6,
@@ -9047,7 +9312,7 @@
     },
     {
       "id": "evt-f6-spine-002",
-      "sequence": 271,
+      "sequence": 274,
       "type": "NarrativeEvent",
       "position": {
         "floor": 6,
@@ -9077,7 +9342,7 @@
     },
     {
       "id": "evt-f6-safehome-yolanda-founded",
-      "sequence": 272,
+      "sequence": 275,
       "type": "NarrativeEvent",
       "position": {
         "floor": 6,
@@ -9107,7 +9372,7 @@
     },
     {
       "id": "evt-f6-royal-court-joins-guild",
-      "sequence": 273,
+      "sequence": 276,
       "type": "NarrativeEvent",
       "position": {
         "floor": 6,
@@ -9151,7 +9416,7 @@
     },
     {
       "id": "evt-f6-katia-party-left",
-      "sequence": 274,
+      "sequence": 277,
       "type": "PartyMemberLeft",
       "position": {
         "floor": 6,
@@ -9202,7 +9467,7 @@
     },
     {
       "id": "evt-f6-kiwi-charmed-minion",
-      "sequence": 275,
+      "sequence": 278,
       "type": "NarrativeEvent",
       "position": {
         "floor": 6,
@@ -9222,7 +9487,7 @@
     },
     {
       "id": "evt-f6-creeping-apocalypse",
-      "sequence": 276,
+      "sequence": 279,
       "type": "NarrativeEvent",
       "position": {
         "floor": 6,
@@ -9258,7 +9523,7 @@
     },
     {
       "id": "evt-f6-rule-blood-bar",
-      "sequence": 277,
+      "sequence": 280,
       "type": "NarrativeEvent",
       "position": {
         "floor": 6,
@@ -9294,7 +9559,7 @@
     },
     {
       "id": "evt-f6-spine-003",
-      "sequence": 278,
+      "sequence": 281,
       "type": "NarrativeEvent",
       "position": {
         "floor": 6,
@@ -9324,7 +9589,7 @@
     },
     {
       "id": "evt-f6-rule-masquerade",
-      "sequence": 279,
+      "sequence": 282,
       "type": "NarrativeEvent",
       "position": {
         "floor": 6,
@@ -9352,7 +9617,7 @@
     },
     {
       "id": "evt-f6-masquerade-start",
-      "sequence": 280,
+      "sequence": 283,
       "type": "NarrativeEvent",
       "position": {
         "floor": 6,
@@ -9381,7 +9646,7 @@
     },
     {
       "id": "evt-f6-mongo-level-34",
-      "sequence": 281,
+      "sequence": 284,
       "type": "PetUpdated",
       "position": {
         "floor": 6,
@@ -9412,7 +9677,7 @@
     },
     {
       "id": "evt-f6-ferdinand-charmed-minion",
-      "sequence": 282,
+      "sequence": 285,
       "type": "NarrativeEvent",
       "position": {
         "floor": 6,
@@ -9450,7 +9715,7 @@
     },
     {
       "id": "evt-f6-kiwi-reverted",
-      "sequence": 283,
+      "sequence": 286,
       "type": "NarrativeEvent",
       "position": {
         "floor": 6,
@@ -9492,7 +9757,7 @@
     },
     {
       "id": "evt-f6-katia-crown-sepsis-whore",
-      "sequence": 284,
+      "sequence": 287,
       "type": "NarrativeEvent",
       "position": {
         "floor": 6,
@@ -9533,7 +9798,7 @@
     },
     {
       "id": "evt-f6-samantha-masquerade-flight",
-      "sequence": 285,
+      "sequence": 288,
       "type": "NarrativeEvent",
       "position": {
         "floor": 6,
@@ -9562,7 +9827,7 @@
     },
     {
       "id": "evt-f6-spine-004",
-      "sequence": 286,
+      "sequence": 289,
       "type": "NarrativeEvent",
       "position": {
         "floor": 6,
@@ -9600,7 +9865,7 @@
     },
     {
       "id": "evt-f6-prepotente-party-joined",
-      "sequence": 287,
+      "sequence": 290,
       "type": "PartyMemberJoined",
       "position": {
         "floor": 6,
@@ -9641,7 +9906,7 @@
     },
     {
       "id": "evt-f6-mongo-stowed-carrier",
-      "sequence": 288,
+      "sequence": 291,
       "type": "PetUpdated",
       "position": {
         "floor": 6,
@@ -9664,7 +9929,7 @@
     },
     {
       "id": "evt-f6-descended",
-      "sequence": 289,
+      "sequence": 292,
       "type": "NarrativeEvent",
       "position": {
         "floor": 6,
@@ -9686,7 +9951,7 @@
     },
     {
       "id": "evt-f7-entered",
-      "sequence": 290,
+      "sequence": 293,
       "type": "NarrativeEvent",
       "position": {
         "floor": 7,
@@ -9715,7 +9980,7 @@
     },
     {
       "id": "evt-f7-mordecai-slime",
-      "sequence": 291,
+      "sequence": 294,
       "type": "NarrativeEvent",
       "position": {
         "floor": 7,
@@ -9736,7 +10001,7 @@
     },
     {
       "id": "evt-f7-prepotente-party-left",
-      "sequence": 292,
+      "sequence": 295,
       "type": "PartyMemberLeft",
       "position": {
         "floor": 7,
@@ -9771,7 +10036,7 @@
     },
     {
       "id": "evt-f7-rule-great-race",
-      "sequence": 293,
+      "sequence": 296,
       "type": "NarrativeEvent",
       "position": {
         "floor": 7,
@@ -9799,7 +10064,7 @@
     },
     {
       "id": "evt-f7-rule-prepotente-exploit",
-      "sequence": 294,
+      "sequence": 297,
       "type": "NarrativeEvent",
       "position": {
         "floor": 7,
@@ -9828,7 +10093,7 @@
     },
     {
       "id": "evt-f7-spine-001",
-      "sequence": 295,
+      "sequence": 298,
       "type": "NarrativeEvent",
       "position": {
         "floor": 7,
@@ -9857,7 +10122,7 @@
     },
     {
       "id": "evt-f7-collapsed",
-      "sequence": 296,
+      "sequence": 299,
       "type": "NarrativeEvent",
       "position": {
         "floor": 7,
@@ -10505,7 +10770,7 @@
       "target": "floor-collapse",
       "references": [
         {
-          "sequence": 222,
+          "sequence": 223,
           "remainingSeconds": 864000,
           "activationOffset": 0,
           "evidence": [
@@ -10536,7 +10801,7 @@
           "note": "Fourth Floor opens with a 10-day (864,000s) collapse countdown."
         },
         {
-          "sequence": 238,
+          "sequence": 241,
           "remainingSeconds": 86400,
           "evidence": [
             {
@@ -10559,7 +10824,7 @@
           "note": "At 1 day (86,400s) remaining, management initiates the Floor 4 self-destruct sequence."
         },
         {
-          "sequence": 242,
+          "sequence": 245,
           "remainingSeconds": 21600,
           "evidence": [
             {
@@ -10597,7 +10862,7 @@
       "target": "floor-collapse",
       "references": [
         {
-          "sequence": 244,
+          "sequence": 247,
           "remainingSeconds": 1296000,
           "activationOffset": 0,
           "evidence": [
@@ -10629,7 +10894,7 @@
       "target": "floor-collapse",
       "references": [
         {
-          "sequence": 264,
+          "sequence": 267,
           "remainingSeconds": 1468800,
           "activationOffset": 0,
           "evidence": [
@@ -10662,7 +10927,7 @@
           "note": "Sixth Floor opens with a 17-day (1,468,800s) collapse countdown."
         },
         {
-          "sequence": 280,
+          "sequence": 283,
           "remainingSeconds": 108000,
           "evidence": [
             {
@@ -10692,7 +10957,7 @@
       "target": "floor-collapse",
       "references": [
         {
-          "sequence": 290,
+          "sequence": 293,
           "remainingSeconds": 1728000,
           "activationOffset": 0,
           "evidence": [
@@ -10708,7 +10973,7 @@
           "note": "Seventh Floor opens with a scheduled 20-day (1,728,000s) collapse countdown."
         },
         {
-          "sequence": 296,
+          "sequence": 299,
           "remainingSeconds": 0,
           "evidence": [
             {
@@ -12232,7 +12497,7 @@
           "confidence": "confirmed"
         }
       ],
-      "sequence": 221
+      "sequence": 222
     },
     {
       "id": "obs-countdown-floor-4-collapse-entered",
@@ -12266,7 +12531,7 @@
           }
         }
       ],
-      "sequence": 222
+      "sequence": 223
     },
     {
       "id": "obs-f4-pop-entered",
@@ -12290,7 +12555,7 @@
           "note": "Prints \"Approximately 389,411\" and mislabels the level as \"3rd floor\" (off-by-one book/floor error and transposed final digit)."
         }
       ],
-      "sequence": 222
+      "sequence": 223
     },
     {
       "id": "obs-countdown-floor-4-collapse-self-destruct",
@@ -12316,7 +12581,7 @@
           }
         }
       ],
-      "sequence": 238
+      "sequence": 241
     },
     {
       "id": "obs-countdown-floor-4-collapse-stairwells-unlocked",
@@ -12349,7 +12614,7 @@
           }
         }
       ],
-      "sequence": 242
+      "sequence": 245
     },
     {
       "id": "obs-f4-pop-exited",
@@ -12381,7 +12646,42 @@
           }
         }
       ],
-      "sequence": 243
+      "sequence": 246
+    },
+    {
+      "id": "obs-f4-bc-ep16",
+      "kind": "broadcast-metrics",
+      "leaderboardRank": 6,
+      "bounty": 100000,
+      "evidence": [
+        {
+          "sourceId": "src-fandom-leaderboard-lb-f4",
+          "locator": {
+            "book": 3,
+            "chapter": 3,
+            "section": "First Official Leaderboard"
+          },
+          "confidence": "confirmed"
+        }
+      ],
+      "sequence": 231
+    },
+    {
+      "id": "obs-f4-bc-ep21",
+      "kind": "broadcast-metrics",
+      "leaderboardRank": 3,
+      "bounty": 400000,
+      "evidence": [
+        {
+          "sourceId": "src-fandom-leaderboard-lb-f4",
+          "locator": {
+            "book": 3,
+            "section": "Late-Floor Official Leaderboard"
+          },
+          "confidence": "confirmed"
+        }
+      ],
+      "sequence": 240
     },
     {
       "id": "obs-countdown-floor-5-collapse-entered",
@@ -12408,7 +12708,7 @@
           }
         }
       ],
-      "sequence": 244
+      "sequence": 247
     },
     {
       "id": "obs-f5-pop-entered",
@@ -12432,7 +12732,7 @@
           }
         }
       ],
-      "sequence": 244
+      "sequence": 247
     },
     {
       "id": "obs-f5-pop-exited",
@@ -12464,7 +12764,7 @@
           }
         }
       ],
-      "sequence": 263
+      "sequence": 266
     },
     {
       "id": "obs-countdown-floor-6-collapse-entered",
@@ -12500,7 +12800,7 @@
           "note": "Supplies verbatim tail 'They will be released in 30 hours. Run.'"
         }
       ],
-      "sequence": 264
+      "sequence": 267
     },
     {
       "id": "obs-f6-pop-entered",
@@ -12532,7 +12832,7 @@
           }
         }
       ],
-      "sequence": 264
+      "sequence": 267
     },
     {
       "id": "obs-countdown-floor-6-collapse-masquerade",
@@ -12557,7 +12857,7 @@
           }
         }
       ],
-      "sequence": 280
+      "sequence": 283
     },
     {
       "id": "obs-f6-pop-exited",
@@ -12588,7 +12888,7 @@
           }
         }
       ],
-      "sequence": 289
+      "sequence": 292
     },
     {
       "id": "obs-countdown-floor-7-collapse-entered",
@@ -12607,7 +12907,7 @@
           }
         }
       ],
-      "sequence": 290
+      "sequence": 293
     },
     {
       "id": "obs-f7-pop-entered",
@@ -12631,7 +12931,7 @@
           }
         }
       ],
-      "sequence": 290
+      "sequence": 293
     },
     {
       "id": "obs-countdown-floor-7-collapse-broken",
@@ -12665,7 +12965,7 @@
           }
         }
       ],
-      "sequence": 296
+      "sequence": 299
     },
     {
       "id": "obs-f7-pop-exited",
@@ -12689,7 +12989,7 @@
           }
         }
       ],
-      "sequence": 296
+      "sequence": 299
     }
   ]
 }

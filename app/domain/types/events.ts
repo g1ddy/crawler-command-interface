@@ -465,7 +465,25 @@ export type TimelineEvent =
   | CountdownResumedEvent
   | CountdownPhaseChangedEvent
   | BroadcastUpdatedEvent
+  | LeaderboardPublishedEvent
   | TimelineEventBase;
+
+export interface LeaderboardEntry {
+  rank: number;
+  crawlerName: string;
+  crawlerId?: string;
+  level?: number;
+  bountyGold?: number;
+  tied?: boolean;
+}
+
+export interface LeaderboardPublishedEvent extends TimelineEventBase {
+  type: 'LeaderboardPublished';
+  status: 'draft' | 'official';
+  label: string;
+  entries: LeaderboardEntry[];
+  note?: string;
+}
 
 export interface FloorEventItemRef {
   instanceId: string;
@@ -518,6 +536,7 @@ export const FLOOR_EVENT_TYPES = [
   'CountdownResumed',
   'CountdownPhaseChanged',
   'BroadcastUpdated',
+  'LeaderboardPublished',
 ] as const;
 
 /** Event discriminators accepted by the authored/generated floor contracts. */

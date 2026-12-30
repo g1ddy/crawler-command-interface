@@ -2433,6 +2433,84 @@
       "order": 73
     },
     {
+      "id": "evt-f3-leaderboard-draft",
+      "type": "LeaderboardPublished",
+      "status": "draft",
+      "label": "Odette's Leaked Draft Top-10",
+      "note": "Tentative working copy aired on Odette's Book 2 Epilogue show prior to official Borant publication.",
+      "entries": [
+        {
+          "rank": 1,
+          "crawlerName": "Lucia Mar",
+          "level": 29
+        },
+        {
+          "rank": 2,
+          "crawlerName": "Hekla",
+          "level": 28
+        },
+        {
+          "rank": 3,
+          "crawlerName": "Prepotente",
+          "crawlerId": "crawler-prepotente",
+          "level": 27
+        },
+        {
+          "rank": 4,
+          "crawlerName": "Florin",
+          "level": 24
+        },
+        {
+          "rank": 5,
+          "crawlerName": "Miriam Dom",
+          "level": 27
+        },
+        {
+          "rank": 6,
+          "crawlerName": "Carl",
+          "crawlerId": "crawler-carl",
+          "level": 27
+        },
+        {
+          "rank": 7,
+          "crawlerName": "Princess Donut",
+          "crawlerId": "crawler-donut",
+          "level": 26
+        },
+        {
+          "rank": 8,
+          "crawlerName": "Ifechi",
+          "level": 18
+        },
+        {
+          "rank": 9,
+          "crawlerName": "Li Jun",
+          "level": 25
+        },
+        {
+          "rank": 10,
+          "crawlerName": "Elle McGibbons",
+          "level": 13
+        }
+      ],
+      "position": {
+        "floor": 3,
+        "book": 2
+      },
+      "summary": "Odette displays a tentative leaked draft Top-10 Leaderboard on air ranking Carl #6 (Level 27) and Princess Donut #7 (Level 26).",
+      "evidence": [
+        {
+          "sourceId": "src-fandom-leaderboard",
+          "locator": {
+            "book": 2,
+            "section": "Leaked Draft Leaderboard"
+          },
+          "confidence": "corroborated"
+        }
+      ],
+      "order": 74
+    },
+    {
       "id": "evt-f3-fools-who-broke-the-glass-completed",
       "type": "QuestUpdated",
       "questId": "quest-fools-who-broke-the-glass",
@@ -2468,7 +2546,7 @@
         "severity": "success",
         "title": "Quest Completed: Fools Who Broke the Glass"
       },
-      "order": 74
+      "order": 75
     },
     {
       "id": "evt-f3-achievement-bandit",
@@ -2494,7 +2572,7 @@
         "kind": "achievement",
         "severity": "success"
       },
-      "order": 75
+      "order": 76
     },
     {
       "id": "evt-f3-quest-boxes-upgraded-celestial",
@@ -2516,7 +2594,7 @@
           "confidence": "corroborated"
         }
       ],
-      "order": 76
+      "order": 77
     },
     {
       "id": "evt-f3-celestial-box-carl-acquired",
@@ -2534,7 +2612,7 @@
           "confidence": "corroborated"
         }
       ],
-      "order": 77
+      "order": 78
     },
     {
       "id": "evt-f3-celestial-box-quan-ch-acquired",
@@ -2552,7 +2630,7 @@
           "confidence": "confirmed"
         }
       ],
-      "order": 78
+      "order": 79
     },
     {
       "id": "evt-f3-celestial-box-quan-ch-opened",
@@ -2570,7 +2648,7 @@
           "confidence": "confirmed"
         }
       ],
-      "order": 79
+      "order": 80
     },
     {
       "id": "evt-f3-celestial-boxes-vetoed",
@@ -2588,7 +2666,7 @@
           "confidence": "corroborated"
         }
       ],
-      "order": 80
+      "order": 81
     },
     {
       "id": "evt-f3-carl-level-27",
@@ -2606,7 +2684,7 @@
           "confidence": "confirmed"
         }
       ],
-      "order": 81
+      "order": 82
     }
   ]
 }

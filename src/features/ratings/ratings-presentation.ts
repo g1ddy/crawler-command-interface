@@ -1,4 +1,4 @@
-import type { ProjectedObservationValue } from "../../../app/domain/types";
+import type { LeaderboardSnapshot, Party, ProjectedObservationValue } from "../../../app/domain/types";
 import { deriveEvidencePresentation, type EvidencePresentation } from "../timeline/public.ts";
 
 export type RatingsMetricGroup = "audience" | "engagement" | "patronage" | "ranking" | "bounty";
@@ -26,11 +26,33 @@ export interface RatingsGroupPresentation {
   metrics: RatingsMetricPresentation[];
 }
 
+export interface DerivedLeaderboardRow {
+  rank: number;
+  rankLabel: string;
+  crawlerName: string;
+  crawlerId?: string;
+  levelLabel: string;
+  bountyLabel: string;
+  isCarl: boolean;
+  isPartyMember: boolean;
+}
+
+export interface DerivedLeaderboardPresentation {
+  status: "draft" | "official";
+  statusLabel: "DRAFT" | "OFFICIAL";
+  label: string;
+  publishedAtSequence: number;
+  note?: string;
+  hasBounties: boolean;
+  entries: DerivedLeaderboardRow[];
+}
+
 export interface DerivedRatingsPresentation {
   audienceBadgeLabel: string;
   totalViewersFormatted?: string;
   hasMetrics: boolean;
   groups: RatingsGroupPresentation[];
+  leaderboard?: DerivedLeaderboardPresentation;
 }
 
 const headings: Record<RatingsMetricGroup, string> = {
@@ -47,7 +69,7 @@ const definitions: Array<[string, string, RatingsMetricGroup, (value: number | s
   ["favorites", "Favorites", "engagement", value => value],
   ["patrons", "Patrons", "patronage", value => value],
   ["leaderboardRank", "Floor rank", "ranking", value => `#${value}`],
-  ["bounty", "Bounty", "bounty", value => value],
+  ["bounty", "Bounty", "bounty", value => typeof value === "number" ? `${value.toLocaleString()} g` : value],
 ];
 
 const CORE_RATINGS_KEYS = new Set(["favorites", "patrons"]);
@@ -61,13 +83,50 @@ export function projectRatingsMetrics(observations: Record<string, ProjectedObse
   });
 }
 
+function deriveLeaderboardPresentation(
+  leaderboard: LeaderboardSnapshot | undefined,
+  party: Party | undefined,
+): DerivedLeaderboardPresentation | undefined {
+  if (!leaderboard || leaderboard.entries.length === 0) return undefined;
+
+  const partyIds = new Set((party?.members ?? []).map((member) => member.crawlerId));
+  const hasBounties = leaderboard.entries.some((entry) => typeof entry.bountyGold === "number");
+
+  return {
+    status: leaderboard.status,
+    statusLabel: leaderboard.status === "draft" ? "DRAFT" : "OFFICIAL",
+    label: leaderboard.label,
+    publishedAtSequence: leaderboard.publishedAtSequence,
+    note: leaderboard.note,
+    hasBounties,
+    entries: leaderboard.entries.map((entry) => {
+      const isCarl = entry.crawlerId === "crawler-carl";
+      const isPartyMember = Boolean(entry.crawlerId && partyIds.has(entry.crawlerId));
+      return {
+        rank: entry.rank,
+        rankLabel: entry.tied ? `#${entry.rank} (T)` : `#${entry.rank}`,
+        crawlerName: entry.crawlerName,
+        crawlerId: entry.crawlerId,
+        levelLabel: typeof entry.level === "number" ? `Lvl ${entry.level}` : "—",
+        bountyLabel: typeof entry.bountyGold === "number" ? `${entry.bountyGold.toLocaleString()} g` : "—",
+        isCarl,
+        isPartyMember,
+      };
+    }),
+  };
+}
+
 /** Derives the narrow Ratings surface from the selected temporal observation set. */
 export function deriveRatingsPresentation({
   observations = {},
+  leaderboard,
+  party,
   isLive,
   sequence,
 }: {
   observations?: Record<string, ProjectedObservationValue>;
+  leaderboard?: LeaderboardSnapshot;
+  party?: Party;
   isLive: boolean;
   sequence?: number;
 }): DerivedRatingsPresentation {
@@ -76,9 +135,11 @@ export function deriveRatingsPresentation({
     ? viewers.value.toLocaleString()
     : undefined;
 
-  const hasMetrics = definitions.some(([key]) => Boolean(observations[key]));
+  const derivedLeaderboard = deriveLeaderboardPresentation(leaderboard, party);
+  const hasScalarMetrics = definitions.some(([key]) => Boolean(observations[key]));
+  const hasMetrics = hasScalarMetrics || Boolean(derivedLeaderboard);
 
-  const metrics: RatingsMetricPresentation[] = hasMetrics
+  const metrics: RatingsMetricPresentation[] = hasScalarMetrics
     ? definitions.flatMap<RatingsMetricPresentation>(([key, label, group, format]) => {
         const observation = observations[key];
         if (!observation) {
@@ -113,6 +174,7 @@ export function deriveRatingsPresentation({
     audienceBadgeLabel: isLive ? "LIVE AUDIENCE" : "REPLAY AUDIENCE",
     totalViewersFormatted,
     groups,
+    leaderboard: derivedLeaderboard,
     hasMetrics,
   };
 }

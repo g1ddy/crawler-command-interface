@@ -757,6 +757,7 @@ test("every FLOOR_EVENT_TYPES discriminator is accounted for as either state-pro
     "PetUpdated",
     "QuestUpdated",
     "BroadcastUpdated",
+    "LeaderboardPublished",
     "ConditionChanged",
     "ChatChannelUnlocked",
     "MessageReceived",

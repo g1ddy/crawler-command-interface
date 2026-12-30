@@ -3842,6 +3842,143 @@
           "required": [
             "id",
             "order",
+            "position",
+            "summary",
+            "evidence",
+            "type",
+            "status",
+            "label",
+            "entries"
+          ],
+          "properties": {
+            "id": {
+              "$ref": "#/$defs/eventId"
+            },
+            "order": {
+              "$ref": "#/$defs/positiveInteger"
+            },
+            "position": {
+              "$ref": "#/$defs/position"
+            },
+            "summary": {
+              "type": "string",
+              "minLength": 1
+            },
+            "correlationId": {
+              "$ref": "#/$defs/id"
+            },
+            "causationId": {
+              "$ref": "#/$defs/id"
+            },
+            "evidence": {
+              "type": "array",
+              "minItems": 1,
+              "items": {
+                "$ref": "#/$defs/evidence"
+              }
+            },
+            "notificationDelivery": {
+              "type": "object",
+              "additionalProperties": false,
+              "required": [
+                "delivered",
+                "kind",
+                "severity"
+              ],
+              "properties": {
+                "delivered": {
+                  "const": true
+                },
+                "kind": {
+                  "enum": [
+                    "achievement",
+                    "progression",
+                    "skill",
+                    "quest",
+                    "reward",
+                    "system",
+                    "floor"
+                  ]
+                },
+                "severity": {
+                  "enum": [
+                    "info",
+                    "success",
+                    "warning",
+                    "critical"
+                  ]
+                },
+                "title": {
+                  "type": "string"
+                },
+                "message": {
+                  "type": "string"
+                }
+              }
+            },
+            "type": {
+              "const": "LeaderboardPublished"
+            },
+            "status": {
+              "type": "string",
+              "enum": [
+                "draft",
+                "official"
+              ]
+            },
+            "label": {
+              "type": "string",
+              "minLength": 1
+            },
+            "entries": {
+              "type": "array",
+              "minItems": 1,
+              "items": {
+                "type": "object",
+                "additionalProperties": false,
+                "required": [
+                  "rank",
+                  "crawlerName"
+                ],
+                "properties": {
+                  "rank": {
+                    "type": "integer",
+                    "minimum": 1
+                  },
+                  "crawlerName": {
+                    "type": "string",
+                    "minLength": 1
+                  },
+                  "crawlerId": {
+                    "type": "string",
+                    "minLength": 1
+                  },
+                  "level": {
+                    "type": "integer",
+                    "minimum": 1
+                  },
+                  "bountyGold": {
+                    "type": "integer",
+                    "minimum": 0
+                  },
+                  "tied": {
+                    "type": "boolean"
+                  }
+                }
+              }
+            },
+            "note": {
+              "type": "string",
+              "minLength": 1
+            }
+          }
+        },
+        {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "id",
+            "order",
             "type",
             "position",
             "summary",

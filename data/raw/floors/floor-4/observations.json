@@ -147,5 +147,40 @@
         }
       }
     ]
+  },
+  {
+    "id": "obs-f4-bc-ep16",
+    "kind": "broadcast-metrics",
+    "eventId": "evt-f4-leaderboard-ep16",
+    "leaderboardRank": 6,
+    "bounty": 100000,
+    "evidence": [
+      {
+        "sourceId": "src-fandom-leaderboard-lb-f4",
+        "locator": {
+          "book": 3,
+          "chapter": 3,
+          "section": "First Official Leaderboard"
+        },
+        "confidence": "confirmed"
+      }
+    ]
+  },
+  {
+    "id": "obs-f4-bc-ep21",
+    "kind": "broadcast-metrics",
+    "eventId": "evt-f4-leaderboard-ep21",
+    "leaderboardRank": 3,
+    "bounty": 400000,
+    "evidence": [
+      {
+        "sourceId": "src-fandom-leaderboard-lb-f4",
+        "locator": {
+          "book": 3,
+          "section": "Late-Floor Official Leaderboard"
+        },
+        "confidence": "confirmed"
+      }
+    ]
   }
 ]

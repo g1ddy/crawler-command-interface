@@ -1745,6 +1745,83 @@
     ]
   },
   {
+    "id": "evt-f3-leaderboard-draft",
+    "type": "LeaderboardPublished",
+    "status": "draft",
+    "label": "Odette's Leaked Draft Top-10",
+    "note": "Tentative working copy aired on Odette's Book 2 Epilogue show prior to official Borant publication.",
+    "entries": [
+      {
+        "rank": 1,
+        "crawlerName": "Lucia Mar",
+        "level": 29
+      },
+      {
+        "rank": 2,
+        "crawlerName": "Hekla",
+        "level": 28
+      },
+      {
+        "rank": 3,
+        "crawlerName": "Prepotente",
+        "crawlerId": "crawler-prepotente",
+        "level": 27
+      },
+      {
+        "rank": 4,
+        "crawlerName": "Florin",
+        "level": 24
+      },
+      {
+        "rank": 5,
+        "crawlerName": "Miriam Dom",
+        "level": 27
+      },
+      {
+        "rank": 6,
+        "crawlerName": "Carl",
+        "crawlerId": "crawler-carl",
+        "level": 27
+      },
+      {
+        "rank": 7,
+        "crawlerName": "Princess Donut",
+        "crawlerId": "crawler-donut",
+        "level": 26
+      },
+      {
+        "rank": 8,
+        "crawlerName": "Ifechi",
+        "level": 18
+      },
+      {
+        "rank": 9,
+        "crawlerName": "Li Jun",
+        "level": 25
+      },
+      {
+        "rank": 10,
+        "crawlerName": "Elle McGibbons",
+        "level": 13
+      }
+    ],
+    "position": {
+      "floor": 3,
+      "book": 2
+    },
+    "summary": "Odette displays a tentative leaked draft Top-10 Leaderboard on air ranking Carl #6 (Level 27) and Princess Donut #7 (Level 26).",
+    "evidence": [
+      {
+        "sourceId": "src-fandom-leaderboard",
+        "locator": {
+          "book": 2,
+          "section": "Leaked Draft Leaderboard"
+        },
+        "confidence": "corroborated"
+      }
+    ]
+  },
+  {
     "id": "evt-f3-fools-who-broke-the-glass-completed",
     "type": "QuestUpdated",
     "questId": "quest-fools-who-broke-the-glass",

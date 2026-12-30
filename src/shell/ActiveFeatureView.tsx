@@ -50,8 +50,14 @@ export function ActiveFeatureView({ view, state, observations, projectedNotifica
     [events, sequence, state.inventory],
   );
   const ratings = useMemo(
-    () => deriveRatingsPresentation({ observations: observations.broadcast, isLive, sequence }),
-    [observations.broadcast, isLive, sequence],
+    () => deriveRatingsPresentation({
+      observations: observations.broadcast,
+      leaderboard: state.leaderboard,
+      party: state.party,
+      isLive,
+      sequence,
+    }),
+    [observations.broadcast, state.leaderboard, state.party, isLive, sequence],
   );
   const party = useMemo(() => derivePartyPresentation({ party: state.party }), [state.party]);
   const pet = useMemo(
