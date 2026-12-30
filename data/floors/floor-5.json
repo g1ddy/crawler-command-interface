@@ -197,6 +197,97 @@
       "trust": "corroborating",
       "title": "Lika Love Doll Head | Spoiler-Free Carl",
       "url": "http://www.spoilerfreecarl.com/item/lika-love-doll-head/"
+    },
+    {
+      "id": "src-fandom-skills",
+      "kind": "wiki",
+      "trust": "corroborating",
+      "title": "Skills",
+      "url": "https://dungeon-crawler-carl.fandom.com/wiki/Skills"
+    },
+    {
+      "id": "src-fandom-donut",
+      "kind": "wiki",
+      "trust": "corroborating",
+      "title": "Donut",
+      "url": "https://dungeon-crawler-carl.fandom.com/wiki/Donut"
+    },
+    {
+      "id": "src-fandom-katia",
+      "kind": "wiki",
+      "trust": "corroborating",
+      "title": "Katia Grim",
+      "url": "https://dungeon-crawler-carl.fandom.com/wiki/Katia_Grim"
+    },
+    {
+      "id": "src-fandom-explosives-handling",
+      "kind": "wiki",
+      "trust": "corroborating",
+      "title": "Explosives Handling Skill",
+      "url": "https://dungeon-crawler-carl.fandom.com/wiki/Explosives_Handling_Skill"
+    },
+    {
+      "id": "src-fandom-emberus",
+      "kind": "wiki",
+      "trust": "corroborating",
+      "title": "Emberus",
+      "url": "https://dungeon-crawler-carl.fandom.com/wiki/Emberus"
+    },
+    {
+      "id": "src-fandom-astral-paw",
+      "kind": "wiki",
+      "trust": "corroborating",
+      "title": "Astral Paw Spell",
+      "url": "https://dungeon-crawler-carl.fandom.com/wiki/Astral_Paw_Spell"
+    },
+    {
+      "id": "src-fandom-book-club",
+      "kind": "wiki",
+      "trust": "corroborating",
+      "title": "Dungeon Book of the Floor Club",
+      "url": "https://dungeon-crawler-carl.fandom.com/wiki/Dungeon_Book_of_the_Floor_Club"
+    },
+    {
+      "id": "src-fandom-wall-of-fire",
+      "kind": "wiki",
+      "trust": "corroborating",
+      "title": "Wall of Fire Spell",
+      "url": "https://dungeon-crawler-carl.fandom.com/wiki/Wall_of_Fire_Spell"
+    },
+    {
+      "id": "src-fandom-hole",
+      "kind": "wiki",
+      "trust": "corroborating",
+      "title": "Hole Spell",
+      "url": "https://dungeon-crawler-carl.fandom.com/wiki/Hole_Spell"
+    },
+    {
+      "id": "src-fandom-protective-shell",
+      "kind": "wiki",
+      "trust": "corroborating",
+      "title": "Protective Shell Spell",
+      "url": "https://dungeon-crawler-carl.fandom.com/wiki/Protective_Shell_Spell"
+    },
+    {
+      "id": "src-fandom-hanzo",
+      "kind": "wiki",
+      "trust": "candidate",
+      "title": "Hanzo Spell",
+      "url": "https://dungeon-crawler-carl.fandom.com/wiki/Hanzo_Spell"
+    },
+    {
+      "id": "src-fandom-surefire",
+      "kind": "wiki",
+      "trust": "corroborating",
+      "title": "Surefire",
+      "url": "https://dungeon-crawler-carl.fandom.com/wiki/Surefire"
+    },
+    {
+      "id": "src-fandom-cookbook",
+      "kind": "wiki",
+      "trust": "corroborating",
+      "title": "Dungeon Anarchist's Cookbook (Item)",
+      "url": "https://dungeon-crawler-carl.fandom.com/wiki/Dungeon_Anarchist%27s_Cookbook_(Item)"
     }
   ],
   "catalog": {
@@ -368,6 +459,83 @@
       "order": 4
     },
     {
+      "id": "evt-f5-crafting-surefire",
+      "type": "NarrativeEvent",
+      "kind": "other",
+      "position": {
+        "floor": 5,
+        "book": 4,
+        "chapter": 2
+      },
+      "summary": "Carl crafts Surefire waterproofing gel using Dungeon Anarchist’s Cookbook knowledge so his fuses and explosives ignite reliably inside Floor 5’s flooded zones.",
+      "evidence": [
+        {
+          "sourceId": "src-fandom-surefire",
+          "confidence": "confirmed",
+          "locator": {
+            "book": 4,
+            "chapter": 2
+          }
+        },
+        {
+          "sourceId": "src-parapith-bk4-p355-f5",
+          "confidence": "confirmed",
+          "locator": {
+            "book": 4,
+            "chapter": 2
+          }
+        }
+      ],
+      "order": 5
+    },
+    {
+      "id": "evt-f5-spell-donut-astral-paw",
+      "type": "SpellGranted",
+      "spell": {
+        "spellId": "spell-astral-paw",
+        "name": "Astral Paw",
+        "owner": "donut",
+        "abilityKind": "spell",
+        "acquisitionSource": {
+          "kind": "dungeon-book",
+          "name": "Floor 5 Dungeon Book of the Floor Club"
+        },
+        "description": "Summons a giant spectral cat paw to swat, crush, or knock back targets at range."
+      },
+      "position": {
+        "floor": 5,
+        "book": 4,
+        "chapter": 5
+      },
+      "summary": "Princess Donut permanently learns the Astral Paw spell on Floor 5 via her Dungeon Book of the Floor Club tome.",
+      "notificationDelivery": {
+        "delivered": true,
+        "kind": "skill",
+        "severity": "success",
+        "title": "New Spell Learned: Astral Paw",
+        "message": "Princess Donut permanently learned Astral Paw on Floor 5."
+      },
+      "evidence": [
+        {
+          "sourceId": "src-fandom-astral-paw",
+          "confidence": "confirmed",
+          "locator": {
+            "book": 4,
+            "chapter": 5
+          }
+        },
+        {
+          "sourceId": "src-fandom-book-club",
+          "confidence": "confirmed",
+          "locator": {
+            "book": 4,
+            "chapter": 5
+          }
+        }
+      ],
+      "order": 6
+    },
+    {
       "id": "evt-f5-spine-001",
       "type": "NarrativeEvent",
       "kind": "other",
@@ -393,7 +561,7 @@
         "severity": "success",
         "title": "In Book 4 Chapters 1–10, Carl's party meets Juice Box, completes the second sponsorship round, defeats Ruckus, and learns Chris liberated the Water Quadrant."
       },
-      "order": 5
+      "order": 7
     },
     {
       "id": "evt-f5-rule-gate-feral-gods",
@@ -434,7 +602,7 @@
         "severity": "info",
         "title": "The three-part Gate of the Feral Gods tears a one-way portal through the Nothing, unleashing a feral god, and is exploited by Carl and Katia to flood Floor 9's Larracos."
       },
-      "order": 6
+      "order": 8
     },
     {
       "id": "evt-f5-rule-emberus-worship",
@@ -462,7 +630,69 @@
           }
         }
       ],
-      "order": 7
+      "order": 9
+    },
+    {
+      "id": "evt-f5-spell-donut-wall-of-fire",
+      "type": "SpellGranted",
+      "spell": {
+        "spellId": "spell-wall-of-fire",
+        "name": "Wall of Fire",
+        "owner": "donut",
+        "abilityKind": "spell",
+        "acquisitionSource": {
+          "kind": "crawler-menu",
+          "name": "Floor 5 Spell Progression"
+        },
+        "description": "Raises a blazing barrier of fire across the battlefield to block and incinerate advancing enemies."
+      },
+      "position": {
+        "floor": 5,
+        "book": 4,
+        "chapter": 10
+      },
+      "summary": "Princess Donut unlocks and deploys the Wall of Fire spell on Floor 5.",
+      "evidence": [
+        {
+          "sourceId": "src-fandom-wall-of-fire",
+          "confidence": "corroborated",
+          "locator": {
+            "book": 4,
+            "chapter": 10
+          }
+        }
+      ],
+      "order": 10
+    },
+    {
+      "id": "evt-f5-crafting-coffee-shop-author-kit",
+      "type": "NarrativeEvent",
+      "kind": "other",
+      "position": {
+        "floor": 5,
+        "book": 4,
+        "chapter": 13
+      },
+      "summary": "Carl acquires the Coffee Shop Author Kit on Floor 5, enabling him to write new entries and tactical diagrams into the Dungeon Anarchist’s Cookbook.",
+      "evidence": [
+        {
+          "sourceId": "src-fandom-cookbook",
+          "confidence": "confirmed",
+          "locator": {
+            "book": 4,
+            "chapter": 13
+          }
+        },
+        {
+          "sourceId": "src-fandom-bk4-summaries-p355-f5",
+          "confidence": "confirmed",
+          "locator": {
+            "book": 4,
+            "chapter": 13
+          }
+        }
+      ],
+      "order": 11
     },
     {
       "id": "evt-f5-spine-002",
@@ -484,7 +714,7 @@
           }
         }
       ],
-      "order": 8
+      "order": 12
     },
     {
       "id": "evt-f5-mongo-level-29",
@@ -506,7 +736,45 @@
           }
         }
       ],
-      "order": 9
+      "order": 13
+    },
+    {
+      "id": "evt-f5-crafting-robot-donut-trap",
+      "type": "NarrativeEvent",
+      "kind": "other",
+      "position": {
+        "floor": 5,
+        "book": 4,
+        "chapter": 18
+      },
+      "summary": "Carl fabricates an explosive Robot Donut decoy trap on Floor 5 using Cookbook engineering and Explosives Handling.",
+      "evidence": [
+        {
+          "sourceId": "src-fandom-cookbook",
+          "confidence": "confirmed",
+          "locator": {
+            "book": 4,
+            "chapter": 18
+          }
+        },
+        {
+          "sourceId": "src-fandom-explosives-handling",
+          "confidence": "confirmed",
+          "locator": {
+            "book": 4,
+            "chapter": 18
+          }
+        },
+        {
+          "sourceId": "src-fandom-bk4-summaries-p355-f5",
+          "confidence": "confirmed",
+          "locator": {
+            "book": 4,
+            "chapter": 18
+          }
+        }
+      ],
+      "order": 14
     },
     {
       "id": "evt-f5-off-dungeon-gap",
@@ -528,7 +796,7 @@
           }
         }
       ],
-      "order": 10
+      "order": 15
     },
     {
       "id": "evt-f5-samantha-recovered",
@@ -563,7 +831,7 @@
         "severity": "info",
         "title": "Carl recovers the crystallized Lika doll head in Ghazi's castle in Book 4, Chapter 21."
       },
-      "order": 11
+      "order": 16
     },
     {
       "id": "evt-f5-spine-003",
@@ -592,7 +860,7 @@
           }
         }
       ],
-      "order": 12
+      "order": 17
     },
     {
       "id": "evt-f5-samantha-awakened",
@@ -628,7 +896,37 @@
         "severity": "info",
         "title": "The Lika doll head awakens as the Withering Spirit of Psamathe and is renamed Samantha in Book 4, Chapter 24."
       },
-      "order": 13
+      "order": 18
+    },
+    {
+      "id": "evt-f5-katia-hanzo-spell",
+      "type": "NarrativeEvent",
+      "kind": "other",
+      "position": {
+        "floor": 5,
+        "book": 4,
+        "chapter": 25
+      },
+      "summary": "Katia Grim acquires and uses the Hanzo spell on Floor 5 to sharpen and reinforce her morphed metal blades.",
+      "evidence": [
+        {
+          "sourceId": "src-fandom-hanzo",
+          "confidence": "corroborated",
+          "locator": {
+            "book": 4,
+            "chapter": 25
+          }
+        },
+        {
+          "sourceId": "src-fandom-katia",
+          "confidence": "corroborated",
+          "locator": {
+            "book": 4,
+            "chapter": 25
+          }
+        }
+      ],
+      "order": 19
     },
     {
       "id": "evt-f5-samantha-hired-trainer",
@@ -657,7 +955,7 @@
           }
         }
       ],
-      "order": 14
+      "order": 20
     },
     {
       "id": "evt-f5-mongo-shrapnel-injury",
@@ -678,7 +976,7 @@
           }
         }
       ],
-      "order": 15
+      "order": 21
     },
     {
       "id": "evt-f5-mongo-level-33",
@@ -701,7 +999,57 @@
           }
         }
       ],
-      "order": 16
+      "order": 22
+    },
+    {
+      "id": "evt-f5-skill-carl-emberus-worship",
+      "type": "SkillGranted",
+      "skillId": "skill-emberus-worship",
+      "name": "Emberus Worship (Acolyte)",
+      "owner": "carl",
+      "rank": "Acolyte",
+      "category": "passive",
+      "description": "Clerical deity worship skill granted when Carl pledges acolyte service to Emberus on Floor 5.",
+      "position": {
+        "floor": 5,
+        "book": 4,
+        "chapter": 31
+      },
+      "summary": "Carl unlocks Emberus Worship (Acolyte) on Floor 5 after entering clerical service to the fire god Emberus.",
+      "notificationDelivery": {
+        "delivered": true,
+        "kind": "skill",
+        "severity": "warning",
+        "title": "Deity Skill Granted: Emberus Worship (Acolyte)",
+        "message": "Carl gained Emberus Worship (Acolyte) with clerical boons and obligations."
+      },
+      "evidence": [
+        {
+          "sourceId": "src-fandom-emberus",
+          "confidence": "confirmed",
+          "locator": {
+            "book": 4,
+            "chapter": 31
+          }
+        },
+        {
+          "sourceId": "src-fandom-bk4-summaries-p355-f5",
+          "confidence": "confirmed",
+          "locator": {
+            "book": 4,
+            "chapter": 31
+          }
+        },
+        {
+          "sourceId": "src-fandom-carl-f5",
+          "confidence": "confirmed",
+          "locator": {
+            "book": 4,
+            "chapter": 31
+          }
+        }
+      ],
+      "order": 23
     },
     {
       "id": "evt-f5-spine-004",
@@ -736,7 +1084,7 @@
           }
         }
       ],
-      "order": 17
+      "order": 24
     },
     {
       "id": "evt-f5-final-crystal",
@@ -757,7 +1105,7 @@
           }
         }
       ],
-      "order": 18
+      "order": 25
     },
     {
       "id": "evt-f5-samantha-launched-slit",
@@ -787,7 +1135,55 @@
           }
         }
       ],
-      "order": 19
+      "order": 26
+    },
+    {
+      "id": "evt-f5-skill-carl-sticky-feet",
+      "type": "SkillGranted",
+      "skillId": "skill-sticky-feet-benefit",
+      "name": "Sticky Feet Benefit",
+      "owner": "carl",
+      "category": "passive",
+      "description": "Passive traction and adhesion benefit granted by Carl’s Floor 5 toe ring equipment.",
+      "position": {
+        "floor": 5,
+        "book": 4
+      },
+      "summary": "Carl gains the Sticky Feet Benefit passive on Floor 5.",
+      "evidence": [
+        {
+          "sourceId": "src-fandom-carl-f5",
+          "confidence": "corroborated",
+          "locator": {
+            "book": 4
+          }
+        }
+      ],
+      "order": 27
+    },
+    {
+      "id": "evt-f5-skill-carl-super-spreader",
+      "type": "SkillGranted",
+      "skillId": "skill-super-spreader-benefit",
+      "name": "Super Spreader Benefit",
+      "owner": "carl",
+      "category": "passive",
+      "description": "Passive contagion benefit granted by the Toe Ring of the Leprous Bandit on Floor 5.",
+      "position": {
+        "floor": 5,
+        "book": 4
+      },
+      "summary": "Carl gains the Super Spreader Benefit passive from the Toe Ring of the Leprous Bandit on Floor 5.",
+      "evidence": [
+        {
+          "sourceId": "src-fandom-carl-f5",
+          "confidence": "corroborated",
+          "locator": {
+            "book": 4
+          }
+        }
+      ],
+      "order": 28
     },
     {
       "id": "evt-f5-descended",
@@ -816,7 +1212,7 @@
           }
         }
       ],
-      "order": 20
+      "order": 29
     }
   ]
 }

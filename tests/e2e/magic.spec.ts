@@ -65,7 +65,7 @@ test("MAGIC enters at first spell grant, defaults to CARL with party switcher an
   await magicTab.click();
 
   const filterButtons = magicRegion.getByRole("group", { name: "Filter spells by owner" }).getByRole("button");
-  await expect(filterButtons).toHaveText(["CARL (3)", "DONUT (3)", "ALL (6)"]);
+  await expect(filterButtons).toHaveText(["CARL (3)", "DONUT (11)", "ALL (14)"]);
   await expect(filterButtons.nth(0)).toHaveAttribute("aria-pressed", "true");
 
   // Select Wisp Armor in Carl's library and inspect it in Spell Inspector
@@ -74,8 +74,8 @@ test("MAGIC enters at first spell grant, defaults to CARL with party switcher an
   await expect(magicRegion).toContainText("Tome of Wisp Armor");
   await expect(magicRegion).toContainText("Unstated");
 
-  // Switch to ALL to confirm all 6 authored spells are visible
-  await magicRegion.getByRole("button", { name: "ALL (6)" }).click();
+  // Switch to ALL to confirm authored Floors 1-7 spells are visible
+  await magicRegion.getByRole("button", { name: "ALL (14)" }).click();
   for (const spellName of [
     "Basic healing spell",
     "Puddle Jumper",
@@ -83,6 +83,10 @@ test("MAGIC enters at first spell grant, defaults to CARL with party switcher an
     "Second Chance",
     "Clockwork Triplicate",
     "Wisp Armor",
+    "Hole",
+    "Astral Paw",
+    "Laundry Day",
+    "All Eyes on Me",
   ]) {
     await expect(magicRegion).toContainText(spellName);
   }
@@ -101,14 +105,16 @@ test("SKILLS matches standardized Carl-default Library + Inspector layout withou
 
   // Carl-default tab order: CARL | DONUT | ALL
   const filterButtons = skillsRegion.getByRole("group", { name: "Filter skills by owner" }).getByRole("button");
-  await expect(filterButtons).toHaveText(["CARL (3)", "DONUT (1)", "ALL (4)"]);
+  await expect(filterButtons).toHaveText(["CARL (9)", "DONUT (7)", "ALL (16)"]);
   await expect(filterButtons.nth(0)).toHaveAttribute("aria-pressed", "true");
   await expect(skillsRegion).toContainText("Find Trap");
+  await expect(skillsRegion).toContainText("Explosives Handling");
   await expect(skillsRegion).not.toContainText("Scutelliphily");
 
-  // Switch to DONUT to view Donut's skill
-  await skillsRegion.getByRole("button", { name: "DONUT (1)" }).click();
+  // Switch to DONUT to view Donut's skills across Floors 1-7
+  await skillsRegion.getByRole("button", { name: "DONUT (7)" }).click();
   await expect(skillsRegion).toContainText("Scutelliphily");
+  await expect(skillsRegion).toContainText("Spit Poison");
 
   // Non-canon hotlist slot assignment buttons and empty category sidebar are gone
   await expect(skillsRegion.getByRole("button", { name: /Assign to hotlist slot/i })).toHaveCount(0);

@@ -264,5 +264,166 @@
     "trust": "corroborating",
     "title": "Samantha | Dungeon Crawler Carl Wiki",
     "url": "https://dungeon-crawler-carl.fandom.com/wiki/Samantha"
+  },
+  {
+    "id": "src-fandom-skills",
+    "kind": "wiki",
+    "trust": "corroborating",
+    "title": "Skills",
+    "url": "https://dungeon-crawler-carl.fandom.com/wiki/Skills"
+  },
+  {
+    "id": "src-fandom-magic",
+    "kind": "wiki",
+    "trust": "corroborating",
+    "title": "Magic & Spells",
+    "url": "https://dungeon-crawler-carl.fandom.com/wiki/Magic_%26_Spells"
+  },
+  {
+    "id": "src-fandom-carl",
+    "kind": "wiki",
+    "trust": "corroborating",
+    "title": "Carl",
+    "url": "https://dungeon-crawler-carl.fandom.com/wiki/Carl"
+  },
+  {
+    "id": "src-fandom-donut",
+    "kind": "wiki",
+    "trust": "corroborating",
+    "title": "Donut",
+    "url": "https://dungeon-crawler-carl.fandom.com/wiki/Donut"
+  },
+  {
+    "id": "src-fandom-compensated-anarchist",
+    "kind": "wiki",
+    "trust": "corroborating",
+    "title": "Compensated Anarchist Class",
+    "url": "https://dungeon-crawler-carl.fandom.com/wiki/Compensated_Anarchist_Class"
+  },
+  {
+    "id": "src-fandom-explosives-handling",
+    "kind": "wiki",
+    "trust": "corroborating",
+    "title": "Explosives Handling Skill",
+    "url": "https://dungeon-crawler-carl.fandom.com/wiki/Explosives_Handling_Skill"
+  },
+  {
+    "id": "src-fandom-sappers-table",
+    "kind": "wiki",
+    "trust": "corroborating",
+    "title": "Sapper's Table",
+    "url": "https://dungeon-crawler-carl.fandom.com/wiki/Sapper%27s_Table"
+  },
+  {
+    "id": "src-fandom-bomb-patch",
+    "kind": "wiki",
+    "trust": "corroborating",
+    "title": "Bomb Upgrade Patch",
+    "url": "https://dungeon-crawler-carl.fandom.com/wiki/Bomb_Upgrade_Patch"
+  },
+  {
+    "id": "src-fandom-cockroach",
+    "kind": "wiki",
+    "trust": "corroborating",
+    "title": "Cockroach Skill",
+    "url": "https://dungeon-crawler-carl.fandom.com/wiki/Cockroach_Skill"
+  },
+  {
+    "id": "src-fandom-monster-truck",
+    "kind": "wiki",
+    "trust": "corroborating",
+    "title": "Monster Truck Driver Class",
+    "url": "https://dungeon-crawler-carl.fandom.com/wiki/Monster_Truck_Driver_Class"
+  },
+  {
+    "id": "src-fandom-steely-skin",
+    "kind": "wiki",
+    "trust": "corroborating",
+    "title": "Steely Skin Skill",
+    "url": "https://dungeon-crawler-carl.fandom.com/wiki/Steely_Skin_Skill"
+  },
+  {
+    "id": "src-fandom-find-crawler",
+    "kind": "wiki",
+    "trust": "corroborating",
+    "title": "Find Crawler Skill",
+    "url": "https://dungeon-crawler-carl.fandom.com/wiki/Find_Crawler_Skill"
+  },
+  {
+    "id": "src-fandom-standing-ovation",
+    "kind": "wiki",
+    "trust": "candidate",
+    "title": "Standing Ovation",
+    "url": "https://dungeon-crawler-carl.fandom.com/wiki/Standing_Ovation"
+  },
+  {
+    "id": "src-fandom-encore",
+    "kind": "wiki",
+    "trust": "candidate",
+    "title": "Encore Spell",
+    "url": "https://dungeon-crawler-carl.fandom.com/wiki/Encore_Spell"
+  },
+  {
+    "id": "src-fandom-laundry-day",
+    "kind": "wiki",
+    "trust": "corroborating",
+    "title": "Laundry Day Spell",
+    "url": "https://dungeon-crawler-carl.fandom.com/wiki/Laundry_Day_Spell"
+  },
+  {
+    "id": "src-fandom-fireball",
+    "kind": "wiki",
+    "trust": "corroborating",
+    "title": "Fireball Spell",
+    "url": "https://dungeon-crawler-carl.fandom.com/wiki/Fireball_Spell"
+  },
+  {
+    "id": "src-fandom-all-eyes-on-me",
+    "kind": "wiki",
+    "trust": "corroborating",
+    "title": "All Eyes on Me Spell",
+    "url": "https://dungeon-crawler-carl.fandom.com/wiki/All_Eyes_on_Me_Spell"
+  },
+  {
+    "id": "src-fandom-magic-missile",
+    "kind": "wiki",
+    "trust": "corroborating",
+    "title": "Magic Missile",
+    "url": "https://dungeon-crawler-carl.fandom.com/wiki/Magic_Missile"
+  },
+  {
+    "id": "src-fandom-personal-space",
+    "kind": "wiki",
+    "trust": "corroborating",
+    "title": "I Need My Personal Space Spell",
+    "url": "https://dungeon-crawler-carl.fandom.com/wiki/I_Need_My_Personal_Space_Spell"
+  },
+  {
+    "id": "src-fandom-crafting",
+    "kind": "wiki",
+    "trust": "corroborating",
+    "title": "Crafting",
+    "url": "https://dungeon-crawler-carl.fandom.com/wiki/Crafting"
+  },
+  {
+    "id": "src-fandom-carl-floor6",
+    "kind": "wiki",
+    "trust": "corroborating",
+    "title": "Carl/Floor 6",
+    "url": "https://dungeon-crawler-carl.fandom.com/wiki/Carl/Floor_6"
+  },
+  {
+    "id": "src-fandom-cookbook",
+    "kind": "wiki",
+    "trust": "corroborating",
+    "title": "Dungeon Anarchist's Cookbook (Item)",
+    "url": "https://dungeon-crawler-carl.fandom.com/wiki/Dungeon_Anarchist%27s_Cookbook_(Item)"
+  },
+  {
+    "id": "src-fandom-cookbook-entries",
+    "kind": "wiki",
+    "trust": "corroborating",
+    "title": "Carl/Cookbook Entries",
+    "url": "https://dungeon-crawler-carl.fandom.com/wiki/Carl/Cookbook_Entries"
   }
 ]

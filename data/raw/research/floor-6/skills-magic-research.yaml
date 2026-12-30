@@ -1,0 +1,595 @@
+schemaVersion: crawler-research/v1
+storyId: dcc
+floor: 6
+sources:
+  - id: src-fandom-skills
+    kind: wiki
+    trust: corroborating
+    title: Skills
+    url: https://dungeon-crawler-carl.fandom.com/wiki/Skills
+  - id: src-fandom-magic
+    kind: wiki
+    trust: corroborating
+    title: Magic & Spells
+    url: https://dungeon-crawler-carl.fandom.com/wiki/Magic_%26_Spells
+  - id: src-fandom-carl
+    kind: wiki
+    trust: corroborating
+    title: Carl
+    url: https://dungeon-crawler-carl.fandom.com/wiki/Carl
+  - id: src-fandom-donut
+    kind: wiki
+    trust: corroborating
+    title: Donut
+    url: https://dungeon-crawler-carl.fandom.com/wiki/Donut
+  - id: src-fandom-katia
+    kind: wiki
+    trust: corroborating
+    title: Katia Grim
+    url: https://dungeon-crawler-carl.fandom.com/wiki/Katia_Grim
+  - id: src-fandom-book5
+    kind: wiki
+    trust: corroborating
+    title: Book 5 Chapter Summaries
+    url: https://dungeon-crawler-carl.fandom.com/wiki/Book_5_Chapter_Summaries
+  - id: src-fandom-compensated-anarchist
+    kind: wiki
+    trust: corroborating
+    title: Compensated Anarchist Class
+    url: https://dungeon-crawler-carl.fandom.com/wiki/Compensated_Anarchist_Class
+  - id: src-fandom-explosives-handling
+    kind: wiki
+    trust: corroborating
+    title: Explosives Handling Skill
+    url: https://dungeon-crawler-carl.fandom.com/wiki/Explosives_Handling_Skill
+  - id: src-fandom-sappers-table
+    kind: wiki
+    trust: corroborating
+    title: Sapper's Table
+    url: https://dungeon-crawler-carl.fandom.com/wiki/Sapper%27s_Table
+  - id: src-fandom-bomb-patch
+    kind: wiki
+    trust: corroborating
+    title: Bomb Upgrade Patch
+    url: https://dungeon-crawler-carl.fandom.com/wiki/Bomb_Upgrade_Patch
+  - id: src-fandom-cockroach
+    kind: wiki
+    trust: corroborating
+    title: Cockroach Skill
+    url: https://dungeon-crawler-carl.fandom.com/wiki/Cockroach_Skill
+  - id: src-fandom-monster-truck
+    kind: wiki
+    trust: corroborating
+    title: Monster Truck Driver Class
+    url: https://dungeon-crawler-carl.fandom.com/wiki/Monster_Truck_Driver_Class
+  - id: src-fandom-steely-skin
+    kind: wiki
+    trust: corroborating
+    title: Steely Skin Skill
+    url: https://dungeon-crawler-carl.fandom.com/wiki/Steely_Skin_Skill
+  - id: src-fandom-find-crawler
+    kind: wiki
+    trust: corroborating
+    title: Find Crawler Skill
+    url: https://dungeon-crawler-carl.fandom.com/wiki/Find_Crawler_Skill
+  - id: src-fandom-standing-ovation
+    kind: wiki
+    trust: candidate
+    title: Standing Ovation
+    url: https://dungeon-crawler-carl.fandom.com/wiki/Standing_Ovation
+  - id: src-fandom-encore
+    kind: wiki
+    trust: candidate
+    title: Encore Spell
+    url: https://dungeon-crawler-carl.fandom.com/wiki/Encore_Spell
+  - id: src-fandom-laundry-day
+    kind: wiki
+    trust: corroborating
+    title: Laundry Day Spell
+    url: https://dungeon-crawler-carl.fandom.com/wiki/Laundry_Day_Spell
+  - id: src-fandom-fireball
+    kind: wiki
+    trust: corroborating
+    title: Fireball Spell
+    url: https://dungeon-crawler-carl.fandom.com/wiki/Fireball_Spell
+  - id: src-fandom-all-eyes-on-me
+    kind: wiki
+    trust: corroborating
+    title: All Eyes on Me Spell
+    url: https://dungeon-crawler-carl.fandom.com/wiki/All_Eyes_on_Me_Spell
+  - id: src-fandom-magic-missile
+    kind: wiki
+    trust: corroborating
+    title: Magic Missile
+    url: https://dungeon-crawler-carl.fandom.com/wiki/Magic_Missile
+  - id: src-fandom-personal-space
+    kind: wiki
+    trust: corroborating
+    title: I Need My Personal Space Spell
+    url: https://dungeon-crawler-carl.fandom.com/wiki/I_Need_My_Personal_Space_Spell
+  - id: src-fandom-crafting
+    kind: wiki
+    trust: corroborating
+    title: Crafting
+    url: https://dungeon-crawler-carl.fandom.com/wiki/Crafting
+  - id: src-fandom-carl-floor6
+    kind: wiki
+    trust: corroborating
+    title: Carl/Floor 6
+    url: https://dungeon-crawler-carl.fandom.com/wiki/Carl/Floor_6
+  - id: src-fandom-cookbook
+    kind: wiki
+    trust: corroborating
+    title: Dungeon Anarchist's Cookbook (Item)
+    url: https://dungeon-crawler-carl.fandom.com/wiki/Dungeon_Anarchist%27s_Cookbook_(Item)
+  - id: src-fandom-cookbook-entries
+    kind: wiki
+    trust: corroborating
+    title: Carl/Cookbook Entries
+    url: https://dungeon-crawler-carl.fandom.com/wiki/Carl/Cookbook_Entries
+claims:
+  - id: F6-SKL-001
+    domain: skills
+    kind: event
+    claim:
+      summary: Carl selects the Agent Provocateur subclass in Book 5 Chapter 1, gaining +1 INT/level, +2 Explosives Handling, and +1 Sapper's Table skill level.
+      detail: "concept: skill-grant | subject: Agent Provocateur | owner: carl | triggeredBy: class-selection:Mandatory 6th Floor subclass | book: 5 | chapter: 1 | delivery: delivered-hud-notice | kind: progression | severity: success | Chosen over Revolutionary and Guerilla; grants +1 Intelligence per level-up, +2 Explosives Handling, faster explosives training, +1 Sapper's Table skill level, and unlocks the Advanced Bomb Maker's Workshop."
+    evidence:
+      - sourceId: src-fandom-compensated-anarchist
+        locator:
+          book: 5
+          chapter: 1
+        relationship: supports
+        confidence: confirmed
+      - sourceId: src-fandom-book5
+        locator:
+          book: 5
+          chapter: 1
+        relationship: corroborates
+        confidence: confirmed
+    unknowns:
+      - verbatim_notice_text_unrecorded
+  - id: F6-SKL-002
+    domain: skills
+    kind: event
+    claim:
+      summary: Carl's Explosives Handling receives a +2 class bonus from Agent Provocateur in Book 5 Chapter 1, restarting its stalled leveling.
+      detail: "concept: skill-progression | subject: Explosives Handling | owner: carl | triggeredBy: class-selection:Agent Provocateur | book: 5 | chapter: 1 | delivery: delivered-hud-notice | kind: skill | severity: success | Agent Provocateur grants +2 Explosives Handling and restarts Carl's stalled leveling in the skill."
+    evidence:
+      - sourceId: src-fandom-explosives-handling
+        locator:
+          book: 5
+          chapter: 1
+        relationship: supports
+        confidence: confirmed
+      - sourceId: src-fandom-compensated-anarchist
+        locator:
+          book: 5
+          chapter: 1
+        relationship: corroborates
+        confidence: confirmed
+    dependencies:
+      - F6-SKL-001
+    unknowns:
+      - resulting_skill_level_unstated
+      - verbatim_notice_text_unrecorded
+  - id: F6-SKL-003
+    domain: skills
+    kind: event
+    claim:
+      summary: Princess Donut selects the Legendary Diva temporary bard class upon descending to Floor 6 in Book 5 Chapter 1.
+      detail: "concept: skill-grant | subject: Legendary Diva | owner: donut | witness: carl | triggeredBy: class-selection:Character Actor | book: 5 | chapter: 1 | delivery: non-carl-recipient | Bardic specialty whose spells cost 0 mana but must be sung in key."
+    evidence:
+      - sourceId: src-fandom-donut
+        locator:
+          book: 5
+          chapter: 1
+        relationship: supports
+        confidence: confirmed
+      - sourceId: src-fandom-book5
+        locator:
+          book: 5
+          chapter: 1
+        relationship: corroborates
+        confidence: confirmed
+  - id: F6-SKL-004
+    domain: skills
+    kind: event
+    claim:
+      summary: Katia selects the HAZMAT endorsement for her Monster Truck Driver class at the start of Floor 6.
+      detail: "concept: skill-grant | subject: HAZMAT Endorsement | owner: katia | triggeredBy: class-selection:Sixth Floor class endorsement | book: 5 | chapter: unstated | delivery: non-carl-recipient | Applied to Monster Truck Driver (one of three endorsements); specific passive or active perks of HAZMAT are silent in sourced records."
+    evidence:
+      - sourceId: src-fandom-katia
+        locator:
+          book: 5
+        relationship: supports
+        confidence: confirmed
+      - sourceId: src-fandom-monster-truck
+        locator:
+          book: 5
+        relationship: corroborates
+        confidence: confirmed
+    unknowns:
+      - endorsement_perks_unstated
+  - id: F6-SKL-005
+    domain: skills
+    kind: observation
+    claim:
+      summary: Carl's mathematically Level 16 Powerful Strike displays capped at Level 15 in Book 5 Chapter 32 due to equipment diminishing returns.
+      detail: "concept: skill-rules | subject: Powerful Strike | owner: carl | triggeredBy: upgrade:Equipment buffs past Level 15 | level: 15 | book: 5 | chapter: 32 | delivery: timeline-event-only-unestablished | Confirms equipment enhancements suffer diminishing returns past Level 15: Carl's calculated Level 16 Powerful Strike displays capped at 15 despite his Primal cap."
+    evidence:
+      - sourceId: src-fandom-skills
+        locator:
+          book: 5
+          chapter: 32
+        relationship: supports
+        confidence: confirmed
+    unknowns:
+      - notification_delivery_unestablished
+  - id: F6-SKL-006
+    domain: skills
+    kind: observation
+    claim:
+      summary: Carl trains up to 6 skills for 6 hours per day in a CrawlCon Tier-Four Training Room in Book 5 Chapter 32.
+      detail: "concept: skill-rules | subject: Tier-Four Training Room | owner: carl | triggeredBy: training:CrawlCon Tier-Four Training Room | book: 5 | chapter: 32 | delivery: timeline-event-only-unestablished | Normally unavailable until Floor 12, the Tier-Four Training Room trains up to 6 skills for 6 hours/day, displays visual progress meters, and supports spells and virtual crafting tables."
+    evidence:
+      - sourceId: src-fandom-skills
+        locator:
+          book: 5
+          chapter: 32
+        relationship: supports
+        confidence: confirmed
+      - sourceId: src-fandom-sappers-table
+        locator:
+          book: 5
+          chapter: 32
+        relationship: corroborates
+        confidence: confirmed
+    unknowns:
+      - notification_delivery_unestablished
+  - id: F6-SKL-007
+    domain: skills
+    kind: event
+    claim:
+      summary: Sewing the Bomb Upgrade Patch onto Carl's battle jacket grants +2 Dangerous Explosives Handling on Floor 6.
+      detail: "concept: skill-progression | subject: Dangerous Explosives Handling | owner: carl | witness: donut | triggeredBy: item:Bomb Upgrade Patch | book: 5 | chapter: unstated | delivery: delivered-hud-notice | kind: progression | severity: success | Finely made patch sewn onto Enchanted Anarchist's Battle Rattle adds +2 Dangerous Explosives Handling, +11% Constitution, +6% explosive damage, and +15% Spider Reaper Minion discount."
+    evidence:
+      - sourceId: src-fandom-bomb-patch
+        locator:
+          book: 5
+        relationship: supports
+        confidence: confirmed
+      - sourceId: src-fandom-carl
+        locator:
+          book: 5
+        relationship: corroborates
+        confidence: confirmed
+    unknowns:
+      - resulting_skill_level_unstated
+      - verbatim_notice_text_unrecorded
+  - id: F6-SKL-008
+    domain: skills
+    kind: event
+    claim:
+      summary: Princess Donut's Cockroach skill activates in Book 5 Chapter 51 to survive Ferdinand's lightning bolt.
+      detail: "concept: skill-progression | subject: Cockroach | owner: donut | witness: carl | triggeredBy: practice:Intercepting Ferdinand's lightning bolt | book: 5 | chapter: 51 | delivery: non-carl-recipient | Donut takes Ferdinand's lightning bolt aimed at Mongo to the chest and is knocked unconscious, surviving only via Cockroach."
+    evidence:
+      - sourceId: src-fandom-cockroach
+        locator:
+          book: 5
+          chapter: 51
+        relationship: supports
+        confidence: confirmed
+      - sourceId: src-fandom-book5
+        locator:
+          book: 5
+          chapter: 51
+        relationship: corroborates
+        confidence: confirmed
+  - id: F6-SKL-009
+    domain: skills
+    kind: event
+    claim:
+      summary: Princess Donut's Cockroach skill activates a second time on Floor 6 in Book 5 Chapter 76 during the Butcher's Masquerade pit battle.
+      detail: "concept: skill-progression | subject: Cockroach | owner: donut | witness: carl | triggeredBy: practice:Masquerade AoE attack zeroing health | book: 5 | chapter: 76 | delivery: non-carl-recipient | Cockroach activates again when an area-of-effect attack zeroes Donut's health in the final pit battle."
+    evidence:
+      - sourceId: src-fandom-cockroach
+        locator:
+          book: 5
+          chapter: 76
+        relationship: supports
+        confidence: confirmed
+  - id: F6-SKL-010
+    domain: skills
+    kind: event
+    claim:
+      summary: Katia acquires the Steely Skin passive skill on Floor 6 upon surpassing 100 base Constitution.
+      detail: "concept: skill-grant | subject: Steely Skin | owner: katia | triggeredBy: upgrade:Base Constitution surpassing 100 | book: 5 | chapter: unstated | delivery: non-carl-recipient | Passive tank skill that thickens Katia's flesh progressively as her health drops."
+    evidence:
+      - sourceId: src-fandom-steely-skin
+        locator:
+          book: 5
+        relationship: supports
+        confidence: confirmed
+      - sourceId: src-fandom-katia
+        locator:
+          book: 5
+        relationship: corroborates
+        confidence: confirmed
+    unknowns:
+      - skill_level_unstated
+  - id: F6-SKL-011
+    domain: skills
+    kind: event
+    claim:
+      summary: Katia's Find Crawler skill is upgraded on Floor 6 via her Platinum Asshole's Box.
+      detail: "concept: skill-progression | subject: Find Crawler | owner: katia | witness: carl | triggeredBy: item:Platinum Asshole's Box | book: 5 | chapter: unstated | delivery: non-carl-recipient | Katia reports her Platinum Asshole's Box upgraded Find Crawler, enabling her to locate Maxim, Dmitri Popov, and Eva after the Masquerade battle."
+    evidence:
+      - sourceId: src-fandom-find-crawler
+        locator:
+          book: 5
+        relationship: supports
+        confidence: confirmed
+    unknowns:
+      - resulting_skill_level_unstated
+  - id: F6-SPL-001
+    domain: magic
+    kind: event
+    claim:
+      summary: Princess Donut acquires the Standing Ovation bardic spell from Legendary Diva in Book 5 Chapter 1.
+      detail: "concept: spell-grant | subject: Standing Ovation | owner: donut | witness: carl | grantType: permanent | triggeredBy: class-selection:Legendary Diva | manaCost: 0 MP | book: 5 | chapter: 1 | delivery: non-carl-recipient | Temporary class bardic buff (0 mana, must be sung in key) that increases party Dexterity and strengthens party members' regular spells."
+    evidence:
+      - sourceId: src-fandom-standing-ovation
+        locator:
+          book: 5
+          chapter: 1
+        relationship: supports
+        confidence: corroborated
+      - sourceId: src-fandom-donut
+        locator:
+          book: 5
+          chapter: 1
+        relationship: corroborates
+        confidence: corroborated
+    dependencies:
+      - F6-SKL-003
+    unknowns:
+      - spell_level_unstated
+      - cooldown_unstated
+      - duration_unstated
+  - id: F6-SPL-002
+    domain: magic
+    kind: event
+    claim:
+      summary: Princess Donut acquires the Encore bardic spell from Legendary Diva in Book 5 Chapter 1.
+      detail: "concept: spell-grant | subject: Encore | owner: donut | witness: carl | grantType: permanent | triggeredBy: class-selection:Legendary Diva | manaCost: 0 MP | book: 5 | chapter: 1 | delivery: non-carl-recipient | Temporary class bardic healing/cleanse spell (0 mana, must be sung in key) that heals the party and removes multiple debuffs."
+    evidence:
+      - sourceId: src-fandom-encore
+        locator:
+          book: 5
+          chapter: 1
+        relationship: supports
+        confidence: corroborated
+      - sourceId: src-fandom-donut
+        locator:
+          book: 5
+          chapter: 1
+        relationship: corroborates
+        confidence: corroborated
+    dependencies:
+      - F6-SKL-003
+    unknowns:
+      - spell_level_unstated
+      - cooldown_unstated
+      - duration_unstated
+  - id: F6-SPL-003
+    domain: magic
+    kind: event
+    claim:
+      summary: Princess Donut permanently learns the Laundry Day spell at Level 1 via her Floor 6 Dungeon Book of the Floor Club tome.
+      detail: "concept: spell-grant | subject: Laundry Day | owner: donut | witness: carl | grantType: permanent | triggeredBy: tome:Dungeon Book of the Floor Club | level: 1 | duration: Instantaneous | book: 5 | chapter: unstated | delivery: non-carl-recipient | Disarm/stripping spell removing an armor item at base; thresholds remove chestplates at Lvl 5, strip bare at Lvl 10, hit multiple targets and eject a god's driver at Lvl 15, and strip a god's own armor at Lvl 20."
+    evidence:
+      - sourceId: src-fandom-laundry-day
+        locator:
+          book: 5
+        relationship: supports
+        confidence: confirmed
+    unknowns:
+      - mana_cost_unstated
+      - cooldown_unstated
+  - id: F6-SPL-004
+    domain: magic
+    kind: event
+    claim:
+      summary: Princess Donut acquires item-granted Level 10 Fireball from the Enchanted Obsidian Bracelet of the Raggle Rouser in Book 5 Chapter 23.
+      detail: "concept: spell-grant | subject: Fireball | owner: donut | witness: carl | grantType: item-granted | triggeredBy: item:Enchanted Obsidian Bracelet of the Raggle Rouser (looted from Akland) | level: 10 | manaCost: 0 MP | cooldown: 20 minutes | book: 5 | chapter: 23 | delivery: non-carl-recipient | Equipped on Donut's front right leg; launches a slow beachball-sized orb of destructive fire that bores through flesh and ignites everything it touches."
+    evidence:
+      - sourceId: src-fandom-fireball
+        locator:
+          book: 5
+          chapter: 23
+        relationship: supports
+        confidence: confirmed
+      - sourceId: src-fandom-book5
+        locator:
+          book: 5
+          chapter: 23
+        relationship: corroborates
+        confidence: confirmed
+    unknowns:
+      - exact_duration_unstated
+  - id: F6-SPL-005
+    domain: magic
+    kind: event
+    claim:
+      summary: Princess Donut trains Laundry Day naturally from Level 1 to Level 9 in the Magic Workshop on Floor 6.
+      detail: "concept: spell-progression | subject: Laundry Day | owner: donut | witness: carl | grantType: permanent | triggeredBy: training:Magic Workshop | level: 9 | duration: Instantaneous | book: 5 | chapter: unstated | delivery: non-carl-recipient | Raised naturally from Level 1 to Level 9 in place of Magic Missile on Carl's strategy."
+    evidence:
+      - sourceId: src-fandom-laundry-day
+        locator:
+          book: 5
+        relationship: supports
+        confidence: confirmed
+    dependencies:
+      - F6-SPL-003
+    unknowns:
+      - mana_cost_unstated
+      - cooldown_unstated
+  - id: F6-SPL-006
+    domain: magic
+    kind: event
+    claim:
+      summary: Princess Donut boosts Laundry Day from Level 9 to Level 12 using Pawna's Cries in Book 5 Chapter 55.
+      detail: "concept: spell-progression | subject: Laundry Day | owner: donut | witness: carl | grantType: permanent | triggeredBy: potion:Pawna's Cries (+3 levels) | level: 12 | duration: Instantaneous | book: 5 | chapter: 55 | delivery: non-carl-recipient | Consuming Pawna's Cries pushes Laundry Day past the Level 10 strip-bare threshold prior to the Butcher's Masquerade."
+    evidence:
+      - sourceId: src-fandom-laundry-day
+        locator:
+          book: 5
+          chapter: 55
+        relationship: supports
+        confidence: confirmed
+      - sourceId: src-fandom-skills
+        locator:
+          book: 5
+          chapter: 55
+        relationship: corroborates
+        confidence: confirmed
+    dependencies:
+      - F6-SPL-005
+    unknowns:
+      - mana_cost_unstated
+      - cooldown_unstated
+  - id: F6-SPL-007
+    domain: magic
+    kind: event
+    claim:
+      summary: Katia acquires the item-granted I Need My Personal Space spell from her Apothecary Beanie in Book 5 Chapter 63.
+      detail: "concept: spell-grant | subject: I Need My Personal Space | owner: katia | witness: carl | grantType: item-granted | triggeredBy: item:Apothecary Beanie (Benefactor Box) | manaCost: 0 MP | duration: Instantaneous | book: 5 | chapter: 63 | delivery: non-carl-recipient | Self-centered AoE knockback spell violently pushing back everyone in vicinity, affecting both hostile mobs and party members."
+    evidence:
+      - sourceId: src-fandom-personal-space
+        locator:
+          book: 5
+          chapter: 63
+        relationship: supports
+        confidence: confirmed
+    unknowns:
+      - spell_level_unstated
+      - cooldown_unstated
+  - id: F6-SPL-008
+    domain: magic
+    kind: event
+    claim:
+      summary: Princess Donut permanently masters the All Eyes on Me bardic charm spell via sheet music in Book 5 Chapter 69.
+      detail: "concept: spell-grant | subject: All Eyes on Me | owner: donut | witness: carl | grantType: permanent | triggeredBy: item:Sheet Music (flawless performance) | manaCost: 0 MP | book: 5 | chapter: 69 | delivery: non-carl-recipient | Minor charm bard spell focusing attention of everyone in line of sight on a chosen subject; one flawless performance permanently adds a sheet-music song to the bard's repertoire."
+    evidence:
+      - sourceId: src-fandom-all-eyes-on-me
+        locator:
+          book: 5
+          chapter: 69
+        relationship: supports
+        confidence: confirmed
+      - sourceId: src-fandom-magic
+        locator:
+          book: 5
+          chapter: 69
+        relationship: corroborates
+        confidence: confirmed
+    unknowns:
+      - spell_level_unstated
+      - cooldown_unstated
+  - id: F6-SPL-009
+    domain: magic
+    kind: event
+    claim:
+      summary: Princess Donut boosts Laundry Day from Level 12 to Level 15 with Carl's Pawna's Tears in Book 5 Chapter 76, ejecting Circe Took from Diwata.
+      detail: "concept: spell-progression | subject: Laundry Day | owner: donut | witness: carl | grantType: permanent | triggeredBy: potion:Pawna's Tears (+5 capped at Level 15) | level: 15 | duration: Instantaneous | book: 5 | chapter: 76 | delivery: non-carl-recipient | Reaches the standard Level 15 cap, unlocking god-driver ejection; Donut casts it on goddess Diwata, ejecting Circe Took during the Masquerade pit battle."
+    evidence:
+      - sourceId: src-fandom-laundry-day
+        locator:
+          book: 5
+          chapter: 76
+        relationship: supports
+        confidence: confirmed
+      - sourceId: src-fandom-book5
+        locator:
+          book: 5
+          chapter: 76
+        relationship: corroborates
+        confidence: confirmed
+    dependencies:
+      - F6-SPL-006
+    unknowns:
+      - mana_cost_unstated
+      - cooldown_unstated
+  - id: F6-SPL-010
+    domain: magic
+    kind: observation
+    claim:
+      summary: Princess Donut's Magic Missile stalls at Level 11 and reaches nearly Level 12 via Magic Workshop training on Floor 6.
+      detail: "concept: spell-progression | subject: Magic Missile | owner: donut | witness: carl | grantType: permanent | triggeredBy: training:Magic Workshop | level: 11 | manaCost: 5 MP base (3-6 MP variable at Lvl 5+) | duration: Instantaneous | book: 5 | chapter: unstated | delivery: non-carl-recipient | Ranged energy bolt (Lvl 10+ may ignite target); stalls at Level 11 and reaches nearly Level 12 before Donut switches Magic Workshop focus to Laundry Day."
+    evidence:
+      - sourceId: src-fandom-magic-missile
+        locator:
+          book: 5
+        relationship: supports
+        confidence: confirmed
+    unknowns:
+      - cooldown_unstated
+  - id: F6-CRFT-001
+    domain: skills
+    kind: event
+    claim:
+      summary: Carl's Sapper's Table reaches Level 5 on Floor 6 and he unlocks the Advanced Bomb Maker's Workshop.
+      detail: "concept: cookbook-crafting | subject: Level 5 Sapper's Table and Advanced Bomb Maker's Workshop | owner: carl | triggeredBy: class-selection:Agent Provocateur and floor descent table upgrades | level: 5 | book: 5 | chapter: 1 | delivery: delivered-hud-notice | kind: progression | severity: success | Unlocks the advanced workshop room required by multiple Cookbook recipes and enables programming Summoning Traps at his Level 5 Sapper's Table."
+    evidence:
+      - sourceId: src-fandom-sappers-table
+        locator:
+          book: 5
+          chapter: 1
+        relationship: supports
+        confidence: confirmed
+      - sourceId: src-fandom-carl-floor6
+        locator:
+          book: 5
+          chapter: 1
+        relationship: corroborates
+        confidence: confirmed
+    dependencies:
+      - F6-SKL-001
+    unknowns:
+      - verbatim_notice_text_unrecorded
+  - id: F6-CRFT-002
+    domain: skills
+    kind: event
+    claim:
+      summary: Carl crafts a Fear-imbued wheeled thermobaric bomb automatically named Just Wait Until Your Daddy Gets Home on Floor 6.
+      detail: "concept: cookbook-crafting | subject: Just Wait Until Your Daddy Gets Home | owner: carl | triggeredBy: upgrade:Advanced Bomber's Studio and Fear spell infusion | book: 5 | chapter: unstated | delivery: delivered-hud-notice | kind: system | severity: success | Carl imbues his Fear spell into a wheeled thermobaric bomb; the System AI automatically names and describes newly invented crafted items."
+    evidence:
+      - sourceId: src-fandom-crafting
+        locator:
+          book: 5
+        relationship: supports
+        confidence: confirmed
+    dependencies:
+      - F6-CRFT-001
+    unknowns:
+      - verbatim_notice_text_unrecorded
+  - id: F6-CRFT-003
+    domain: skills
+    kind: event
+    claim:
+      summary: Carl logs his Butcher's Masquerade operational plans into his 25th Edition Cookbook scratchpad in Book 5 Chapter 64.
+      detail: "concept: cookbook-crafting | subject: 25th Edition Floor 6 Cookbook Entries | owner: carl | triggeredBy: cookbook:Hidden scratchpad sub-pages/drafts | book: 5 | chapter: 64 | delivery: personal-message-127 | Identifies the Butcher's Masquerade as a trap and logs six mission objectives (Hunters, Lucia Mar, Queen Imogen, Changelings, Eva Sigrid, and Tina Quest)."
+    evidence:
+      - sourceId: src-fandom-cookbook-entries
+        locator:
+          book: 5
+          chapter: 64
+        relationship: supports
+        confidence: confirmed
+      - sourceId: src-fandom-cookbook
+        locator:
+          book: 5
+          chapter: 64
+        relationship: corroborates
+        confidence: confirmed

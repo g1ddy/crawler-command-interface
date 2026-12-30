@@ -12,7 +12,7 @@
       }
     },
     "createdAt": "2026-09-28T00:55:16.404Z",
-    "updatedAt": "2026-12-30T03:45:46.747Z"
+    "updatedAt": "2026-12-30T04:55:21.943Z"
   },
   "floors": [
     {
@@ -49,7 +49,7 @@
       "book": 3,
       "bookTitle": "The Dungeon Anarchist's Cookbook",
       "startSequence": 223,
-      "endSequence": 247
+      "endSequence": 263
     },
     {
       "id": "floor-5",
@@ -57,8 +57,8 @@
       "title": "The Bubbles",
       "book": 4,
       "bookTitle": "The Gate of the Feral Gods",
-      "startSequence": 248,
-      "endSequence": 267
+      "startSequence": 264,
+      "endSequence": 292
     },
     {
       "id": "floor-6",
@@ -66,8 +66,8 @@
       "title": "The Hunting Grounds",
       "book": 5,
       "bookTitle": "The Butcher's Masquerade",
-      "startSequence": 268,
-      "endSequence": 293
+      "startSequence": 293,
+      "endSequence": 331
     },
     {
       "id": "floor-7",
@@ -75,8 +75,8 @@
       "title": "The Great Race",
       "book": 5,
       "bookTitle": "The Butcher's Masquerade",
-      "startSequence": 294,
-      "endSequence": 300
+      "startSequence": 332,
+      "endSequence": 339
     }
   ],
   "sources": [
@@ -832,6 +832,139 @@
       "url": "https://dungeon-crawler-carl.fandom.com/wiki/Leaderboard"
     },
     {
+      "id": "src-fandom-skills",
+      "kind": "wiki",
+      "trust": "corroborating",
+      "title": "Skills",
+      "url": "https://dungeon-crawler-carl.fandom.com/wiki/Skills"
+    },
+    {
+      "id": "src-fandom-magic",
+      "kind": "wiki",
+      "trust": "corroborating",
+      "title": "Magic & Spells",
+      "url": "https://dungeon-crawler-carl.fandom.com/wiki/Magic_%26_Spells"
+    },
+    {
+      "id": "src-fandom-carl",
+      "kind": "wiki",
+      "trust": "corroborating",
+      "title": "Carl",
+      "url": "https://dungeon-crawler-carl.fandom.com/wiki/Carl"
+    },
+    {
+      "id": "src-fandom-character-actor",
+      "kind": "wiki",
+      "trust": "corroborating",
+      "title": "Character Actor Skill",
+      "url": "https://dungeon-crawler-carl.fandom.com/wiki/Character_Actor_Skill"
+    },
+    {
+      "id": "src-fandom-explosives-handling",
+      "kind": "wiki",
+      "trust": "corroborating",
+      "title": "Explosives Handling Skill",
+      "url": "https://dungeon-crawler-carl.fandom.com/wiki/Explosives_Handling_Skill"
+    },
+    {
+      "id": "src-fandom-walk-in-their-shoes",
+      "kind": "wiki",
+      "trust": "corroborating",
+      "title": "Walk in Their Shoes Skill",
+      "url": "https://dungeon-crawler-carl.fandom.com/wiki/Walk_in_Their_Shoes_Skill"
+    },
+    {
+      "id": "src-fandom-catcher",
+      "kind": "wiki",
+      "trust": "candidate",
+      "title": "Catcher Skill",
+      "url": "https://dungeon-crawler-carl.fandom.com/wiki/Catcher_Skill"
+    },
+    {
+      "id": "src-fandom-rooted-in-place",
+      "kind": "wiki",
+      "trust": "corroborating",
+      "title": "Rooted in Place Skill",
+      "url": "https://dungeon-crawler-carl.fandom.com/wiki/Rooted_in_Place_Skill"
+    },
+    {
+      "id": "src-fandom-crowd-blast",
+      "kind": "wiki",
+      "trust": "corroborating",
+      "title": "Crowd Blast Skill",
+      "url": "https://dungeon-crawler-carl.fandom.com/wiki/Crowd_Blast_Skill"
+    },
+    {
+      "id": "src-fandom-rush",
+      "kind": "wiki",
+      "trust": "corroborating",
+      "title": "Rush Skill",
+      "url": "https://dungeon-crawler-carl.fandom.com/wiki/Rush_Skill"
+    },
+    {
+      "id": "src-fandom-find-crawler",
+      "kind": "wiki",
+      "trust": "corroborating",
+      "title": "Find Crawler Skill",
+      "url": "https://dungeon-crawler-carl.fandom.com/wiki/Find_Crawler_Skill"
+    },
+    {
+      "id": "src-fandom-hole",
+      "kind": "wiki",
+      "trust": "corroborating",
+      "title": "Hole Spell",
+      "url": "https://dungeon-crawler-carl.fandom.com/wiki/Hole_Spell"
+    },
+    {
+      "id": "src-fandom-protective-shell",
+      "kind": "wiki",
+      "trust": "corroborating",
+      "title": "Protective Shell Spell",
+      "url": "https://dungeon-crawler-carl.fandom.com/wiki/Protective_Shell_Spell"
+    },
+    {
+      "id": "src-fandom-clockwork-triplicate",
+      "kind": "wiki",
+      "trust": "corroborating",
+      "title": "Clockwork Triplicate",
+      "url": "https://dungeon-crawler-carl.fandom.com/wiki/Clockwork_Triplicate"
+    },
+    {
+      "id": "src-fandom-cookbook",
+      "kind": "wiki",
+      "trust": "corroborating",
+      "title": "Dungeon Anarchist's Cookbook (Item)",
+      "url": "https://dungeon-crawler-carl.fandom.com/wiki/Dungeon_Anarchist%27s_Cookbook_(Item)"
+    },
+    {
+      "id": "src-fandom-prize-carousel",
+      "kind": "wiki",
+      "trust": "corroborating",
+      "title": "Prize Carousel",
+      "url": "https://dungeon-crawler-carl.fandom.com/wiki/Prize_Carousel"
+    },
+    {
+      "id": "src-fandom-crafting",
+      "kind": "wiki",
+      "trust": "corroborating",
+      "title": "Crafting",
+      "url": "https://dungeon-crawler-carl.fandom.com/wiki/Crafting"
+    },
+    {
+      "id": "src-fandom-sappers-table",
+      "kind": "wiki",
+      "trust": "corroborating",
+      "title": "Sapper's Table",
+      "url": "https://dungeon-crawler-carl.fandom.com/wiki/Sapper%27s_Table"
+    },
+    {
+      "id": "src-fandom-cookbook-entries",
+      "kind": "wiki",
+      "trust": "corroborating",
+      "title": "Carl/Cookbook Entries",
+      "url": "https://dungeon-crawler-carl.fandom.com/wiki/Carl/Cookbook_Entries"
+    },
+    {
       "id": "src-penguin-book4-f5",
       "kind": "official-preview",
       "trust": "primary",
@@ -1012,6 +1145,62 @@
       "trust": "corroborating",
       "title": "Lika Love Doll Head | Spoiler-Free Carl",
       "url": "http://www.spoilerfreecarl.com/item/lika-love-doll-head/"
+    },
+    {
+      "id": "src-fandom-donut",
+      "kind": "wiki",
+      "trust": "corroborating",
+      "title": "Donut",
+      "url": "https://dungeon-crawler-carl.fandom.com/wiki/Donut"
+    },
+    {
+      "id": "src-fandom-katia",
+      "kind": "wiki",
+      "trust": "corroborating",
+      "title": "Katia Grim",
+      "url": "https://dungeon-crawler-carl.fandom.com/wiki/Katia_Grim"
+    },
+    {
+      "id": "src-fandom-emberus",
+      "kind": "wiki",
+      "trust": "corroborating",
+      "title": "Emberus",
+      "url": "https://dungeon-crawler-carl.fandom.com/wiki/Emberus"
+    },
+    {
+      "id": "src-fandom-astral-paw",
+      "kind": "wiki",
+      "trust": "corroborating",
+      "title": "Astral Paw Spell",
+      "url": "https://dungeon-crawler-carl.fandom.com/wiki/Astral_Paw_Spell"
+    },
+    {
+      "id": "src-fandom-book-club",
+      "kind": "wiki",
+      "trust": "corroborating",
+      "title": "Dungeon Book of the Floor Club",
+      "url": "https://dungeon-crawler-carl.fandom.com/wiki/Dungeon_Book_of_the_Floor_Club"
+    },
+    {
+      "id": "src-fandom-wall-of-fire",
+      "kind": "wiki",
+      "trust": "corroborating",
+      "title": "Wall of Fire Spell",
+      "url": "https://dungeon-crawler-carl.fandom.com/wiki/Wall_of_Fire_Spell"
+    },
+    {
+      "id": "src-fandom-hanzo",
+      "kind": "wiki",
+      "trust": "candidate",
+      "title": "Hanzo Spell",
+      "url": "https://dungeon-crawler-carl.fandom.com/wiki/Hanzo_Spell"
+    },
+    {
+      "id": "src-fandom-surefire",
+      "kind": "wiki",
+      "trust": "corroborating",
+      "title": "Surefire",
+      "url": "https://dungeon-crawler-carl.fandom.com/wiki/Surefire"
     },
     {
       "id": "src-penguin-book5-f6",
@@ -1280,6 +1469,97 @@
       "url": "https://dungeon-crawler-carl.fandom.com/wiki/Samantha"
     },
     {
+      "id": "src-fandom-compensated-anarchist",
+      "kind": "wiki",
+      "trust": "corroborating",
+      "title": "Compensated Anarchist Class",
+      "url": "https://dungeon-crawler-carl.fandom.com/wiki/Compensated_Anarchist_Class"
+    },
+    {
+      "id": "src-fandom-bomb-patch",
+      "kind": "wiki",
+      "trust": "corroborating",
+      "title": "Bomb Upgrade Patch",
+      "url": "https://dungeon-crawler-carl.fandom.com/wiki/Bomb_Upgrade_Patch"
+    },
+    {
+      "id": "src-fandom-cockroach",
+      "kind": "wiki",
+      "trust": "corroborating",
+      "title": "Cockroach Skill",
+      "url": "https://dungeon-crawler-carl.fandom.com/wiki/Cockroach_Skill"
+    },
+    {
+      "id": "src-fandom-monster-truck",
+      "kind": "wiki",
+      "trust": "corroborating",
+      "title": "Monster Truck Driver Class",
+      "url": "https://dungeon-crawler-carl.fandom.com/wiki/Monster_Truck_Driver_Class"
+    },
+    {
+      "id": "src-fandom-steely-skin",
+      "kind": "wiki",
+      "trust": "corroborating",
+      "title": "Steely Skin Skill",
+      "url": "https://dungeon-crawler-carl.fandom.com/wiki/Steely_Skin_Skill"
+    },
+    {
+      "id": "src-fandom-standing-ovation",
+      "kind": "wiki",
+      "trust": "candidate",
+      "title": "Standing Ovation",
+      "url": "https://dungeon-crawler-carl.fandom.com/wiki/Standing_Ovation"
+    },
+    {
+      "id": "src-fandom-encore",
+      "kind": "wiki",
+      "trust": "candidate",
+      "title": "Encore Spell",
+      "url": "https://dungeon-crawler-carl.fandom.com/wiki/Encore_Spell"
+    },
+    {
+      "id": "src-fandom-laundry-day",
+      "kind": "wiki",
+      "trust": "corroborating",
+      "title": "Laundry Day Spell",
+      "url": "https://dungeon-crawler-carl.fandom.com/wiki/Laundry_Day_Spell"
+    },
+    {
+      "id": "src-fandom-fireball",
+      "kind": "wiki",
+      "trust": "corroborating",
+      "title": "Fireball Spell",
+      "url": "https://dungeon-crawler-carl.fandom.com/wiki/Fireball_Spell"
+    },
+    {
+      "id": "src-fandom-all-eyes-on-me",
+      "kind": "wiki",
+      "trust": "corroborating",
+      "title": "All Eyes on Me Spell",
+      "url": "https://dungeon-crawler-carl.fandom.com/wiki/All_Eyes_on_Me_Spell"
+    },
+    {
+      "id": "src-fandom-magic-missile",
+      "kind": "wiki",
+      "trust": "corroborating",
+      "title": "Magic Missile",
+      "url": "https://dungeon-crawler-carl.fandom.com/wiki/Magic_Missile"
+    },
+    {
+      "id": "src-fandom-personal-space",
+      "kind": "wiki",
+      "trust": "corroborating",
+      "title": "I Need My Personal Space Spell",
+      "url": "https://dungeon-crawler-carl.fandom.com/wiki/I_Need_My_Personal_Space_Spell"
+    },
+    {
+      "id": "src-fandom-carl-floor6",
+      "kind": "wiki",
+      "trust": "corroborating",
+      "title": "Carl/Floor 6",
+      "url": "https://dungeon-crawler-carl.fandom.com/wiki/Carl/Floor_6"
+    },
+    {
       "id": "src-fandom-seventh-floor-f7",
       "kind": "wiki",
       "trust": "corroborating",
@@ -1341,6 +1621,34 @@
       "trust": "candidate",
       "title": "The Butcher's Masquerade Chapter Summary (End of Floor 6) | SparkNotes AI",
       "url": "https://www.sparknotesai.com/books/bda1df1a-1a5a-40b1-a906-3993f3022bdb/chapters/e2853cf5-0ea1-4bea-ad2e-7554adab4fc5"
+    },
+    {
+      "id": "src-fandom-pole-position",
+      "kind": "wiki",
+      "trust": "corroborating",
+      "title": "Seventh Floor Pole Position",
+      "url": "https://dungeon-crawler-carl.fandom.com/wiki/Seventh_Floor_Pole_Position"
+    },
+    {
+      "id": "src-fandom-donut-floor7",
+      "kind": "wiki",
+      "trust": "corroborating",
+      "title": "Donut/Floor 7",
+      "url": "https://dungeon-crawler-carl.fandom.com/wiki/Donut/Floor_7"
+    },
+    {
+      "id": "src-fandom-viper-queen",
+      "kind": "wiki",
+      "trust": "corroborating",
+      "title": "Viper Queen Class",
+      "url": "https://dungeon-crawler-carl.fandom.com/wiki/Viper_Queen_Class"
+    },
+    {
+      "id": "src-fandom-spit-poison",
+      "kind": "wiki",
+      "trust": "corroborating",
+      "title": "Spit Poison Skill",
+      "url": "https://dungeon-crawler-carl.fandom.com/wiki/Spit_Poison_Skill"
     }
   ],
   "initialState": {
@@ -7909,8 +8217,188 @@
       "kind": "other"
     },
     {
-      "id": "evt-f4-leaderboard-ep16",
+      "id": "evt-f4-skill-donut-mascot",
       "sequence": 231,
+      "type": "SkillGranted",
+      "position": {
+        "floor": 4,
+        "book": 3,
+        "chapter": 1
+      },
+      "summary": "Princess Donut gains the Mascot skill upon selecting the Football Hooligan class on Floor 4 via Character Actor.",
+      "evidence": [
+        {
+          "sourceId": "src-fandom-donut-p355-f4",
+          "confidence": "confirmed",
+          "locator": {
+            "book": 3,
+            "chapter": 1
+          }
+        },
+        {
+          "sourceId": "src-fandom-character-actor",
+          "confidence": "confirmed",
+          "locator": {
+            "book": 3,
+            "chapter": 1
+          }
+        },
+        {
+          "sourceId": "src-fandom-bk3-summaries-p355-f4",
+          "confidence": "confirmed",
+          "locator": {
+            "book": 3,
+            "chapter": 1
+          }
+        }
+      ],
+      "skillId": "skill-mascot",
+      "name": "Mascot",
+      "owner": "donut",
+      "category": "utility",
+      "description": "Granted by Princess Donut’s Football Hooligan class selection on Floor 4 via Character Actor.",
+      "notificationDelivery": {
+        "delivered": true,
+        "kind": "skill",
+        "severity": "success",
+        "title": "New Skill: Mascot",
+        "message": "Princess Donut unlocked Mascot via the Football Hooligan class."
+      }
+    },
+    {
+      "id": "evt-f4-skill-donut-guinness",
+      "sequence": 232,
+      "type": "SkillGranted",
+      "position": {
+        "floor": 4,
+        "book": 3,
+        "chapter": 1
+      },
+      "summary": "Princess Donut gains the Guinness skill upon selecting the Football Hooligan class on Floor 4.",
+      "evidence": [
+        {
+          "sourceId": "src-fandom-donut-p355-f4",
+          "confidence": "confirmed",
+          "locator": {
+            "book": 3,
+            "chapter": 1
+          }
+        },
+        {
+          "sourceId": "src-fandom-character-actor",
+          "confidence": "confirmed",
+          "locator": {
+            "book": 3,
+            "chapter": 1
+          }
+        },
+        {
+          "sourceId": "src-fandom-bk3-summaries-p355-f4",
+          "confidence": "confirmed",
+          "locator": {
+            "book": 3,
+            "chapter": 1
+          }
+        }
+      ],
+      "skillId": "skill-guinness",
+      "name": "Guinness",
+      "owner": "donut",
+      "category": "utility",
+      "description": "Alcohol-themed class skill granted by Princess Donut’s Football Hooligan class selection on Floor 4.",
+      "notificationDelivery": {
+        "delivered": true,
+        "kind": "skill",
+        "severity": "success",
+        "title": "New Skill: Guinness",
+        "message": "Princess Donut unlocked Guinness via the Football Hooligan class."
+      }
+    },
+    {
+      "id": "evt-f4-skill-donut-hover",
+      "sequence": 233,
+      "type": "SkillGranted",
+      "position": {
+        "floor": 4,
+        "book": 3,
+        "chapter": 2
+      },
+      "summary": "Princess Donut gains the Hover skill from equipping the Dragonfly Tiara on Floor 4.",
+      "evidence": [
+        {
+          "sourceId": "src-fandom-donut-p355-f4",
+          "confidence": "confirmed",
+          "locator": {
+            "book": 3,
+            "chapter": 2
+          }
+        },
+        {
+          "sourceId": "src-fandom-bk3-summaries-p355-f4",
+          "confidence": "confirmed",
+          "locator": {
+            "book": 3,
+            "chapter": 2
+          }
+        }
+      ],
+      "skillId": "skill-hover",
+      "name": "Hover",
+      "owner": "donut",
+      "category": "utility",
+      "description": "Allows Princess Donut to hover above the ground; granted by the Dragonfly Tiara equipped on Floor 4."
+    },
+    {
+      "id": "evt-f4-spell-hole-lvl1",
+      "sequence": 234,
+      "type": "SpellGranted",
+      "position": {
+        "floor": 4,
+        "book": 3,
+        "chapter": 2
+      },
+      "summary": "Princess Donut permanently learns the Hole spell at Level 1 via her Floor 4 Dungeon Book of the Floor Club tome.",
+      "evidence": [
+        {
+          "sourceId": "src-fandom-hole",
+          "confidence": "confirmed",
+          "locator": {
+            "book": 3,
+            "chapter": 2
+          }
+        },
+        {
+          "sourceId": "src-fandom-bk3-summaries-p355-f4",
+          "confidence": "confirmed",
+          "locator": {
+            "book": 3,
+            "chapter": 2
+          }
+        }
+      ],
+      "spell": {
+        "spellId": "spell-hole",
+        "name": "Hole",
+        "owner": "donut",
+        "abilityKind": "spell",
+        "level": 1,
+        "acquisitionSource": {
+          "kind": "dungeon-book",
+          "name": "Floor 4 Dungeon Book of the Floor Club"
+        },
+        "description": "Opens a destructive hole through surfaces; permanently learned via tome."
+      },
+      "notificationDelivery": {
+        "delivered": true,
+        "kind": "skill",
+        "severity": "success",
+        "title": "New Spell Learned: Hole (Level 1)",
+        "message": "Princess Donut permanently learned Hole (Level 1) from her Dungeon Book of the Floor Club tome."
+      }
+    },
+    {
+      "id": "evt-f4-leaderboard-ep16",
+      "sequence": 235,
       "type": "LeaderboardPublished",
       "position": {
         "floor": 4,
@@ -8000,7 +8488,7 @@
     },
     {
       "id": "evt-f4-mongo-level-14",
-      "sequence": 232,
+      "sequence": 236,
       "type": "PetUpdated",
       "position": {
         "floor": 4,
@@ -8021,8 +8509,46 @@
       "level": 14
     },
     {
+      "id": "evt-f4-crafting-studio-upgrade",
+      "sequence": 237,
+      "type": "NarrativeEvent",
+      "position": {
+        "floor": 4,
+        "book": 3,
+        "chapter": 4
+      },
+      "summary": "Carl upgrades the Royal Palace’s crafting workspace into an Enhanced Crafting Studio on Floor 4, enabling advanced bomb and gear fabrication.",
+      "evidence": [
+        {
+          "sourceId": "src-fandom-crafting",
+          "confidence": "confirmed",
+          "locator": {
+            "book": 3,
+            "chapter": 4
+          }
+        },
+        {
+          "sourceId": "src-fandom-royal-palace-p355-f4",
+          "confidence": "confirmed",
+          "locator": {
+            "book": 3,
+            "chapter": 4
+          }
+        },
+        {
+          "sourceId": "src-fandom-bk3-summaries-p355-f4",
+          "confidence": "confirmed",
+          "locator": {
+            "book": 3,
+            "chapter": 4
+          }
+        }
+      ],
+      "kind": "other"
+    },
+    {
       "id": "evt-f4-mongo-level-15",
-      "sequence": 233,
+      "sequence": 238,
       "type": "PetUpdated",
       "position": {
         "floor": 4,
@@ -8053,7 +8579,7 @@
     },
     {
       "id": "evt-f4-mongo-saddle-equipped",
-      "sequence": 234,
+      "sequence": 239,
       "type": "PetItemEquipped",
       "position": {
         "floor": 4,
@@ -8082,7 +8608,7 @@
     },
     {
       "id": "evt-f4-royal-palace-merged",
-      "sequence": 235,
+      "sequence": 240,
       "type": "NarrativeEvent",
       "position": {
         "floor": 4,
@@ -8114,8 +8640,46 @@
       }
     },
     {
+      "id": "evt-f4-cookbook-acquired",
+      "sequence": 241,
+      "type": "NarrativeEvent",
+      "position": {
+        "floor": 4,
+        "book": 3,
+        "chapter": 7
+      },
+      "summary": "Carl acquires the Dungeon Anarchist’s Cookbook (25th Edition) from the Prize Carousel in Book 3, Chapter 7, unlocking hidden multi-edition crawler recipes and notes.",
+      "evidence": [
+        {
+          "sourceId": "src-fandom-cookbook",
+          "confidence": "confirmed",
+          "locator": {
+            "book": 3,
+            "chapter": 7
+          }
+        },
+        {
+          "sourceId": "src-fandom-prize-carousel",
+          "confidence": "confirmed",
+          "locator": {
+            "book": 3,
+            "chapter": 7
+          }
+        },
+        {
+          "sourceId": "src-fandom-chaco-p355-f4",
+          "confidence": "confirmed",
+          "locator": {
+            "book": 3,
+            "chapter": 7
+          }
+        }
+      ],
+      "kind": "other"
+    },
+    {
       "id": "evt-f4-spine-002",
-      "sequence": 236,
+      "sequence": 242,
       "type": "NarrativeEvent",
       "position": {
         "floor": 4,
@@ -8136,8 +8700,68 @@
       "kind": "other"
     },
     {
+      "id": "evt-f4-cookbook-secrecy-protocol",
+      "sequence": 243,
+      "type": "NarrativeEvent",
+      "position": {
+        "floor": 4,
+        "book": 3,
+        "chapter": 8
+      },
+      "summary": "Carl reads the Dungeon Anarchist’s Cookbook secrecy protocol in Book 3, Chapter 8: its true contents are hidden from showrunners and must never be spoken aloud.",
+      "evidence": [
+        {
+          "sourceId": "src-fandom-cookbook",
+          "confidence": "confirmed",
+          "locator": {
+            "book": 3,
+            "chapter": 8
+          }
+        },
+        {
+          "sourceId": "src-fandom-bk3-summaries-p355-f4",
+          "confidence": "confirmed",
+          "locator": {
+            "book": 3,
+            "chapter": 8
+          }
+        }
+      ],
+      "kind": "other"
+    },
+    {
+      "id": "evt-f4-crafting-train-landmines",
+      "sequence": 244,
+      "type": "NarrativeEvent",
+      "position": {
+        "floor": 4,
+        "book": 3,
+        "chapter": 11
+      },
+      "summary": "Carl crafts improvised train-derailing landmines on Floor 4 to ambush pursuing Abyssal Iron Tangle trains.",
+      "evidence": [
+        {
+          "sourceId": "src-fandom-crafting",
+          "confidence": "confirmed",
+          "locator": {
+            "book": 3,
+            "chapter": 11
+          }
+        },
+        {
+          "sourceId": "src-fandom-bk3-summaries-p355-f4",
+          "confidence": "confirmed",
+          "locator": {
+            "book": 3,
+            "chapter": 11
+          }
+        }
+      ],
+      "kind": "other"
+    },
+    {
       "id": "evt-f4-leaderboard-ep18",
-      "sequence": 237,
+      "sequence": 245,
       "type": "LeaderboardPublished",
       "position": {
         "floor": 4,
@@ -8193,8 +8817,213 @@
       ]
     },
     {
+      "id": "evt-f4-spell-hole-lvl2",
+      "sequence": 246,
+      "type": "SpellGranted",
+      "position": {
+        "floor": 4,
+        "book": 3,
+        "chapter": 12
+      },
+      "summary": "Princess Donut levels up the Hole spell to Level 2 on Floor 4.",
+      "evidence": [
+        {
+          "sourceId": "src-fandom-hole",
+          "confidence": "confirmed",
+          "locator": {
+            "book": 3,
+            "chapter": 12
+          }
+        }
+      ],
+      "spell": {
+        "spellId": "spell-hole",
+        "name": "Hole",
+        "owner": "donut",
+        "abilityKind": "spell",
+        "level": 2,
+        "acquisitionSource": {
+          "kind": "dungeon-book",
+          "name": "Floor 4 Dungeon Book of the Floor Club"
+        },
+        "description": "Opens a larger destructive hole through surfaces; upgraded to Level 2 through repeated Floor 4 casts."
+      },
+      "notificationDelivery": {
+        "delivered": true,
+        "kind": "progression",
+        "severity": "info",
+        "title": "Spell Level Up: Hole (Level 2)",
+        "message": "Princess Donut’s Hole spell increased to Level 2."
+      }
+    },
+    {
+      "id": "evt-f4-crafting-sappers-table-lvl3",
+      "sequence": 247,
+      "type": "NarrativeEvent",
+      "position": {
+        "floor": 4,
+        "book": 3,
+        "chapter": 13
+      },
+      "summary": "Carl upgrades his Sapper’s Table to Level 3 on Floor 4, unlocking higher-tier explosive recipes and safer component handling.",
+      "evidence": [
+        {
+          "sourceId": "src-fandom-sappers-table",
+          "confidence": "confirmed",
+          "locator": {
+            "book": 3,
+            "chapter": 13
+          }
+        },
+        {
+          "sourceId": "src-fandom-bk3-summaries-p355-f4",
+          "confidence": "confirmed",
+          "locator": {
+            "book": 3,
+            "chapter": 13
+          }
+        }
+      ],
+      "kind": "other"
+    },
+    {
+      "id": "evt-f4-spell-hole-lvl3",
+      "sequence": 248,
+      "type": "SpellGranted",
+      "position": {
+        "floor": 4,
+        "book": 3,
+        "chapter": 14
+      },
+      "summary": "Princess Donut levels up the Hole spell to Level 3 on Floor 4.",
+      "evidence": [
+        {
+          "sourceId": "src-fandom-hole",
+          "confidence": "confirmed",
+          "locator": {
+            "book": 3,
+            "chapter": 14
+          }
+        }
+      ],
+      "spell": {
+        "spellId": "spell-hole",
+        "name": "Hole",
+        "owner": "donut",
+        "abilityKind": "spell",
+        "level": 3,
+        "acquisitionSource": {
+          "kind": "dungeon-book",
+          "name": "Floor 4 Dungeon Book of the Floor Club"
+        },
+        "description": "Opens a major breach through reinforced dungeon structures; upgraded to Level 3 on Floor 4."
+      },
+      "notificationDelivery": {
+        "delivered": true,
+        "kind": "progression",
+        "severity": "info",
+        "title": "Spell Level Up: Hole (Level 3)",
+        "message": "Princess Donut’s Hole spell increased to Level 3."
+      }
+    },
+    {
+      "id": "evt-f4-skill-donut-love-vampire",
+      "sequence": 249,
+      "type": "SkillGranted",
+      "position": {
+        "floor": 4,
+        "book": 3,
+        "chapter": 15
+      },
+      "summary": "Princess Donut unlocks the Love Vampire benefit upon crossing 100 Charisma on Floor 4.",
+      "evidence": [
+        {
+          "sourceId": "src-fandom-donut-p355-f4",
+          "confidence": "confirmed",
+          "locator": {
+            "book": 3,
+            "chapter": 15
+          }
+        },
+        {
+          "sourceId": "src-fandom-bk3-summaries-p355-f4",
+          "confidence": "confirmed",
+          "locator": {
+            "book": 3,
+            "chapter": 15
+          }
+        }
+      ],
+      "skillId": "skill-love-vampire",
+      "name": "Love Vampire",
+      "owner": "donut",
+      "category": "passive",
+      "description": "Passive Charisma milestone benefit unlocked when Princess Donut reaches 100 Charisma on Floor 4.",
+      "notificationDelivery": {
+        "delivered": true,
+        "kind": "skill",
+        "severity": "success",
+        "title": "Charisma Milestone: Love Vampire",
+        "message": "Princess Donut reached 100 Charisma and unlocked Love Vampire."
+      }
+    },
+    {
+      "id": "evt-f4-katia-skills-floor4",
+      "sequence": 250,
+      "type": "NarrativeEvent",
+      "position": {
+        "floor": 4,
+        "book": 3,
+        "chapter": 16
+      },
+      "summary": "Katia Grim develops her Floor 4 Doppelganger toolkit including Find Crawler, Catcher, Rooted in Place, and Crowd Blast to anchor the party’s train battles.",
+      "evidence": [
+        {
+          "sourceId": "src-fandom-katia-p355-f4",
+          "confidence": "corroborated",
+          "locator": {
+            "book": 3,
+            "chapter": 16
+          }
+        },
+        {
+          "sourceId": "src-fandom-find-crawler",
+          "confidence": "corroborated",
+          "locator": {
+            "book": 3,
+            "chapter": 16
+          }
+        },
+        {
+          "sourceId": "src-fandom-catcher",
+          "confidence": "corroborated",
+          "locator": {
+            "book": 3,
+            "chapter": 16
+          }
+        },
+        {
+          "sourceId": "src-fandom-rooted-in-place",
+          "confidence": "corroborated",
+          "locator": {
+            "book": 3,
+            "chapter": 16
+          }
+        },
+        {
+          "sourceId": "src-fandom-crowd-blast",
+          "confidence": "corroborated",
+          "locator": {
+            "book": 3,
+            "chapter": 16
+          }
+        }
+      ],
+      "kind": "other"
+    },
+    {
       "id": "evt-f4-spine-003",
-      "sequence": 238,
+      "sequence": 251,
       "type": "NarrativeEvent",
       "position": {
         "floor": 4,
@@ -8216,7 +9045,7 @@
     },
     {
       "id": "evt-f4-mongo-level-23",
-      "sequence": 239,
+      "sequence": 252,
       "type": "PetUpdated",
       "position": {
         "floor": 4,
@@ -8238,7 +9067,7 @@
     },
     {
       "id": "evt-f4-katia-permanent-member",
-      "sequence": 240,
+      "sequence": 253,
       "type": "NarrativeEvent",
       "position": {
         "floor": 4,
@@ -8268,7 +9097,7 @@
     },
     {
       "id": "evt-f4-leaderboard-ep21",
-      "sequence": 241,
+      "sequence": 254,
       "type": "LeaderboardPublished",
       "position": {
         "floor": 4,
@@ -8357,8 +9186,50 @@
       ]
     },
     {
+      "id": "evt-f4-skill-carl-explosives-lvl11",
+      "sequence": 255,
+      "type": "SkillGranted",
+      "position": {
+        "floor": 4,
+        "book": 3,
+        "chapter": 27
+      },
+      "summary": "Carl levels Explosives Handling to Level 11 during the late Floor 4 train battles.",
+      "evidence": [
+        {
+          "sourceId": "src-fandom-explosives-handling",
+          "confidence": "confirmed",
+          "locator": {
+            "book": 3,
+            "chapter": 27
+          }
+        },
+        {
+          "sourceId": "src-fandom-bk3-summaries-p355-f4",
+          "confidence": "confirmed",
+          "locator": {
+            "book": 3,
+            "chapter": 27
+          }
+        }
+      ],
+      "skillId": "skill-explosives-handling",
+      "name": "Explosives Handling",
+      "owner": "carl",
+      "rank": "Level 11",
+      "category": "combat",
+      "description": "Improves explosive crafting reliability, blast control, and handling safety; reaches Level 11 on Floor 4.",
+      "notificationDelivery": {
+        "delivered": true,
+        "kind": "progression",
+        "severity": "info",
+        "title": "Skill Level Up: Explosives Handling (Level 11)",
+        "message": "Carl’s Explosives Handling skill reached Level 11."
+      }
+    },
+    {
       "id": "evt-f4-self-destruct",
-      "sequence": 242,
+      "sequence": 256,
       "type": "NarrativeEvent",
       "position": {
         "floor": 4,
@@ -8388,7 +9259,7 @@
     },
     {
       "id": "evt-f4-mordecai-chaco-timeout",
-      "sequence": 243,
+      "sequence": 257,
       "type": "NarrativeEvent",
       "position": {
         "floor": 4,
@@ -8431,7 +9302,7 @@
     },
     {
       "id": "evt-f4-mongo-level-26",
-      "sequence": 244,
+      "sequence": 258,
       "type": "PetUpdated",
       "position": {
         "floor": 4,
@@ -8453,7 +9324,7 @@
     },
     {
       "id": "evt-f4-spine-004",
-      "sequence": 245,
+      "sequence": 259,
       "type": "NarrativeEvent",
       "position": {
         "floor": 4,
@@ -8483,7 +9354,7 @@
     },
     {
       "id": "evt-f4-stairwells-unlocked",
-      "sequence": 246,
+      "sequence": 260,
       "type": "NarrativeEvent",
       "position": {
         "floor": 4,
@@ -8519,8 +9390,56 @@
       "kind": "rule-changed"
     },
     {
+      "id": "evt-f4-skill-carl-marked-for-death",
+      "sequence": 261,
+      "type": "SkillGranted",
+      "position": {
+        "floor": 4,
+        "book": 3
+      },
+      "summary": "Carl gains access to the Marked for Death skill via the Ring of Divine Suffering on Floor 4.",
+      "evidence": [
+        {
+          "sourceId": "src-fandom-carl",
+          "confidence": "corroborated",
+          "locator": {
+            "book": 3
+          }
+        }
+      ],
+      "skillId": "skill-marked-for-death",
+      "name": "Marked for Death",
+      "owner": "carl",
+      "category": "combat",
+      "description": "Active skill granted by the Ring of Divine Suffering; marks a target so killing them siphons stat points while inflicting severe left-to-fester debuffs."
+    },
+    {
+      "id": "evt-f4-skill-donut-queasy-resistance",
+      "sequence": 262,
+      "type": "SkillGranted",
+      "position": {
+        "floor": 4,
+        "book": 3
+      },
+      "summary": "Princess Donut develops Queasy Resistance while riding the Abyssal Iron Tangle trains on Floor 4.",
+      "evidence": [
+        {
+          "sourceId": "src-fandom-donut-p355-f4",
+          "confidence": "corroborated",
+          "locator": {
+            "book": 3
+          }
+        }
+      ],
+      "skillId": "skill-queasy-resistance",
+      "name": "Queasy Resistance",
+      "owner": "donut",
+      "category": "passive",
+      "description": "Passive resistance against nausea and motion sickness gained while navigating the Iron Tangle’s trains."
+    },
+    {
       "id": "evt-f4-descended",
-      "sequence": 247,
+      "sequence": 263,
       "type": "NarrativeEvent",
       "position": {
         "floor": 4,
@@ -8549,7 +9468,7 @@
     },
     {
       "id": "evt-f5-entered",
-      "sequence": 248,
+      "sequence": 264,
       "type": "NarrativeEvent",
       "position": {
         "floor": 5,
@@ -8593,7 +9512,7 @@
     },
     {
       "id": "evt-f5-mordecai-skyfowl",
-      "sequence": 249,
+      "sequence": 265,
       "type": "NarrativeEvent",
       "position": {
         "floor": 5,
@@ -8629,7 +9548,7 @@
     },
     {
       "id": "evt-f5-rule-bubbles",
-      "sequence": 250,
+      "sequence": 266,
       "type": "NarrativeEvent",
       "position": {
         "floor": 5,
@@ -8651,7 +9570,7 @@
     },
     {
       "id": "evt-f5-rule-bounty-multiplier",
-      "sequence": 251,
+      "sequence": 267,
       "type": "NarrativeEvent",
       "position": {
         "floor": 5,
@@ -8678,8 +9597,85 @@
       "kind": "rule-changed"
     },
     {
+      "id": "evt-f5-crafting-surefire",
+      "sequence": 268,
+      "type": "NarrativeEvent",
+      "position": {
+        "floor": 5,
+        "book": 4,
+        "chapter": 2
+      },
+      "summary": "Carl crafts Surefire waterproofing gel using Dungeon Anarchist’s Cookbook knowledge so his fuses and explosives ignite reliably inside Floor 5’s flooded zones.",
+      "evidence": [
+        {
+          "sourceId": "src-fandom-surefire",
+          "confidence": "confirmed",
+          "locator": {
+            "book": 4,
+            "chapter": 2
+          }
+        },
+        {
+          "sourceId": "src-parapith-bk4-p355-f5",
+          "confidence": "confirmed",
+          "locator": {
+            "book": 4,
+            "chapter": 2
+          }
+        }
+      ],
+      "kind": "other"
+    },
+    {
+      "id": "evt-f5-spell-donut-astral-paw",
+      "sequence": 269,
+      "type": "SpellGranted",
+      "position": {
+        "floor": 5,
+        "book": 4,
+        "chapter": 5
+      },
+      "summary": "Princess Donut permanently learns the Astral Paw spell on Floor 5 via her Dungeon Book of the Floor Club tome.",
+      "evidence": [
+        {
+          "sourceId": "src-fandom-astral-paw",
+          "confidence": "confirmed",
+          "locator": {
+            "book": 4,
+            "chapter": 5
+          }
+        },
+        {
+          "sourceId": "src-fandom-book-club",
+          "confidence": "confirmed",
+          "locator": {
+            "book": 4,
+            "chapter": 5
+          }
+        }
+      ],
+      "spell": {
+        "spellId": "spell-astral-paw",
+        "name": "Astral Paw",
+        "owner": "donut",
+        "abilityKind": "spell",
+        "acquisitionSource": {
+          "kind": "dungeon-book",
+          "name": "Floor 5 Dungeon Book of the Floor Club"
+        },
+        "description": "Summons a giant spectral cat paw to swat, crush, or knock back targets at range."
+      },
+      "notificationDelivery": {
+        "delivered": true,
+        "kind": "skill",
+        "severity": "success",
+        "title": "New Spell Learned: Astral Paw",
+        "message": "Princess Donut permanently learned Astral Paw on Floor 5."
+      }
+    },
+    {
       "id": "evt-f5-spine-001",
-      "sequence": 252,
+      "sequence": 270,
       "type": "NarrativeEvent",
       "position": {
         "floor": 5,
@@ -8707,7 +9703,7 @@
     },
     {
       "id": "evt-f5-rule-gate-feral-gods",
-      "sequence": 253,
+      "sequence": 271,
       "type": "NarrativeEvent",
       "position": {
         "floor": 5,
@@ -8748,7 +9744,7 @@
     },
     {
       "id": "evt-f5-rule-emberus-worship",
-      "sequence": 254,
+      "sequence": 272,
       "type": "NarrativeEvent",
       "position": {
         "floor": 5,
@@ -8775,8 +9771,70 @@
       "kind": "rule-changed"
     },
     {
+      "id": "evt-f5-spell-donut-wall-of-fire",
+      "sequence": 273,
+      "type": "SpellGranted",
+      "position": {
+        "floor": 5,
+        "book": 4,
+        "chapter": 10
+      },
+      "summary": "Princess Donut unlocks and deploys the Wall of Fire spell on Floor 5.",
+      "evidence": [
+        {
+          "sourceId": "src-fandom-wall-of-fire",
+          "confidence": "corroborated",
+          "locator": {
+            "book": 4,
+            "chapter": 10
+          }
+        }
+      ],
+      "spell": {
+        "spellId": "spell-wall-of-fire",
+        "name": "Wall of Fire",
+        "owner": "donut",
+        "abilityKind": "spell",
+        "acquisitionSource": {
+          "kind": "crawler-menu",
+          "name": "Floor 5 Spell Progression"
+        },
+        "description": "Raises a blazing barrier of fire across the battlefield to block and incinerate advancing enemies."
+      }
+    },
+    {
+      "id": "evt-f5-crafting-coffee-shop-author-kit",
+      "sequence": 274,
+      "type": "NarrativeEvent",
+      "position": {
+        "floor": 5,
+        "book": 4,
+        "chapter": 13
+      },
+      "summary": "Carl acquires the Coffee Shop Author Kit on Floor 5, enabling him to write new entries and tactical diagrams into the Dungeon Anarchist’s Cookbook.",
+      "evidence": [
+        {
+          "sourceId": "src-fandom-cookbook",
+          "confidence": "confirmed",
+          "locator": {
+            "book": 4,
+            "chapter": 13
+          }
+        },
+        {
+          "sourceId": "src-fandom-bk4-summaries-p355-f5",
+          "confidence": "confirmed",
+          "locator": {
+            "book": 4,
+            "chapter": 13
+          }
+        }
+      ],
+      "kind": "other"
+    },
+    {
       "id": "evt-f5-spine-002",
-      "sequence": 255,
+      "sequence": 275,
       "type": "NarrativeEvent",
       "position": {
         "floor": 5,
@@ -8798,7 +9856,7 @@
     },
     {
       "id": "evt-f5-mongo-level-29",
-      "sequence": 256,
+      "sequence": 276,
       "type": "PetUpdated",
       "position": {
         "floor": 5,
@@ -8819,8 +9877,46 @@
       "level": 29
     },
     {
+      "id": "evt-f5-crafting-robot-donut-trap",
+      "sequence": 277,
+      "type": "NarrativeEvent",
+      "position": {
+        "floor": 5,
+        "book": 4,
+        "chapter": 18
+      },
+      "summary": "Carl fabricates an explosive Robot Donut decoy trap on Floor 5 using Cookbook engineering and Explosives Handling.",
+      "evidence": [
+        {
+          "sourceId": "src-fandom-cookbook",
+          "confidence": "confirmed",
+          "locator": {
+            "book": 4,
+            "chapter": 18
+          }
+        },
+        {
+          "sourceId": "src-fandom-explosives-handling",
+          "confidence": "confirmed",
+          "locator": {
+            "book": 4,
+            "chapter": 18
+          }
+        },
+        {
+          "sourceId": "src-fandom-bk4-summaries-p355-f5",
+          "confidence": "confirmed",
+          "locator": {
+            "book": 4,
+            "chapter": 18
+          }
+        }
+      ],
+      "kind": "other"
+    },
+    {
       "id": "evt-f5-off-dungeon-gap",
-      "sequence": 257,
+      "sequence": 278,
       "type": "NarrativeEvent",
       "position": {
         "floor": 5,
@@ -8842,7 +9938,7 @@
     },
     {
       "id": "evt-f5-samantha-recovered",
-      "sequence": 258,
+      "sequence": 279,
       "type": "NarrativeEvent",
       "position": {
         "floor": 5,
@@ -8877,7 +9973,7 @@
     },
     {
       "id": "evt-f5-spine-003",
-      "sequence": 259,
+      "sequence": 280,
       "type": "NarrativeEvent",
       "position": {
         "floor": 5,
@@ -8906,7 +10002,7 @@
     },
     {
       "id": "evt-f5-samantha-awakened",
-      "sequence": 260,
+      "sequence": 281,
       "type": "NarrativeEvent",
       "position": {
         "floor": 5,
@@ -8941,8 +10037,38 @@
       }
     },
     {
+      "id": "evt-f5-katia-hanzo-spell",
+      "sequence": 282,
+      "type": "NarrativeEvent",
+      "position": {
+        "floor": 5,
+        "book": 4,
+        "chapter": 25
+      },
+      "summary": "Katia Grim acquires and uses the Hanzo spell on Floor 5 to sharpen and reinforce her morphed metal blades.",
+      "evidence": [
+        {
+          "sourceId": "src-fandom-hanzo",
+          "confidence": "corroborated",
+          "locator": {
+            "book": 4,
+            "chapter": 25
+          }
+        },
+        {
+          "sourceId": "src-fandom-katia",
+          "confidence": "corroborated",
+          "locator": {
+            "book": 4,
+            "chapter": 25
+          }
+        }
+      ],
+      "kind": "other"
+    },
+    {
       "id": "evt-f5-samantha-hired-trainer",
-      "sequence": 261,
+      "sequence": 283,
       "type": "NarrativeEvent",
       "position": {
         "floor": 5,
@@ -8971,7 +10097,7 @@
     },
     {
       "id": "evt-f5-mongo-shrapnel-injury",
-      "sequence": 262,
+      "sequence": 284,
       "type": "PetUpdated",
       "position": {
         "floor": 5,
@@ -8992,7 +10118,7 @@
     },
     {
       "id": "evt-f5-mongo-level-33",
-      "sequence": 263,
+      "sequence": 285,
       "type": "PetUpdated",
       "position": {
         "floor": 5,
@@ -9014,8 +10140,58 @@
       "conditionStatus": "Healthy"
     },
     {
+      "id": "evt-f5-skill-carl-emberus-worship",
+      "sequence": 286,
+      "type": "SkillGranted",
+      "position": {
+        "floor": 5,
+        "book": 4,
+        "chapter": 31
+      },
+      "summary": "Carl unlocks Emberus Worship (Acolyte) on Floor 5 after entering clerical service to the fire god Emberus.",
+      "evidence": [
+        {
+          "sourceId": "src-fandom-emberus",
+          "confidence": "confirmed",
+          "locator": {
+            "book": 4,
+            "chapter": 31
+          }
+        },
+        {
+          "sourceId": "src-fandom-bk4-summaries-p355-f5",
+          "confidence": "confirmed",
+          "locator": {
+            "book": 4,
+            "chapter": 31
+          }
+        },
+        {
+          "sourceId": "src-fandom-carl-f5",
+          "confidence": "confirmed",
+          "locator": {
+            "book": 4,
+            "chapter": 31
+          }
+        }
+      ],
+      "skillId": "skill-emberus-worship",
+      "name": "Emberus Worship (Acolyte)",
+      "owner": "carl",
+      "rank": "Acolyte",
+      "category": "passive",
+      "description": "Clerical deity worship skill granted when Carl pledges acolyte service to Emberus on Floor 5.",
+      "notificationDelivery": {
+        "delivered": true,
+        "kind": "skill",
+        "severity": "warning",
+        "title": "Deity Skill Granted: Emberus Worship (Acolyte)",
+        "message": "Carl gained Emberus Worship (Acolyte) with clerical boons and obligations."
+      }
+    },
+    {
       "id": "evt-f5-spine-004",
-      "sequence": 264,
+      "sequence": 287,
       "type": "NarrativeEvent",
       "position": {
         "floor": 5,
@@ -9050,7 +10226,7 @@
     },
     {
       "id": "evt-f5-final-crystal",
-      "sequence": 265,
+      "sequence": 288,
       "type": "NarrativeEvent",
       "position": {
         "floor": 5,
@@ -9071,7 +10247,7 @@
     },
     {
       "id": "evt-f5-samantha-launched-slit",
-      "sequence": 266,
+      "sequence": 289,
       "type": "NarrativeEvent",
       "position": {
         "floor": 5,
@@ -9100,8 +10276,56 @@
       "kind": "encounter-resolved"
     },
     {
+      "id": "evt-f5-skill-carl-sticky-feet",
+      "sequence": 290,
+      "type": "SkillGranted",
+      "position": {
+        "floor": 5,
+        "book": 4
+      },
+      "summary": "Carl gains the Sticky Feet Benefit passive on Floor 5.",
+      "evidence": [
+        {
+          "sourceId": "src-fandom-carl-f5",
+          "confidence": "corroborated",
+          "locator": {
+            "book": 4
+          }
+        }
+      ],
+      "skillId": "skill-sticky-feet-benefit",
+      "name": "Sticky Feet Benefit",
+      "owner": "carl",
+      "category": "passive",
+      "description": "Passive traction and adhesion benefit granted by Carl’s Floor 5 toe ring equipment."
+    },
+    {
+      "id": "evt-f5-skill-carl-super-spreader",
+      "sequence": 291,
+      "type": "SkillGranted",
+      "position": {
+        "floor": 5,
+        "book": 4
+      },
+      "summary": "Carl gains the Super Spreader Benefit passive from the Toe Ring of the Leprous Bandit on Floor 5.",
+      "evidence": [
+        {
+          "sourceId": "src-fandom-carl-f5",
+          "confidence": "corroborated",
+          "locator": {
+            "book": 4
+          }
+        }
+      ],
+      "skillId": "skill-super-spreader-benefit",
+      "name": "Super Spreader Benefit",
+      "owner": "carl",
+      "category": "passive",
+      "description": "Passive contagion benefit granted by the Toe Ring of the Leprous Bandit on Floor 5."
+    },
+    {
       "id": "evt-f5-descended",
-      "sequence": 267,
+      "sequence": 292,
       "type": "NarrativeEvent",
       "position": {
         "floor": 5,
@@ -9130,7 +10354,7 @@
     },
     {
       "id": "evt-f6-entered",
-      "sequence": 268,
+      "sequence": 293,
       "type": "NarrativeEvent",
       "position": {
         "floor": 6,
@@ -9174,7 +10398,7 @@
     },
     {
       "id": "evt-f6-mordecai-pocket-kuma",
-      "sequence": 269,
+      "sequence": 294,
       "type": "NarrativeEvent",
       "position": {
         "floor": 6,
@@ -9203,8 +10427,175 @@
       "kind": "transformation"
     },
     {
+      "id": "evt-f6-skill-carl-explosives-agent-provocateur",
+      "sequence": 295,
+      "type": "SkillGranted",
+      "position": {
+        "floor": 6,
+        "book": 5,
+        "chapter": 1
+      },
+      "summary": "Carl’s Agent Provocateur specialization on Floor 6 grants a +2 bonus to Explosives Handling.",
+      "evidence": [
+        {
+          "sourceId": "src-fandom-explosives-handling",
+          "confidence": "confirmed",
+          "locator": {
+            "book": 5,
+            "chapter": 1
+          }
+        },
+        {
+          "sourceId": "src-fandom-compensated-anarchist",
+          "confidence": "confirmed",
+          "locator": {
+            "book": 5,
+            "chapter": 1
+          }
+        }
+      ],
+      "skillId": "skill-explosives-handling",
+      "name": "Explosives Handling",
+      "owner": "carl",
+      "rank": "Level 11",
+      "modifier": "+2",
+      "category": "combat",
+      "description": "Carl’s Floor 6 Agent Provocateur class specialization grants a permanent +2 bonus to Explosives Handling.",
+      "notificationDelivery": {
+        "delivered": true,
+        "kind": "skill",
+        "severity": "success",
+        "title": "Class Bonus: Explosives Handling (+2)",
+        "message": "Agent Provocateur specialization boosted Carl’s Explosives Handling by +2."
+      }
+    },
+    {
+      "id": "evt-f6-spell-donut-standing-ovation",
+      "sequence": 296,
+      "type": "SpellGranted",
+      "position": {
+        "floor": 6,
+        "book": 5,
+        "chapter": 1
+      },
+      "summary": "Princess Donut unlocks the Standing Ovation spell upon advancing to the Legendary Diva class on Floor 6.",
+      "evidence": [
+        {
+          "sourceId": "src-fandom-standing-ovation",
+          "confidence": "confirmed",
+          "locator": {
+            "book": 5,
+            "chapter": 1
+          }
+        },
+        {
+          "sourceId": "src-fandom-donut",
+          "confidence": "confirmed",
+          "locator": {
+            "book": 5,
+            "chapter": 1
+          }
+        }
+      ],
+      "spell": {
+        "spellId": "spell-standing-ovation",
+        "name": "Standing Ovation",
+        "owner": "donut",
+        "abilityKind": "spell",
+        "acquisitionSource": {
+          "kind": "crawler-menu",
+          "name": "Legendary Diva Class Selection"
+        },
+        "description": "Signature Legendary Diva spell that rallies allies and amplifies performance-based buffs."
+      },
+      "notificationDelivery": {
+        "delivered": true,
+        "kind": "skill",
+        "severity": "success",
+        "title": "New Class Spell: Standing Ovation",
+        "message": "Princess Donut unlocked Standing Ovation via Legendary Diva."
+      }
+    },
+    {
+      "id": "evt-f6-spell-donut-encore",
+      "sequence": 297,
+      "type": "SpellGranted",
+      "position": {
+        "floor": 6,
+        "book": 5,
+        "chapter": 1
+      },
+      "summary": "Princess Donut unlocks the Encore spell upon advancing to the Legendary Diva class on Floor 6.",
+      "evidence": [
+        {
+          "sourceId": "src-fandom-encore",
+          "confidence": "confirmed",
+          "locator": {
+            "book": 5,
+            "chapter": 1
+          }
+        },
+        {
+          "sourceId": "src-fandom-donut",
+          "confidence": "confirmed",
+          "locator": {
+            "book": 5,
+            "chapter": 1
+          }
+        }
+      ],
+      "spell": {
+        "spellId": "spell-encore",
+        "name": "Encore",
+        "owner": "donut",
+        "abilityKind": "spell",
+        "acquisitionSource": {
+          "kind": "crawler-menu",
+          "name": "Legendary Diva Class Selection"
+        },
+        "description": "Legendary Diva class spell that replays or extends the effects of a recently cast performance ability."
+      },
+      "notificationDelivery": {
+        "delivered": true,
+        "kind": "skill",
+        "severity": "success",
+        "title": "New Class Spell: Encore",
+        "message": "Princess Donut unlocked Encore via Legendary Diva."
+      }
+    },
+    {
+      "id": "evt-f6-crafting-sappers-table-lvl5",
+      "sequence": 298,
+      "type": "NarrativeEvent",
+      "position": {
+        "floor": 6,
+        "book": 5,
+        "chapter": 1
+      },
+      "summary": "Carl upgrades his Sapper’s Table to Level 5 on Floor 6, unlocking guild-scale ordnance and Doomsday Scenario-adjacent explosive crafting.",
+      "evidence": [
+        {
+          "sourceId": "src-fandom-sappers-table",
+          "confidence": "confirmed",
+          "locator": {
+            "book": 5,
+            "chapter": 1
+          }
+        },
+        {
+          "sourceId": "src-fandom-carl-floor6",
+          "confidence": "confirmed",
+          "locator": {
+            "book": 5,
+            "chapter": 1
+          }
+        }
+      ],
+      "kind": "other"
+    },
+    {
       "id": "evt-f6-cretin-mercenaries-hired",
-      "sequence": 270,
+      "sequence": 299,
       "type": "NarrativeEvent",
       "position": {
         "floor": 6,
@@ -9261,8 +10652,48 @@
       "kind": "party-changed"
     },
     {
+      "id": "evt-f6-spell-donut-laundry-day-lvl1",
+      "sequence": 300,
+      "type": "SpellGranted",
+      "position": {
+        "floor": 6,
+        "book": 5,
+        "chapter": 10
+      },
+      "summary": "Princess Donut learns the Laundry Day spell at Level 1 on Floor 6.",
+      "evidence": [
+        {
+          "sourceId": "src-fandom-laundry-day",
+          "confidence": "confirmed",
+          "locator": {
+            "book": 5,
+            "chapter": 10
+          }
+        }
+      ],
+      "spell": {
+        "spellId": "spell-laundry-day",
+        "name": "Laundry Day",
+        "owner": "donut",
+        "abilityKind": "spell",
+        "level": 1,
+        "acquisitionSource": {
+          "kind": "dungeon-book",
+          "name": "Floor 6 Dungeon Book of the Floor Club"
+        },
+        "description": "Strips magical enchantments, curses, and active item effects off targeted enemies or gear."
+      },
+      "notificationDelivery": {
+        "delivered": true,
+        "kind": "skill",
+        "severity": "success",
+        "title": "New Spell Learned: Laundry Day (Level 1)",
+        "message": "Princess Donut learned Laundry Day (Level 1) on Floor 6."
+      }
+    },
+    {
       "id": "evt-f6-mongo-mates-kiwi",
-      "sequence": 271,
+      "sequence": 301,
       "type": "NarrativeEvent",
       "position": {
         "floor": 6,
@@ -9292,7 +10723,7 @@
     },
     {
       "id": "evt-f6-rule-hunters",
-      "sequence": 272,
+      "sequence": 302,
       "type": "NarrativeEvent",
       "position": {
         "floor": 6,
@@ -9326,7 +10757,7 @@
     },
     {
       "id": "evt-f6-rule-guild-marketplace",
-      "sequence": 273,
+      "sequence": 303,
       "type": "NarrativeEvent",
       "position": {
         "floor": 6,
@@ -9347,7 +10778,7 @@
     },
     {
       "id": "evt-f6-spine-001",
-      "sequence": 274,
+      "sequence": 304,
       "type": "NarrativeEvent",
       "position": {
         "floor": 6,
@@ -9369,7 +10800,7 @@
     },
     {
       "id": "evt-f6-spine-002",
-      "sequence": 275,
+      "sequence": 305,
       "type": "NarrativeEvent",
       "position": {
         "floor": 6,
@@ -9399,7 +10830,7 @@
     },
     {
       "id": "evt-f6-safehome-yolanda-founded",
-      "sequence": 276,
+      "sequence": 306,
       "type": "NarrativeEvent",
       "position": {
         "floor": 6,
@@ -9429,7 +10860,7 @@
     },
     {
       "id": "evt-f6-royal-court-joins-guild",
-      "sequence": 277,
+      "sequence": 307,
       "type": "NarrativeEvent",
       "position": {
         "floor": 6,
@@ -9473,7 +10904,7 @@
     },
     {
       "id": "evt-f6-katia-party-left",
-      "sequence": 278,
+      "sequence": 308,
       "type": "PartyMemberLeft",
       "position": {
         "floor": 6,
@@ -9524,7 +10955,7 @@
     },
     {
       "id": "evt-f6-kiwi-charmed-minion",
-      "sequence": 279,
+      "sequence": 309,
       "type": "NarrativeEvent",
       "position": {
         "floor": 6,
@@ -9543,8 +10974,117 @@
       "kind": "other"
     },
     {
+      "id": "evt-f6-spell-donut-fireball-lvl10",
+      "sequence": 310,
+      "type": "SpellGranted",
+      "position": {
+        "floor": 6,
+        "book": 5,
+        "chapter": 23
+      },
+      "summary": "Princess Donut gains access to Level 10 Fireball via Floor 6 equipment in Book 5, Chapter 23.",
+      "evidence": [
+        {
+          "sourceId": "src-fandom-fireball",
+          "confidence": "confirmed",
+          "locator": {
+            "book": 5,
+            "chapter": 23
+          }
+        },
+        {
+          "sourceId": "src-fandom-bk5-summaries-p355-f6",
+          "confidence": "confirmed",
+          "locator": {
+            "book": 5,
+            "chapter": 23
+          }
+        }
+      ],
+      "spell": {
+        "spellId": "spell-fireball",
+        "name": "Fireball",
+        "owner": "donut",
+        "abilityKind": "spell",
+        "level": 10,
+        "acquisitionSource": {
+          "kind": "equipment",
+          "name": "Floor 6 Fireball-Granting Equipment"
+        },
+        "description": "High-level area-of-effect Fireball spell granted at Level 10 via Floor 6 equipment."
+      }
+    },
+    {
+      "id": "evt-f6-skill-carl-dangerous-explosives",
+      "sequence": 311,
+      "type": "SkillGranted",
+      "position": {
+        "floor": 6,
+        "book": 5,
+        "chapter": 30
+      },
+      "summary": "Carl’s Bomb Upgrade Patch grants a +2 boost to Dangerous Explosives Handling on Floor 6.",
+      "evidence": [
+        {
+          "sourceId": "src-fandom-bomb-patch",
+          "confidence": "confirmed",
+          "locator": {
+            "book": 5,
+            "chapter": 30
+          }
+        },
+        {
+          "sourceId": "src-fandom-carl",
+          "confidence": "confirmed",
+          "locator": {
+            "book": 5,
+            "chapter": 30
+          }
+        }
+      ],
+      "skillId": "skill-dangerous-explosives-handling",
+      "name": "Dangerous Explosives Handling",
+      "owner": "carl",
+      "modifier": "+2",
+      "category": "combat",
+      "description": "Specialized explosive handling skill boosted by +2 from Carl’s Bomb Upgrade Patch on Floor 6."
+    },
+    {
+      "id": "evt-f6-spell-donut-laundry-day-lvl9",
+      "sequence": 312,
+      "type": "SpellGranted",
+      "position": {
+        "floor": 6,
+        "book": 5,
+        "chapter": 45
+      },
+      "summary": "Princess Donut rapidly levels Laundry Day to Level 9 during mid-Floor 6 Hunter skirmishes.",
+      "evidence": [
+        {
+          "sourceId": "src-fandom-laundry-day",
+          "confidence": "confirmed",
+          "locator": {
+            "book": 5,
+            "chapter": 45
+          }
+        }
+      ],
+      "spell": {
+        "spellId": "spell-laundry-day",
+        "name": "Laundry Day",
+        "owner": "donut",
+        "abilityKind": "spell",
+        "level": 9,
+        "acquisitionSource": {
+          "kind": "dungeon-book",
+          "name": "Floor 6 Dungeon Book of the Floor Club"
+        },
+        "description": "Rapidly leveled enchantment-stripping spell reaching Level 9 mid-Floor 6."
+      }
+    },
+    {
       "id": "evt-f6-creeping-apocalypse",
-      "sequence": 280,
+      "sequence": 313,
       "type": "NarrativeEvent",
       "position": {
         "floor": 6,
@@ -9580,7 +11120,7 @@
     },
     {
       "id": "evt-f6-rule-blood-bar",
-      "sequence": 281,
+      "sequence": 314,
       "type": "NarrativeEvent",
       "position": {
         "floor": 6,
@@ -9616,7 +11156,7 @@
     },
     {
       "id": "evt-f6-spine-003",
-      "sequence": 282,
+      "sequence": 315,
       "type": "NarrativeEvent",
       "position": {
         "floor": 6,
@@ -9645,8 +11185,124 @@
       "kind": "encounter-resolved"
     },
     {
+      "id": "evt-f6-spell-donut-laundry-day-lvl12",
+      "sequence": 316,
+      "type": "SpellGranted",
+      "position": {
+        "floor": 6,
+        "book": 5,
+        "chapter": 55
+      },
+      "summary": "Princess Donut levels Laundry Day to Level 12 in Book 5, Chapter 55.",
+      "evidence": [
+        {
+          "sourceId": "src-fandom-laundry-day",
+          "confidence": "confirmed",
+          "locator": {
+            "book": 5,
+            "chapter": 55
+          }
+        },
+        {
+          "sourceId": "src-fandom-skills",
+          "confidence": "confirmed",
+          "locator": {
+            "book": 5,
+            "chapter": 55
+          }
+        }
+      ],
+      "spell": {
+        "spellId": "spell-laundry-day",
+        "name": "Laundry Day",
+        "owner": "donut",
+        "abilityKind": "spell",
+        "level": 12,
+        "acquisitionSource": {
+          "kind": "dungeon-book",
+          "name": "Floor 6 Dungeon Book of the Floor Club"
+        },
+        "description": "Reaches Level 12 in Book 5, Chapter 55, allowing Donut to strip high-tier Hunter gear enchantments."
+      },
+      "notificationDelivery": {
+        "delivered": true,
+        "kind": "progression",
+        "severity": "info",
+        "title": "Spell Level Up: Laundry Day (Level 12)",
+        "message": "Princess Donut’s Laundry Day spell reached Level 12."
+      }
+    },
+    {
+      "id": "evt-f6-katia-floor6-skills-spells",
+      "sequence": 317,
+      "type": "NarrativeEvent",
+      "position": {
+        "floor": 6,
+        "book": 5,
+        "chapter": 58
+      },
+      "summary": "Katia Grim uses Steely Skin and her I Need My Personal Space spell during the Floor 6 Hunter campaigns.",
+      "evidence": [
+        {
+          "sourceId": "src-fandom-steely-skin",
+          "confidence": "corroborated",
+          "locator": {
+            "book": 5,
+            "chapter": 58
+          }
+        },
+        {
+          "sourceId": "src-fandom-katia-p355-f6",
+          "confidence": "corroborated",
+          "locator": {
+            "book": 5,
+            "chapter": 58
+          }
+        },
+        {
+          "sourceId": "src-fandom-personal-space",
+          "confidence": "corroborated",
+          "locator": {
+            "book": 5,
+            "chapter": 58
+          }
+        }
+      ],
+      "kind": "other"
+    },
+    {
+      "id": "evt-f6-cookbook-masquerade-plans",
+      "sequence": 318,
+      "type": "NarrativeEvent",
+      "position": {
+        "floor": 6,
+        "book": 5,
+        "chapter": 64
+      },
+      "summary": "Carl drafts new Dungeon Anarchist’s Cookbook entries and explosive contingencies ahead of The Butcher’s Masquerade.",
+      "evidence": [
+        {
+          "sourceId": "src-fandom-cookbook-entries",
+          "confidence": "confirmed",
+          "locator": {
+            "book": 5,
+            "chapter": 64
+          }
+        },
+        {
+          "sourceId": "src-fandom-cookbook",
+          "confidence": "confirmed",
+          "locator": {
+            "book": 5,
+            "chapter": 64
+          }
+        }
+      ],
+      "kind": "other"
+    },
+    {
       "id": "evt-f6-rule-masquerade",
-      "sequence": 283,
+      "sequence": 319,
       "type": "NarrativeEvent",
       "position": {
         "floor": 6,
@@ -9674,7 +11330,7 @@
     },
     {
       "id": "evt-f6-masquerade-start",
-      "sequence": 284,
+      "sequence": 320,
       "type": "NarrativeEvent",
       "position": {
         "floor": 6,
@@ -9702,8 +11358,48 @@
       "kind": "encounter-started"
     },
     {
+      "id": "evt-f6-spell-donut-all-eyes-on-me",
+      "sequence": 321,
+      "type": "SpellGranted",
+      "position": {
+        "floor": 6,
+        "book": 5,
+        "chapter": 69
+      },
+      "summary": "Princess Donut unlocks and uses the All Eyes on Me spell during The Butcher’s Masquerade in Book 5, Chapter 69.",
+      "evidence": [
+        {
+          "sourceId": "src-fandom-all-eyes-on-me",
+          "confidence": "confirmed",
+          "locator": {
+            "book": 5,
+            "chapter": 69
+          }
+        },
+        {
+          "sourceId": "src-fandom-magic",
+          "confidence": "confirmed",
+          "locator": {
+            "book": 5,
+            "chapter": 69
+          }
+        }
+      ],
+      "spell": {
+        "spellId": "spell-all-eyes-on-me",
+        "name": "All Eyes on Me",
+        "owner": "donut",
+        "abilityKind": "spell",
+        "acquisitionSource": {
+          "kind": "crawler-menu",
+          "name": "Floor 6 Legendary Diva Progression"
+        },
+        "description": "Draws intense focus and magical attention onto Princess Donut at The Butcher’s Masquerade."
+      }
+    },
+    {
       "id": "evt-f6-mongo-level-34",
-      "sequence": 285,
+      "sequence": 322,
       "type": "PetUpdated",
       "position": {
         "floor": 6,
@@ -9734,7 +11430,7 @@
     },
     {
       "id": "evt-f6-ferdinand-charmed-minion",
-      "sequence": 286,
+      "sequence": 323,
       "type": "NarrativeEvent",
       "position": {
         "floor": 6,
@@ -9772,7 +11468,7 @@
     },
     {
       "id": "evt-f6-kiwi-reverted",
-      "sequence": 287,
+      "sequence": 324,
       "type": "NarrativeEvent",
       "position": {
         "floor": 6,
@@ -9814,7 +11510,7 @@
     },
     {
       "id": "evt-f6-katia-crown-sepsis-whore",
-      "sequence": 288,
+      "sequence": 325,
       "type": "NarrativeEvent",
       "position": {
         "floor": 6,
@@ -9855,7 +11551,7 @@
     },
     {
       "id": "evt-f6-samantha-masquerade-flight",
-      "sequence": 289,
+      "sequence": 326,
       "type": "NarrativeEvent",
       "position": {
         "floor": 6,
@@ -9884,7 +11580,7 @@
     },
     {
       "id": "evt-f6-spine-004",
-      "sequence": 290,
+      "sequence": 327,
       "type": "NarrativeEvent",
       "position": {
         "floor": 6,
@@ -9921,8 +11617,56 @@
       "kind": "encounter-resolved"
     },
     {
+      "id": "evt-f6-spell-donut-laundry-day-lvl15",
+      "sequence": 328,
+      "type": "SpellGranted",
+      "position": {
+        "floor": 6,
+        "book": 5,
+        "chapter": 76
+      },
+      "summary": "Princess Donut levels Laundry Day to Level 15 during the Butcher’s Masquerade climax in Book 5, Chapter 76.",
+      "evidence": [
+        {
+          "sourceId": "src-fandom-laundry-day",
+          "confidence": "confirmed",
+          "locator": {
+            "book": 5,
+            "chapter": 76
+          }
+        },
+        {
+          "sourceId": "src-fandom-bk5-summaries-p355-f6",
+          "confidence": "confirmed",
+          "locator": {
+            "book": 5,
+            "chapter": 76
+          }
+        }
+      ],
+      "spell": {
+        "spellId": "spell-laundry-day",
+        "name": "Laundry Day",
+        "owner": "donut",
+        "abilityKind": "spell",
+        "level": 15,
+        "acquisitionSource": {
+          "kind": "dungeon-book",
+          "name": "Floor 6 Dungeon Book of the Floor Club"
+        },
+        "description": "Reaches Level 15 during the climax of The Butcher’s Masquerade, capable of stripping legendary-grade magical protections."
+      },
+      "notificationDelivery": {
+        "delivered": true,
+        "kind": "progression",
+        "severity": "success",
+        "title": "Spell Milestone: Laundry Day (Level 15)",
+        "message": "Princess Donut’s Laundry Day spell reached Level 15!"
+      }
+    },
+    {
       "id": "evt-f6-prepotente-party-joined",
-      "sequence": 291,
+      "sequence": 329,
       "type": "PartyMemberJoined",
       "position": {
         "floor": 6,
@@ -9963,7 +11707,7 @@
     },
     {
       "id": "evt-f6-mongo-stowed-carrier",
-      "sequence": 292,
+      "sequence": 330,
       "type": "PetUpdated",
       "position": {
         "floor": 6,
@@ -9986,7 +11730,7 @@
     },
     {
       "id": "evt-f6-descended",
-      "sequence": 293,
+      "sequence": 331,
       "type": "NarrativeEvent",
       "position": {
         "floor": 6,
@@ -10008,7 +11752,7 @@
     },
     {
       "id": "evt-f7-entered",
-      "sequence": 294,
+      "sequence": 332,
       "type": "NarrativeEvent",
       "position": {
         "floor": 7,
@@ -10037,7 +11781,7 @@
     },
     {
       "id": "evt-f7-mordecai-slime",
-      "sequence": 295,
+      "sequence": 333,
       "type": "NarrativeEvent",
       "position": {
         "floor": 7,
@@ -10058,7 +11802,7 @@
     },
     {
       "id": "evt-f7-prepotente-party-left",
-      "sequence": 296,
+      "sequence": 334,
       "type": "PartyMemberLeft",
       "position": {
         "floor": 7,
@@ -10093,7 +11837,7 @@
     },
     {
       "id": "evt-f7-rule-great-race",
-      "sequence": 297,
+      "sequence": 335,
       "type": "NarrativeEvent",
       "position": {
         "floor": 7,
@@ -10121,7 +11865,7 @@
     },
     {
       "id": "evt-f7-rule-prepotente-exploit",
-      "sequence": 298,
+      "sequence": 336,
       "type": "NarrativeEvent",
       "position": {
         "floor": 7,
@@ -10150,7 +11894,7 @@
     },
     {
       "id": "evt-f7-spine-001",
-      "sequence": 299,
+      "sequence": 337,
       "type": "NarrativeEvent",
       "position": {
         "floor": 7,
@@ -10178,8 +11922,53 @@
       "kind": "encounter-resolved"
     },
     {
+      "id": "evt-f7-skill-donut-spit-poison",
+      "sequence": 338,
+      "type": "SkillGranted",
+      "position": {
+        "floor": 7,
+        "book": 5
+      },
+      "summary": "Princess Donut gains the Spit Poison skill upon selecting the Viper Queen class on Floor 7 before Prepotente collapses the floor.",
+      "evidence": [
+        {
+          "sourceId": "src-fandom-spit-poison",
+          "confidence": "confirmed",
+          "locator": {
+            "book": 5
+          }
+        },
+        {
+          "sourceId": "src-fandom-donut-floor7",
+          "confidence": "confirmed",
+          "locator": {
+            "book": 5
+          }
+        },
+        {
+          "sourceId": "src-fandom-viper-queen",
+          "confidence": "confirmed",
+          "locator": {
+            "book": 5
+          }
+        }
+      ],
+      "skillId": "skill-spit-poison",
+      "name": "Spit Poison",
+      "owner": "donut",
+      "category": "combat",
+      "description": "Venomous ranged attack skill granted by Princess Donut’s Floor 7 Viper Queen class selection via Character Actor.",
+      "notificationDelivery": {
+        "delivered": true,
+        "kind": "skill",
+        "severity": "success",
+        "title": "New Skill: Spit Poison",
+        "message": "Princess Donut unlocked Spit Poison via the Viper Queen class on Floor 7."
+      }
+    },
+    {
       "id": "evt-f7-collapsed",
-      "sequence": 300,
+      "sequence": 339,
       "type": "NarrativeEvent",
       "position": {
         "floor": 7,
@@ -10858,7 +12647,7 @@
           "note": "Fourth Floor opens with a 10-day (864,000s) collapse countdown."
         },
         {
-          "sequence": 242,
+          "sequence": 256,
           "remainingSeconds": 86400,
           "evidence": [
             {
@@ -10881,7 +12670,7 @@
           "note": "At 1 day (86,400s) remaining, management initiates the Floor 4 self-destruct sequence."
         },
         {
-          "sequence": 246,
+          "sequence": 260,
           "remainingSeconds": 21600,
           "evidence": [
             {
@@ -10919,7 +12708,7 @@
       "target": "floor-collapse",
       "references": [
         {
-          "sequence": 248,
+          "sequence": 264,
           "remainingSeconds": 1296000,
           "activationOffset": 0,
           "evidence": [
@@ -10951,7 +12740,7 @@
       "target": "floor-collapse",
       "references": [
         {
-          "sequence": 268,
+          "sequence": 293,
           "remainingSeconds": 1468800,
           "activationOffset": 0,
           "evidence": [
@@ -10984,7 +12773,7 @@
           "note": "Sixth Floor opens with a 17-day (1,468,800s) collapse countdown."
         },
         {
-          "sequence": 284,
+          "sequence": 320,
           "remainingSeconds": 108000,
           "evidence": [
             {
@@ -11014,7 +12803,7 @@
       "target": "floor-collapse",
       "references": [
         {
-          "sequence": 294,
+          "sequence": 332,
           "remainingSeconds": 1728000,
           "activationOffset": 0,
           "evidence": [
@@ -11030,7 +12819,7 @@
           "note": "Seventh Floor opens with a scheduled 20-day (1,728,000s) collapse countdown."
         },
         {
-          "sequence": 300,
+          "sequence": 339,
           "remainingSeconds": 0,
           "evidence": [
             {
@@ -12638,7 +14427,7 @@
           }
         }
       ],
-      "sequence": 242
+      "sequence": 256
     },
     {
       "id": "obs-countdown-floor-4-collapse-stairwells-unlocked",
@@ -12671,7 +14460,7 @@
           }
         }
       ],
-      "sequence": 246
+      "sequence": 260
     },
     {
       "id": "obs-f4-pop-exited",
@@ -12703,7 +14492,7 @@
           }
         }
       ],
-      "sequence": 247
+      "sequence": 263
     },
     {
       "id": "obs-f4-bc-ep16",
@@ -12721,7 +14510,7 @@
           "confidence": "confirmed"
         }
       ],
-      "sequence": 231
+      "sequence": 235
     },
     {
       "id": "obs-f4-bc-ep21",
@@ -12738,7 +14527,7 @@
           "confidence": "confirmed"
         }
       ],
-      "sequence": 241
+      "sequence": 254
     },
     {
       "id": "obs-countdown-floor-5-collapse-entered",
@@ -12765,7 +14554,7 @@
           }
         }
       ],
-      "sequence": 248
+      "sequence": 264
     },
     {
       "id": "obs-f5-pop-entered",
@@ -12789,7 +14578,7 @@
           }
         }
       ],
-      "sequence": 248
+      "sequence": 264
     },
     {
       "id": "obs-f5-pop-exited",
@@ -12821,7 +14610,7 @@
           }
         }
       ],
-      "sequence": 267
+      "sequence": 292
     },
     {
       "id": "obs-countdown-floor-6-collapse-entered",
@@ -12857,7 +14646,7 @@
           "note": "Supplies verbatim tail 'They will be released in 30 hours. Run.'"
         }
       ],
-      "sequence": 268
+      "sequence": 293
     },
     {
       "id": "obs-f6-pop-entered",
@@ -12889,7 +14678,7 @@
           }
         }
       ],
-      "sequence": 268
+      "sequence": 293
     },
     {
       "id": "obs-countdown-floor-6-collapse-masquerade",
@@ -12914,7 +14703,7 @@
           }
         }
       ],
-      "sequence": 284
+      "sequence": 320
     },
     {
       "id": "obs-f6-pop-exited",
@@ -12945,7 +14734,7 @@
           }
         }
       ],
-      "sequence": 293
+      "sequence": 331
     },
     {
       "id": "obs-countdown-floor-7-collapse-entered",
@@ -12964,7 +14753,7 @@
           }
         }
       ],
-      "sequence": 294
+      "sequence": 332
     },
     {
       "id": "obs-f7-pop-entered",
@@ -12988,7 +14777,7 @@
           }
         }
       ],
-      "sequence": 294
+      "sequence": 332
     },
     {
       "id": "obs-countdown-floor-7-collapse-broken",
@@ -13022,7 +14811,7 @@
           }
         }
       ],
-      "sequence": 300
+      "sequence": 339
     },
     {
       "id": "obs-f7-pop-exited",
@@ -13046,7 +14835,7 @@
           }
         }
       ],
-      "sequence": 300
+      "sequence": 339
     }
   ]
 }

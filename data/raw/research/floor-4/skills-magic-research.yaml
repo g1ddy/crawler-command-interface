@@ -1,0 +1,762 @@
+schemaVersion: crawler-research/v1
+storyId: dcc
+floor: 4
+sources:
+  - id: src-fandom-skills
+    kind: wiki
+    trust: corroborating
+    title: Skills
+    url: https://dungeon-crawler-carl.fandom.com/wiki/Skills
+  - id: src-fandom-magic
+    kind: wiki
+    trust: corroborating
+    title: Magic & Spells
+    url: https://dungeon-crawler-carl.fandom.com/wiki/Magic_%26_Spells
+  - id: src-fandom-carl
+    kind: wiki
+    trust: corroborating
+    title: Carl
+    url: https://dungeon-crawler-carl.fandom.com/wiki/Carl
+  - id: src-fandom-donut
+    kind: wiki
+    trust: corroborating
+    title: Donut
+    url: https://dungeon-crawler-carl.fandom.com/wiki/Donut
+  - id: src-fandom-katia
+    kind: wiki
+    trust: corroborating
+    title: Katia Grim
+    url: https://dungeon-crawler-carl.fandom.com/wiki/Katia_Grim
+  - id: src-fandom-book3
+    kind: wiki
+    trust: corroborating
+    title: Book 3 Chapter Summaries
+    url: https://dungeon-crawler-carl.fandom.com/wiki/Book_3_Chapter_Summaries
+  - id: src-fandom-character-actor
+    kind: wiki
+    trust: corroborating
+    title: Character Actor Skill
+    url: https://dungeon-crawler-carl.fandom.com/wiki/Character_Actor_Skill
+  - id: src-fandom-explosives-handling
+    kind: wiki
+    trust: corroborating
+    title: Explosives Handling Skill
+    url: https://dungeon-crawler-carl.fandom.com/wiki/Explosives_Handling_Skill
+  - id: src-fandom-walk-in-their-shoes
+    kind: wiki
+    trust: corroborating
+    title: Walk in Their Shoes Skill
+    url: https://dungeon-crawler-carl.fandom.com/wiki/Walk_in_Their_Shoes_Skill
+  - id: src-fandom-catcher
+    kind: wiki
+    trust: candidate
+    title: Catcher Skill
+    url: https://dungeon-crawler-carl.fandom.com/wiki/Catcher_Skill
+  - id: src-fandom-rooted-in-place
+    kind: wiki
+    trust: corroborating
+    title: Rooted in Place Skill
+    url: https://dungeon-crawler-carl.fandom.com/wiki/Rooted_in_Place_Skill
+  - id: src-fandom-crowd-blast
+    kind: wiki
+    trust: corroborating
+    title: Crowd Blast Skill
+    url: https://dungeon-crawler-carl.fandom.com/wiki/Crowd_Blast_Skill
+  - id: src-fandom-rush
+    kind: wiki
+    trust: corroborating
+    title: Rush Skill
+    url: https://dungeon-crawler-carl.fandom.com/wiki/Rush_Skill
+  - id: src-fandom-find-crawler
+    kind: wiki
+    trust: corroborating
+    title: Find Crawler Skill
+    url: https://dungeon-crawler-carl.fandom.com/wiki/Find_Crawler_Skill
+  - id: src-fandom-hole
+    kind: wiki
+    trust: corroborating
+    title: Hole Spell
+    url: https://dungeon-crawler-carl.fandom.com/wiki/Hole_Spell
+  - id: src-fandom-protective-shell
+    kind: wiki
+    trust: corroborating
+    title: Protective Shell Spell
+    url: https://dungeon-crawler-carl.fandom.com/wiki/Protective_Shell_Spell
+  - id: src-fandom-clockwork-triplicate
+    kind: wiki
+    trust: corroborating
+    title: Clockwork Triplicate
+    url: https://dungeon-crawler-carl.fandom.com/wiki/Clockwork_Triplicate
+  - id: src-fandom-cookbook
+    kind: wiki
+    trust: corroborating
+    title: Dungeon Anarchist's Cookbook (Item)
+    url: https://dungeon-crawler-carl.fandom.com/wiki/Dungeon_Anarchist%27s_Cookbook_(Item)
+  - id: src-fandom-prize-carousel
+    kind: wiki
+    trust: corroborating
+    title: Prize Carousel
+    url: https://dungeon-crawler-carl.fandom.com/wiki/Prize_Carousel
+  - id: src-fandom-chaco
+    kind: wiki
+    trust: corroborating
+    title: Chaco
+    url: https://dungeon-crawler-carl.fandom.com/wiki/Chaco
+  - id: src-fandom-crafting
+    kind: wiki
+    trust: corroborating
+    title: Crafting
+    url: https://dungeon-crawler-carl.fandom.com/wiki/Crafting
+  - id: src-fandom-sappers-table
+    kind: wiki
+    trust: corroborating
+    title: Sapper's Table
+    url: https://dungeon-crawler-carl.fandom.com/wiki/Sapper%27s_Table
+  - id: src-fandom-royal-palace
+    kind: wiki
+    trust: corroborating
+    title: Royal Palace of Princess Donut
+    url: https://dungeon-crawler-carl.fandom.com/wiki/Royal_Palace_of_Princess_Donut
+  - id: src-fandom-cookbook-entries
+    kind: wiki
+    trust: corroborating
+    title: Carl/Cookbook Entries
+    url: https://dungeon-crawler-carl.fandom.com/wiki/Carl/Cookbook_Entries
+claims:
+  - id: F4-SKL-001
+    domain: skills
+    kind: state
+    claim:
+      summary: Standard skills cap at Level 15, while Carl's Primal race unlocks training up to Level 20 for all skills and spells.
+      detail: "concept: skill-rules | subject: Primal Skill Cap | owner: carl | triggeredBy: class-selection:Primal Race | book: 3 | chapter: unstated | delivery: timeline-event-only-unestablished | Standard skills cap at Level 15, whereas Carl's Primal race unlocks training up to Level 20 for all skills and spells, with exponential power scaling above Level 15."
+    evidence:
+      - sourceId: src-fandom-skills
+        locator:
+          book: 3
+        relationship: supports
+        confidence: confirmed
+      - sourceId: src-fandom-magic
+        locator:
+          book: 3
+        relationship: corroborates
+        confidence: confirmed
+    unknowns:
+      - notification_delivery_unestablished
+  - id: F4-SKL-002
+    domain: skills
+    kind: event
+    claim:
+      summary: Princess Donut selects the Football Hooligan temporary class upon descending to Floor 4 via Character Actor.
+      detail: "concept: skill-grant | subject: Football Hooligan | owner: donut | witness: carl | triggeredBy: class-selection:Character Actor | book: 3 | chapter: 1 | delivery: non-carl-recipient | Donut selects the Football Hooligan temporary class on Mordecai's advice, gaining +10 Constitution without rolling the class's momentum or chant skills."
+    evidence:
+      - sourceId: src-fandom-donut
+        locator:
+          book: 3
+          chapter: 1
+        relationship: supports
+        confidence: confirmed
+      - sourceId: src-fandom-character-actor
+        locator:
+          book: 3
+          chapter: 1
+        relationship: corroborates
+        confidence: confirmed
+      - sourceId: src-fandom-book3
+        locator:
+          book: 3
+          chapter: 1
+        relationship: corroborates
+        confidence: confirmed
+  - id: F4-SKL-003
+    domain: skills
+    kind: state
+    claim:
+      summary: Princess Donut's Negotiation skill drops from Level 7 to permanent base Level 4 after losing Artist Alley Mogul.
+      detail: "concept: skill-progression | subject: Negotiation | owner: donut | witness: carl | triggeredBy: class-selection:Expiration of Artist Alley Mogul | level: 4 | book: 3 | chapter: 1 | delivery: non-carl-recipient | Losing the Floor 3 Artist Alley Mogul temporary class strips its +5 bonus while preserving Donut's naturally trained base experience at permanent Level 4."
+    evidence:
+      - sourceId: src-fandom-skills
+        locator:
+          book: 3
+          chapter: 1
+        relationship: supports
+        confidence: confirmed
+  - id: F4-SKL-004
+    domain: skills
+    kind: event
+    claim:
+      summary: Princess Donut acquires the Mascot skill from her Floor 4 Football Hooligan class.
+      detail: "concept: skill-grant | subject: Mascot | owner: donut | witness: carl | triggeredBy: class-selection:Football Hooligan | book: 3 | chapter: 1 | delivery: non-carl-recipient | Donut gains the Mascot skill from her Football Hooligan temporary class roll."
+    evidence:
+      - sourceId: src-fandom-donut
+        locator:
+          book: 3
+          chapter: 1
+        relationship: supports
+        confidence: corroborated
+    dependencies:
+      - F4-SKL-002
+    unknowns:
+      - skill_level_unstated
+      - skill_mechanics_unstated
+  - id: F4-SKL-005
+    domain: skills
+    kind: event
+    claim:
+      summary: Princess Donut acquires the Guinness skill from her Floor 4 Football Hooligan class.
+      detail: "concept: skill-grant | subject: Guinness | owner: donut | witness: carl | triggeredBy: class-selection:Football Hooligan | book: 3 | chapter: 1 | delivery: non-carl-recipient | Donut gains the Guinness skill from her Football Hooligan temporary class roll."
+    evidence:
+      - sourceId: src-fandom-donut
+        locator:
+          book: 3
+          chapter: 1
+        relationship: supports
+        confidence: corroborated
+    dependencies:
+      - F4-SKL-002
+    unknowns:
+      - skill_level_unstated
+      - skill_mechanics_unstated
+  - id: F4-SKL-006
+    domain: skills
+    kind: event
+    claim:
+      summary: Carl obtains a necklace granting an unnamed skill after defeating Quill in Book 3 Chapter 2.
+      detail: "concept: skill-grant | subject: Unnamed Necklace Skill | owner: carl | triggeredBy: item:Quill Necklace | book: 3 | chapter: 2 | delivery: delivered-hud-notice | kind: reward | severity: info | Defeating Quill yields a necklace granting a skill whose exact name and level are unrecorded in sourced summaries."
+    evidence:
+      - sourceId: src-fandom-book3
+        locator:
+          book: 3
+          chapter: 2
+        relationship: supports
+        confidence: candidate
+    unknowns:
+      - skill_name_unstated
+      - skill_level_unstated
+      - verbatim_notice_text_unrecorded
+  - id: F4-SKL-007
+    domain: skills
+    kind: event
+    claim:
+      summary: Princess Donut gains the Hover skill from her Dragonfly Tiara on Floor 4.
+      detail: "concept: skill-grant | subject: Hover | owner: donut | witness: carl | triggeredBy: item:Dragonfly Tiara | book: 3 | chapter: 2 | delivery: non-carl-recipient | Donut receives a tiara in Chapter 2 and gains the item-granted Hover skill from the Dragonfly Tiara."
+    evidence:
+      - sourceId: src-fandom-donut
+        locator:
+          book: 3
+        relationship: supports
+        confidence: candidate
+      - sourceId: src-fandom-book3
+        locator:
+          book: 3
+          chapter: 2
+        relationship: context
+        confidence: candidate
+    unknowns:
+      - exact_acquisition_chapter_uncertain
+      - skill_level_unstated
+  - id: F4-SKL-008
+    domain: skills
+    kind: observation
+    claim:
+      summary: Carl trains Bare Knuckles in the Personal Space Training Room, where Level 8 requires two consecutive daily sessions to reach Level 9.
+      detail: "concept: skill-rules | subject: Bare Knuckles | owner: carl | triggeredBy: training:Personal Space Training Room | level: 8-9 | book: 3 | chapter: 3 | delivery: timeline-event-only-unestablished | A Personal Space Training Room trains one non-magical skill for one hour per day; Carl trains Bare Knuckles, where advancing from Level 8 to Level 9 requires two consecutive daily sessions."
+    evidence:
+      - sourceId: src-fandom-skills
+        locator:
+          book: 3
+          chapter: 3
+        relationship: supports
+        confidence: corroborated
+      - sourceId: src-fandom-book3
+        locator:
+          book: 3
+          chapter: 3
+        relationship: corroborates
+        confidence: corroborated
+    unknowns:
+      - notification_delivery_unestablished
+  - id: F4-SKL-009
+    domain: skills
+    kind: state
+    claim:
+      summary: Carl's Powerful Strike stacks linearly with equipment bonuses to effective Level 13 in Book 3 Chapter 9.
+      detail: "concept: skill-rules | subject: Powerful Strike | owner: carl | triggeredBy: item:Toe Ring (+5) and War Gauntlet (+1) | level: 13 | book: 3 | chapter: 9 | delivery: timeline-event-only-unestablished | Carl's base Level 7 Powerful Strike stacks linearly with his +5 toe ring and +1 war gauntlet to reach effective Level 13 below the Level 15 cap."
+    evidence:
+      - sourceId: src-fandom-skills
+        locator:
+          book: 3
+          chapter: 9
+        relationship: supports
+        confidence: confirmed
+    unknowns:
+      - notification_delivery_unestablished
+  - id: F4-SKL-010
+    domain: skills
+    kind: observation
+    claim:
+      summary: Carl first uses the Demolitions Workshop menu unlocked by Level 5+ Explosives Handling at his Sapper's Table.
+      detail: "concept: skill-progression | subject: Explosives Handling | owner: carl | triggeredBy: training:Sapper's Table | level: 5+ | book: 3 | chapter: 10 | delivery: timeline-event-only-unestablished | Standing at his Sapper's Table in Chapter 10, Carl makes first operational use of the Demolitions Workshop menu unlocked by reaching Level 5+ in Explosives Handling."
+    evidence:
+      - sourceId: src-fandom-explosives-handling
+        locator:
+          book: 3
+          chapter: 10
+        relationship: supports
+        confidence: confirmed
+      - sourceId: src-fandom-book3
+        locator:
+          book: 3
+          chapter: 10
+        relationship: corroborates
+        confidence: confirmed
+    unknowns:
+      - notification_delivery_unestablished
+  - id: F4-SKL-011
+    domain: skills
+    kind: observation
+    claim:
+      summary: Katia practices her Doppelgänger Walk in Their Shoes skill at a Makeup Table, reaching 65% accuracy on Hekla's form.
+      detail: "concept: skill-progression | subject: Walk in Their Shoes | owner: katia | witness: carl | triggeredBy: training:Makeup Table | book: 3 | chapter: 10 | delivery: non-carl-recipient | Walk in Their Shoes permits changing name to match a target when appearance accuracy exceeds 90%; Katia's Floor 4 practice on Hekla's form reaches 65% accuracy."
+    evidence:
+      - sourceId: src-fandom-walk-in-their-shoes
+        locator:
+          book: 3
+          chapter: 10
+        relationship: supports
+        confidence: confirmed
+      - sourceId: src-fandom-book3
+        locator:
+          book: 3
+          chapter: 10
+        relationship: corroborates
+        confidence: confirmed
+  - id: F4-SKL-012
+    domain: skills
+    kind: event
+    claim:
+      summary: Princess Donut acquires the Love Vampire skill upon reaching 100 Charisma in Book 3 Chapter 15.
+      detail: "concept: skill-grant | subject: Love Vampire | owner: donut | witness: carl | triggeredBy: upgrade:Charisma 100 stat milestone | book: 3 | chapter: 15 | delivery: non-carl-recipient | Reaching 100 Charisma unlocks a skill choice, from which Donut selects Love Vampire."
+    evidence:
+      - sourceId: src-fandom-skills
+        locator:
+          book: 3
+          chapter: 15
+        relationship: supports
+        confidence: confirmed
+      - sourceId: src-fandom-book3
+        locator:
+          book: 3
+          chapter: 15
+        relationship: corroborates
+        confidence: confirmed
+    unknowns:
+      - skill_level_unstated
+  - id: F4-SKL-013
+    domain: skills
+    kind: event
+    claim:
+      summary: Katia acquires the Find Crawler skill at Level 3 via a skill potion from her Gold Savage Box in Book 3 Chapter 25.
+      detail: "concept: skill-grant | subject: Find Crawler | owner: katia | witness: carl, donut | triggeredBy: potion:Level 3 Find Crawler Skill Potion (Gold Savage Box) | level: 3 | book: 3 | chapter: 25 | delivery: non-carl-recipient | Displays names and locations of crawlers within 5 square kilometers on map and sortable list; at Level 3 it cannot track crawlers outside map range."
+    evidence:
+      - sourceId: src-fandom-find-crawler
+        locator:
+          book: 3
+          chapter: 25
+        relationship: supports
+        confidence: confirmed
+      - sourceId: src-fandom-book3
+        locator:
+          book: 3
+          chapter: 25
+        relationship: corroborates
+        confidence: confirmed
+  - id: F4-SKL-014
+    domain: skills
+    kind: event
+    claim:
+      summary: Carl's Explosives Handling levels up to Level 11 after rigging the Vermillion train with explosives in Book 3 Chapter 27.
+      detail: "concept: skill-progression | subject: Explosives Handling | owner: carl | triggeredBy: practice:Rigging Vermillion train with explosives | level: 11 | book: 3 | chapter: 27 | delivery: delivered-hud-notice | kind: skill | severity: success | Explosives Handling rises to Level 11 after Carl sends the rigged Vermillion train backward into mobs, increasing explosive yield."
+    evidence:
+      - sourceId: src-fandom-explosives-handling
+        locator:
+          book: 3
+          chapter: 27
+        relationship: supports
+        confidence: confirmed
+    unknowns:
+      - verbatim_notice_text_unrecorded
+  - id: F4-SKL-015
+    domain: skills
+    kind: event
+    claim:
+      summary: Carl temporarily acquires the Marked for Death skill from the Enchanted Night Wyrm's Ring of Divine Suffering on Floor 4.
+      detail: "concept: skill-grant | subject: Marked for Death | owner: carl | triggeredBy: item:Enchanted Night Wyrm's Ring of Divine Suffering | book: 3 | chapter: unstated | delivery: delivered-hud-notice | kind: skill | severity: warning | Given by Frank Q, the ring grants Marked for Death and +5% to all stats; Carl removes it on Floor 4 after Mordecai warns of its purpose."
+    evidence:
+      - sourceId: src-fandom-carl
+        locator:
+          book: 3
+        relationship: supports
+        confidence: confirmed
+    unknowns:
+      - verbatim_notice_text_unrecorded
+  - id: F4-SKL-016
+    domain: skills
+    kind: event
+    claim:
+      summary: Princess Donut acquires the Queasy Resistance skill on Floor 4.
+      detail: "concept: skill-grant | subject: Queasy Resistance | owner: donut | witness: carl | triggeredBy: practice:unstated | book: 3 | chapter: unstated | delivery: non-carl-recipient | Documented as acquired by Donut on Floor 4, with exact chapter, level, and trigger unrecorded."
+    evidence:
+      - sourceId: src-fandom-donut
+        locator:
+          book: 3
+        relationship: supports
+        confidence: candidate
+    unknowns:
+      - trigger_unstated
+      - skill_level_unstated
+  - id: F4-SKL-017
+    domain: skills
+    kind: event
+    claim:
+      summary: Katia acquires the Catcher skill on Floor 4.
+      detail: "concept: skill-grant | subject: Catcher | owner: katia | witness: carl | triggeredBy: training:unstated | book: 3 | chapter: unstated | delivery: non-carl-recipient | Opposite of Dodge, allowing Katia to leap into incoming attacks to intercept them; trainable in a Training Room by blocking rocks thrown at puppies."
+    evidence:
+      - sourceId: src-fandom-katia
+        locator:
+          book: 3
+        relationship: supports
+        confidence: corroborated
+      - sourceId: src-fandom-catcher
+        locator:
+          book: 3
+        relationship: corroborates
+        confidence: corroborated
+    unknowns:
+      - initial_trigger_unstated
+      - skill_level_unstated
+  - id: F4-SKL-018
+    domain: skills
+    kind: event
+    claim:
+      summary: Katia acquires the Rooted in Place skill from her Fan Box crowd control shield on Floor 4.
+      detail: "concept: skill-grant | subject: Rooted in Place | owner: katia | witness: carl | triggeredBy: item:Enchanted Shade Gnoll Riot Forces Crowd Control Shield | book: 3 | chapter: unstated | delivery: non-carl-recipient | Granted by her Fan Box shield, making Katia substantially harder to knock over or push back once activated."
+    evidence:
+      - sourceId: src-fandom-rooted-in-place
+        locator:
+          book: 3
+        relationship: supports
+        confidence: confirmed
+      - sourceId: src-fandom-crowd-blast
+        locator:
+          book: 3
+        relationship: corroborates
+        confidence: confirmed
+    unknowns:
+      - skill_level_unstated
+  - id: F4-SKL-019
+    domain: skills
+    kind: event
+    claim:
+      summary: Katia's Rush skill upgrades into Crowd Blast via her Fan Box shield on Floor 4, reducing cooldown from 30 hours to 5 minutes.
+      detail: "concept: skill-progression | subject: Crowd Blast | owner: katia | witness: carl | triggeredBy: item:Enchanted Shade Gnoll Riot Forces Crowd Control Shield | cooldown: 5 minutes | book: 3 | chapter: unstated | delivery: non-carl-recipient | Upgrades Monster Truck Driver's Rush (30-hour cooldown) into Crowd Blast, adding a wide frontal cone dealing 10-20% splash damage and reducing cooldown to 5 minutes."
+    evidence:
+      - sourceId: src-fandom-crowd-blast
+        locator:
+          book: 3
+        relationship: supports
+        confidence: confirmed
+      - sourceId: src-fandom-rush
+        locator:
+          book: 3
+        relationship: corroborates
+        confidence: confirmed
+        note: "Book 3 Ch. 23 summary refers to Katia using Rush against Eva; exact Fan Box shield arrival chapter relative to Ch. 23 is disputed."
+    unknowns:
+      - exact_fan_box_chapter_disputed
+  - id: F4-SPL-001
+    domain: magic
+    kind: event
+    claim:
+      summary: Princess Donut permanently learns the Hole spell at Level 1 via her Floor 4 Dungeon Book of the Floor Club tome.
+      detail: "concept: spell-grant | subject: Hole | owner: donut | witness: carl | grantType: permanent | triggeredBy: tome:Dungeon Book of the Floor Club | level: 1 | duration: ~5 minutes (snappable) | book: 3 | chapter: 2 | delivery: non-carl-recipient | Opens a manhole-cover-sized hole in non-mob surfaces (blocked on saferoom doors); depth grows 3 cm per level, dimpling walls ~1 inch at Level 1."
+    evidence:
+      - sourceId: src-fandom-hole
+        locator:
+          book: 3
+          chapter: 2
+        relationship: supports
+        confidence: confirmed
+      - sourceId: src-fandom-book3
+        locator:
+          book: 3
+          chapter: 2
+        relationship: corroborates
+        confidence: confirmed
+    unknowns:
+      - mana_cost_unstated
+      - cooldown_unstated
+  - id: F4-SPL-002
+    domain: magic
+    kind: event
+    claim:
+      summary: Carl loots an unnamed spell tome from defeating Quill in Book 3 Chapter 2.
+      detail: "concept: spell-grant | subject: Unnamed Spell Tome | owner: carl | grantType: permanent | triggeredBy: tome:Quill Loot | book: 3 | chapter: 2 | delivery: delivered-hud-notice | kind: reward | severity: info | Defeating Quill grants Carl a spell tome; exact spell name and whether Carl consumed it are silent in sourced summaries."
+    evidence:
+      - sourceId: src-fandom-book3
+        locator:
+          book: 3
+          chapter: 2
+        relationship: supports
+        confidence: candidate
+    unknowns:
+      - spell_name_unstated
+      - consumption_status_unstated
+      - verbatim_notice_text_unrecorded
+  - id: F4-SPL-003
+    domain: magic
+    kind: event
+    claim:
+      summary: Princess Donut's Hole spell levels up from Level 1 to Level 2 in Book 3 Chapter 12.
+      detail: "concept: spell-progression | subject: Hole | owner: donut | witness: carl | grantType: permanent | triggeredBy: practice:Waiting for Dismemberment Limited | level: 2 | duration: ~5 minutes (snappable) | book: 3 | chapter: 12 | delivery: non-carl-recipient | Hole reaches Level 2 and is used with Carl to behead war mage Dismember through a metal barrier by snapping the spell off."
+    evidence:
+      - sourceId: src-fandom-hole
+        locator:
+          book: 3
+          chapter: 12
+        relationship: supports
+        confidence: confirmed
+    dependencies:
+      - F4-SPL-001
+    unknowns:
+      - mana_cost_unstated
+      - cooldown_unstated
+  - id: F4-SPL-004
+    domain: magic
+    kind: event
+    claim:
+      summary: Princess Donut's Hole spell levels up from Level 2 to Level 3 in Book 3 Chapter 14.
+      detail: "concept: spell-progression | subject: Hole | owner: donut | witness: carl | grantType: permanent | triggeredBy: practice:Waiting for Nightmare Express | level: 3 | duration: ~5 minutes (snappable) | book: 3 | chapter: 14 | delivery: non-carl-recipient | Hole reaches Level 3 and is combined with Clockwork Triplicate so copies spawn on the opposite side of a barrier."
+    evidence:
+      - sourceId: src-fandom-hole
+        locator:
+          book: 3
+          chapter: 14
+        relationship: supports
+        confidence: confirmed
+    dependencies:
+      - F4-SPL-003
+    unknowns:
+      - mana_cost_unstated
+      - cooldown_unstated
+  - id: F4-SPL-005
+    domain: magic
+    kind: observation
+    claim:
+      summary: Carl casts his item-granted Level 15 Protective Shell to clear the Nightmare Express in Book 3 Chapter 14.
+      detail: "concept: spell-progression | subject: Protective Shell | owner: carl | witness: donut, katia | grantType: item-granted | triggeredBy: item:Enchanted BigBoi Boxers | level: 15 | manaCost: 0 MP | cooldown: 30 hours | duration: 20 seconds | book: 3 | chapter: 14 | delivery: delivered-hud-notice | kind: achievement | severity: success | Stationary protection sphere (3m + 50cm/INT radius) repelling red-tagged corporeal mobs and physical attacks; clearing the Nightmare Express earns Three Cheers for Slaughter."
+    evidence:
+      - sourceId: src-fandom-protective-shell
+        locator:
+          book: 3
+          chapter: 14
+        relationship: supports
+        confidence: confirmed
+      - sourceId: src-fandom-book3
+        locator:
+          book: 3
+          chapter: 14
+        relationship: corroborates
+        confidence: confirmed
+    unknowns:
+      - verbatim_notice_text_unrecorded
+  - id: F4-SPL-006
+    domain: magic
+    kind: observation
+    claim:
+      summary: Princess Donut combines Second Chance and Clockwork Triplicate on Hekla's corpse in Book 3 Chapter 24.
+      detail: "concept: spell-progression | subject: Clockwork Triplicate | owner: donut | witness: carl, katia | grantType: permanent | triggeredBy: practice:Combat synergy with Second Chance | duration: 1 min (Lvl 1); 10 min (Lvl 5) | book: 3 | chapter: 24 | delivery: timeline-event-only-unestablished | Donut casts Second Chance on Hekla's corpse and combines it with Clockwork Triplicate to produce three undead Heklas."
+    evidence:
+      - sourceId: src-fandom-clockwork-triplicate
+        locator:
+          book: 3
+          chapter: 24
+        relationship: supports
+        confidence: confirmed
+      - sourceId: src-fandom-book3
+        locator:
+          book: 3
+          chapter: 24
+        relationship: corroborates
+        confidence: confirmed
+    unknowns:
+      - notification_delivery_unestablished
+      - spell_level_unstated
+      - mana_cost_unstated
+      - cooldown_unstated
+  - id: F4-CRFT-001
+    domain: skills
+    kind: event
+    claim:
+      summary: Carl installs an Enhanced Crafting Studio with Engineer's, Alchemy, and Sapper's Tables in the party's Floor 4 Personal Space.
+      detail: "concept: cookbook-crafting | subject: Enhanced Crafting Studio and Sapper's Table | owner: carl | witness: donut, katia | triggeredBy: achievement:Cuck Aquaman coupons and 10,000g Personal Space | book: 3 | chapter: 4 | delivery: delivered-hud-notice | kind: achievement | severity: info | Establishes the Level 5 conjoined Personal Space crafting studio; explosives made at the Sapper's Table do not lose stability or detonate prematurely."
+    evidence:
+      - sourceId: src-fandom-crafting
+        locator:
+          book: 3
+          chapter: 4
+        relationship: supports
+        confidence: confirmed
+      - sourceId: src-fandom-royal-palace
+        locator:
+          book: 3
+          chapter: 4
+        relationship: corroborates
+        confidence: confirmed
+      - sourceId: src-fandom-book3
+        locator:
+          book: 3
+          chapter: 4
+        relationship: corroborates
+        confidence: confirmed
+    unknowns:
+      - verbatim_notice_text_unrecorded
+  - id: F4-CRFT-002
+    domain: skills
+    kind: event
+    claim:
+      summary: Carl selects the Dungeon Anarchist's Cookbook from Chaco's Prize Carousel in Book 3 Chapter 7.
+      detail: "concept: cookbook-crafting | subject: Dungeon Anarchist's Cookbook | owner: carl | witness: donut, other:Chaco | triggeredBy: quest:Prize Carousel (Platinum Fan Box) | book: 3 | chapter: 7 | delivery: viewer-broadcast | During Chaco's live Prize Carousel broadcast, Carl selects a gold-leafed tome bearing an anarchy symbol; its public tooltip reads 'The Dungeon Anarchist's Cookbook by Anonymous. This is a unique item. Chicken and Goblin recipes galore!'."
+    evidence:
+      - sourceId: src-fandom-cookbook
+        locator:
+          book: 3
+          chapter: 7
+        relationship: supports
+        confidence: confirmed
+      - sourceId: src-fandom-prize-carousel
+        locator:
+          book: 3
+          chapter: 7
+        relationship: corroborates
+        confidence: confirmed
+      - sourceId: src-fandom-chaco
+        locator:
+          book: 3
+          chapter: 7
+        relationship: corroborates
+        confidence: confirmed
+  - id: F4-CRFT-003
+    domain: skills
+    kind: event
+    claim:
+      summary: Carl discovers the Cookbook is the 24th Edition of a secret multi-season archive, becoming its 25th author under strict non-disclosure rules.
+      detail: "concept: cookbook-crafting | subject: Dungeon Anarchist's Cookbook Secrecy Protocol | owner: carl | triggeredBy: cookbook:24th Edition (Rickard) | book: 3 | chapter: 8 | delivery: personal-message-127 | Carl discovers hidden multi-season crawler notes that permanently erase if disclosed or suspected by administrators; ownership unlocks a hidden second tab in Carl's messaging scratchpad invisible to viewers and showrunners, and Carl reads the physical book inside unmonitored saferoom bathroom stalls per Drakea's 22nd Edition note."
+    evidence:
+      - sourceId: src-fandom-cookbook
+        locator:
+          book: 3
+          chapter: 8
+        relationship: supports
+        confidence: confirmed
+      - sourceId: src-fandom-book3
+        locator:
+          book: 3
+          chapter: 8
+        relationship: corroborates
+        confidence: confirmed
+    dependencies:
+      - F4-CRFT-002
+  - id: F4-CRFT-004
+    domain: skills
+    kind: event
+    claim:
+      summary: Carl crafts his first train-derailing landmines using Cookbook explosive concepts in Book 3 Chapter 11.
+      detail: "concept: cookbook-crafting | subject: Train-Derailing Landmines | owner: carl | witness: donut, katia | triggeredBy: cookbook:Dungeon Anarchist's Cookbook explosive concepts | book: 3 | chapter: 11 | delivery: delivered-hud-notice | kind: achievement | severity: success | Carl constructs landmines to derail an Iron Tangle train, earning a derailment Achievement."
+    evidence:
+      - sourceId: src-fandom-crafting
+        locator:
+          book: 3
+          chapter: 11
+        relationship: supports
+        confidence: confirmed
+      - sourceId: src-fandom-book3
+        locator:
+          book: 3
+          chapter: 11
+        relationship: corroborates
+        confidence: confirmed
+    dependencies:
+      - F4-CRFT-003
+    unknowns:
+      - verbatim_notice_text_unrecorded
+  - id: F4-CRFT-005
+    domain: skills
+    kind: event
+    claim:
+      summary: Carl upgrades his Sapper's Table to Level 3 (unlocking bomb infusion) and acquires an Armorer's Table in Book 3 Chapter 13.
+      detail: "concept: cookbook-crafting | subject: Level 3 Sapper's Table and Armorer's Table | owner: carl | triggeredBy: upgrade:Table upgrade coupons and Sinjin's 15th Edition note | level: 3 | book: 3 | chapter: 13 | delivery: timeline-event-only-unestablished | Upgrading the Sapper's Table to Level 3 unlocks bomb infusion per Sinjin's 15th Edition Cookbook note, while the Armorer's Table enables custom gear fabrication."
+    evidence:
+      - sourceId: src-fandom-sappers-table
+        locator:
+          book: 3
+          chapter: 13
+        relationship: supports
+        confidence: confirmed
+      - sourceId: src-fandom-book3
+        locator:
+          book: 3
+          chapter: 13
+        relationship: corroborates
+        confidence: confirmed
+    dependencies:
+      - F4-CRFT-001
+    unknowns:
+      - notification_delivery_unestablished
+  - id: F4-CRFT-006
+    domain: skills
+    kind: event
+    claim:
+      summary: Carl crafts the Ugly Ass Backpack for Katia using Cookbook notes from Rosetta, Allister, and Forkith in Book 3 Chapter 13.
+      detail: "concept: cookbook-crafting | subject: Ugly Ass Backpack | owner: carl | witness: katia | triggeredBy: cookbook:Rosetta (9th), Allister (13th), and Forkith (20th) equippable backpack notes | book: 3 | chapter: 13 | delivery: timeline-event-only-unestablished | Crafted for Katia so her Doppelgänger body can absorb over a ton of scrap metal, powering her Vermillion train-plow form."
+    evidence:
+      - sourceId: src-fandom-cookbook
+        locator:
+          book: 3
+          chapter: 13
+        relationship: supports
+        confidence: confirmed
+      - sourceId: src-fandom-crafting
+        locator:
+          book: 3
+          chapter: 13
+        relationship: corroborates
+        confidence: confirmed
+      - sourceId: src-fandom-katia
+        locator:
+          book: 3
+        relationship: corroborates
+        confidence: confirmed
+    dependencies:
+      - F4-CRFT-003
+      - F4-CRFT-005
+    unknowns:
+      - notification_delivery_unestablished
+  - id: F4-CRFT-007
+    domain: skills
+    kind: event
+    claim:
+      summary: Carl writes his Floor 4 entry into the 25th Edition Dungeon Anarchist's Cookbook scratchpad.
+      detail: "concept: cookbook-crafting | subject: 25th Edition Floor 4 Cookbook Entry | owner: carl | triggeredBy: cookbook:Hidden scratchpad | book: 3 | chapter: unstated | delivery: personal-message-127 | Carl logs portal brands and deity summoning corrections, declaring NPCs and mobs victims alongside crawlers and vowing not to be broken."
+    evidence:
+      - sourceId: src-fandom-cookbook-entries
+        locator:
+          book: 3
+        relationship: supports
+        confidence: confirmed
+      - sourceId: src-fandom-cookbook
+        locator:
+          book: 3
+        relationship: corroborates
+        confidence: confirmed
+    dependencies:
+      - F4-CRFT-003

@@ -1,0 +1,115 @@
+schemaVersion: crawler-research/v1
+storyId: dcc
+floor: 7
+sources:
+  - id: src-fandom-seventh-floor
+    kind: wiki
+    trust: corroborating
+    title: Seventh Floor
+    url: https://dungeon-crawler-carl.fandom.com/wiki/Seventh_Floor
+  - id: src-fandom-pole-position
+    kind: wiki
+    trust: corroborating
+    title: Seventh Floor Pole Position
+    url: https://dungeon-crawler-carl.fandom.com/wiki/Seventh_Floor_Pole_Position
+  - id: src-fandom-donut-floor7
+    kind: wiki
+    trust: corroborating
+    title: Donut/Floor 7
+    url: https://dungeon-crawler-carl.fandom.com/wiki/Donut/Floor_7
+  - id: src-fandom-viper-queen
+    kind: wiki
+    trust: corroborating
+    title: Viper Queen Class
+    url: https://dungeon-crawler-carl.fandom.com/wiki/Viper_Queen_Class
+  - id: src-fandom-spit-poison
+    kind: wiki
+    trust: corroborating
+    title: Spit Poison Skill
+    url: https://dungeon-crawler-carl.fandom.com/wiki/Spit_Poison_Skill
+  - id: src-fandom-donut
+    kind: wiki
+    trust: corroborating
+    title: Donut
+    url: https://dungeon-crawler-carl.fandom.com/wiki/Donut
+  - id: src-fandom-katia
+    kind: wiki
+    trust: corroborating
+    title: Katia Grim
+    url: https://dungeon-crawler-carl.fandom.com/wiki/Katia_Grim
+claims:
+  - id: F7-SKL-001
+    domain: skills
+    kind: event
+    claim:
+      summary: Princess Donut loses Legendary Diva and hurriedly selects the Viper Queen temporary class upon arriving on Floor 7.
+      detail: "concept: skill-grant | subject: Viper Queen | owner: donut | witness: carl, other:Prepotente | triggeredBy: class-selection:Character Actor | book: 5 | chapter: unstated | delivery: non-carl-recipient | Selected hurriedly without reading its description inside the Pole Position Chamber (Book 5 Epilogue), immediately lowering Donut's health."
+    evidence:
+      - sourceId: src-fandom-donut-floor7
+        locator:
+          book: 5
+          section: Epilogue
+        relationship: supports
+        confidence: confirmed
+      - sourceId: src-fandom-viper-queen
+        locator:
+          book: 5
+          section: Epilogue
+        relationship: corroborates
+        confidence: confirmed
+    unknowns:
+      - health_penalty_value_unstated
+      - legendary_diva_song_retention_unstated
+  - id: F7-SKL-002
+    domain: skills
+    kind: event
+    claim:
+      summary: Princess Donut acquires the Spit Poison skill from her Viper Queen temporary class on Floor 7.
+      detail: "concept: skill-grant | subject: Spit Poison | owner: donut | witness: carl, other:Prepotente | triggeredBy: class-selection:Viper Queen | book: 5 | chapter: unstated | delivery: non-carl-recipient | Grants the ability to shoot poison blobs; acquired minutes before Prepotente shatters Floor 7 (also listed under minor variant 'Poison Spit' on Donut's main wiki page)."
+    evidence:
+      - sourceId: src-fandom-spit-poison
+        locator:
+          book: 5
+          section: Epilogue
+        relationship: supports
+        confidence: confirmed
+      - sourceId: src-fandom-donut-floor7
+        locator:
+          book: 5
+          section: Epilogue
+        relationship: corroborates
+        confidence: confirmed
+      - sourceId: src-fandom-donut
+        locator:
+          book: 5
+        relationship: corroborates
+        confidence: confirmed
+        note: "Lists the skill under the minor orthographic variant 'Poison Spit'."
+    dependencies:
+      - F7-SKL-001
+    unknowns:
+      - skill_level_unstated
+  - id: F7-SKL-003
+    domain: skills
+    kind: observation
+    claim:
+      summary: Carl and Katia record zero skill, spell, or Cookbook progression during Floor 7 before Prepotente breaks the floor.
+      detail: "concept: skill-rules | subject: Floor 7 Zero Progression (Carl and Katia) | owner: carl | witness: katia | triggeredBy: practice:Prepotente shattering Floor 7 within minutes | book: 5 | chapter: unstated | delivery: delivered-hud-notice | kind: floor | severity: warning | Verbatim interface text: 'Entering Pole Position Chamber.' Spellcasting and chat were disabled inside starting pods, and Prepotente destroyed Floor 7 within minutes before any Carl or Katia skill, spell, or Cookbook changes occurred."
+    evidence:
+      - sourceId: src-fandom-seventh-floor
+        locator:
+          book: 5
+          section: Epilogue
+        relationship: supports
+        confidence: confirmed
+      - sourceId: src-fandom-pole-position
+        locator:
+          book: 5
+          section: Epilogue
+        relationship: corroborates
+        confidence: confirmed
+      - sourceId: src-fandom-katia
+        locator:
+          book: 5
+        relationship: corroborates
+        confidence: confirmed
