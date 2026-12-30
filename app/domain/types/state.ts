@@ -336,7 +336,16 @@ export interface CrawlerState {
     fameRank?: string;
     sponsorInterest?: boolean;
   };
+  leaderboard?: LeaderboardSnapshot;
   recentLogs: { sequence: number; timestamp: string; message: string; category: EventCategory }[];
+}
+
+export interface LeaderboardSnapshot {
+  status: 'draft' | 'official';
+  label: string;
+  entries: import('./events.ts').LeaderboardEntry[];
+  publishedAtSequence: number;
+  note?: string;
 }
 
 export interface Snapshot {

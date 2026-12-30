@@ -232,6 +232,13 @@
       "trust": "corroborating",
       "title": "The Dungeon Anarchist's Cookbook: Dungeon Crawler Carl 3 | A Book Lover's Digest",
       "url": "https://www.abookloversdigest.com/post/the-dungeon-anarchist-s-cookbook-dungeon-crawler-carl-3"
+    },
+    {
+      "id": "src-fandom-leaderboard-lb-f4",
+      "kind": "wiki",
+      "trust": "corroborating",
+      "title": "Leaderboard | Dungeon Crawler Carl Wiki",
+      "url": "https://dungeon-crawler-carl.fandom.com/wiki/Leaderboard"
     }
   ],
   "catalog": {
@@ -620,6 +627,96 @@
       "order": 8
     },
     {
+      "id": "evt-f4-leaderboard-ep16",
+      "type": "LeaderboardPublished",
+      "status": "official",
+      "label": "Episode 16 · First Official Top-10",
+      "note": "First official Borant Top-10 Leaderboard with Floor 4 bounties; survivors receive 10% of their own bounty upon floor collapse.",
+      "entries": [
+        {
+          "rank": 1,
+          "crawlerName": "Lucia Mar",
+          "level": 30,
+          "bountyGold": 1000000
+        },
+        {
+          "rank": 2,
+          "crawlerName": "Hekla",
+          "level": 28,
+          "bountyGold": 500000
+        },
+        {
+          "rank": 3,
+          "crawlerName": "Prepotente",
+          "crawlerId": "crawler-prepotente",
+          "level": 27,
+          "bountyGold": 400000
+        },
+        {
+          "rank": 4,
+          "crawlerName": "Florin",
+          "level": 24,
+          "bountyGold": 300000
+        },
+        {
+          "rank": 5,
+          "crawlerName": "Miriam Dom",
+          "level": 27,
+          "bountyGold": 200000
+        },
+        {
+          "rank": 6,
+          "crawlerName": "Carl",
+          "crawlerId": "crawler-carl",
+          "level": 27,
+          "bountyGold": 100000
+        },
+        {
+          "rank": 7,
+          "crawlerName": "Princess Donut",
+          "crawlerId": "crawler-donut",
+          "level": 26,
+          "bountyGold": 100000
+        },
+        {
+          "rank": 8,
+          "crawlerName": "Ifechi",
+          "level": 18,
+          "bountyGold": 100000
+        },
+        {
+          "rank": 9,
+          "crawlerName": "Li Jun",
+          "level": 25,
+          "bountyGold": 100000
+        },
+        {
+          "rank": 10,
+          "crawlerName": "Elle McGibbons",
+          "level": 17,
+          "bountyGold": 100000
+        }
+      ],
+      "position": {
+        "floor": 4,
+        "book": 3,
+        "chapter": 3
+      },
+      "summary": "Episode 16 publishes the First Official Top-10 Leaderboard, ranking Carl #6 (Level 27, 100,000g bounty) and Princess Donut #7 (Level 26, 100,000g bounty).",
+      "evidence": [
+        {
+          "sourceId": "src-fandom-leaderboard-lb-f4",
+          "locator": {
+            "book": 3,
+            "chapter": 3,
+            "section": "First Official Leaderboard"
+          },
+          "confidence": "confirmed"
+        }
+      ],
+      "order": 9
+    },
+    {
       "id": "evt-f4-mongo-level-14",
       "type": "PetUpdated",
       "petId": "pet-mongo",
@@ -639,7 +736,7 @@
           }
         }
       ],
-      "order": 9
+      "order": 10
     },
     {
       "id": "evt-f4-mongo-level-15",
@@ -670,7 +767,7 @@
           }
         }
       ],
-      "order": 10
+      "order": 11
     },
     {
       "id": "evt-f4-mongo-saddle-equipped",
@@ -699,7 +796,7 @@
           }
         }
       ],
-      "order": 11
+      "order": 12
     },
     {
       "id": "evt-f4-royal-palace-merged",
@@ -732,7 +829,7 @@
         "severity": "success",
         "title": "Carl, Donut, and Katia merge their three Level-3 personal spaces into the Level-5 Royal Palace of Princess Donut."
       },
-      "order": 12
+      "order": 13
     },
     {
       "id": "evt-f4-spine-002",
@@ -754,7 +851,64 @@
           }
         }
       ],
-      "order": 13
+      "order": 14
+    },
+    {
+      "id": "evt-f4-leaderboard-ep18",
+      "type": "LeaderboardPublished",
+      "status": "official",
+      "label": "Episode 18 · Mid-Floor Update (Partial)",
+      "note": "Partial snapshot preserved online (post-Ch. 12): Ranks #1–#6 hold steady, Elle McGibbons rises to #8, and Quan Ch (Lvl 31) enters replacing Li Jun; exact ordering among #7, #9, and #10 (Princess Donut, Ifechi, Quan Ch) is unstated.",
+      "entries": [
+        {
+          "rank": 1,
+          "crawlerName": "Lucia Mar"
+        },
+        {
+          "rank": 2,
+          "crawlerName": "Hekla"
+        },
+        {
+          "rank": 3,
+          "crawlerName": "Prepotente",
+          "crawlerId": "crawler-prepotente"
+        },
+        {
+          "rank": 4,
+          "crawlerName": "Florin"
+        },
+        {
+          "rank": 5,
+          "crawlerName": "Miriam Dom"
+        },
+        {
+          "rank": 6,
+          "crawlerName": "Carl",
+          "crawlerId": "crawler-carl"
+        },
+        {
+          "rank": 8,
+          "crawlerName": "Elle McGibbons"
+        }
+      ],
+      "position": {
+        "floor": 4,
+        "book": 3,
+        "chapter": 12
+      },
+      "summary": "Episode 18 publishes a partial Mid-Floor Official Leaderboard update: Ranks #1–#6 hold steady, Elle McGibbons rises from #10 to #8, and Quan Ch (Level 31) enters replacing Li Jun.",
+      "evidence": [
+        {
+          "sourceId": "src-fandom-leaderboard-lb-f4",
+          "locator": {
+            "book": 3,
+            "chapter": 12,
+            "section": "Mid-Floor Leaderboard Update"
+          },
+          "confidence": "corroborated"
+        }
+      ],
+      "order": 15
     },
     {
       "id": "evt-f4-spine-003",
@@ -776,7 +930,7 @@
           }
         }
       ],
-      "order": 14
+      "order": 16
     },
     {
       "id": "evt-f4-mongo-level-23",
@@ -798,7 +952,7 @@
           }
         }
       ],
-      "order": 15
+      "order": 17
     },
     {
       "id": "evt-f4-katia-permanent-member",
@@ -828,7 +982,97 @@
           }
         }
       ],
-      "order": 16
+      "order": 18
+    },
+    {
+      "id": "evt-f4-leaderboard-ep21",
+      "type": "LeaderboardPublished",
+      "status": "official",
+      "label": "Episode 21 · Late-Floor Top-10",
+      "note": "Reshuffled following Hekla's death (~3d 3h remaining): Katia Grim and Dmitri & Maxim Popov (tied) debut in the Top 10.",
+      "entries": [
+        {
+          "rank": 1,
+          "crawlerName": "Lucia Mar",
+          "level": 35,
+          "bountyGold": 1000000
+        },
+        {
+          "rank": 2,
+          "crawlerName": "Prepotente",
+          "crawlerId": "crawler-prepotente",
+          "level": 34,
+          "bountyGold": 500000
+        },
+        {
+          "rank": 3,
+          "crawlerName": "Carl",
+          "crawlerId": "crawler-carl",
+          "level": 34,
+          "bountyGold": 400000
+        },
+        {
+          "rank": 4,
+          "crawlerName": "Princess Donut",
+          "crawlerId": "crawler-donut",
+          "level": 32,
+          "bountyGold": 300000
+        },
+        {
+          "rank": 5,
+          "crawlerName": "Quan Ch",
+          "level": 38,
+          "bountyGold": 200000
+        },
+        {
+          "rank": 6,
+          "crawlerName": "Florin",
+          "level": 32,
+          "bountyGold": 100000
+        },
+        {
+          "rank": 7,
+          "crawlerName": "Miriam Dom",
+          "level": 30,
+          "bountyGold": 100000
+        },
+        {
+          "rank": 8,
+          "crawlerName": "Katia Grim",
+          "crawlerId": "crawler-katia",
+          "level": 37,
+          "bountyGold": 100000
+        },
+        {
+          "rank": 9,
+          "crawlerName": "Dmitri & Maxim Popov",
+          "level": 30,
+          "bountyGold": 100000,
+          "tied": true
+        },
+        {
+          "rank": 10,
+          "crawlerName": "Ifechi",
+          "level": 29,
+          "bountyGold": 100000
+        }
+      ],
+      "position": {
+        "floor": 4,
+        "book": 3
+      },
+      "summary": "Episode 21 publishes the reshuffled Late-Floor Official Top-10 Leaderboard: Carl climbs to #3 (Level 34, 400,000g), Princess Donut to #4 (Level 32, 300,000g), and Katia Grim debuts at #8 (Level 37, 100,000g).",
+      "evidence": [
+        {
+          "sourceId": "src-fandom-leaderboard-lb-f4",
+          "locator": {
+            "book": 3,
+            "section": "Late-Floor Official Leaderboard"
+          },
+          "confidence": "confirmed"
+        }
+      ],
+      "order": 19
     },
     {
       "id": "evt-f4-self-destruct",
@@ -858,7 +1102,7 @@
           }
         }
       ],
-      "order": 17
+      "order": 20
     },
     {
       "id": "evt-f4-mordecai-chaco-timeout",
@@ -901,7 +1145,7 @@
           }
         }
       ],
-      "order": 18
+      "order": 21
     },
     {
       "id": "evt-f4-mongo-level-26",
@@ -923,7 +1167,7 @@
           }
         }
       ],
-      "order": 19
+      "order": 22
     },
     {
       "id": "evt-f4-spine-004",
@@ -953,7 +1197,7 @@
           }
         }
       ],
-      "order": 20
+      "order": 23
     },
     {
       "id": "evt-f4-stairwells-unlocked",
@@ -990,7 +1234,7 @@
           }
         }
       ],
-      "order": 21
+      "order": 24
     },
     {
       "id": "evt-f4-descended",
@@ -1019,7 +1263,7 @@
           }
         }
       ],
-      "order": 22
+      "order": 25
     }
   ]
 }
