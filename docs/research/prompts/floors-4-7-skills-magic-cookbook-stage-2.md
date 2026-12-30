@@ -77,10 +77,10 @@ claims:
       - verbatim_notice_text_unrecorded
   - id: F4-SPL-001
     domain: magic
-    kind: event
+    kind: observation
     claim:
-      summary: Princess Donut uses the Clockwork Triplicate spell during combat on Floor 4.
-      detail: "concept: spell-grant | subject: Clockwork Triplicate | owner: donut | witness: carl | grantType: permanent | book: 3 | chapter: unstated | delivery: non-carl-recipient | Donut casts Clockwork Triplicate on Floor 4 to summon temporary combat duplicates."
+      summary: Princess Donut casts her existing Clockwork Triplicate spell during combat on Floor 4.
+      detail: "concept: spell-progression | subject: Clockwork Triplicate | owner: donut | witness: carl | grantType: permanent | book: 3 | chapter: unstated | delivery: timeline-event-only-unestablished | Donut casts Clockwork Triplicate (previously granted on Floor 3) during Floor 4 combat to summon temporary duplicates."
     evidence:
       - sourceId: src-fandom-donut
         locator:
@@ -89,8 +89,11 @@ claims:
         relationship: supports
         confidence: corroborated
     unknowns:
+      - notification_delivery_unestablished
+      - spell_level_unstated
       - mana_cost_unstated
       - cooldown_unstated
+      - duration_unstated
 ```
 
 Use stable per-floor claim IDs:
