@@ -393,6 +393,76 @@
       "trust": "corroborating",
       "title": "Quarry Sees Another Spring Achievement | Dungeon Crawler Carl Wiki",
       "url": "https://dungeon-crawler-carl.fandom.com/wiki/Quarry_Sees_Another_Spring_Achievement"
+    },
+    {
+      "id": "src-prh-b4",
+      "kind": "official-preview",
+      "trust": "primary",
+      "title": "The Gate of the Feral Gods (Penguin Random House Retail)",
+      "url": "https://www.penguinrandomhouseretail.com/book/?isbn=9780593955970"
+    },
+    {
+      "id": "src-wiki-crawler",
+      "kind": "wiki",
+      "trust": "corroborating",
+      "title": "Crawler (Dungeon Crawler Carl Wiki)",
+      "url": "https://dungeon-crawler-carl.fandom.com/wiki/Crawler"
+    },
+    {
+      "id": "src-wiki-ratings",
+      "kind": "wiki",
+      "trust": "corroborating",
+      "title": "Ratings (Dungeon Crawler Carl Wiki)",
+      "url": "https://dungeon-crawler-carl.fandom.com/wiki/Ratings"
+    },
+    {
+      "id": "src-wiki-sponsors",
+      "kind": "wiki",
+      "trust": "corroborating",
+      "title": "Sponsors (Dungeon Crawler Carl Wiki)",
+      "url": "https://dungeon-crawler-carl.fandom.com/wiki/Sponsors"
+    },
+    {
+      "id": "src-wiki-party",
+      "kind": "wiki",
+      "trust": "corroborating",
+      "title": "Party (Dungeon Crawler Carl Wiki)",
+      "url": "https://dungeon-crawler-carl.fandom.com/wiki/Party"
+    },
+    {
+      "id": "src-wiki-carl-f5",
+      "kind": "wiki",
+      "trust": "corroborating",
+      "title": "Carl/Floor 5 (Dungeon Crawler Carl Wiki)",
+      "url": "https://dungeon-crawler-carl.fandom.com/wiki/Carl/Floor_5"
+    },
+    {
+      "id": "src-bookworm-timeline",
+      "kind": "wiki",
+      "trust": "candidate",
+      "title": "Dungeon Crawler Carl Timeline (Bookworm Wiki)",
+      "url": "https://wiki.bookwormai.app/dungeon-crawler-carl/timeline"
+    },
+    {
+      "id": "src-wiki-chat",
+      "kind": "wiki",
+      "trust": "corroborating",
+      "title": "Chat (Dungeon Crawler Carl Wiki)",
+      "url": "https://dungeon-crawler-carl.fandom.com/wiki/Chat"
+    },
+    {
+      "id": "src-wiki-carl-cookbook",
+      "kind": "wiki",
+      "trust": "corroborating",
+      "title": "Carl/Cookbook Entries (Dungeon Crawler Carl Wiki)",
+      "url": "https://dungeon-crawler-carl.fandom.com/wiki/Carl/Cookbook_Entries"
+    },
+    {
+      "id": "src-reddit-zev-donut",
+      "kind": "discussion",
+      "trust": "candidate",
+      "title": "Major spoiler Book 5: Zev/Donut communication summary (r/DungeonCrawlerCarl)",
+      "url": "https://www.reddit.com/r/DungeonCrawlerCarl/comments/1tlu3lt/major_spoiler_book_5_im_on_book_6_should_i/"
     }
   ],
   "catalog": {
@@ -780,6 +850,78 @@
       "order": 5
     },
     {
+      "id": "evt-f5-broadcast-entry-telemetry",
+      "type": "BroadcastUpdated",
+      "position": {
+        "floor": 5,
+        "book": 4,
+        "chapter": 1
+      },
+      "summary": "Carl enters Floor 5 with 1.43 Quintillion views, 7 Quadrillion followers, and an 800,000-gold bounty (x2 stairwell multiplier).",
+      "viewers": 1430000000000000000,
+      "followers": 7000000000000000,
+      "evidence": [
+        {
+          "sourceId": "src-wiki-carl-f5",
+          "confidence": "confirmed",
+          "locator": {
+            "book": 4,
+            "chapter": 1
+          }
+        },
+        {
+          "sourceId": "src-wiki-ratings",
+          "confidence": "confirmed",
+          "locator": {
+            "book": 4,
+            "chapter": 1
+          }
+        },
+        {
+          "sourceId": "src-fandom-leaderboard-f5",
+          "confidence": "confirmed",
+          "locator": {
+            "book": 4,
+            "chapter": 1
+          }
+        }
+      ],
+      "order": 6
+    },
+    {
+      "id": "evt-f5-chat-bubble-quadrant-unlocked",
+      "type": "ChatChannelUnlocked",
+      "position": {
+        "floor": 5,
+        "book": 4,
+        "chapter": 1
+      },
+      "summary": "Cross-Quadrant Bubble Chat enables HUD messaging across all four elemental quadrants inside Bubble #543.",
+      "channel": {
+        "channelId": "ch-f5-bubble-543",
+        "kind": "external",
+        "label": "Bubble #543 Cross-Quadrant Chat",
+        "participants": [
+          "Carl",
+          "Bubble #543 Crawlers"
+        ],
+        "direction": "two-way",
+        "ephemeral": false,
+        "note": "Allows crawlers across Air, Land, Sea, and Subterranean quadrants within Bubble #543 to communicate."
+      },
+      "evidence": [
+        {
+          "sourceId": "src-wiki-chat",
+          "confidence": "confirmed",
+          "locator": {
+            "book": 4,
+            "chapter": 1
+          }
+        }
+      ],
+      "order": 7
+    },
+    {
       "id": "evt-f5-crafting-surefire",
       "type": "NarrativeEvent",
       "kind": "other",
@@ -807,7 +949,130 @@
           }
         }
       ],
-      "order": 6
+      "order": 8
+    },
+    {
+      "id": "evt-f5-msg-gwen-air-quadrant",
+      "type": "MessageReceived",
+      "position": {
+        "floor": 5,
+        "book": 4,
+        "chapter": 2
+      },
+      "summary": "Carl messages Bubble #543 crawlers and exchanges direct messages with Gwen in Book 4, Chapter 2.",
+      "message": {
+        "messageId": "msg-f5-gwen-air-quadrant",
+        "channelId": "ch-f5-bubble-543",
+        "channelKind": "external",
+        "sender": "Gwen",
+        "recipients": [
+          "Carl"
+        ],
+        "direction": "two-way",
+        "ephemeral": false,
+        "summary": "Replies to Carl’s Bubble #543 ally inquiry after arrival in the Air Quadrant.",
+        "verbatimTextKnown": false
+      },
+      "evidence": [
+        {
+          "sourceId": "src-booklovers-bk4-p355-f5",
+          "confidence": "corroborated",
+          "locator": {
+            "book": 4,
+            "chapter": 2
+          }
+        }
+      ],
+      "order": 9
+    },
+    {
+      "id": "evt-f5-leaderboard-opening",
+      "type": "LeaderboardPublished",
+      "status": "official",
+      "label": "Floor 5 Opening · Official Top-10",
+      "note": "Consecutive Top-10 crawlers carry x2 multiplied bounties; Katia drops off and Ifechi is removed after Floor 4 death.",
+      "entries": [
+        {
+          "rank": 1,
+          "crawlerName": "Lucia Mar",
+          "level": 38,
+          "bountyGold": 2000000
+        },
+        {
+          "rank": 2,
+          "crawlerName": "Carl",
+          "crawlerId": "crawler-carl",
+          "level": 41,
+          "bountyGold": 1000000
+        },
+        {
+          "rank": 3,
+          "crawlerName": "Prepotente",
+          "crawlerId": "crawler-prepotente",
+          "level": 35,
+          "bountyGold": 800000
+        },
+        {
+          "rank": 4,
+          "crawlerName": "Princess Donut",
+          "crawlerId": "crawler-donut",
+          "level": 33,
+          "bountyGold": 600000
+        },
+        {
+          "rank": 5,
+          "crawlerName": "Quan Ch",
+          "level": 43,
+          "bountyGold": 400000
+        },
+        {
+          "rank": 6,
+          "crawlerName": "Dmitri & Maxim Popov",
+          "level": 33,
+          "bountyGold": 200000
+        },
+        {
+          "rank": 7,
+          "crawlerName": "Miriam Dom",
+          "level": 31,
+          "bountyGold": 200000
+        },
+        {
+          "rank": 8,
+          "crawlerName": "Elle McGib",
+          "level": 33,
+          "bountyGold": 100000
+        },
+        {
+          "rank": 9,
+          "crawlerName": "Bogdon Ro",
+          "level": 31,
+          "bountyGold": 100000
+        },
+        {
+          "rank": 10,
+          "crawlerName": "Florin",
+          "level": 33,
+          "bountyGold": 200000
+        }
+      ],
+      "position": {
+        "floor": 5,
+        "book": 4,
+        "chapter": 4
+      },
+      "summary": "Floor 5 Opening Official Top-10 Leaderboard ranks Lucia Mar #1, Carl #2 (Level 41, 1,000,000g), Prepotente #3, and Princess Donut #4 (Level 33, 600,000g).",
+      "evidence": [
+        {
+          "sourceId": "src-fandom-leaderboard-f5",
+          "confidence": "confirmed",
+          "locator": {
+            "book": 4,
+            "chapter": 4
+          }
+        }
+      ],
+      "order": 10
     },
     {
       "id": "evt-f5-spell-donut-astral-paw",
@@ -854,7 +1119,7 @@
           }
         }
       ],
-      "order": 7
+      "order": 11
     },
     {
       "id": "evt-f5-f5-ach-002",
@@ -889,7 +1154,7 @@
         "severity": "warning",
         "title": "Achievement Unlocked: Total, Utter Failure"
       },
-      "order": 8
+      "order": 12
     },
     {
       "id": "evt-f5-f5-ach-003",
@@ -911,7 +1176,7 @@
           }
         }
       ],
-      "order": 9
+      "order": 13
     },
     {
       "id": "evt-f5-f5-qst-006",
@@ -941,7 +1206,7 @@
         "severity": "info",
         "title": "Quest Started: Stay Out of City Hall"
       },
-      "order": 10
+      "order": 14
     },
     {
       "id": "evt-f5-f5-qst-007",
@@ -980,7 +1245,7 @@
         "severity": "success",
         "title": "Quest Completed: Stay Out of City Hall"
       },
-      "order": 11
+      "order": 15
     },
     {
       "id": "evt-f5-f5-qst-008",
@@ -1012,7 +1277,7 @@
         "severity": "info",
         "title": "Quest Started: Free Wynne from His Bondage"
       },
-      "order": 12
+      "order": 16
     },
     {
       "id": "evt-f5-f5-qst-009",
@@ -1051,7 +1316,7 @@
         "severity": "warning",
         "title": "Quest Failed: Free Wynne from His Bondage"
       },
-      "order": 13
+      "order": 17
     },
     {
       "id": "evt-f5-spine-001",
@@ -1079,7 +1344,7 @@
         "severity": "success",
         "title": "In Book 4 Chapters 1–10, Carl's party meets Juice Box, completes the second sponsorship round, defeats Ruckus, and learns Chris liberated the Water Quadrant."
       },
-      "order": 14
+      "order": 18
     },
     {
       "id": "evt-f5-rule-gate-feral-gods",
@@ -1120,7 +1385,7 @@
         "severity": "info",
         "title": "The three-part Gate of the Feral Gods tears a one-way portal through the Nothing, unleashing a feral god, and is exploited by Carl and Katia to flood Floor 9's Larracos."
       },
-      "order": 15
+      "order": 19
     },
     {
       "id": "evt-f5-f5-qst-002",
@@ -1158,7 +1423,7 @@
         "severity": "info",
         "title": "Quest Updated: Bubble 543 Quadrant Conquest"
       },
-      "order": 16
+      "order": 20
     },
     {
       "id": "evt-f5-rule-emberus-worship",
@@ -1186,7 +1451,7 @@
           }
         }
       ],
-      "order": 17
+      "order": 21
     },
     {
       "id": "evt-f5-spell-donut-wall-of-fire",
@@ -1220,7 +1485,7 @@
           }
         }
       ],
-      "order": 18
+      "order": 22
     },
     {
       "id": "evt-f5-f5-qst-010",
@@ -1252,7 +1517,7 @@
         "severity": "warning",
         "title": "Quest Started: Squeeze out the Juice Box"
       },
-      "order": 19
+      "order": 23
     },
     {
       "id": "evt-f5-f5-qst-011",
@@ -1291,7 +1556,7 @@
         "severity": "success",
         "title": "Quest Completed: Squeeze out the Juice Box"
       },
-      "order": 20
+      "order": 24
     },
     {
       "id": "evt-f5-crafting-coffee-shop-author-kit",
@@ -1321,7 +1586,7 @@
           }
         }
       ],
-      "order": 21
+      "order": 25
     },
     {
       "id": "evt-f5-f5-ach-005",
@@ -1363,7 +1628,7 @@
         "severity": "success",
         "title": "Achievement Unlocked: You're the Reason Why Daddy Drinks!"
       },
-      "order": 22
+      "order": 26
     },
     {
       "id": "evt-f5-spine-002",
@@ -1385,7 +1650,7 @@
           }
         }
       ],
-      "order": 23
+      "order": 27
     },
     {
       "id": "evt-f5-mongo-level-29",
@@ -1407,7 +1672,7 @@
           }
         }
       ],
-      "order": 24
+      "order": 28
     },
     {
       "id": "evt-f5-f5-qst-003",
@@ -1445,7 +1710,94 @@
         "severity": "info",
         "title": "Quest Updated: Bubble 543 Quadrant Conquest"
       },
-      "order": 25
+      "order": 29
+    },
+    {
+      "id": "evt-f5-leaderboard-midfloor",
+      "type": "LeaderboardPublished",
+      "status": "official",
+      "label": "Floor 5 Mid-Floor · Official Top-10",
+      "note": "Scheduled mid-floor update: Carl remains #2 at Level 44 while Chirag Ali replaces Florin at #10.",
+      "entries": [
+        {
+          "rank": 1,
+          "crawlerName": "Lucia Mar",
+          "level": 41,
+          "bountyGold": 2000000
+        },
+        {
+          "rank": 2,
+          "crawlerName": "Carl",
+          "crawlerId": "crawler-carl",
+          "level": 44,
+          "bountyGold": 1000000
+        },
+        {
+          "rank": 3,
+          "crawlerName": "Prepotente",
+          "crawlerId": "crawler-prepotente",
+          "level": 38,
+          "bountyGold": 800000
+        },
+        {
+          "rank": 4,
+          "crawlerName": "Princess Donut",
+          "crawlerId": "crawler-donut",
+          "level": 36,
+          "bountyGold": 600000
+        },
+        {
+          "rank": 5,
+          "crawlerName": "Dmitri & Maxim Popov",
+          "level": 37,
+          "bountyGold": 400000
+        },
+        {
+          "rank": 6,
+          "crawlerName": "Miriam Dom",
+          "level": 34,
+          "bountyGold": 200000
+        },
+        {
+          "rank": 7,
+          "crawlerName": "Quan Ch",
+          "level": 45,
+          "bountyGold": 200000
+        },
+        {
+          "rank": 8,
+          "crawlerName": "Elle McGib",
+          "level": 35,
+          "bountyGold": 100000
+        },
+        {
+          "rank": 9,
+          "crawlerName": "Bogdon Ro",
+          "level": 35,
+          "bountyGold": 100000
+        },
+        {
+          "rank": 10,
+          "crawlerName": "Chirag Ali",
+          "level": 35,
+          "bountyGold": 100000
+        }
+      ],
+      "position": {
+        "floor": 5,
+        "book": 4
+      },
+      "summary": "Floor 5 Mid-Floor Official Top-10 Leaderboard keeps Carl #2 (Level 44) and Donut #4 (Level 36) while Chirag Ali enters at #10.",
+      "evidence": [
+        {
+          "sourceId": "src-fandom-leaderboard-f5",
+          "confidence": "confirmed",
+          "locator": {
+            "book": 4
+          }
+        }
+      ],
+      "order": 30
     },
     {
       "id": "evt-f5-crafting-robot-donut-trap",
@@ -1483,7 +1835,51 @@
           }
         }
       ],
-      "order": 26
+      "order": 31
+    },
+    {
+      "id": "evt-f5-broadcast-veriluxx-infomercial",
+      "type": "NarrativeEvent",
+      "kind": "other",
+      "position": {
+        "floor": 5,
+        "book": 4,
+        "chapter": 18
+      },
+      "summary": "Carl and Donut film the off-dungeon Veriluxx RealPet infomercial broadcast while Carl’s rigged Robot Donut kills Borant liaison Loita backstage.",
+      "evidence": [
+        {
+          "sourceId": "src-booklovers-bk4-p355-f5",
+          "confidence": "confirmed",
+          "locator": {
+            "book": 4,
+            "chapter": 18
+          }
+        }
+      ],
+      "order": 32
+    },
+    {
+      "id": "evt-f5-note-cookbook-loita-dedication",
+      "type": "NarrativeEvent",
+      "kind": "other",
+      "position": {
+        "floor": 5,
+        "book": 4,
+        "chapter": 18
+      },
+      "summary": "Carl writes a 25th Edition Dungeon Anarchist’s Cookbook entry dedicating Loita’s assassination to Coolie and Bonnie (“They will not break me. One.”).",
+      "evidence": [
+        {
+          "sourceId": "src-booklovers-bk4-p355-f5",
+          "confidence": "confirmed",
+          "locator": {
+            "book": 4,
+            "chapter": 18
+          }
+        }
+      ],
+      "order": 33
     },
     {
       "id": "evt-f5-off-dungeon-gap",
@@ -1505,7 +1901,7 @@
           }
         }
       ],
-      "order": 27
+      "order": 34
     },
     {
       "id": "evt-f5-samantha-recovered",
@@ -1540,7 +1936,7 @@
         "severity": "info",
         "title": "Carl recovers the crystallized Lika doll head in Ghazi's castle in Book 4, Chapter 21."
       },
-      "order": 28
+      "order": 35
     },
     {
       "id": "evt-f5-f5-qst-004",
@@ -1578,7 +1974,7 @@
         "severity": "info",
         "title": "Quest Updated: Bubble 543 Quadrant Conquest"
       },
-      "order": 29
+      "order": 36
     },
     {
       "id": "evt-f5-spine-003",
@@ -1607,7 +2003,7 @@
           }
         }
       ],
-      "order": 30
+      "order": 37
     },
     {
       "id": "evt-f5-samantha-awakened",
@@ -1643,7 +2039,7 @@
         "severity": "info",
         "title": "The Lika doll head awakens as the Withering Spirit of Psamathe and is renamed Samantha in Book 4, Chapter 24."
       },
-      "order": 31
+      "order": 38
     },
     {
       "id": "evt-f5-katia-hanzo-spell",
@@ -1673,7 +2069,7 @@
           }
         }
       ],
-      "order": 32
+      "order": 39
     },
     {
       "id": "evt-f5-f5-qst-012",
@@ -1703,7 +2099,7 @@
         "severity": "info",
         "title": "Quest Started: The Gate of the Feral Gods"
       },
-      "order": 33
+      "order": 40
     },
     {
       "id": "evt-f5-f5-qst-013",
@@ -1742,7 +2138,7 @@
         "severity": "success",
         "title": "Quest Completed: The Gate of the Feral Gods"
       },
-      "order": 34
+      "order": 41
     },
     {
       "id": "evt-f5-f5-ach-009",
@@ -1777,7 +2173,7 @@
         "severity": "warning",
         "title": "Achievement Unlocked: Who Let the Gods Out?"
       },
-      "order": 35
+      "order": 42
     },
     {
       "id": "evt-f5-samantha-hired-trainer",
@@ -1806,7 +2202,7 @@
           }
         }
       ],
-      "order": 36
+      "order": 43
     },
     {
       "id": "evt-f5-mongo-shrapnel-injury",
@@ -1827,7 +2223,7 @@
           }
         }
       ],
-      "order": 37
+      "order": 44
     },
     {
       "id": "evt-f5-mongo-level-33",
@@ -1850,7 +2246,7 @@
           }
         }
       ],
-      "order": 38
+      "order": 45
     },
     {
       "id": "evt-f5-f5-ach-011",
@@ -1885,7 +2281,41 @@
         "severity": "success",
         "title": "Achievement Unlocked: Fight the Power! (x7)"
       },
-      "order": 39
+      "order": 46
+    },
+    {
+      "id": "evt-f5-msg-elle-emberus-alert",
+      "type": "MessageReceived",
+      "position": {
+        "floor": 5,
+        "book": 4,
+        "chapter": 28
+      },
+      "summary": "Elle McGib messages Carl in Book 4, Chapter 28 warning that Emberus appeared outside searching for Orthrus.",
+      "message": {
+        "messageId": "msg-f5-elle-emberus-alert",
+        "channelId": "ch-f5-bubble-543",
+        "channelKind": "external",
+        "sender": "Elle McGib",
+        "recipients": [
+          "Carl"
+        ],
+        "direction": "two-way",
+        "ephemeral": false,
+        "summary": "Alerts Carl that the fire god Emberus has materialized outside searching for Orthrus.",
+        "verbatimTextKnown": false
+      },
+      "evidence": [
+        {
+          "sourceId": "src-booklovers-bk4-p355-f5",
+          "confidence": "confirmed",
+          "locator": {
+            "book": 4,
+            "chapter": 28
+          }
+        }
+      ],
+      "order": 47
     },
     {
       "id": "evt-f5-f5-qst-014",
@@ -1917,7 +2347,7 @@
         "severity": "warning",
         "title": "Quest Started: Where the Red God Glows"
       },
-      "order": 40
+      "order": 48
     },
     {
       "id": "evt-f5-f5-qst-015",
@@ -1949,7 +2379,7 @@
         "severity": "success",
         "title": "Quest Completed: Where the Red God Glows"
       },
-      "order": 41
+      "order": 49
     },
     {
       "id": "evt-f5-f5-qst-016",
@@ -1981,7 +2411,7 @@
         "severity": "warning",
         "title": "Quest Started: The Dumber of the Flunkies"
       },
-      "order": 42
+      "order": 50
     },
     {
       "id": "evt-f5-f5-qst-018",
@@ -2013,7 +2443,7 @@
         "severity": "warning",
         "title": "Quest Started: Get Orthrus"
       },
-      "order": 43
+      "order": 51
     },
     {
       "id": "evt-f5-skill-carl-emberus-worship",
@@ -2063,7 +2493,7 @@
           }
         }
       ],
-      "order": 44
+      "order": 52
     },
     {
       "id": "evt-f5-f5-qst-017",
@@ -2103,7 +2533,7 @@
         "severity": "success",
         "title": "Quest Completed: The Dumber of the Flunkies"
       },
-      "order": 45
+      "order": 53
     },
     {
       "id": "evt-f5-f5-qst-019",
@@ -2135,7 +2565,7 @@
         "severity": "warning",
         "title": "Quest Failed: Get Orthrus"
       },
-      "order": 46
+      "order": 54
     },
     {
       "id": "evt-f5-spine-004",
@@ -2170,7 +2600,7 @@
           }
         }
       ],
-      "order": 47
+      "order": 55
     },
     {
       "id": "evt-f5-f5-qst-020",
@@ -2210,7 +2640,7 @@
         "severity": "warning",
         "title": "Quest Started: Find Out Who Killed My Son"
       },
-      "order": 48
+      "order": 56
     },
     {
       "id": "evt-f5-f5-qst-021",
@@ -2250,7 +2680,7 @@
         "severity": "warning",
         "title": "Quest Started: Kill Hellik"
       },
-      "order": 49
+      "order": 57
     },
     {
       "id": "evt-f5-f5-ttl-001",
@@ -2285,7 +2715,7 @@
         "severity": "info",
         "title": "Adherent of Emberus"
       },
-      "order": 50
+      "order": 58
     },
     {
       "id": "evt-f5-final-crystal",
@@ -2306,7 +2736,7 @@
           }
         }
       ],
-      "order": 51
+      "order": 59
     },
     {
       "id": "evt-f5-samantha-launched-slit",
@@ -2336,7 +2766,7 @@
           }
         }
       ],
-      "order": 52
+      "order": 60
     },
     {
       "id": "evt-f5-skill-carl-sticky-feet",
@@ -2360,7 +2790,7 @@
           }
         }
       ],
-      "order": 53
+      "order": 61
     },
     {
       "id": "evt-f5-skill-carl-super-spreader",
@@ -2384,7 +2814,7 @@
           }
         }
       ],
-      "order": 54
+      "order": 62
     },
     {
       "id": "evt-f5-f5-ach-001",
@@ -2417,7 +2847,7 @@
         "severity": "success",
         "title": "Achievement Unlocked: The Quarry Sees Another Spring"
       },
-      "order": 55
+      "order": 63
     },
     {
       "id": "evt-f5-f5-ach-004",
@@ -2450,7 +2880,7 @@
         "severity": "success",
         "title": "Achievement Unlocked: Cannonball!"
       },
-      "order": 56
+      "order": 64
     },
     {
       "id": "evt-f5-f5-ach-006",
@@ -2483,7 +2913,7 @@
         "severity": "info",
         "title": "Achievement Unlocked: Wild Goose Chase!"
       },
-      "order": 57
+      "order": 65
     },
     {
       "id": "evt-f5-f5-ach-007",
@@ -2516,7 +2946,7 @@
         "severity": "success",
         "title": "Achievement Unlocked: Milquetoast"
       },
-      "order": 58
+      "order": 66
     },
     {
       "id": "evt-f5-f5-ach-008",
@@ -2549,7 +2979,7 @@
         "severity": "success",
         "title": "Achievement Unlocked: I was in the Pool!"
       },
-      "order": 59
+      "order": 67
     },
     {
       "id": "evt-f5-f5-ach-010",
@@ -2582,7 +3012,7 @@
         "severity": "success",
         "title": "Achievement Unlocked: Rock Bottom"
       },
-      "order": 60
+      "order": 68
     },
     {
       "id": "evt-f5-f5-ach-012",
@@ -2615,7 +3045,7 @@
         "severity": "success",
         "title": "Achievement Unlocked: Janet Jackson's Nipple"
       },
-      "order": 61
+      "order": 69
     },
     {
       "id": "evt-f5-f5-ach-013",
@@ -2648,7 +3078,7 @@
         "severity": "success",
         "title": "Achievement Unlocked: Soft Vore"
       },
-      "order": 62
+      "order": 70
     },
     {
       "id": "evt-f5-f5-ach-014",
@@ -2681,7 +3111,7 @@
         "severity": "info",
         "title": "Achievement Unlocked: Flex in the City"
       },
-      "order": 63
+      "order": 71
     },
     {
       "id": "evt-f5-f5-ach-015",
@@ -2714,7 +3144,7 @@
         "severity": "info",
         "title": "Achievement Unlocked: Man of God"
       },
-      "order": 64
+      "order": 72
     },
     {
       "id": "evt-f5-f5-ach-016",
@@ -2747,7 +3177,7 @@
         "severity": "success",
         "title": "Achievement Unlocked: Disarming Personality"
       },
-      "order": 65
+      "order": 73
     },
     {
       "id": "evt-f5-f5-qst-005",
@@ -2777,7 +3207,94 @@
         "severity": "success",
         "title": "Quest Completed: Bubble 543 Quadrant Conquest"
       },
-      "order": 66
+      "order": 74
+    },
+    {
+      "id": "evt-f5-leaderboard-final",
+      "type": "LeaderboardPublished",
+      "status": "official",
+      "label": "Floor 5 Final · Official Top-10",
+      "note": "Final Floor 5 recap elevates Carl to #1 (2,000,000g x2 bounty) and moves Eva Sigrid into #9; Carl’s level is reported as L47 on wiki (L38 in secondary summary).",
+      "entries": [
+        {
+          "rank": 1,
+          "crawlerName": "Carl",
+          "crawlerId": "crawler-carl",
+          "level": 47,
+          "bountyGold": 2000000
+        },
+        {
+          "rank": 2,
+          "crawlerName": "Lucia Mar",
+          "level": 48,
+          "bountyGold": 1000000
+        },
+        {
+          "rank": 3,
+          "crawlerName": "Prepotente",
+          "crawlerId": "crawler-prepotente",
+          "level": 55,
+          "bountyGold": 800000
+        },
+        {
+          "rank": 4,
+          "crawlerName": "Princess Donut",
+          "crawlerId": "crawler-donut",
+          "level": 39,
+          "bountyGold": 600000
+        },
+        {
+          "rank": 5,
+          "crawlerName": "Dmitri & Maxim Popov",
+          "level": 43,
+          "bountyGold": 400000
+        },
+        {
+          "rank": 6,
+          "crawlerName": "Miriam Dom",
+          "level": 52,
+          "bountyGold": 200000
+        },
+        {
+          "rank": 7,
+          "crawlerName": "Elle McGib",
+          "level": 47,
+          "bountyGold": 100000
+        },
+        {
+          "rank": 8,
+          "crawlerName": "Bogdon Ro",
+          "level": 44,
+          "bountyGold": 100000
+        },
+        {
+          "rank": 9,
+          "crawlerName": "Eva Sigrid",
+          "level": 40,
+          "bountyGold": 100000
+        },
+        {
+          "rank": 10,
+          "crawlerName": "Quan Ch",
+          "level": 48,
+          "bountyGold": 200000
+        }
+      ],
+      "position": {
+        "floor": 5,
+        "book": 4
+      },
+      "summary": "Floor 5 Final Official Top-10 Leaderboard elevates Carl to #1 (Level 47, 2,000,000g bounty) ahead of Lucia Mar (#2) and Prepotente (#3), with Princess Donut #4.",
+      "evidence": [
+        {
+          "sourceId": "src-fandom-leaderboard-f5",
+          "confidence": "confirmed",
+          "locator": {
+            "book": 4
+          }
+        }
+      ],
+      "order": 75
     },
     {
       "id": "evt-f5-descended",
@@ -2806,7 +3323,7 @@
           }
         }
       ],
-      "order": 67
+      "order": 76
     }
   ]
 }

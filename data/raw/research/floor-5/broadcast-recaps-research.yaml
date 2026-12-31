@@ -1,0 +1,393 @@
+schemaVersion: crawler-research/v1
+storyId: dcc
+floor: 5
+sources:
+  - id: src-prh-b4
+    kind: official-preview
+    trust: primary
+    title: The Gate of the Feral Gods (Penguin Random House Retail)
+    url: https://www.penguinrandomhouseretail.com/book/?isbn=9780593955970
+  - id: src-wiki-book4-ch
+    kind: wiki
+    trust: corroborating
+    title: Book 4 Chapter Summaries (Dungeon Crawler Carl Wiki)
+    url: https://dungeon-crawler-carl.fandom.com/wiki/Book_4_Chapter_Summaries
+  - id: src-wiki-leaderboard
+    kind: wiki
+    trust: corroborating
+    title: Leaderboard (Dungeon Crawler Carl Wiki)
+    url: https://dungeon-crawler-carl.fandom.com/wiki/Leaderboard
+  - id: src-wiki-floor5
+    kind: wiki
+    trust: corroborating
+    title: Fifth Floor (Dungeon Crawler Carl Wiki)
+    url: https://dungeon-crawler-carl.fandom.com/wiki/Fifth_Floor
+  - id: src-wiki-crawler
+    kind: wiki
+    trust: corroborating
+    title: Crawler (Dungeon Crawler Carl Wiki)
+    url: https://dungeon-crawler-carl.fandom.com/wiki/Crawler
+  - id: src-wiki-ratings
+    kind: wiki
+    trust: corroborating
+    title: Ratings (Dungeon Crawler Carl Wiki)
+    url: https://dungeon-crawler-carl.fandom.com/wiki/Ratings
+  - id: src-wiki-sponsors
+    kind: wiki
+    trust: corroborating
+    title: Sponsors (Dungeon Crawler Carl Wiki)
+    url: https://dungeon-crawler-carl.fandom.com/wiki/Sponsors
+  - id: src-wiki-party
+    kind: wiki
+    trust: corroborating
+    title: Party (Dungeon Crawler Carl Wiki)
+    url: https://dungeon-crawler-carl.fandom.com/wiki/Party
+  - id: src-wiki-carl-f5
+    kind: wiki
+    trust: corroborating
+    title: Carl/Floor 5 (Dungeon Crawler Carl Wiki)
+    url: https://dungeon-crawler-carl.fandom.com/wiki/Carl/Floor_5
+  - id: src-abld-b4
+    kind: fan-compendium
+    trust: corroborating
+    title: 'Gate of the Feral Gods: Dungeon Crawler Carl 4 (A Book Lover''s Digest)'
+    url: https://www.abookloversdigest.com/post/gate-of-the-feral-gods-dungeon-crawler-carl-4
+  - id: src-parapith-b4
+    kind: fan-compendium
+    trust: corroborating
+    title: The Gate of the Feral Gods (Parapith Book Summaries)
+    url: https://parapith.weebly.com/book-summaries/the-gate-of-the-feral-gods
+  - id: src-bookworm-timeline
+    kind: wiki
+    trust: candidate
+    title: Dungeon Crawler Carl Timeline (Bookworm Wiki)
+    url: https://wiki.bookwormai.app/dungeon-crawler-carl/timeline
+claims:
+  - id: F5-BC-001
+    domain: broadcast
+    kind: event
+    claim:
+      summary: Floor 5 introductory welcome broadcast explains 1,172 bubbles, 4,688 castles, 15-day timer, and Round 2 bidding.
+      detail: 'concept: broadcast-recap | subject: Floor 5 Introductory Welcome Broadcast & Round 2 Bidding Notice | owner: audience | recipient: all-crawlers | witness: carl | triggeredBy: floor-rule:arrival-on-floor-5 | book: 4 | chapter: 1 | delivery: delivered-hud-notice | kind: floor | severity: info | Partial verbatim opening: Welcome, Crawlers. Welcome to the fifth floor of the dungeon.'
+    evidence:
+      - sourceId: src-wiki-floor5
+        locator:
+          book: 4
+          chapter: 1
+        relationship: supports
+        confidence: confirmed
+      - sourceId: src-prh-b4
+        locator:
+          book: 4
+        relationship: corroborates
+        confidence: confirmed
+    unknowns:
+      - verbatim_notice_text_unrecorded
+  - id: F5-BC-002
+    domain: floor-system
+    kind: observation
+    claim:
+      summary: 178,887 crawlers enter Floor 5 across 1,172 bubbles, and 85,223 survive to Floor 6.
+      detail: 'concept: audience-telemetry | subject: Floor 5 remainingCrawlers entry and exit population | owner: all-crawlers | triggeredBy: floor-rule:floor-4-collapse-and-floor-5-opening | book: 4 | chapter: 1 | delivery: viewer-broadcast | Derived attrition: 93,664 deaths (52.36%).'
+    evidence:
+      - sourceId: src-wiki-crawler
+        locator:
+          book: 4
+        relationship: supports
+        confidence: confirmed
+      - sourceId: src-wiki-floor5
+        locator:
+          book: 4
+          chapter: 1
+        relationship: supports
+        confidence: confirmed
+      - sourceId: src-abld-b4
+        locator:
+          book: 4
+        relationship: corroborates
+        confidence: confirmed
+    unknowns:
+      - collapse_deaths_subset_unrecorded
+  - id: F5-BC-003
+    domain: broadcast
+    kind: observation
+    claim:
+      summary: Carl enters Floor 5 with 1.43 Quintillion views, 7 Quadrillion followers, and 800,000 gold bounty.
+      detail: 'concept: audience-telemetry | subject: Carl Floor 5 entry Ratings telemetry | owner: carl | witness: carl | triggeredBy: floor-rule:stairwell-multiplier-x2 | book: 4 | chapter: 1 | delivery: delivered-hud-notice | kind: progression | severity: info | Bounty is 400,000 x2 at Rank #3; favorites and patrons are unknown; Sponsorships remain distinct from Ratings patrons.'
+    evidence:
+      - sourceId: src-wiki-carl-f5
+        locator:
+          book: 4
+          chapter: 1
+        relationship: supports
+        confidence: corroborated
+      - sourceId: src-wiki-ratings
+        locator:
+          book: 4
+        relationship: corroborates
+        confidence: confirmed
+      - sourceId: src-wiki-leaderboard
+        locator:
+          book: 4
+        relationship: supports
+        confidence: confirmed
+    unknowns:
+      - favorites_unknown
+      - patrons_count_unknown
+      - verbatim_notice_text_unrecorded
+  - id: F5-BC-004
+    domain: broadcast
+    kind: event
+    claim:
+      summary: Chapter 4 recap episode airs late-Floor 4 events including Ifechi's death.
+      detail: 'concept: broadcast-recap | subject: Floor 5 Opening Recap Episode | owner: audience | witness: carl | triggeredBy: broadcast:scheduled-post-floor-recap | book: 4 | chapter: 4 | delivery: viewer-broadcast | Underlying events occurred on late Floor 4; reported in Floor 5 Chapter 4.'
+    evidence:
+      - sourceId: src-wiki-book4-ch
+        locator:
+          book: 4
+          chapter: 4
+        relationship: supports
+        confidence: corroborated
+      - sourceId: src-abld-b4
+        locator:
+          book: 4
+          chapter: 4
+        relationship: corroborates
+        confidence: confirmed
+    unknowns: []
+  - id: F5-BC-005
+    domain: broadcast
+    kind: event
+    claim:
+      summary: Round 2 sponsorship awards assign Open Intellect Pacifist Action Network to Carl in Chapter 7.
+      detail: 'concept: broadcast-recap | subject: Carl Round 2 Sponsorship Award Notice | owner: carl | recipient: carl | triggeredBy: action:round-2-sponsorship-auction | book: 4 | chapter: 7 | delivery: delivered-hud-notice | kind: system | severity: info | Distinct from Ratings patrons; Donut receives Veriluxx RealPet Companions and Katia receives Squim Conglomerate.'
+    evidence:
+      - sourceId: src-wiki-sponsors
+        locator:
+          book: 4
+          chapter: 7
+        relationship: supports
+        confidence: corroborated
+      - sourceId: src-parapith-b4
+        locator:
+          book: 4
+          chapter: 7
+        relationship: corroborates
+        confidence: corroborated
+    unknowns:
+      - verbatim_notice_text_unrecorded
+  - id: F5-BC-006
+    domain: broadcast
+    kind: event
+    claim:
+      summary: Water Quadrant liberation notice announces Chris conquered the bubble's water quadrant in Chapter 9.
+      detail: 'concept: broadcast-recap | subject: Water Quadrant Liberation Announcement | owner: all-crawlers | recipient: all-crawlers | witness: carl | triggeredBy: boss-kill:water-quadrant-castle-capture | book: 4 | chapter: 9 | delivery: delivered-hud-notice | kind: floor | severity: info | Bubble-scoped announcement.'
+    evidence:
+      - sourceId: src-wiki-book4-ch
+        locator:
+          book: 4
+          chapter: 9
+        relationship: supports
+        confidence: corroborated
+      - sourceId: src-parapith-b4
+        locator:
+          book: 4
+          chapter: 9
+        relationship: corroborates
+        confidence: corroborated
+    unknowns:
+      - verbatim_notice_text_unrecorded
+  - id: F5-BC-007
+    domain: broadcast
+    kind: event
+    claim:
+      summary: Carl and Donut watch the Floor 5 mid-floor recap episode in Chapter 17.
+      detail: 'concept: broadcast-recap | subject: Floor 5 Mid-Floor Recap Episode | owner: audience | witness: carl | triggeredBy: broadcast:scheduled-mid-floor-recap | book: 4 | chapter: 17 | delivery: viewer-broadcast | Donut interacts with Robot Donut during viewing.'
+    evidence:
+      - sourceId: src-wiki-book4-ch
+        locator:
+          book: 4
+          chapter: 17
+        relationship: supports
+        confidence: corroborated
+    unknowns: []
+  - id: F5-BC-008
+    domain: broadcast
+    kind: event
+    claim:
+      summary: Veriluxx invokes sponsor rights to mandate a promotional infomercial with Donut and Carl.
+      detail: 'concept: broadcast-recap | subject: Veriluxx Infomercial Sponsor Mandate | owner: other:Veriluxx | recipient: donut | triggeredBy: floor-rule:veriluxx-round-2-sponsorship-contract | book: 4 | chapter: 17 | delivery: non-carl-recipient | Atomic invitation/contractual mandate separate from extraction and broadcast.'
+    evidence:
+      - sourceId: src-wiki-sponsors
+        locator:
+          book: 4
+        relationship: supports
+        confidence: corroborated
+      - sourceId: src-abld-b4
+        locator:
+          book: 4
+          chapter: 17
+        relationship: corroborates
+        confidence: corroborated
+    unknowns: []
+  - id: F5-BC-009
+    domain: broadcast
+    kind: event
+    claim:
+      summary: Borant liaison Loita forcibly extracts Carl and Donut from Floor 5 for filming in Chapter 18.
+      detail: 'concept: broadcast-recap | subject: Veriluxx Infomercial Forced Extraction | owner: other:Loita | recipient: carl | triggeredBy: action:veriluxx-commercial-filming-clause | book: 4 | chapter: 18 | delivery: non-carl-recipient | Atomic extraction separate from mandate and broadcast.'
+    evidence:
+      - sourceId: src-wiki-book4-ch
+        locator:
+          book: 4
+          chapter: 18
+        relationship: supports
+        confidence: corroborated
+    dependencies:
+      - F5-BC-008
+    unknowns: []
+  - id: F5-BC-010
+    domain: broadcast
+    kind: event
+    claim:
+      summary: Carl and Donut film the Veriluxx infomercial while rigged Robot Donut kills Loita backstage.
+      detail: 'concept: broadcast-recap | subject: Veriluxx RealPet Infomercial Appearance & Sabotage | owner: audience | witness: carl | triggeredBy: action:carl-premeditated-sabotage-using-cookbook | book: 4 | chapter: 18 | delivery: viewer-broadcast | Commercial airs to galactic viewers after Carl provokes Loita.'
+    evidence:
+      - sourceId: src-wiki-book4-ch
+        locator:
+          book: 4
+          chapter: 18
+        relationship: supports
+        confidence: corroborated
+      - sourceId: src-abld-b4
+        locator:
+          book: 4
+          chapter: 18
+        relationship: corroborates
+        confidence: confirmed
+    dependencies:
+      - F5-BC-009
+    unknowns: []
+  - id: F5-BC-011
+    domain: broadcast
+    kind: event
+    claim:
+      summary: Kevin and Magnificent Troy provide live commentary during the Chapter 26 submarine boss battle.
+      detail: 'concept: broadcast-recap | subject: Live Boss-Battle Commentary (Kevin & Magnificent Troy) | owner: audience | witness: carl | triggeredBy: boss-kill:lusca-submarine-encounter | book: 4 | chapter: 26 | delivery: viewer-broadcast | Covers party submarine fight against Lusca.'
+    evidence:
+      - sourceId: src-wiki-book4-ch
+        locator:
+          book: 4
+          chapter: 26
+        relationship: supports
+        confidence: corroborated
+    unknowns: []
+  - id: F5-BC-012
+    domain: broadcast
+    kind: event
+    claim:
+      summary: Bubble quests assign Where the Red God Glows and conflicting Orthrus escort/kill objectives.
+      detail: 'concept: broadcast-recap | subject: Bubble Quest Broadcasts (Emberus & Orthrus) | owner: all-crawlers | recipient: all-crawlers | witness: carl | triggeredBy: action:gate-of-the-feral-gods-activation | book: 4 | chapter: 29 | delivery: delivered-hud-notice | kind: quest | severity: warning | Escort quest targets Carl and Donut; kill quest targets other crawlers.'
+    evidence:
+      - sourceId: src-wiki-book4-ch
+        locator:
+          book: 4
+          chapter: 29
+        relationship: supports
+        confidence: corroborated
+    unknowns:
+      - verbatim_notice_text_unrecorded
+  - id: F5-BC-013
+    domain: broadcast
+    kind: event
+    claim:
+      summary: AI confirms the Guild system will go live on Floor 6 at the end of Floor 5.
+      detail: 'concept: broadcast-recap | subject: End-of-Floor-5 AI Guild Launch Confirmation | owner: all-crawlers | recipient: all-crawlers | witness: carl | triggeredBy: floor-rule:floor-6-feature-rollout | book: 4 | delivery: delivered-hud-notice | kind: system | severity: info | Accompanies final Floor 5 recap broadcast.'
+    evidence:
+      - sourceId: src-wiki-party
+        locator:
+          book: 4
+        relationship: supports
+        confidence: corroborated
+    unknowns:
+      - verbatim_notice_text_unrecorded
+  - id: F5-BC-014
+    domain: broadcast
+    kind: event
+    claim:
+      summary: Odette instructs Lexis by off-dungeon phone call to extract Beatrice in the Book 4 Epilogue.
+      detail: 'concept: broadcast-recap | subject: Off-Dungeon Call (Odette & Lexis) | owner: other:Odette | recipient: other:Lexis | triggeredBy: action:covert-bea-extraction | book: 4 | delivery: non-carl-recipient | Non-broadcast call unseen by Carl.'
+    evidence:
+      - sourceId: src-abld-b4
+        locator:
+          book: 4
+        relationship: supports
+        confidence: corroborated
+    unknowns: []
+  - id: F5-LB-001
+    domain: broadcast
+    kind: observation
+    claim:
+      summary: 'Floor 5 Opening official leaderboard places Lucia Mar #1, Carl #2, Prepotente #3, and Donut #4.'
+      detail: 'concept: leaderboard-snapshot | subject: Floor 5 Opening Top-10 Crawler Leaderboard | owner: all-crawlers | witness: carl | status: official | triggeredBy: broadcast:post-chapter-4-recap | book: 4 | chapter: 4 | delivery: delivered-hud-notice | kind: system | severity: info | #1 Lucia Mar (L38, 2,000,000 x2); #2 Carl (L41, 1,000,000 x2); #3 Prepotente (L35, 800,000 x2); #4 Donut (L33, 600,000 x2); #5 Quan Ch (L43, 400,000 x2); #6 Dmitri & Maxim Popov (L33, 200,000 x2); #7 Miriam Dom (L31, 200,000 x2); #8 Elle McGib (L33, 100,000); #9 Bogdon Ro (L31, 100,000); #10 Florin (L33, 200,000 x2). Katia drops off; Ifechi removed after F4 death; no ties.'
+    evidence:
+      - sourceId: src-wiki-leaderboard
+        locator:
+          book: 4
+        relationship: supports
+        confidence: confirmed
+      - sourceId: src-abld-b4
+        locator:
+          book: 4
+        relationship: corroborates
+        confidence: confirmed
+      - sourceId: src-bookworm-timeline
+        locator:
+          book: 4
+        relationship: corroborates
+        confidence: candidate
+    unknowns:
+      - verbatim_notice_text_unrecorded
+  - id: F5-LB-002
+    domain: broadcast
+    kind: observation
+    claim:
+      summary: 'Floor 5 Mid-Floor official leaderboard retains Carl #2 while Chirag Ali replaces Florin at #10.'
+      detail: 'concept: leaderboard-snapshot | subject: Floor 5 Mid-Floor Top-10 Crawler Leaderboard | owner: all-crawlers | witness: carl | status: official | triggeredBy: floor-rule:scheduled-mid-floor-update | book: 4 | delivery: delivered-hud-notice | kind: system | severity: info | #1 Lucia Mar (L41, 2,000,000 x2); #2 Carl (L44, 1,000,000 x2); #3 Prepotente (L38, 800,000 x2); #4 Donut (L36, 600,000 x2); #5 Dmitri & Maxim Popov (L37, 400,000 x2); #6 Miriam Dom (L34, 200,000 x2); #7 Quan Ch (L45, 200,000 x2); #8 Elle McGib (L35, 100,000); #9 Bogdon Ro (L35, 100,000); #10 Chirag Ali (L35, 100,000). No ties.'
+    evidence:
+      - sourceId: src-wiki-leaderboard
+        locator:
+          book: 4
+        relationship: supports
+        confidence: corroborated
+    dependencies:
+      - F5-LB-001
+    unknowns:
+      - exact_chapter_unstated
+      - verbatim_notice_text_unrecorded
+  - id: F5-LB-003
+    domain: broadcast
+    kind: observation
+    claim:
+      summary: 'Floor 5 Final official leaderboard elevates Carl to #1 with 2,000,000 gold bounty.'
+      detail: 'concept: leaderboard-snapshot | subject: Floor 5 Final Top-10 Crawler Leaderboard | owner: all-crawlers | witness: carl | status: official | triggeredBy: broadcast:final-floor-5-recap | book: 4 | delivery: delivered-hud-notice | kind: system | severity: info | #1 Carl (L47 wiki / L38 abld typo, 2,000,000 x2); #2 Lucia Mar (L48, 1,000,000 x2); #3 Prepotente (L55, 800,000 x2); #4 Donut (L39, 600,000 x2); #5 Dmitri & Maxim Popov (L43, 400,000 x2); #6 Miriam Dom Vampire (L52, 200,000 x2); #7 Elle McGib (L47, 100,000); #8 Bogdon Ro (L44, 100,000); #9 Eva Sigrid (L40, 100,000); #10 Quan Ch (L48, 200,000 x2). No ties.'
+    evidence:
+      - sourceId: src-wiki-leaderboard
+        locator:
+          book: 4
+        relationship: supports
+        confidence: confirmed
+      - sourceId: src-abld-b4
+        locator:
+          book: 4
+        relationship: corroborates
+        confidence: confirmed
+    dependencies:
+      - F5-LB-002
+    contradictions:
+      - claimId: F5-LB-002
+        relationship: unresolved
+        note: Carl's Floor 5 Final level is disputed between L47 (wiki) and L38 (abld typo); linked to prior snapshot only as a non-self reference note if needed.
+    unknowns:
+      - exact_chapter_unstated
+      - verbatim_notice_text_unrecorded

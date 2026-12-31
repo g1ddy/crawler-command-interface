@@ -155,6 +155,34 @@
       "trust": "corroborating",
       "title": "Here's Some Good Shit Because You're Gonna Need It Box | Dungeon Crawler Carl Wiki",
       "url": "https://dungeon-crawler-carl.fandom.com/wiki/Here%27s_Some_Good_Shit_Because_You%27re_Gonna_Need_It_Box"
+    },
+    {
+      "id": "src-wiki-crawler",
+      "kind": "wiki",
+      "trust": "corroborating",
+      "title": "Crawler (Dungeon Crawler Carl Wiki)",
+      "url": "https://dungeon-crawler-carl.fandom.com/wiki/Crawler"
+    },
+    {
+      "id": "src-wikipedia-dcc",
+      "kind": "wiki",
+      "trust": "corroborating",
+      "title": "Dungeon Crawler Carl (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Dungeon_Crawler_Carl"
+    },
+    {
+      "id": "src-sparknotesai-epilogue",
+      "kind": "editorial",
+      "trust": "candidate",
+      "title": "Epilogue — The Butcher's Masquerade (StoriLuna / SparkNotesAI)",
+      "url": "https://www.sparknotesai.com/books/bda1df1a-1a5a-40b1-a906-3993f3022bdb/chapters/5789747f-213a-4761-806f-1cc584b0103b"
+    },
+    {
+      "id": "src-reddit-b5-lb",
+      "kind": "discussion",
+      "trust": "candidate",
+      "title": "Leaderboard at end of Book 5 (r/DungeonCrawlerCarl)",
+      "url": "https://www.reddit.com/r/DungeonCrawlerCarl/comments/1norsem/leaderboard_at_end_of_book_5/"
     }
   ],
   "catalog": {
@@ -597,6 +625,75 @@
       "order": 11
     },
     {
+      "id": "evt-f7-leaderboard-entry",
+      "type": "LeaderboardPublished",
+      "status": "official",
+      "label": "Floor 7 Entry · Official Top-10 (Partial)",
+      "note": "Book 5 Epilogue Floor 7 entry standings: Princess Donut rises to #1 and Carl holds #3 with a 1,600,000-gold (x4) bounty; remaining slots unstated.",
+      "entries": [
+        {
+          "rank": 1,
+          "crawlerName": "Princess Donut",
+          "crawlerId": "crawler-donut"
+        },
+        {
+          "rank": 3,
+          "crawlerName": "Carl",
+          "crawlerId": "crawler-carl",
+          "bountyGold": 1600000
+        }
+      ],
+      "position": {
+        "floor": 7,
+        "book": 5
+      },
+      "summary": "Floor 7 Entry Official Top-10 Leaderboard places Princess Donut #1 and Carl #3 with a 1,600,000-gold (400,000 x4) bounty.",
+      "evidence": [
+        {
+          "sourceId": "src-s-017",
+          "confidence": "confirmed",
+          "locator": {
+            "book": 5
+          }
+        }
+      ],
+      "order": 12
+    },
+    {
+      "id": "evt-f7-chat-pod-lockout",
+      "type": "NarrativeEvent",
+      "kind": "other",
+      "position": {
+        "floor": 7,
+        "book": 5
+      },
+      "summary": "Floor 7 Pole Position starting pods disable all HUD chat and spellcasting, resulting in zero HUD messages during Floor 7’s ~10-minute lifespan.",
+      "notificationDelivery": {
+        "delivered": true,
+        "kind": "floor",
+        "severity": "warning",
+        "title": "Floor 7 Pod Lockout",
+        "message": "All HUD chat and spellcasting are disabled inside Floor 7 starting pods."
+      },
+      "evidence": [
+        {
+          "sourceId": "src-fandom-seventh-floor-p355-f7",
+          "confidence": "confirmed",
+          "locator": {
+            "book": 5
+          }
+        },
+        {
+          "sourceId": "src-fandom-pole-position",
+          "confidence": "confirmed",
+          "locator": {
+            "book": 5
+          }
+        }
+      ],
+      "order": 13
+    },
+    {
       "id": "evt-f7-collapsed",
       "type": "NarrativeEvent",
       "kind": "floor-collapsed",
@@ -631,7 +728,7 @@
           }
         }
       ],
-      "order": 12
+      "order": 14
     }
   ]
 }

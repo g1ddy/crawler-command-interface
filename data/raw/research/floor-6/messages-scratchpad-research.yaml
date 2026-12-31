@@ -1,0 +1,139 @@
+schemaVersion: crawler-research/v1
+storyId: dcc
+floor: 6
+sources:
+  - id: src-wiki-book5-ch
+    kind: wiki
+    trust: corroborating
+    title: Book 5 Chapter Summaries (Dungeon Crawler Carl Wiki)
+    url: https://dungeon-crawler-carl.fandom.com/wiki/Book_5_Chapter_Summaries
+  - id: src-wiki-chat
+    kind: wiki
+    trust: corroborating
+    title: Chat (Dungeon Crawler Carl Wiki)
+    url: https://dungeon-crawler-carl.fandom.com/wiki/Chat
+  - id: src-wiki-safehome
+    kind: wiki
+    trust: corroborating
+    title: Safehome Yolanda (Dungeon Crawler Carl Wiki)
+    url: https://dungeon-crawler-carl.fandom.com/wiki/Safehome_Yolanda
+  - id: src-wiki-personal-space
+    kind: wiki
+    trust: corroborating
+    title: Personal Space (Dungeon Crawler Carl Wiki)
+    url: https://dungeon-crawler-carl.fandom.com/wiki/Personal_Space
+  - id: src-wiki-cookbook-item
+    kind: wiki
+    trust: corroborating
+    title: Dungeon Anarchist's Cookbook (Item) (Dungeon Crawler Carl Wiki)
+    url: https://dungeon-crawler-carl.fandom.com/wiki/Dungeon_Anarchist%27s_Cookbook_(Item)
+  - id: src-abld-b5
+    kind: fan-compendium
+    trust: corroborating
+    title: 'The Butcher''s Masquerade: Dungeon Crawler Carl 5 (A Book Lover''s Digest)'
+    url: https://www.abookloversdigest.com/post/the-butcher-s-masquerade-dungeon-crawler-carl-5
+claims:
+  - id: F6-MSG-001
+    domain: party
+    kind: state
+    claim:
+      summary: Safehome Yolanda guild space and chat unite allied parties under Imani on Floor 6.
+      detail: 'concept: chat-channel-unlock | subject: Safehome Yolanda Guild Space & Chat | owner: guild:safehome-yolanda | recipient: party | triggeredBy: floor-rule:floor-6-guild-system-launch | book: 5 | chapter: 8 | delivery: personal-message-127 | Links personal spaces around a shared common area; Royal Court joins in Ch. 21.'
+    evidence:
+      - sourceId: src-wiki-safehome
+        locator:
+          book: 5
+        relationship: supports
+        confidence: confirmed
+      - sourceId: src-wiki-personal-space
+        locator:
+          book: 5
+        relationship: corroborates
+        confidence: corroborated
+      - sourceId: src-wiki-book5-ch
+        locator:
+          book: 5
+          chapter: 8
+        relationship: corroborates
+        confidence: confirmed
+    unknowns: []
+  - id: F6-MSG-002
+    domain: party
+    kind: state
+    claim:
+      summary: Paid viewer private-chat subscriptions end on Floor 6 while Borant keeps replay rights.
+      detail: 'concept: chat-channel-unlock | subject: Floor 6 Private-Chat Monetization Rule | owner: all-crawlers | triggeredBy: floor-rule:floor-6-chat-revision | book: 5 | delivery: timeline-event-only-unestablished | Borant retains rights to air private conversations in non-live broadcasts.'
+    evidence:
+      - sourceId: src-wiki-chat
+        locator:
+          book: 5
+        relationship: supports
+        confidence: corroborated
+    unknowns:
+      - notification_delivery_unestablished
+  - id: F6-MSG-003
+    domain: party
+    kind: state
+    claim:
+      summary: Lawyer Quasar cannot message Carl without a court order on Floor 6, though Carl can message him.
+      detail: 'concept: chat-channel-unlock | subject: Quasar External-Legal Chat Restriction | owner: carl | triggeredBy: floor-rule:borant-syndicate-legal-countermeasures | book: 5 | delivery: timeline-event-only-unestablished | Unidirectional restriction on Quasar.'
+    evidence:
+      - sourceId: src-wiki-chat
+        locator:
+          book: 5
+        relationship: supports
+        confidence: corroborated
+    unknowns:
+      - notification_delivery_unestablished
+  - id: F6-MSG-004
+    domain: party
+    kind: event
+    claim:
+      summary: Katia messages Carl in Chapter 25 that Vrah killed Langley and his entire team.
+      detail: 'concept: message-exchange | subject: Langley team wipeout report | sender: katia | recipient: carl | channel: party-chat | owner: party | triggeredBy: event:vrah-eliminating-langley-team | book: 5 | chapter: 25 | delivery: personal-message-127 | Sent while cornering Bogdon Ro.'
+    evidence:
+      - sourceId: src-wiki-book5-ch
+        locator:
+          book: 5
+          chapter: 25
+        relationship: supports
+        confidence: confirmed
+      - sourceId: src-abld-b5
+        locator:
+          book: 5
+          chapter: 25
+        relationship: corroborates
+        confidence: confirmed
+    dependencies:
+      - F6-MSG-001
+    unknowns:
+      - verbatim_message_text_unrecorded
+  - id: F6-MSG-005
+    domain: party
+    kind: event
+    claim:
+      summary: Carl messages Mordecai in Chapter 68 about Chaco's Masquerade prize counter.
+      detail: 'concept: message-exchange | subject: Queen''s memorial crystal prize inquiry | sender: carl | recipient: other:Mordecai | channel: private-chat | owner: carl | triggeredBy: action:browsing-chacos-prize-counter | book: 5 | chapter: 68 | delivery: personal-message-127 | References 100 hunter hands cost.'
+    evidence:
+      - sourceId: src-wiki-book5-ch
+        locator:
+          book: 5
+          chapter: 68
+        relationship: supports
+        confidence: corroborated
+    unknowns:
+      - verbatim_message_text_unrecorded
+  - id: F6-NOTE-001
+    domain: crawler
+    kind: event
+    claim:
+      summary: Carl splits the Cookbook scratchpad tab into separate pages and drafts on Floor 6.
+      detail: 'concept: scratchpad-note | subject: Cookbook tab splitting & pre-Masquerade entry | owner: carl | recipient: other:Future Cookbook Authors | noteSurface: cookbook | triggeredBy: action:recognizing-masquerade-as-trap | book: 5 | delivery: personal-message-127 | Distinct from HUD scratchpad; documents planned steps for future authors.'
+    evidence:
+      - sourceId: src-wiki-cookbook-item
+        locator:
+          book: 5
+        relationship: supports
+        confidence: corroborated
+    unknowns:
+      - verbatim_message_text_unrecordedFloor 7

@@ -1,0 +1,34 @@
+schemaVersion: crawler-research/v1
+storyId: dcc
+floor: 7
+sources:
+  - id: src-wiki-floor7
+    kind: wiki
+    trust: corroborating
+    title: Seventh Floor (Dungeon Crawler Carl Wiki)
+    url: https://dungeon-crawler-carl.fandom.com/wiki/Seventh_Floor
+  - id: src-wiki-pole-pos
+    kind: wiki
+    trust: corroborating
+    title: Seventh Floor Pole Position (Dungeon Crawler Carl Wiki)
+    url: https://dungeon-crawler-carl.fandom.com/wiki/Seventh_Floor_Pole_Position
+claims:
+  - id: F7-MSG-001
+    domain: party
+    kind: state
+    claim:
+      summary: Floor 7 Pole Position starting pods disable all HUD chat and spellcasting.
+      detail: 'concept: chat-channel-unlock | subject: Floor 7 Pole Position Pod Chat Lockout | owner: all-crawlers | triggeredBy: floor-rule:pole-position-pod-rules | book: 5 | delivery: delivered-hud-notice | kind: floor | severity: warning | Zero HUD messages occur on Floor 7.'
+    evidence:
+      - sourceId: src-wiki-floor7
+        locator:
+          book: 5
+        relationship: supports
+        confidence: corroborated
+      - sourceId: src-wiki-pole-pos
+        locator:
+          book: 5
+        relationship: corroborates
+        confidence: corroborated
+    unknowns:
+      - verbatim_notice_text_unrecorded

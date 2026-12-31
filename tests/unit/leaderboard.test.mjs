@@ -71,7 +71,7 @@ test("#364: Top-10 Leaderboard is absent before Floor 3 Epilogue and projects dr
   assert.equal(ep21Katia?.isPartyMember, true);
   assert.equal(ep21Popov?.rankLabel, "#9 (T)");
 
-  // 5. After Katia leaves in Floor 6 Ch. 21, Katia is no longer flagged as an active party member
+  // 5. On Floor 6 Ch. 21, Katia has dropped off Top-10, Donut is an active party member, and Prepotente is not yet in the party
   const afterKatiaLeftSeq = seqOf("evt-f6-katia-party-left");
   const afterKatiaLeft = projectState(compiledTimeline, afterKatiaLeftSeq);
   const postLeavePres = deriveRatingsPresentation({
@@ -81,10 +81,23 @@ test("#364: Top-10 Leaderboard is absent before Floor 3 Epilogue and projects dr
     isLive: false,
     sequence: afterKatiaLeftSeq,
   });
-  const postLeaveKatia = postLeavePres.leaderboard.entries.find((e) => e.crawlerId === "crawler-katia");
+  const postLeavePrepotente = postLeavePres.leaderboard.entries.find((e) => e.crawlerId === "crawler-prepotente");
   const postLeaveDonut = postLeavePres.leaderboard.entries.find((e) => e.crawlerId === "crawler-donut");
-  assert.equal(postLeaveKatia?.isPartyMember, false);
+  assert.equal(postLeavePrepotente?.isPartyMember, false);
   assert.equal(postLeaveDonut?.isPartyMember, true);
+
+  // 6. After Prepotente joins in Floor 6 Ch. 77, Prepotente is highlighted as an active party member
+  const afterPrepotenteJoinSeq = seqOf("evt-f6-prepotente-party-joined");
+  const afterPrepotenteJoin = projectState(compiledTimeline, afterPrepotenteJoinSeq);
+  const postJoinPres = deriveRatingsPresentation({
+    observations: projectObservations(compiledTimeline, afterPrepotenteJoinSeq).broadcast,
+    leaderboard: afterPrepotenteJoin.leaderboard,
+    party: afterPrepotenteJoin.party,
+    isLive: false,
+    sequence: afterPrepotenteJoinSeq,
+  });
+  const postJoinPrepotente = postJoinPres.leaderboard.entries.find((e) => e.crawlerId === "crawler-prepotente");
+  assert.equal(postJoinPrepotente?.isPartyMember, true);
 });
 
 test("#364: Episode 18 partial update supersedes stale Ep. 16 #9/#10 rows without fabricating unstated ranks", () => {

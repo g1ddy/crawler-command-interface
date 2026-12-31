@@ -338,6 +338,73 @@
     ]
   },
   {
+    "id": "evt-f7-leaderboard-entry",
+    "type": "LeaderboardPublished",
+    "status": "official",
+    "label": "Floor 7 Entry · Official Top-10 (Partial)",
+    "note": "Book 5 Epilogue Floor 7 entry standings: Princess Donut rises to #1 and Carl holds #3 with a 1,600,000-gold (x4) bounty; remaining slots unstated.",
+    "entries": [
+      {
+        "rank": 1,
+        "crawlerName": "Princess Donut",
+        "crawlerId": "crawler-donut"
+      },
+      {
+        "rank": 3,
+        "crawlerName": "Carl",
+        "crawlerId": "crawler-carl",
+        "bountyGold": 1600000
+      }
+    ],
+    "position": {
+      "floor": 7,
+      "book": 5
+    },
+    "summary": "Floor 7 Entry Official Top-10 Leaderboard places Princess Donut #1 and Carl #3 with a 1,600,000-gold (400,000 x4) bounty.",
+    "evidence": [
+      {
+        "sourceId": "src-s-017",
+        "confidence": "confirmed",
+        "locator": {
+          "book": 5
+        }
+      }
+    ]
+  },
+  {
+    "id": "evt-f7-chat-pod-lockout",
+    "type": "NarrativeEvent",
+    "kind": "other",
+    "position": {
+      "floor": 7,
+      "book": 5
+    },
+    "summary": "Floor 7 Pole Position starting pods disable all HUD chat and spellcasting, resulting in zero HUD messages during Floor 7’s ~10-minute lifespan.",
+    "notificationDelivery": {
+      "delivered": true,
+      "kind": "floor",
+      "severity": "warning",
+      "title": "Floor 7 Pod Lockout",
+      "message": "All HUD chat and spellcasting are disabled inside Floor 7 starting pods."
+    },
+    "evidence": [
+      {
+        "sourceId": "src-fandom-seventh-floor-p355-f7",
+        "confidence": "confirmed",
+        "locator": {
+          "book": 5
+        }
+      },
+      {
+        "sourceId": "src-fandom-pole-position",
+        "confidence": "confirmed",
+        "locator": {
+          "book": 5
+        }
+      }
+    ]
+  },
+  {
     "id": "evt-f7-collapsed",
     "type": "NarrativeEvent",
     "kind": "floor-collapsed",
