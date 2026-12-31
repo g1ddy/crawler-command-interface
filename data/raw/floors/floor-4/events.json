@@ -1028,6 +1028,57 @@
     }
   },
   {
+    "id": "evt-f4-sponsorship-carl-valtay",
+    "type": "SponsorshipUpdated",
+    "sponsorshipId": "spon-carl-s1-valtay",
+    "recipient": "carl",
+    "slot": 1,
+    "sponsorName": "Valtay Corporation",
+    "organization": "Valtay Syndicate",
+    "status": "active",
+    "benefits": "Bronze Benefactor Box containing Neural Enhancer #544 (Variant 32.c) for subspace portal analysis.",
+    "obligations": "Valtay commercials air on Carl’s crawl feed; one-way crawler-to-sponsor notes only.",
+    "position": {
+      "floor": 4,
+      "book": 3,
+      "chapter": 11
+    },
+    "summary": "Valtay Corporation wins Carl’s Slot 1 formal sponsorship in Round 1 on Floor 4.",
+    "notificationDelivery": {
+      "delivered": true,
+      "kind": "system",
+      "severity": "info",
+      "title": "Slot 1 Sponsor Awarded: Valtay Corporation",
+      "message": "Valtay Corporation is now Carl’s Slot 1 formal sponsor."
+    },
+    "evidence": [
+      {
+        "sourceId": "src-fandom-sponsors",
+        "confidence": "confirmed",
+        "locator": {
+          "book": 3,
+          "chapter": 11
+        }
+      },
+      {
+        "sourceId": "src-fandom-bk3-summaries-p355-f4",
+        "confidence": "confirmed",
+        "locator": {
+          "book": 3,
+          "chapter": 11
+        }
+      },
+      {
+        "sourceId": "src-fandom-valtay",
+        "confidence": "confirmed",
+        "locator": {
+          "book": 3,
+          "chapter": 11
+        }
+      }
+    ]
+  },
+  {
     "id": "evt-f4-leaderboard-ep18",
     "type": "LeaderboardPublished",
     "status": "official",
@@ -1152,6 +1203,76 @@
       "severity": "warning",
       "title": "Quest Started: Levi is on the Menu!"
     }
+  },
+  {
+    "id": "evt-f4-sponsorship-donut-dnadia",
+    "type": "SponsorshipUpdated",
+    "sponsorshipId": "spon-donut-s1-dnadia",
+    "recipient": "donut",
+    "slot": 1,
+    "sponsorName": "Princess D'nadia",
+    "organization": "Prism Kingdom",
+    "status": "active",
+    "benefits": "Benefactor Box containing signed Prism Industries Capacitating and Focusing Goggles.",
+    "position": {
+      "floor": 4,
+      "book": 3,
+      "chapter": 12
+    },
+    "summary": "Princess D'nadia (Prism Kingdom) wins Princess Donut’s Slot 1 formal sponsorship on Floor 4.",
+    "evidence": [
+      {
+        "sourceId": "src-fandom-dnadia",
+        "confidence": "confirmed",
+        "locator": {
+          "book": 3,
+          "chapter": 12
+        }
+      },
+      {
+        "sourceId": "src-fandom-bk3-summaries-p355-f4",
+        "confidence": "confirmed",
+        "locator": {
+          "book": 3,
+          "chapter": 12
+        }
+      }
+    ]
+  },
+  {
+    "id": "evt-f4-sponsorship-katia-formidable",
+    "type": "SponsorshipUpdated",
+    "sponsorshipId": "spon-katia-s1-formidable",
+    "recipient": "katia",
+    "slot": 1,
+    "sponsorName": "Princess Formidable",
+    "organization": "Skull Empire",
+    "status": "active",
+    "benefits": "Benefactor Box (Book 3 Ch. 29) containing the Bolt of Ophiotaurus.",
+    "position": {
+      "floor": 4,
+      "book": 3,
+      "chapter": 12
+    },
+    "summary": "Princess Formidable (Skull Empire) wins Katia Grim’s Slot 1 formal sponsorship on Floor 4.",
+    "evidence": [
+      {
+        "sourceId": "src-fandom-bk3-summaries-p355-f4",
+        "confidence": "confirmed",
+        "locator": {
+          "book": 3,
+          "chapter": 12
+        }
+      },
+      {
+        "sourceId": "src-fandom-skull-empire",
+        "confidence": "confirmed",
+        "locator": {
+          "book": 3,
+          "chapter": 12
+        }
+      }
+    ]
   },
   {
     "id": "evt-f4-crafting-sappers-table-lvl3",

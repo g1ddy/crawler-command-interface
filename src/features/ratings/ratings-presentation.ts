@@ -1,7 +1,15 @@
-import type { LeaderboardSnapshot, Party, ProjectedObservationValue } from "../../../app/domain/types";
+import type {
+  LeaderboardSnapshot,
+  Party,
+  ProjectedObservationValue,
+  SponsorshipRecipient,
+  SponsorshipRecord,
+  SponsorshipStatus,
+} from "../../../app/domain/types";
 import { deriveEvidencePresentation, type EvidencePresentation } from "../timeline/public.ts";
 
 export type RatingsMetricGroup = "audience" | "engagement" | "patronage" | "ranking" | "bounty";
+export type SponsorshipFilter = SponsorshipRecipient | "all";
 
 export interface RatingsMetric {
   label: string;
@@ -47,12 +55,36 @@ export interface DerivedLeaderboardPresentation {
   entries: DerivedLeaderboardRow[];
 }
 
+export interface DerivedSponsorshipEntry {
+  sponsorshipId: string;
+  recipient: SponsorshipRecipient;
+  recipientLabel: string;
+  slot: 1 | 2 | 3;
+  slotLabel: string;
+  sponsorName: string;
+  organization?: string;
+  status: SponsorshipStatus;
+  statusLabel: "ACTIVE" | "VOIDED" | "ENDED";
+  benefits?: string;
+  obligations?: string;
+  note?: string;
+  updatedAtSequence: number;
+}
+
+export interface DerivedSponsorshipPresentation {
+  maxSlots: 3;
+  entries: DerivedSponsorshipEntry[];
+  countsByFilter: Record<SponsorshipFilter, number>;
+  activeSlotsByRecipient: Record<SponsorshipRecipient, number>;
+}
+
 export interface DerivedRatingsPresentation {
   audienceBadgeLabel: string;
   totalViewersFormatted?: string;
   hasMetrics: boolean;
   groups: RatingsGroupPresentation[];
   leaderboard?: DerivedLeaderboardPresentation;
+  sponsorship?: DerivedSponsorshipPresentation;
 }
 
 const headings: Record<RatingsMetricGroup, string> = {
@@ -61,6 +93,18 @@ const headings: Record<RatingsMetricGroup, string> = {
   patronage: "PATRONAGE",
   ranking: "RANKING",
   bounty: "BOUNTY",
+};
+
+const RECIPIENT_LABELS: Record<SponsorshipRecipient, string> = {
+  carl: "Carl",
+  donut: "Princess Donut",
+  katia: "Katia Grim",
+};
+
+const STATUS_LABELS: Record<SponsorshipStatus, "ACTIVE" | "VOIDED" | "ENDED"> = {
+  active: "ACTIVE",
+  voided: "VOIDED",
+  ended: "ENDED",
 };
 
 const definitions: Array<[string, string, RatingsMetricGroup, (value: number | string) => string | number]> = [
@@ -116,16 +160,68 @@ function deriveLeaderboardPresentation(
   };
 }
 
+function deriveSponsorshipPresentation(
+  sponsorships: SponsorshipRecord[] | undefined,
+): DerivedSponsorshipPresentation | undefined {
+  if (!sponsorships || sponsorships.length === 0) return undefined;
+
+  const sorted = [...sponsorships].sort((a, b) => {
+    const aActive = a.status === "active" ? 0 : 1;
+    const bActive = b.status === "active" ? 0 : 1;
+    if (aActive !== bActive) return aActive - bActive;
+    if (a.slot !== b.slot) return a.slot - b.slot;
+    return b.updatedAtSequence - a.updatedAtSequence;
+  });
+
+  const entries: DerivedSponsorshipEntry[] = sorted.map((record) => ({
+    sponsorshipId: record.sponsorshipId,
+    recipient: record.recipient,
+    recipientLabel: RECIPIENT_LABELS[record.recipient],
+    slot: record.slot,
+    slotLabel: `SLOT ${record.slot}`,
+    sponsorName: record.sponsorName,
+    organization: record.organization,
+    status: record.status,
+    statusLabel: STATUS_LABELS[record.status],
+    benefits: record.benefits,
+    obligations: record.obligations,
+    note: record.note,
+    updatedAtSequence: record.updatedAtSequence,
+  }));
+
+  const countsByFilter: Record<SponsorshipFilter, number> = {
+    carl: entries.filter((e) => e.recipient === "carl").length,
+    donut: entries.filter((e) => e.recipient === "donut").length,
+    katia: entries.filter((e) => e.recipient === "katia").length,
+    all: entries.length,
+  };
+
+  const activeSlotsByRecipient: Record<SponsorshipRecipient, number> = {
+    carl: entries.filter((e) => e.recipient === "carl" && e.status === "active").length,
+    donut: entries.filter((e) => e.recipient === "donut" && e.status === "active").length,
+    katia: entries.filter((e) => e.recipient === "katia" && e.status === "active").length,
+  };
+
+  return {
+    maxSlots: 3,
+    entries,
+    countsByFilter,
+    activeSlotsByRecipient,
+  };
+}
+
 /** Derives the narrow Ratings surface from the selected temporal observation set. */
 export function deriveRatingsPresentation({
   observations = {},
   leaderboard,
+  sponsorships,
   party,
   isLive,
   sequence,
 }: {
   observations?: Record<string, ProjectedObservationValue>;
   leaderboard?: LeaderboardSnapshot;
+  sponsorships?: SponsorshipRecord[];
   party?: Party;
   isLive: boolean;
   sequence?: number;
@@ -136,8 +232,9 @@ export function deriveRatingsPresentation({
     : undefined;
 
   const derivedLeaderboard = deriveLeaderboardPresentation(leaderboard, party);
+  const derivedSponsorship = deriveSponsorshipPresentation(sponsorships);
   const hasScalarMetrics = definitions.some(([key]) => Boolean(observations[key]));
-  const hasMetrics = hasScalarMetrics || Boolean(derivedLeaderboard);
+  const hasMetrics = hasScalarMetrics || Boolean(derivedLeaderboard) || Boolean(derivedSponsorship);
 
   const metrics: RatingsMetricPresentation[] = hasScalarMetrics
     ? definitions.flatMap<RatingsMetricPresentation>(([key, label, group, format]) => {
@@ -175,6 +272,7 @@ export function deriveRatingsPresentation({
     totalViewersFormatted,
     groups,
     leaderboard: derivedLeaderboard,
+    sponsorship: derivedSponsorship,
     hasMetrics,
   };
 }

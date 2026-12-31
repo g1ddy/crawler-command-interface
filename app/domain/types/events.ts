@@ -466,6 +466,7 @@ export type TimelineEvent =
   | CountdownPhaseChangedEvent
   | BroadcastUpdatedEvent
   | LeaderboardPublishedEvent
+  | SponsorshipUpdatedEvent
   | TimelineEventBase;
 
 export interface LeaderboardEntry {
@@ -482,6 +483,22 @@ export interface LeaderboardPublishedEvent extends TimelineEventBase {
   status: 'draft' | 'official';
   label: string;
   entries: LeaderboardEntry[];
+  note?: string;
+}
+
+export type SponsorshipRecipient = 'carl' | 'donut' | 'katia';
+export type SponsorshipStatus = 'active' | 'voided' | 'ended';
+
+export interface SponsorshipUpdatedEvent extends TimelineEventBase {
+  type: 'SponsorshipUpdated';
+  sponsorshipId: string;
+  recipient: SponsorshipRecipient;
+  slot: 1 | 2 | 3;
+  sponsorName: string;
+  organization?: string;
+  status: SponsorshipStatus;
+  benefits?: string;
+  obligations?: string;
   note?: string;
 }
 
@@ -537,6 +554,7 @@ export const FLOOR_EVENT_TYPES = [
   'CountdownPhaseChanged',
   'BroadcastUpdated',
   'LeaderboardPublished',
+  'SponsorshipUpdated',
 ] as const;
 
 /** Event discriminators accepted by the authored/generated floor contracts. */

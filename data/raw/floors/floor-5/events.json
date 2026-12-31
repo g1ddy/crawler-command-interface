@@ -621,6 +621,84 @@
     }
   },
   {
+    "id": "evt-f5-sponsorship-carl-oipan",
+    "type": "SponsorshipUpdated",
+    "sponsorshipId": "spon-carl-s2-oipan",
+    "recipient": "carl",
+    "slot": 2,
+    "sponsorName": "Open Intellect Pacifist Action Network (OIPAN)",
+    "organization": "Intergalactic NFC",
+    "status": "active",
+    "benefits": "Benefactor Box with Toraline Root Vegetable and an Emergency Platinum Box.",
+    "position": {
+      "floor": 5,
+      "book": 4,
+      "chapter": 7
+    },
+    "summary": "Open Intellect Pacifist Action Network (OIPAN) wins Carl’s Slot 2 formal sponsorship on Floor 5 (2 of 3 slots occupied).",
+    "notificationDelivery": {
+      "delivered": true,
+      "kind": "system",
+      "severity": "info",
+      "title": "Slot 2 Sponsor Awarded: OIPAN",
+      "message": "Open Intellect Pacifist Action Network (OIPAN) is now Carl’s Slot 2 formal sponsor."
+    },
+    "evidence": [
+      {
+        "sourceId": "src-fandom-bk4-summaries-p355-f5",
+        "confidence": "confirmed",
+        "locator": {
+          "book": 4,
+          "chapter": 7
+        }
+      },
+      {
+        "sourceId": "src-fandom-oipan",
+        "confidence": "confirmed",
+        "locator": {
+          "book": 4,
+          "chapter": 7
+        }
+      }
+    ]
+  },
+  {
+    "id": "evt-f5-sponsorship-donut-veriluxx",
+    "type": "SponsorshipUpdated",
+    "sponsorshipId": "spon-donut-s2-veriluxx",
+    "recipient": "donut",
+    "slot": 2,
+    "sponsorName": "Veriluxx RealPet Companions",
+    "organization": "Veritan Linkage",
+    "status": "active",
+    "benefits": "Product Sample package.",
+    "obligations": "Mandatory off-dungeon Veriluxx RealPet infomercial filming appearance.",
+    "position": {
+      "floor": 5,
+      "book": 4,
+      "chapter": 7
+    },
+    "summary": "Veriluxx RealPet Companions wins Princess Donut’s Slot 2 formal sponsorship on Floor 5 (2 of 3 slots occupied).",
+    "evidence": [
+      {
+        "sourceId": "src-fandom-bk4-summaries-p355-f5",
+        "confidence": "confirmed",
+        "locator": {
+          "book": 4,
+          "chapter": 7
+        }
+      },
+      {
+        "sourceId": "src-fandom-veriluxx",
+        "confidence": "confirmed",
+        "locator": {
+          "book": 4,
+          "chapter": 7
+        }
+      }
+    ]
+  },
+  {
     "id": "evt-f5-spine-001",
     "type": "NarrativeEvent",
     "kind": "other",
@@ -922,6 +1000,40 @@
       "severity": "success",
       "title": "Achievement Unlocked: You're the Reason Why Daddy Drinks!"
     }
+  },
+  {
+    "id": "evt-f5-sponsorship-katia-squim",
+    "type": "SponsorshipUpdated",
+    "sponsorshipId": "spon-katia-s2-squim",
+    "recipient": "katia",
+    "slot": 2,
+    "sponsorName": "Squim Conglomerate",
+    "status": "active",
+    "note": "Mass-market sponsor backing roughly 500 crawlers on Floor 5.",
+    "position": {
+      "floor": 5,
+      "book": 4,
+      "chapter": 14
+    },
+    "summary": "Squim Conglomerate wins Katia Grim’s Slot 2 formal sponsorship on Floor 5 (2 of 3 slots occupied).",
+    "evidence": [
+      {
+        "sourceId": "src-fandom-bk4-summaries-p355-f5",
+        "confidence": "confirmed",
+        "locator": {
+          "book": 4,
+          "chapter": 14
+        }
+      },
+      {
+        "sourceId": "src-wiki-sponsors",
+        "confidence": "confirmed",
+        "locator": {
+          "book": 4,
+          "chapter": 14
+        }
+      }
+    ]
   },
   {
     "id": "evt-f5-spine-002",

@@ -758,6 +758,7 @@ test("every FLOOR_EVENT_TYPES discriminator is accounted for as either state-pro
     "QuestUpdated",
     "BroadcastUpdated",
     "LeaderboardPublished",
+    "SponsorshipUpdated",
     "ConditionChanged",
     "ChatChannelUnlocked",
     "MessageReceived",
@@ -831,7 +832,7 @@ test("regression: createInitialState with no timeline state strictly leaves doma
   assert.equal(broadcast.viewerDelta, undefined);
   assert.equal(broadcast.followers, undefined);
   assert.equal(broadcast.fameRank, undefined);
-  assert.equal(broadcast.sponsorInterest, false);
+  assert.equal(broadcast.sponsorInterest, undefined);
 
   assert.deepEqual(state.inventory, []);
   assert.deepEqual(state.achievements, []);

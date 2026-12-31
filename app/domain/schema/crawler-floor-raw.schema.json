@@ -3897,6 +3897,134 @@
           "required": [
             "id",
             "type",
+            "sponsorshipId",
+            "recipient",
+            "slot",
+            "sponsorName",
+            "status",
+            "position",
+            "summary",
+            "evidence"
+          ],
+          "properties": {
+            "id": {
+              "$ref": "#/$defs/eventId"
+            },
+            "type": {
+              "const": "SponsorshipUpdated"
+            },
+            "sponsorshipId": {
+              "$ref": "#/$defs/id"
+            },
+            "recipient": {
+              "enum": [
+                "carl",
+                "donut",
+                "katia"
+              ]
+            },
+            "slot": {
+              "type": "integer",
+              "enum": [
+                1,
+                2,
+                3
+              ]
+            },
+            "sponsorName": {
+              "type": "string",
+              "minLength": 1
+            },
+            "organization": {
+              "type": "string",
+              "minLength": 1
+            },
+            "status": {
+              "enum": [
+                "active",
+                "voided",
+                "ended"
+              ]
+            },
+            "benefits": {
+              "type": "string",
+              "minLength": 1
+            },
+            "obligations": {
+              "type": "string",
+              "minLength": 1
+            },
+            "note": {
+              "type": "string",
+              "minLength": 1
+            },
+            "position": {
+              "$ref": "#/$defs/position"
+            },
+            "summary": {
+              "type": "string",
+              "minLength": 1
+            },
+            "correlationId": {
+              "$ref": "#/$defs/id"
+            },
+            "causationId": {
+              "$ref": "#/$defs/id"
+            },
+            "evidence": {
+              "type": "array",
+              "minItems": 1,
+              "items": {
+                "$ref": "#/$defs/evidence"
+              }
+            },
+            "notificationDelivery": {
+              "type": "object",
+              "additionalProperties": false,
+              "required": [
+                "delivered",
+                "kind",
+                "severity"
+              ],
+              "properties": {
+                "delivered": {
+                  "const": true
+                },
+                "kind": {
+                  "enum": [
+                    "achievement",
+                    "progression",
+                    "skill",
+                    "quest",
+                    "reward",
+                    "system",
+                    "floor"
+                  ]
+                },
+                "severity": {
+                  "enum": [
+                    "info",
+                    "success",
+                    "warning",
+                    "critical"
+                  ]
+                },
+                "title": {
+                  "type": "string"
+                },
+                "message": {
+                  "type": "string"
+                }
+              }
+            }
+          }
+        },
+        {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "id",
+            "type",
             "position",
             "summary",
             "evidence"

@@ -617,6 +617,138 @@
     ]
   },
   {
+    "id": "evt-f6-sponsorship-carl-apothecary",
+    "type": "SponsorshipUpdated",
+    "sponsorshipId": "spon-carl-s3-apothecary",
+    "recipient": "carl",
+    "slot": 3,
+    "sponsorName": "The Apothecary",
+    "status": "active",
+    "note": "Also sponsors Princess Donut, Katia Grim, and most Top-10 crawlers in Round 3.",
+    "position": {
+      "floor": 6,
+      "book": 5,
+      "chapter": 16
+    },
+    "summary": "The Apothecary wins Carl’s Slot 3 formal sponsorship on Floor 6 (3 of 3 slots occupied).",
+    "notificationDelivery": {
+      "delivered": true,
+      "kind": "system",
+      "severity": "info",
+      "title": "Slot 3 Sponsor Awarded: The Apothecary",
+      "message": "The Apothecary is now Carl’s Slot 3 formal sponsor (3/3 slots filled)."
+    },
+    "evidence": [
+      {
+        "sourceId": "src-fandom-bk5-summaries-p355-f6",
+        "confidence": "confirmed",
+        "locator": {
+          "book": 5,
+          "chapter": 16
+        }
+      },
+      {
+        "sourceId": "src-fandom-apothecary",
+        "confidence": "confirmed",
+        "locator": {
+          "book": 5,
+          "chapter": 16
+        }
+      },
+      {
+        "sourceId": "src-fandom-sponsors-p125-f6",
+        "confidence": "confirmed",
+        "locator": {
+          "book": 5,
+          "chapter": 16
+        }
+      }
+    ]
+  },
+  {
+    "id": "evt-f6-sponsorship-donut-apothecary",
+    "type": "SponsorshipUpdated",
+    "sponsorshipId": "spon-donut-s3-apothecary",
+    "recipient": "donut",
+    "slot": 3,
+    "sponsorName": "The Apothecary",
+    "status": "active",
+    "benefits": "Coordinated anti-vampire Gold Benefactor Box in Book 5, Chapter 43.",
+    "position": {
+      "floor": 6,
+      "book": 5,
+      "chapter": 16
+    },
+    "summary": "The Apothecary wins Princess Donut’s Slot 3 formal sponsorship on Floor 6 (3 of 3 slots occupied).",
+    "evidence": [
+      {
+        "sourceId": "src-fandom-bk5-summaries-p355-f6",
+        "confidence": "confirmed",
+        "locator": {
+          "book": 5,
+          "chapter": 16
+        }
+      },
+      {
+        "sourceId": "src-fandom-apothecary",
+        "confidence": "confirmed",
+        "locator": {
+          "book": 5,
+          "chapter": 16
+        }
+      },
+      {
+        "sourceId": "src-fandom-sponsors-p125-f6",
+        "confidence": "confirmed",
+        "locator": {
+          "book": 5,
+          "chapter": 16
+        }
+      }
+    ]
+  },
+  {
+    "id": "evt-f6-sponsorship-katia-apothecary",
+    "type": "SponsorshipUpdated",
+    "sponsorshipId": "spon-katia-s3-apothecary",
+    "recipient": "katia",
+    "slot": 3,
+    "sponsorName": "The Apothecary",
+    "status": "active",
+    "position": {
+      "floor": 6,
+      "book": 5,
+      "chapter": 16
+    },
+    "summary": "The Apothecary wins Katia Grim’s Slot 3 formal sponsorship on Floor 6 (3 of 3 slots occupied).",
+    "evidence": [
+      {
+        "sourceId": "src-fandom-bk5-summaries-p355-f6",
+        "confidence": "confirmed",
+        "locator": {
+          "book": 5,
+          "chapter": 16
+        }
+      },
+      {
+        "sourceId": "src-fandom-apothecary",
+        "confidence": "confirmed",
+        "locator": {
+          "book": 5,
+          "chapter": 16
+        }
+      },
+      {
+        "sourceId": "src-fandom-sponsors-p125-f6",
+        "confidence": "confirmed",
+        "locator": {
+          "book": 5,
+          "chapter": 16
+        }
+      }
+    ]
+  },
+  {
     "id": "evt-f6-spine-002",
     "type": "NarrativeEvent",
     "kind": "other",
@@ -658,6 +790,56 @@
     "evidence": [
       {
         "sourceId": "src-booklovers-bk5-p355-f6",
+        "confidence": "confirmed",
+        "locator": {
+          "book": 5,
+          "chapter": 19
+        }
+      }
+    ]
+  },
+  {
+    "id": "evt-f6-sponsorship-carl-valtay-voided",
+    "type": "SponsorshipUpdated",
+    "sponsorshipId": "spon-carl-s1-valtay",
+    "recipient": "carl",
+    "slot": 1,
+    "sponsorName": "Valtay Corporation",
+    "organization": "Valtay Syndicate",
+    "status": "voided",
+    "note": "Voided mid-Floor 6 due to conflict of interest after Valtay acquires 51% of Borant, triggering a 60-hour replacement auction (temporarily 2 of 3 slots occupied).",
+    "position": {
+      "floor": 6,
+      "book": 5,
+      "chapter": 19
+    },
+    "summary": "Valtay Corporation’s 51% acquisition of Borant voids Carl’s Slot 1 sponsorship mid-Floor 6, triggering a 60-hour replacement auction.",
+    "notificationDelivery": {
+      "delivered": true,
+      "kind": "system",
+      "severity": "warning",
+      "title": "Slot 1 Sponsorship Voided: Valtay Corporation",
+      "message": "Valtay’s acquisition of Borant voided Carl’s Slot 1 contract; 60-hour replacement auction initiated."
+    },
+    "evidence": [
+      {
+        "sourceId": "src-fandom-sponsors-p125-f6",
+        "confidence": "confirmed",
+        "locator": {
+          "book": 5,
+          "chapter": 19
+        }
+      },
+      {
+        "sourceId": "src-fandom-bk5-summaries-p355-f6",
+        "confidence": "confirmed",
+        "locator": {
+          "book": 5,
+          "chapter": 19
+        }
+      },
+      {
+        "sourceId": "src-manatoast-broadcasts-p125-f6",
         "confidence": "confirmed",
         "locator": {
           "book": 5,
@@ -1144,6 +1326,56 @@
     ]
   },
   {
+    "id": "evt-f6-sponsorship-carl-plenty",
+    "type": "SponsorshipUpdated",
+    "sponsorshipId": "spon-carl-s1-plenty",
+    "recipient": "carl",
+    "slot": 1,
+    "sponsorName": "The Plenty",
+    "status": "active",
+    "benefits": "Coordinated anti-vampire Gold Benefactor Box (anti-undead patch and Charm Animal potion recipe) in Book 5, Chapter 43.",
+    "note": "Replacement Slot 1 Patron revealed at CrawlCon (also backs Miriam Dom and Prepotente), restoring Carl to 3 of 3 active slots.",
+    "position": {
+      "floor": 6,
+      "book": 5,
+      "chapter": 41
+    },
+    "summary": "The Plenty is revealed as Carl’s replacement Slot 1 sponsor at CrawlCon, restoring Carl to 3 of 3 active patronage slots.",
+    "notificationDelivery": {
+      "delivered": true,
+      "kind": "system",
+      "severity": "success",
+      "title": "Replacement Slot 1 Sponsor: The Plenty",
+      "message": "The Plenty replaced Valtay Corporation in Carl’s Slot 1 (3/3 slots active)."
+    },
+    "evidence": [
+      {
+        "sourceId": "src-fandom-bk5-summaries-p355-f6",
+        "confidence": "confirmed",
+        "locator": {
+          "book": 5,
+          "chapter": 41
+        }
+      },
+      {
+        "sourceId": "src-fandom-plenty",
+        "confidence": "confirmed",
+        "locator": {
+          "book": 5,
+          "chapter": 41
+        }
+      },
+      {
+        "sourceId": "src-fandom-sponsors-p125-f6",
+        "confidence": "confirmed",
+        "locator": {
+          "book": 5,
+          "chapter": 41
+        }
+      }
+    ]
+  },
+  {
     "id": "evt-f6-spell-donut-laundry-day-lvl9",
     "type": "SpellGranted",
     "spell": {
@@ -1466,6 +1698,41 @@
         "confidence": "confirmed",
         "locator": {
           "book": 5
+        }
+      }
+    ]
+  },
+  {
+    "id": "evt-f6-sponsorship-donut-empress-dnadia",
+    "type": "SponsorshipUpdated",
+    "sponsorshipId": "spon-donut-s1-dnadia",
+    "recipient": "donut",
+    "slot": 1,
+    "sponsorName": "Empress D'nadia",
+    "organization": "Prism Kingdom",
+    "status": "active",
+    "note": "Ascended from Princess to Empress; at The Butcher's Masquerade, speaking directly to Carl instead of Donut highlights strict patron-to-crawler speech restrictions.",
+    "position": {
+      "floor": 6,
+      "book": 5,
+      "chapter": 66
+    },
+    "summary": "Princess Donut’s Slot 1 sponsor appears as Empress D'nadia at The Butcher’s Masquerade.",
+    "evidence": [
+      {
+        "sourceId": "src-fandom-dnadia-p125-f6",
+        "confidence": "confirmed",
+        "locator": {
+          "book": 5,
+          "chapter": 66
+        }
+      },
+      {
+        "sourceId": "src-fandom-sponsors-p125-f6",
+        "confidence": "confirmed",
+        "locator": {
+          "book": 5,
+          "chapter": 66
         }
       }
     ]
