@@ -2144,6 +2144,146 @@
               "type": "object",
               "additionalProperties": false,
               "required": [
+                "type",
+                "sponsorshipId",
+                "recipient",
+                "slot",
+                "sponsorName",
+                "status"
+              ],
+              "properties": {
+                "id": {
+                  "$ref": "#/$defs/id"
+                },
+                "sequence": {
+                  "type": "integer",
+                  "minimum": 1
+                },
+                "type": {
+                  "const": "SponsorshipUpdated"
+                },
+                "position": {
+                  "$ref": "#/$defs/timelinePosition"
+                },
+                "summary": {
+                  "type": "string",
+                  "minLength": 1
+                },
+                "spoilerScope": {
+                  "$ref": "#/$defs/spoilerScope"
+                },
+                "causationId": {
+                  "$ref": "#/$defs/id"
+                },
+                "correlationId": {
+                  "$ref": "#/$defs/id"
+                },
+                "evidence": {
+                  "type": "array",
+                  "items": {
+                    "$ref": "#/$defs/evidence"
+                  }
+                },
+                "notificationDelivery": {
+                  "type": "object",
+                  "additionalProperties": false,
+                  "required": [
+                    "delivered",
+                    "kind",
+                    "severity"
+                  ],
+                  "properties": {
+                    "delivered": {
+                      "const": true
+                    },
+                    "kind": {
+                      "enum": [
+                        "achievement",
+                        "progression",
+                        "skill",
+                        "quest",
+                        "reward",
+                        "system",
+                        "floor"
+                      ]
+                    },
+                    "severity": {
+                      "enum": [
+                        "info",
+                        "success",
+                        "warning",
+                        "critical"
+                      ]
+                    },
+                    "title": {
+                      "type": "string"
+                    },
+                    "message": {
+                      "type": "string"
+                    }
+                  }
+                },
+                "origin": {
+                  "const": "user-runtime"
+                },
+                "sponsorshipId": {
+                  "$ref": "#/$defs/id"
+                },
+                "recipient": {
+                  "enum": [
+                    "carl",
+                    "donut",
+                    "katia"
+                  ]
+                },
+                "slot": {
+                  "type": "integer",
+                  "enum": [
+                    1,
+                    2,
+                    3
+                  ]
+                },
+                "sponsorName": {
+                  "type": "string",
+                  "minLength": 1
+                },
+                "organization": {
+                  "type": "string",
+                  "minLength": 1
+                },
+                "status": {
+                  "enum": [
+                    "active",
+                    "voided",
+                    "ended"
+                  ]
+                },
+                "benefits": {
+                  "type": "string",
+                  "minLength": 1
+                },
+                "obligations": {
+                  "type": "string",
+                  "minLength": 1
+                },
+                "note": {
+                  "type": "string",
+                  "minLength": 1
+                }
+              }
+            }
+          ]
+        },
+        {
+          "allOf": [
+            {
+              "$ref": "#/$defs/eventBase"
+            },
+            {
+              "type": "object",
+              "additionalProperties": false,
+              "required": [
                 "id",
                 "sequence",
                 "type",

@@ -16,7 +16,7 @@ import { projectState, projectObservations, projectCountdownState } from "../../
 // and audited Floor 1-2 notificationDelivery annotations (#323, including Carl attribution for Trailblazing Crazy Cat Lady),
 // and sourced Floor 1-2 ItemEquipped events for Carl's gear (#350).
 const SEMANTIC_TIMELINE_HASH = "87609c2a11228ef391de27407cd68822aa8ed2e073127187847feab050494fc2";
-const REPLAY_PROJECTION_HASH = "26ccb32c94f2e21667a717598a49767aba77c7889007448e7141ab5d7cfc0d02";
+const REPLAY_PROJECTION_HASH = "8caead28055b76104acfa89ee7d13878b086aa6d68bd4f4045f87fb7b2e4ac64";
 
 function canonicalKeyOrder(key, value) {
   if (value && typeof value === "object" && !Array.isArray(value)) {

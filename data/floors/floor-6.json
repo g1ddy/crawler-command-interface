@@ -561,6 +561,62 @@
       "trust": "corroborating",
       "title": "Player Killer Skull | Dungeon Crawler Carl Wiki",
       "url": "https://dungeon-crawler-carl.fandom.com/wiki/Player_Killer_Skull"
+    },
+    {
+      "id": "src-fandom-sponsors-p125-f6",
+      "kind": "wiki",
+      "trust": "corroborating",
+      "title": "Sponsors | Dungeon Crawler Carl Wiki",
+      "url": "https://dungeon-crawler-carl.fandom.com/wiki/Sponsors"
+    },
+    {
+      "id": "src-fandom-apothecary",
+      "kind": "wiki",
+      "trust": "corroborating",
+      "title": "Apothecary | Dungeon Crawler Carl Wiki",
+      "url": "https://dungeon-crawler-carl.fandom.com/wiki/Apothecary"
+    },
+    {
+      "id": "src-fandom-plenty",
+      "kind": "wiki",
+      "trust": "corroborating",
+      "title": "Plenty | Dungeon Crawler Carl Wiki",
+      "url": "https://dungeon-crawler-carl.fandom.com/wiki/Plenty"
+    },
+    {
+      "id": "src-fandom-benefactor-box-p125-f6",
+      "kind": "wiki",
+      "trust": "corroborating",
+      "title": "Benefactor Box | Dungeon Crawler Carl Wiki",
+      "url": "https://dungeon-crawler-carl.fandom.com/wiki/Benefactor_Box"
+    },
+    {
+      "id": "src-fandom-loot-boxes-p125-f6",
+      "kind": "wiki",
+      "trust": "corroborating",
+      "title": "Loot Boxes | Dungeon Crawler Carl Wiki",
+      "url": "https://dungeon-crawler-carl.fandom.com/wiki/Loot_Boxes"
+    },
+    {
+      "id": "src-fandom-fan-box-p125-f6",
+      "kind": "wiki",
+      "trust": "corroborating",
+      "title": "Fan Box | Dungeon Crawler Carl Wiki",
+      "url": "https://dungeon-crawler-carl.fandom.com/wiki/Fan_Box"
+    },
+    {
+      "id": "src-fandom-dnadia-p125-f6",
+      "kind": "wiki",
+      "trust": "corroborating",
+      "title": "D'nadia | Dungeon Crawler Carl Wiki",
+      "url": "https://dungeon-crawler-carl.fandom.com/wiki/D%27nadia"
+    },
+    {
+      "id": "src-manatoast-broadcasts-p125-f6",
+      "kind": "fan-compendium",
+      "trust": "corroborating",
+      "title": "Broadcasts, Sponsorship and Rewards | Mana Toast Media",
+      "url": "https://manatoastmedia.com/broadcasts-sponsorship-rewards/"
     }
   ],
   "catalog": {
@@ -1413,6 +1469,141 @@
       "order": 14
     },
     {
+      "id": "evt-f6-sponsorship-carl-apothecary",
+      "type": "SponsorshipUpdated",
+      "sponsorshipId": "spon-carl-s3-apothecary",
+      "recipient": "carl",
+      "slot": 3,
+      "sponsorName": "The Apothecary",
+      "status": "active",
+      "note": "Also sponsors Princess Donut, Katia Grim, and most Top-10 crawlers in Round 3.",
+      "position": {
+        "floor": 6,
+        "book": 5,
+        "chapter": 16
+      },
+      "summary": "The Apothecary wins Carl’s Slot 3 formal sponsorship on Floor 6 (3 of 3 slots occupied).",
+      "notificationDelivery": {
+        "delivered": true,
+        "kind": "system",
+        "severity": "info",
+        "title": "Slot 3 Sponsor Awarded: The Apothecary",
+        "message": "The Apothecary is now Carl’s Slot 3 formal sponsor (3/3 slots filled)."
+      },
+      "evidence": [
+        {
+          "sourceId": "src-fandom-bk5-summaries-p355-f6",
+          "confidence": "confirmed",
+          "locator": {
+            "book": 5,
+            "chapter": 16
+          }
+        },
+        {
+          "sourceId": "src-fandom-apothecary",
+          "confidence": "confirmed",
+          "locator": {
+            "book": 5,
+            "chapter": 16
+          }
+        },
+        {
+          "sourceId": "src-fandom-sponsors-p125-f6",
+          "confidence": "confirmed",
+          "locator": {
+            "book": 5,
+            "chapter": 16
+          }
+        }
+      ],
+      "order": 15
+    },
+    {
+      "id": "evt-f6-sponsorship-donut-apothecary",
+      "type": "SponsorshipUpdated",
+      "sponsorshipId": "spon-donut-s3-apothecary",
+      "recipient": "donut",
+      "slot": 3,
+      "sponsorName": "The Apothecary",
+      "status": "active",
+      "benefits": "Coordinated anti-vampire Gold Benefactor Box in Book 5, Chapter 43.",
+      "position": {
+        "floor": 6,
+        "book": 5,
+        "chapter": 16
+      },
+      "summary": "The Apothecary wins Princess Donut’s Slot 3 formal sponsorship on Floor 6 (3 of 3 slots occupied).",
+      "evidence": [
+        {
+          "sourceId": "src-fandom-bk5-summaries-p355-f6",
+          "confidence": "confirmed",
+          "locator": {
+            "book": 5,
+            "chapter": 16
+          }
+        },
+        {
+          "sourceId": "src-fandom-apothecary",
+          "confidence": "confirmed",
+          "locator": {
+            "book": 5,
+            "chapter": 16
+          }
+        },
+        {
+          "sourceId": "src-fandom-sponsors-p125-f6",
+          "confidence": "confirmed",
+          "locator": {
+            "book": 5,
+            "chapter": 16
+          }
+        }
+      ],
+      "order": 16
+    },
+    {
+      "id": "evt-f6-sponsorship-katia-apothecary",
+      "type": "SponsorshipUpdated",
+      "sponsorshipId": "spon-katia-s3-apothecary",
+      "recipient": "katia",
+      "slot": 3,
+      "sponsorName": "The Apothecary",
+      "status": "active",
+      "position": {
+        "floor": 6,
+        "book": 5,
+        "chapter": 16
+      },
+      "summary": "The Apothecary wins Katia Grim’s Slot 3 formal sponsorship on Floor 6 (3 of 3 slots occupied).",
+      "evidence": [
+        {
+          "sourceId": "src-fandom-bk5-summaries-p355-f6",
+          "confidence": "confirmed",
+          "locator": {
+            "book": 5,
+            "chapter": 16
+          }
+        },
+        {
+          "sourceId": "src-fandom-apothecary",
+          "confidence": "confirmed",
+          "locator": {
+            "book": 5,
+            "chapter": 16
+          }
+        },
+        {
+          "sourceId": "src-fandom-sponsors-p125-f6",
+          "confidence": "confirmed",
+          "locator": {
+            "book": 5,
+            "chapter": 16
+          }
+        }
+      ],
+      "order": 17
+    },
+    {
       "id": "evt-f6-spine-002",
       "type": "NarrativeEvent",
       "kind": "other",
@@ -1440,7 +1631,58 @@
           }
         }
       ],
-      "order": 15
+      "order": 18
+    },
+    {
+      "id": "evt-f6-sponsorship-carl-valtay-voided",
+      "type": "SponsorshipUpdated",
+      "sponsorshipId": "spon-carl-s1-valtay",
+      "recipient": "carl",
+      "slot": 1,
+      "sponsorName": "Valtay Corporation",
+      "organization": "Valtay Syndicate",
+      "status": "voided",
+      "note": "Voided mid-Floor 6 due to conflict of interest after Valtay acquires 51% of Borant, triggering a 60-hour replacement auction (temporarily 2 of 3 slots occupied).",
+      "position": {
+        "floor": 6,
+        "book": 5,
+        "chapter": 19
+      },
+      "summary": "Valtay Corporation’s 51% acquisition of Borant voids Carl’s Slot 1 sponsorship mid-Floor 6, triggering a 60-hour replacement auction.",
+      "notificationDelivery": {
+        "delivered": true,
+        "kind": "system",
+        "severity": "warning",
+        "title": "Slot 1 Sponsorship Voided: Valtay Corporation",
+        "message": "Valtay’s acquisition of Borant voided Carl’s Slot 1 contract; 60-hour replacement auction initiated."
+      },
+      "evidence": [
+        {
+          "sourceId": "src-fandom-sponsors-p125-f6",
+          "confidence": "confirmed",
+          "locator": {
+            "book": 5,
+            "chapter": 19
+          }
+        },
+        {
+          "sourceId": "src-fandom-bk5-summaries-p355-f6",
+          "confidence": "confirmed",
+          "locator": {
+            "book": 5,
+            "chapter": 19
+          }
+        },
+        {
+          "sourceId": "src-manatoast-broadcasts-p125-f6",
+          "confidence": "confirmed",
+          "locator": {
+            "book": 5,
+            "chapter": 19
+          }
+        }
+      ],
+      "order": 19
     },
     {
       "id": "evt-f6-safehome-yolanda-founded",
@@ -1470,7 +1712,7 @@
           }
         }
       ],
-      "order": 16
+      "order": 20
     },
     {
       "id": "evt-f6-royal-court-joins-guild",
@@ -1514,7 +1756,7 @@
         "severity": "info",
         "title": "The Royal Court of Princess Donut joins Safehome Yolanda in Book 5, Chapter 21."
       },
-      "order": 17
+      "order": 21
     },
     {
       "id": "evt-f6-katia-party-left",
@@ -1565,7 +1807,7 @@
         "severity": "warning",
         "title": "Katia Grim formally leaves The Royal Court of Princess Donut in Book 5, Chapter 21 to lead Team Katia."
       },
-      "order": 18
+      "order": 22
     },
     {
       "id": "evt-f6-kiwi-charmed-minion",
@@ -1585,7 +1827,7 @@
           }
         }
       ],
-      "order": 19
+      "order": 23
     },
     {
       "id": "evt-f6-f6-ach-016",
@@ -1620,7 +1862,7 @@
         "severity": "success",
         "title": "Achievement Unlocked: B'sieging"
       },
-      "order": 20
+      "order": 24
     },
     {
       "id": "evt-f6-spell-donut-fireball-lvl10",
@@ -1663,7 +1905,7 @@
           }
         }
       ],
-      "order": 21
+      "order": 25
     },
     {
       "id": "evt-f6-f6-qst-002",
@@ -1694,7 +1936,7 @@
         "severity": "info",
         "title": "Quest Updated: The Recital"
       },
-      "order": 22
+      "order": 26
     },
     {
       "id": "evt-f6-f6-qst-003",
@@ -1731,7 +1973,7 @@
         "severity": "info",
         "title": "Quest Started: The Vengeance of the Daughter — Part One of Two"
       },
-      "order": 23
+      "order": 27
     },
     {
       "id": "evt-f6-f6-qst-004",
@@ -1771,7 +2013,7 @@
         "severity": "success",
         "title": "Quest Completed: The Vengeance of the Daughter — Part One of Two"
       },
-      "order": 24
+      "order": 28
     },
     {
       "id": "evt-f6-f6-qst-005",
@@ -1803,7 +2045,7 @@
         "severity": "info",
         "title": "Quest Started: The Vengeance of the Daughter — Part Two of Two"
       },
-      "order": 25
+      "order": 29
     },
     {
       "id": "evt-f6-skill-carl-dangerous-explosives",
@@ -1838,7 +2080,58 @@
           }
         }
       ],
-      "order": 26
+      "order": 30
+    },
+    {
+      "id": "evt-f6-sponsorship-carl-plenty",
+      "type": "SponsorshipUpdated",
+      "sponsorshipId": "spon-carl-s1-plenty",
+      "recipient": "carl",
+      "slot": 1,
+      "sponsorName": "The Plenty",
+      "status": "active",
+      "benefits": "Coordinated anti-vampire Gold Benefactor Box (anti-undead patch and Charm Animal potion recipe) in Book 5, Chapter 43.",
+      "note": "Replacement Slot 1 Patron revealed at CrawlCon (also backs Miriam Dom and Prepotente), restoring Carl to 3 of 3 active slots.",
+      "position": {
+        "floor": 6,
+        "book": 5,
+        "chapter": 41
+      },
+      "summary": "The Plenty is revealed as Carl’s replacement Slot 1 sponsor at CrawlCon, restoring Carl to 3 of 3 active patronage slots.",
+      "notificationDelivery": {
+        "delivered": true,
+        "kind": "system",
+        "severity": "success",
+        "title": "Replacement Slot 1 Sponsor: The Plenty",
+        "message": "The Plenty replaced Valtay Corporation in Carl’s Slot 1 (3/3 slots active)."
+      },
+      "evidence": [
+        {
+          "sourceId": "src-fandom-bk5-summaries-p355-f6",
+          "confidence": "confirmed",
+          "locator": {
+            "book": 5,
+            "chapter": 41
+          }
+        },
+        {
+          "sourceId": "src-fandom-plenty",
+          "confidence": "confirmed",
+          "locator": {
+            "book": 5,
+            "chapter": 41
+          }
+        },
+        {
+          "sourceId": "src-fandom-sponsors-p125-f6",
+          "confidence": "confirmed",
+          "locator": {
+            "book": 5,
+            "chapter": 41
+          }
+        }
+      ],
+      "order": 31
     },
     {
       "id": "evt-f6-spell-donut-laundry-day-lvl9",
@@ -1871,7 +2164,7 @@
           }
         }
       ],
-      "order": 27
+      "order": 32
     },
     {
       "id": "evt-f6-creeping-apocalypse",
@@ -1907,7 +2200,7 @@
         "severity": "critical",
         "title": "In Chapter 48, The Creeping Apocalypse mandatory world quest runs from dawn to sunset before failing."
       },
-      "order": 28
+      "order": 33
     },
     {
       "id": "evt-f6-rule-blood-bar",
@@ -1943,7 +2236,7 @@
         "severity": "critical",
         "title": "Failing The Creeping Apocalypse in Chapter 48 permanently activates 10-hour Blood Bar safe-area limits and 4.5 km/hr lethal Gehenna Bramble walls."
       },
-      "order": 29
+      "order": 34
     },
     {
       "id": "evt-f6-spine-003",
@@ -1973,7 +2266,7 @@
           }
         }
       ],
-      "order": 30
+      "order": 35
     },
     {
       "id": "evt-f6-spell-donut-laundry-day-lvl12",
@@ -2021,7 +2314,7 @@
           }
         }
       ],
-      "order": 31
+      "order": 36
     },
     {
       "id": "evt-f6-katia-floor6-skills-spells",
@@ -2059,7 +2352,7 @@
           }
         }
       ],
-      "order": 32
+      "order": 37
     },
     {
       "id": "evt-f6-cookbook-masquerade-plans",
@@ -2089,7 +2382,7 @@
           }
         }
       ],
-      "order": 33
+      "order": 38
     },
     {
       "id": "evt-f6-rule-masquerade",
@@ -2117,7 +2410,7 @@
           }
         }
       ],
-      "order": 34
+      "order": 39
     },
     {
       "id": "evt-f6-masquerade-start",
@@ -2146,7 +2439,43 @@
           }
         }
       ],
-      "order": 35
+      "order": 40
+    },
+    {
+      "id": "evt-f6-sponsorship-donut-empress-dnadia",
+      "type": "SponsorshipUpdated",
+      "sponsorshipId": "spon-donut-s1-dnadia",
+      "recipient": "donut",
+      "slot": 1,
+      "sponsorName": "Empress D'nadia",
+      "organization": "Prism Kingdom",
+      "status": "active",
+      "note": "Ascended from Princess to Empress; at The Butcher's Masquerade, speaking directly to Carl instead of Donut highlights strict patron-to-crawler speech restrictions.",
+      "position": {
+        "floor": 6,
+        "book": 5,
+        "chapter": 66
+      },
+      "summary": "Princess Donut’s Slot 1 sponsor appears as Empress D'nadia at The Butcher’s Masquerade.",
+      "evidence": [
+        {
+          "sourceId": "src-fandom-dnadia-p125-f6",
+          "confidence": "confirmed",
+          "locator": {
+            "book": 5,
+            "chapter": 66
+          }
+        },
+        {
+          "sourceId": "src-fandom-sponsors-p125-f6",
+          "confidence": "confirmed",
+          "locator": {
+            "book": 5,
+            "chapter": 66
+          }
+        }
+      ],
+      "order": 41
     },
     {
       "id": "evt-f6-spell-donut-all-eyes-on-me",
@@ -2187,7 +2516,7 @@
           }
         }
       ],
-      "order": 36
+      "order": 42
     },
     {
       "id": "evt-f6-mongo-level-34",
@@ -2218,7 +2547,7 @@
           }
         }
       ],
-      "order": 37
+      "order": 43
     },
     {
       "id": "evt-f6-ferdinand-charmed-minion",
@@ -2256,7 +2585,7 @@
           }
         }
       ],
-      "order": 38
+      "order": 44
     },
     {
       "id": "evt-f6-kiwi-reverted",
@@ -2298,7 +2627,7 @@
         "severity": "success",
         "title": "Donut reverts Kiwi to her Ursine form in Book 5, Chapter 75, ending her minion status, completing the Recital quest, and teleporting Kiwi and Big Tina via Zerzura."
       },
-      "order": 39
+      "order": 45
     },
     {
       "id": "evt-f6-katia-crown-sepsis-whore",
@@ -2339,7 +2668,7 @@
           }
         }
       ],
-      "order": 40
+      "order": 46
     },
     {
       "id": "evt-f6-samantha-masquerade-flight",
@@ -2368,7 +2697,7 @@
           "note": "Samantha wiki erroneously cites Chapter 26 (Fort Freedom) for the Masquerade control-room climax."
         }
       ],
-      "order": 41
+      "order": 47
     },
     {
       "id": "evt-f6-spine-004",
@@ -2406,7 +2735,7 @@
           }
         }
       ],
-      "order": 42
+      "order": 48
     },
     {
       "id": "evt-f6-spell-donut-laundry-day-lvl15",
@@ -2454,7 +2783,7 @@
           }
         }
       ],
-      "order": 43
+      "order": 49
     },
     {
       "id": "evt-f6-prepotente-party-joined",
@@ -2495,7 +2824,7 @@
         "severity": "info",
         "title": "Prepotente formally joins The Royal Court of Princess Donut in Book 5, Chapter 77 and automatically assumes Party Leader."
       },
-      "order": 44
+      "order": 50
     },
     {
       "id": "evt-f6-mongo-stowed-carrier",
@@ -2518,7 +2847,7 @@
           }
         }
       ],
-      "order": 45
+      "order": 51
     },
     {
       "id": "evt-f6-f6-ach-001",
@@ -2551,7 +2880,7 @@
         "severity": "info",
         "title": "Achievement Unlocked: I Wanna Go Home!"
       },
-      "order": 46
+      "order": 52
     },
     {
       "id": "evt-f6-f6-ach-002",
@@ -2584,7 +2913,7 @@
         "severity": "warning",
         "title": "Achievement Unlocked: You Crossed a Line You Didn't Even Know Was There"
       },
-      "order": 47
+      "order": 53
     },
     {
       "id": "evt-f6-f6-ach-003",
@@ -2617,7 +2946,7 @@
         "severity": "success",
         "title": "Achievement Unlocked: The Hand that Claws the Master (x35)"
       },
-      "order": 48
+      "order": 54
     },
     {
       "id": "evt-f6-f6-ach-004",
@@ -2650,7 +2979,7 @@
         "severity": "success",
         "title": "Achievement Unlocked: Mass Casualty Event"
       },
-      "order": 49
+      "order": 55
     },
     {
       "id": "evt-f6-f6-ach-005",
@@ -2683,7 +3012,7 @@
         "severity": "success",
         "title": "Achievement Unlocked: Insurgent"
       },
-      "order": 50
+      "order": 56
     },
     {
       "id": "evt-f6-f6-ach-006",
@@ -2716,7 +3045,7 @@
         "severity": "success",
         "title": "Achievement Unlocked: Double-Billed"
       },
-      "order": 51
+      "order": 57
     },
     {
       "id": "evt-f6-f6-ach-007",
@@ -2749,7 +3078,7 @@
         "severity": "info",
         "title": "Achievement Unlocked: Premature Questjaculation"
       },
-      "order": 52
+      "order": 58
     },
     {
       "id": "evt-f6-f6-ach-008",
@@ -2782,7 +3111,7 @@
         "severity": "info",
         "title": "Achievement Unlocked: Uprooted"
       },
-      "order": 53
+      "order": 59
     },
     {
       "id": "evt-f6-f6-ach-009",
@@ -2815,7 +3144,7 @@
         "severity": "success",
         "title": "Achievement Unlocked: Bisected"
       },
-      "order": 54
+      "order": 60
     },
     {
       "id": "evt-f6-f6-ach-010",
@@ -2848,7 +3177,7 @@
         "severity": "info",
         "title": "Achievement Unlocked: Desecrated"
       },
-      "order": 55
+      "order": 61
     },
     {
       "id": "evt-f6-f6-ach-011",
@@ -2881,7 +3210,7 @@
         "severity": "success",
         "title": "Achievement Unlocked: Temple Defiler"
       },
-      "order": 56
+      "order": 62
     },
     {
       "id": "evt-f6-f6-ach-012",
@@ -2914,7 +3243,7 @@
         "severity": "success",
         "title": "Achievement Unlocked: That's not how you use arrows, dumbass"
       },
-      "order": 57
+      "order": 63
     },
     {
       "id": "evt-f6-f6-ach-013",
@@ -2947,7 +3276,7 @@
         "severity": "info",
         "title": "Achievement Unlocked: It itches when I pee!"
       },
-      "order": 58
+      "order": 64
     },
     {
       "id": "evt-f6-f6-ach-014",
@@ -2980,7 +3309,7 @@
         "severity": "success",
         "title": "Achievement Unlocked: This Little Piggy Made a Boom Boom!"
       },
-      "order": 59
+      "order": 65
     },
     {
       "id": "evt-f6-f6-ach-015",
@@ -3013,7 +3342,7 @@
         "severity": "success",
         "title": "Achievement Unlocked: What Big Muscles You Have!"
       },
-      "order": 60
+      "order": 66
     },
     {
       "id": "evt-f6-f6-ach-017",
@@ -3046,7 +3375,7 @@
         "severity": "info",
         "title": "Achievement Unlocked: Sex Pervert"
       },
-      "order": 61
+      "order": 67
     },
     {
       "id": "evt-f6-f6-ach-018",
@@ -3079,7 +3408,7 @@
         "severity": "info",
         "title": "Achievement Unlocked: Oh Shit! A Country Boss!"
       },
-      "order": 62
+      "order": 68
     },
     {
       "id": "evt-f6-f6-ach-019",
@@ -3112,7 +3441,7 @@
         "severity": "success",
         "title": "Achievement Unlocked: The Scourge"
       },
-      "order": 63
+      "order": 69
     },
     {
       "id": "evt-f6-f6-ach-020",
@@ -3145,7 +3474,7 @@
         "severity": "warning",
         "title": "Achievement Unlocked: Marked for Life"
       },
-      "order": 64
+      "order": 70
     },
     {
       "id": "evt-f6-f6-ach-021",
@@ -3178,7 +3507,7 @@
         "severity": "success",
         "title": "Achievement Unlocked: Apex Predator"
       },
-      "order": 65
+      "order": 71
     },
     {
       "id": "evt-f6-f6-ach-022",
@@ -3211,7 +3540,7 @@
         "severity": "success",
         "title": "Achievement Unlocked: Ménage à Quatro"
       },
-      "order": 66
+      "order": 72
     },
     {
       "id": "evt-f6-f6-qst-006",
@@ -3248,7 +3577,7 @@
         "severity": "success",
         "title": "Quest Completed: The Vengeance of the Daughter — Part Two of Two"
       },
-      "order": 67
+      "order": 73
     },
     {
       "id": "evt-f6-f6-qst-007",
@@ -3285,7 +3614,7 @@
         "severity": "warning",
         "title": "Quest Started: The Creeping Apocalypse"
       },
-      "order": 68
+      "order": 74
     },
     {
       "id": "evt-f6-f6-qst-008",
@@ -3322,7 +3651,7 @@
         "severity": "critical",
         "title": "Quest Failed: The Creeping Apocalypse"
       },
-      "order": 69
+      "order": 75
     },
     {
       "id": "evt-f6-f6-qst-009",
@@ -3351,7 +3680,7 @@
         "severity": "info",
         "title": "Quest Updated: Find Out Who Killed My Son"
       },
-      "order": 70
+      "order": 76
     },
     {
       "id": "evt-f6-f6-ttl-002",
@@ -3392,7 +3721,7 @@
           }
         }
       ],
-      "order": 71
+      "order": 77
     },
     {
       "id": "evt-f6-f6-ttl-003",
@@ -3425,7 +3754,7 @@
         "severity": "warning",
         "title": "Enemy of the Church (Diwata) / Marked for Death"
       },
-      "order": 72
+      "order": 78
     },
     {
       "id": "evt-f6-descended",
@@ -3447,7 +3776,7 @@
           }
         }
       ],
-      "order": 73
+      "order": 79
     }
   ]
 }

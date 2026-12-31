@@ -57,7 +57,11 @@ import {
   applyPetUpdated,
 } from './pets.ts';
 import { applyQuestUpdated } from './quests.ts';
-import { applyBroadcastUpdated, applyLeaderboardPublished } from './broadcast.ts';
+import {
+  applyBroadcastUpdated,
+  applyLeaderboardPublished,
+  applySponsorshipUpdated,
+} from './broadcast.ts';
 import { applyChatChannelUnlocked, applyMessageReceived } from './messages.ts';
 
 export { createInitialState } from './helpers.ts';
@@ -115,6 +119,7 @@ const eventReducers: Record<ProjectedEventType, EventReducer> = {
   QuestUpdated: (state, event) => applyQuestUpdated(state, event),
   BroadcastUpdated: (state, event) => applyBroadcastUpdated(state, event),
   LeaderboardPublished: (state, event, sequence) => applyLeaderboardPublished(state, event, sequence),
+  SponsorshipUpdated: (state, event, sequence) => applySponsorshipUpdated(state, event, sequence),
   ConditionChanged: (state, event, sequence) => applyConditionChanged(state, event, sequence),
 };
 

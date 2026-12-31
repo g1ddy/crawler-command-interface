@@ -477,6 +477,76 @@
       "trust": "corroborating",
       "title": "Player Killer Skull | Dungeon Crawler Carl Wiki",
       "url": "https://dungeon-crawler-carl.fandom.com/wiki/Player_Killer_Skull"
+    },
+    {
+      "id": "src-fandom-sponsors",
+      "kind": "wiki",
+      "trust": "corroborating",
+      "title": "Sponsors | Dungeon Crawler Carl Wiki",
+      "url": "https://dungeon-crawler-carl.fandom.com/wiki/Sponsors"
+    },
+    {
+      "id": "src-parapith-book3",
+      "kind": "fan-compendium",
+      "trust": "corroborating",
+      "title": "The Dungeon Anarchist's Cookbook Summary | Parapith",
+      "url": "https://parapith.weebly.com/book-summaries/dungeon-anarchists-cookbook"
+    },
+    {
+      "id": "src-fandom-fan-box-p125-f4",
+      "kind": "wiki",
+      "trust": "corroborating",
+      "title": "Fan Box | Dungeon Crawler Carl Wiki",
+      "url": "https://dungeon-crawler-carl.fandom.com/wiki/Fan_Box"
+    },
+    {
+      "id": "src-fandom-valtay",
+      "kind": "wiki",
+      "trust": "corroborating",
+      "title": "Valtay Corporation | Dungeon Crawler Carl Wiki",
+      "url": "https://dungeon-crawler-carl.fandom.com/wiki/Valtay_Corporation"
+    },
+    {
+      "id": "src-fandom-dnadia",
+      "kind": "wiki",
+      "trust": "corroborating",
+      "title": "D'nadia | Dungeon Crawler Carl Wiki",
+      "url": "https://dungeon-crawler-carl.fandom.com/wiki/D%27nadia"
+    },
+    {
+      "id": "src-fandom-skull-empire",
+      "kind": "wiki",
+      "trust": "corroborating",
+      "title": "Skull Empire | Dungeon Crawler Carl Wiki",
+      "url": "https://dungeon-crawler-carl.fandom.com/wiki/Skull_Empire"
+    },
+    {
+      "id": "src-fandom-hekla",
+      "kind": "wiki",
+      "trust": "corroborating",
+      "title": "Hekla | Dungeon Crawler Carl Wiki",
+      "url": "https://dungeon-crawler-carl.fandom.com/wiki/Hekla"
+    },
+    {
+      "id": "src-fandom-odette-p125-f4",
+      "kind": "wiki",
+      "trust": "corroborating",
+      "title": "Odette | Dungeon Crawler Carl Wiki",
+      "url": "https://dungeon-crawler-carl.fandom.com/wiki/Odette"
+    },
+    {
+      "id": "src-manatoast-broadcasts",
+      "kind": "fan-compendium",
+      "trust": "corroborating",
+      "title": "Broadcasts, Sponsorship and Rewards | Mana Toast Media",
+      "url": "https://manatoastmedia.com/broadcasts-sponsorship-rewards/"
+    },
+    {
+      "id": "src-abld-quick-ref",
+      "kind": "fan-compendium",
+      "trust": "corroborating",
+      "title": "Dungeon Crawler Carl Quick Reference Guide | A Book Lover's Digest",
+      "url": "https://www.abookloversdigest.com/post/dungeon-crawler-carl-quick-reference-guide"
     }
   ],
   "catalog": {
@@ -1826,6 +1896,58 @@
       "order": 29
     },
     {
+      "id": "evt-f4-sponsorship-carl-valtay",
+      "type": "SponsorshipUpdated",
+      "sponsorshipId": "spon-carl-s1-valtay",
+      "recipient": "carl",
+      "slot": 1,
+      "sponsorName": "Valtay Corporation",
+      "organization": "Valtay Syndicate",
+      "status": "active",
+      "benefits": "Bronze Benefactor Box containing Neural Enhancer #544 (Variant 32.c) for subspace portal analysis.",
+      "obligations": "Valtay commercials air on Carl’s crawl feed; one-way crawler-to-sponsor notes only.",
+      "position": {
+        "floor": 4,
+        "book": 3,
+        "chapter": 11
+      },
+      "summary": "Valtay Corporation wins Carl’s Slot 1 formal sponsorship in Round 1 on Floor 4.",
+      "notificationDelivery": {
+        "delivered": true,
+        "kind": "system",
+        "severity": "info",
+        "title": "Slot 1 Sponsor Awarded: Valtay Corporation",
+        "message": "Valtay Corporation is now Carl’s Slot 1 formal sponsor."
+      },
+      "evidence": [
+        {
+          "sourceId": "src-fandom-sponsors",
+          "confidence": "confirmed",
+          "locator": {
+            "book": 3,
+            "chapter": 11
+          }
+        },
+        {
+          "sourceId": "src-fandom-bk3-summaries-p355-f4",
+          "confidence": "confirmed",
+          "locator": {
+            "book": 3,
+            "chapter": 11
+          }
+        },
+        {
+          "sourceId": "src-fandom-valtay",
+          "confidence": "confirmed",
+          "locator": {
+            "book": 3,
+            "chapter": 11
+          }
+        }
+      ],
+      "order": 30
+    },
+    {
       "id": "evt-f4-leaderboard-ep18",
       "type": "LeaderboardPublished",
       "status": "official",
@@ -1880,7 +2002,7 @@
           "confidence": "corroborated"
         }
       ],
-      "order": 30
+      "order": 31
     },
     {
       "id": "evt-f4-spell-hole-lvl2",
@@ -1920,7 +2042,7 @@
           }
         }
       ],
-      "order": 31
+      "order": 32
     },
     {
       "id": "evt-f4-f4-qst-001",
@@ -1952,7 +2074,79 @@
         "severity": "warning",
         "title": "Quest Started: Levi is on the Menu!"
       },
-      "order": 32
+      "order": 33
+    },
+    {
+      "id": "evt-f4-sponsorship-donut-dnadia",
+      "type": "SponsorshipUpdated",
+      "sponsorshipId": "spon-donut-s1-dnadia",
+      "recipient": "donut",
+      "slot": 1,
+      "sponsorName": "Princess D'nadia",
+      "organization": "Prism Kingdom",
+      "status": "active",
+      "benefits": "Benefactor Box containing signed Prism Industries Capacitating and Focusing Goggles.",
+      "position": {
+        "floor": 4,
+        "book": 3,
+        "chapter": 12
+      },
+      "summary": "Princess D'nadia (Prism Kingdom) wins Princess Donut’s Slot 1 formal sponsorship on Floor 4.",
+      "evidence": [
+        {
+          "sourceId": "src-fandom-dnadia",
+          "confidence": "confirmed",
+          "locator": {
+            "book": 3,
+            "chapter": 12
+          }
+        },
+        {
+          "sourceId": "src-fandom-bk3-summaries-p355-f4",
+          "confidence": "confirmed",
+          "locator": {
+            "book": 3,
+            "chapter": 12
+          }
+        }
+      ],
+      "order": 34
+    },
+    {
+      "id": "evt-f4-sponsorship-katia-formidable",
+      "type": "SponsorshipUpdated",
+      "sponsorshipId": "spon-katia-s1-formidable",
+      "recipient": "katia",
+      "slot": 1,
+      "sponsorName": "Princess Formidable",
+      "organization": "Skull Empire",
+      "status": "active",
+      "benefits": "Benefactor Box (Book 3 Ch. 29) containing the Bolt of Ophiotaurus.",
+      "position": {
+        "floor": 4,
+        "book": 3,
+        "chapter": 12
+      },
+      "summary": "Princess Formidable (Skull Empire) wins Katia Grim’s Slot 1 formal sponsorship on Floor 4.",
+      "evidence": [
+        {
+          "sourceId": "src-fandom-bk3-summaries-p355-f4",
+          "confidence": "confirmed",
+          "locator": {
+            "book": 3,
+            "chapter": 12
+          }
+        },
+        {
+          "sourceId": "src-fandom-skull-empire",
+          "confidence": "confirmed",
+          "locator": {
+            "book": 3,
+            "chapter": 12
+          }
+        }
+      ],
+      "order": 35
     },
     {
       "id": "evt-f4-crafting-sappers-table-lvl3",
@@ -1982,7 +2176,7 @@
           }
         }
       ],
-      "order": 33
+      "order": 36
     },
     {
       "id": "evt-f4-f4-qst-002",
@@ -2021,7 +2215,7 @@
         "severity": "success",
         "title": "Quest Completed: Levi is on the Menu!"
       },
-      "order": 34
+      "order": 37
     },
     {
       "id": "evt-f4-spell-hole-lvl3",
@@ -2061,7 +2255,7 @@
           }
         }
       ],
-      "order": 35
+      "order": 38
     },
     {
       "id": "evt-f4-f4-ach-009",
@@ -2096,7 +2290,7 @@
         "severity": "success",
         "title": "Achievement Unlocked: Three Cheers for Slaughter"
       },
-      "order": 36
+      "order": 39
     },
     {
       "id": "evt-f4-skill-donut-love-vampire",
@@ -2137,7 +2331,7 @@
           }
         }
       ],
-      "order": 37
+      "order": 40
     },
     {
       "id": "evt-f4-katia-skills-floor4",
@@ -2191,7 +2385,7 @@
           }
         }
       ],
-      "order": 38
+      "order": 41
     },
     {
       "id": "evt-f4-spine-003",
@@ -2213,7 +2407,7 @@
           }
         }
       ],
-      "order": 39
+      "order": 42
     },
     {
       "id": "evt-f4-mongo-level-23",
@@ -2235,7 +2429,7 @@
           }
         }
       ],
-      "order": 40
+      "order": 43
     },
     {
       "id": "evt-f4-f4-awd-001",
@@ -2265,7 +2459,7 @@
           }
         }
       ],
-      "order": 41
+      "order": 44
     },
     {
       "id": "evt-f4-katia-permanent-member",
@@ -2295,7 +2489,7 @@
           }
         }
       ],
-      "order": 42
+      "order": 45
     },
     {
       "id": "evt-f4-leaderboard-ep21",
@@ -2385,7 +2579,7 @@
           "confidence": "confirmed"
         }
       ],
-      "order": 43
+      "order": 46
     },
     {
       "id": "evt-f4-skill-carl-explosives-lvl11",
@@ -2427,7 +2621,7 @@
           }
         }
       ],
-      "order": 44
+      "order": 47
     },
     {
       "id": "evt-f4-self-destruct",
@@ -2457,7 +2651,7 @@
           }
         }
       ],
-      "order": 45
+      "order": 48
     },
     {
       "id": "evt-f4-mordecai-chaco-timeout",
@@ -2500,7 +2694,7 @@
           }
         }
       ],
-      "order": 46
+      "order": 49
     },
     {
       "id": "evt-f4-mongo-level-26",
@@ -2522,7 +2716,7 @@
           }
         }
       ],
-      "order": 47
+      "order": 50
     },
     {
       "id": "evt-f4-spine-004",
@@ -2552,7 +2746,7 @@
           }
         }
       ],
-      "order": 48
+      "order": 51
     },
     {
       "id": "evt-f4-stairwells-unlocked",
@@ -2589,7 +2783,7 @@
           }
         }
       ],
-      "order": 49
+      "order": 52
     },
     {
       "id": "evt-f4-skill-carl-marked-for-death",
@@ -2613,7 +2807,7 @@
           }
         }
       ],
-      "order": 50
+      "order": 53
     },
     {
       "id": "evt-f4-skill-donut-queasy-resistance",
@@ -2637,7 +2831,7 @@
           }
         }
       ],
-      "order": 51
+      "order": 54
     },
     {
       "id": "evt-f4-f4-ach-004",
@@ -2670,7 +2864,7 @@
         "severity": "info",
         "title": "Achievement Unlocked: Welcome to the Neighborhood!"
       },
-      "order": 52
+      "order": 55
     },
     {
       "id": "evt-f4-f4-ach-008",
@@ -2703,7 +2897,7 @@
         "severity": "info",
         "title": "Achievement Unlocked: Kept A Rollin'"
       },
-      "order": 53
+      "order": 56
     },
     {
       "id": "evt-f4-f4-ach-010",
@@ -2736,7 +2930,7 @@
         "severity": "info",
         "title": "Achievement Unlocked: Mentally Unstable Clothing Hoarder"
       },
-      "order": 54
+      "order": 57
     },
     {
       "id": "evt-f4-f4-ach-011",
@@ -2770,7 +2964,7 @@
         "severity": "info",
         "title": "Achievement Unlocked: Let There Be Chaos"
       },
-      "order": 55
+      "order": 58
     },
     {
       "id": "evt-f4-f4-ach-012",
@@ -2804,7 +2998,7 @@
         "severity": "info",
         "title": "Achievement Unlocked: Divine Epiphany"
       },
-      "order": 56
+      "order": 59
     },
     {
       "id": "evt-f4-f4-ach-013",
@@ -2838,7 +3032,7 @@
         "severity": "success",
         "title": "Achievement Unlocked: Indomitable"
       },
-      "order": 57
+      "order": 60
     },
     {
       "id": "evt-f4-f4-ach-014",
@@ -2872,7 +3066,7 @@
         "severity": "success",
         "title": "Achievement Unlocked: Smushed for Daddy"
       },
-      "order": 58
+      "order": 61
     },
     {
       "id": "evt-f4-f4-ach-015",
@@ -2906,7 +3100,7 @@
         "severity": "success",
         "title": "Achievement Unlocked: Hail Mary"
       },
-      "order": 59
+      "order": 62
     },
     {
       "id": "evt-f4-f4-ach-016",
@@ -2940,7 +3134,7 @@
         "severity": "success",
         "title": "Achievement Unlocked: Extinction Event"
       },
-      "order": 60
+      "order": 63
     },
     {
       "id": "evt-f4-f4-ttl-001",
@@ -2974,7 +3168,7 @@
           }
         }
       ],
-      "order": 61
+      "order": 64
     },
     {
       "id": "evt-f4-f4-ttl-003",
@@ -3001,7 +3195,7 @@
           }
         }
       ],
-      "order": 62
+      "order": 65
     },
     {
       "id": "evt-f4-descended",
@@ -3030,7 +3224,7 @@
           }
         }
       ],
-      "order": 63
+      "order": 66
     }
   ]
 }

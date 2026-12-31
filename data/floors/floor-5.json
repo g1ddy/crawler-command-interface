@@ -393,6 +393,69 @@
       "trust": "corroborating",
       "title": "Quarry Sees Another Spring Achievement | Dungeon Crawler Carl Wiki",
       "url": "https://dungeon-crawler-carl.fandom.com/wiki/Quarry_Sees_Another_Spring_Achievement"
+    },
+    {
+      "id": "src-fandom-sponsors-p125-f5",
+      "kind": "wiki",
+      "trust": "corroborating",
+      "title": "Sponsors | Dungeon Crawler Carl Wiki",
+      "url": "https://dungeon-crawler-carl.fandom.com/wiki/Sponsors"
+    },
+    {
+      "id": "src-fandom-oipan",
+      "kind": "wiki",
+      "trust": "corroborating",
+      "title": "Open Intellect Pacifist Action Network | Dungeon Crawler Carl Wiki",
+      "url": "https://dungeon-crawler-carl.fandom.com/wiki/Open_Intellect_Pacifist_Action_Network"
+    },
+    {
+      "id": "src-fandom-veriluxx",
+      "kind": "wiki",
+      "trust": "corroborating",
+      "title": "Veriluxx RealPet Companions | Dungeon Crawler Carl Wiki",
+      "url": "https://dungeon-crawler-carl.fandom.com/wiki/Veriluxx_RealPet_Companions"
+    },
+    {
+      "id": "src-fandom-dnadia-p125-f5",
+      "kind": "wiki",
+      "trust": "corroborating",
+      "title": "D'nadia | Dungeon Crawler Carl Wiki",
+      "url": "https://dungeon-crawler-carl.fandom.com/wiki/D%27nadia"
+    },
+    {
+      "id": "src-fandom-benefactor-box",
+      "kind": "wiki",
+      "trust": "corroborating",
+      "title": "Benefactor Box | Dungeon Crawler Carl Wiki",
+      "url": "https://dungeon-crawler-carl.fandom.com/wiki/Benefactor_Box"
+    },
+    {
+      "id": "src-fandom-fan-box-p125-f5",
+      "kind": "wiki",
+      "trust": "corroborating",
+      "title": "Fan Box | Dungeon Crawler Carl Wiki",
+      "url": "https://dungeon-crawler-carl.fandom.com/wiki/Fan_Box"
+    },
+    {
+      "id": "src-fandom-skull-empire-p125-f5",
+      "kind": "wiki",
+      "trust": "corroborating",
+      "title": "Skull Empire | Dungeon Crawler Carl Wiki",
+      "url": "https://dungeon-crawler-carl.fandom.com/wiki/Skull_Empire"
+    },
+    {
+      "id": "src-fandom-celestial",
+      "kind": "wiki",
+      "trust": "corroborating",
+      "title": "Celestial | Dungeon Crawler Carl Wiki",
+      "url": "https://dungeon-crawler-carl.fandom.com/wiki/Celestial"
+    },
+    {
+      "id": "src-abld-quick-ref-p125-f5",
+      "kind": "fan-compendium",
+      "trust": "corroborating",
+      "title": "Dungeon Crawler Carl Quick Reference Guide | A Book Lover's Digest",
+      "url": "https://www.abookloversdigest.com/post/dungeon-crawler-carl-quick-reference-guide"
     }
   ],
   "catalog": {
@@ -1054,6 +1117,86 @@
       "order": 13
     },
     {
+      "id": "evt-f5-sponsorship-carl-oipan",
+      "type": "SponsorshipUpdated",
+      "sponsorshipId": "spon-carl-s2-oipan",
+      "recipient": "carl",
+      "slot": 2,
+      "sponsorName": "Open Intellect Pacifist Action Network (OIPAN)",
+      "organization": "Intergalactic NFC",
+      "status": "active",
+      "benefits": "Benefactor Box with Toraline Root Vegetable and an Emergency Platinum Box.",
+      "position": {
+        "floor": 5,
+        "book": 4,
+        "chapter": 7
+      },
+      "summary": "Open Intellect Pacifist Action Network (OIPAN) wins Carl’s Slot 2 formal sponsorship on Floor 5 (2 of 3 slots occupied).",
+      "notificationDelivery": {
+        "delivered": true,
+        "kind": "system",
+        "severity": "info",
+        "title": "Slot 2 Sponsor Awarded: OIPAN",
+        "message": "Open Intellect Pacifist Action Network (OIPAN) is now Carl’s Slot 2 formal sponsor."
+      },
+      "evidence": [
+        {
+          "sourceId": "src-fandom-bk4-summaries-p355-f5",
+          "confidence": "confirmed",
+          "locator": {
+            "book": 4,
+            "chapter": 7
+          }
+        },
+        {
+          "sourceId": "src-fandom-oipan",
+          "confidence": "confirmed",
+          "locator": {
+            "book": 4,
+            "chapter": 7
+          }
+        }
+      ],
+      "order": 14
+    },
+    {
+      "id": "evt-f5-sponsorship-donut-veriluxx",
+      "type": "SponsorshipUpdated",
+      "sponsorshipId": "spon-donut-s2-veriluxx",
+      "recipient": "donut",
+      "slot": 2,
+      "sponsorName": "Veriluxx RealPet Companions",
+      "organization": "Veritan Linkage",
+      "status": "active",
+      "benefits": "Product Sample package.",
+      "obligations": "Mandatory off-dungeon Veriluxx RealPet infomercial filming appearance.",
+      "position": {
+        "floor": 5,
+        "book": 4,
+        "chapter": 7
+      },
+      "summary": "Veriluxx RealPet Companions wins Princess Donut’s Slot 2 formal sponsorship on Floor 5 (2 of 3 slots occupied).",
+      "evidence": [
+        {
+          "sourceId": "src-fandom-bk4-summaries-p355-f5",
+          "confidence": "confirmed",
+          "locator": {
+            "book": 4,
+            "chapter": 7
+          }
+        },
+        {
+          "sourceId": "src-fandom-veriluxx",
+          "confidence": "confirmed",
+          "locator": {
+            "book": 4,
+            "chapter": 7
+          }
+        }
+      ],
+      "order": 15
+    },
+    {
       "id": "evt-f5-spine-001",
       "type": "NarrativeEvent",
       "kind": "other",
@@ -1079,7 +1222,7 @@
         "severity": "success",
         "title": "In Book 4 Chapters 1–10, Carl's party meets Juice Box, completes the second sponsorship round, defeats Ruckus, and learns Chris liberated the Water Quadrant."
       },
-      "order": 14
+      "order": 16
     },
     {
       "id": "evt-f5-rule-gate-feral-gods",
@@ -1120,7 +1263,7 @@
         "severity": "info",
         "title": "The three-part Gate of the Feral Gods tears a one-way portal through the Nothing, unleashing a feral god, and is exploited by Carl and Katia to flood Floor 9's Larracos."
       },
-      "order": 15
+      "order": 17
     },
     {
       "id": "evt-f5-f5-qst-002",
@@ -1158,7 +1301,7 @@
         "severity": "info",
         "title": "Quest Updated: Bubble 543 Quadrant Conquest"
       },
-      "order": 16
+      "order": 18
     },
     {
       "id": "evt-f5-rule-emberus-worship",
@@ -1186,7 +1329,7 @@
           }
         }
       ],
-      "order": 17
+      "order": 19
     },
     {
       "id": "evt-f5-spell-donut-wall-of-fire",
@@ -1220,7 +1363,7 @@
           }
         }
       ],
-      "order": 18
+      "order": 20
     },
     {
       "id": "evt-f5-f5-qst-010",
@@ -1252,7 +1395,7 @@
         "severity": "warning",
         "title": "Quest Started: Squeeze out the Juice Box"
       },
-      "order": 19
+      "order": 21
     },
     {
       "id": "evt-f5-f5-qst-011",
@@ -1291,7 +1434,7 @@
         "severity": "success",
         "title": "Quest Completed: Squeeze out the Juice Box"
       },
-      "order": 20
+      "order": 22
     },
     {
       "id": "evt-f5-crafting-coffee-shop-author-kit",
@@ -1321,7 +1464,7 @@
           }
         }
       ],
-      "order": 21
+      "order": 23
     },
     {
       "id": "evt-f5-f5-ach-005",
@@ -1363,7 +1506,42 @@
         "severity": "success",
         "title": "Achievement Unlocked: You're the Reason Why Daddy Drinks!"
       },
-      "order": 22
+      "order": 24
+    },
+    {
+      "id": "evt-f5-sponsorship-katia-squim",
+      "type": "SponsorshipUpdated",
+      "sponsorshipId": "spon-katia-s2-squim",
+      "recipient": "katia",
+      "slot": 2,
+      "sponsorName": "Squim Conglomerate",
+      "status": "active",
+      "note": "Mass-market sponsor backing roughly 500 crawlers on Floor 5.",
+      "position": {
+        "floor": 5,
+        "book": 4,
+        "chapter": 14
+      },
+      "summary": "Squim Conglomerate wins Katia Grim’s Slot 2 formal sponsorship on Floor 5 (2 of 3 slots occupied).",
+      "evidence": [
+        {
+          "sourceId": "src-fandom-bk4-summaries-p355-f5",
+          "confidence": "confirmed",
+          "locator": {
+            "book": 4,
+            "chapter": 14
+          }
+        },
+        {
+          "sourceId": "src-fandom-sponsors-p125-f5",
+          "confidence": "confirmed",
+          "locator": {
+            "book": 4,
+            "chapter": 14
+          }
+        }
+      ],
+      "order": 25
     },
     {
       "id": "evt-f5-spine-002",
@@ -1385,7 +1563,7 @@
           }
         }
       ],
-      "order": 23
+      "order": 26
     },
     {
       "id": "evt-f5-mongo-level-29",
@@ -1407,7 +1585,7 @@
           }
         }
       ],
-      "order": 24
+      "order": 27
     },
     {
       "id": "evt-f5-f5-qst-003",
@@ -1445,7 +1623,7 @@
         "severity": "info",
         "title": "Quest Updated: Bubble 543 Quadrant Conquest"
       },
-      "order": 25
+      "order": 28
     },
     {
       "id": "evt-f5-crafting-robot-donut-trap",
@@ -1483,7 +1661,7 @@
           }
         }
       ],
-      "order": 26
+      "order": 29
     },
     {
       "id": "evt-f5-off-dungeon-gap",
@@ -1505,7 +1683,7 @@
           }
         }
       ],
-      "order": 27
+      "order": 30
     },
     {
       "id": "evt-f5-samantha-recovered",
@@ -1540,7 +1718,7 @@
         "severity": "info",
         "title": "Carl recovers the crystallized Lika doll head in Ghazi's castle in Book 4, Chapter 21."
       },
-      "order": 28
+      "order": 31
     },
     {
       "id": "evt-f5-f5-qst-004",
@@ -1578,7 +1756,7 @@
         "severity": "info",
         "title": "Quest Updated: Bubble 543 Quadrant Conquest"
       },
-      "order": 29
+      "order": 32
     },
     {
       "id": "evt-f5-spine-003",
@@ -1607,7 +1785,7 @@
           }
         }
       ],
-      "order": 30
+      "order": 33
     },
     {
       "id": "evt-f5-samantha-awakened",
@@ -1643,7 +1821,7 @@
         "severity": "info",
         "title": "The Lika doll head awakens as the Withering Spirit of Psamathe and is renamed Samantha in Book 4, Chapter 24."
       },
-      "order": 31
+      "order": 34
     },
     {
       "id": "evt-f5-katia-hanzo-spell",
@@ -1673,7 +1851,7 @@
           }
         }
       ],
-      "order": 32
+      "order": 35
     },
     {
       "id": "evt-f5-f5-qst-012",
@@ -1703,7 +1881,7 @@
         "severity": "info",
         "title": "Quest Started: The Gate of the Feral Gods"
       },
-      "order": 33
+      "order": 36
     },
     {
       "id": "evt-f5-f5-qst-013",
@@ -1742,7 +1920,7 @@
         "severity": "success",
         "title": "Quest Completed: The Gate of the Feral Gods"
       },
-      "order": 34
+      "order": 37
     },
     {
       "id": "evt-f5-f5-ach-009",
@@ -1777,7 +1955,7 @@
         "severity": "warning",
         "title": "Achievement Unlocked: Who Let the Gods Out?"
       },
-      "order": 35
+      "order": 38
     },
     {
       "id": "evt-f5-samantha-hired-trainer",
@@ -1806,7 +1984,7 @@
           }
         }
       ],
-      "order": 36
+      "order": 39
     },
     {
       "id": "evt-f5-mongo-shrapnel-injury",
@@ -1827,7 +2005,7 @@
           }
         }
       ],
-      "order": 37
+      "order": 40
     },
     {
       "id": "evt-f5-mongo-level-33",
@@ -1850,7 +2028,7 @@
           }
         }
       ],
-      "order": 38
+      "order": 41
     },
     {
       "id": "evt-f5-f5-ach-011",
@@ -1885,7 +2063,7 @@
         "severity": "success",
         "title": "Achievement Unlocked: Fight the Power! (x7)"
       },
-      "order": 39
+      "order": 42
     },
     {
       "id": "evt-f5-f5-qst-014",
@@ -1917,7 +2095,7 @@
         "severity": "warning",
         "title": "Quest Started: Where the Red God Glows"
       },
-      "order": 40
+      "order": 43
     },
     {
       "id": "evt-f5-f5-qst-015",
@@ -1949,7 +2127,7 @@
         "severity": "success",
         "title": "Quest Completed: Where the Red God Glows"
       },
-      "order": 41
+      "order": 44
     },
     {
       "id": "evt-f5-f5-qst-016",
@@ -1981,7 +2159,7 @@
         "severity": "warning",
         "title": "Quest Started: The Dumber of the Flunkies"
       },
-      "order": 42
+      "order": 45
     },
     {
       "id": "evt-f5-f5-qst-018",
@@ -2013,7 +2191,7 @@
         "severity": "warning",
         "title": "Quest Started: Get Orthrus"
       },
-      "order": 43
+      "order": 46
     },
     {
       "id": "evt-f5-skill-carl-emberus-worship",
@@ -2063,7 +2241,7 @@
           }
         }
       ],
-      "order": 44
+      "order": 47
     },
     {
       "id": "evt-f5-f5-qst-017",
@@ -2103,7 +2281,7 @@
         "severity": "success",
         "title": "Quest Completed: The Dumber of the Flunkies"
       },
-      "order": 45
+      "order": 48
     },
     {
       "id": "evt-f5-f5-qst-019",
@@ -2135,7 +2313,7 @@
         "severity": "warning",
         "title": "Quest Failed: Get Orthrus"
       },
-      "order": 46
+      "order": 49
     },
     {
       "id": "evt-f5-spine-004",
@@ -2170,7 +2348,7 @@
           }
         }
       ],
-      "order": 47
+      "order": 50
     },
     {
       "id": "evt-f5-f5-qst-020",
@@ -2210,7 +2388,7 @@
         "severity": "warning",
         "title": "Quest Started: Find Out Who Killed My Son"
       },
-      "order": 48
+      "order": 51
     },
     {
       "id": "evt-f5-f5-qst-021",
@@ -2250,7 +2428,7 @@
         "severity": "warning",
         "title": "Quest Started: Kill Hellik"
       },
-      "order": 49
+      "order": 52
     },
     {
       "id": "evt-f5-f5-ttl-001",
@@ -2285,7 +2463,7 @@
         "severity": "info",
         "title": "Adherent of Emberus"
       },
-      "order": 50
+      "order": 53
     },
     {
       "id": "evt-f5-final-crystal",
@@ -2306,7 +2484,7 @@
           }
         }
       ],
-      "order": 51
+      "order": 54
     },
     {
       "id": "evt-f5-samantha-launched-slit",
@@ -2336,7 +2514,7 @@
           }
         }
       ],
-      "order": 52
+      "order": 55
     },
     {
       "id": "evt-f5-skill-carl-sticky-feet",
@@ -2360,7 +2538,7 @@
           }
         }
       ],
-      "order": 53
+      "order": 56
     },
     {
       "id": "evt-f5-skill-carl-super-spreader",
@@ -2384,7 +2562,7 @@
           }
         }
       ],
-      "order": 54
+      "order": 57
     },
     {
       "id": "evt-f5-f5-ach-001",
@@ -2417,7 +2595,7 @@
         "severity": "success",
         "title": "Achievement Unlocked: The Quarry Sees Another Spring"
       },
-      "order": 55
+      "order": 58
     },
     {
       "id": "evt-f5-f5-ach-004",
@@ -2450,7 +2628,7 @@
         "severity": "success",
         "title": "Achievement Unlocked: Cannonball!"
       },
-      "order": 56
+      "order": 59
     },
     {
       "id": "evt-f5-f5-ach-006",
@@ -2483,7 +2661,7 @@
         "severity": "info",
         "title": "Achievement Unlocked: Wild Goose Chase!"
       },
-      "order": 57
+      "order": 60
     },
     {
       "id": "evt-f5-f5-ach-007",
@@ -2516,7 +2694,7 @@
         "severity": "success",
         "title": "Achievement Unlocked: Milquetoast"
       },
-      "order": 58
+      "order": 61
     },
     {
       "id": "evt-f5-f5-ach-008",
@@ -2549,7 +2727,7 @@
         "severity": "success",
         "title": "Achievement Unlocked: I was in the Pool!"
       },
-      "order": 59
+      "order": 62
     },
     {
       "id": "evt-f5-f5-ach-010",
@@ -2582,7 +2760,7 @@
         "severity": "success",
         "title": "Achievement Unlocked: Rock Bottom"
       },
-      "order": 60
+      "order": 63
     },
     {
       "id": "evt-f5-f5-ach-012",
@@ -2615,7 +2793,7 @@
         "severity": "success",
         "title": "Achievement Unlocked: Janet Jackson's Nipple"
       },
-      "order": 61
+      "order": 64
     },
     {
       "id": "evt-f5-f5-ach-013",
@@ -2648,7 +2826,7 @@
         "severity": "success",
         "title": "Achievement Unlocked: Soft Vore"
       },
-      "order": 62
+      "order": 65
     },
     {
       "id": "evt-f5-f5-ach-014",
@@ -2681,7 +2859,7 @@
         "severity": "info",
         "title": "Achievement Unlocked: Flex in the City"
       },
-      "order": 63
+      "order": 66
     },
     {
       "id": "evt-f5-f5-ach-015",
@@ -2714,7 +2892,7 @@
         "severity": "info",
         "title": "Achievement Unlocked: Man of God"
       },
-      "order": 64
+      "order": 67
     },
     {
       "id": "evt-f5-f5-ach-016",
@@ -2747,7 +2925,7 @@
         "severity": "success",
         "title": "Achievement Unlocked: Disarming Personality"
       },
-      "order": 65
+      "order": 68
     },
     {
       "id": "evt-f5-f5-qst-005",
@@ -2777,7 +2955,7 @@
         "severity": "success",
         "title": "Quest Completed: Bubble 543 Quadrant Conquest"
       },
-      "order": 66
+      "order": 69
     },
     {
       "id": "evt-f5-descended",
@@ -2806,7 +2984,7 @@
           }
         }
       ],
-      "order": 67
+      "order": 70
     }
   ]
 }

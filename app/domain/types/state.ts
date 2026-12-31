@@ -337,7 +337,21 @@ export interface CrawlerState {
     sponsorInterest?: boolean;
   };
   leaderboard?: LeaderboardSnapshot;
+  sponsorships: SponsorshipRecord[];
   recentLogs: { sequence: number; timestamp: string; message: string; category: EventCategory }[];
+}
+
+export interface SponsorshipRecord {
+  sponsorshipId: string;
+  recipient: import('./events.ts').SponsorshipRecipient;
+  slot: 1 | 2 | 3;
+  sponsorName: string;
+  organization?: string;
+  status: import('./events.ts').SponsorshipStatus;
+  benefits?: string;
+  obligations?: string;
+  note?: string;
+  updatedAtSequence: number;
 }
 
 export interface LeaderboardSnapshot {

@@ -171,14 +171,15 @@ export function createInitialState(timelineState?: TimelineState): CrawlerState 
         viewerDelta: timelineState.broadcast.viewerDelta,
         followers: timelineState.broadcast.followers,
         fameRank: timelineState.broadcast.fameRank,
-        sponsorInterest: timelineState.broadcast.sponsorInterest ?? false,
+        ...(typeof timelineState.broadcast.sponsorInterest === 'boolean'
+          ? { sponsorInterest: timelineState.broadcast.sponsorInterest }
+          : {}),
       }
     : {
         viewers: undefined,
         viewerDelta: undefined,
         followers: undefined,
         fameRank: undefined,
-        sponsorInterest: false,
       };
 
   return {
@@ -240,6 +241,7 @@ export function createInitialState(timelineState?: TimelineState): CrawlerState 
     achievements,
     entitlements,
     broadcast,
+    sponsorships: [],
     recentLogs: [],
   };
 }

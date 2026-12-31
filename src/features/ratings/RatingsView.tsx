@@ -1,10 +1,18 @@
-import { useId } from "react";
+import { useId, useState } from "react";
 import type { ProjectedObservationValue } from "../../../app/domain/types";
 import type { DerivedRatingsPresentation } from "./public";
+import type { SponsorshipFilter } from "./ratings-presentation.ts";
 import { TelemetryBadge } from "../timeline/public.tsx";
 import { FeatureHeader } from "../../shared/ui/FeatureHeader.tsx";
 import { Panel } from "../../shared/ui/Panel";
 import styles from "./RatingsView.module.css";
+
+const SPONSORSHIP_FILTERS: Array<{ id: SponsorshipFilter; label: string }> = [
+  { id: "carl", label: "CARL" },
+  { id: "donut", label: "DONUT" },
+  { id: "katia", label: "KATIA" },
+  { id: "all", label: "ALL" },
+];
 
 export function RatingsView({
   presentation,
@@ -16,7 +24,15 @@ export function RatingsView({
   onInspectObservation: (o: ProjectedObservationValue) => void;
 }) {
   const leaderboardCaptionId = useId();
+  const [sponsorFilter, setSponsorFilter] = useState<SponsorshipFilter>("carl");
   const leaderboard = presentation.leaderboard;
+  const sponsorship = presentation.sponsorship;
+
+  const visibleSponsorships = sponsorship
+    ? sponsorFilter === "all"
+      ? sponsorship.entries
+      : sponsorship.entries.filter((entry) => entry.recipient === sponsorFilter)
+    : [];
 
   return (
     <section className={styles.viewContent}>
@@ -63,6 +79,109 @@ export function RatingsView({
                 </Panel>
               ))}
             </div>
+          )}
+
+          {sponsorship && (
+            <Panel title="SPONSORSHIP" ariaLabel="Formal Sponsorship Contracts">
+              <div className={styles.sponsorshipHeader}>
+                <div className={styles.leaderboardTitleBlock}>
+                  <span className={styles.leaderboardLabel}>
+                    {sponsorFilter === "all"
+                      ? `Formal Patronage Contracts (${sponsorship.entries.filter((e) => e.status === "active").length} active)`
+                      : `Formal Patronage Contracts · ${sponsorship.activeSlotsByRecipient[sponsorFilter]} / ${sponsorship.maxSlots} SLOTS`}
+                  </span>
+                  <p className={styles.leaderboardNote}>
+                    Explicit Syndicate patronage contracts (Slots 1–3), separate from audience ratings and broadcast sponsor interest.
+                  </p>
+                </div>
+                <div
+                  role="group"
+                  aria-label="Filter sponsorships by crawler"
+                  className={styles.sponsorshipFilterGroup}
+                >
+                  {SPONSORSHIP_FILTERS.map((filter) => {
+                    const count = sponsorship.countsByFilter[filter.id];
+                    if (filter.id !== "all" && count === 0) return null;
+                    const pressed = sponsorFilter === filter.id;
+                    return (
+                      <button
+                        key={filter.id}
+                        type="button"
+                        aria-pressed={pressed}
+                        className={`${styles.filterBtn} ${pressed ? styles.filterBtnActive : ""}`}
+                        onClick={() => setSponsorFilter(filter.id)}
+                      >
+                        {filter.label} ({count})
+                      </button>
+                    );
+                  })}
+                </div>
+              </div>
+
+              {visibleSponsorships.length === 0 ? (
+                <p className={styles.unavailableText}>
+                  No formal sponsorship contracts recorded for this crawler at this sequence.
+                </p>
+              ) : (
+                <ul className={styles.sponsorshipList} role="list">
+                  {visibleSponsorships.map((entry) => (
+                    <li
+                      key={entry.sponsorshipId}
+                      className={`${styles.sponsorshipCard} ${
+                        entry.status === "voided" ? styles.sponsorshipVoided : ""
+                      }`}
+                    >
+                      <div className={styles.sponsorshipCardTop}>
+                        <div className={styles.sponsorshipIdentity}>
+                          <span className={styles.slotBadge}>{entry.slotLabel}</span>
+                          {sponsorFilter === "all" && (
+                            <span className={styles.memberTag}>{entry.recipientLabel}</span>
+                          )}
+                          <strong className={styles.sponsorName}>{entry.sponsorName}</strong>
+                          {entry.organization && (
+                            <span className={styles.sponsorOrg}>{entry.organization}</span>
+                          )}
+                        </div>
+                        <div className={styles.leaderboardMeta}>
+                          <span
+                            className={`${styles.statusPill} ${
+                              entry.status === "active"
+                                ? styles.statusOfficial
+                                : styles.statusVoided
+                            }`}
+                          >
+                            {entry.statusLabel}
+                          </span>
+                          <span className={styles.sequencePill}>SEQ {entry.updatedAtSequence}</span>
+                        </div>
+                      </div>
+                      {(entry.benefits || entry.obligations || entry.note) && (
+                        <dl className={styles.sponsorshipDetails}>
+                          {entry.benefits && (
+                            <div className={styles.sponsorshipDetailRow}>
+                              <dt>Benefits</dt>
+                              <dd>{entry.benefits}</dd>
+                            </div>
+                          )}
+                          {entry.obligations && (
+                            <div className={styles.sponsorshipDetailRow}>
+                              <dt>Obligations</dt>
+                              <dd>{entry.obligations}</dd>
+                            </div>
+                          )}
+                          {entry.note && (
+                            <div className={styles.sponsorshipDetailRow}>
+                              <dt>Note</dt>
+                              <dd>{entry.note}</dd>
+                            </div>
+                          )}
+                        </dl>
+                      )}
+                    </li>
+                  ))}
+                </ul>
+              )}
+            </Panel>
           )}
 
           {leaderboard && (
