@@ -66,6 +66,25 @@ function boundaryFromEvent(event: Pick<CrawlerEvent, "sequence" | "position" | "
   };
 }
 
+const BROADCAST_METRIC_FIELDS = [
+  "viewers",
+  "followers",
+  "favorites",
+  "patrons",
+  "leaderboardRank",
+  "bounty",
+] as const;
+
+function hasNumericBroadcastMetric(
+  obs: NonNullable<CrawlerTimelineDocument["observations"]>[number],
+): boolean {
+  if (obs.kind !== "broadcast-metrics") return false;
+  const record = obs as unknown as Record<string, unknown>;
+  return BROADCAST_METRIC_FIELDS.some(
+    (field) => typeof record[field] === "number" && Number.isFinite(record[field]),
+  );
+}
+
 /**
  * Dynamically derives the first timeline sequence and story position where a
  * canon-gated capability unlocks. Returns null for always-available views or
@@ -83,7 +102,7 @@ export function findCapabilityUnlockBoundary(
 
   if (capability === "ratings") {
     const broadcastObservations = [...(timelineDoc.observations ?? [])]
-      .filter((obs) => obs.kind === "broadcast-metrics")
+      .filter(hasNumericBroadcastMetric)
       .sort((a, b) => a.sequence - b.sequence);
     const firstObs = broadcastObservations[0];
     if (!firstObs) return null;
