@@ -416,6 +416,14 @@
     "summary": "Carl, Donut, Katia, and all surviving Floor 7 crawlers unlock Collective Bargaining when Prepotente disintegrates the Seventh Floor (confirmed by official Penguin UK preview text).",
     "evidence": [
       {
+        "sourceId": "src-penguin-uk-sample",
+        "confidence": "confirmed",
+        "locator": {
+          "book": 5,
+          "section": "Epilogue"
+        }
+      },
+      {
         "sourceId": "src-s-056",
         "confidence": "candidate",
         "locator": {

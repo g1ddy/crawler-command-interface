@@ -331,14 +331,17 @@
       },
       {
         "id": "achievement-f7-collective-bargaining",
-        "description": "Verified Floor 7 canon achievement unlocked alongside Fuck This Floor and Pacifist when Prepotente disintegrates the Seventh Floor.",
+        "description": "Carl, Donut, Katia, and all surviving Floor 7 crawlers unlock Collective Bargaining when Prepotente disintegrates the Seventh Floor and each receives a Gold Scab Box.",
         "reward": [
           {
-            "kind": "other",
-            "description": "Reward tier unstated in available Floor 7 preview text"
+            "kind": "box",
+            "boxType": "scab",
+            "rarity": "gold",
+            "description": "Gold Scab Box (Gold, 1x per recipient)"
           }
         ],
-        "title": "Collective Bargaining"
+        "title": "Collective Bargaining",
+        "recipient": "party"
       }
     ]
   },
@@ -828,6 +831,14 @@
       },
       "summary": "Carl, Donut, Katia, and all surviving Floor 7 crawlers unlock Collective Bargaining when Prepotente disintegrates the Seventh Floor (confirmed by official Penguin UK preview text).",
       "evidence": [
+        {
+          "sourceId": "src-penguin-uk-sample",
+          "confidence": "confirmed",
+          "locator": {
+            "book": 5,
+            "section": "Epilogue"
+          }
+        },
         {
           "sourceId": "src-s-056",
           "confidence": "candidate",

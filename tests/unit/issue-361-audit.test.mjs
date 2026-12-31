@@ -107,6 +107,10 @@ test("#361: Cross-domain chapter anchors and Floor 7 13-step sequence are strict
   // Floor 6
   assert.equal(eventById("evt-f6-f6-ach-001").position.chapter, 4);
   assert.equal(eventById("evt-f6-f6-ach-003").position.chapter, 6);
+  const allEyesOnMe = eventById("evt-f6-spell-donut-all-eyes-on-me");
+  assert.equal(allEyesOnMe.position.chapter, 74);
+  assert.match(allEyesOnMe.summary, /Chapter 74/);
+  assert.ok(allEyesOnMe.evidence.every((ev) => ev.locator?.chapter === 74));
   assert.ok(seqOf("evt-f6-pawnas-tears-consumed") < seqOf("evt-f6-spell-donut-laundry-day-lvl15"));
 
   // Floor 7 exact sequence: entry -> Viper Queen / Spit Poison -> Prepotente leaves -> shatter achievements -> collapse
@@ -114,5 +118,7 @@ test("#361: Cross-domain chapter anchors and Floor 7 13-step sequence are strict
   assert.ok(seqOf("evt-f7-leaderboard-entry") < seqOf("evt-f7-skill-donut-spit-poison"));
   assert.ok(seqOf("evt-f7-skill-donut-spit-poison") < seqOf("evt-f7-prepotente-party-left"));
   assert.ok(seqOf("evt-f7-prepotente-party-left") < seqOf("evt-f7-f7-ach-001"));
+  const collectiveBargaining = eventById("evt-f7-f7-ach-003");
+  assert.ok(collectiveBargaining.evidence.some((ev) => ev.sourceId === "src-penguin-uk-sample" && ev.confidence === "confirmed"));
   assert.ok(seqOf("evt-f7-f7-ach-003") < seqOf("evt-f7-collapsed"));
 });

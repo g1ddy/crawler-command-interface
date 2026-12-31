@@ -2763,14 +2763,14 @@
       "book": 5,
       "chapter": 74
     },
-    "summary": "Princess Donut masters and performs All Eyes on Me from sheet music during The Butcher’s Masquerade in Book 5, Chapter 69.",
+    "summary": "Princess Donut masters and performs All Eyes on Me from sheet music during The Butcher’s Masquerade in Book 5, Chapter 74.",
     "evidence": [
       {
         "sourceId": "src-fandom-all-eyes-on-me",
         "confidence": "confirmed",
         "locator": {
           "book": 5,
-          "chapter": 69
+          "chapter": 74
         }
       },
       {
@@ -2778,7 +2778,7 @@
         "confidence": "confirmed",
         "locator": {
           "book": 5,
-          "chapter": 69
+          "chapter": 74
         }
       }
     ]
