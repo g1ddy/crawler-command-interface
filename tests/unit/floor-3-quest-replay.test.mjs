@@ -168,7 +168,7 @@ test("backward scrubbing restores prior quest states deterministically and never
 
 test("active-only quest filter excludes completed Floor 3 quests and capability nav tracks projected quests", () => {
   const firstQuest = findEventById("evt-f3-show-must-go-on-triggered");
-  const maxSeq = compiledTimeline.events.at(-1).sequence;
+  const floor3End = compiledTimeline.floors.find((f) => f.ordinal === 3).endSequence;
 
   const beforeFirstSeq = firstQuest.sequence - 1;
   const beforeFirstState = projectAt(beforeFirstSeq);
@@ -180,12 +180,12 @@ test("active-only quest filter excludes completed Floor 3 quests and capability 
   });
   assert.equal(beforeFirstCaps.quests, false);
 
-  const finalState = projectAt(maxSeq);
+  const finalState = projectAt(floor3End);
   const finalCaps = evaluateCanonCapabilities({
     state: finalState,
-    observations: projectObservations(compiledTimeline, maxSeq),
+    observations: projectObservations(compiledTimeline, floor3End),
     events: compiledTimeline.events,
-    sequence: maxSeq,
+    sequence: floor3End,
   });
   assert.equal(finalCaps.quests, true);
 

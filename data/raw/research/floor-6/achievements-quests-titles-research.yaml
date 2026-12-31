@@ -1,0 +1,749 @@
+schemaVersion: crawler-research/v1
+storyId: dcc
+floor: 6
+sources:
+  - id: src-s-002
+    kind: wiki
+    trust: corroborating
+    title: Quest | Dungeon Crawler Carl Wiki
+    url: https://dungeon-crawler-carl.fandom.com/wiki/Quest
+  - id: src-s-003
+    kind: wiki
+    trust: corroborating
+    title: Sixth Floor | Dungeon Crawler Carl Wiki
+    url: https://dungeon-crawler-carl.fandom.com/wiki/Sixth_Floor
+  - id: src-s-010
+    kind: wiki
+    trust: corroborating
+    title: Book 5 Chapter Summaries | Dungeon Crawler Carl Wiki
+    url: https://dungeon-crawler-carl.fandom.com/wiki/Book_5_Chapter_Summaries
+  - id: src-s-014
+    kind: wiki
+    trust: corroborating
+    title: Carl | Dungeon Crawler Carl Wiki
+    url: https://dungeon-crawler-carl.fandom.com/wiki/Carl
+  - id: src-s-027
+    kind: fan-compendium
+    trust: corroborating
+    title: Catapult | Spoiler-Free Carl
+    url: http://www.spoilerfreecarl.com/item/catapult/
+  - id: src-s-032
+    kind: wiki
+    trust: corroborating
+    title: Category:Floor 6 | Dungeon Crawler Carl Wiki
+    url: https://dungeon-crawler-carl.fandom.com/wiki/Category:Floor_6
+  - id: src-s-033
+    kind: wiki
+    trust: corroborating
+    title: Katia Grim | Dungeon Crawler Carl Wiki
+    url: https://dungeon-crawler-carl.fandom.com/wiki/Katia_Grim
+  - id: src-s-037
+    kind: wiki
+    trust: corroborating
+    title: Enchanted Crown of the Sepsis Whore | Dungeon Crawler Carl Wiki
+    url: https://dungeon-crawler-carl.fandom.com/wiki/Enchanted_Crown_of_the_Sepsis_Whore
+  - id: src-s-051
+    kind: wiki
+    trust: corroborating
+    title: Vengeance of the Daughter | Dungeon Crawler Carl Wiki
+    url: https://dungeon-crawler-carl.fandom.com/wiki/Vengeance_of_the_Daughter
+  - id: src-s-056
+    kind: wiki
+    trust: corroborating
+    title: Achievement | Dungeon Crawler Carl Wiki
+    url: https://dungeon-crawler-carl.fandom.com/wiki/Achievement
+  - id: src-s-076
+    kind: wiki
+    trust: corroborating
+    title: Blood Sultanate | Dungeon Crawler Carl Wiki
+    url: https://dungeon-crawler-carl.fandom.com/wiki/Blood_Sultanate
+  - id: src-s-091
+    kind: wiki
+    trust: corroborating
+    title: The Recital | Dungeon Crawler Carl Wiki
+    url: https://dungeon-crawler-carl.fandom.com/wiki/Recital_Quest
+  - id: src-s-098
+    kind: wiki
+    trust: corroborating
+    title: Vengeance of the Daughter Quest | Dungeon Crawler Carl Wiki
+    url: https://dungeon-crawler-carl.fandom.com/wiki/Vengeance_of_the_Daughter_Quest
+  - id: src-s-101
+    kind: wiki
+    trust: corroborating
+    title: Creeping Apocalypse Quest | Dungeon Crawler Carl Wiki
+    url: https://dungeon-crawler-carl.fandom.com/wiki/Creeping_Apocalypse_Quest
+  - id: src-s-118
+    kind: wiki
+    trust: corroborating
+    title: Find Out Who Killed My Son Quest | Dungeon Crawler Carl Wiki
+    url: https://dungeon-crawler-carl.fandom.com/wiki/Find_Out_Who_Killed_My_Son_Quest
+  - id: src-s-143
+    kind: wiki
+    trust: corroborating
+    title: Ménage à Quatro Achievement | Dungeon Crawler Carl Wiki
+    url: https://dungeon-crawler-carl.fandom.com/wiki/M%C3%A9nage_%C3%A0_Quatro_Achievement
+  - id: src-s-144
+    kind: wiki
+    trust: corroborating
+    title: Sex Pervert Achievement | Dungeon Crawler Carl Wiki
+    url: https://dungeon-crawler-carl.fandom.com/wiki/Sex_Pervert_Achievement
+  - id: src-s-145
+    kind: wiki
+    trust: corroborating
+    title: Apex Predator Achievement | Dungeon Crawler Carl Wiki
+    url: https://dungeon-crawler-carl.fandom.com/wiki/Apex_Predator_Achievement
+  - id: src-s-147
+    kind: wiki
+    trust: corroborating
+    title: Bisected Achievement | Dungeon Crawler Carl Wiki
+    url: https://dungeon-crawler-carl.fandom.com/wiki/Bisected_Achievement
+  - id: src-s-148
+    kind: wiki
+    trust: corroborating
+    title: Scourge Achievement | Dungeon Crawler Carl Wiki
+    url: https://dungeon-crawler-carl.fandom.com/wiki/Scourge_Achievement
+  - id: src-s-150
+    kind: wiki
+    trust: corroborating
+    title: Marked for Life Achievement | Dungeon Crawler Carl Wiki
+    url: https://dungeon-crawler-carl.fandom.com/wiki/Marked_for_Life_Achievement
+  - id: src-s-152
+    kind: wiki
+    trust: corroborating
+    title: Hunter Champion Box | Dungeon Crawler Carl Wiki
+    url: https://dungeon-crawler-carl.fandom.com/wiki/Hunter_Champion_Box
+  - id: src-s-153
+    kind: wiki
+    trust: corroborating
+    title: Eva | Dungeon Crawler Carl Wiki
+    url: https://dungeon-crawler-carl.fandom.com/wiki/Eva
+  - id: src-s-157
+    kind: wiki
+    trust: corroborating
+    title: Player Killer Skull | Dungeon Crawler Carl Wiki
+    url: https://dungeon-crawler-carl.fandom.com/wiki/Player_Killer_Skull
+claims:
+  - id: F6-ACH-001
+    domain: achievement
+    kind: event
+    claim:
+      summary: Carl unlocks I Wanna Go Home! on Floor 6 for teleporting to a stairwell station within the first 30 hours.
+      detail: "concept: achievement-unlock | subject: I Wanna Go Home! | owner: carl | witness: party | triggeredBy: action:teleporting to a stairwell station within the first 30 hours of Floor 6 opening | grantsReward: none | book: 5 | chapter: unstated | delivery: delivered-hud-notice | kind: achievement | severity: info | Verbatim AI notice sourced in Stage 1."
+    evidence:
+      - sourceId: src-s-056
+        locator:
+          book: 5
+        relationship: supports
+        confidence: confirmed
+      - sourceId: src-s-003
+        locator:
+          book: 5
+        relationship: corroborates
+        confidence: confirmed
+  - id: F6-ACH-002
+    domain: achievement
+    kind: event
+    claim:
+      summary: Carl unlocks You Crossed a Line You Didn't Even Know Was There on Floor 6 and receives a Gold Junkie's Box.
+      detail: "concept: achievement-unlock | subject: You Crossed a Line You Didn't Even Know Was There | owner: carl | witness: party | triggeredBy: action:using the Ring of Divine Suffering for the first time | grantsReward: Gold Junkie's Box (Gold, 1x) | book: 5 | chapter: unstated | delivery: delivered-hud-notice | kind: achievement | severity: warning | Verbatim AI notice sourced in Stage 1."
+    evidence:
+      - sourceId: src-s-056
+        locator:
+          book: 5
+        relationship: supports
+        confidence: confirmed
+      - sourceId: src-s-003
+        locator:
+          book: 5
+        relationship: corroborates
+        confidence: confirmed
+  - id: F6-ACH-003
+    domain: achievement
+    kind: event
+    claim:
+      summary: Carl triggers The Hand that Claws the Master 35 times on Floor 6, receiving 34 Gold Hunter-Killer Boxes.
+      detail: "concept: achievement-unlock | subject: The Hand that Claws the Master (x35) | owner: carl | witness: party | triggeredBy: kill:permanently killing non-crawler biologicals (35 total triggers, including 1 delayed earlier non-Floor-6 kill) | grantsReward: Gold Hunter-Killer Box (Gold, 34x; Hunter-Killer Boxes awarded only on Floor 6) | book: 5 | chapter: unstated | delivery: delivered-hud-notice | kind: achievement | severity: success | Verbatim AI notice sourced in Stage 1 explaining the 35-trigger / 34-box difference."
+    evidence:
+      - sourceId: src-s-056
+        locator:
+          book: 5
+        relationship: supports
+        confidence: confirmed
+      - sourceId: src-s-003
+        locator:
+          book: 5
+        relationship: corroborates
+        confidence: confirmed
+  - id: F6-ACH-004
+    domain: achievement
+    kind: event
+    claim:
+      summary: Carl unlocks Mass Casualty Event on Floor 6 and receives a Platinum Asshole's Box.
+      detail: "concept: achievement-unlock | subject: Mass Casualty Event | owner: carl | witness: party | triggeredBy: action:planting and detonating an improvised explosive device in an urban center causing over 250 non-mob casualties | grantsReward: Platinum Asshole's Box (Platinum, 1x) | book: 5 | chapter: unstated | delivery: delivered-hud-notice | kind: achievement | severity: success | Verbatim AI notice sourced in Stage 1."
+    evidence:
+      - sourceId: src-s-056
+        locator:
+          book: 5
+        relationship: supports
+        confidence: confirmed
+      - sourceId: src-s-003
+        locator:
+          book: 5
+        relationship: corroborates
+        confidence: confirmed
+  - id: F6-ACH-005
+    domain: achievement
+    kind: event
+    claim:
+      summary: Carl unlocks Insurgent on Floor 6 and receives a Gold Trapmaster Box.
+      detail: "concept: achievement-unlock | subject: Insurgent | owner: carl | witness: party | triggeredBy: kill:killing a target using an explosive trap left along a route | grantsReward: Gold Trapmaster Box (Gold, 1x) | book: 5 | chapter: unstated | delivery: delivered-hud-notice | kind: achievement | severity: success | Partial verbatim AI notice sourced in Stage 1."
+    evidence:
+      - sourceId: src-s-056
+        locator:
+          book: 5
+        relationship: supports
+        confidence: confirmed
+      - sourceId: src-s-003
+        locator:
+          book: 5
+        relationship: corroborates
+        confidence: confirmed
+  - id: F6-ACH-006
+    domain: achievement
+    kind: event
+    claim:
+      summary: Carl unlocks Double-Billed on Floor 6 and receives a Platinum Fan Box.
+      detail: "concept: achievement-unlock | subject: Double-Billed | owner: carl | witness: party | triggeredBy: action:being one of the first five crawlers to appear on two shows at once | grantsReward: Platinum Fan Box (Platinum, 1x) | book: 5 | chapter: unstated | delivery: delivered-hud-notice | kind: achievement | severity: success | Exact chapter unstated."
+    evidence:
+      - sourceId: src-s-003
+        locator:
+          book: 5
+        relationship: supports
+        confidence: corroborated
+      - sourceId: src-s-056
+        locator:
+          book: 5
+        relationship: corroborates
+        confidence: corroborated
+    unknowns:
+      - verbatim_notice_text_unrecorded
+  - id: F6-ACH-007
+    domain: achievement
+    kind: event
+    claim:
+      summary: Carl unlocks Premature Questjaculation on Floor 6 for beating a quest before it starts.
+      detail: "concept: achievement-unlock | subject: Premature Questjaculation | owner: carl | witness: party | triggeredBy: quest:beating a quest before it starts | grantsReward: none | book: 5 | chapter: unstated | delivery: delivered-hud-notice | kind: achievement | severity: info | Grants no Reward Box."
+    evidence:
+      - sourceId: src-s-003
+        locator:
+          book: 5
+        relationship: supports
+        confidence: corroborated
+      - sourceId: src-s-056
+        locator:
+          book: 5
+        relationship: corroborates
+        confidence: corroborated
+    unknowns:
+      - verbatim_notice_text_unrecorded
+  - id: F6-ACH-008
+    domain: achievement
+    kind: event
+    claim:
+      summary: Carl unlocks Uprooted on Floor 6 for causing a rooted-in-place boss to move and then killing it.
+      detail: "concept: achievement-unlock | subject: Uprooted | owner: carl | witness: party | triggeredBy: kill:causing a rooted-in-place boss to move and killing it | grantsReward: none (references separate Boss Box) | book: 5 | chapter: unstated | delivery: delivered-hud-notice | kind: achievement | severity: info | Grants no separate achievement box."
+    evidence:
+      - sourceId: src-s-003
+        locator:
+          book: 5
+        relationship: supports
+        confidence: corroborated
+      - sourceId: src-s-056
+        locator:
+          book: 5
+        relationship: corroborates
+        confidence: corroborated
+    unknowns:
+      - verbatim_notice_text_unrecorded
+  - id: F6-ACH-009
+    domain: achievement
+    kind: event
+    claim:
+      summary: Carl unlocks Bisected on Floor 6 upon teleporting into a door returning from CrawlCon and receives a Silver Lucky Bastard Box.
+      detail: "concept: achievement-unlock | subject: Bisected | owner: carl | witness: party | triggeredBy: action:teleporting into a solid door upon returning from CrawlCon | grantsReward: Silver Lucky Bastard Box (Silver, 1x) | book: 5 | chapter: unstated | delivery: delivered-hud-notice | kind: achievement | severity: success | Partial verbatim AI notice sourced in Stage 1."
+    evidence:
+      - sourceId: src-s-147
+        locator:
+          book: 5
+        relationship: supports
+        confidence: confirmed
+      - sourceId: src-s-003
+        locator:
+          book: 5
+        relationship: corroborates
+        confidence: confirmed
+  - id: F6-ACH-010
+    domain: achievement
+    kind: event
+    claim:
+      summary: Carl unlocks Desecrated on Floor 6 for finding a desecrated temple.
+      detail: "concept: achievement-unlock | subject: Desecrated | owner: carl | witness: party | triggeredBy: action:finding a desecrated temple | grantsReward: none | book: 5 | chapter: unstated | delivery: delivered-hud-notice | kind: achievement | severity: info | Grants no Reward Box."
+    evidence:
+      - sourceId: src-s-003
+        locator:
+          book: 5
+        relationship: supports
+        confidence: corroborated
+      - sourceId: src-s-056
+        locator:
+          book: 5
+        relationship: corroborates
+        confidence: corroborated
+    unknowns:
+      - verbatim_notice_text_unrecorded
+  - id: F6-ACH-011
+    domain: achievement
+    kind: event
+    claim:
+      summary: Carl unlocks Temple Defiler on Floor 6 and receives a Gold Apostate Box.
+      detail: "concept: achievement-unlock | subject: Temple Defiler | owner: carl | witness: party | triggeredBy: action:defiling a temple shrine | grantsReward: Gold Apostate Box (Gold, 1x) | book: 5 | chapter: unstated | delivery: delivered-hud-notice | kind: achievement | severity: success | Exact chapter unstated."
+    evidence:
+      - sourceId: src-s-003
+        locator:
+          book: 5
+        relationship: supports
+        confidence: corroborated
+      - sourceId: src-s-056
+        locator:
+          book: 5
+        relationship: corroborates
+        confidence: corroborated
+    unknowns:
+      - verbatim_notice_text_unrecorded
+  - id: F6-ACH-012
+    domain: achievement
+    kind: event
+    claim:
+      summary: Carl unlocks That's not how you use arrows, dumbass on Floor 6 and receives a Gold Ranged Weapon Box.
+      detail: "concept: achievement-unlock | subject: That's not how you use arrows, dumbass | owner: carl | witness: party | triggeredBy: action:physically stabbing someone with an arrow | grantsReward: Gold Ranged Weapon Box (Gold, 1x) | book: 5 | chapter: unstated | delivery: delivered-hud-notice | kind: achievement | severity: success | Un-obfuscated name verified via Category:Floor_6 and Achievement."
+    evidence:
+      - sourceId: src-s-003
+        locator:
+          book: 5
+        relationship: supports
+        confidence: corroborated
+      - sourceId: src-s-032
+        locator:
+          book: 5
+        relationship: corroborates
+        confidence: corroborated
+    unknowns:
+      - verbatim_notice_text_unrecorded
+  - id: F6-ACH-013
+    domain: achievement
+    kind: event
+    claim:
+      summary: Carl unlocks It itches when I pee! on Floor 6 and receives a Bronze Condom.
+      detail: "concept: achievement-unlock | subject: It itches when I pee! | owner: carl | witness: party | triggeredBy: action:infecting another combatant with a venereal disease | grantsReward: Bronze Condom (item or box tier unconfirmed) | book: 5 | chapter: unstated | delivery: delivered-hud-notice | kind: achievement | severity: info | Sources do not confirm whether Bronze Condom is a direct item or a Bronze box."
+    evidence:
+      - sourceId: src-s-003
+        locator:
+          book: 5
+        relationship: supports
+        confidence: corroborated
+      - sourceId: src-s-032
+        locator:
+          book: 5
+        relationship: corroborates
+        confidence: corroborated
+    unknowns:
+      - verbatim_notice_text_unrecorded
+  - id: F6-ACH-014
+    domain: achievement
+    kind: event
+    claim:
+      summary: Carl unlocks This Little Piggy Made a Boom Boom! on Floor 6 and receives a Gold Spicy Box.
+      detail: "concept: achievement-unlock | subject: This Little Piggy Made a Boom Boom! | owner: carl | witness: party | triggeredBy: action:deploying a bomb using his foot | grantsReward: Gold Spicy Box (Gold, 1x) | book: 5 | chapter: unstated | delivery: delivered-hud-notice | kind: achievement | severity: success | Exact chapter unstated."
+    evidence:
+      - sourceId: src-s-003
+        locator:
+          book: 5
+        relationship: supports
+        confidence: corroborated
+      - sourceId: src-s-032
+        locator:
+          book: 5
+        relationship: corroborates
+        confidence: corroborated
+    unknowns:
+      - verbatim_notice_text_unrecorded
+  - id: F6-ACH-015
+    domain: achievement
+    kind: event
+    claim:
+      summary: Carl unlocks What Big Muscles You Have! on Floor 6 for raising base Strength over 100, gaining the Swole Upgrade Benefit.
+      detail: "concept: achievement-unlock | subject: What Big Muscles You Have! | owner: carl | witness: party | triggeredBy: action:raising base Strength over 100 | grantsReward: Swole Upgrade Benefit (no Reward Box) | book: 5 | chapter: unstated | delivery: delivered-hud-notice | kind: achievement | severity: success | Exact chapter unstated."
+    evidence:
+      - sourceId: src-s-003
+        locator:
+          book: 5
+        relationship: supports
+        confidence: corroborated
+      - sourceId: src-s-032
+        locator:
+          book: 5
+        relationship: corroborates
+        confidence: corroborated
+    unknowns:
+      - verbatim_notice_text_unrecorded
+  - id: F6-ACH-016
+    domain: achievement
+    kind: event
+    claim:
+      summary: Carl unlocks B'sieging on Floor 6 and receives a Silver Siege Master Box.
+      detail: "concept: achievement-unlock | subject: B'sieging | owner: carl | witness: party | triggeredBy: action:using siege equipment to attack a boss from afar | grantsReward: Silver Siege Master Box (Silver, 1x) | book: 5 | chapter: unstated | delivery: delivered-hud-notice | kind: achievement | severity: success | Occurs in Chapter 22 or later given the catapult's Ch. 22 debut."
+    evidence:
+      - sourceId: src-s-003
+        locator:
+          book: 5
+        relationship: supports
+        confidence: corroborated
+      - sourceId: src-s-027
+        locator:
+          book: 5
+          chapter: 22
+        relationship: context
+        confidence: corroborated
+    unknowns:
+      - verbatim_notice_text_unrecorded
+  - id: F6-ACH-017
+    domain: achievement
+    kind: event
+    claim:
+      summary: Carl unlocks Sex Pervert on Floor 6 for putting on the Enchanted Nipple Ring of the Defiler, receiving no Reward Box.
+      detail: "concept: achievement-unlock | subject: Sex Pervert | owner: carl | witness: donut | triggeredBy: action:putting on the Enchanted Nipple Ring of the Defiler | grantsReward: none | book: 5 | chapter: unstated | delivery: delivered-hud-notice | kind: achievement | severity: info | Verbatim AI notice sourced in Stage 1."
+    evidence:
+      - sourceId: src-s-144
+        locator:
+          book: 5
+        relationship: supports
+        confidence: confirmed
+      - sourceId: src-s-056
+        locator:
+          book: 5
+        relationship: corroborates
+        confidence: confirmed
+  - id: F6-ACH-018
+    domain: achievement
+    kind: event
+    claim:
+      summary: Carl unlocks Oh Shit! A Country Boss! during the Butcher's Masquerade for seeing Queen Imogen.
+      detail: "concept: achievement-unlock | subject: Oh Shit! A Country Boss! | owner: carl | witness: party | triggeredBy: action:seeing Country Boss Queen Imogen during the Butcher's Masquerade | grantsReward: none | book: 5 | chapter: unstated | delivery: delivered-hud-notice | kind: achievement | severity: info | Triggered in Book 5, Chapters 64-74 and opened post-descent."
+    evidence:
+      - sourceId: src-s-003
+        locator:
+          book: 5
+        relationship: supports
+        confidence: corroborated
+      - sourceId: src-s-032
+        locator:
+          book: 5
+        relationship: corroborates
+        confidence: corroborated
+    unknowns:
+      - verbatim_notice_text_unrecorded
+  - id: F6-ACH-019
+    domain: achievement
+    kind: event
+    claim:
+      summary: Carl unlocks The Scourge at the start of the Butcher's Masquerade and receives a Legendary Hunter Champion Box (also called Legendary Scourge Box).
+      detail: "concept: achievement-unlock | subject: The Scourge | owner: carl | witness: party | triggeredBy: action:collecting the most Hunter hands by the start of the Butcher's Masquerade | grantsReward: Legendary Hunter Champion Box (Legendary, 1x; later referred to as Legendary Scourge Box when opened) | book: 5 | chapter: unstated | delivery: delivered-hud-notice | kind: achievement | severity: success | Verbatim AI notice sourced in Stage 1; both box names refer to the same single Legendary box."
+    evidence:
+      - sourceId: src-s-148
+        locator:
+          book: 5
+        relationship: supports
+        confidence: confirmed
+      - sourceId: src-s-152
+        locator:
+          book: 5
+        relationship: corroborates
+        confidence: confirmed
+        note: Notes the same box is referred to as Legendary Scourge Box when opened post-descent.
+  - id: F6-ACH-020
+    domain: achievement
+    kind: event
+    claim:
+      summary: Carl unlocks Marked for Life during the Butcher's Masquerade climax and receives a Platinum Apostate Box.
+      detail: "concept: achievement-unlock | subject: Marked for Life | owner: carl | witness: party | triggeredBy: deity:being marked for death by Diwata and surviving after Diwata entered the realm | grantsReward: Platinum Apostate Box (Platinum, 1x) | book: 5 | chapter: unstated | delivery: delivered-hud-notice | kind: achievement | severity: warning | Triggered at Floor 6 climax and opened post-descent; verbatim AI notice sourced in Stage 1."
+    evidence:
+      - sourceId: src-s-150
+        locator:
+          book: 5
+        relationship: supports
+        confidence: confirmed
+      - sourceId: src-s-003
+        locator:
+          book: 5
+        relationship: corroborates
+        confidence: confirmed
+  - id: F6-ACH-021
+    domain: achievement
+    kind: event
+    claim:
+      summary: Carl unlocks Apex Predator during the Butcher's Masquerade climax and receives a Celestial Predator Box.
+      detail: "concept: achievement-unlock | subject: Apex Predator | owner: carl | witness: party | triggeredBy: kill:killing the most Hunters on Floor 6 including the very last Hunter | grantsReward: Celestial Predator Box (Celestial, 1x; contents excluded per Floor 7 upper cap) | book: 5 | chapter: unstated | delivery: delivered-hud-notice | kind: achievement | severity: success | Triggered at Floor 6 climax and opened post-descent; verbatim AI notice sourced in Stage 1."
+    evidence:
+      - sourceId: src-s-145
+        locator:
+          book: 5
+        relationship: supports
+        confidence: confirmed
+      - sourceId: src-s-003
+        locator:
+          book: 5
+        relationship: corroborates
+        confidence: confirmed
+  - id: F6-ACH-022
+    domain: achievement
+    kind: event
+    claim:
+      summary: Carl unlocks Ménage à Quatro during the Butcher's Masquerade climax and receives a Platinum Orgy Guy Box.
+      detail: "concept: achievement-unlock | subject: Ménage à Quatro | owner: carl | witness: party | triggeredBy: action:surviving a four-way boss battle | grantsReward: Platinum Orgy Guy Box (Platinum, 1x; AI text also notes a separate Boss Box) | book: 5 | chapter: unstated | delivery: delivered-hud-notice | kind: achievement | severity: success | Triggered at Floor 6 climax and opened post-descent; verbatim AI notice sourced in Stage 1."
+    evidence:
+      - sourceId: src-s-143
+        locator:
+          book: 5
+        relationship: supports
+        confidence: confirmed
+      - sourceId: src-s-003
+        locator:
+          book: 5
+        relationship: corroborates
+        confidence: confirmed
+  - id: F6-QST-001
+    domain: quest
+    kind: event
+    claim:
+      summary: The Royal Court accepts The Recital in Book 5, Chapter 11 regarding dinosaur attacks on Point Mongo.
+      detail: "concept: quest-accepted | subject: The Recital | owner: party | questScope: party | status: accepted | triggeredBy: floor-rule:escalating dinosaur attacks on Point Mongo | grantsReward: Gold Quest Box and free town upgrade (promised on completion) | book: 5 | chapter: 11 | delivery: delivered-hud-notice | kind: quest | severity: info | Verbatim AI notice sourced in Stage 1."
+    evidence:
+      - sourceId: src-s-091
+        locator:
+          book: 5
+          chapter: 11
+        relationship: supports
+        confidence: confirmed
+      - sourceId: src-s-010
+        locator:
+          book: 5
+          chapter: 11
+        relationship: corroborates
+        confidence: confirmed
+  - id: F6-QST-002
+    domain: quest
+    kind: event
+    claim:
+      summary: The Recital updates in Book 5, Chapter 28 when Allosaurus Big Tina is revealed as the cause of the attacks; final resolution is unrecorded.
+      detail: "concept: quest-updated | subject: The Recital | owner: party | questScope: party | status: updated | triggeredBy: kill:defeating Borough Boss Claude Sludgington the Fourth | grantsReward: none | book: 5 | chapter: 28 | delivery: delivered-hud-notice | kind: quest | severity: info | Remained an active secondary goal entering Ch. 64; final completion or failure is unrecorded."
+    evidence:
+      - sourceId: src-s-010
+        locator:
+          book: 5
+          chapter: 28
+        relationship: supports
+        confidence: corroborated
+    dependencies:
+      - F6-QST-001
+    unknowns:
+      - verbatim_notice_text_unrecorded
+  - id: F6-QST-003
+    domain: quest
+    kind: event
+    claim:
+      summary: Carl alone accepts The Vengeance of the Daughter — Part One of Two on Floor 6.
+      detail: "concept: quest-accepted | subject: The Vengeance of the Daughter — Part One of Two | owner: carl | questScope: personal | status: accepted | triggeredBy: sponsor:Carl's Floor 3 contract with Sensation Entertainment Inc. | grantsReward: advance to Part Two and +20% assault survivor compliance | book: 5 | chapter: unstated | delivery: delivered-hud-notice | kind: quest | severity: info | Issued to Carl alone; verbatim AI notice sourced in Stage 1."
+    evidence:
+      - sourceId: src-s-098
+        locator:
+          book: 5
+        relationship: supports
+        confidence: confirmed
+      - sourceId: src-s-002
+        locator:
+          book: 5
+        relationship: corroborates
+        confidence: confirmed
+  - id: F6-QST-004
+    domain: quest
+    kind: event
+    claim:
+      summary: Carl completes The Vengeance of the Daughter — Part One of Two in Book 5, Chapter 28.
+      detail: "concept: quest-resolved | subject: The Vengeance of the Daughter — Part One of Two | owner: carl | questScope: personal | status: completed | triggeredBy: kill:reclaiming the Naiad palace and defeating Claude Sludgington the Fourth | grantsReward: +20% survivor compliance buff and unlocks Part Two (no box) | book: 5 | chapter: 28 | delivery: delivered-hud-notice | kind: quest | severity: success | Verbatim completion notice sourced in Stage 1."
+    evidence:
+      - sourceId: src-s-098
+        locator:
+          book: 5
+          chapter: 28
+        relationship: supports
+        confidence: confirmed
+      - sourceId: src-s-010
+        locator:
+          book: 5
+          chapter: 28
+        relationship: corroborates
+        confidence: confirmed
+    dependencies:
+      - F6-QST-003
+  - id: F6-QST-005
+    domain: quest
+    kind: event
+    claim:
+      summary: Carl alone accepts The Vengeance of the Daughter — Part Two of Two in Book 5, Chapter 28 to help Signet kill Queen Imogen.
+      detail: "concept: quest-accepted | subject: The Vengeance of the Daughter — Part Two of Two | owner: carl | questScope: personal | status: accepted | triggeredBy: quest:completing The Vengeance of the Daughter — Part One of Two | grantsReward: High Elf Castle loot access (promised on completion) | book: 5 | chapter: 28 | delivery: delivered-hud-notice | kind: quest | severity: info | Verbatim AI notice sourced in Stage 1."
+    evidence:
+      - sourceId: src-s-098
+        locator:
+          book: 5
+          chapter: 28
+        relationship: supports
+        confidence: confirmed
+    dependencies:
+      - F6-QST-004
+  - id: F6-QST-006
+    domain: quest
+    kind: event
+    claim:
+      summary: Carl completes The Vengeance of the Daughter — Part Two of Two during the Butcher's Masquerade climax.
+      detail: "concept: quest-resolved | subject: The Vengeance of the Daughter — Part Two of Two | owner: carl | questScope: personal | status: completed | triggeredBy: kill:Signet casting Ink Marauder and crawlers killing Queen Imogen | grantsReward: High Elf Castle loot unlocked and Carl-only Quest Box (exact box tier unstated) | book: 5 | chapter: unstated | delivery: delivered-hud-notice | kind: quest | severity: success | Completed in Chapters 64-74; Quest page confirms Donut received no quest box because the quest belonged to Carl alone."
+    evidence:
+      - sourceId: src-s-051
+        locator:
+          book: 5
+        relationship: supports
+        confidence: confirmed
+      - sourceId: src-s-002
+        locator:
+          book: 5
+        relationship: corroborates
+        confidence: confirmed
+    dependencies:
+      - F6-QST-005
+    unknowns:
+      - verbatim_notice_text_unrecorded
+  - id: F6-QST-007
+    domain: quest
+    kind: event
+    claim:
+      summary: Mandatory World Quest The Creeping Apocalypse is issued to all Floor 6 crawlers and Hunters at dawn.
+      detail: "concept: quest-accepted | subject: The Creeping Apocalypse | owner: all-crawlers | questScope: world | status: accepted | triggeredBy: floor-rule:vampire Miriam Dom burning at sunrise, leaving 50 Odious Creepers uncontrolled | grantsReward: +5 random stat per Creeper killed, +5 levels per 5 killed, top-killer prize | book: 5 | chapter: unstated | delivery: delivered-hud-notice | kind: quest | severity: warning | Mandatory no-opt-out World Quest requiring all 50 Odious Creepers to be killed before sunset; verbatim AI notice sourced in Stage 1."
+    evidence:
+      - sourceId: src-s-101
+        locator:
+          book: 5
+        relationship: supports
+        confidence: confirmed
+      - sourceId: src-s-003
+        locator:
+          book: 5
+        relationship: corroborates
+        confidence: confirmed
+  - id: F6-QST-008
+    domain: quest
+    kind: event
+    claim:
+      summary: Floor 6 crawlers and Hunters fail The Creeping Apocalypse at sunset with two Odious Creepers surviving, activating Blood Bars and Gehenna Bramble.
+      detail: "concept: quest-resolved | subject: The Creeping Apocalypse | owner: all-crawlers | questScope: world | status: failed | triggeredBy: quest:sunset arriving with two Odious Creepers still alive | grantsReward: penalty:retroactive 10-hour Blood Bars on safe rooms and lethal Gehenna Bramble vines spreading across Floor 6 | book: 5 | chapter: unstated | delivery: delivered-hud-notice | kind: quest | severity: critical | Verbatim failure penalty text sourced in Stage 1."
+    evidence:
+      - sourceId: src-s-101
+        locator:
+          book: 5
+        relationship: supports
+        confidence: confirmed
+      - sourceId: src-s-003
+        locator:
+          book: 5
+        relationship: corroborates
+        confidence: confirmed
+    dependencies:
+      - F6-QST-007
+  - id: F6-QST-009
+    domain: quest
+    kind: event
+    claim:
+      summary: "Carl's Floor 5 Deity Quest Find Out Who Killed My Son receives Update 1 post-Masquerade directing him to obtain Memorial Crystal: Apito."
+      detail: "concept: quest-updated | subject: Find Out Who Killed My Son | owner: carl | questScope: deity | status: updated | triggeredBy: action:Queen Imogen's death and Osvaldo looting Memorial Crystal: Apito | grantsReward: none | book: 5 | chapter: unstated | delivery: delivered-hud-notice | kind: quest | severity: info | Cross-floor continuation of Floor 5 quest F5-QST-020; verbatim update text sourced in Stage 1; remains active past Floor 7."
+    evidence:
+      - sourceId: src-s-118
+        locator:
+          book: 5
+        relationship: supports
+        confidence: confirmed
+  - id: F6-TTL-001
+    domain: crawler
+    kind: event
+    claim:
+      summary: Princess Donut gains the title Mayor of Point Mongo on Floor 6 prior to Book 5, Chapter 11.
+      detail: "concept: title-grant | subject: Mayor (of Point Mongo) | owner: donut | witness: carl | triggeredBy: kill:killing the former mayor of the Floor 6 settlement | grantsReward: settlement naming and governance (exact stat bonuses unstated) | book: 5 | chapter: unstated | delivery: non-carl-recipient | Named the large settlement Point Mongo prior to Chapter 11."
+    evidence:
+      - sourceId: src-s-010
+        locator:
+          book: 5
+          chapter: 11
+        relationship: supports
+        confidence: corroborated
+      - sourceId: src-s-091
+        locator:
+          book: 5
+          chapter: 11
+        relationship: corroborates
+        confidence: corroborated
+  - id: F6-TTL-002
+    domain: crawler
+    kind: event
+    claim:
+      summary: Katia Grim is forced into the Blood Sultanate line of succession at the Butcher's Masquerade climax when Eva's dying act equips the Enchanted Crown of the Sepsis Whore onto Katia.
+      detail: "concept: title-grant | subject: Blood Sultanate Line of Succession | owner: katia | witness: carl | triggeredBy: kill:Katia killing Eva Sigrid, whose dying act auto-equips the Enchanted Crown of the Sepsis Whore onto Katia | grantsReward: binding dungeon constraint allowing only one of Donut or Katia to descend from Floor 9 to Floor 10; second Gold Player Killer Skull | book: 5 | chapter: unstated | delivery: non-carl-recipient | Also raises Katia to Level 60; additional crown stat buffs unstated."
+    evidence:
+      - sourceId: src-s-033
+        locator:
+          book: 5
+        relationship: supports
+        confidence: confirmed
+      - sourceId: src-s-037
+        locator:
+          book: 5
+        relationship: corroborates
+        confidence: confirmed
+      - sourceId: src-s-153
+        locator:
+          book: 5
+        relationship: corroborates
+        confidence: confirmed
+      - sourceId: src-s-157
+        locator:
+          book: 5
+        relationship: corroborates
+        confidence: confirmed
+  - id: F6-TTL-003
+    domain: crawler
+    kind: state
+    claim:
+      summary: Carl carries the Enemy of the Church (Diwata) / Marked for Death deity hostility flag on Floor 6.
+      detail: "concept: title-grant | subject: Enemy of the Church (Diwata) / Marked for Death | owner: carl | triggeredBy: achievement:Temple Defiler and Marked for Life | grantsReward: deity hostility flag (Enemy of the Church Tattoo; triggers lethal divine targeting by Diwata; numerical debuffs unstated) | book: 5 | chapter: unstated | delivery: delivered-hud-notice | kind: progression | severity: warning | Manifests as Enemy of the Church Tattoo (Diwata)."
+    evidence:
+      - sourceId: src-s-014
+        locator:
+          book: 5
+        relationship: supports
+        confidence: corroborated
+      - sourceId: src-s-150
+        locator:
+          book: 5
+        relationship: corroborates
+        confidence: corroborated
+    dependencies:
+      - F6-ACH-011
+      - F6-ACH-020
+    unknowns:
+      - verbatim_notice_text_unrecordedFloor 7

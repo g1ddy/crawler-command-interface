@@ -1,0 +1,522 @@
+schemaVersion: crawler-research/v1
+storyId: dcc
+floor: 4
+sources:
+  - id: src-s-006
+    kind: wiki
+    trust: corroborating
+    title: Fourth Floor | Dungeon Crawler Carl Wiki
+    url: https://dungeon-crawler-carl.fandom.com/wiki/Fourth_Floor
+  - id: src-s-014
+    kind: wiki
+    trust: corroborating
+    title: Carl | Dungeon Crawler Carl Wiki
+    url: https://dungeon-crawler-carl.fandom.com/wiki/Carl
+  - id: src-s-017
+    kind: wiki
+    trust: corroborating
+    title: Leaderboard | Dungeon Crawler Carl Wiki
+    url: https://dungeon-crawler-carl.fandom.com/wiki/Leaderboard
+  - id: src-s-034
+    kind: wiki
+    trust: corroborating
+    title: Donut | Dungeon Crawler Carl Wiki
+    url: https://dungeon-crawler-carl.fandom.com/wiki/Donut
+  - id: src-s-035
+    kind: wiki
+    trust: corroborating
+    title: Royal Court of Princess Donut | Dungeon Crawler Carl Wiki
+    url: https://dungeon-crawler-carl.fandom.com/wiki/Royal_Court_of_Princess_Donut
+  - id: src-s-037
+    kind: wiki
+    trust: corroborating
+    title: Enchanted Crown of the Sepsis Whore | Dungeon Crawler Carl Wiki
+    url: https://dungeon-crawler-carl.fandom.com/wiki/Enchanted_Crown_of_the_Sepsis_Whore
+  - id: src-s-041
+    kind: wiki
+    trust: corroborating
+    title: Book 3 Chapter Summaries | Dungeon Crawler Carl Wiki
+    url: https://dungeon-crawler-carl.fandom.com/wiki/Book_3_Chapter_Summaries
+  - id: src-s-042
+    kind: wiki
+    trust: corroborating
+    title: Book 4 Chapter Summaries | Dungeon Crawler Carl Wiki
+    url: https://dungeon-crawler-carl.fandom.com/wiki/Book_4_Chapter_Summaries
+  - id: src-s-050
+    kind: wiki
+    trust: corroborating
+    title: Levi is on the Menu Quest | Dungeon Crawler Carl Wiki
+    url: https://dungeon-crawler-carl.fandom.com/wiki/Levi_is_on_the_Menu_Quest
+  - id: src-s-056
+    kind: wiki
+    trust: corroborating
+    title: Achievement | Dungeon Crawler Carl Wiki
+    url: https://dungeon-crawler-carl.fandom.com/wiki/Achievement
+  - id: src-s-073
+    kind: wiki
+    trust: corroborating
+    title: Party | Dungeon Crawler Carl Wiki
+    url: https://dungeon-crawler-carl.fandom.com/wiki/Party
+  - id: src-s-076
+    kind: wiki
+    trust: corroborating
+    title: Blood Sultanate | Dungeon Crawler Carl Wiki
+    url: https://dungeon-crawler-carl.fandom.com/wiki/Blood_Sultanate
+  - id: src-s-084
+    kind: wiki
+    trust: corroborating
+    title: Vermillion Line Rescue | Dungeon Crawler Carl Wiki
+    url: https://dungeon-crawler-carl.fandom.com/wiki/Vermillion_Line_Rescue
+  - id: src-s-129
+    kind: wiki
+    trust: corroborating
+    title: Three Cheers for Slaughter Achievement | Dungeon Crawler Carl Wiki
+    url: https://dungeon-crawler-carl.fandom.com/wiki/Three_Cheers_for_Slaughter_Achievement
+  - id: src-s-130
+    kind: wiki
+    trust: corroborating
+    title: Indomitable Achievement | Dungeon Crawler Carl Wiki
+    url: https://dungeon-crawler-carl.fandom.com/wiki/Indomitable_Achievement
+  - id: src-s-131
+    kind: wiki
+    trust: corroborating
+    title: Smushed for Daddy Achievement | Dungeon Crawler Carl Wiki
+    url: http://dungeon-crawler-carl.fandom.com/wiki/Smushed_for_Daddy_Achievement
+  - id: src-s-133
+    kind: wiki
+    trust: corroborating
+    title: Locomotive Breath Achievement | Dungeon Crawler Carl Wiki
+    url: https://dungeon-crawler-carl.fandom.com/wiki/Locomotive_Breath_Achievement
+  - id: src-s-134
+    kind: wiki
+    trust: corroborating
+    title: They like me! They really like me! Achievement | Dungeon Crawler Carl Wiki
+    url: https://dungeon-crawler-carl.fandom.com/wiki/They_like_me!_They_really_like_me!_Achievement
+  - id: src-s-135
+    kind: wiki
+    trust: corroborating
+    title: Hail Mary Achievement | Dungeon Crawler Carl Wiki
+    url: https://dungeon-crawler-carl.fandom.com/wiki/Hail_Mary_Achievement
+  - id: src-s-136
+    kind: wiki
+    trust: corroborating
+    title: Extinction Event Achievement | Dungeon Crawler Carl Wiki
+    url: https://dungeon-crawler-carl.fandom.com/wiki/Extinction_Event_Achievement
+  - id: src-s-157
+    kind: wiki
+    trust: corroborating
+    title: Player Killer Skull | Dungeon Crawler Carl Wiki
+    url: https://dungeon-crawler-carl.fandom.com/wiki/Player_Killer_Skull
+claims:
+  - id: F4-ACH-001
+    domain: achievement
+    kind: event
+    claim:
+      summary: Carl unlocks They like me! They really like me! and receives a Platinum Fan Box on Floor 4 (trigger floor disputed between Floor 3 and Floor 4).
+      detail: "concept: achievement-unlock | subject: They like me! They really like me! | owner: carl | witness: party | triggeredBy: action:being one of the first five crawlers to reach 500 trillion followers | grantsReward: Platinum Fan Box (Platinum, 1x; voting enabled, 30-hour unlock) | book: 3 | chapter: 2 | delivery: delivered-hud-notice | kind: achievement | severity: success | Verbatim AI notice sourced in Stage 1; Fourth_Floor attributes the trigger to Floor 3 while the achievement page assigns Floor 4."
+    evidence:
+      - sourceId: src-s-134
+        locator:
+          book: 3
+          chapter: 2
+        relationship: supports
+        confidence: disputed
+        note: Achievement page assigns Floor 4, whereas Fourth_Floor attributes trigger to Floor 3.
+      - sourceId: src-s-006
+        locator:
+          book: 3
+        relationship: contradicts
+        confidence: disputed
+        note: States achievement was opened at start of Floor 4 for a Floor 3 action.
+  - id: F4-ACH-002
+    domain: achievement
+    kind: event
+    claim:
+      summary: Princess Donut also receives They like me! They really like me! and a Fan Box in Book 3, Chapter 2.
+      detail: "concept: achievement-unlock | subject: They like me! They really like me! | owner: donut | witness: carl | triggeredBy: action:reaching 500 trillion followers among the first five crawlers | grantsReward: Platinum Fan Box (Platinum, 1x) | book: 3 | chapter: 2 | delivery: non-carl-recipient | Donut receives her own Fan Box alongside Carl in Book 3, Chapter 2."
+    evidence:
+      - sourceId: src-s-041
+        locator:
+          book: 3
+          chapter: 2
+        relationship: supports
+        confidence: corroborated
+  - id: F4-ACH-003
+    domain: achievement
+    kind: event
+    claim:
+      summary: Carl unlocks I'm on a train on Floor 4 in Book 3, Chapter 1 and receives a Train Conductor's Souvenir Hat.
+      detail: "concept: achievement-unlock | subject: I'm on a train | owner: carl | witness: party | triggeredBy: action:boarding a train on Floor 4 | grantsReward: Train Conductor's Souvenir Hat (item, no Reward Box) | book: 3 | chapter: 1 | delivery: delivered-hud-notice | kind: achievement | severity: info | Grants a souvenir hat rather than a Reward Box."
+    evidence:
+      - sourceId: src-s-006
+        locator:
+          book: 3
+        relationship: supports
+        confidence: confirmed
+      - sourceId: src-s-041
+        locator:
+          book: 3
+          chapter: 1
+        relationship: corroborates
+        confidence: confirmed
+    unknowns:
+      - verbatim_notice_text_unrecorded
+  - id: F4-ACH-004
+    domain: achievement
+    kind: event
+    claim:
+      summary: The Royal Court unlocks Welcome to the Neighborhood! upon purchasing a Personal Space on Floor 4.
+      detail: "concept: achievement-unlock | subject: Welcome to the Neighborhood! | owner: party | witness: party | triggeredBy: action:purchasing a Personal Space | grantsReward: none | book: 3 | chapter: unstated | delivery: delivered-hud-notice | kind: achievement | severity: info | Occurred in Book 3, Chapters 2-3; grants no Reward Box."
+    evidence:
+      - sourceId: src-s-006
+        locator:
+          book: 3
+        relationship: supports
+        confidence: confirmed
+      - sourceId: src-s-035
+        locator:
+          book: 3
+        relationship: corroborates
+        confidence: confirmed
+    unknowns:
+      - verbatim_notice_text_unrecorded
+  - id: F4-ACH-005
+    domain: achievement
+    kind: event
+    claim:
+      summary: Carl unlocks Well-Rested! in Book 3, Chapter 3 by using a well-rested bed.
+      detail: "concept: achievement-unlock | subject: Well-Rested! | owner: carl | witness: party | triggeredBy: action:using a well-rested bed | grantsReward: Good Rest Buff (no Reward Box) | book: 3 | chapter: 3 | delivery: delivered-hud-notice | kind: achievement | severity: info | Grants a Good Rest Buff when using the bed rather than a Reward Box."
+    evidence:
+      - sourceId: src-s-006
+        locator:
+          book: 3
+        relationship: supports
+        confidence: corroborated
+      - sourceId: src-s-041
+        locator:
+          book: 3
+          chapter: 3
+        relationship: corroborates
+        confidence: corroborated
+    unknowns:
+      - verbatim_notice_text_unrecorded
+  - id: F4-ACH-006
+    domain: achievement
+    kind: event
+    claim:
+      summary: Carl unlocks Martha Stewart in Book 3, Chapter 4 and receives a Bronze Crafter's Box.
+      detail: "concept: achievement-unlock | subject: Martha Stewart | owner: carl | witness: party | triggeredBy: action:using a crafting table for the first time | grantsReward: Bronze Crafter's Box (Bronze, 1x) | book: 3 | chapter: 4 | delivery: delivered-hud-notice | kind: achievement | severity: success | Triggered when Carl uses crafting tables placed in the personal space crafting studio."
+    evidence:
+      - sourceId: src-s-006
+        locator:
+          book: 3
+        relationship: supports
+        confidence: confirmed
+      - sourceId: src-s-041
+        locator:
+          book: 3
+          chapter: 4
+        relationship: corroborates
+        confidence: confirmed
+    unknowns:
+      - verbatim_notice_text_unrecorded
+  - id: F4-ACH-007
+    domain: achievement
+    kind: event
+    claim:
+      summary: Carl unlocks Locomotive Breath in Book 3, Chapter 11 and receives a Gold Engineering Box.
+      detail: "concept: achievement-unlock | subject: Locomotive Breath | owner: carl | witness: party | triggeredBy: action:engineering a train derailment on the Ochre Line | grantsReward: Gold Engineering Box (Gold, 1x) | book: 3 | chapter: 11 | delivery: delivered-hud-notice | kind: achievement | severity: success | Partial verbatim AI notice sourced in Stage 1."
+    evidence:
+      - sourceId: src-s-133
+        locator:
+          book: 3
+          chapter: 11
+        relationship: supports
+        confidence: confirmed
+      - sourceId: src-s-006
+        locator:
+          book: 3
+        relationship: corroborates
+        confidence: confirmed
+  - id: F4-ACH-008
+    domain: achievement
+    kind: event
+    claim:
+      summary: Carl unlocks Kept A Rollin' on Floor 4 for driving a train, receiving no Reward Box.
+      detail: "concept: achievement-unlock | subject: Kept A Rollin' | owner: carl | triggeredBy: action:driving a train | grantsReward: none | book: 3 | chapter: unstated | delivery: delivered-hud-notice | kind: achievement | severity: info | Occurs between Book 3, Chapters 11 and 14 per achievement sequence."
+    evidence:
+      - sourceId: src-s-006
+        locator:
+          book: 3
+        relationship: supports
+        confidence: corroborated
+      - sourceId: src-s-056
+        locator:
+          book: 3
+        relationship: corroborates
+        confidence: corroborated
+    unknowns:
+      - verbatim_notice_text_unrecorded
+  - id: F4-ACH-009
+    domain: achievement
+    kind: event
+    claim:
+      summary: Carl unlocks Three Cheers for Slaughter in Book 3, Chapter 14 and receives a Platinum Big Daddy Box.
+      detail: "concept: achievement-unlock | subject: Three Cheers for Slaughter | owner: carl | witness: party | triggeredBy: kill:killing three Neighborhood boss monsters with the same Protective Shell Spell attack on the Nightmare Express | grantsReward: Platinum Big Daddy Box (Platinum, 1x) | book: 3 | chapter: 14 | delivery: delivered-hud-notice | kind: achievement | severity: success | Verbatim AI notice sourced in Stage 1."
+    evidence:
+      - sourceId: src-s-129
+        locator:
+          book: 3
+          chapter: 14
+        relationship: supports
+        confidence: confirmed
+      - sourceId: src-s-006
+        locator:
+          book: 3
+        relationship: corroborates
+        confidence: confirmed
+  - id: F4-ACH-010
+    domain: achievement
+    kind: event
+    claim:
+      summary: Carl unlocks Mentally Unstable Clothing Hoarder on Floor 4 for possessing over 500 of the same piece of clothing.
+      detail: "concept: achievement-unlock | subject: Mentally Unstable Clothing Hoarder | owner: carl | triggeredBy: action:possessing over 500 of the same piece of clothing | grantsReward: none | book: 3 | chapter: unstated | delivery: delivered-hud-notice | kind: achievement | severity: info | Grants no Reward Box; occurs after Chapter 14."
+    evidence:
+      - sourceId: src-s-006
+        locator:
+          book: 3
+        relationship: supports
+        confidence: corroborated
+      - sourceId: src-s-056
+        locator:
+          book: 3
+        relationship: corroborates
+        confidence: corroborated
+    unknowns:
+      - verbatim_notice_text_unrecorded
+  - id: F4-ACH-011
+    domain: achievement
+    kind: event
+    claim:
+      summary: Carl unlocks Let There Be Chaos during the Floor 4 climax for summoning the deity Grull (opened in Book 4, Chapter 2).
+      detail: "concept: achievement-unlock | subject: Let There Be Chaos | owner: carl | witness: party | triggeredBy: deity:summoning Grull during the Floor 4 climax | grantsReward: none | book: 3 | chapter: unstated | delivery: delivered-hud-notice | kind: achievement | severity: info | Triggered at Floor 4 climax and opened in Book 4, Chapter 2 on Floor 5."
+    evidence:
+      - sourceId: src-s-006
+        locator:
+          book: 3
+        relationship: supports
+        confidence: corroborated
+      - sourceId: src-s-042
+        locator:
+          book: 4
+          chapter: 2
+        relationship: corroborates
+        confidence: corroborated
+    unknowns:
+      - verbatim_notice_text_unrecorded
+  - id: F4-ACH-012
+    domain: achievement
+    kind: event
+    claim:
+      summary: Carl unlocks Divine Epiphany during the Floor 4 climax for seeing Grull, granting the option to worship Grull.
+      detail: "concept: achievement-unlock | subject: Divine Epiphany | owner: carl | witness: party | triggeredBy: deity:seeing the deity Grull | grantsReward: option to worship Grull (no Reward Box) | book: 3 | chapter: unstated | delivery: delivered-hud-notice | kind: achievement | severity: info | Triggered at Floor 4 climax and opened in Book 4, Chapter 2."
+    evidence:
+      - sourceId: src-s-006
+        locator:
+          book: 3
+        relationship: supports
+        confidence: corroborated
+      - sourceId: src-s-042
+        locator:
+          book: 4
+          chapter: 2
+        relationship: corroborates
+        confidence: corroborated
+    unknowns:
+      - verbatim_notice_text_unrecorded
+  - id: F4-ACH-013
+    domain: achievement
+    kind: event
+    claim:
+      summary: Carl unlocks Indomitable during the Floor 4 climax and receives a Legendary Deity's Box.
+      detail: "concept: achievement-unlock | subject: Indomitable | owner: carl | witness: party | triggeredBy: deity:being physically attacked by Grull and surviving | grantsReward: Legendary Deity's Box (Legendary, 1x) | book: 3 | chapter: unstated | delivery: delivered-hud-notice | kind: achievement | severity: success | Triggered at Floor 4 climax and opened in Book 4, Chapter 2; verbatim AI notice sourced in Stage 1."
+    evidence:
+      - sourceId: src-s-130
+        locator:
+          book: 4
+          chapter: 2
+        relationship: supports
+        confidence: confirmed
+      - sourceId: src-s-006
+        locator:
+          book: 3
+        relationship: corroborates
+        confidence: confirmed
+  - id: F4-ACH-014
+    domain: achievement
+    kind: event
+    claim:
+      summary: Carl unlocks Smushed for Daddy during the Floor 4 climax and receives a Platinum Spicy Box.
+      detail: "concept: achievement-unlock | subject: Smushed for Daddy | owner: carl | witness: party | triggeredBy: deity:being stepped on by Grull and surviving | grantsReward: Platinum Spicy Box (Platinum, 1x; yields Enchanted Toe Ring of the Leprous Bandit) | book: 3 | chapter: unstated | delivery: delivered-hud-notice | kind: achievement | severity: success | Triggered at Floor 4 climax and opened in Book 4, Chapter 2; verbatim AI notice sourced in Stage 1."
+    evidence:
+      - sourceId: src-s-131
+        locator:
+          book: 4
+          chapter: 2
+        relationship: supports
+        confidence: confirmed
+      - sourceId: src-s-014
+        locator:
+          book: 4
+        relationship: corroborates
+        confidence: confirmed
+  - id: F4-ACH-015
+    domain: achievement
+    kind: event
+    claim:
+      summary: Carl unlocks Hail Mary during the Floor 4 climax and receives a Gold Sniper's Box.
+      detail: "concept: achievement-unlock | subject: Hail Mary | owner: carl | witness: party | triggeredBy: action:initiating an attack via the Nightmare Express causing over 100 casualties more than 100 km away | grantsReward: Gold Sniper's Box (Gold, 1x) | book: 3 | chapter: unstated | delivery: delivered-hud-notice | kind: achievement | severity: success | Triggered at Floor 4 climax and opened in Book 4, Chapter 2; verbatim AI notice sourced in Stage 1."
+    evidence:
+      - sourceId: src-s-135
+        locator:
+          book: 4
+          chapter: 2
+        relationship: supports
+        confidence: confirmed
+      - sourceId: src-s-006
+        locator:
+          book: 3
+        relationship: corroborates
+        confidence: confirmed
+  - id: F4-ACH-016
+    domain: achievement
+    kind: event
+    claim:
+      summary: Carl unlocks Extinction Event during the Floor 4 climax and receives a Platinum Asshole's Box.
+      detail: "concept: achievement-unlock | subject: Extinction Event | owner: carl | witness: party | triggeredBy: kill:killing every last Wall Monitor on Floor 4 with a single Nightmare Express attack | grantsReward: Platinum Asshole's Box (Platinum, 1x) | book: 3 | chapter: unstated | delivery: delivered-hud-notice | kind: achievement | severity: success | Triggered at Floor 4 climax and opened in Book 4, Chapter 2; verbatim AI notice sourced in Stage 1."
+    evidence:
+      - sourceId: src-s-136
+        locator:
+          book: 4
+          chapter: 2
+        relationship: supports
+        confidence: confirmed
+      - sourceId: src-s-006
+        locator:
+          book: 3
+        relationship: corroborates
+        confidence: confirmed
+  - id: F4-QST-001
+    domain: quest
+    kind: event
+    claim:
+      summary: The Royal Court receives the pass/fail quest Levi is on the Menu! in Book 3, Chapter 12.
+      detail: "concept: quest-accepted | subject: Levi is on the Menu! | owner: party | questScope: party | status: accepted | triggeredBy: floor-rule:boarding the Dismemberment Limited | grantsReward: Silver Quest Box (promised on completion); penalty:every crawler on the train turned into a Flesher on failure | book: 3 | chapter: 12 | delivery: delivered-hud-notice | kind: quest | severity: warning | Objective is to prevent engineer Levi the 7th from being devoured by Fleshers while on the train; verbatim AI notice sourced in Stage 1."
+    evidence:
+      - sourceId: src-s-050
+        locator:
+          book: 3
+          chapter: 12
+        relationship: supports
+        confidence: confirmed
+  - id: F4-QST-002
+    domain: quest
+    kind: event
+    claim:
+      summary: The Royal Court completes Levi is on the Menu! and earns a Silver Quest Box.
+      detail: "concept: quest-resolved | subject: Levi is on the Menu! | owner: party | questScope: party | status: completed | triggeredBy: kill:defeating War Mage Dismember and keeping Levi alive | grantsReward: Silver Quest Box (Silver, 1x) | book: 3 | chapter: 13 | delivery: delivered-hud-notice | kind: quest | severity: success | Completed in Book 3, Chapters 12-13 after Donut decapitates Dismember."
+    evidence:
+      - sourceId: src-s-050
+        locator:
+          book: 3
+        relationship: supports
+        confidence: confirmed
+      - sourceId: src-s-041
+        locator:
+          book: 3
+          chapter: 13
+        relationship: corroborates
+        confidence: confirmed
+    dependencies:
+      - F4-QST-001
+    unknowns:
+      - verbatim_notice_text_unrecorded
+  - id: F4-AWD-001
+    domain: inventory
+    kind: event
+    claim:
+      summary: "Katia Grim's accidental kill of #2 crawler Hekla in Book 3, Chapter 23 awards her a Gold Savage Box, 500,000 gold, and a Gold Player Killer Skull."
+      detail: "concept: award-causation | subject: Hekla Top-10 Bounty Kill | owner: katia | witness: carl | triggeredBy: kill:misfired Rush skill killing #2 Leaderboard crawler Hekla during the Vermillion Line Rescue | grantsReward: Gold Savage Box (Gold, 1x; yields Find Crawler skill), 500,000 gold bounty, Gold Player Killer Skull, Level 24 to 37 jump | book: 3 | chapter: 23 | delivery: non-carl-recipient | First Top-10 Leaderboard bounty kill of the season; also yields Desperado Pass Tattoo and belt by Chapter 25."
+    evidence:
+      - sourceId: src-s-084
+        locator:
+          book: 3
+          chapter: 23
+        relationship: supports
+        confidence: confirmed
+      - sourceId: src-s-157
+        locator:
+          book: 3
+          chapter: 23
+        relationship: corroborates
+        confidence: confirmed
+  - id: F4-TTL-001
+    domain: crawler
+    kind: state
+    claim:
+      summary: Princess Donut's status as Princess Donut of the Blood Sultanate is confirmed on Floor 4 as a persistent royal succession flag.
+      detail: "concept: title-grant | subject: Princess Donut of the Blood Sultanate | owner: donut | witness: carl | triggeredBy: other:wearing the Enchanted Crown of the Sepsis Whore on Floor 3 (persisted after crown crumbled and surfaced on Princess D'Nadia's Benefactor Box goggles) | grantsReward: Blood Sultanate line of succession flag | book: 3 | chapter: unstated | delivery: non-carl-recipient | Places Donut in the Blood Sultanate line of succession; additional stat buffs are unstated."
+    evidence:
+      - sourceId: src-s-037
+        locator:
+          book: 3
+        relationship: supports
+        confidence: confirmed
+      - sourceId: src-s-076
+        locator:
+          book: 3
+        relationship: corroborates
+        confidence: confirmed
+      - sourceId: src-s-034
+        locator:
+          book: 3
+        relationship: corroborates
+        confidence: confirmed
+  - id: F4-TTL-002
+    domain: crawler
+    kind: event
+    claim:
+      summary: Princess Donut receives a regular Player Killer Skull in Book 3, Chapter 8 for killing Ji-Hoon in self-defense.
+      detail: "concept: title-grant | subject: Player Killer Skull | owner: donut | witness: carl | triggeredBy: kill:killing Ji-Hoon in self-defense | grantsReward: Player Killer Skull nameplate indicator | book: 3 | chapter: 8 | delivery: non-carl-recipient | Nameplate kill-tally indicator; mechanical stat effects unstated."
+    evidence:
+      - sourceId: src-s-157
+        locator:
+          book: 3
+          chapter: 8
+        relationship: supports
+        confidence: confirmed
+      - sourceId: src-s-041
+        locator:
+          book: 3
+          chapter: 8
+        relationship: corroborates
+        confidence: confirmed
+  - id: F4-TTL-003
+    domain: crawler
+    kind: state
+    claim:
+      summary: Royal Court party titles (Grand Champion, Best in Dungeon; Royal Bodyguard; Royal Steed) carry over across Floor 4 as cosmetic-only labels.
+      detail: "concept: title-grant | subject: Royal Court Party Titles | owner: party | triggeredBy: other:assigned by Party Leader Donut via the Royal Court party menu | grantsReward: none (cosmetic only) | book: 3 | chapter: unstated | delivery: timeline-event-only-unestablished | Mordecai explicitly states party titles have no mechanical effect."
+    evidence:
+      - sourceId: src-s-073
+        locator:
+          book: 3
+        relationship: supports
+        confidence: confirmed
+      - sourceId: src-s-035
+        locator:
+          book: 3
+        relationship: corroborates
+        confidence: confirmed
+    unknowns:
+      - notification_delivery_unestablishedFloor 5

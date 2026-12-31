@@ -1,0 +1,119 @@
+schemaVersion: crawler-research/v1
+storyId: dcc
+floor: 7
+sources:
+  - id: src-s-017
+    kind: wiki
+    trust: corroborating
+    title: Leaderboard | Dungeon Crawler Carl Wiki
+    url: https://dungeon-crawler-carl.fandom.com/wiki/Leaderboard
+  - id: src-s-036
+    kind: wiki
+    trust: corroborating
+    title: Seventh Floor | Dungeon Crawler Carl Wiki
+    url: https://dungeon-crawler-carl.fandom.com/wiki/Seventh_Floor
+  - id: src-s-056
+    kind: wiki
+    trust: corroborating
+    title: Achievement | Dungeon Crawler Carl Wiki
+    url: https://dungeon-crawler-carl.fandom.com/wiki/Achievement
+  - id: src-s-059
+    kind: wiki
+    trust: corroborating
+    title: Fuck This Floor Achievement | Dungeon Crawler Carl Wiki
+    url: https://dungeon-crawler-carl.fandom.com/wiki/Fuck_This_Floor_Achievement
+  - id: src-s-061
+    kind: wiki
+    trust: corroborating
+    title: Pacifist Achievement | Dungeon Crawler Carl Wiki
+    url: https://dungeon-crawler-carl.fandom.com/wiki/Pacifist_Achievement
+  - id: src-s-064
+    kind: wiki
+    trust: corroborating
+    title: Here's Some Good Shit Because You're Gonna Need It Box | Dungeon Crawler Carl Wiki
+    url: https://dungeon-crawler-carl.fandom.com/wiki/Here%27s_Some_Good_Shit_Because_You%27re_Gonna_Need_It_Box
+  - id: src-s-067
+    kind: wiki
+    trust: corroborating
+    title: Carl/Floor 7 | Dungeon Crawler Carl Wiki
+    url: https://dungeon-crawler-carl.fandom.com/wiki/Carl/Floor_7
+claims:
+  - id: F7-AWD-001
+    domain: inventory
+    kind: event
+    claim:
+      summary: "Carl receives a Platinum Venison Box upon arriving on Floor 7 while ranked #3 on the Leaderboard."
+      detail: "concept: award-causation | subject: Floor 7 Arrival Top-10 Grant | owner: carl | witness: party | triggeredBy: floor-rule:entering Floor 7 while ranked #3 on the Top-10 Leaderboard (1,600,000-gold bounty) | grantsReward: Platinum Venison Box (Platinum, 1x) | book: 5 | chapter: unstated | delivery: delivered-hud-notice | kind: reward | severity: success | Linked achievement name unstated; occurred in Book 5 Epilogue."
+    evidence:
+      - sourceId: src-s-067
+        locator:
+          book: 5
+        relationship: supports
+        confidence: corroborated
+      - sourceId: src-s-017
+        locator:
+          book: 5
+        relationship: corroborates
+        confidence: corroborated
+    unknowns:
+      - verbatim_notice_text_unrecorded
+  - id: F7-ACH-001
+    domain: achievement
+    kind: event
+    claim:
+      summary: Carl, Donut, Katia, and all surviving Floor 7 crawlers unlock Fuck This Floor and each receives a Platinum Here's-Some-Good-Shit-Because-You're-Gonna-Need-It-Box.
+      detail: "concept: achievement-unlock | subject: Fuck This Floor | owner: all-crawlers | witness: party | triggeredBy: floor-rule:descending the stairs less than one hour after arriving on Floor 7 following Prepotente's ~10-minute collapse | grantsReward: Platinum Here's-Some-Good-Shit-Because-You're-Gonna-Need-It-Box (Platinum, 1x per recipient; contents excluded per Floor 7 upper cap) | book: 5 | chapter: unstated | delivery: delivered-hud-notice | kind: achievement | severity: success | Triggered in Book 5 Epilogue and opened post-descent; verbatim AI notice sourced in Stage 1."
+    evidence:
+      - sourceId: src-s-059
+        locator:
+          book: 5
+        relationship: supports
+        confidence: confirmed
+      - sourceId: src-s-036
+        locator:
+          book: 5
+        relationship: corroborates
+        confidence: confirmed
+      - sourceId: src-s-064
+        locator:
+          book: 5
+        relationship: corroborates
+        confidence: confirmed
+  - id: F7-ACH-002
+    domain: achievement
+    kind: event
+    claim:
+      summary: Carl, Donut, Katia, and all surviving Floor 7 crawlers unlock Pacifist and each receives a Gold Pacifist's Box.
+      detail: "concept: achievement-unlock | subject: Pacifist | owner: all-crawlers | witness: party | triggeredBy: floor-rule:surviving all of Floor 7 without hurting a single mob due to Prepotente's ~10-minute collapse | grantsReward: Gold Pacifist's Box (Gold, 1x per recipient) | book: 5 | chapter: unstated | delivery: delivered-hud-notice | kind: achievement | severity: success | Triggered in Book 5 Epilogue and delivered/opened post-descent; verbatim AI notice sourced in Stage 1."
+    evidence:
+      - sourceId: src-s-061
+        locator:
+          book: 5
+        relationship: supports
+        confidence: confirmed
+      - sourceId: src-s-036
+        locator:
+          book: 5
+        relationship: corroborates
+        confidence: confirmed
+  - id: F7-ACH-003
+    domain: achievement
+    kind: observation
+    claim:
+      summary: Collective Bargaining appears as a Table of Contents entry under Floor 7 on the Achievement wiki page without corroborating details.
+      detail: "concept: achievement-unlock | subject: Collective Bargaining | owner: other:unstated | triggeredBy: unstated | grantsReward: unstated | book: 5 | chapter: unstated | delivery: timeline-event-only-unestablished | Listed at 4.7.3 in Achievement TOC but omitted from Seventh_Floor and Category:Floor_7."
+    evidence:
+      - sourceId: src-s-056
+        locator:
+          book: 5
+        relationship: supports
+        confidence: candidate
+        note: TOC entry only; absent from Seventh_Floor which states only two achievements were awarded on Floor 7.
+      - sourceId: src-s-036
+        locator:
+          book: 5
+        relationship: contradicts
+        confidence: candidate
+        note: Seventh_Floor explicitly states only Fuck This Floor and Pacifist were awarded on Floor 7.
+    unknowns:
+      - notification_delivery_unestablished

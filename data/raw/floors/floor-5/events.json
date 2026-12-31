@@ -126,6 +126,44 @@
     ]
   },
   {
+    "id": "evt-f5-f5-qst-001",
+    "type": "QuestUpdated",
+    "questId": "quest-bubble-543-quadrant-conquest",
+    "title": "Bubble 543 Quadrant Conquest",
+    "urgency": "STANDARD",
+    "status": "active",
+    "rewards": "unstated (unlocks bubble dome and stairwells upon conquering all four castles)",
+    "position": {
+      "floor": 5,
+      "book": 4,
+      "chapter": 1
+    },
+    "summary": "The Bubble 543 Quadrant Conquest 4-stage tracker begins at Stage 1 upon Floor 5 arrival in Book 4, Chapter 1.",
+    "evidence": [
+      {
+        "sourceId": "src-fandom-fifth-floor-f5",
+        "confidence": "corroborated",
+        "locator": {
+          "book": 4
+        }
+      },
+      {
+        "sourceId": "src-fandom-bk4-summaries-p355-f5",
+        "confidence": "corroborated",
+        "locator": {
+          "book": 4,
+          "chapter": 1
+        }
+      }
+    ],
+    "notificationDelivery": {
+      "delivered": true,
+      "kind": "quest",
+      "severity": "info",
+      "title": "Quest Started: Bubble 543 Quadrant Conquest"
+    }
+  },
+  {
     "id": "evt-f5-crafting-surefire",
     "type": "NarrativeEvent",
     "kind": "other",
@@ -201,6 +239,197 @@
     ]
   },
   {
+    "id": "evt-f5-f5-ach-002",
+    "type": "AchievementUnlocked",
+    "achievementId": "achievement-f5-total-utter-failure",
+    "position": {
+      "floor": 5,
+      "book": 4,
+      "chapter": 6
+    },
+    "summary": "Carl unlocks Total, Utter Failure in Book 4, Chapter 6 after failing Free Wynne from His Bondage in under five minutes.",
+    "evidence": [
+      {
+        "sourceId": "src-fandom-fifth-floor-f5",
+        "confidence": "confirmed",
+        "locator": {
+          "book": 4
+        }
+      },
+      {
+        "sourceId": "src-s-103",
+        "confidence": "confirmed",
+        "locator": {
+          "book": 4,
+          "chapter": 6
+        }
+      }
+    ],
+    "notificationDelivery": {
+      "delivered": true,
+      "kind": "achievement",
+      "severity": "warning",
+      "title": "Achievement Unlocked: Total, Utter Failure"
+    }
+  },
+  {
+    "id": "evt-f5-f5-ach-003",
+    "type": "NarrativeEvent",
+    "kind": "other",
+    "position": {
+      "floor": 5,
+      "book": 4,
+      "chapter": 6
+    },
+    "summary": "Crawler Low Thi unlocks CockBlock in Book 4, Chapter 6 by spearing Wynne.",
+    "evidence": [
+      {
+        "sourceId": "src-s-103",
+        "confidence": "corroborated",
+        "locator": {
+          "book": 4,
+          "chapter": 6
+        }
+      }
+    ]
+  },
+  {
+    "id": "evt-f5-f5-qst-006",
+    "type": "QuestUpdated",
+    "questId": "quest-stay-out-of-city-hall",
+    "title": "Stay Out of City Hall",
+    "urgency": "STANDARD",
+    "status": "active",
+    "rewards": "Silver Quest Box (promised on completion)",
+    "position": {
+      "floor": 5,
+      "book": 4
+    },
+    "summary": "Carl accepts the personal quest Stay Out of City Hall on Floor 5.",
+    "evidence": [
+      {
+        "sourceId": "src-s-099",
+        "confidence": "confirmed",
+        "locator": {
+          "book": 4
+        }
+      }
+    ],
+    "notificationDelivery": {
+      "delivered": true,
+      "kind": "quest",
+      "severity": "info",
+      "title": "Quest Started: Stay Out of City Hall"
+    }
+  },
+  {
+    "id": "evt-f5-f5-qst-007",
+    "type": "QuestUpdated",
+    "questId": "quest-stay-out-of-city-hall",
+    "title": "Stay Out of City Hall",
+    "urgency": "COMPLETED",
+    "status": "completed",
+    "rewards": "Silver Quest Box (Silver, 1x)",
+    "position": {
+      "floor": 5,
+      "book": 4,
+      "chapter": 6
+    },
+    "summary": "Carl completes Stay Out of City Hall in Book 4, Chapter 6 and earns a Silver Quest Box.",
+    "evidence": [
+      {
+        "sourceId": "src-s-099",
+        "confidence": "corroborated",
+        "locator": {
+          "book": 4
+        }
+      },
+      {
+        "sourceId": "src-s-103",
+        "confidence": "corroborated",
+        "locator": {
+          "book": 4,
+          "chapter": 6
+        }
+      }
+    ],
+    "notificationDelivery": {
+      "delivered": true,
+      "kind": "quest",
+      "severity": "success",
+      "title": "Quest Completed: Stay Out of City Hall"
+    }
+  },
+  {
+    "id": "evt-f5-f5-qst-008",
+    "type": "QuestUpdated",
+    "questId": "quest-free-wynne-from-his-bondage",
+    "title": "Free Wynne from His Bondage",
+    "urgency": "STANDARD",
+    "status": "active",
+    "rewards": "Silver Quest Box (promised on completion)",
+    "position": {
+      "floor": 5,
+      "book": 4,
+      "chapter": 6
+    },
+    "summary": "Carl accepts Free Wynne from His Bondage in Book 4, Chapter 6 upon finding Wynne chained in the basement.",
+    "evidence": [
+      {
+        "sourceId": "src-s-100",
+        "confidence": "confirmed",
+        "locator": {
+          "book": 4,
+          "chapter": 6
+        }
+      }
+    ],
+    "notificationDelivery": {
+      "delivered": true,
+      "kind": "quest",
+      "severity": "info",
+      "title": "Quest Started: Free Wynne from His Bondage"
+    }
+  },
+  {
+    "id": "evt-f5-f5-qst-009",
+    "type": "QuestUpdated",
+    "questId": "quest-free-wynne-from-his-bondage",
+    "title": "Free Wynne from His Bondage",
+    "urgency": "URGENT",
+    "status": "failed",
+    "rewards": "none (triggers Total, Utter Failure for Carl and CockBlock for Low Thi)",
+    "position": {
+      "floor": 5,
+      "book": 4,
+      "chapter": 6
+    },
+    "summary": "Carl fails Free Wynne from His Bondage in Book 4, Chapter 6 less than five minutes after receiving it when Low Thi kills Wynne.",
+    "evidence": [
+      {
+        "sourceId": "src-s-103",
+        "confidence": "confirmed",
+        "locator": {
+          "book": 4,
+          "chapter": 6
+        }
+      },
+      {
+        "sourceId": "src-fandom-fifth-floor-f5",
+        "confidence": "confirmed",
+        "locator": {
+          "book": 4
+        }
+      }
+    ],
+    "notificationDelivery": {
+      "delivered": true,
+      "kind": "quest",
+      "severity": "warning",
+      "title": "Quest Failed: Free Wynne from His Bondage"
+    }
+  },
+  {
     "id": "evt-f5-spine-001",
     "type": "NarrativeEvent",
     "kind": "other",
@@ -268,6 +497,43 @@
     }
   },
   {
+    "id": "evt-f5-f5-qst-002",
+    "type": "QuestUpdated",
+    "questId": "quest-bubble-543-quadrant-conquest",
+    "title": "Bubble 543 Quadrant Conquest",
+    "urgency": "STANDARD",
+    "status": "active",
+    "position": {
+      "floor": 5,
+      "book": 4,
+      "chapter": 9
+    },
+    "summary": "Bubble 543 Quadrant Conquest updates to Stage 2 in Book 4, Chapter 9 after Chris liberates the Water Quadrant.",
+    "evidence": [
+      {
+        "sourceId": "src-fandom-fifth-floor-f5",
+        "confidence": "confirmed",
+        "locator": {
+          "book": 4
+        }
+      },
+      {
+        "sourceId": "src-fandom-bk4-summaries-p355-f5",
+        "confidence": "confirmed",
+        "locator": {
+          "book": 4,
+          "chapter": 9
+        }
+      }
+    ],
+    "notificationDelivery": {
+      "delivered": true,
+      "kind": "quest",
+      "severity": "info",
+      "title": "Quest Updated: Bubble 543 Quadrant Conquest"
+    }
+  },
+  {
     "id": "evt-f5-rule-emberus-worship",
     "type": "NarrativeEvent",
     "kind": "rule-changed",
@@ -328,6 +594,75 @@
     ]
   },
   {
+    "id": "evt-f5-f5-qst-010",
+    "type": "QuestUpdated",
+    "questId": "quest-squeeze-out-the-juice-box",
+    "title": "Squeeze out the Juice Box",
+    "urgency": "STANDARD",
+    "status": "active",
+    "rewards": "Platinum Quest Box and permanent +50% Charisma bonus with Changelings (promised on completion)",
+    "position": {
+      "floor": 5,
+      "book": 4,
+      "chapter": 10
+    },
+    "summary": "The Royal Court and Air Quadrant crawlers receive Squeeze out the Juice Box in Book 4, Chapter 10.",
+    "evidence": [
+      {
+        "sourceId": "src-s-097",
+        "confidence": "confirmed",
+        "locator": {
+          "book": 4,
+          "chapter": 10
+        }
+      }
+    ],
+    "notificationDelivery": {
+      "delivered": true,
+      "kind": "quest",
+      "severity": "warning",
+      "title": "Quest Started: Squeeze out the Juice Box"
+    }
+  },
+  {
+    "id": "evt-f5-f5-qst-011",
+    "type": "QuestUpdated",
+    "questId": "quest-squeeze-out-the-juice-box",
+    "title": "Squeeze out the Juice Box",
+    "urgency": "COMPLETED",
+    "status": "completed",
+    "rewards": "Platinum Quest Box (Platinum, 1x) and permanent +50% Charisma bonus with Changelings for Air Quadrant crawlers",
+    "position": {
+      "floor": 5,
+      "book": 4,
+      "chapter": 12
+    },
+    "summary": "The Royal Court completes Squeeze out the Juice Box in Book 4, Chapter 12, earning a Platinum Quest Box and a permanent +50% Charisma bonus with Changelings.",
+    "evidence": [
+      {
+        "sourceId": "src-s-097",
+        "confidence": "confirmed",
+        "locator": {
+          "book": 4,
+          "chapter": 12
+        }
+      },
+      {
+        "sourceId": "src-fandom-juice-box-p355-f5",
+        "confidence": "confirmed",
+        "locator": {
+          "book": 4
+        }
+      }
+    ],
+    "notificationDelivery": {
+      "delivered": true,
+      "kind": "quest",
+      "severity": "success",
+      "title": "Quest Completed: Squeeze out the Juice Box"
+    }
+  },
+  {
     "id": "evt-f5-crafting-coffee-shop-author-kit",
     "type": "NarrativeEvent",
     "kind": "other",
@@ -355,6 +690,47 @@
         }
       }
     ]
+  },
+  {
+    "id": "evt-f5-f5-ach-005",
+    "type": "AchievementUnlocked",
+    "achievementId": "achievement-f5-you-re-the-reason-why-daddy-drinks",
+    "position": {
+      "floor": 5,
+      "book": 4,
+      "chapter": 13
+    },
+    "summary": "Carl unlocks You're the Reason Why Daddy Drinks! in Book 4, Chapter 13 and receives a Gold Makeup Sex is the Best Sex Box.",
+    "evidence": [
+      {
+        "sourceId": "src-s-056",
+        "confidence": "confirmed",
+        "locator": {
+          "book": 4
+        }
+      },
+      {
+        "sourceId": "src-fandom-bk4-summaries-p355-f5",
+        "confidence": "confirmed",
+        "locator": {
+          "book": 4,
+          "chapter": 13
+        }
+      },
+      {
+        "sourceId": "src-s-030",
+        "confidence": "confirmed",
+        "locator": {
+          "book": 4
+        }
+      }
+    ],
+    "notificationDelivery": {
+      "delivered": true,
+      "kind": "achievement",
+      "severity": "success",
+      "title": "Achievement Unlocked: You're the Reason Why Daddy Drinks!"
+    }
   },
   {
     "id": "evt-f5-spine-002",
@@ -397,6 +773,43 @@
         }
       }
     ]
+  },
+  {
+    "id": "evt-f5-f5-qst-003",
+    "type": "QuestUpdated",
+    "questId": "quest-bubble-543-quadrant-conquest",
+    "title": "Bubble 543 Quadrant Conquest",
+    "urgency": "STANDARD",
+    "status": "active",
+    "position": {
+      "floor": 5,
+      "book": 4,
+      "chapter": 16
+    },
+    "summary": "Bubble 543 Quadrant Conquest updates to Stage 3 in Book 4, Chapter 16 after Carl and Donut liberate the Air Quadrant.",
+    "evidence": [
+      {
+        "sourceId": "src-fandom-fifth-floor-f5",
+        "confidence": "confirmed",
+        "locator": {
+          "book": 4
+        }
+      },
+      {
+        "sourceId": "src-fandom-bk4-summaries-p355-f5",
+        "confidence": "confirmed",
+        "locator": {
+          "book": 4,
+          "chapter": 16
+        }
+      }
+    ],
+    "notificationDelivery": {
+      "delivered": true,
+      "kind": "quest",
+      "severity": "info",
+      "title": "Quest Updated: Bubble 543 Quadrant Conquest"
+    }
   },
   {
     "id": "evt-f5-crafting-robot-donut-trap",
@@ -488,6 +901,43 @@
       "kind": "system",
       "severity": "info",
       "title": "Carl recovers the crystallized Lika doll head in Ghazi's castle in Book 4, Chapter 21."
+    }
+  },
+  {
+    "id": "evt-f5-f5-qst-004",
+    "type": "QuestUpdated",
+    "questId": "quest-bubble-543-quadrant-conquest",
+    "title": "Bubble 543 Quadrant Conquest",
+    "urgency": "STANDARD",
+    "status": "active",
+    "position": {
+      "floor": 5,
+      "book": 4,
+      "chapter": 22
+    },
+    "summary": "Bubble 543 Quadrant Conquest updates to Stage 4 in Book 4, Chapter 22 after the Land Quadrant is conquered.",
+    "evidence": [
+      {
+        "sourceId": "src-fandom-fifth-floor-f5",
+        "confidence": "confirmed",
+        "locator": {
+          "book": 4
+        }
+      },
+      {
+        "sourceId": "src-fandom-bk4-summaries-p355-f5",
+        "confidence": "confirmed",
+        "locator": {
+          "book": 4,
+          "chapter": 22
+        }
+      }
+    ],
+    "notificationDelivery": {
+      "delivered": true,
+      "kind": "quest",
+      "severity": "info",
+      "title": "Quest Updated: Bubble 543 Quadrant Conquest"
     }
   },
   {
@@ -583,6 +1033,107 @@
     ]
   },
   {
+    "id": "evt-f5-f5-qst-012",
+    "type": "QuestUpdated",
+    "questId": "quest-the-gate-of-the-feral-gods",
+    "title": "The Gate of the Feral Gods",
+    "urgency": "STANDARD",
+    "status": "active",
+    "rewards": "assembled Gate of the Feral Gods artifact",
+    "position": {
+      "floor": 5,
+      "book": 4
+    },
+    "summary": "The Royal Court accepts The Gate of the Feral Gods quest on Floor 5 to collect all three artifact pieces.",
+    "evidence": [
+      {
+        "sourceId": "src-fandom-gate-quest-f5",
+        "confidence": "confirmed",
+        "locator": {
+          "book": 4
+        }
+      }
+    ],
+    "notificationDelivery": {
+      "delivered": true,
+      "kind": "quest",
+      "severity": "info",
+      "title": "Quest Started: The Gate of the Feral Gods"
+    }
+  },
+  {
+    "id": "evt-f5-f5-qst-013",
+    "type": "QuestUpdated",
+    "questId": "quest-the-gate-of-the-feral-gods",
+    "title": "The Gate of the Feral Gods",
+    "urgency": "COMPLETED",
+    "status": "completed",
+    "rewards": "Gate of the Feral Gods artifact (no Quest Box listed)",
+    "position": {
+      "floor": 5,
+      "book": 4,
+      "chapter": 26
+    },
+    "summary": "The Royal Court completes The Gate of the Feral Gods in Book 4, Chapters 26-27 by collecting and assembling all three pieces.",
+    "evidence": [
+      {
+        "sourceId": "src-fandom-gate-quest-f5",
+        "confidence": "confirmed",
+        "locator": {
+          "book": 4
+        }
+      },
+      {
+        "sourceId": "src-fandom-bk4-summaries-p355-f5",
+        "confidence": "confirmed",
+        "locator": {
+          "book": 4,
+          "chapter": 26
+        }
+      }
+    ],
+    "notificationDelivery": {
+      "delivered": true,
+      "kind": "quest",
+      "severity": "success",
+      "title": "Quest Completed: The Gate of the Feral Gods"
+    }
+  },
+  {
+    "id": "evt-f5-f5-ach-009",
+    "type": "AchievementUnlocked",
+    "achievementId": "achievement-f5-who-let-the-gods-out",
+    "position": {
+      "floor": 5,
+      "book": 4,
+      "chapter": 27
+    },
+    "summary": "Carl unlocks Who Let the Gods Out? on Floor 5 for allowing a feral god to enter the current realm (exact chapter disputed between Ch. 24 and Ch. 27).",
+    "evidence": [
+      {
+        "sourceId": "src-s-056",
+        "confidence": "confirmed",
+        "locator": {
+          "book": 4
+        }
+      },
+      {
+        "sourceId": "src-fandom-bk4-summaries-p355-f5",
+        "confidence": "disputed",
+        "locator": {
+          "book": 4,
+          "chapter": 27
+        }
+      }
+    ],
+    "notificationDelivery": {
+      "delivered": true,
+      "kind": "achievement",
+      "severity": "warning",
+      "title": "Achievement Unlocked: Who Let the Gods Out?"
+    }
+  },
+  {
     "id": "evt-f5-samantha-hired-trainer",
     "type": "NarrativeEvent",
     "kind": "party-changed",
@@ -653,6 +1204,164 @@
     ]
   },
   {
+    "id": "evt-f5-f5-ach-011",
+    "type": "AchievementUnlocked",
+    "achievementId": "achievement-f5-fight-the-power-x7",
+    "position": {
+      "floor": 5,
+      "book": 4,
+      "chapter": 28
+    },
+    "summary": "Carl unlocks Fight the Power! seven times simultaneously in Book 4, Chapter 28 and receives seven Silver Summary Judgement Boxes.",
+    "evidence": [
+      {
+        "sourceId": "src-s-056",
+        "confidence": "confirmed",
+        "locator": {
+          "book": 4
+        }
+      },
+      {
+        "sourceId": "src-fandom-bk4-summaries-p355-f5",
+        "confidence": "confirmed",
+        "locator": {
+          "book": 4,
+          "chapter": 28
+        }
+      }
+    ],
+    "notificationDelivery": {
+      "delivered": true,
+      "kind": "achievement",
+      "severity": "success",
+      "title": "Achievement Unlocked: Fight the Power! (x7)"
+    }
+  },
+  {
+    "id": "evt-f5-f5-qst-014",
+    "type": "QuestUpdated",
+    "questId": "quest-where-the-red-god-glows",
+    "title": "Where the Red God Glows",
+    "urgency": "STANDARD",
+    "status": "active",
+    "rewards": "chains into The Dumber of the Flunkies; penalty:Emberus turns Bubble 543 into a kiln on failure",
+    "position": {
+      "floor": 5,
+      "book": 4,
+      "chapter": 29
+    },
+    "summary": "Mandatory Group Quest Where the Red God Glows is issued to all Bubble 543 crawlers in Book 4, Chapter 29 with the Royal Court as Host.",
+    "evidence": [
+      {
+        "sourceId": "src-s-107",
+        "confidence": "confirmed",
+        "locator": {
+          "book": 4,
+          "chapter": 29
+        }
+      }
+    ],
+    "notificationDelivery": {
+      "delivered": true,
+      "kind": "quest",
+      "severity": "warning",
+      "title": "Quest Started: Where the Red God Glows"
+    }
+  },
+  {
+    "id": "evt-f5-f5-qst-015",
+    "type": "QuestUpdated",
+    "questId": "quest-where-the-red-god-glows",
+    "title": "Where the Red God Glows",
+    "urgency": "COMPLETED",
+    "status": "completed",
+    "rewards": "none (triggers The Dumber of the Flunkies)",
+    "position": {
+      "floor": 5,
+      "book": 4,
+      "chapter": 30
+    },
+    "summary": "Bubble 543 crawlers complete Where the Red God Glows in Book 4, Chapter 30, immediately triggering The Dumber of the Flunkies.",
+    "evidence": [
+      {
+        "sourceId": "src-s-107",
+        "confidence": "confirmed",
+        "locator": {
+          "book": 4,
+          "chapter": 30
+        }
+      }
+    ],
+    "notificationDelivery": {
+      "delivered": true,
+      "kind": "quest",
+      "severity": "success",
+      "title": "Quest Completed: Where the Red God Glows"
+    }
+  },
+  {
+    "id": "evt-f5-f5-qst-016",
+    "type": "QuestUpdated",
+    "questId": "quest-the-dumber-of-the-flunkies",
+    "title": "The Dumber of the Flunkies",
+    "urgency": "STANDARD",
+    "status": "active",
+    "rewards": "Platinum Quest Box (promised on completion); penalty:each participant smote by Emberus regardless of floor on failure",
+    "position": {
+      "floor": 5,
+      "book": 4,
+      "chapter": 30
+    },
+    "summary": "Mandatory Group Quest The Dumber of the Flunkies is issued in Book 4, Chapter 30 to Bubble 543 survivors and Bubble 18 crawlers.",
+    "evidence": [
+      {
+        "sourceId": "src-s-108",
+        "confidence": "confirmed",
+        "locator": {
+          "book": 4,
+          "chapter": 30
+        }
+      }
+    ],
+    "notificationDelivery": {
+      "delivered": true,
+      "kind": "quest",
+      "severity": "warning",
+      "title": "Quest Started: The Dumber of the Flunkies"
+    }
+  },
+  {
+    "id": "evt-f5-f5-qst-018",
+    "type": "QuestUpdated",
+    "questId": "quest-get-orthrus",
+    "title": "Get Orthrus",
+    "urgency": "URGENT",
+    "status": "active",
+    "rewards": "1,000,000 gold, 5x Level-Up Potions, pet monkey Jimbo (promised to killer)",
+    "position": {
+      "floor": 5,
+      "book": 4,
+      "chapter": 30
+    },
+    "summary": "World Quest Get Orthrus is issued to all Floor 5 crawlers in Book 4, Chapter 30 to kill Orthrus before he reunites with Emberus.",
+    "evidence": [
+      {
+        "sourceId": "src-s-119",
+        "confidence": "confirmed",
+        "locator": {
+          "book": 4,
+          "chapter": 30
+        }
+      }
+    ],
+    "notificationDelivery": {
+      "delivered": true,
+      "kind": "quest",
+      "severity": "warning",
+      "title": "Quest Started: Get Orthrus"
+    }
+  },
+  {
     "id": "evt-f5-skill-carl-emberus-worship",
     "type": "SkillGranted",
     "skillId": "skill-emberus-worship",
@@ -702,6 +1411,76 @@
     ]
   },
   {
+    "id": "evt-f5-f5-qst-017",
+    "type": "QuestUpdated",
+    "questId": "quest-the-dumber-of-the-flunkies",
+    "title": "The Dumber of the Flunkies",
+    "urgency": "COMPLETED",
+    "status": "completed",
+    "rewards": "Platinum Quest Box (Platinum, 1x per participant)",
+    "position": {
+      "floor": 5,
+      "book": 4,
+      "chapter": 31
+    },
+    "summary": "Participants complete The Dumber of the Flunkies in Book 4, Chapter 31 and each receives a Platinum Quest Box.",
+    "evidence": [
+      {
+        "sourceId": "src-s-108",
+        "confidence": "confirmed",
+        "locator": {
+          "book": 4,
+          "chapter": 31
+        }
+      },
+      {
+        "sourceId": "src-s-110",
+        "confidence": "confirmed",
+        "locator": {
+          "book": 4,
+          "chapter": 31
+        }
+      }
+    ],
+    "notificationDelivery": {
+      "delivered": true,
+      "kind": "quest",
+      "severity": "success",
+      "title": "Quest Completed: The Dumber of the Flunkies"
+    }
+  },
+  {
+    "id": "evt-f5-f5-qst-019",
+    "type": "QuestUpdated",
+    "questId": "quest-get-orthrus",
+    "title": "Get Orthrus",
+    "urgency": "URGENT",
+    "status": "failed",
+    "rewards": "penalty:all Floor 5 safe rooms serve only monkey soup and saltine crackers for the remainder of the floor",
+    "position": {
+      "floor": 5,
+      "book": 4,
+      "chapter": 31
+    },
+    "summary": "All Floor 5 crawlers fail Get Orthrus in Book 4, Chapter 31, restricting Floor 5 safe rooms to monkey soup and saltine crackers.",
+    "evidence": [
+      {
+        "sourceId": "src-s-119",
+        "confidence": "confirmed",
+        "locator": {
+          "book": 4,
+          "chapter": 31
+        }
+      }
+    ],
+    "notificationDelivery": {
+      "delivered": true,
+      "kind": "quest",
+      "severity": "warning",
+      "title": "Quest Failed: Get Orthrus"
+    }
+  },
+  {
     "id": "evt-f5-spine-004",
     "type": "NarrativeEvent",
     "kind": "encounter-resolved",
@@ -734,6 +1513,118 @@
         }
       }
     ]
+  },
+  {
+    "id": "evt-f5-f5-qst-020",
+    "type": "QuestUpdated",
+    "questId": "quest-find-out-who-killed-my-son",
+    "title": "Find Out Who Killed My Son",
+    "urgency": "URGENT",
+    "status": "active",
+    "rewards": "unstated (depends on culprit); penalty:smite if attempting to exit Floor 18 before completion",
+    "position": {
+      "floor": 5,
+      "book": 4,
+      "chapter": 32
+    },
+    "summary": "Emberus issues the Deity Quest Find Out Who Killed My Son to Carl in Book 4, Chapter 32.",
+    "evidence": [
+      {
+        "sourceId": "src-s-118",
+        "confidence": "confirmed",
+        "locator": {
+          "book": 4,
+          "chapter": 32
+        }
+      },
+      {
+        "sourceId": "src-s-002",
+        "confidence": "confirmed",
+        "locator": {
+          "book": 4,
+          "chapter": 32
+        }
+      }
+    ],
+    "notificationDelivery": {
+      "delivered": true,
+      "kind": "quest",
+      "severity": "warning",
+      "title": "Quest Started: Find Out Who Killed My Son"
+    }
+  },
+  {
+    "id": "evt-f5-f5-qst-021",
+    "type": "QuestUpdated",
+    "questId": "quest-kill-hellik",
+    "title": "Kill Hellik",
+    "urgency": "URGENT",
+    "status": "active",
+    "rewards": "Celestial God Box (promised on completion); penalty:smite if Hellik still lives when Carl reaches Floor 12",
+    "position": {
+      "floor": 5,
+      "book": 4,
+      "chapter": 32
+    },
+    "summary": "Emberus issues the Deity Quest Kill Hellik to Carl in Book 4, Chapter 32, promising a Celestial God Box.",
+    "evidence": [
+      {
+        "sourceId": "src-s-109",
+        "confidence": "confirmed",
+        "locator": {
+          "book": 4,
+          "chapter": 32
+        }
+      },
+      {
+        "sourceId": "src-s-002",
+        "confidence": "confirmed",
+        "locator": {
+          "book": 4,
+          "chapter": 32
+        }
+      }
+    ],
+    "notificationDelivery": {
+      "delivered": true,
+      "kind": "quest",
+      "severity": "warning",
+      "title": "Quest Started: Kill Hellik"
+    }
+  },
+  {
+    "id": "evt-f5-f5-ttl-001",
+    "type": "NarrativeEvent",
+    "kind": "other",
+    "position": {
+      "floor": 5,
+      "book": 4,
+      "chapter": 32
+    },
+    "summary": "Carl gains Adherent of Emberus deity worship status in Book 4, Chapter 32.",
+    "evidence": [
+      {
+        "sourceId": "src-s-109",
+        "confidence": "confirmed",
+        "locator": {
+          "book": 4,
+          "chapter": 32
+        }
+      },
+      {
+        "sourceId": "src-s-127",
+        "confidence": "confirmed",
+        "locator": {
+          "book": 4
+        }
+      }
+    ],
+    "notificationDelivery": {
+      "delivered": true,
+      "kind": "progression",
+      "severity": "info",
+      "title": "Adherent of Emberus"
+    }
   },
   {
     "id": "evt-f5-final-crystal",
@@ -829,6 +1720,387 @@
         }
       }
     ]
+  },
+  {
+    "id": "evt-f5-f5-ach-001",
+    "type": "AchievementUnlocked",
+    "achievementId": "achievement-f5-the-quarry-sees-another-spring",
+    "position": {
+      "floor": 5,
+      "book": 4
+    },
+    "summary": "Carl unlocks The Quarry Sees Another Spring upon entering Floor 5 while ranked Top 10, receiving a Gold Venison Box and a permanent x2 bounty modifier.",
+    "evidence": [
+      {
+        "sourceId": "src-s-138",
+        "confidence": "confirmed",
+        "locator": {
+          "book": 4
+        }
+      },
+      {
+        "sourceId": "src-fandom-carl-f5",
+        "confidence": "confirmed",
+        "locator": {
+          "book": 4
+        }
+      }
+    ],
+    "notificationDelivery": {
+      "delivered": true,
+      "kind": "achievement",
+      "severity": "success",
+      "title": "Achievement Unlocked: The Quarry Sees Another Spring"
+    }
+  },
+  {
+    "id": "evt-f5-f5-ach-004",
+    "type": "AchievementUnlocked",
+    "achievementId": "achievement-f5-cannonball",
+    "position": {
+      "floor": 5,
+      "book": 4
+    },
+    "summary": "Carl unlocks Cannonball! on Floor 5 and receives a Silver Skydiver's Box.",
+    "evidence": [
+      {
+        "sourceId": "src-s-056",
+        "confidence": "confirmed",
+        "locator": {
+          "book": 4
+        }
+      },
+      {
+        "sourceId": "src-fandom-fifth-floor-f5",
+        "confidence": "confirmed",
+        "locator": {
+          "book": 4
+        }
+      }
+    ],
+    "notificationDelivery": {
+      "delivered": true,
+      "kind": "achievement",
+      "severity": "success",
+      "title": "Achievement Unlocked: Cannonball!"
+    }
+  },
+  {
+    "id": "evt-f5-f5-ach-006",
+    "type": "AchievementUnlocked",
+    "achievementId": "achievement-f5-wild-goose-chase",
+    "position": {
+      "floor": 5,
+      "book": 4
+    },
+    "summary": "Carl unlocks Wild Goose Chase! on Floor 5 for mistaking lemonade for an important potion.",
+    "evidence": [
+      {
+        "sourceId": "src-s-056",
+        "confidence": "confirmed",
+        "locator": {
+          "book": 4
+        }
+      },
+      {
+        "sourceId": "src-fandom-fifth-floor-f5",
+        "confidence": "confirmed",
+        "locator": {
+          "book": 4
+        }
+      }
+    ],
+    "notificationDelivery": {
+      "delivered": true,
+      "kind": "achievement",
+      "severity": "info",
+      "title": "Achievement Unlocked: Wild Goose Chase!"
+    }
+  },
+  {
+    "id": "evt-f5-f5-ach-007",
+    "type": "AchievementUnlocked",
+    "achievementId": "achievement-f5-milquetoast",
+    "position": {
+      "floor": 5,
+      "book": 4
+    },
+    "summary": "Carl unlocks Milquetoast on Floor 5 and receives a Silver Pacifist's Box.",
+    "evidence": [
+      {
+        "sourceId": "src-s-056",
+        "confidence": "confirmed",
+        "locator": {
+          "book": 4
+        }
+      },
+      {
+        "sourceId": "src-fandom-fifth-floor-f5",
+        "confidence": "confirmed",
+        "locator": {
+          "book": 4
+        }
+      }
+    ],
+    "notificationDelivery": {
+      "delivered": true,
+      "kind": "achievement",
+      "severity": "success",
+      "title": "Achievement Unlocked: Milquetoast"
+    }
+  },
+  {
+    "id": "evt-f5-f5-ach-008",
+    "type": "AchievementUnlocked",
+    "achievementId": "achievement-f5-i-was-in-the-pool",
+    "position": {
+      "floor": 5,
+      "book": 4
+    },
+    "summary": "Carl unlocks I was in the Pool! on Floor 5 and receives a Bronze I'm Wet Box.",
+    "evidence": [
+      {
+        "sourceId": "src-s-056",
+        "confidence": "confirmed",
+        "locator": {
+          "book": 4
+        }
+      },
+      {
+        "sourceId": "src-fandom-fifth-floor-f5",
+        "confidence": "confirmed",
+        "locator": {
+          "book": 4
+        }
+      }
+    ],
+    "notificationDelivery": {
+      "delivered": true,
+      "kind": "achievement",
+      "severity": "success",
+      "title": "Achievement Unlocked: I was in the Pool!"
+    }
+  },
+  {
+    "id": "evt-f5-f5-ach-010",
+    "type": "AchievementUnlocked",
+    "achievementId": "achievement-f5-rock-bottom",
+    "position": {
+      "floor": 5,
+      "book": 4
+    },
+    "summary": "Carl unlocks Rock Bottom on Floor 5 and receives a Gold I'm Wet Box.",
+    "evidence": [
+      {
+        "sourceId": "src-s-056",
+        "confidence": "confirmed",
+        "locator": {
+          "book": 4
+        }
+      },
+      {
+        "sourceId": "src-fandom-fifth-floor-f5",
+        "confidence": "confirmed",
+        "locator": {
+          "book": 4
+        }
+      }
+    ],
+    "notificationDelivery": {
+      "delivered": true,
+      "kind": "achievement",
+      "severity": "success",
+      "title": "Achievement Unlocked: Rock Bottom"
+    }
+  },
+  {
+    "id": "evt-f5-f5-ach-012",
+    "type": "AchievementUnlocked",
+    "achievementId": "achievement-f5-janet-jackson-s-nipple",
+    "position": {
+      "floor": 5,
+      "book": 4
+    },
+    "summary": "Carl unlocks Janet Jackson's Nipple on Floor 5 and receives a Platinum Fan Box.",
+    "evidence": [
+      {
+        "sourceId": "src-fandom-fifth-floor-f5",
+        "confidence": "confirmed",
+        "locator": {
+          "book": 4
+        }
+      },
+      {
+        "sourceId": "src-s-030",
+        "confidence": "confirmed",
+        "locator": {
+          "book": 4
+        }
+      }
+    ],
+    "notificationDelivery": {
+      "delivered": true,
+      "kind": "achievement",
+      "severity": "success",
+      "title": "Achievement Unlocked: Janet Jackson's Nipple"
+    }
+  },
+  {
+    "id": "evt-f5-f5-ach-013",
+    "type": "AchievementUnlocked",
+    "achievementId": "achievement-f5-soft-vore",
+    "position": {
+      "floor": 5,
+      "book": 4
+    },
+    "summary": "Carl unlocks Soft Vore on Floor 5 and receives a Platinum Spicy Box.",
+    "evidence": [
+      {
+        "sourceId": "src-fandom-fifth-floor-f5",
+        "confidence": "confirmed",
+        "locator": {
+          "book": 4
+        }
+      },
+      {
+        "sourceId": "src-s-056",
+        "confidence": "confirmed",
+        "locator": {
+          "book": 4
+        }
+      }
+    ],
+    "notificationDelivery": {
+      "delivered": true,
+      "kind": "achievement",
+      "severity": "success",
+      "title": "Achievement Unlocked: Soft Vore"
+    }
+  },
+  {
+    "id": "evt-f5-f5-ach-014",
+    "type": "AchievementUnlocked",
+    "achievementId": "achievement-f5-flex-in-the-city",
+    "position": {
+      "floor": 5,
+      "book": 4
+    },
+    "summary": "Carl unlocks Flex in the City on Floor 5 for killing a City Boss with five or fewer crawlers.",
+    "evidence": [
+      {
+        "sourceId": "src-fandom-fifth-floor-f5",
+        "confidence": "corroborated",
+        "locator": {
+          "book": 4
+        }
+      },
+      {
+        "sourceId": "src-s-056",
+        "confidence": "corroborated",
+        "locator": {
+          "book": 4
+        }
+      }
+    ],
+    "notificationDelivery": {
+      "delivered": true,
+      "kind": "achievement",
+      "severity": "info",
+      "title": "Achievement Unlocked: Flex in the City"
+    }
+  },
+  {
+    "id": "evt-f5-f5-ach-015",
+    "type": "AchievementUnlocked",
+    "achievementId": "achievement-f5-man-of-god",
+    "position": {
+      "floor": 5,
+      "book": 4
+    },
+    "summary": "Carl unlocks Man of God on Floor 5 for choosing to worship Emberus.",
+    "evidence": [
+      {
+        "sourceId": "src-fandom-fifth-floor-f5",
+        "confidence": "confirmed",
+        "locator": {
+          "book": 4
+        }
+      },
+      {
+        "sourceId": "src-s-127",
+        "confidence": "confirmed",
+        "locator": {
+          "book": 4
+        }
+      }
+    ],
+    "notificationDelivery": {
+      "delivered": true,
+      "kind": "achievement",
+      "severity": "info",
+      "title": "Achievement Unlocked: Man of God"
+    }
+  },
+  {
+    "id": "evt-f5-f5-ach-016",
+    "type": "AchievementUnlocked",
+    "achievementId": "achievement-f5-disarming-personality",
+    "position": {
+      "floor": 5,
+      "book": 4
+    },
+    "summary": "Carl unlocks Disarming Personality on Floor 5 and receives a Silver Savage Box.",
+    "evidence": [
+      {
+        "sourceId": "src-s-056",
+        "confidence": "confirmed",
+        "locator": {
+          "book": 4
+        }
+      },
+      {
+        "sourceId": "src-fandom-fifth-floor-f5",
+        "confidence": "confirmed",
+        "locator": {
+          "book": 4
+        }
+      }
+    ],
+    "notificationDelivery": {
+      "delivered": true,
+      "kind": "achievement",
+      "severity": "success",
+      "title": "Achievement Unlocked: Disarming Personality"
+    }
+  },
+  {
+    "id": "evt-f5-f5-qst-005",
+    "type": "QuestUpdated",
+    "questId": "quest-bubble-543-quadrant-conquest",
+    "title": "Bubble 543 Quadrant Conquest",
+    "urgency": "COMPLETED",
+    "status": "completed",
+    "rewards": "bubble dome pops, unlocking stairwells and Lacuna transit (Quest Box tier unstated)",
+    "position": {
+      "floor": 5,
+      "book": 4
+    },
+    "summary": "Bubble 543 Quadrant Conquest completes when The Necropolis of Anser is conquered, popping the bubble dome.",
+    "evidence": [
+      {
+        "sourceId": "src-fandom-fifth-floor-f5",
+        "confidence": "corroborated",
+        "locator": {
+          "book": 4
+        }
+      }
+    ],
+    "notificationDelivery": {
+      "delivered": true,
+      "kind": "quest",
+      "severity": "success",
+      "title": "Quest Completed: Bubble 543 Quadrant Conquest"
+    }
   },
   {
     "id": "evt-f5-descended",
