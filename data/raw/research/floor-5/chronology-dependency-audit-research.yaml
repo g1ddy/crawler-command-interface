@@ -1,0 +1,572 @@
+schemaVersion: crawler-research/v1
+storyId: dcc
+floor: 5
+sources:
+  - id: src-fandom-book4-summaries
+    kind: wiki
+    trust: corroborating
+    title: "Book 4 Chapter Summaries"
+    url: https://dungeon-crawler-carl.fandom.com/wiki/Book_4_Chapter_Summaries
+  - id: src-fandom-fifth-floor
+    kind: wiki
+    trust: corroborating
+    title: "Fifth Floor"
+    url: https://dungeon-crawler-carl.fandom.com/wiki/Fifth_Floor
+  - id: src-fandom-quarry-spring
+    kind: wiki
+    trust: corroborating
+    title: "Quarry Sees Another Spring Achievement"
+    url: https://dungeon-crawler-carl.fandom.com/wiki/Quarry_Sees_Another_Spring_Achievement
+  - id: src-fandom-stay-out-city-hall
+    kind: wiki
+    trust: corroborating
+    title: "Stay Out of City Hall Quest"
+    url: https://dungeon-crawler-carl.fandom.com/wiki/Stay_Out_of_City_Hall_Quest
+  - id: src-fandom-hump-town
+    kind: wiki
+    trust: corroborating
+    title: "Hump Town"
+    url: https://dungeon-crawler-carl.fandom.com/wiki/Hump_Town
+  - id: src-fandom-toe-ring-leprous
+    kind: wiki
+    trust: corroborating
+    title: "Enchanted Toe Ring of the Leprous Bandit"
+    url: https://dungeon-crawler-carl.fandom.com/wiki/Enchanted_Toe_Ring_of_the_Leprous_Bandit
+  - id: src-fandom-sticky-feet
+    kind: wiki
+    trust: corroborating
+    title: "Sticky Feet Benefit"
+    url: https://dungeon-crawler-carl.fandom.com/wiki/Sticky_Feet_Benefit
+  - id: src-fandom-super-spreader
+    kind: wiki
+    trust: corroborating
+    title: "Super Spreader Benefit"
+    url: https://dungeon-crawler-carl.fandom.com/wiki/Super_Spreader_Benefit
+  - id: src-fandom-smushed-for-daddy
+    kind: wiki
+    trust: corroborating
+    title: "Smushed for Daddy Achievement"
+    url: http://dungeon-crawler-carl.fandom.com/wiki/Smushed_for_Daddy_Achievement
+  - id: src-fandom-cannonball
+    kind: wiki
+    trust: corroborating
+    title: "Cannonball! Achievement"
+    url: https://dungeon-crawler-carl.fandom.com/wiki/Cannonball!_Achievement
+  - id: src-fandom-gate-feral-gods-quest
+    kind: wiki
+    trust: corroborating
+    title: "The Gate of the Feral Gods (Quest)"
+    url: https://dungeon-crawler-carl.fandom.com/wiki/Gate_of_the_Feral_Gods_Quest
+  - id: src-fandom-gate-feral-gods-artifact
+    kind: wiki
+    trust: corroborating
+    title: "Gate of the Feral Gods (Artifact)"
+    url: https://dungeon-crawler-carl.fandom.com/wiki/Gate_of_the_Feral_Gods
+  - id: src-fandom-wild-goose-chase
+    kind: wiki
+    trust: corroborating
+    title: "Wild Goose Chase! Achievement"
+    url: https://dungeon-crawler-carl.fandom.com/wiki/Wild_Goose_Chase!_Achievement
+  - id: src-fandom-mongo
+    kind: wiki
+    trust: corroborating
+    title: "Mongo"
+    url: https://dungeon-crawler-carl.fandom.com/wiki/Mongo
+  - id: src-fandom-clockwork-triplicate
+    kind: wiki
+    trust: corroborating
+    title: "Clockwork Triplicate"
+    url: https://dungeon-crawler-carl.fandom.com/wiki/Clockwork_Triplicate
+  - id: src-fandom-milquetoast
+    kind: wiki
+    trust: corroborating
+    title: "Milquetoast Achievement"
+    url: https://dungeon-crawler-carl.fandom.com/wiki/Milquetoast_Achievement
+  - id: src-fandom-i-was-in-the-pool
+    kind: wiki
+    trust: corroborating
+    title: "I was in the Pool! Achievement"
+    url: https://dungeon-crawler-carl.fandom.com/wiki/I_was_in_the_Pool!_Achievement
+  - id: src-fandom-rock-bottom
+    kind: wiki
+    trust: corroborating
+    title: "Rock Bottom Achievement"
+    url: https://dungeon-crawler-carl.fandom.com/wiki/Rock_Bottom_Achievement
+  - id: src-fandom-janet-jackson
+    kind: wiki
+    trust: corroborating
+    title: "Janet Jackson's Nipple Achievement"
+    url: https://dungeon-crawler-carl.fandom.com/wiki/Janet_Jackson%E2%80%99s_Nipple_Achievement
+  - id: src-fandom-soft-vore
+    kind: wiki
+    trust: corroborating
+    title: "Soft Vore Achievement"
+    url: https://dungeon-crawler-carl.fandom.com/wiki/Soft_Vore_Achievement
+  - id: src-fandom-flex-in-the-city
+    kind: wiki
+    trust: corroborating
+    title: "Flex in the City Achievement"
+    url: https://dungeon-crawler-carl.fandom.com/wiki/Flex_in_the_City_Achievement
+  - id: src-fandom-where-red-god-glows
+    kind: wiki
+    trust: corroborating
+    title: "Where the Red God Glows Quest"
+    url: https://dungeon-crawler-carl.fandom.com/wiki/Where_the_Red_God_Glows_Quest
+  - id: src-fandom-man-of-god
+    kind: wiki
+    trust: corroborating
+    title: "Man of God Achievement"
+    url: https://dungeon-crawler-carl.fandom.com/wiki/Man_of_God_Achievement
+  - id: src-fandom-disarming-personality
+    kind: wiki
+    trust: corroborating
+    title: "Disarming Personality Achievement"
+    url: https://dungeon-crawler-carl.fandom.com/wiki/Disarming_Personality_Achievement
+  - id: src-fandom-find-out-who-killed-son
+    kind: wiki
+    trust: corroborating
+    title: "Find Out Who Killed My Son Quest"
+    url: https://dungeon-crawler-carl.fandom.com/wiki/Find_Out_Who_Killed_My_Son_Quest
+  - id: src-fandom-carl-floor5
+    kind: wiki
+    trust: corroborating
+    title: "Carl/Floor 5"
+    url: https://dungeon-crawler-carl.fandom.com/wiki/Carl/Floor_5
+  - id: src-fandom-hand-claws-master
+    kind: wiki
+    trust: corroborating
+    title: "Hand that Claws the Master Achievement"
+    url: https://dungeon-crawler-carl.fandom.com/wiki/Hand_that_Claws_the_Master_Achievement
+  - id: src-fandom-book5-summaries
+    kind: wiki
+    trust: corroborating
+    title: "Book 5 Chapter Summaries"
+    url: https://dungeon-crawler-carl.fandom.com/wiki/Book_5_Chapter_Summaries
+  - id: src-fandom-diwata
+    kind: wiki
+    trust: corroborating
+    title: "Diwata"
+    url: https://dungeon-crawler-carl.fandom.com/wiki/Diwata
+claims:
+  - id: F5-ANC-001
+    domain: achievement
+    kind: event
+    claim:
+      summary: "Carl unlocks The Quarry Sees Another Spring upon entering Floor 5 in Book 4: Chapter 1 (p. 2)."
+      detail: "concept: chapter-anchor | subject: The Quarry Sees Another Spring achievement | owner: carl | triggeredBy: floor-rule:entering Floor 5 stairwell while ranked Top 10 | book: 4 | chapter: 1 | delivery: delivered-hud-notice | kind: achievement | severity: warning | Verbatim notice text: \"New Achievement! The Quarry Sees Another Spring. You managed to enter a stairwell while listed in the current top 10... Reward: You have received a Gold Venison Box!... all bounties against you now and in the future will have a (x2) modifier attached.\""
+    evidence:
+      - sourceId: src-fandom-quarry-spring
+        locator:
+          book: 4
+          chapter: 1
+        relationship: supports
+        confidence: confirmed
+  - id: F5-ANC-002
+    domain: quest
+    kind: event
+    claim:
+      summary: "Stay Out of City Hall is accepted in Book 4: Chapter 1 upon entering Hump Town."
+      detail: "concept: chapter-anchor | subject: Stay Out of City Hall quest acceptance | owner: party | triggeredBy: action:entering Hump Town via Clay at the gate | book: 4 | chapter: 1 | delivery: delivered-hud-notice | kind: quest | severity: info | Verbatim notice text: \"New Quest. 'Stay out of city hall.' Find out what's in city hall. It just might be important. Reward: You will receive a Silver Quest Box.\" Investigated in Chapter 6."
+    evidence:
+      - sourceId: src-fandom-book4-summaries
+        locator:
+          book: 4
+          chapter: 1
+        relationship: supports
+        confidence: confirmed
+      - sourceId: src-fandom-stay-out-city-hall
+        locator:
+          book: 4
+          chapter: 1
+        relationship: supports
+        confidence: confirmed
+      - sourceId: src-fandom-hump-town
+        locator:
+          book: 4
+        relationship: corroborates
+        confidence: confirmed
+  - id: F5-ANC-003
+    domain: equipment
+    kind: event
+    claim:
+      summary: "Carl opens his Floor 4 climax boxes and equips the Enchanted Toe Ring of the Leprous Bandit in Book 4: Chapter 2."
+      detail: "concept: chapter-anchor | subject: Enchanted Toe Ring of the Leprous Bandit acquisition and equip | owner: carl | triggeredBy: item:Platinum Spicy Box from Smushed for Daddy | book: 4 | chapter: 2 | delivery: delivered-hud-notice | kind: skill | severity: success | Unlocks Sticky Feet (\"Once every six hours, for (Dexterity x 2) seconds...\") and Super Spreader (\"You have been given the power of every plague rat...\")."
+    evidence:
+      - sourceId: src-fandom-book4-summaries
+        locator:
+          book: 4
+          chapter: 2
+        relationship: supports
+        confidence: confirmed
+      - sourceId: src-fandom-smushed-for-daddy
+        locator:
+          book: 4
+          chapter: 2
+        relationship: supports
+        confidence: confirmed
+      - sourceId: src-fandom-toe-ring-leprous
+        locator:
+          book: 4
+        relationship: supports
+        confidence: confirmed
+  - id: F5-ANC-004
+    domain: achievement
+    kind: event
+    claim:
+      summary: "Carl unlocks Cannonball! in Book 4: Chapter 13 (p. 188) after surviving his Vahana jump."
+      detail: "concept: chapter-anchor | subject: Cannonball! achievement | owner: carl | triggeredBy: action:surviving great-height fall via Dolores Doesn't Splat potion | book: 4 | chapter: 13 | delivery: delivered-hud-notice | kind: achievement | severity: warning | Verbatim notice text: \"New Achievement! Cannonball! You fell from a great height, and you survived!... Reward: You received a Silver Skydiver's Box! Not that you deserve it you little punk.\""
+    evidence:
+      - sourceId: src-fandom-book4-summaries
+        locator:
+          book: 4
+          chapter: 13
+        relationship: supports
+        confidence: confirmed
+      - sourceId: src-fandom-cannonball
+        locator:
+          book: 4
+          chapter: 13
+        relationship: supports
+        confidence: confirmed
+  - id: F5-ANC-005
+    domain: quest
+    kind: event
+    claim:
+      summary: "The Gate of the Feral Gods quest is accepted in Book 4: Chapter 15 and completed in Chapter 27."
+      detail: "concept: chapter-anchor | subject: The Gate of the Feral Gods quest acceptance | owner: party | triggeredBy: quest:Juice Box explaining the three Gate components | book: 4 | chapter: 15 | delivery: delivered-hud-notice | kind: quest | severity: info | Verbatim notice text: \"New Quest. The Gate of the Feral Gods. Henrik the Changeling. Commandant Kane. The Mad Dune Mage. They all have pieces of the artifact... Reward: Oh boy-oh-boy.\""
+    evidence:
+      - sourceId: src-fandom-book4-summaries
+        locator:
+          book: 4
+          chapter: 15
+        relationship: supports
+        confidence: confirmed
+      - sourceId: src-fandom-gate-feral-gods-quest
+        locator:
+          book: 4
+          chapter: 15
+        relationship: supports
+        confidence: confirmed
+      - sourceId: src-fandom-gate-feral-gods-artifact
+        locator:
+          book: 4
+        relationship: corroborates
+        confidence: confirmed
+  - id: F5-ANC-006
+    domain: achievement
+    kind: event
+    claim:
+      summary: "Carl unlocks Wild Goose Chase! in Book 4: Chapter 16 after drinking Bonnie's trick lemonade during the Denise fight."
+      detail: "concept: chapter-anchor | subject: Wild Goose Chase! achievement | owner: carl | triggeredBy: action:drinking trick lemonade | book: 4 | chapter: 16 | delivery: delivered-hud-notice | kind: achievement | severity: warning | Verbatim notice text: \"New Achievement! Wild Goose Chase! Oh, I'm sorry. Did you think this was an important potion? Magic doesn't work, dumbass. It's lemonade! Reward: It really is delicious.\""
+    evidence:
+      - sourceId: src-fandom-wild-goose-chase
+        locator:
+          book: 4
+          chapter: 16
+        relationship: supports
+        confidence: confirmed
+  - id: F5-ANC-007
+    domain: pet
+    kind: event
+    claim:
+      summary: "Mongo is injured by dispelled Clockwork Triplicate shrapnel and reaches Level 33 in Book 4: Chapter 16, while Level 29 is bounded to Chapters 1-16."
+      detail: "concept: chapter-anchor | subject: Mongo Level 29, shrapnel injury, and Level 33 milestones | owner: other:mongo | triggeredBy: other:Denise anti-magic aura and boss kill | book: 4 | chapter: 16 | delivery: non-carl-recipient | Level 29 has no exact chapter citation (bounded to Ch. 1-16); shrapnel injury and Level 33 occur during the Chapter 16 Denise fight."
+    evidence:
+      - sourceId: src-fandom-book4-summaries
+        locator:
+          book: 4
+          chapter: 16
+        relationship: supports
+        confidence: corroborated
+      - sourceId: src-fandom-mongo
+        locator:
+          book: 4
+        relationship: supports
+        confidence: corroborated
+      - sourceId: src-fandom-clockwork-triplicate
+        locator:
+          book: 4
+        relationship: corroborates
+        confidence: corroborated
+    unknowns:
+      - chapter_unstated
+  - id: F5-ANC-008
+    domain: achievement
+    kind: event
+    claim:
+      summary: "Carl unlocks Milquetoast (p. 355) and I was in the Pool! in Book 4: Chapter 23."
+      detail: "concept: chapter-anchor | subject: Milquetoast and I was in the Pool! achievements | owner: carl | triggeredBy: action:non-lethal win over Mrs. Ghazi and >60s underwater submersion | book: 4 | chapter: 23 | delivery: delivered-hud-notice | kind: achievement | severity: info | Milquetoast verbatim: \"New achievement! Milquetoast! You somehow managed to win an important boss battle without actually killing the boss... Reward: You've received a silver Pacifist's Box.\" I was in the Pool! verbatim: \"New achievement! I was in the pool! You spent more than 60 seconds fully submerged underwater, and you didn't die!... Reward: You received a Bronze I'm Wet Box!\""
+    evidence:
+      - sourceId: src-fandom-milquetoast
+        locator:
+          book: 4
+          chapter: 23
+        relationship: supports
+        confidence: confirmed
+      - sourceId: src-fandom-i-was-in-the-pool
+        locator:
+          book: 4
+          chapter: 23
+        relationship: supports
+        confidence: confirmed
+  - id: F5-ANC-009
+    domain: achievement
+    kind: event
+    claim:
+      summary: "Carl reviews the submarine and Lusca achievement cluster (Rock Bottom, Janet Jackson's Nipple, Soft Vore, and Flex in the City) in Book 4: Chapter 28."
+      detail: "concept: chapter-anchor | subject: Rock Bottom, Janet Jackson's Nipple, Soft Vore, and Flex in the City achievements | owner: carl | triggeredBy: action:submarine dive and Lusca boss kill in Chapters 25-27 | book: 4 | chapter: 28 | delivery: delivered-hud-notice | kind: achievement | severity: success | Verbatim notices attested for Rock Bottom (Gold I'm Wet Box), Janet Jackson's Nipple (Platinum Fan Box), Soft Vore (p. 428, Platinum Spicy Box), and Flex in the City (no extra box)."
+    evidence:
+      - sourceId: src-fandom-book4-summaries
+        locator:
+          book: 4
+          chapter: 28
+        relationship: supports
+        confidence: confirmed
+      - sourceId: src-fandom-rock-bottom
+        locator:
+          book: 4
+        relationship: supports
+        confidence: confirmed
+      - sourceId: src-fandom-janet-jackson
+        locator:
+          book: 4
+        relationship: supports
+        confidence: confirmed
+      - sourceId: src-fandom-soft-vore
+        locator:
+          book: 4
+        relationship: supports
+        confidence: confirmed
+      - sourceId: src-fandom-flex-in-the-city
+        locator:
+          book: 4
+        relationship: supports
+        confidence: confirmed
+  - id: F5-ANC-010
+    domain: quest
+    kind: event
+    claim:
+      summary: "The Necropolis of Anser falls and pops Bubble #543 in Book 4: Chapter 29, alongside Where the Red God Glows."
+      detail: "concept: chapter-anchor | subject: Bubble #543 Quadrant 4 completion and bubble pop | owner: all-crawlers | triggeredBy: kill:Morris and Low Thi electrocuting Quetzalcoatlus | book: 4 | chapter: 29 | delivery: delivered-hud-notice | kind: quest | severity: critical | Where the Red God Glows verbatim: \"New Quest. Where the Red God Glows. THIS IS A GROUP QUEST. All Crawlers currently within bubble number 543 will receive this quest...\""
+    evidence:
+      - sourceId: src-fandom-book4-summaries
+        locator:
+          book: 4
+          chapter: 29
+        relationship: supports
+        confidence: confirmed
+      - sourceId: src-fandom-fifth-floor
+        locator:
+          book: 4
+        relationship: supports
+        confidence: confirmed
+      - sourceId: src-fandom-where-red-god-glows
+        locator:
+          book: 4
+        relationship: supports
+        confidence: confirmed
+  - id: F5-ANC-011
+    domain: achievement
+    kind: event
+    claim:
+      summary: "Carl pledges worship to Emberus and rips off Quan Ch's arm in Book 4: Chapter 31, triggering Man of God and Disarming Personality within Chapters 31-32."
+      detail: "concept: chapter-anchor | subject: Man of God and Disarming Personality achievements | owner: carl | triggeredBy: deity:Emberus worship pledge and severing Quan Ch's arm | book: 4 | chapter: unstated | delivery: delivered-hud-notice | kind: achievement | severity: success | Man of God verbatim: \"You have found religion!...\" Disarming Personality verbatim: \"You ripped a fellow crawler's arm off! With your bare hands! Holy shit! Reward: You received a Silver Savage Box!\" Bounded to Chapters 31-32."
+    evidence:
+      - sourceId: src-fandom-book4-summaries
+        locator:
+          book: 4
+          chapter: 31
+        relationship: context
+        confidence: corroborated
+      - sourceId: src-fandom-man-of-god
+        locator:
+          book: 4
+        relationship: supports
+        confidence: corroborated
+      - sourceId: src-fandom-disarming-personality
+        locator:
+          book: 4
+        relationship: supports
+        confidence: corroborated
+    unknowns:
+      - chapter_unstated
+  - id: F5-ANC-012
+    domain: quest
+    kind: event
+    claim:
+      summary: "Carl's Adherent of Emberus status is formalized and Find Out Who Killed My Son is issued in Book 4: Chapter 32."
+      detail: "concept: chapter-anchor | subject: Adherent of Emberus status and Find Out Who Killed My Son quest | owner: carl | triggeredBy: deity:Emberus | book: 4 | chapter: 32 | delivery: delivered-hud-notice | kind: quest | severity: critical | Golden Emberus notice verbatim: \"New Quest. Find Out Who Killed My Son...\" Issued alongside Kill Hellik and sun tattoos granting Club Vanquisher access."
+    evidence:
+      - sourceId: src-fandom-book4-summaries
+        locator:
+          book: 4
+          chapter: 32
+        relationship: supports
+        confidence: confirmed
+      - sourceId: src-fandom-carl-floor5
+        locator:
+          book: 4
+        relationship: corroborates
+        confidence: confirmed
+      - sourceId: src-fandom-find-out-who-killed-son
+        locator:
+          book: 4
+        relationship: supports
+        confidence: confirmed
+  - id: F5-DEP-001
+    domain: skills
+    kind: event
+    claim:
+      summary: "Equipping the Enchanted Toe Ring of the Leprous Bandit in Book 4: Chapter 2 causally grants Carl Sticky Feet and Super Spreader."
+      detail: "concept: causal-dependency | subject: Toe Ring of the Leprous Bandit to Sticky Feet and Super Spreader | owner: carl | prerequisite: Enchanted Toe Ring of the Leprous Bandit equipped (Ch. 2) | dependent: Sticky Feet and Super Spreader benefits unlocked | triggeredBy: item:Enchanted Toe Ring of the Leprous Bandit | book: 4 | chapter: 2 | delivery: delivered-hud-notice | kind: skill | severity: success | Sticky Feet is first used in combat in Ch. 21-22 and Ch. 31; Super Spreader remains dormant until Book 5 Ch. 5."
+    evidence:
+      - sourceId: src-fandom-toe-ring-leprous
+        locator:
+          book: 4
+        relationship: supports
+        confidence: confirmed
+      - sourceId: src-fandom-sticky-feet
+        locator:
+          book: 4
+        relationship: supports
+        confidence: confirmed
+      - sourceId: src-fandom-super-spreader
+        locator:
+          book: 4
+        relationship: supports
+        confidence: confirmed
+    dependencies:
+      - F5-ANC-003
+  - id: F5-SEQ-001
+    domain: quest
+    kind: event
+    claim:
+      summary: "Bubble #543's four quadrant castles fall in strict order: Water (Ch. 9), Air (Ch. 16), Land (Ch. 22), and Subterranean (Ch. 29)."
+      detail: "concept: sequence-order | subject: Bubble #543 four-quadrant conquest order | owner: all-crawlers | before: Bridge of the Akula (Ch. 9), Wasteland Fortress (Ch. 16), Sandcastle of the Mad Dune Mage (Ch. 22) | after: The Necropolis of Anser popping Bubble #543 (Ch. 29) | triggeredBy: quest:Bubble #543 Quadrant Conquest | book: 4 | chapter: 29 | delivery: delivered-hud-notice | kind: quest | severity: success | Popping the bubble in Ch. 29 precedes Carl and Donut flying Orthrus out in Ch. 30-31 and Emberus formalization in Ch. 32."
+    evidence:
+      - sourceId: src-fandom-book4-summaries
+        locator:
+          book: 4
+          chapter: 9
+        relationship: supports
+        confidence: confirmed
+      - sourceId: src-fandom-book4-summaries
+        locator:
+          book: 4
+          chapter: 29
+        relationship: supports
+        confidence: confirmed
+      - sourceId: src-fandom-fifth-floor
+        locator:
+          book: 4
+        relationship: supports
+        confidence: confirmed
+    dependencies:
+      - F5-ANC-010
+  - id: F5-DEP-002
+    domain: quest
+    kind: event
+    claim:
+      summary: "Assembling and firing the Gate of the Feral Gods in Book 4: Chapter 27 releases Orthrus into Bubble #543, driving the Chapter 29-32 Emberus quest arc."
+      detail: "concept: causal-dependency | subject: Gate of the Feral Gods completion to Emberus deity quest arc | owner: carl | prerequisite: Gate pieces looted (Ch. 16, 21, 26) and Gate fired (Ch. 27) | dependent: Where the Red God Glows (Ch. 29), Emberus pledge (Ch. 31), and Find Out Who Killed My Son (Ch. 32) | triggeredBy: quest:The Gate of the Feral Gods | book: 4 | chapter: 27 | delivery: timeline-event-only-unestablished | Popping Bubble #543 in Ch. 29 is the physical prerequisite enabling Carl to fly Orthrus out in Ch. 30-31."
+    evidence:
+      - sourceId: src-fandom-book4-summaries
+        locator:
+          book: 4
+          chapter: 27
+        relationship: supports
+        confidence: confirmed
+      - sourceId: src-fandom-gate-feral-gods-quest
+        locator:
+          book: 4
+          chapter: 27
+        relationship: supports
+        confidence: confirmed
+    dependencies:
+      - F5-ANC-005
+      - F5-ANC-010
+      - F5-ANC-012
+    unknowns:
+      - notification_delivery_unestablished
+  - id: F5-BND-001
+    domain: quest
+    kind: event
+    claim:
+      summary: "Find Out Who Killed My Son is accepted on Floor 5 (Book 4: Chapter 32) and receives Update 1 on Floor 6 (Book 5: Chapter 77)."
+      detail: "concept: floor-boundary-clarification | subject: Find Out Who Killed My Son cross-floor lifecycle | owner: carl | earnedFloor: 5 | resolvedFloor: 6 | triggeredBy: deity:Emberus | book: 4 | chapter: 32 | delivery: delivered-hud-notice | kind: quest | severity: critical | Quest carries no immediate floor deadline; Update 1 (Obtain Memorial Crystal: Apito) triggers post-Masquerade in Book 5 Chapter 77."
+    evidence:
+      - sourceId: src-fandom-find-out-who-killed-son
+        locator:
+          book: 4
+        relationship: supports
+        confidence: confirmed
+      - sourceId: src-fandom-book5-summaries
+        locator:
+          book: 5
+          chapter: 77
+        relationship: corroborates
+        confidence: corroborated
+    dependencies:
+      - F5-ANC-012
+  - id: F5-BND-002
+    domain: achievement
+    kind: event
+    claim:
+      summary: "Carl's Floor 5 Chapter 18 killing of Loita is withheld by the AI and credited retroactively on Floor 6 Chapter 6 inside The Hand that Claws the Master (x35)."
+      detail: "concept: floor-boundary-clarification | subject: Loita kill retroactive credit across Floor 5 to Floor 6 | owner: carl | earnedFloor: 5 | resolvedFloor: 6 | triggeredBy: action:Robot Donut explosive trap killing Loita | book: 4 | chapter: 18 | delivery: timeline-event-only-unestablished | AI bundles +1 non-box stack for Loita alongside 34 Floor 6 Zockau hunter kills in Book 5 Chapter 6."
+    evidence:
+      - sourceId: src-fandom-book4-summaries
+        locator:
+          book: 4
+          chapter: 18
+        relationship: supports
+        confidence: confirmed
+      - sourceId: src-fandom-hand-claws-master
+        locator:
+          book: 5
+          chapter: 6
+        relationship: supports
+        confidence: confirmed
+    unknowns:
+      - notification_delivery_unestablished
+  - id: F5-BND-003
+    domain: equipment
+    kind: state
+    claim:
+      summary: "Super Spreader and Pawna's Tears acquired in Book 4: Chapter 2 see their first decisive combat deployments on Floor 6."
+      detail: "concept: floor-boundary-clarification | subject: Floor 5 equipment/potion handoff to Floor 6 | owner: carl | earnedFloor: 5 | resolvedFloor: 6 | triggeredBy: item:Toe Ring of the Leprous Bandit and Pawna's Tears | book: 4 | chapter: 2 | delivery: timeline-event-only-unestablished | Carl first deploys Super Spreader in Book 5 Ch. 5 against Xindy; Donut drinks Pawna's Tears in Book 5 Ch. 76 to push Laundry Day to Level 15 against Diwata."
+    evidence:
+      - sourceId: src-fandom-toe-ring-leprous
+        locator:
+          book: 4
+        relationship: supports
+        confidence: confirmed
+      - sourceId: src-fandom-diwata
+        locator:
+          book: 5
+        relationship: corroborates
+        confidence: confirmed
+    dependencies:
+      - F5-ANC-003
+    unknowns:
+      - notification_delivery_unestablished
+  - id: F5-CON-001
+    domain: quest
+    kind: observation
+    claim:
+      summary: "Bubble #543 pops in Book 4: Chapter 29, correcting prior ledger placement in Chapter 34."
+      detail: "concept: contradiction-resolution | subject: Bubble #543 pop chapter correction | owner: all-crawlers | triggeredBy: kill:Quetzalcoatlus electrocuted in The Necropolis of Anser | book: 4 | chapter: 29 | delivery: delivered-hud-notice | kind: quest | severity: success | Book 4 Chapter Summaries and Fifth Floor wiki confirm the bubble pops in Chapter 29, five chapters before the Chapter 34 floor exit."
+    evidence:
+      - sourceId: src-fandom-book4-summaries
+        locator:
+          book: 4
+          chapter: 29
+        relationship: supports
+        confidence: confirmed
+      - sourceId: src-fandom-fifth-floor
+        locator:
+          book: 4
+        relationship: supports
+        confidence: confirmed
+    dependencies:
+      - F5-ANC-010

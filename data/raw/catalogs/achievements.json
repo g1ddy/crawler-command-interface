@@ -1172,5 +1172,16 @@
         "description": "Gold Pacifist's Box (Gold, 1x per recipient)"
       }
     ]
+  },
+  {
+    "id": "achievement-f7-collective-bargaining",
+    "description": "Verified Floor 7 canon achievement unlocked alongside Fuck This Floor and Pacifist when Prepotente disintegrates the Seventh Floor.",
+    "reward": [
+      {
+        "kind": "other",
+        "description": "Reward tier unstated in available Floor 7 preview text"
+      }
+    ],
+    "title": "Collective Bargaining"
   }
 ]

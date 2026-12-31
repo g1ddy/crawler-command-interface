@@ -358,5 +358,172 @@
     "category": "box",
     "rarity": "legendary",
     "description": "Awarded to Carl upon unlocking Ultimate Extreme Power! after inheriting the town Magistrate title on Floor 3."
+  },
+  {
+    "id": "item-necklace-haute-bourgeoisie",
+    "name": "Enchanted Necklace of Haute Bourgeoisie",
+    "category": "equipment",
+    "slot": "NECK",
+    "rarity": "gold",
+    "description": "Enchanted necklace equipped by Carl at the start of Floor 4; later socketed with an Amethyst on Floor 6 for additional Dexterity."
+  },
+  {
+    "id": "item-dungeon-anarchists-cookbook",
+    "name": "The Dungeon Anarchist's Cookbook (25th Edition)",
+    "category": "tool",
+    "rarity": "legendary",
+    "description": "Secret Anarchist's Cookbook selected from Carl's Floor 4 Platinum Fan Box Prize Carousel; appends a hidden Page 2 to the HUD Scratchpad."
+  },
+  {
+    "id": "item-ring-of-divine-suffering",
+    "name": "Enchanted Night Wyrm's Ring of Divine Suffering",
+    "category": "equipment",
+    "slot": "RING",
+    "rarity": "legendary",
+    "description": "Cursed ring given to Carl by Frank Q in Book 3 Ch. 18-19; grants the Marked for Death skill when equipped."
+  },
+  {
+    "id": "item-auto-buckler-peach-pit",
+    "name": "Enchanted Auto Buckler of the Peach Pit",
+    "category": "equipment",
+    "slot": "WRISTS",
+    "rarity": "gold",
+    "description": "Protective wrist buckler transferred from Katia Grim to Carl in Book 3 Ch. 29."
+  },
+  {
+    "id": "item-mongoliensis-saddle",
+    "name": "Enchanted Mongoliensis Saddle",
+    "category": "equipment",
+    "slot": "SPECIAL",
+    "rarity": "legendary",
+    "description": "Mount saddle acquired by Princess Donut from a Platinum box in Book 3 Ch. 7 and equipped onto Mongo."
+  },
+  {
+    "id": "item-f4-platinum-fan-box",
+    "name": "Platinum Fan Box (Floor 4)",
+    "category": "box",
+    "rarity": "legendary",
+    "description": "Awarded to Carl upon unlocking They Like Me! They Really Like Me! at 500 trillion views; yielded The Dungeon Anarchist's Cookbook via the Prize Carousel."
+  },
+  {
+    "id": "item-f4-legendary-deity-box",
+    "name": "Legendary Deity's Box (Floor 4)",
+    "category": "box",
+    "rarity": "legendary",
+    "description": "Awarded to Carl upon unlocking Indomitable during the Floor 4 climax after surviving a physical attack from War God Grull."
+  },
+  {
+    "id": "item-valtay-neural-enhancer",
+    "name": "Valtay Corp Neural Enhancer",
+    "category": "consumable",
+    "rarity": "gold",
+    "description": "Benefactor Box reward from Carl's Floor 4 sponsor Valtay Corporation."
+  },
+  {
+    "id": "item-toe-ring-leprous-bandit",
+    "name": "Enchanted Toe Ring of the Leprous Bandit",
+    "category": "equipment",
+    "slot": "RING",
+    "rarity": "legendary",
+    "description": "Equipped on Carl's left pinky toe in Book 4 Ch. 2 from his Floor 4 climax boxes; causally grants Sticky Feet and Super Spreader."
+  },
+  {
+    "id": "item-anarchists-battle-rattle",
+    "name": "Enchanted Anarchist's Battle Rattle",
+    "category": "equipment",
+    "slot": "TORSO",
+    "rarity": "legendary",
+    "description": "Carl's signature vest replacing his Earth leather jacket on Floor 5; accepts upgrade patches sewn by Katia Grim."
+  },
+  {
+    "id": "item-kerchief-of-disorder",
+    "name": "Drakea's Enchanted Kerchief of Disorder",
+    "category": "equipment",
+    "slot": "HEAD",
+    "rarity": "gold",
+    "description": "Face-mask/head-slot kerchief equipped by Carl in Book 4 Ch. 28."
+  },
+  {
+    "id": "item-ring-of-water-breathing",
+    "name": "Ring of Water Breathing",
+    "category": "equipment",
+    "slot": "RING",
+    "rarity": "silver",
+    "description": "Acquired by Carl in Book 4 Ch. 28 and kept unequipped in inventory through Floor 7."
+  },
+  {
+    "id": "item-silver-ring-plus-2-str",
+    "name": "Silver Ring of +2 STR",
+    "category": "equipment",
+    "slot": "RING",
+    "rarity": "silver",
+    "description": "Looted by Carl from Quan Ch's severed arm in Book 4 Ch. 31 and equipped."
+  },
+  {
+    "id": "item-rockards-ring-of-sniping",
+    "name": "Rockard's Ring of Sniping",
+    "category": "equipment",
+    "slot": "RING",
+    "rarity": "gold",
+    "description": "Looted by Carl from Quan Ch's severed arm in Book 4 Ch. 31 and equipped."
+  },
+  {
+    "id": "item-xistera-extension-slot",
+    "name": "Enchanted Xistera Extension Slot",
+    "category": "equipment",
+    "slot": "SPECIAL",
+    "rarity": "legendary",
+    "description": "Yielded by OIPAN's Emergency Platinum Benefactor Box at the Floor 5 climax; attached to Carl's Xistera."
+  },
+  {
+    "id": "item-pawnas-tears",
+    "name": "Pawna's Tears",
+    "category": "consumable",
+    "rarity": "legendary",
+    "description": "Rare skill-maxing potion obtained from Carl's Floor 4 climax boxes in Book 4 Ch. 2; later transferred to Donut on Floor 6 to max Laundry Day to Level 15."
+  },
+  {
+    "id": "item-f5-oipan-emergency-platinum-box",
+    "name": "OIPAN Emergency Platinum Benefactor Box",
+    "category": "box",
+    "rarity": "legendary",
+    "description": "Emergency Platinum Benefactor Box awarded to Carl by OIPAN at the climax of Floor 5."
+  },
+  {
+    "id": "item-obsidian-bracelet-raggle-rouser",
+    "name": "Enchanted Obsidian Bracelet of the Raggle Rouser",
+    "category": "equipment",
+    "slot": "WRISTS",
+    "rarity": "legendary",
+    "description": "Looted after Carl kills Akland in Book 5 Ch. 22 and equipped on Princess Donut in Ch. 23, granting her Level 10 Fireball."
+  },
+  {
+    "id": "item-charm-animal-potion",
+    "name": "Charm Animal Potion",
+    "category": "consumable",
+    "rarity": "gold",
+    "description": "Potion consumed by Princess Donut in Book 5 Ch. 49 to temporarily charm Pack Leader Kiwi."
+  },
+  {
+    "id": "item-f6-celestial-predator-box",
+    "name": "Celestial Predator Box (Floor 6)",
+    "category": "box",
+    "rarity": "celestial",
+    "description": "Awarded to Carl upon unlocking Apex Predator during the Butcher's Masquerade climax in Book 5 Ch. 76."
+  },
+  {
+    "id": "item-f7-platinum-venison-box",
+    "name": "Platinum Venison Box (Floor 7)",
+    "category": "box",
+    "rarity": "legendary",
+    "description": "Awarded to Carl upon arriving on Floor 7 while in Prepotente's party."
+  },
+  {
+    "id": "item-enchanted-teeth-caps-2",
+    "name": "Enchanted Teeth Caps (+15% Speed, +15% STR)",
+    "category": "equipment",
+    "slot": "SPECIAL",
+    "rarity": "gold",
+    "description": "Second pair of enchanted teeth caps equipped onto Mongo on Floor 5, granting +15% movement speed and +15% Strength."
   }
 ]

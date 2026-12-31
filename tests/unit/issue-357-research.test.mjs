@@ -63,7 +63,7 @@ test("#357: Compiled Floors 4-7 project achievements with reward-box causation a
   );
   const achCatalog = new Map(catalogAchievements.map((a) => [a.id, a]));
 
-  assert.equal(catalogAchievements.length, 97, "Catalog contains 42 Floors 1-3 + 55 Floors 4-7 achievements");
+  assert.equal(catalogAchievements.length, 98, "Catalog contains 42 Floors 1-3 + 56 Floors 4-7 achievements (including confirmed Collective Bargaining)");
 
   const unlockedIds = new Set(liveState.achievements.map((a) => a.achievementId));
 

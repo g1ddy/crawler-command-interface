@@ -381,7 +381,7 @@ test("persistent masthead hierarchy enforces exact 2-row responsibilities", asyn
 
   // Masthead has Row 1 (Floor title on left, notification bell on right) and Row 2 (Countdown on left, Level on right)
   await expect(persistentHud).toContainText("FLOOR 7");
-  await expect(persistentHud).toContainText("LVL 27");
+  await expect(persistentHud).toContainText("LVL 54");
 
   // Masthead must NOT contain Audience telemetry or Live/historical status badge
   await expect(persistentHud).not.toContainText("212,000,000,000");

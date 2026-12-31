@@ -183,10 +183,123 @@
       "trust": "candidate",
       "title": "Leaderboard at end of Book 5 (r/DungeonCrawlerCarl)",
       "url": "https://www.reddit.com/r/DungeonCrawlerCarl/comments/1norsem/leaderboard_at_end_of_book_5/"
+    },
+    {
+      "id": "src-wiki-floor7",
+      "kind": "wiki",
+      "trust": "corroborating",
+      "title": "Seventh Floor (Dungeon Crawler Carl Wiki)",
+      "url": "https://dungeon-crawler-carl.fandom.com/wiki/Seventh_Floor"
+    },
+    {
+      "id": "src-wiki-pole-pos",
+      "kind": "wiki",
+      "trust": "corroborating",
+      "title": "Seventh Floor Pole Position (Dungeon Crawler Carl Wiki)",
+      "url": "https://dungeon-crawler-carl.fandom.com/wiki/Seventh_Floor_Pole_Position"
+    },
+    {
+      "id": "src-wiki-leaderboard",
+      "kind": "wiki",
+      "trust": "corroborating",
+      "title": "Leaderboard (Dungeon Crawler Carl Wiki)",
+      "url": "https://dungeon-crawler-carl.fandom.com/wiki/Leaderboard"
+    },
+    {
+      "id": "src-fandom-carl-f7",
+      "kind": "wiki",
+      "trust": "corroborating",
+      "title": "Carl/Floor 7 | Dungeon Crawler Carl Wiki | Fandom",
+      "url": "https://dungeon-crawler-carl.fandom.com/wiki/Carl/Floor_7"
+    },
+    {
+      "id": "src-fandom-seventh-floor",
+      "kind": "wiki",
+      "trust": "corroborating",
+      "title": "Seventh Floor",
+      "url": "https://dungeon-crawler-carl.fandom.com/wiki/Seventh_Floor"
+    },
+    {
+      "id": "src-fandom-fuck-this-floor",
+      "kind": "wiki",
+      "trust": "corroborating",
+      "title": "Fuck This Floor Achievement | Dungeon Crawler Carl Wiki",
+      "url": "https://dungeon-crawler-carl.fandom.com/wiki/Fuck_This_Floor_Achievement"
+    },
+    {
+      "id": "src-fandom-pacifist",
+      "kind": "wiki",
+      "trust": "corroborating",
+      "title": "Pacifist Achievement | Dungeon Crawler Carl Wiki",
+      "url": "https://dungeon-crawler-carl.fandom.com/wiki/Pacifist_Achievement"
+    },
+    {
+      "id": "src-fandom-mordecai",
+      "kind": "wiki",
+      "trust": "corroborating",
+      "title": "Mordecai",
+      "url": "https://dungeon-crawler-carl.fandom.com/wiki/Mordecai"
+    },
+    {
+      "id": "src-crawlers-cookbook-book6",
+      "kind": "fan-compendium",
+      "trust": "candidate",
+      "title": "Crawler's Cookbook — Book 6 Recap (Mordecai Floor 7 state)",
+      "url": "https://crawlerscookbook.com/recaps/book-6/"
+    },
+    {
+      "id": "src-fandom-royal-court",
+      "kind": "wiki",
+      "trust": "corroborating",
+      "title": "Royal Court of Princess Donut",
+      "url": "https://dungeon-crawler-carl.fandom.com/wiki/Royal_Court_of_Princess_Donut"
+    },
+    {
+      "id": "src-storiluna-book5-epilogue",
+      "kind": "fan-compendium",
+      "trust": "candidate",
+      "title": "StoriLuna — Book 5 Epilogue Summary",
+      "url": "https://www.sparknotesai.com/books/bda1df1a-1a5a-40b1-a906-3993f3022bdb/chapters/5789747f-213a-4761-806f-1cc584b0103b"
+    },
+    {
+      "id": "src-fandom-prepotente",
+      "kind": "wiki",
+      "trust": "corroborating",
+      "title": "Prepotente",
+      "url": "https://dungeon-crawler-carl.fandom.com/wiki/Prepotente"
+    },
+    {
+      "id": "src-fandom-achievement-master",
+      "kind": "wiki",
+      "trust": "corroborating",
+      "title": "Achievement (Master List)",
+      "url": "https://dungeon-crawler-carl.fandom.com/wiki/Achievement"
+    },
+    {
+      "id": "src-penguin-uk-sample",
+      "kind": "official-preview",
+      "trust": "primary",
+      "title": "Penguin UK Official Book Sample (9780241829899)",
+      "url": "https://cdn.penguin.co.uk/dam-assets/books/9780241829899/9780241829899-sample.pdf"
+    },
+    {
+      "id": "src-chapter-summaries-book6",
+      "kind": "fan-compendium",
+      "trust": "candidate",
+      "title": "Chapter Summaries — Book 6 Overview (Entrant Count)",
+      "url": "https://chapter-summaries.com/books/the-eye-of-the-bedlam-bride/"
     }
   ],
   "catalog": {
-    "items": [],
+    "items": [
+      {
+        "id": "item-f7-platinum-venison-box",
+        "name": "Platinum Venison Box (Floor 7)",
+        "category": "box",
+        "rarity": "legendary",
+        "description": "Awarded to Carl upon arriving on Floor 7 while in Prepotente's party."
+      }
+    ],
     "achievements": [
       {
         "id": "achievement-f7-fuck-this-floor",
@@ -215,6 +328,17 @@
             "description": "Gold Pacifist's Box (Gold, 1x per recipient)"
           }
         ]
+      },
+      {
+        "id": "achievement-f7-collective-bargaining",
+        "description": "Verified Floor 7 canon achievement unlocked alongside Fuck This Floor and Pacifist when Prepotente disintegrates the Seventh Floor.",
+        "reward": [
+          {
+            "kind": "other",
+            "description": "Reward tier unstated in available Floor 7 preview text"
+          }
+        ],
+        "title": "Collective Bargaining"
       }
     ]
   },
@@ -305,6 +429,75 @@
       "order": 1
     },
     {
+      "id": "evt-f7-leaderboard-entry",
+      "type": "LeaderboardPublished",
+      "status": "official",
+      "label": "Floor 7 Entry · Official Top-10 (Partial)",
+      "note": "Book 5 Epilogue Floor 7 entry standings: Princess Donut rises to #1 and Carl holds #3 with a 1,600,000-gold (x4) bounty; remaining slots unstated.",
+      "entries": [
+        {
+          "rank": 1,
+          "crawlerName": "Princess Donut",
+          "crawlerId": "crawler-donut"
+        },
+        {
+          "rank": 3,
+          "crawlerName": "Carl",
+          "crawlerId": "crawler-carl",
+          "bountyGold": 1600000
+        }
+      ],
+      "position": {
+        "floor": 7,
+        "book": 5
+      },
+      "summary": "Floor 7 Entry Official Top-10 Leaderboard places Princess Donut #1 and Carl #3 with a 1,600,000-gold (400,000 x4) bounty.",
+      "evidence": [
+        {
+          "sourceId": "src-s-017",
+          "confidence": "confirmed",
+          "locator": {
+            "book": 5
+          }
+        }
+      ],
+      "order": 2
+    },
+    {
+      "id": "evt-f7-chat-pod-lockout",
+      "type": "NarrativeEvent",
+      "kind": "other",
+      "position": {
+        "floor": 7,
+        "book": 5
+      },
+      "summary": "Floor 7 Pole Position starting pods disable all HUD chat and spellcasting, resulting in zero HUD messages during Floor 7’s ~10-minute lifespan.",
+      "notificationDelivery": {
+        "delivered": true,
+        "kind": "floor",
+        "severity": "warning",
+        "title": "Floor 7 Pod Lockout",
+        "message": "All HUD chat and spellcasting are disabled inside Floor 7 starting pods."
+      },
+      "evidence": [
+        {
+          "sourceId": "src-fandom-seventh-floor-p355-f7",
+          "confidence": "confirmed",
+          "locator": {
+            "book": 5
+          }
+        },
+        {
+          "sourceId": "src-fandom-pole-position",
+          "confidence": "confirmed",
+          "locator": {
+            "book": 5
+          }
+        }
+      ],
+      "order": 3
+    },
+    {
       "id": "evt-f7-mordecai-slime",
       "type": "NarrativeEvent",
       "kind": "transformation",
@@ -323,30 +516,28 @@
           }
         }
       ],
-      "order": 2
+      "order": 4
     },
     {
-      "id": "evt-f7-prepotente-party-left",
-      "type": "PartyMemberLeft",
-      "crawlerId": "crawler-prepotente",
-      "newLeaderCrawlerId": "crawler-donut",
+      "id": "evt-f7-f7-awd-001",
+      "type": "NarrativeEvent",
+      "kind": "other",
       "position": {
         "floor": 7,
         "book": 5
       },
-      "summary": "Prepotente formally leaves The Royal Court of Princess Donut minutes into Floor 7, reverting Party Leader status to Princess Donut.",
+      "summary": "Carl receives a Platinum Venison Box upon arriving on Floor 7 while ranked #3 on the Leaderboard.",
       "evidence": [
         {
-          "sourceId": "src-fandom-royal-court-p355-f7",
-          "confidence": "confirmed",
+          "sourceId": "src-fandom-carl-f7-p355-f7",
+          "confidence": "corroborated",
           "locator": {
-            "book": 5,
-            "chapter": 77
+            "book": 5
           }
         },
         {
-          "sourceId": "src-fandom-carl-f7-p355-f7",
-          "confidence": "confirmed",
+          "sourceId": "src-s-017",
+          "confidence": "corroborated",
           "locator": {
             "book": 5
           }
@@ -354,94 +545,37 @@
       ],
       "notificationDelivery": {
         "delivered": true,
-        "kind": "system",
-        "severity": "info",
-        "title": "Prepotente formally leaves The Royal Court of Princess Donut minutes into Floor 7, reverting Party Leader status to Princess Donut."
+        "kind": "reward",
+        "severity": "success",
+        "title": "Floor 7 Arrival Top-10 Grant"
       },
-      "order": 3
-    },
-    {
-      "id": "evt-f7-rule-great-race",
-      "type": "NarrativeEvent",
-      "kind": "rule-changed",
-      "position": {
-        "floor": 7,
-        "book": 5
-      },
-      "summary": "Borant and Valtay engineered The Great Race as a hundreds-of-kilometers, no-backtrack tube labyrinth modeled on the Kiznet fairytale.",
-      "evidence": [
-        {
-          "sourceId": "src-fandom-seventh-floor-f7",
-          "confidence": "confirmed",
-          "locator": {
-            "book": 5,
-            "section": "Epilogue"
-          }
-        },
-        {
-          "sourceId": "src-fandom-stairwells-f7",
-          "confidence": "confirmed",
-          "locator": {
-            "book": 5
-          }
-        }
-      ],
-      "order": 4
-    },
-    {
-      "id": "evt-f7-rule-prepotente-exploit",
-      "type": "NarrativeEvent",
-      "kind": "rule-changed",
-      "position": {
-        "floor": 7,
-        "book": 5
-      },
-      "summary": "Prepotente exploits Floor 7's Prince Rupert's drop tension flaw from the Pole Position Chamber using two Apothecary sponsor tools.",
-      "evidence": [
-        {
-          "sourceId": "src-fandom-seventh-floor-f7",
-          "confidence": "confirmed",
-          "locator": {
-            "book": 5,
-            "section": "Epilogue"
-          }
-        },
-        {
-          "sourceId": "src-wikioasis-seventh-floor-f7",
-          "confidence": "confirmed",
-          "locator": {
-            "book": 5,
-            "section": "Epilogue"
-          }
-        }
-      ],
       "order": 5
     },
     {
-      "id": "evt-f7-spine-001",
-      "type": "NarrativeEvent",
-      "kind": "encounter-resolved",
+      "id": "evt-f7-platinum-venison-box-acquired",
+      "type": "ItemAcquired",
       "position": {
         "floor": 7,
         "book": 5
       },
-      "summary": "In the Book 5 Epilogue, Prepotente breaks Floor 7 mid-broadcast and drops all 38,532 crawlers straight into the Floor 8 exit portals.",
+      "causationId": "evt-f7-f7-awd-001",
+      "item": {
+        "instanceId": "inst-f7-platinum-venison-box",
+        "itemId": "item-f7-platinum-venison-box",
+        "quantity": {
+          "known": true,
+          "value": 1
+        }
+      },
+      "summary": "Carl receives a Platinum Venison Box upon arriving on Floor 7 in Prepotente's Pole Position pod.",
       "evidence": [
         {
-          "sourceId": "src-fandom-seventh-floor-f7",
-          "confidence": "confirmed",
+          "sourceId": "src-fandom-seventh-floor",
           "locator": {
             "book": 5,
             "section": "Epilogue"
-          }
-        },
-        {
-          "sourceId": "src-wikioasis-seventh-floor-f7",
-          "confidence": "confirmed",
-          "locator": {
-            "book": 5,
-            "section": "Epilogue"
-          }
+          },
+          "confidence": "confirmed"
         }
       ],
       "order": 6
@@ -492,25 +626,27 @@
       "order": 7
     },
     {
-      "id": "evt-f7-f7-awd-001",
-      "type": "NarrativeEvent",
-      "kind": "other",
+      "id": "evt-f7-prepotente-party-left",
+      "type": "PartyMemberLeft",
+      "crawlerId": "crawler-prepotente",
+      "newLeaderCrawlerId": "crawler-donut",
       "position": {
         "floor": 7,
         "book": 5
       },
-      "summary": "Carl receives a Platinum Venison Box upon arriving on Floor 7 while ranked #3 on the Leaderboard.",
+      "summary": "Prepotente formally leaves The Royal Court of Princess Donut minutes into Floor 7, reverting Party Leader status to Princess Donut.",
       "evidence": [
         {
-          "sourceId": "src-fandom-carl-f7-p355-f7",
-          "confidence": "corroborated",
+          "sourceId": "src-fandom-royal-court-p355-f7",
+          "confidence": "confirmed",
           "locator": {
-            "book": 5
+            "book": 5,
+            "chapter": 77
           }
         },
         {
-          "sourceId": "src-s-017",
-          "confidence": "corroborated",
+          "sourceId": "src-fandom-carl-f7-p355-f7",
+          "confidence": "confirmed",
           "locator": {
             "book": 5
           }
@@ -518,11 +654,97 @@
       ],
       "notificationDelivery": {
         "delivered": true,
-        "kind": "reward",
-        "severity": "success",
-        "title": "Floor 7 Arrival Top-10 Grant"
+        "kind": "system",
+        "severity": "info",
+        "title": "Prepotente formally leaves The Royal Court of Princess Donut minutes into Floor 7, reverting Party Leader status to Princess Donut."
       },
       "order": 8
+    },
+    {
+      "id": "evt-f7-rule-great-race",
+      "type": "NarrativeEvent",
+      "kind": "rule-changed",
+      "position": {
+        "floor": 7,
+        "book": 5
+      },
+      "summary": "Borant and Valtay engineered The Great Race as a hundreds-of-kilometers, no-backtrack tube labyrinth modeled on the Kiznet fairytale.",
+      "evidence": [
+        {
+          "sourceId": "src-fandom-seventh-floor-f7",
+          "confidence": "confirmed",
+          "locator": {
+            "book": 5,
+            "section": "Epilogue"
+          }
+        },
+        {
+          "sourceId": "src-fandom-stairwells-f7",
+          "confidence": "confirmed",
+          "locator": {
+            "book": 5
+          }
+        }
+      ],
+      "order": 9
+    },
+    {
+      "id": "evt-f7-rule-prepotente-exploit",
+      "type": "NarrativeEvent",
+      "kind": "rule-changed",
+      "position": {
+        "floor": 7,
+        "book": 5
+      },
+      "summary": "Prepotente exploits Floor 7's Prince Rupert's drop tension flaw from the Pole Position Chamber using two Apothecary sponsor tools.",
+      "evidence": [
+        {
+          "sourceId": "src-fandom-seventh-floor-f7",
+          "confidence": "confirmed",
+          "locator": {
+            "book": 5,
+            "section": "Epilogue"
+          }
+        },
+        {
+          "sourceId": "src-wikioasis-seventh-floor-f7",
+          "confidence": "confirmed",
+          "locator": {
+            "book": 5,
+            "section": "Epilogue"
+          }
+        }
+      ],
+      "order": 10
+    },
+    {
+      "id": "evt-f7-spine-001",
+      "type": "NarrativeEvent",
+      "kind": "encounter-resolved",
+      "position": {
+        "floor": 7,
+        "book": 5
+      },
+      "summary": "In the Book 5 Epilogue, Prepotente breaks Floor 7 mid-broadcast and drops all 38,532 crawlers straight into the Floor 8 exit portals.",
+      "evidence": [
+        {
+          "sourceId": "src-fandom-seventh-floor-f7",
+          "confidence": "confirmed",
+          "locator": {
+            "book": 5,
+            "section": "Epilogue"
+          }
+        },
+        {
+          "sourceId": "src-wikioasis-seventh-floor-f7",
+          "confidence": "confirmed",
+          "locator": {
+            "book": 5,
+            "section": "Epilogue"
+          }
+        }
+      ],
+      "order": 11
     },
     {
       "id": "evt-f7-f7-ach-001",
@@ -562,7 +784,7 @@
         "severity": "success",
         "title": "Achievement Unlocked: Fuck This Floor"
       },
-      "order": 9
+      "order": 12
     },
     {
       "id": "evt-f7-f7-ach-002",
@@ -595,17 +817,16 @@
         "severity": "success",
         "title": "Achievement Unlocked: Pacifist"
       },
-      "order": 10
+      "order": 13
     },
     {
       "id": "evt-f7-f7-ach-003",
-      "type": "NarrativeEvent",
-      "kind": "other",
+      "type": "AchievementUnlocked",
       "position": {
         "floor": 7,
         "book": 5
       },
-      "summary": "Collective Bargaining appears as a Table of Contents entry under Floor 7 on the Achievement wiki page without corroborating details.",
+      "summary": "Carl, Donut, Katia, and all surviving Floor 7 crawlers unlock Collective Bargaining when Prepotente disintegrates the Seventh Floor (confirmed by official Penguin UK preview text).",
       "evidence": [
         {
           "sourceId": "src-s-056",
@@ -622,76 +843,8 @@
           }
         }
       ],
-      "order": 11
-    },
-    {
-      "id": "evt-f7-leaderboard-entry",
-      "type": "LeaderboardPublished",
-      "status": "official",
-      "label": "Floor 7 Entry · Official Top-10 (Partial)",
-      "note": "Book 5 Epilogue Floor 7 entry standings: Princess Donut rises to #1 and Carl holds #3 with a 1,600,000-gold (x4) bounty; remaining slots unstated.",
-      "entries": [
-        {
-          "rank": 1,
-          "crawlerName": "Princess Donut",
-          "crawlerId": "crawler-donut"
-        },
-        {
-          "rank": 3,
-          "crawlerName": "Carl",
-          "crawlerId": "crawler-carl",
-          "bountyGold": 1600000
-        }
-      ],
-      "position": {
-        "floor": 7,
-        "book": 5
-      },
-      "summary": "Floor 7 Entry Official Top-10 Leaderboard places Princess Donut #1 and Carl #3 with a 1,600,000-gold (400,000 x4) bounty.",
-      "evidence": [
-        {
-          "sourceId": "src-s-017",
-          "confidence": "confirmed",
-          "locator": {
-            "book": 5
-          }
-        }
-      ],
-      "order": 12
-    },
-    {
-      "id": "evt-f7-chat-pod-lockout",
-      "type": "NarrativeEvent",
-      "kind": "other",
-      "position": {
-        "floor": 7,
-        "book": 5
-      },
-      "summary": "Floor 7 Pole Position starting pods disable all HUD chat and spellcasting, resulting in zero HUD messages during Floor 7’s ~10-minute lifespan.",
-      "notificationDelivery": {
-        "delivered": true,
-        "kind": "floor",
-        "severity": "warning",
-        "title": "Floor 7 Pod Lockout",
-        "message": "All HUD chat and spellcasting are disabled inside Floor 7 starting pods."
-      },
-      "evidence": [
-        {
-          "sourceId": "src-fandom-seventh-floor-p355-f7",
-          "confidence": "confirmed",
-          "locator": {
-            "book": 5
-          }
-        },
-        {
-          "sourceId": "src-fandom-pole-position",
-          "confidence": "confirmed",
-          "locator": {
-            "book": 5
-          }
-        }
-      ],
-      "order": 13
+      "achievementId": "achievement-f7-collective-bargaining",
+      "order": 14
     },
     {
       "id": "evt-f7-collapsed",
@@ -728,7 +881,7 @@
           }
         }
       ],
-      "order": 14
+      "order": 15
     }
   ]
 }

@@ -166,5 +166,110 @@
     "trust": "candidate",
     "title": "Leaderboard at end of Book 5 (r/DungeonCrawlerCarl)",
     "url": "https://www.reddit.com/r/DungeonCrawlerCarl/comments/1norsem/leaderboard_at_end_of_book_5/"
+  },
+  {
+    "id": "src-wiki-floor7",
+    "kind": "wiki",
+    "trust": "corroborating",
+    "title": "Seventh Floor (Dungeon Crawler Carl Wiki)",
+    "url": "https://dungeon-crawler-carl.fandom.com/wiki/Seventh_Floor"
+  },
+  {
+    "id": "src-wiki-pole-pos",
+    "kind": "wiki",
+    "trust": "corroborating",
+    "title": "Seventh Floor Pole Position (Dungeon Crawler Carl Wiki)",
+    "url": "https://dungeon-crawler-carl.fandom.com/wiki/Seventh_Floor_Pole_Position"
+  },
+  {
+    "id": "src-wiki-leaderboard",
+    "kind": "wiki",
+    "trust": "corroborating",
+    "title": "Leaderboard (Dungeon Crawler Carl Wiki)",
+    "url": "https://dungeon-crawler-carl.fandom.com/wiki/Leaderboard"
+  },
+  {
+    "id": "src-fandom-carl-f7",
+    "kind": "wiki",
+    "trust": "corroborating",
+    "title": "Carl/Floor 7 | Dungeon Crawler Carl Wiki | Fandom",
+    "url": "https://dungeon-crawler-carl.fandom.com/wiki/Carl/Floor_7"
+  },
+  {
+    "id": "src-fandom-seventh-floor",
+    "kind": "wiki",
+    "trust": "corroborating",
+    "title": "Seventh Floor",
+    "url": "https://dungeon-crawler-carl.fandom.com/wiki/Seventh_Floor"
+  },
+  {
+    "id": "src-fandom-fuck-this-floor",
+    "kind": "wiki",
+    "trust": "corroborating",
+    "title": "Fuck This Floor Achievement | Dungeon Crawler Carl Wiki",
+    "url": "https://dungeon-crawler-carl.fandom.com/wiki/Fuck_This_Floor_Achievement"
+  },
+  {
+    "id": "src-fandom-pacifist",
+    "kind": "wiki",
+    "trust": "corroborating",
+    "title": "Pacifist Achievement | Dungeon Crawler Carl Wiki",
+    "url": "https://dungeon-crawler-carl.fandom.com/wiki/Pacifist_Achievement"
+  },
+  {
+    "id": "src-fandom-mordecai",
+    "kind": "wiki",
+    "trust": "corroborating",
+    "title": "Mordecai",
+    "url": "https://dungeon-crawler-carl.fandom.com/wiki/Mordecai"
+  },
+  {
+    "id": "src-crawlers-cookbook-book6",
+    "kind": "fan-compendium",
+    "trust": "candidate",
+    "title": "Crawler's Cookbook — Book 6 Recap (Mordecai Floor 7 state)",
+    "url": "https://crawlerscookbook.com/recaps/book-6/"
+  },
+  {
+    "id": "src-fandom-royal-court",
+    "kind": "wiki",
+    "trust": "corroborating",
+    "title": "Royal Court of Princess Donut",
+    "url": "https://dungeon-crawler-carl.fandom.com/wiki/Royal_Court_of_Princess_Donut"
+  },
+  {
+    "id": "src-storiluna-book5-epilogue",
+    "kind": "fan-compendium",
+    "trust": "candidate",
+    "title": "StoriLuna — Book 5 Epilogue Summary",
+    "url": "https://www.sparknotesai.com/books/bda1df1a-1a5a-40b1-a906-3993f3022bdb/chapters/5789747f-213a-4761-806f-1cc584b0103b"
+  },
+  {
+    "id": "src-fandom-prepotente",
+    "kind": "wiki",
+    "trust": "corroborating",
+    "title": "Prepotente",
+    "url": "https://dungeon-crawler-carl.fandom.com/wiki/Prepotente"
+  },
+  {
+    "id": "src-fandom-achievement-master",
+    "kind": "wiki",
+    "trust": "corroborating",
+    "title": "Achievement (Master List)",
+    "url": "https://dungeon-crawler-carl.fandom.com/wiki/Achievement"
+  },
+  {
+    "id": "src-penguin-uk-sample",
+    "kind": "official-preview",
+    "trust": "primary",
+    "title": "Penguin UK Official Book Sample (9780241829899)",
+    "url": "https://cdn.penguin.co.uk/dam-assets/books/9780241829899/9780241829899-sample.pdf"
+  },
+  {
+    "id": "src-chapter-summaries-book6",
+    "kind": "fan-compendium",
+    "trust": "candidate",
+    "title": "Chapter Summaries — Book 6 Overview (Entrant Count)",
+    "url": "https://chapter-summaries.com/books/the-eye-of-the-bedlam-bride/"
   }
 ]
