@@ -19,8 +19,8 @@ This is structured evidence extraction, not CCI runtime modeling or semantic val
    - `concept: title-grant` (grant or upgrade of a named Title and its stated mechanical effects)
    - `concept: award-causation` (standalone causation link tying a specific trigger to a Reward Box when not already covered by an `achievement-unlock` or `quest-resolved` claim)
 3. **Structured attribution, causation & chronology in `claim.detail`:**
-   - Explicitly include `subject: <exact achievement, quest, or title name>` and `owner: <carl|donut|katia|party|all-crawlers|other:...>`.
-   - When applicable, preserve `witness: <carl|donut|katia|other:...>`, `triggeredBy: <kill|action|quest|achievement|deity|floor-rule|sponsor|other>:<detail>`, and `grantsReward: <exact box name & tier | title | penalty | none | unstated>`.
+   - Explicitly include `subject: <exact achievement, quest, or title name>`, `owner: <carl|donut|katia|party|all-crawlers|other:...>`, `triggeredBy: <kill|action|quest|achievement|deity|floor-rule|sponsor|other>:<detail>` (or `triggeredBy: unstated`), and `grantsReward: <exact box name & tier | title | penalty | none | unstated>` on **every** claim (never omit `triggeredBy` or `grantsReward`; use `none` or `unstated` when appropriate).
+   - When applicable, preserve `witness: <carl|donut|katia|other:...>`.
    - For quests, include `questScope: <personal|party|world|deity|guild>` and `status: <accepted|updated|completed|failed|expired|voided>`.
    - Include `book: <3|4|5>` and `chapter: <number or unstated>` in `claim.detail`; in `evidence[].locator`, include `book` and a positive integer `chapter` **only when known** (omit `chapter` from `evidence[].locator` when unknown).
 4. **Keep transitions atomic:** Never merge quest acceptance with quest updates or completion/failure — emit separate claims with their own chapter anchors and intra-floor `dependencies[]` links.
