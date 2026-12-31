@@ -66,14 +66,30 @@ test("#358: Compiled Floors 5-7 project full replay-aware Top-10 Leaderboards th
   assert.equal(f5Open.entries[1].level, 41);
   assert.equal(f5Open.entries[1].bountyGold, 1000000);
 
-  // Floor 5 Final: #1 Carl (L47, 2M)
-  const f5Final = projectState(compiledTimeline, seqOf("evt-f5-leaderboard-final")).leaderboard;
+  // Floor 5 Mid-Floor & Final: Popov bounty is 400,000g (x2), Carl rises to #1 (L47, 2M), chapters omitted when unstated
+  const f5MidEvt = compiledTimeline.events.find((e) => e.id === "evt-f5-leaderboard-midfloor");
+  assert.equal(f5MidEvt.position.chapter, undefined);
+  const f5Mid = projectState(compiledTimeline, f5MidEvt.sequence).leaderboard;
+  assert.equal(
+    f5Mid.entries.find((e) => e.crawlerName === "Dmitri & Maxim Popov")?.bountyGold,
+    400000,
+  );
+
+  const f5FinalEvt = compiledTimeline.events.find((e) => e.id === "evt-f5-leaderboard-final");
+  assert.equal(f5FinalEvt.position.chapter, undefined);
+  const f5Final = projectState(compiledTimeline, f5FinalEvt.sequence).leaderboard;
   assert.equal(f5Final.entries[0].crawlerName, "Carl");
   assert.equal(f5Final.entries[0].level, 47);
   assert.equal(f5Final.entries[0].bountyGold, 2000000);
+  assert.equal(
+    f5Final.entries.find((e) => e.crawlerName === "Dmitri & Maxim Popov")?.bountyGold,
+    400000,
+  );
 
-  // Floor 6 Opening: #1 Carl (L54, 3M), #3 Prepotente (L55, 1.2M), #4 Princess Donut (L41, 900k)
-  const f6Open = projectState(compiledTimeline, seqOf("evt-f6-leaderboard-opening")).leaderboard;
+  // Floor 6 Opening: #1 Carl (L54, 3M), #3 Prepotente (L55, 1.2M), #4 Princess Donut (L41, 900k), chapter omitted
+  const f6OpenEvt = compiledTimeline.events.find((e) => e.id === "evt-f6-leaderboard-opening");
+  assert.equal(f6OpenEvt.position.chapter, undefined);
+  const f6Open = projectState(compiledTimeline, f6OpenEvt.sequence).leaderboard;
   assert.equal(f6Open.entries.length, 10);
   assert.equal(f6Open.entries[0].crawlerName, "Carl");
   assert.equal(f6Open.entries[0].level, 54);

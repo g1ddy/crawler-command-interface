@@ -1040,7 +1040,7 @@
         "rank": 5,
         "crawlerName": "Dmitri & Maxim Popov",
         "level": 37,
-        "bountyGold": 200000
+        "bountyGold": 400000
       },
       {
         "rank": 6,
@@ -1075,8 +1075,7 @@
     ],
     "position": {
       "floor": 5,
-      "book": 4,
-      "chapter": 16
+      "book": 4
     },
     "summary": "Floor 5 Mid-Floor Official Top-10 Leaderboard keeps Carl #2 (Level 44) and Donut #4 (Level 36) while Chirag Ali enters at #10.",
     "evidence": [
@@ -2493,7 +2492,7 @@
         "rank": 5,
         "crawlerName": "Dmitri & Maxim Popov",
         "level": 43,
-        "bountyGold": 200000
+        "bountyGold": 400000
       },
       {
         "rank": 6,
@@ -2528,8 +2527,7 @@
     ],
     "position": {
       "floor": 5,
-      "book": 4,
-      "chapter": 34
+      "book": 4
     },
     "summary": "Floor 5 Final Official Top-10 Leaderboard elevates Carl to #1 (Level 47, 2,000,000g bounty) ahead of Lucia Mar (#2) and Prepotente (#3), with Princess Donut #4.",
     "evidence": [

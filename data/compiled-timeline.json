@@ -12,7 +12,7 @@
       }
     },
     "createdAt": "2026-09-28T00:55:16.404Z",
-    "updatedAt": "2026-12-31T02:47:12.442Z"
+    "updatedAt": "2026-12-31T05:12:36.094Z"
   },
   "floors": [
     {
@@ -11872,8 +11872,7 @@
       "type": "LeaderboardPublished",
       "position": {
         "floor": 5,
-        "book": 4,
-        "chapter": 16
+        "book": 4
       },
       "summary": "Floor 5 Mid-Floor Official Top-10 Leaderboard keeps Carl #2 (Level 44) and Donut #4 (Level 36) while Chirag Ali enters at #10.",
       "evidence": [
@@ -11920,7 +11919,7 @@
           "rank": 5,
           "crawlerName": "Dmitri & Maxim Popov",
           "level": 37,
-          "bountyGold": 200000
+          "bountyGold": 400000
         },
         {
           "rank": 6,
@@ -13512,8 +13511,7 @@
       "type": "LeaderboardPublished",
       "position": {
         "floor": 5,
-        "book": 4,
-        "chapter": 34
+        "book": 4
       },
       "summary": "Floor 5 Final Official Top-10 Leaderboard elevates Carl to #1 (Level 47, 2,000,000g bounty) ahead of Lucia Mar (#2) and Prepotente (#3), with Princess Donut #4.",
       "evidence": [
@@ -13560,7 +13558,7 @@
           "rank": 5,
           "crawlerName": "Dmitri & Maxim Popov",
           "level": 43,
-          "bountyGold": 200000
+          "bountyGold": 400000
         },
         {
           "rank": 6,
@@ -13900,8 +13898,7 @@
       "type": "LeaderboardPublished",
       "position": {
         "floor": 6,
-        "book": 5,
-        "chapter": 1
+        "book": 5
       },
       "summary": "Floor 6 Opening Official Top-10 Leaderboard keeps Carl #1 (Level 54, 3,000,000g bounty), Lucia Mar #2, Prepotente #3 (Level 55), and Princess Donut #4 (Level 41, 900,000g).",
       "evidence": [
@@ -13909,8 +13906,7 @@
           "sourceId": "src-fandom-leaderboard-f6",
           "confidence": "confirmed",
           "locator": {
-            "book": 5,
-            "chapter": 1
+            "book": 5
           }
         }
       ],

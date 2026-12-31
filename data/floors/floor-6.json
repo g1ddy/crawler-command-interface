@@ -1303,8 +1303,7 @@
       ],
       "position": {
         "floor": 6,
-        "book": 5,
-        "chapter": 1
+        "book": 5
       },
       "summary": "Floor 6 Opening Official Top-10 Leaderboard keeps Carl #1 (Level 54, 3,000,000g bounty), Lucia Mar #2, Prepotente #3 (Level 55), and Princess Donut #4 (Level 41, 900,000g).",
       "evidence": [
@@ -1312,8 +1311,7 @@
           "sourceId": "src-fandom-leaderboard-f6",
           "confidence": "confirmed",
           "locator": {
-            "book": 5,
-            "chapter": 1
+            "book": 5
           }
         }
       ],
