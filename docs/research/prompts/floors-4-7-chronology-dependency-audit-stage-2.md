@@ -57,49 +57,68 @@ This is structured evidence extraction, not CCI runtime modeling or code authori
 
 ## YAML Contract
 
-The repository schema (`app/domain/schema/research-claim.schema.json`) is authoritative. Emit one YAML code block per floor (`floor: 4` through `floor: 7`), labeled with a brief floor heading (e.g., `### Floor 4`, `### Floor 5`, `### Floor 6`, `### Floor 7`) and no other prose:
+The repository schema (`app/domain/schema/research-claim.schema.json`) is authoritative. Emit one YAML code block per floor (`floor: 4` through `floor: 7`), labeled with a brief floor heading (e.g., `### Floor 4`, `### Floor 5`, `### Floor 6`, `### Floor 7`) and no other prose.
+
+> **Template Notice:** The YAML block below is strictly an illustrative schema template using placeholder values (`<...>`). Never copy example claims into your output — extract only facts directly supported by the supplied Stage 1 report.
 
 ```yaml
 schemaVersion: crawler-research/v1
 storyId: dcc
 floor: 6
 sources:
-  - id: src-fandom-book5
+  - id: src-example-source
     kind: wiki
     trust: corroborating
-    title: Book 5 Chapter Summaries | Dungeon Crawler Carl Wiki
-    url: https://dungeon-crawler-carl.fandom.com/wiki/Book_5_Chapter_Summaries
+    title: "<Exact Source Title from Stage 1>"
+    url: https://example-wiki-url-from-stage-1.invalid/page
 claims:
   - id: F6-ANC-001
     domain: quest
     kind: event
     claim:
-      summary: "The Creeping Apocalypse mandatory world quest is issued at sunrise and fails at sunset in Book 5: Chapter 48."
-      detail: "concept: chapter-anchor | subject: The Creeping Apocalypse | owner: all-crawlers | triggeredBy: floor-rule:Miriam Dom death at sunrise | book: 5 | chapter: 48 | delivery: delivered-hud-notice | kind: quest | severity: critical | Anchors both issuance and failure of The Creeping Apocalypse to Book 5, Chapter 48, correcting unanchored quest records stranded after Chapter 77."
+      summary: "<Quest Name> is issued in Book 5: Chapter <N>."
+      detail: "concept: chapter-anchor | subject: <Quest Name> issuance | owner: all-crawlers | triggeredBy: floor-rule:<trigger from Stage 1> | book: 5 | chapter: <N> | delivery: delivered-hud-notice | kind: quest | severity: critical | Anchors quest issuance as an atomic event."
     evidence:
-      - sourceId: src-fandom-book5
+      - sourceId: src-example-source
         locator:
           book: 5
-          chapter: 48
+          chapter: 1
         relationship: supports
         confidence: confirmed
+    unknowns:
+      - verbatim_notice_text_unrecorded
+  - id: F6-ANC-002
+    domain: quest
+    kind: event
+    claim:
+      summary: "<Quest Name> fails at its deadline in Book 5: Chapter <N>."
+      detail: "concept: chapter-anchor | subject: <Quest Name> failure | owner: all-crawlers | triggeredBy: quest:<Quest Name> expiration | book: 5 | chapter: <N> | delivery: delivered-hud-notice | kind: quest | severity: critical | Anchors quest failure separately from issuance to preserve strict claim atomicity."
+    evidence:
+      - sourceId: src-example-source
+        locator:
+          book: 5
+          chapter: 1
+        relationship: supports
+        confidence: confirmed
+    dependencies:
+      - F6-ANC-001
     unknowns:
       - verbatim_notice_text_unrecorded
   - id: F6-DEP-001
     domain: floor-system
     kind: event
     claim:
-      summary: "Failure of The Creeping Apocalypse in Chapter 48 causally triggers permanent 10-hour Blood Bars across Floor 6."
-      detail: "concept: causal-dependency | subject: Blood Bar activation | owner: all-crawlers | prerequisite: The Creeping Apocalypse failure at sunset | dependent: 10-hour Blood Bars permanently activated | triggeredBy: quest:The Creeping Apocalypse expiration | book: 5 | chapter: 48 | delivery: delivered-hud-notice | kind: floor | severity: critical | Verifies strict causal ordering from dawn issuance to sunset failure to permanent Blood Bar activation within Chapter 48."
+      summary: "Failure of <Quest Name> in Chapter <N> causally triggers <Floor Penalty>."
+      detail: "concept: causal-dependency | subject: <Floor Penalty> | owner: all-crawlers | prerequisite: <Quest Name> failure | dependent: <Floor Penalty> activated | triggeredBy: quest:<Quest Name> expiration | book: 5 | chapter: <N> | delivery: delivered-hud-notice | kind: floor | severity: critical | Verifies strict causal ordering from failure to penalty."
     evidence:
-      - sourceId: src-fandom-book5
+      - sourceId: src-example-source
         locator:
           book: 5
-          chapter: 48
+          chapter: 1
         relationship: supports
         confidence: confirmed
     dependencies:
-      - F6-ANC-001
+      - F6-ANC-002
     unknowns:
       - verbatim_notice_text_unrecorded
 ```
