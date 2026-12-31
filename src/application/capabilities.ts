@@ -1,6 +1,7 @@
 import type {
   CrawlerEvent,
   CrawlerState,
+  CrawlerTimelineDocument,
   ProjectedObservationsState,
 } from "../../app/domain/types";
 
@@ -25,6 +26,14 @@ export interface CapabilityEvaluationInput {
   sequence: number;
 }
 
+export interface CapabilityUnlockBoundary {
+  sequence: number;
+  floor?: number;
+  book?: number;
+  chapter?: number;
+  summary?: string;
+}
+
 export function evaluateCanonCapabilities(
   input: CapabilityEvaluationInput,
 ): CanonCapabilities {
@@ -45,4 +54,67 @@ export function evaluateCanonCapabilities(
       (event) => event.sequence <= sequence && event.notificationDelivery?.delivered === true,
     ),
   };
+}
+
+function boundaryFromEvent(event: Pick<CrawlerEvent, "sequence" | "position" | "summary">): CapabilityUnlockBoundary {
+  return {
+    sequence: event.sequence,
+    floor: event.position?.floor,
+    book: event.position?.book,
+    chapter: event.position?.chapter,
+    summary: event.summary,
+  };
+}
+
+/**
+ * Dynamically derives the first timeline sequence and story position where a
+ * canon-gated capability unlocks. Returns null for always-available views or
+ * when the current timeline document never unlocks the capability.
+ */
+export function findCapabilityUnlockBoundary(
+  timelineDoc: Pick<CrawlerTimelineDocument, "events" | "observations">,
+  capability: CanonCapability,
+): CapabilityUnlockBoundary | null {
+  if (capability === "crawler" || capability === "inventory" || capability === "skills") {
+    return null;
+  }
+
+  const sortedEvents = [...timelineDoc.events].sort((a, b) => a.sequence - b.sequence);
+
+  if (capability === "ratings") {
+    const broadcastObservations = [...(timelineDoc.observations ?? [])]
+      .filter((obs) => obs.kind === "broadcast-metrics")
+      .sort((a, b) => a.sequence - b.sequence);
+    const firstObs = broadcastObservations[0];
+    if (!firstObs) return null;
+    const matchingEvent = sortedEvents.find((event) => event.sequence === firstObs.sequence);
+    return {
+      sequence: firstObs.sequence,
+      floor: matchingEvent?.position?.floor,
+      book: matchingEvent?.position?.book,
+      chapter: matchingEvent?.position?.chapter,
+      summary: matchingEvent?.summary,
+    };
+  }
+
+  const matcher: ((event: CrawlerTimelineDocument["events"][number]) => boolean) | null = (() => {
+    switch (capability) {
+      case "magic":
+        return (event) => event.type === "SpellGranted";
+      case "quests":
+        return (event) => event.type === "QuestUpdated";
+      case "party":
+        return (event) => event.type === "PartyFormed" || event.type === "PartyMemberJoined";
+      case "pet":
+        return (event) => event.type === "PetAcquired" || event.type === "PetBonded";
+      case "messages":
+        return (event) => event.type === "ChatChannelUnlocked" || event.type === "MessageReceived";
+      case "notifications":
+        return (event) => event.notificationDelivery?.delivered === true;
+    }
+  })();
+
+  if (!matcher) return null;
+  const firstEvent = sortedEvents.find(matcher);
+  return firstEvent ? boundaryFromEvent(firstEvent) : null;
 }

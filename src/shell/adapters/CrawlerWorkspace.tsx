@@ -24,6 +24,7 @@ import { RootNavigation } from "../navigation/RootNavigation";
 import { ReplaySurface } from "../replay/ReplaySurface";
 import { WorkspaceOverlays } from "../overlays/WorkspaceOverlays";
 import { ShellFrame } from "../ShellFrame";
+import { findCapabilityUnlockBoundary } from "../../application/capabilities";
 import type { CrawlerSession } from "../../application/crawler-session";
 
 import type {
@@ -44,6 +45,7 @@ export function CrawlerWorkspace({
   session: {
     snapshot: Pick<
       CrawlerSession["snapshot"],
+      | "timelineDoc"
       | "events"
       | "sources"
       | "currentSeq"
@@ -74,6 +76,7 @@ export function CrawlerWorkspace({
   setToastMessage: (message: string | null) => void;
 }) {
   const {
+    timelineDoc,
     events,
     sources,
     currentSeq,
@@ -95,9 +98,11 @@ export function CrawlerWorkspace({
     getCurrentLocationSearch,
     getServerLocationSearch,
   );
-  const { view: resolvedView, shouldReplaceUrl } = resolveTabFromSearch(
-    locationSearch,
-    capabilities,
+  const { view: resolvedView, shouldReplaceUrl } = resolveTabFromSearch(locationSearch);
+  const isActiveViewLocked = !capabilities[resolvedView];
+  const unlockBoundary = useMemo(
+    () => (isActiveViewLocked ? findCapabilityUnlockBoundary(timelineDoc, resolvedView) : null),
+    [isActiveViewLocked, timelineDoc, resolvedView],
   );
 
   useEffect(() => {
@@ -414,6 +419,9 @@ export function CrawlerWorkspace({
         events={events}
         sequence={currentSeq}
         isLive={isLive}
+        isLocked={isActiveViewLocked}
+        unlockBoundary={unlockBoundary}
+        onSelectView={transitionView}
         provenanceItem={provenanceItem}
         setProvenanceItem={setProvenanceItem}
         inventoryFilter={inventoryFilter}

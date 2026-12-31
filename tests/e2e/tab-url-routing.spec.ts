@@ -132,13 +132,11 @@ test("existing ?hud= query parameter is preserved across tab switches and invali
   await expect(page).toHaveURL(/\/crawler-command-interface\/\?hud=tactical$/);
 });
 
-test("scrubbing backward before a canon-gated tab locks strips ?tab= via replaceState without losing replay", async ({ page }) => {
+test("scrubbing backward before a canon-gated tab preserves ?tab=, shows locked placeholder, and recovers on scrub forward or jump", async ({ page }) => {
   await page.goto(`${pagesPath}?hud=tactical`);
-  await navigation(page).getByRole("button", { name: "PARTY", exact: true }).click();
-  await expect(navigation(page).getByRole("button", { name: "PARTY", exact: true })).toHaveAttribute(
-    "aria-pressed",
-    "true",
-  );
+  const partyTab = navigation(page).getByRole("button", { name: "PARTY", exact: true });
+  await partyTab.click();
+  await expect(partyTab).toHaveAttribute("aria-pressed", "true");
   await expect(page).toHaveURL(/\/crawler-command-interface\/\?hud=tactical&tab=party$/);
 
   const historyLengthBeforeScrub = await page.evaluate(() => window.history.length);
@@ -148,14 +146,37 @@ test("scrubbing backward before a canon-gated tab locks strips ?tab= via replace
   const partySequence = boundary("PartyFormed");
   await slider.fill(String(partySequence - 1));
 
-  await expect(navigation(page).getByRole("button", { name: "PARTY", exact: true })).toHaveCount(0);
+  // Stays on PARTY with ?tab=party preserved and renders the in-tab locked placeholder
+  await expect(partyTab).toHaveAttribute("aria-pressed", "true");
+  await expect(partyTab).toHaveAttribute("data-locked", "true");
+  await expect(page).toHaveURL(/\/crawler-command-interface\/\?hud=tactical&tab=party$/);
+  await expect(page.getByTestId("replay-status-badge")).toHaveAttribute("data-live", "false");
+
+  const placeholder = page.getByTestId("locked-tab-placeholder");
+  await expect(placeholder).toBeVisible();
+  await expect(placeholder).toHaveAttribute("data-locked-view", "party");
+  await expect(placeholder.getByRole("heading", { level: 1, name: "PARTY" })).toBeVisible();
+  await expect(page.locator("main h1")).toHaveCount(1);
+
+  const historyLengthAfterScrub = await page.evaluate(() => window.history.length);
+  expect(historyLengthAfterScrub).toBe(historyLengthBeforeScrub);
+
+  // Clicking JUMP TO UNLOCK restores the live PARTY view in place
+  await placeholder.getByRole("button", { name: `JUMP TO UNLOCK (SEQ #${partySequence})` }).click();
+  await expect(placeholder).toHaveCount(0);
+  await expect(partyTab).toHaveAttribute("aria-pressed", "true");
+  await expect(partyTab).not.toHaveAttribute("data-locked", "true");
+  await expect(slider).toHaveValue(String(partySequence));
+  await expect(page).toHaveURL(/\/crawler-command-interface\/\?hud=tactical&tab=party$/);
+
+  // Scrubbing backward again and clicking VIEW CRAWLER switches cleanly to CRAWLER while preserving ?hud=tactical
+  await slider.fill(String(partySequence - 1));
+  await expect(placeholder).toBeVisible();
+  await placeholder.getByRole("button", { name: "VIEW CRAWLER", exact: true }).click();
   await expect(navigation(page).getByRole("button", { name: "CRAWLER", exact: true })).toHaveAttribute(
     "aria-pressed",
     "true",
   );
+  await expect(partyTab).toHaveCount(0);
   await expect(page).toHaveURL(/\/crawler-command-interface\/\?hud=tactical$/);
-  await expect(page.getByTestId("replay-status-badge")).toHaveAttribute("data-live", "false");
-
-  const historyLengthAfterScrub = await page.evaluate(() => window.history.length);
-  expect(historyLengthAfterScrub).toBe(historyLengthBeforeScrub);
 });

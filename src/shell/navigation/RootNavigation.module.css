@@ -45,6 +45,25 @@
   background: var(--hud-panel-raised-bg);
 }
 
+.destination[data-locked="true"] {
+  color: var(--hud-text-secondary);
+  border-block-end-style: dashed;
+  border-color: var(--hud-border-color);
+}
+
+.lockedTag {
+  padding: 0.1rem 0.35rem;
+  font-size: 0.65rem;
+  font-family: var(--hud-font-mono);
+  font-weight: 700;
+  line-height: 1;
+  border-radius: var(--hud-radius-xs);
+  background: var(--hud-panel-sunken-bg);
+  border: 1px solid var(--hud-border-subtle);
+  color: var(--hud-text-subdued);
+  letter-spacing: 0.06em;
+}
+
 .badge {
   display: inline-flex;
   align-items: center;

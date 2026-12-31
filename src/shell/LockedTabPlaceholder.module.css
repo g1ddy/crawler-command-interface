@@ -1,0 +1,79 @@
+.wrapper {
+  display: grid;
+  gap: var(--hud-space-md);
+  align-content: start;
+}
+
+.panel {
+  max-inline-size: 46rem;
+}
+
+.message {
+  margin: 0;
+  color: var(--hud-text-secondary);
+  font-size: var(--text-sm);
+  line-height: 1.6;
+}
+
+.meta {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(11rem, 1fr));
+  gap: var(--hud-space-xs);
+  margin: 0;
+}
+
+.summaryRow {
+  grid-column: 1 / -1;
+}
+
+.actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--hud-space-sm);
+  padding-block-start: var(--hud-space-xs);
+}
+
+.primaryAction,
+.secondaryAction {
+  min-block-size: var(--hud-touch-target-min);
+  padding: var(--hud-space-xs) var(--hud-space-md);
+  border-radius: var(--hud-radius-xs);
+  font-family: var(--hud-font-mono);
+  font-size: var(--text-xs);
+  font-weight: 700;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  cursor: pointer;
+  transition: background-color var(--hud-transition-duration) ease,
+    border-color var(--hud-transition-duration) ease,
+    color var(--hud-transition-duration) ease;
+}
+
+.primaryAction {
+  background: var(--color-accent-surface);
+  border: 1px solid var(--color-accent-border);
+  color: var(--hud-text-author);
+}
+
+.primaryAction:hover {
+  background: var(--hud-panel-raised-bg);
+  border-color: var(--hud-text-author);
+  color: var(--hud-text-primary);
+}
+
+.secondaryAction {
+  background: var(--hud-panel-sunken-bg);
+  border: 1px solid var(--hud-border-subtle);
+  color: var(--hud-text-secondary);
+}
+
+.secondaryAction:hover {
+  border-color: var(--hud-border-color);
+  color: var(--hud-text-primary);
+}
+
+.primaryAction:focus-visible,
+.secondaryAction:focus-visible {
+  outline: var(--hud-focus-ring);
+  outline-offset: 2px;
+}

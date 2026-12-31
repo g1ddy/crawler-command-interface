@@ -14,7 +14,7 @@ test.beforeEach(async ({ page }) => {
 });
 
 for (const [domain, eventType] of [["PARTY", "PartyFormed"], ["PET", "PetAcquired"], ["MESSAGES", "ChatChannelUnlocked"]]) {
-  test(`${domain} enters at its sourced boundary and falls back without losing replay`, async ({ page }) => {
+  test(`${domain} enters at its sourced boundary, shows in-tab locked placeholder on backward scrub, and recovers on forward scrub`, async ({ page }) => {
     await enterReplayByScrubbing(page);
     const slider = page.getByRole("slider", { name: "Selected timeline sequence" });
     const sequence = boundary(eventType);
@@ -26,12 +26,15 @@ for (const [domain, eventType] of [["PARTY", "PartyFormed"], ["PET", "PetAcquire
     await destination.click();
     await expect(destination).toHaveAttribute("aria-pressed", "true");
     await slider.fill(String(sequence - 1));
-    await expect(destination).toHaveCount(0);
-    await expect(navigation(page).getByRole("button", { name: "CRAWLER", exact: true })).toHaveAttribute("aria-pressed", "true");
+    await expect(destination).toHaveAttribute("aria-pressed", "true");
+    await expect(destination).toHaveAttribute("data-locked", "true");
+    await expect(page.getByTestId("locked-tab-placeholder")).toBeVisible();
     await expect(slider).toHaveValue(String(sequence - 1));
     await expect(page.getByTestId("replay-status-badge")).toHaveAttribute("data-live", "false");
     if (maxSeq) await slider.fill(maxSeq);
-    await expect(destination).toBeVisible();
+    await expect(page.getByTestId("locked-tab-placeholder")).toHaveCount(0);
+    await expect(destination).toHaveAttribute("aria-pressed", "true");
+    await expect(destination).not.toHaveAttribute("data-locked", "true");
     await expect(page.getByTestId("replay-status-badge")).toHaveAttribute("data-live", "true");
   });
 }

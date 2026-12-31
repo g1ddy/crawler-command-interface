@@ -93,20 +93,25 @@ test("Navigation Contract: derives primary navigation given full capability snap
   assert.strictEqual("shortcutKey" in activeItem, false);
 });
 
-test("Navigation Contract: filters unavailable root views and falls back safely", () => {
+test("Navigation Contract: preserves active locked root view while marking it unavailable", () => {
   const contract = deriveNavigationContract({
     capabilities: mockCapabilitiesMinimal,
     activeView: "quests", // unavailable in minimal capabilities
   });
 
-  // Since 'quests' is unavailable, it must fall back safely to 'crawler'
-  assert.strictEqual(contract.primaryNavigation.activeView, "crawler");
+  // Active locked tab stays selected so the shell can show an in-tab locked placeholder
+  assert.strictEqual(contract.primaryNavigation.activeView, "quests");
   assert.strictEqual(contract.primaryNavigation.availableViews.length, 3);
 
   const questsItem = contract.primaryNavigation.items.find((item) => item.id === "quests");
   assert.ok(questsItem);
   assert.strictEqual(questsItem.isAvailable, false);
-  assert.strictEqual(questsItem.isActive, false);
+  assert.strictEqual(questsItem.isActive, true);
+
+  const magicItem = contract.primaryNavigation.items.find((item) => item.id === "magic");
+  assert.ok(magicItem);
+  assert.strictEqual(magicItem.isAvailable, false);
+  assert.strictEqual(magicItem.isActive, false);
 });
 
 test("Navigation Contract: omits badge when missing notification summary", () => {

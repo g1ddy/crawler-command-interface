@@ -52,17 +52,21 @@ test("MAGIC enters at first spell grant, defaults to CARL with party switcher an
   await expect(magicRegion).toContainText("Loot Box");
   await expect(magicRegion).toContainText("Post-Juicer loot boxes");
 
-  // Scrub backward before first spell while on MAGIC: falls back to CRAWLER without losing replay
+  // Scrub backward before first spell while on MAGIC: stays on MAGIC with locked placeholder without losing replay
   await slider.fill(String(firstSpellSeq - 1));
-  await expect(magicTab).toHaveCount(0);
-  await expect(navigation(page).getByRole("button", { name: "CRAWLER", exact: true })).toHaveAttribute("aria-pressed", "true");
+  await expect(magicTab).toHaveAttribute("aria-pressed", "true");
+  await expect(magicTab).toHaveAttribute("data-locked", "true");
+  const placeholder = page.getByTestId("locked-tab-placeholder");
+  await expect(placeholder).toBeVisible();
+  await expect(placeholder).toContainText(`SEQ #${firstSpellSeq}`);
   await expect(slider).toHaveValue(String(firstSpellSeq - 1));
   await expect(page.getByTestId("replay-status-badge")).toHaveAttribute("data-live", "false");
 
-  // Return to Live: verify CARL | DONUT | ALL order, Spell Inspector selection, and read-only guarantee
+  // Return to Live: MAGIC populates back in place automatically without re-clicking the tab
   if (maxSeq) await slider.fill(maxSeq);
-  await expect(magicTab).toBeVisible();
-  await magicTab.click();
+  await expect(placeholder).toHaveCount(0);
+  await expect(magicTab).toHaveAttribute("aria-pressed", "true");
+  await expect(magicTab).not.toHaveAttribute("data-locked", "true");
 
   const filterButtons = magicRegion.getByRole("group", { name: "Filter spells by owner" }).getByRole("button");
   await expect(filterButtons).toHaveText(["CARL (3)", "DONUT (11)", "ALL (14)"]);
