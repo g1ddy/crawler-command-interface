@@ -375,6 +375,40 @@
     ]
   },
   {
+    "id": "evt-f4-f4-ach-003",
+    "type": "AchievementUnlocked",
+    "achievementId": "achievement-f4-i-m-on-a-train",
+    "position": {
+      "floor": 4,
+      "book": 3,
+      "chapter": 1
+    },
+    "summary": "Carl unlocks I'm on a train on Floor 4 in Book 3, Chapter 1 and receives a Train Conductor's Souvenir Hat.",
+    "evidence": [
+      {
+        "sourceId": "src-fandom-fourth-floor-f4",
+        "confidence": "confirmed",
+        "locator": {
+          "book": 3
+        }
+      },
+      {
+        "sourceId": "src-fandom-bk3-summaries-p355-f4",
+        "confidence": "confirmed",
+        "locator": {
+          "book": 3,
+          "chapter": 1
+        }
+      }
+    ],
+    "notificationDelivery": {
+      "delivered": true,
+      "kind": "achievement",
+      "severity": "info",
+      "title": "Achievement Unlocked: I'm on a train"
+    }
+  },
+  {
     "id": "evt-f4-skill-donut-hover",
     "type": "SkillGranted",
     "skillId": "skill-hover",
@@ -447,6 +481,61 @@
       {
         "sourceId": "src-fandom-bk3-summaries-p355-f4",
         "confidence": "confirmed",
+        "locator": {
+          "book": 3,
+          "chapter": 2
+        }
+      }
+    ]
+  },
+  {
+    "id": "evt-f4-f4-ach-001",
+    "type": "AchievementUnlocked",
+    "achievementId": "achievement-f4-they-like-me-they-really-like-me",
+    "position": {
+      "floor": 4,
+      "book": 3,
+      "chapter": 2
+    },
+    "summary": "Carl unlocks They like me! They really like me! and receives a Platinum Fan Box on Floor 4 (trigger floor disputed between Floor 3 and Floor 4).",
+    "evidence": [
+      {
+        "sourceId": "src-s-134",
+        "confidence": "disputed",
+        "locator": {
+          "book": 3,
+          "chapter": 2
+        }
+      },
+      {
+        "sourceId": "src-fandom-fourth-floor-f4",
+        "confidence": "disputed",
+        "locator": {
+          "book": 3
+        }
+      }
+    ],
+    "notificationDelivery": {
+      "delivered": true,
+      "kind": "achievement",
+      "severity": "success",
+      "title": "Achievement Unlocked: They like me! They really like me!"
+    }
+  },
+  {
+    "id": "evt-f4-f4-ach-002",
+    "type": "AchievementUnlocked",
+    "achievementId": "achievement-f4-they-like-me-they-really-like-me-donut",
+    "position": {
+      "floor": 4,
+      "book": 3,
+      "chapter": 2
+    },
+    "summary": "Princess Donut also receives They like me! They really like me! and a Fan Box in Book 3, Chapter 2.",
+    "evidence": [
+      {
+        "sourceId": "src-fandom-bk3-summaries-p355-f4",
+        "confidence": "corroborated",
         "locator": {
           "book": 3,
           "chapter": 2
@@ -565,6 +654,40 @@
     ]
   },
   {
+    "id": "evt-f4-f4-ach-005",
+    "type": "AchievementUnlocked",
+    "achievementId": "achievement-f4-well-rested",
+    "position": {
+      "floor": 4,
+      "book": 3,
+      "chapter": 3
+    },
+    "summary": "Carl unlocks Well-Rested! in Book 3, Chapter 3 by using a well-rested bed.",
+    "evidence": [
+      {
+        "sourceId": "src-fandom-fourth-floor-f4",
+        "confidence": "corroborated",
+        "locator": {
+          "book": 3
+        }
+      },
+      {
+        "sourceId": "src-fandom-bk3-summaries-p355-f4",
+        "confidence": "corroborated",
+        "locator": {
+          "book": 3,
+          "chapter": 3
+        }
+      }
+    ],
+    "notificationDelivery": {
+      "delivered": true,
+      "kind": "achievement",
+      "severity": "info",
+      "title": "Achievement Unlocked: Well-Rested!"
+    }
+  },
+  {
     "id": "evt-f4-crafting-studio-upgrade",
     "type": "NarrativeEvent",
     "kind": "other",
@@ -600,6 +723,40 @@
         }
       }
     ]
+  },
+  {
+    "id": "evt-f4-f4-ach-006",
+    "type": "AchievementUnlocked",
+    "achievementId": "achievement-f4-martha-stewart",
+    "position": {
+      "floor": 4,
+      "book": 3,
+      "chapter": 4
+    },
+    "summary": "Carl unlocks Martha Stewart in Book 3, Chapter 4 and receives a Bronze Crafter's Box.",
+    "evidence": [
+      {
+        "sourceId": "src-fandom-fourth-floor-f4",
+        "confidence": "confirmed",
+        "locator": {
+          "book": 3
+        }
+      },
+      {
+        "sourceId": "src-fandom-bk3-summaries-p355-f4",
+        "confidence": "confirmed",
+        "locator": {
+          "book": 3,
+          "chapter": 4
+        }
+      }
+    ],
+    "notificationDelivery": {
+      "delivered": true,
+      "kind": "achievement",
+      "severity": "success",
+      "title": "Achievement Unlocked: Martha Stewart"
+    }
   },
   {
     "id": "evt-f4-mongo-level-15",
@@ -779,6 +936,35 @@
     ]
   },
   {
+    "id": "evt-f4-f4-ttl-002",
+    "type": "NarrativeEvent",
+    "kind": "other",
+    "position": {
+      "floor": 4,
+      "book": 3,
+      "chapter": 8
+    },
+    "summary": "Princess Donut receives a regular Player Killer Skull in Book 3, Chapter 8 for killing Ji-Hoon in self-defense.",
+    "evidence": [
+      {
+        "sourceId": "src-s-157",
+        "confidence": "confirmed",
+        "locator": {
+          "book": 3,
+          "chapter": 8
+        }
+      },
+      {
+        "sourceId": "src-fandom-bk3-summaries-p355-f4",
+        "confidence": "confirmed",
+        "locator": {
+          "book": 3,
+          "chapter": 8
+        }
+      }
+    ]
+  },
+  {
     "id": "evt-f4-crafting-train-landmines",
     "type": "NarrativeEvent",
     "kind": "other",
@@ -806,6 +992,40 @@
         }
       }
     ]
+  },
+  {
+    "id": "evt-f4-f4-ach-007",
+    "type": "AchievementUnlocked",
+    "achievementId": "achievement-f4-locomotive-breath",
+    "position": {
+      "floor": 4,
+      "book": 3,
+      "chapter": 11
+    },
+    "summary": "Carl unlocks Locomotive Breath in Book 3, Chapter 11 and receives a Gold Engineering Box.",
+    "evidence": [
+      {
+        "sourceId": "src-s-133",
+        "confidence": "confirmed",
+        "locator": {
+          "book": 3,
+          "chapter": 11
+        }
+      },
+      {
+        "sourceId": "src-fandom-fourth-floor-f4",
+        "confidence": "confirmed",
+        "locator": {
+          "book": 3
+        }
+      }
+    ],
+    "notificationDelivery": {
+      "delivered": true,
+      "kind": "achievement",
+      "severity": "success",
+      "title": "Achievement Unlocked: Locomotive Breath"
+    }
   },
   {
     "id": "evt-f4-leaderboard-ep18",
@@ -903,6 +1123,37 @@
     ]
   },
   {
+    "id": "evt-f4-f4-qst-001",
+    "type": "QuestUpdated",
+    "questId": "quest-levi-is-on-the-menu",
+    "title": "Levi is on the Menu!",
+    "urgency": "STANDARD",
+    "status": "active",
+    "rewards": "Silver Quest Box (promised on completion); penalty:every crawler on the train turned into a Flesher on failure",
+    "position": {
+      "floor": 4,
+      "book": 3,
+      "chapter": 12
+    },
+    "summary": "The Royal Court receives the pass/fail quest Levi is on the Menu! in Book 3, Chapter 12.",
+    "evidence": [
+      {
+        "sourceId": "src-s-050",
+        "confidence": "confirmed",
+        "locator": {
+          "book": 3,
+          "chapter": 12
+        }
+      }
+    ],
+    "notificationDelivery": {
+      "delivered": true,
+      "kind": "quest",
+      "severity": "warning",
+      "title": "Quest Started: Levi is on the Menu!"
+    }
+  },
+  {
     "id": "evt-f4-crafting-sappers-table-lvl3",
     "type": "NarrativeEvent",
     "kind": "other",
@@ -930,6 +1181,44 @@
         }
       }
     ]
+  },
+  {
+    "id": "evt-f4-f4-qst-002",
+    "type": "QuestUpdated",
+    "questId": "quest-levi-is-on-the-menu",
+    "title": "Levi is on the Menu!",
+    "urgency": "COMPLETED",
+    "status": "completed",
+    "rewards": "Silver Quest Box (Silver, 1x)",
+    "position": {
+      "floor": 4,
+      "book": 3,
+      "chapter": 13
+    },
+    "summary": "The Royal Court completes Levi is on the Menu! and earns a Silver Quest Box.",
+    "evidence": [
+      {
+        "sourceId": "src-s-050",
+        "confidence": "confirmed",
+        "locator": {
+          "book": 3
+        }
+      },
+      {
+        "sourceId": "src-fandom-bk3-summaries-p355-f4",
+        "confidence": "confirmed",
+        "locator": {
+          "book": 3,
+          "chapter": 13
+        }
+      }
+    ],
+    "notificationDelivery": {
+      "delivered": true,
+      "kind": "quest",
+      "severity": "success",
+      "title": "Quest Completed: Levi is on the Menu!"
+    }
   },
   {
     "id": "evt-f4-spell-hole-lvl3",
@@ -969,6 +1258,40 @@
         }
       }
     ]
+  },
+  {
+    "id": "evt-f4-f4-ach-009",
+    "type": "AchievementUnlocked",
+    "achievementId": "achievement-f4-three-cheers-for-slaughter",
+    "position": {
+      "floor": 4,
+      "book": 3,
+      "chapter": 14
+    },
+    "summary": "Carl unlocks Three Cheers for Slaughter in Book 3, Chapter 14 and receives a Platinum Big Daddy Box.",
+    "evidence": [
+      {
+        "sourceId": "src-s-129",
+        "confidence": "confirmed",
+        "locator": {
+          "book": 3,
+          "chapter": 14
+        }
+      },
+      {
+        "sourceId": "src-fandom-fourth-floor-f4",
+        "confidence": "confirmed",
+        "locator": {
+          "book": 3
+        }
+      }
+    ],
+    "notificationDelivery": {
+      "delivered": true,
+      "kind": "achievement",
+      "severity": "success",
+      "title": "Achievement Unlocked: Three Cheers for Slaughter"
+    }
   },
   {
     "id": "evt-f4-skill-donut-love-vampire",
@@ -1101,6 +1424,35 @@
         "locator": {
           "book": 3,
           "section": "Fourth Floor"
+        }
+      }
+    ]
+  },
+  {
+    "id": "evt-f4-f4-awd-001",
+    "type": "NarrativeEvent",
+    "kind": "other",
+    "position": {
+      "floor": 4,
+      "book": 3,
+      "chapter": 23
+    },
+    "summary": "Katia Grim's accidental kill of #2 crawler Hekla in Book 3, Chapter 23 awards her a Gold Savage Box, 500,000 gold, and a Gold Player Killer Skull.",
+    "evidence": [
+      {
+        "sourceId": "src-s-084",
+        "confidence": "confirmed",
+        "locator": {
+          "book": 3,
+          "chapter": 23
+        }
+      },
+      {
+        "sourceId": "src-s-157",
+        "confidence": "confirmed",
+        "locator": {
+          "book": 3,
+          "chapter": 23
         }
       }
     ]
@@ -1461,6 +1813,359 @@
       {
         "sourceId": "src-fandom-donut-p355-f4",
         "confidence": "corroborated",
+        "locator": {
+          "book": 3
+        }
+      }
+    ]
+  },
+  {
+    "id": "evt-f4-f4-ach-004",
+    "type": "AchievementUnlocked",
+    "achievementId": "achievement-f4-welcome-to-the-neighborhood",
+    "position": {
+      "floor": 4,
+      "book": 3
+    },
+    "summary": "The Royal Court unlocks Welcome to the Neighborhood! upon purchasing a Personal Space on Floor 4.",
+    "evidence": [
+      {
+        "sourceId": "src-fandom-fourth-floor-f4",
+        "confidence": "confirmed",
+        "locator": {
+          "book": 3
+        }
+      },
+      {
+        "sourceId": "src-fandom-royal-court-p355-f4",
+        "confidence": "confirmed",
+        "locator": {
+          "book": 3
+        }
+      }
+    ],
+    "notificationDelivery": {
+      "delivered": true,
+      "kind": "achievement",
+      "severity": "info",
+      "title": "Achievement Unlocked: Welcome to the Neighborhood!"
+    }
+  },
+  {
+    "id": "evt-f4-f4-ach-008",
+    "type": "AchievementUnlocked",
+    "achievementId": "achievement-f4-kept-a-rollin",
+    "position": {
+      "floor": 4,
+      "book": 3
+    },
+    "summary": "Carl unlocks Kept A Rollin' on Floor 4 for driving a train, receiving no Reward Box.",
+    "evidence": [
+      {
+        "sourceId": "src-fandom-fourth-floor-f4",
+        "confidence": "corroborated",
+        "locator": {
+          "book": 3
+        }
+      },
+      {
+        "sourceId": "src-s-056",
+        "confidence": "corroborated",
+        "locator": {
+          "book": 3
+        }
+      }
+    ],
+    "notificationDelivery": {
+      "delivered": true,
+      "kind": "achievement",
+      "severity": "info",
+      "title": "Achievement Unlocked: Kept A Rollin'"
+    }
+  },
+  {
+    "id": "evt-f4-f4-ach-010",
+    "type": "AchievementUnlocked",
+    "achievementId": "achievement-f4-mentally-unstable-clothing-hoarder",
+    "position": {
+      "floor": 4,
+      "book": 3
+    },
+    "summary": "Carl unlocks Mentally Unstable Clothing Hoarder on Floor 4 for possessing over 500 of the same piece of clothing.",
+    "evidence": [
+      {
+        "sourceId": "src-fandom-fourth-floor-f4",
+        "confidence": "corroborated",
+        "locator": {
+          "book": 3
+        }
+      },
+      {
+        "sourceId": "src-s-056",
+        "confidence": "corroborated",
+        "locator": {
+          "book": 3
+        }
+      }
+    ],
+    "notificationDelivery": {
+      "delivered": true,
+      "kind": "achievement",
+      "severity": "info",
+      "title": "Achievement Unlocked: Mentally Unstable Clothing Hoarder"
+    }
+  },
+  {
+    "id": "evt-f4-f4-ach-011",
+    "type": "AchievementUnlocked",
+    "achievementId": "achievement-f4-let-there-be-chaos",
+    "position": {
+      "floor": 4,
+      "book": 3
+    },
+    "summary": "Carl unlocks Let There Be Chaos during the Floor 4 climax for summoning the deity Grull (opened in Book 4, Chapter 2).",
+    "evidence": [
+      {
+        "sourceId": "src-fandom-fourth-floor-f4",
+        "confidence": "corroborated",
+        "locator": {
+          "book": 3
+        }
+      },
+      {
+        "sourceId": "src-s-042",
+        "confidence": "corroborated",
+        "locator": {
+          "book": 4,
+          "chapter": 2
+        }
+      }
+    ],
+    "notificationDelivery": {
+      "delivered": true,
+      "kind": "achievement",
+      "severity": "info",
+      "title": "Achievement Unlocked: Let There Be Chaos"
+    }
+  },
+  {
+    "id": "evt-f4-f4-ach-012",
+    "type": "AchievementUnlocked",
+    "achievementId": "achievement-f4-divine-epiphany",
+    "position": {
+      "floor": 4,
+      "book": 3
+    },
+    "summary": "Carl unlocks Divine Epiphany during the Floor 4 climax for seeing Grull, granting the option to worship Grull.",
+    "evidence": [
+      {
+        "sourceId": "src-fandom-fourth-floor-f4",
+        "confidence": "corroborated",
+        "locator": {
+          "book": 3
+        }
+      },
+      {
+        "sourceId": "src-s-042",
+        "confidence": "corroborated",
+        "locator": {
+          "book": 4,
+          "chapter": 2
+        }
+      }
+    ],
+    "notificationDelivery": {
+      "delivered": true,
+      "kind": "achievement",
+      "severity": "info",
+      "title": "Achievement Unlocked: Divine Epiphany"
+    }
+  },
+  {
+    "id": "evt-f4-f4-ach-013",
+    "type": "AchievementUnlocked",
+    "achievementId": "achievement-f4-indomitable",
+    "position": {
+      "floor": 4,
+      "book": 3
+    },
+    "summary": "Carl unlocks Indomitable during the Floor 4 climax and receives a Legendary Deity's Box.",
+    "evidence": [
+      {
+        "sourceId": "src-s-130",
+        "confidence": "confirmed",
+        "locator": {
+          "book": 4,
+          "chapter": 2
+        }
+      },
+      {
+        "sourceId": "src-fandom-fourth-floor-f4",
+        "confidence": "confirmed",
+        "locator": {
+          "book": 3
+        }
+      }
+    ],
+    "notificationDelivery": {
+      "delivered": true,
+      "kind": "achievement",
+      "severity": "success",
+      "title": "Achievement Unlocked: Indomitable"
+    }
+  },
+  {
+    "id": "evt-f4-f4-ach-014",
+    "type": "AchievementUnlocked",
+    "achievementId": "achievement-f4-smushed-for-daddy",
+    "position": {
+      "floor": 4,
+      "book": 3
+    },
+    "summary": "Carl unlocks Smushed for Daddy during the Floor 4 climax and receives a Platinum Spicy Box.",
+    "evidence": [
+      {
+        "sourceId": "src-s-131",
+        "confidence": "confirmed",
+        "locator": {
+          "book": 4,
+          "chapter": 2
+        }
+      },
+      {
+        "sourceId": "src-fandom-carl",
+        "confidence": "confirmed",
+        "locator": {
+          "book": 4
+        }
+      }
+    ],
+    "notificationDelivery": {
+      "delivered": true,
+      "kind": "achievement",
+      "severity": "success",
+      "title": "Achievement Unlocked: Smushed for Daddy"
+    }
+  },
+  {
+    "id": "evt-f4-f4-ach-015",
+    "type": "AchievementUnlocked",
+    "achievementId": "achievement-f4-hail-mary",
+    "position": {
+      "floor": 4,
+      "book": 3
+    },
+    "summary": "Carl unlocks Hail Mary during the Floor 4 climax and receives a Gold Sniper's Box.",
+    "evidence": [
+      {
+        "sourceId": "src-s-135",
+        "confidence": "confirmed",
+        "locator": {
+          "book": 4,
+          "chapter": 2
+        }
+      },
+      {
+        "sourceId": "src-fandom-fourth-floor-f4",
+        "confidence": "confirmed",
+        "locator": {
+          "book": 3
+        }
+      }
+    ],
+    "notificationDelivery": {
+      "delivered": true,
+      "kind": "achievement",
+      "severity": "success",
+      "title": "Achievement Unlocked: Hail Mary"
+    }
+  },
+  {
+    "id": "evt-f4-f4-ach-016",
+    "type": "AchievementUnlocked",
+    "achievementId": "achievement-f4-extinction-event",
+    "position": {
+      "floor": 4,
+      "book": 3
+    },
+    "summary": "Carl unlocks Extinction Event during the Floor 4 climax and receives a Platinum Asshole's Box.",
+    "evidence": [
+      {
+        "sourceId": "src-s-136",
+        "confidence": "confirmed",
+        "locator": {
+          "book": 4,
+          "chapter": 2
+        }
+      },
+      {
+        "sourceId": "src-fandom-fourth-floor-f4",
+        "confidence": "confirmed",
+        "locator": {
+          "book": 3
+        }
+      }
+    ],
+    "notificationDelivery": {
+      "delivered": true,
+      "kind": "achievement",
+      "severity": "success",
+      "title": "Achievement Unlocked: Extinction Event"
+    }
+  },
+  {
+    "id": "evt-f4-f4-ttl-001",
+    "type": "NarrativeEvent",
+    "kind": "other",
+    "position": {
+      "floor": 4,
+      "book": 3
+    },
+    "summary": "Princess Donut's status as Princess Donut of the Blood Sultanate is confirmed on Floor 4 as a persistent royal succession flag.",
+    "evidence": [
+      {
+        "sourceId": "src-s-037",
+        "confidence": "confirmed",
+        "locator": {
+          "book": 3
+        }
+      },
+      {
+        "sourceId": "src-s-076",
+        "confidence": "confirmed",
+        "locator": {
+          "book": 3
+        }
+      },
+      {
+        "sourceId": "src-fandom-donut-p355-f4",
+        "confidence": "confirmed",
+        "locator": {
+          "book": 3
+        }
+      }
+    ]
+  },
+  {
+    "id": "evt-f4-f4-ttl-003",
+    "type": "NarrativeEvent",
+    "kind": "other",
+    "position": {
+      "floor": 4,
+      "book": 3
+    },
+    "summary": "Royal Court party titles (Grand Champion, Best in Dungeon; Royal Bodyguard; Royal Steed) carry over across Floor 4 as cosmetic-only labels.",
+    "evidence": [
+      {
+        "sourceId": "src-s-073",
+        "confidence": "confirmed",
+        "locator": {
+          "book": 3
+        }
+      },
+      {
+        "sourceId": "src-fandom-royal-court-p355-f4",
+        "confidence": "confirmed",
         "locator": {
           "book": 3
         }

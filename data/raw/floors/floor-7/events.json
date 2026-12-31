@@ -209,6 +209,135 @@
     ]
   },
   {
+    "id": "evt-f7-f7-awd-001",
+    "type": "NarrativeEvent",
+    "kind": "other",
+    "position": {
+      "floor": 7,
+      "book": 5
+    },
+    "summary": "Carl receives a Platinum Venison Box upon arriving on Floor 7 while ranked #3 on the Leaderboard.",
+    "evidence": [
+      {
+        "sourceId": "src-fandom-carl-f7-p355-f7",
+        "confidence": "corroborated",
+        "locator": {
+          "book": 5
+        }
+      },
+      {
+        "sourceId": "src-s-017",
+        "confidence": "corroborated",
+        "locator": {
+          "book": 5
+        }
+      }
+    ],
+    "notificationDelivery": {
+      "delivered": true,
+      "kind": "reward",
+      "severity": "success",
+      "title": "Floor 7 Arrival Top-10 Grant"
+    }
+  },
+  {
+    "id": "evt-f7-f7-ach-001",
+    "type": "AchievementUnlocked",
+    "achievementId": "achievement-f7-fuck-this-floor",
+    "position": {
+      "floor": 7,
+      "book": 5
+    },
+    "summary": "Carl, Donut, Katia, and all surviving Floor 7 crawlers unlock Fuck This Floor and each receives a Platinum Here's-Some-Good-Shit-Because-You're-Gonna-Need-It-Box.",
+    "evidence": [
+      {
+        "sourceId": "src-s-059",
+        "confidence": "confirmed",
+        "locator": {
+          "book": 5
+        }
+      },
+      {
+        "sourceId": "src-fandom-seventh-floor-p355-f7",
+        "confidence": "confirmed",
+        "locator": {
+          "book": 5
+        }
+      },
+      {
+        "sourceId": "src-s-064",
+        "confidence": "confirmed",
+        "locator": {
+          "book": 5
+        }
+      }
+    ],
+    "notificationDelivery": {
+      "delivered": true,
+      "kind": "achievement",
+      "severity": "success",
+      "title": "Achievement Unlocked: Fuck This Floor"
+    }
+  },
+  {
+    "id": "evt-f7-f7-ach-002",
+    "type": "AchievementUnlocked",
+    "achievementId": "achievement-f7-pacifist",
+    "position": {
+      "floor": 7,
+      "book": 5
+    },
+    "summary": "Carl, Donut, Katia, and all surviving Floor 7 crawlers unlock Pacifist and each receives a Gold Pacifist's Box.",
+    "evidence": [
+      {
+        "sourceId": "src-s-061",
+        "confidence": "confirmed",
+        "locator": {
+          "book": 5
+        }
+      },
+      {
+        "sourceId": "src-fandom-seventh-floor-p355-f7",
+        "confidence": "confirmed",
+        "locator": {
+          "book": 5
+        }
+      }
+    ],
+    "notificationDelivery": {
+      "delivered": true,
+      "kind": "achievement",
+      "severity": "success",
+      "title": "Achievement Unlocked: Pacifist"
+    }
+  },
+  {
+    "id": "evt-f7-f7-ach-003",
+    "type": "NarrativeEvent",
+    "kind": "other",
+    "position": {
+      "floor": 7,
+      "book": 5
+    },
+    "summary": "Collective Bargaining appears as a Table of Contents entry under Floor 7 on the Achievement wiki page without corroborating details.",
+    "evidence": [
+      {
+        "sourceId": "src-s-056",
+        "confidence": "candidate",
+        "locator": {
+          "book": 5
+        }
+      },
+      {
+        "sourceId": "src-fandom-seventh-floor-p355-f7",
+        "confidence": "candidate",
+        "locator": {
+          "book": 5
+        }
+      }
+    ]
+  },
+  {
     "id": "evt-f7-collapsed",
     "type": "NarrativeEvent",
     "kind": "floor-collapsed",

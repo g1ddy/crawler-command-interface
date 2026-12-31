@@ -12,7 +12,7 @@
       }
     },
     "createdAt": "2026-09-28T00:55:16.404Z",
-    "updatedAt": "2026-12-30T05:52:30.935Z"
+    "updatedAt": "2026-12-31T01:29:52.468Z"
   },
   "floors": [
     {
@@ -49,7 +49,7 @@
       "book": 3,
       "bookTitle": "The Dungeon Anarchist's Cookbook",
       "startSequence": 223,
-      "endSequence": 263
+      "endSequence": 285
     },
     {
       "id": "floor-5",
@@ -57,8 +57,8 @@
       "title": "The Bubbles",
       "book": 4,
       "bookTitle": "The Gate of the Feral Gods",
-      "startSequence": 264,
-      "endSequence": 292
+      "startSequence": 286,
+      "endSequence": 352
     },
     {
       "id": "floor-6",
@@ -66,8 +66,8 @@
       "title": "The Hunting Grounds",
       "book": 5,
       "bookTitle": "The Butcher's Masquerade",
-      "startSequence": 293,
-      "endSequence": 331
+      "startSequence": 353,
+      "endSequence": 425
     },
     {
       "id": "floor-7",
@@ -75,8 +75,8 @@
       "title": "The Great Race",
       "book": 5,
       "bookTitle": "The Butcher's Masquerade",
-      "startSequence": 332,
-      "endSequence": 339
+      "startSequence": 426,
+      "endSequence": 437
     }
   ],
   "sources": [
@@ -965,6 +965,111 @@
       "url": "https://dungeon-crawler-carl.fandom.com/wiki/Carl/Cookbook_Entries"
     },
     {
+      "id": "src-s-037",
+      "kind": "wiki",
+      "trust": "corroborating",
+      "title": "Enchanted Crown of the Sepsis Whore | Dungeon Crawler Carl Wiki",
+      "url": "https://dungeon-crawler-carl.fandom.com/wiki/Enchanted_Crown_of_the_Sepsis_Whore"
+    },
+    {
+      "id": "src-s-042",
+      "kind": "wiki",
+      "trust": "corroborating",
+      "title": "Book 4 Chapter Summaries | Dungeon Crawler Carl Wiki",
+      "url": "https://dungeon-crawler-carl.fandom.com/wiki/Book_4_Chapter_Summaries"
+    },
+    {
+      "id": "src-s-050",
+      "kind": "wiki",
+      "trust": "corroborating",
+      "title": "Levi is on the Menu Quest | Dungeon Crawler Carl Wiki",
+      "url": "https://dungeon-crawler-carl.fandom.com/wiki/Levi_is_on_the_Menu_Quest"
+    },
+    {
+      "id": "src-s-056",
+      "kind": "wiki",
+      "trust": "corroborating",
+      "title": "Achievement | Dungeon Crawler Carl Wiki",
+      "url": "https://dungeon-crawler-carl.fandom.com/wiki/Achievement"
+    },
+    {
+      "id": "src-s-073",
+      "kind": "wiki",
+      "trust": "corroborating",
+      "title": "Party | Dungeon Crawler Carl Wiki",
+      "url": "https://dungeon-crawler-carl.fandom.com/wiki/Party"
+    },
+    {
+      "id": "src-s-076",
+      "kind": "wiki",
+      "trust": "corroborating",
+      "title": "Blood Sultanate | Dungeon Crawler Carl Wiki",
+      "url": "https://dungeon-crawler-carl.fandom.com/wiki/Blood_Sultanate"
+    },
+    {
+      "id": "src-s-084",
+      "kind": "wiki",
+      "trust": "corroborating",
+      "title": "Vermillion Line Rescue | Dungeon Crawler Carl Wiki",
+      "url": "https://dungeon-crawler-carl.fandom.com/wiki/Vermillion_Line_Rescue"
+    },
+    {
+      "id": "src-s-129",
+      "kind": "wiki",
+      "trust": "corroborating",
+      "title": "Three Cheers for Slaughter Achievement | Dungeon Crawler Carl Wiki",
+      "url": "https://dungeon-crawler-carl.fandom.com/wiki/Three_Cheers_for_Slaughter_Achievement"
+    },
+    {
+      "id": "src-s-130",
+      "kind": "wiki",
+      "trust": "corroborating",
+      "title": "Indomitable Achievement | Dungeon Crawler Carl Wiki",
+      "url": "https://dungeon-crawler-carl.fandom.com/wiki/Indomitable_Achievement"
+    },
+    {
+      "id": "src-s-131",
+      "kind": "wiki",
+      "trust": "corroborating",
+      "title": "Smushed for Daddy Achievement | Dungeon Crawler Carl Wiki",
+      "url": "http://dungeon-crawler-carl.fandom.com/wiki/Smushed_for_Daddy_Achievement"
+    },
+    {
+      "id": "src-s-133",
+      "kind": "wiki",
+      "trust": "corroborating",
+      "title": "Locomotive Breath Achievement | Dungeon Crawler Carl Wiki",
+      "url": "https://dungeon-crawler-carl.fandom.com/wiki/Locomotive_Breath_Achievement"
+    },
+    {
+      "id": "src-s-134",
+      "kind": "wiki",
+      "trust": "corroborating",
+      "title": "They like me! They really like me! Achievement | Dungeon Crawler Carl Wiki",
+      "url": "https://dungeon-crawler-carl.fandom.com/wiki/They_like_me!_They_really_like_me!_Achievement"
+    },
+    {
+      "id": "src-s-135",
+      "kind": "wiki",
+      "trust": "corroborating",
+      "title": "Hail Mary Achievement | Dungeon Crawler Carl Wiki",
+      "url": "https://dungeon-crawler-carl.fandom.com/wiki/Hail_Mary_Achievement"
+    },
+    {
+      "id": "src-s-136",
+      "kind": "wiki",
+      "trust": "corroborating",
+      "title": "Extinction Event Achievement | Dungeon Crawler Carl Wiki",
+      "url": "https://dungeon-crawler-carl.fandom.com/wiki/Extinction_Event_Achievement"
+    },
+    {
+      "id": "src-s-157",
+      "kind": "wiki",
+      "trust": "corroborating",
+      "title": "Player Killer Skull | Dungeon Crawler Carl Wiki",
+      "url": "https://dungeon-crawler-carl.fandom.com/wiki/Player_Killer_Skull"
+    },
+    {
       "id": "src-penguin-book4-f5",
       "kind": "official-preview",
       "trust": "primary",
@@ -1201,6 +1306,104 @@
       "trust": "corroborating",
       "title": "Surefire",
       "url": "https://dungeon-crawler-carl.fandom.com/wiki/Surefire"
+    },
+    {
+      "id": "src-s-002",
+      "kind": "wiki",
+      "trust": "corroborating",
+      "title": "Quest | Dungeon Crawler Carl Wiki",
+      "url": "https://dungeon-crawler-carl.fandom.com/wiki/Quest"
+    },
+    {
+      "id": "src-s-030",
+      "kind": "wiki",
+      "trust": "corroborating",
+      "title": "Category:Floor 5 | Dungeon Crawler Carl Wiki",
+      "url": "https://dungeon-crawler-carl.fandom.com/wiki/Category:Floor_5"
+    },
+    {
+      "id": "src-s-097",
+      "kind": "wiki",
+      "trust": "corroborating",
+      "title": "Squeeze Out the Juice Box | Dungeon Crawler Carl Wiki",
+      "url": "https://dungeon-crawler-carl.fandom.com/wiki/Squeeze_out_the_Juice_Box_Quest"
+    },
+    {
+      "id": "src-s-099",
+      "kind": "wiki",
+      "trust": "corroborating",
+      "title": "Stay Out of City Hall Quest | Dungeon Crawler Carl Wiki",
+      "url": "https://dungeon-crawler-carl.fandom.com/wiki/Stay_Out_of_City_Hall_Quest"
+    },
+    {
+      "id": "src-s-100",
+      "kind": "wiki",
+      "trust": "corroborating",
+      "title": "Free Wynne from His Bondage | Dungeon Crawler Carl Wiki",
+      "url": "https://dungeon-crawler-carl.fandom.com/wiki/Free_Wynne_from_His_Bondage_Quest"
+    },
+    {
+      "id": "src-s-103",
+      "kind": "wiki",
+      "trust": "corroborating",
+      "title": "Wynne | Dungeon Crawler Carl Wiki",
+      "url": "https://dungeon-crawler-carl.fandom.com/wiki/Wynne"
+    },
+    {
+      "id": "src-s-107",
+      "kind": "wiki",
+      "trust": "corroborating",
+      "title": "Where the Red God Glows Quest | Dungeon Crawler Carl Wiki",
+      "url": "https://dungeon-crawler-carl.fandom.com/wiki/Where_the_Red_God_Glows_Quest"
+    },
+    {
+      "id": "src-s-108",
+      "kind": "wiki",
+      "trust": "corroborating",
+      "title": "Dumber of the Flunkies Quest | Dungeon Crawler Carl Wiki",
+      "url": "https://dungeon-crawler-carl.fandom.com/wiki/Dumber_of_the_Flunkies_Quest"
+    },
+    {
+      "id": "src-s-109",
+      "kind": "wiki",
+      "trust": "corroborating",
+      "title": "Kill Hellik Quest | Dungeon Crawler Carl Wiki",
+      "url": "https://dungeon-crawler-carl.fandom.com/wiki/Kill_Hellik_Quest"
+    },
+    {
+      "id": "src-s-110",
+      "kind": "wiki",
+      "trust": "corroborating",
+      "title": "Orthrus | Dungeon Crawler Carl Wiki",
+      "url": "https://dungeon-crawler-carl.fandom.com/wiki/Orthrus"
+    },
+    {
+      "id": "src-s-118",
+      "kind": "wiki",
+      "trust": "corroborating",
+      "title": "Find Out Who Killed My Son Quest | Dungeon Crawler Carl Wiki",
+      "url": "https://dungeon-crawler-carl.fandom.com/wiki/Find_Out_Who_Killed_My_Son_Quest"
+    },
+    {
+      "id": "src-s-119",
+      "kind": "wiki",
+      "trust": "corroborating",
+      "title": "Get Orthrus Quest | Dungeon Crawler Carl Wiki",
+      "url": "https://dungeon-crawler-carl.fandom.com/wiki/Get_Orthrus_Quest"
+    },
+    {
+      "id": "src-s-127",
+      "kind": "wiki",
+      "trust": "corroborating",
+      "title": "Hellik | Dungeon Crawler Carl Wiki",
+      "url": "https://dungeon-crawler-carl.fandom.com/wiki/Hellik"
+    },
+    {
+      "id": "src-s-138",
+      "kind": "wiki",
+      "trust": "corroborating",
+      "title": "Quarry Sees Another Spring Achievement | Dungeon Crawler Carl Wiki",
+      "url": "https://dungeon-crawler-carl.fandom.com/wiki/Quarry_Sees_Another_Spring_Achievement"
     },
     {
       "id": "src-penguin-book5-f6",
@@ -1560,6 +1763,90 @@
       "url": "https://dungeon-crawler-carl.fandom.com/wiki/Carl/Floor_6"
     },
     {
+      "id": "src-s-027",
+      "kind": "fan-compendium",
+      "trust": "corroborating",
+      "title": "Catapult | Spoiler-Free Carl",
+      "url": "http://www.spoilerfreecarl.com/item/catapult/"
+    },
+    {
+      "id": "src-s-032",
+      "kind": "wiki",
+      "trust": "corroborating",
+      "title": "Category:Floor 6 | Dungeon Crawler Carl Wiki",
+      "url": "https://dungeon-crawler-carl.fandom.com/wiki/Category:Floor_6"
+    },
+    {
+      "id": "src-s-051",
+      "kind": "wiki",
+      "trust": "corroborating",
+      "title": "Vengeance of the Daughter | Dungeon Crawler Carl Wiki",
+      "url": "https://dungeon-crawler-carl.fandom.com/wiki/Vengeance_of_the_Daughter"
+    },
+    {
+      "id": "src-s-091",
+      "kind": "wiki",
+      "trust": "corroborating",
+      "title": "The Recital | Dungeon Crawler Carl Wiki",
+      "url": "https://dungeon-crawler-carl.fandom.com/wiki/Recital_Quest"
+    },
+    {
+      "id": "src-s-098",
+      "kind": "wiki",
+      "trust": "corroborating",
+      "title": "Vengeance of the Daughter Quest | Dungeon Crawler Carl Wiki",
+      "url": "https://dungeon-crawler-carl.fandom.com/wiki/Vengeance_of_the_Daughter_Quest"
+    },
+    {
+      "id": "src-s-143",
+      "kind": "wiki",
+      "trust": "corroborating",
+      "title": "Ménage à Quatro Achievement | Dungeon Crawler Carl Wiki",
+      "url": "https://dungeon-crawler-carl.fandom.com/wiki/M%C3%A9nage_%C3%A0_Quatro_Achievement"
+    },
+    {
+      "id": "src-s-144",
+      "kind": "wiki",
+      "trust": "corroborating",
+      "title": "Sex Pervert Achievement | Dungeon Crawler Carl Wiki",
+      "url": "https://dungeon-crawler-carl.fandom.com/wiki/Sex_Pervert_Achievement"
+    },
+    {
+      "id": "src-s-145",
+      "kind": "wiki",
+      "trust": "corroborating",
+      "title": "Apex Predator Achievement | Dungeon Crawler Carl Wiki",
+      "url": "https://dungeon-crawler-carl.fandom.com/wiki/Apex_Predator_Achievement"
+    },
+    {
+      "id": "src-s-147",
+      "kind": "wiki",
+      "trust": "corroborating",
+      "title": "Bisected Achievement | Dungeon Crawler Carl Wiki",
+      "url": "https://dungeon-crawler-carl.fandom.com/wiki/Bisected_Achievement"
+    },
+    {
+      "id": "src-s-148",
+      "kind": "wiki",
+      "trust": "corroborating",
+      "title": "Scourge Achievement | Dungeon Crawler Carl Wiki",
+      "url": "https://dungeon-crawler-carl.fandom.com/wiki/Scourge_Achievement"
+    },
+    {
+      "id": "src-s-150",
+      "kind": "wiki",
+      "trust": "corroborating",
+      "title": "Marked for Life Achievement | Dungeon Crawler Carl Wiki",
+      "url": "https://dungeon-crawler-carl.fandom.com/wiki/Marked_for_Life_Achievement"
+    },
+    {
+      "id": "src-s-152",
+      "kind": "wiki",
+      "trust": "corroborating",
+      "title": "Hunter Champion Box | Dungeon Crawler Carl Wiki",
+      "url": "https://dungeon-crawler-carl.fandom.com/wiki/Hunter_Champion_Box"
+    },
+    {
       "id": "src-fandom-seventh-floor-f7",
       "kind": "wiki",
       "trust": "corroborating",
@@ -1649,6 +1936,34 @@
       "trust": "corroborating",
       "title": "Spit Poison Skill",
       "url": "https://dungeon-crawler-carl.fandom.com/wiki/Spit_Poison_Skill"
+    },
+    {
+      "id": "src-s-017",
+      "kind": "wiki",
+      "trust": "corroborating",
+      "title": "Leaderboard | Dungeon Crawler Carl Wiki",
+      "url": "https://dungeon-crawler-carl.fandom.com/wiki/Leaderboard"
+    },
+    {
+      "id": "src-s-059",
+      "kind": "wiki",
+      "trust": "corroborating",
+      "title": "Fuck This Floor Achievement | Dungeon Crawler Carl Wiki",
+      "url": "https://dungeon-crawler-carl.fandom.com/wiki/Fuck_This_Floor_Achievement"
+    },
+    {
+      "id": "src-s-061",
+      "kind": "wiki",
+      "trust": "corroborating",
+      "title": "Pacifist Achievement | Dungeon Crawler Carl Wiki",
+      "url": "https://dungeon-crawler-carl.fandom.com/wiki/Pacifist_Achievement"
+    },
+    {
+      "id": "src-s-064",
+      "kind": "wiki",
+      "trust": "corroborating",
+      "title": "Here's Some Good Shit Because You're Gonna Need It Box | Dungeon Crawler Carl Wiki",
+      "url": "https://dungeon-crawler-carl.fandom.com/wiki/Here%27s_Some_Good_Shit_Because_You%27re_Gonna_Need_It_Box"
     }
   ],
   "initialState": {
@@ -8315,8 +8630,54 @@
       }
     },
     {
-      "id": "evt-f4-skill-donut-hover",
+      "id": "evt-f4-f4-ach-003",
       "sequence": 233,
+      "type": "AchievementUnlocked",
+      "position": {
+        "floor": 4,
+        "book": 3,
+        "chapter": 1
+      },
+      "summary": "Carl unlocks I'm on a train on Floor 4 in Book 3, Chapter 1 and receives a Train Conductor's Souvenir Hat.",
+      "evidence": [
+        {
+          "sourceId": "src-fandom-fourth-floor-f4",
+          "confidence": "confirmed",
+          "locator": {
+            "book": 3
+          }
+        },
+        {
+          "sourceId": "src-fandom-bk3-summaries-p355-f4",
+          "confidence": "confirmed",
+          "locator": {
+            "book": 3,
+            "chapter": 1
+          }
+        }
+      ],
+      "notificationDelivery": {
+        "delivered": true,
+        "kind": "achievement",
+        "severity": "info",
+        "title": "Achievement Unlocked: I'm on a train"
+      },
+      "achievement": {
+        "id": "achievement-f4-i-m-on-a-train",
+        "title": "I'm on a train",
+        "recipient": "carl",
+        "description": "Carl unlocks I'm on a train on Floor 4 in Book 3, Chapter 1 and receives a Train Conductor's Souvenir Hat.",
+        "reward": [
+          {
+            "kind": "other",
+            "description": "Train Conductor's Souvenir Hat (item, no Reward Box)"
+          }
+        ]
+      }
+    },
+    {
+      "id": "evt-f4-skill-donut-hover",
+      "sequence": 234,
       "type": "SkillGranted",
       "position": {
         "floor": 4,
@@ -8350,7 +8711,7 @@
     },
     {
       "id": "evt-f4-spell-hole-lvl1",
-      "sequence": 234,
+      "sequence": 235,
       "type": "SpellGranted",
       "position": {
         "floor": 4,
@@ -8397,8 +8758,91 @@
       }
     },
     {
+      "id": "evt-f4-f4-ach-001",
+      "sequence": 236,
+      "type": "AchievementUnlocked",
+      "position": {
+        "floor": 4,
+        "book": 3,
+        "chapter": 2
+      },
+      "summary": "Carl unlocks They like me! They really like me! and receives a Platinum Fan Box on Floor 4 (trigger floor disputed between Floor 3 and Floor 4).",
+      "evidence": [
+        {
+          "sourceId": "src-s-134",
+          "confidence": "disputed",
+          "locator": {
+            "book": 3,
+            "chapter": 2
+          }
+        },
+        {
+          "sourceId": "src-fandom-fourth-floor-f4",
+          "confidence": "disputed",
+          "locator": {
+            "book": 3
+          }
+        }
+      ],
+      "notificationDelivery": {
+        "delivered": true,
+        "kind": "achievement",
+        "severity": "success",
+        "title": "Achievement Unlocked: They like me! They really like me!"
+      },
+      "achievement": {
+        "id": "achievement-f4-they-like-me-they-really-like-me",
+        "title": "They like me! They really like me!",
+        "recipient": "carl",
+        "description": "Carl unlocks They like me! They really like me! and receives a Platinum Fan Box on Floor 4 (trigger floor disputed between Floor 3 and Floor 4).",
+        "reward": [
+          {
+            "kind": "box",
+            "boxType": "fan",
+            "rarity": "platinum",
+            "description": "Platinum Fan Box (Platinum, 1x; voting enabled, 30-hour unlock)"
+          }
+        ]
+      }
+    },
+    {
+      "id": "evt-f4-f4-ach-002",
+      "sequence": 237,
+      "type": "AchievementUnlocked",
+      "position": {
+        "floor": 4,
+        "book": 3,
+        "chapter": 2
+      },
+      "summary": "Princess Donut also receives They like me! They really like me! and a Fan Box in Book 3, Chapter 2.",
+      "evidence": [
+        {
+          "sourceId": "src-fandom-bk3-summaries-p355-f4",
+          "confidence": "corroborated",
+          "locator": {
+            "book": 3,
+            "chapter": 2
+          }
+        }
+      ],
+      "achievement": {
+        "id": "achievement-f4-they-like-me-they-really-like-me-donut",
+        "title": "They like me! They really like me!",
+        "recipient": "donut",
+        "description": "Princess Donut also receives They like me! They really like me! and a Fan Box in Book 3, Chapter 2.",
+        "reward": [
+          {
+            "kind": "box",
+            "boxType": "fan",
+            "rarity": "platinum",
+            "description": "Platinum Fan Box (Platinum, 1x)"
+          }
+        ]
+      }
+    },
+    {
       "id": "evt-f4-leaderboard-ep16",
-      "sequence": 235,
+      "sequence": 238,
       "type": "LeaderboardPublished",
       "position": {
         "floor": 4,
@@ -8488,7 +8932,7 @@
     },
     {
       "id": "evt-f4-mongo-level-14",
-      "sequence": 236,
+      "sequence": 239,
       "type": "PetUpdated",
       "position": {
         "floor": 4,
@@ -8509,8 +8953,54 @@
       "level": 14
     },
     {
+      "id": "evt-f4-f4-ach-005",
+      "sequence": 240,
+      "type": "AchievementUnlocked",
+      "position": {
+        "floor": 4,
+        "book": 3,
+        "chapter": 3
+      },
+      "summary": "Carl unlocks Well-Rested! in Book 3, Chapter 3 by using a well-rested bed.",
+      "evidence": [
+        {
+          "sourceId": "src-fandom-fourth-floor-f4",
+          "confidence": "corroborated",
+          "locator": {
+            "book": 3
+          }
+        },
+        {
+          "sourceId": "src-fandom-bk3-summaries-p355-f4",
+          "confidence": "corroborated",
+          "locator": {
+            "book": 3,
+            "chapter": 3
+          }
+        }
+      ],
+      "notificationDelivery": {
+        "delivered": true,
+        "kind": "achievement",
+        "severity": "info",
+        "title": "Achievement Unlocked: Well-Rested!"
+      },
+      "achievement": {
+        "id": "achievement-f4-well-rested",
+        "title": "Well-Rested!",
+        "recipient": "carl",
+        "description": "Carl unlocks Well-Rested! in Book 3, Chapter 3 by using a well-rested bed.",
+        "reward": [
+          {
+            "kind": "other",
+            "description": "Good Rest Buff (no Reward Box)"
+          }
+        ]
+      }
+    },
+    {
       "id": "evt-f4-crafting-studio-upgrade",
-      "sequence": 237,
+      "sequence": 241,
       "type": "NarrativeEvent",
       "position": {
         "floor": 4,
@@ -8547,8 +9037,56 @@
       "kind": "other"
     },
     {
+      "id": "evt-f4-f4-ach-006",
+      "sequence": 242,
+      "type": "AchievementUnlocked",
+      "position": {
+        "floor": 4,
+        "book": 3,
+        "chapter": 4
+      },
+      "summary": "Carl unlocks Martha Stewart in Book 3, Chapter 4 and receives a Bronze Crafter's Box.",
+      "evidence": [
+        {
+          "sourceId": "src-fandom-fourth-floor-f4",
+          "confidence": "confirmed",
+          "locator": {
+            "book": 3
+          }
+        },
+        {
+          "sourceId": "src-fandom-bk3-summaries-p355-f4",
+          "confidence": "confirmed",
+          "locator": {
+            "book": 3,
+            "chapter": 4
+          }
+        }
+      ],
+      "notificationDelivery": {
+        "delivered": true,
+        "kind": "achievement",
+        "severity": "success",
+        "title": "Achievement Unlocked: Martha Stewart"
+      },
+      "achievement": {
+        "id": "achievement-f4-martha-stewart",
+        "title": "Martha Stewart",
+        "recipient": "carl",
+        "description": "Carl unlocks Martha Stewart in Book 3, Chapter 4 and receives a Bronze Crafter's Box.",
+        "reward": [
+          {
+            "kind": "box",
+            "boxType": "crafter-s",
+            "rarity": "bronze",
+            "description": "Bronze Crafter's Box (Bronze, 1x)"
+          }
+        ]
+      }
+    },
+    {
       "id": "evt-f4-mongo-level-15",
-      "sequence": 238,
+      "sequence": 243,
       "type": "PetUpdated",
       "position": {
         "floor": 4,
@@ -8579,7 +9117,7 @@
     },
     {
       "id": "evt-f4-mongo-saddle-equipped",
-      "sequence": 239,
+      "sequence": 244,
       "type": "PetItemEquipped",
       "position": {
         "floor": 4,
@@ -8608,7 +9146,7 @@
     },
     {
       "id": "evt-f4-royal-palace-merged",
-      "sequence": 240,
+      "sequence": 245,
       "type": "NarrativeEvent",
       "position": {
         "floor": 4,
@@ -8641,7 +9179,7 @@
     },
     {
       "id": "evt-f4-cookbook-acquired",
-      "sequence": 241,
+      "sequence": 246,
       "type": "NarrativeEvent",
       "position": {
         "floor": 4,
@@ -8679,7 +9217,7 @@
     },
     {
       "id": "evt-f4-spine-002",
-      "sequence": 242,
+      "sequence": 247,
       "type": "NarrativeEvent",
       "position": {
         "floor": 4,
@@ -8701,7 +9239,7 @@
     },
     {
       "id": "evt-f4-cookbook-secrecy-protocol",
-      "sequence": 243,
+      "sequence": 248,
       "type": "NarrativeEvent",
       "position": {
         "floor": 4,
@@ -8730,8 +9268,38 @@
       "kind": "other"
     },
     {
+      "id": "evt-f4-f4-ttl-002",
+      "sequence": 249,
+      "type": "NarrativeEvent",
+      "position": {
+        "floor": 4,
+        "book": 3,
+        "chapter": 8
+      },
+      "summary": "Princess Donut receives a regular Player Killer Skull in Book 3, Chapter 8 for killing Ji-Hoon in self-defense.",
+      "evidence": [
+        {
+          "sourceId": "src-s-157",
+          "confidence": "confirmed",
+          "locator": {
+            "book": 3,
+            "chapter": 8
+          }
+        },
+        {
+          "sourceId": "src-fandom-bk3-summaries-p355-f4",
+          "confidence": "confirmed",
+          "locator": {
+            "book": 3,
+            "chapter": 8
+          }
+        }
+      ],
+      "kind": "other"
+    },
+    {
       "id": "evt-f4-crafting-train-landmines",
-      "sequence": 244,
+      "sequence": 250,
       "type": "NarrativeEvent",
       "position": {
         "floor": 4,
@@ -8760,8 +9328,56 @@
       "kind": "other"
     },
     {
+      "id": "evt-f4-f4-ach-007",
+      "sequence": 251,
+      "type": "AchievementUnlocked",
+      "position": {
+        "floor": 4,
+        "book": 3,
+        "chapter": 11
+      },
+      "summary": "Carl unlocks Locomotive Breath in Book 3, Chapter 11 and receives a Gold Engineering Box.",
+      "evidence": [
+        {
+          "sourceId": "src-s-133",
+          "confidence": "confirmed",
+          "locator": {
+            "book": 3,
+            "chapter": 11
+          }
+        },
+        {
+          "sourceId": "src-fandom-fourth-floor-f4",
+          "confidence": "confirmed",
+          "locator": {
+            "book": 3
+          }
+        }
+      ],
+      "notificationDelivery": {
+        "delivered": true,
+        "kind": "achievement",
+        "severity": "success",
+        "title": "Achievement Unlocked: Locomotive Breath"
+      },
+      "achievement": {
+        "id": "achievement-f4-locomotive-breath",
+        "title": "Locomotive Breath",
+        "recipient": "carl",
+        "description": "Carl unlocks Locomotive Breath in Book 3, Chapter 11 and receives a Gold Engineering Box.",
+        "reward": [
+          {
+            "kind": "box",
+            "boxType": "engineering",
+            "rarity": "gold",
+            "description": "Gold Engineering Box (Gold, 1x)"
+          }
+        ]
+      }
+    },
+    {
       "id": "evt-f4-leaderboard-ep18",
-      "sequence": 245,
+      "sequence": 252,
       "type": "LeaderboardPublished",
       "position": {
         "floor": 4,
@@ -8818,7 +9434,7 @@
     },
     {
       "id": "evt-f4-spell-hole-lvl2",
-      "sequence": 246,
+      "sequence": 253,
       "type": "SpellGranted",
       "position": {
         "floor": 4,
@@ -8857,8 +9473,40 @@
       }
     },
     {
+      "id": "evt-f4-f4-qst-001",
+      "sequence": 254,
+      "type": "QuestUpdated",
+      "position": {
+        "floor": 4,
+        "book": 3,
+        "chapter": 12
+      },
+      "summary": "The Royal Court receives the pass/fail quest Levi is on the Menu! in Book 3, Chapter 12.",
+      "evidence": [
+        {
+          "sourceId": "src-s-050",
+          "confidence": "confirmed",
+          "locator": {
+            "book": 3,
+            "chapter": 12
+          }
+        }
+      ],
+      "questId": "quest-levi-is-on-the-menu",
+      "title": "Levi is on the Menu!",
+      "urgency": "STANDARD",
+      "status": "active",
+      "rewards": "Silver Quest Box (promised on completion); penalty:every crawler on the train turned into a Flesher on failure",
+      "notificationDelivery": {
+        "delivered": true,
+        "kind": "quest",
+        "severity": "warning",
+        "title": "Quest Started: Levi is on the Menu!"
+      }
+    },
+    {
       "id": "evt-f4-crafting-sappers-table-lvl3",
-      "sequence": 247,
+      "sequence": 255,
       "type": "NarrativeEvent",
       "position": {
         "floor": 4,
@@ -8887,8 +9535,47 @@
       "kind": "other"
     },
     {
+      "id": "evt-f4-f4-qst-002",
+      "sequence": 256,
+      "type": "QuestUpdated",
+      "position": {
+        "floor": 4,
+        "book": 3,
+        "chapter": 13
+      },
+      "summary": "The Royal Court completes Levi is on the Menu! and earns a Silver Quest Box.",
+      "evidence": [
+        {
+          "sourceId": "src-s-050",
+          "confidence": "confirmed",
+          "locator": {
+            "book": 3
+          }
+        },
+        {
+          "sourceId": "src-fandom-bk3-summaries-p355-f4",
+          "confidence": "confirmed",
+          "locator": {
+            "book": 3,
+            "chapter": 13
+          }
+        }
+      ],
+      "questId": "quest-levi-is-on-the-menu",
+      "title": "Levi is on the Menu!",
+      "urgency": "COMPLETED",
+      "status": "completed",
+      "rewards": "Silver Quest Box (Silver, 1x)",
+      "notificationDelivery": {
+        "delivered": true,
+        "kind": "quest",
+        "severity": "success",
+        "title": "Quest Completed: Levi is on the Menu!"
+      }
+    },
+    {
       "id": "evt-f4-spell-hole-lvl3",
-      "sequence": 248,
+      "sequence": 257,
       "type": "SpellGranted",
       "position": {
         "floor": 4,
@@ -8927,8 +9614,56 @@
       }
     },
     {
+      "id": "evt-f4-f4-ach-009",
+      "sequence": 258,
+      "type": "AchievementUnlocked",
+      "position": {
+        "floor": 4,
+        "book": 3,
+        "chapter": 14
+      },
+      "summary": "Carl unlocks Three Cheers for Slaughter in Book 3, Chapter 14 and receives a Platinum Big Daddy Box.",
+      "evidence": [
+        {
+          "sourceId": "src-s-129",
+          "confidence": "confirmed",
+          "locator": {
+            "book": 3,
+            "chapter": 14
+          }
+        },
+        {
+          "sourceId": "src-fandom-fourth-floor-f4",
+          "confidence": "confirmed",
+          "locator": {
+            "book": 3
+          }
+        }
+      ],
+      "notificationDelivery": {
+        "delivered": true,
+        "kind": "achievement",
+        "severity": "success",
+        "title": "Achievement Unlocked: Three Cheers for Slaughter"
+      },
+      "achievement": {
+        "id": "achievement-f4-three-cheers-for-slaughter",
+        "title": "Three Cheers for Slaughter",
+        "recipient": "carl",
+        "description": "Carl unlocks Three Cheers for Slaughter in Book 3, Chapter 14 and receives a Platinum Big Daddy Box.",
+        "reward": [
+          {
+            "kind": "box",
+            "boxType": "big-daddy",
+            "rarity": "platinum",
+            "description": "Platinum Big Daddy Box (Platinum, 1x)"
+          }
+        ]
+      }
+    },
+    {
       "id": "evt-f4-skill-donut-love-vampire",
-      "sequence": 249,
+      "sequence": 259,
       "type": "SkillGranted",
       "position": {
         "floor": 4,
@@ -8969,7 +9704,7 @@
     },
     {
       "id": "evt-f4-katia-skills-floor4",
-      "sequence": 250,
+      "sequence": 260,
       "type": "NarrativeEvent",
       "position": {
         "floor": 4,
@@ -9023,7 +9758,7 @@
     },
     {
       "id": "evt-f4-spine-003",
-      "sequence": 251,
+      "sequence": 261,
       "type": "NarrativeEvent",
       "position": {
         "floor": 4,
@@ -9045,7 +9780,7 @@
     },
     {
       "id": "evt-f4-mongo-level-23",
-      "sequence": 252,
+      "sequence": 262,
       "type": "PetUpdated",
       "position": {
         "floor": 4,
@@ -9066,8 +9801,38 @@
       "level": 23
     },
     {
+      "id": "evt-f4-f4-awd-001",
+      "sequence": 263,
+      "type": "NarrativeEvent",
+      "position": {
+        "floor": 4,
+        "book": 3,
+        "chapter": 23
+      },
+      "summary": "Katia Grim's accidental kill of #2 crawler Hekla in Book 3, Chapter 23 awards her a Gold Savage Box, 500,000 gold, and a Gold Player Killer Skull.",
+      "evidence": [
+        {
+          "sourceId": "src-s-084",
+          "confidence": "confirmed",
+          "locator": {
+            "book": 3,
+            "chapter": 23
+          }
+        },
+        {
+          "sourceId": "src-s-157",
+          "confidence": "confirmed",
+          "locator": {
+            "book": 3,
+            "chapter": 23
+          }
+        }
+      ],
+      "kind": "other"
+    },
+    {
       "id": "evt-f4-katia-permanent-member",
-      "sequence": 253,
+      "sequence": 264,
       "type": "NarrativeEvent",
       "position": {
         "floor": 4,
@@ -9097,7 +9862,7 @@
     },
     {
       "id": "evt-f4-leaderboard-ep21",
-      "sequence": 254,
+      "sequence": 265,
       "type": "LeaderboardPublished",
       "position": {
         "floor": 4,
@@ -9187,7 +9952,7 @@
     },
     {
       "id": "evt-f4-skill-carl-explosives-lvl11",
-      "sequence": 255,
+      "sequence": 266,
       "type": "SkillGranted",
       "position": {
         "floor": 4,
@@ -9229,7 +9994,7 @@
     },
     {
       "id": "evt-f4-self-destruct",
-      "sequence": 256,
+      "sequence": 267,
       "type": "NarrativeEvent",
       "position": {
         "floor": 4,
@@ -9259,7 +10024,7 @@
     },
     {
       "id": "evt-f4-mordecai-chaco-timeout",
-      "sequence": 257,
+      "sequence": 268,
       "type": "NarrativeEvent",
       "position": {
         "floor": 4,
@@ -9302,7 +10067,7 @@
     },
     {
       "id": "evt-f4-mongo-level-26",
-      "sequence": 258,
+      "sequence": 269,
       "type": "PetUpdated",
       "position": {
         "floor": 4,
@@ -9324,7 +10089,7 @@
     },
     {
       "id": "evt-f4-spine-004",
-      "sequence": 259,
+      "sequence": 270,
       "type": "NarrativeEvent",
       "position": {
         "floor": 4,
@@ -9354,7 +10119,7 @@
     },
     {
       "id": "evt-f4-stairwells-unlocked",
-      "sequence": 260,
+      "sequence": 271,
       "type": "NarrativeEvent",
       "position": {
         "floor": 4,
@@ -9391,7 +10156,7 @@
     },
     {
       "id": "evt-f4-skill-carl-marked-for-death",
-      "sequence": 261,
+      "sequence": 272,
       "type": "SkillGranted",
       "position": {
         "floor": 4,
@@ -9415,7 +10180,7 @@
     },
     {
       "id": "evt-f4-skill-donut-queasy-resistance",
-      "sequence": 262,
+      "sequence": 273,
       "type": "SkillGranted",
       "position": {
         "floor": 4,
@@ -9438,8 +10203,459 @@
       "description": "Passive resistance against nausea and motion sickness gained while navigating the Iron Tangle’s trains."
     },
     {
+      "id": "evt-f4-f4-ach-004",
+      "sequence": 274,
+      "type": "AchievementUnlocked",
+      "position": {
+        "floor": 4,
+        "book": 3
+      },
+      "summary": "The Royal Court unlocks Welcome to the Neighborhood! upon purchasing a Personal Space on Floor 4.",
+      "evidence": [
+        {
+          "sourceId": "src-fandom-fourth-floor-f4",
+          "confidence": "confirmed",
+          "locator": {
+            "book": 3
+          }
+        },
+        {
+          "sourceId": "src-fandom-royal-court-p355-f4",
+          "confidence": "confirmed",
+          "locator": {
+            "book": 3
+          }
+        }
+      ],
+      "notificationDelivery": {
+        "delivered": true,
+        "kind": "achievement",
+        "severity": "info",
+        "title": "Achievement Unlocked: Welcome to the Neighborhood!"
+      },
+      "achievement": {
+        "id": "achievement-f4-welcome-to-the-neighborhood",
+        "title": "Welcome to the Neighborhood!",
+        "recipient": "party",
+        "description": "The Royal Court unlocks Welcome to the Neighborhood! upon purchasing a Personal Space on Floor 4.",
+        "reward": []
+      }
+    },
+    {
+      "id": "evt-f4-f4-ach-008",
+      "sequence": 275,
+      "type": "AchievementUnlocked",
+      "position": {
+        "floor": 4,
+        "book": 3
+      },
+      "summary": "Carl unlocks Kept A Rollin' on Floor 4 for driving a train, receiving no Reward Box.",
+      "evidence": [
+        {
+          "sourceId": "src-fandom-fourth-floor-f4",
+          "confidence": "corroborated",
+          "locator": {
+            "book": 3
+          }
+        },
+        {
+          "sourceId": "src-s-056",
+          "confidence": "corroborated",
+          "locator": {
+            "book": 3
+          }
+        }
+      ],
+      "notificationDelivery": {
+        "delivered": true,
+        "kind": "achievement",
+        "severity": "info",
+        "title": "Achievement Unlocked: Kept A Rollin'"
+      },
+      "achievement": {
+        "id": "achievement-f4-kept-a-rollin",
+        "title": "Kept A Rollin'",
+        "recipient": "carl",
+        "description": "Carl unlocks Kept A Rollin' on Floor 4 for driving a train, receiving no Reward Box.",
+        "reward": []
+      }
+    },
+    {
+      "id": "evt-f4-f4-ach-010",
+      "sequence": 276,
+      "type": "AchievementUnlocked",
+      "position": {
+        "floor": 4,
+        "book": 3
+      },
+      "summary": "Carl unlocks Mentally Unstable Clothing Hoarder on Floor 4 for possessing over 500 of the same piece of clothing.",
+      "evidence": [
+        {
+          "sourceId": "src-fandom-fourth-floor-f4",
+          "confidence": "corroborated",
+          "locator": {
+            "book": 3
+          }
+        },
+        {
+          "sourceId": "src-s-056",
+          "confidence": "corroborated",
+          "locator": {
+            "book": 3
+          }
+        }
+      ],
+      "notificationDelivery": {
+        "delivered": true,
+        "kind": "achievement",
+        "severity": "info",
+        "title": "Achievement Unlocked: Mentally Unstable Clothing Hoarder"
+      },
+      "achievement": {
+        "id": "achievement-f4-mentally-unstable-clothing-hoarder",
+        "title": "Mentally Unstable Clothing Hoarder",
+        "recipient": "carl",
+        "description": "Carl unlocks Mentally Unstable Clothing Hoarder on Floor 4 for possessing over 500 of the same piece of clothing.",
+        "reward": []
+      }
+    },
+    {
+      "id": "evt-f4-f4-ach-011",
+      "sequence": 277,
+      "type": "AchievementUnlocked",
+      "position": {
+        "floor": 4,
+        "book": 3
+      },
+      "summary": "Carl unlocks Let There Be Chaos during the Floor 4 climax for summoning the deity Grull (opened in Book 4, Chapter 2).",
+      "evidence": [
+        {
+          "sourceId": "src-fandom-fourth-floor-f4",
+          "confidence": "corroborated",
+          "locator": {
+            "book": 3
+          }
+        },
+        {
+          "sourceId": "src-s-042",
+          "confidence": "corroborated",
+          "locator": {
+            "book": 4,
+            "chapter": 2
+          }
+        }
+      ],
+      "notificationDelivery": {
+        "delivered": true,
+        "kind": "achievement",
+        "severity": "info",
+        "title": "Achievement Unlocked: Let There Be Chaos"
+      },
+      "achievement": {
+        "id": "achievement-f4-let-there-be-chaos",
+        "title": "Let There Be Chaos",
+        "recipient": "carl",
+        "description": "Carl unlocks Let There Be Chaos during the Floor 4 climax for summoning the deity Grull (opened in Book 4, Chapter 2).",
+        "reward": []
+      }
+    },
+    {
+      "id": "evt-f4-f4-ach-012",
+      "sequence": 278,
+      "type": "AchievementUnlocked",
+      "position": {
+        "floor": 4,
+        "book": 3
+      },
+      "summary": "Carl unlocks Divine Epiphany during the Floor 4 climax for seeing Grull, granting the option to worship Grull.",
+      "evidence": [
+        {
+          "sourceId": "src-fandom-fourth-floor-f4",
+          "confidence": "corroborated",
+          "locator": {
+            "book": 3
+          }
+        },
+        {
+          "sourceId": "src-s-042",
+          "confidence": "corroborated",
+          "locator": {
+            "book": 4,
+            "chapter": 2
+          }
+        }
+      ],
+      "notificationDelivery": {
+        "delivered": true,
+        "kind": "achievement",
+        "severity": "info",
+        "title": "Achievement Unlocked: Divine Epiphany"
+      },
+      "achievement": {
+        "id": "achievement-f4-divine-epiphany",
+        "title": "Divine Epiphany",
+        "recipient": "carl",
+        "description": "Carl unlocks Divine Epiphany during the Floor 4 climax for seeing Grull, granting the option to worship Grull.",
+        "reward": [
+          {
+            "kind": "other",
+            "description": "option to worship Grull (no Reward Box)"
+          }
+        ]
+      }
+    },
+    {
+      "id": "evt-f4-f4-ach-013",
+      "sequence": 279,
+      "type": "AchievementUnlocked",
+      "position": {
+        "floor": 4,
+        "book": 3
+      },
+      "summary": "Carl unlocks Indomitable during the Floor 4 climax and receives a Legendary Deity's Box.",
+      "evidence": [
+        {
+          "sourceId": "src-s-130",
+          "confidence": "confirmed",
+          "locator": {
+            "book": 4,
+            "chapter": 2
+          }
+        },
+        {
+          "sourceId": "src-fandom-fourth-floor-f4",
+          "confidence": "confirmed",
+          "locator": {
+            "book": 3
+          }
+        }
+      ],
+      "notificationDelivery": {
+        "delivered": true,
+        "kind": "achievement",
+        "severity": "success",
+        "title": "Achievement Unlocked: Indomitable"
+      },
+      "achievement": {
+        "id": "achievement-f4-indomitable",
+        "title": "Indomitable",
+        "recipient": "carl",
+        "description": "Carl unlocks Indomitable during the Floor 4 climax and receives a Legendary Deity's Box.",
+        "reward": [
+          {
+            "kind": "box",
+            "boxType": "deity-s",
+            "rarity": "legendary",
+            "description": "Legendary Deity's Box (Legendary, 1x)"
+          }
+        ]
+      }
+    },
+    {
+      "id": "evt-f4-f4-ach-014",
+      "sequence": 280,
+      "type": "AchievementUnlocked",
+      "position": {
+        "floor": 4,
+        "book": 3
+      },
+      "summary": "Carl unlocks Smushed for Daddy during the Floor 4 climax and receives a Platinum Spicy Box.",
+      "evidence": [
+        {
+          "sourceId": "src-s-131",
+          "confidence": "confirmed",
+          "locator": {
+            "book": 4,
+            "chapter": 2
+          }
+        },
+        {
+          "sourceId": "src-fandom-carl",
+          "confidence": "confirmed",
+          "locator": {
+            "book": 4
+          }
+        }
+      ],
+      "notificationDelivery": {
+        "delivered": true,
+        "kind": "achievement",
+        "severity": "success",
+        "title": "Achievement Unlocked: Smushed for Daddy"
+      },
+      "achievement": {
+        "id": "achievement-f4-smushed-for-daddy",
+        "title": "Smushed for Daddy",
+        "recipient": "carl",
+        "description": "Carl unlocks Smushed for Daddy during the Floor 4 climax and receives a Platinum Spicy Box.",
+        "reward": [
+          {
+            "kind": "box",
+            "boxType": "spicy",
+            "rarity": "platinum",
+            "description": "Platinum Spicy Box (Platinum, 1x; yields Enchanted Toe Ring of the Leprous Bandit)"
+          }
+        ]
+      }
+    },
+    {
+      "id": "evt-f4-f4-ach-015",
+      "sequence": 281,
+      "type": "AchievementUnlocked",
+      "position": {
+        "floor": 4,
+        "book": 3
+      },
+      "summary": "Carl unlocks Hail Mary during the Floor 4 climax and receives a Gold Sniper's Box.",
+      "evidence": [
+        {
+          "sourceId": "src-s-135",
+          "confidence": "confirmed",
+          "locator": {
+            "book": 4,
+            "chapter": 2
+          }
+        },
+        {
+          "sourceId": "src-fandom-fourth-floor-f4",
+          "confidence": "confirmed",
+          "locator": {
+            "book": 3
+          }
+        }
+      ],
+      "notificationDelivery": {
+        "delivered": true,
+        "kind": "achievement",
+        "severity": "success",
+        "title": "Achievement Unlocked: Hail Mary"
+      },
+      "achievement": {
+        "id": "achievement-f4-hail-mary",
+        "title": "Hail Mary",
+        "recipient": "carl",
+        "description": "Carl unlocks Hail Mary during the Floor 4 climax and receives a Gold Sniper's Box.",
+        "reward": [
+          {
+            "kind": "box",
+            "boxType": "sniper-s",
+            "rarity": "gold",
+            "description": "Gold Sniper's Box (Gold, 1x)"
+          }
+        ]
+      }
+    },
+    {
+      "id": "evt-f4-f4-ach-016",
+      "sequence": 282,
+      "type": "AchievementUnlocked",
+      "position": {
+        "floor": 4,
+        "book": 3
+      },
+      "summary": "Carl unlocks Extinction Event during the Floor 4 climax and receives a Platinum Asshole's Box.",
+      "evidence": [
+        {
+          "sourceId": "src-s-136",
+          "confidence": "confirmed",
+          "locator": {
+            "book": 4,
+            "chapter": 2
+          }
+        },
+        {
+          "sourceId": "src-fandom-fourth-floor-f4",
+          "confidence": "confirmed",
+          "locator": {
+            "book": 3
+          }
+        }
+      ],
+      "notificationDelivery": {
+        "delivered": true,
+        "kind": "achievement",
+        "severity": "success",
+        "title": "Achievement Unlocked: Extinction Event"
+      },
+      "achievement": {
+        "id": "achievement-f4-extinction-event",
+        "title": "Extinction Event",
+        "recipient": "carl",
+        "description": "Carl unlocks Extinction Event during the Floor 4 climax and receives a Platinum Asshole's Box.",
+        "reward": [
+          {
+            "kind": "box",
+            "boxType": "asshole-s",
+            "rarity": "platinum",
+            "description": "Platinum Asshole's Box (Platinum, 1x)"
+          }
+        ]
+      }
+    },
+    {
+      "id": "evt-f4-f4-ttl-001",
+      "sequence": 283,
+      "type": "NarrativeEvent",
+      "position": {
+        "floor": 4,
+        "book": 3
+      },
+      "summary": "Princess Donut's status as Princess Donut of the Blood Sultanate is confirmed on Floor 4 as a persistent royal succession flag.",
+      "evidence": [
+        {
+          "sourceId": "src-s-037",
+          "confidence": "confirmed",
+          "locator": {
+            "book": 3
+          }
+        },
+        {
+          "sourceId": "src-s-076",
+          "confidence": "confirmed",
+          "locator": {
+            "book": 3
+          }
+        },
+        {
+          "sourceId": "src-fandom-donut-p355-f4",
+          "confidence": "confirmed",
+          "locator": {
+            "book": 3
+          }
+        }
+      ],
+      "kind": "other"
+    },
+    {
+      "id": "evt-f4-f4-ttl-003",
+      "sequence": 284,
+      "type": "NarrativeEvent",
+      "position": {
+        "floor": 4,
+        "book": 3
+      },
+      "summary": "Royal Court party titles (Grand Champion, Best in Dungeon; Royal Bodyguard; Royal Steed) carry over across Floor 4 as cosmetic-only labels.",
+      "evidence": [
+        {
+          "sourceId": "src-s-073",
+          "confidence": "confirmed",
+          "locator": {
+            "book": 3
+          }
+        },
+        {
+          "sourceId": "src-fandom-royal-court-p355-f4",
+          "confidence": "confirmed",
+          "locator": {
+            "book": 3
+          }
+        }
+      ],
+      "kind": "other"
+    },
+    {
       "id": "evt-f4-descended",
-      "sequence": 263,
+      "sequence": 285,
       "type": "NarrativeEvent",
       "position": {
         "floor": 4,
@@ -9468,7 +10684,7 @@
     },
     {
       "id": "evt-f5-entered",
-      "sequence": 264,
+      "sequence": 286,
       "type": "NarrativeEvent",
       "position": {
         "floor": 5,
@@ -9512,7 +10728,7 @@
     },
     {
       "id": "evt-f5-mordecai-skyfowl",
-      "sequence": 265,
+      "sequence": 287,
       "type": "NarrativeEvent",
       "position": {
         "floor": 5,
@@ -9548,7 +10764,7 @@
     },
     {
       "id": "evt-f5-rule-bubbles",
-      "sequence": 266,
+      "sequence": 288,
       "type": "NarrativeEvent",
       "position": {
         "floor": 5,
@@ -9570,7 +10786,7 @@
     },
     {
       "id": "evt-f5-rule-bounty-multiplier",
-      "sequence": 267,
+      "sequence": 289,
       "type": "NarrativeEvent",
       "position": {
         "floor": 5,
@@ -9597,8 +10813,47 @@
       "kind": "rule-changed"
     },
     {
+      "id": "evt-f5-f5-qst-001",
+      "sequence": 290,
+      "type": "QuestUpdated",
+      "position": {
+        "floor": 5,
+        "book": 4,
+        "chapter": 1
+      },
+      "summary": "The Bubble 543 Quadrant Conquest 4-stage tracker begins at Stage 1 upon Floor 5 arrival in Book 4, Chapter 1.",
+      "evidence": [
+        {
+          "sourceId": "src-fandom-fifth-floor-f5",
+          "confidence": "corroborated",
+          "locator": {
+            "book": 4
+          }
+        },
+        {
+          "sourceId": "src-fandom-bk4-summaries-p355-f5",
+          "confidence": "corroborated",
+          "locator": {
+            "book": 4,
+            "chapter": 1
+          }
+        }
+      ],
+      "questId": "quest-bubble-543-quadrant-conquest",
+      "title": "Bubble 543 Quadrant Conquest",
+      "urgency": "STANDARD",
+      "status": "active",
+      "rewards": "unstated (unlocks bubble dome and stairwells upon conquering all four castles)",
+      "notificationDelivery": {
+        "delivered": true,
+        "kind": "quest",
+        "severity": "info",
+        "title": "Quest Started: Bubble 543 Quadrant Conquest"
+      }
+    },
+    {
       "id": "evt-f5-crafting-surefire",
-      "sequence": 268,
+      "sequence": 291,
       "type": "NarrativeEvent",
       "position": {
         "floor": 5,
@@ -9628,7 +10883,7 @@
     },
     {
       "id": "evt-f5-spell-donut-astral-paw",
-      "sequence": 269,
+      "sequence": 292,
       "type": "SpellGranted",
       "position": {
         "floor": 5,
@@ -9674,8 +10929,211 @@
       }
     },
     {
+      "id": "evt-f5-f5-ach-002",
+      "sequence": 293,
+      "type": "AchievementUnlocked",
+      "position": {
+        "floor": 5,
+        "book": 4,
+        "chapter": 6
+      },
+      "summary": "Carl unlocks Total, Utter Failure in Book 4, Chapter 6 after failing Free Wynne from His Bondage in under five minutes.",
+      "evidence": [
+        {
+          "sourceId": "src-fandom-fifth-floor-f5",
+          "confidence": "confirmed",
+          "locator": {
+            "book": 4
+          }
+        },
+        {
+          "sourceId": "src-s-103",
+          "confidence": "confirmed",
+          "locator": {
+            "book": 4,
+            "chapter": 6
+          }
+        }
+      ],
+      "notificationDelivery": {
+        "delivered": true,
+        "kind": "achievement",
+        "severity": "warning",
+        "title": "Achievement Unlocked: Total, Utter Failure"
+      },
+      "achievement": {
+        "id": "achievement-f5-total-utter-failure",
+        "title": "Total, Utter Failure",
+        "recipient": "carl",
+        "description": "Carl unlocks Total, Utter Failure in Book 4, Chapter 6 after failing Free Wynne from His Bondage in under five minutes.",
+        "reward": []
+      }
+    },
+    {
+      "id": "evt-f5-f5-ach-003",
+      "sequence": 294,
+      "type": "NarrativeEvent",
+      "position": {
+        "floor": 5,
+        "book": 4,
+        "chapter": 6
+      },
+      "summary": "Crawler Low Thi unlocks CockBlock in Book 4, Chapter 6 by spearing Wynne.",
+      "evidence": [
+        {
+          "sourceId": "src-s-103",
+          "confidence": "corroborated",
+          "locator": {
+            "book": 4,
+            "chapter": 6
+          }
+        }
+      ],
+      "kind": "other"
+    },
+    {
+      "id": "evt-f5-f5-qst-006",
+      "sequence": 295,
+      "type": "QuestUpdated",
+      "position": {
+        "floor": 5,
+        "book": 4
+      },
+      "summary": "Carl accepts the personal quest Stay Out of City Hall on Floor 5.",
+      "evidence": [
+        {
+          "sourceId": "src-s-099",
+          "confidence": "confirmed",
+          "locator": {
+            "book": 4
+          }
+        }
+      ],
+      "questId": "quest-stay-out-of-city-hall",
+      "title": "Stay Out of City Hall",
+      "urgency": "STANDARD",
+      "status": "active",
+      "rewards": "Silver Quest Box (promised on completion)",
+      "notificationDelivery": {
+        "delivered": true,
+        "kind": "quest",
+        "severity": "info",
+        "title": "Quest Started: Stay Out of City Hall"
+      }
+    },
+    {
+      "id": "evt-f5-f5-qst-007",
+      "sequence": 296,
+      "type": "QuestUpdated",
+      "position": {
+        "floor": 5,
+        "book": 4,
+        "chapter": 6
+      },
+      "summary": "Carl completes Stay Out of City Hall in Book 4, Chapter 6 and earns a Silver Quest Box.",
+      "evidence": [
+        {
+          "sourceId": "src-s-099",
+          "confidence": "corroborated",
+          "locator": {
+            "book": 4
+          }
+        },
+        {
+          "sourceId": "src-s-103",
+          "confidence": "corroborated",
+          "locator": {
+            "book": 4,
+            "chapter": 6
+          }
+        }
+      ],
+      "questId": "quest-stay-out-of-city-hall",
+      "title": "Stay Out of City Hall",
+      "urgency": "COMPLETED",
+      "status": "completed",
+      "rewards": "Silver Quest Box (Silver, 1x)",
+      "notificationDelivery": {
+        "delivered": true,
+        "kind": "quest",
+        "severity": "success",
+        "title": "Quest Completed: Stay Out of City Hall"
+      }
+    },
+    {
+      "id": "evt-f5-f5-qst-008",
+      "sequence": 297,
+      "type": "QuestUpdated",
+      "position": {
+        "floor": 5,
+        "book": 4,
+        "chapter": 6
+      },
+      "summary": "Carl accepts Free Wynne from His Bondage in Book 4, Chapter 6 upon finding Wynne chained in the basement.",
+      "evidence": [
+        {
+          "sourceId": "src-s-100",
+          "confidence": "confirmed",
+          "locator": {
+            "book": 4,
+            "chapter": 6
+          }
+        }
+      ],
+      "questId": "quest-free-wynne-from-his-bondage",
+      "title": "Free Wynne from His Bondage",
+      "urgency": "STANDARD",
+      "status": "active",
+      "rewards": "Silver Quest Box (promised on completion)",
+      "notificationDelivery": {
+        "delivered": true,
+        "kind": "quest",
+        "severity": "info",
+        "title": "Quest Started: Free Wynne from His Bondage"
+      }
+    },
+    {
+      "id": "evt-f5-f5-qst-009",
+      "sequence": 298,
+      "type": "QuestUpdated",
+      "position": {
+        "floor": 5,
+        "book": 4,
+        "chapter": 6
+      },
+      "summary": "Carl fails Free Wynne from His Bondage in Book 4, Chapter 6 less than five minutes after receiving it when Low Thi kills Wynne.",
+      "evidence": [
+        {
+          "sourceId": "src-s-103",
+          "confidence": "confirmed",
+          "locator": {
+            "book": 4,
+            "chapter": 6
+          }
+        },
+        {
+          "sourceId": "src-fandom-fifth-floor-f5",
+          "confidence": "confirmed",
+          "locator": {
+            "book": 4
+          }
+        }
+      ],
+      "questId": "quest-free-wynne-from-his-bondage",
+      "title": "Free Wynne from His Bondage",
+      "urgency": "URGENT",
+      "status": "failed",
+      "rewards": "none (triggers Total, Utter Failure for Carl and CockBlock for Low Thi)",
+      "notificationDelivery": {
+        "delivered": true,
+        "kind": "quest",
+        "severity": "warning",
+        "title": "Quest Failed: Free Wynne from His Bondage"
+      }
+    },
+    {
       "id": "evt-f5-spine-001",
-      "sequence": 270,
+      "sequence": 299,
       "type": "NarrativeEvent",
       "position": {
         "floor": 5,
@@ -9703,7 +11161,7 @@
     },
     {
       "id": "evt-f5-rule-gate-feral-gods",
-      "sequence": 271,
+      "sequence": 300,
       "type": "NarrativeEvent",
       "position": {
         "floor": 5,
@@ -9743,8 +11201,46 @@
       }
     },
     {
+      "id": "evt-f5-f5-qst-002",
+      "sequence": 301,
+      "type": "QuestUpdated",
+      "position": {
+        "floor": 5,
+        "book": 4,
+        "chapter": 9
+      },
+      "summary": "Bubble 543 Quadrant Conquest updates to Stage 2 in Book 4, Chapter 9 after Chris liberates the Water Quadrant.",
+      "evidence": [
+        {
+          "sourceId": "src-fandom-fifth-floor-f5",
+          "confidence": "confirmed",
+          "locator": {
+            "book": 4
+          }
+        },
+        {
+          "sourceId": "src-fandom-bk4-summaries-p355-f5",
+          "confidence": "confirmed",
+          "locator": {
+            "book": 4,
+            "chapter": 9
+          }
+        }
+      ],
+      "questId": "quest-bubble-543-quadrant-conquest",
+      "title": "Bubble 543 Quadrant Conquest",
+      "urgency": "STANDARD",
+      "status": "active",
+      "notificationDelivery": {
+        "delivered": true,
+        "kind": "quest",
+        "severity": "info",
+        "title": "Quest Updated: Bubble 543 Quadrant Conquest"
+      }
+    },
+    {
       "id": "evt-f5-rule-emberus-worship",
-      "sequence": 272,
+      "sequence": 302,
       "type": "NarrativeEvent",
       "position": {
         "floor": 5,
@@ -9772,7 +11268,7 @@
     },
     {
       "id": "evt-f5-spell-donut-wall-of-fire",
-      "sequence": 273,
+      "sequence": 303,
       "type": "SpellGranted",
       "position": {
         "floor": 5,
@@ -9805,8 +11301,79 @@
       }
     },
     {
+      "id": "evt-f5-f5-qst-010",
+      "sequence": 304,
+      "type": "QuestUpdated",
+      "position": {
+        "floor": 5,
+        "book": 4,
+        "chapter": 10
+      },
+      "summary": "The Royal Court and Air Quadrant crawlers receive Squeeze out the Juice Box in Book 4, Chapter 10.",
+      "evidence": [
+        {
+          "sourceId": "src-s-097",
+          "confidence": "confirmed",
+          "locator": {
+            "book": 4,
+            "chapter": 10
+          }
+        }
+      ],
+      "questId": "quest-squeeze-out-the-juice-box",
+      "title": "Squeeze out the Juice Box",
+      "urgency": "STANDARD",
+      "status": "active",
+      "rewards": "Platinum Quest Box and permanent +50% Charisma bonus with Changelings (promised on completion)",
+      "notificationDelivery": {
+        "delivered": true,
+        "kind": "quest",
+        "severity": "warning",
+        "title": "Quest Started: Squeeze out the Juice Box"
+      }
+    },
+    {
+      "id": "evt-f5-f5-qst-011",
+      "sequence": 305,
+      "type": "QuestUpdated",
+      "position": {
+        "floor": 5,
+        "book": 4,
+        "chapter": 12
+      },
+      "summary": "The Royal Court completes Squeeze out the Juice Box in Book 4, Chapter 12, earning a Platinum Quest Box and a permanent +50% Charisma bonus with Changelings.",
+      "evidence": [
+        {
+          "sourceId": "src-s-097",
+          "confidence": "confirmed",
+          "locator": {
+            "book": 4,
+            "chapter": 12
+          }
+        },
+        {
+          "sourceId": "src-fandom-juice-box-p355-f5",
+          "confidence": "confirmed",
+          "locator": {
+            "book": 4
+          }
+        }
+      ],
+      "questId": "quest-squeeze-out-the-juice-box",
+      "title": "Squeeze out the Juice Box",
+      "urgency": "COMPLETED",
+      "status": "completed",
+      "rewards": "Platinum Quest Box (Platinum, 1x) and permanent +50% Charisma bonus with Changelings for Air Quadrant crawlers",
+      "notificationDelivery": {
+        "delivered": true,
+        "kind": "quest",
+        "severity": "success",
+        "title": "Quest Completed: Squeeze out the Juice Box"
+      }
+    },
+    {
       "id": "evt-f5-crafting-coffee-shop-author-kit",
-      "sequence": 274,
+      "sequence": 306,
       "type": "NarrativeEvent",
       "position": {
         "floor": 5,
@@ -9835,8 +11402,63 @@
       "kind": "other"
     },
     {
+      "id": "evt-f5-f5-ach-005",
+      "sequence": 307,
+      "type": "AchievementUnlocked",
+      "position": {
+        "floor": 5,
+        "book": 4,
+        "chapter": 13
+      },
+      "summary": "Carl unlocks You're the Reason Why Daddy Drinks! in Book 4, Chapter 13 and receives a Gold Makeup Sex is the Best Sex Box.",
+      "evidence": [
+        {
+          "sourceId": "src-s-056",
+          "confidence": "confirmed",
+          "locator": {
+            "book": 4
+          }
+        },
+        {
+          "sourceId": "src-fandom-bk4-summaries-p355-f5",
+          "confidence": "confirmed",
+          "locator": {
+            "book": 4,
+            "chapter": 13
+          }
+        },
+        {
+          "sourceId": "src-s-030",
+          "confidence": "confirmed",
+          "locator": {
+            "book": 4
+          }
+        }
+      ],
+      "notificationDelivery": {
+        "delivered": true,
+        "kind": "achievement",
+        "severity": "success",
+        "title": "Achievement Unlocked: You're the Reason Why Daddy Drinks!"
+      },
+      "achievement": {
+        "id": "achievement-f5-you-re-the-reason-why-daddy-drinks",
+        "title": "You're the Reason Why Daddy Drinks!",
+        "recipient": "carl",
+        "description": "Carl unlocks You're the Reason Why Daddy Drinks! in Book 4, Chapter 13 and receives a Gold Makeup Sex is the Best Sex Box.",
+        "reward": [
+          {
+            "kind": "box",
+            "boxType": "makeup-sex-is-the-best-sex",
+            "rarity": "gold",
+            "description": "Gold Makeup Sex is the Best Sex Box (Gold, 1x)"
+          }
+        ]
+      }
+    },
+    {
       "id": "evt-f5-spine-002",
-      "sequence": 275,
+      "sequence": 308,
       "type": "NarrativeEvent",
       "position": {
         "floor": 5,
@@ -9858,7 +11480,7 @@
     },
     {
       "id": "evt-f5-mongo-level-29",
-      "sequence": 276,
+      "sequence": 309,
       "type": "PetUpdated",
       "position": {
         "floor": 5,
@@ -9879,8 +11501,46 @@
       "level": 29
     },
     {
+      "id": "evt-f5-f5-qst-003",
+      "sequence": 310,
+      "type": "QuestUpdated",
+      "position": {
+        "floor": 5,
+        "book": 4,
+        "chapter": 16
+      },
+      "summary": "Bubble 543 Quadrant Conquest updates to Stage 3 in Book 4, Chapter 16 after Carl and Donut liberate the Air Quadrant.",
+      "evidence": [
+        {
+          "sourceId": "src-fandom-fifth-floor-f5",
+          "confidence": "confirmed",
+          "locator": {
+            "book": 4
+          }
+        },
+        {
+          "sourceId": "src-fandom-bk4-summaries-p355-f5",
+          "confidence": "confirmed",
+          "locator": {
+            "book": 4,
+            "chapter": 16
+          }
+        }
+      ],
+      "questId": "quest-bubble-543-quadrant-conquest",
+      "title": "Bubble 543 Quadrant Conquest",
+      "urgency": "STANDARD",
+      "status": "active",
+      "notificationDelivery": {
+        "delivered": true,
+        "kind": "quest",
+        "severity": "info",
+        "title": "Quest Updated: Bubble 543 Quadrant Conquest"
+      }
+    },
+    {
       "id": "evt-f5-crafting-robot-donut-trap",
-      "sequence": 277,
+      "sequence": 311,
       "type": "NarrativeEvent",
       "position": {
         "floor": 5,
@@ -9918,7 +11578,7 @@
     },
     {
       "id": "evt-f5-off-dungeon-gap",
-      "sequence": 278,
+      "sequence": 312,
       "type": "NarrativeEvent",
       "position": {
         "floor": 5,
@@ -9940,7 +11600,7 @@
     },
     {
       "id": "evt-f5-samantha-recovered",
-      "sequence": 279,
+      "sequence": 313,
       "type": "NarrativeEvent",
       "position": {
         "floor": 5,
@@ -9974,8 +11634,46 @@
       }
     },
     {
+      "id": "evt-f5-f5-qst-004",
+      "sequence": 314,
+      "type": "QuestUpdated",
+      "position": {
+        "floor": 5,
+        "book": 4,
+        "chapter": 22
+      },
+      "summary": "Bubble 543 Quadrant Conquest updates to Stage 4 in Book 4, Chapter 22 after the Land Quadrant is conquered.",
+      "evidence": [
+        {
+          "sourceId": "src-fandom-fifth-floor-f5",
+          "confidence": "confirmed",
+          "locator": {
+            "book": 4
+          }
+        },
+        {
+          "sourceId": "src-fandom-bk4-summaries-p355-f5",
+          "confidence": "confirmed",
+          "locator": {
+            "book": 4,
+            "chapter": 22
+          }
+        }
+      ],
+      "questId": "quest-bubble-543-quadrant-conquest",
+      "title": "Bubble 543 Quadrant Conquest",
+      "urgency": "STANDARD",
+      "status": "active",
+      "notificationDelivery": {
+        "delivered": true,
+        "kind": "quest",
+        "severity": "info",
+        "title": "Quest Updated: Bubble 543 Quadrant Conquest"
+      }
+    },
+    {
       "id": "evt-f5-spine-003",
-      "sequence": 280,
+      "sequence": 315,
       "type": "NarrativeEvent",
       "position": {
         "floor": 5,
@@ -10004,7 +11702,7 @@
     },
     {
       "id": "evt-f5-samantha-awakened",
-      "sequence": 281,
+      "sequence": 316,
       "type": "NarrativeEvent",
       "position": {
         "floor": 5,
@@ -10040,7 +11738,7 @@
     },
     {
       "id": "evt-f5-katia-hanzo-spell",
-      "sequence": 282,
+      "sequence": 317,
       "type": "NarrativeEvent",
       "position": {
         "floor": 5,
@@ -10069,8 +11767,118 @@
       "kind": "other"
     },
     {
+      "id": "evt-f5-f5-qst-012",
+      "sequence": 318,
+      "type": "QuestUpdated",
+      "position": {
+        "floor": 5,
+        "book": 4
+      },
+      "summary": "The Royal Court accepts The Gate of the Feral Gods quest on Floor 5 to collect all three artifact pieces.",
+      "evidence": [
+        {
+          "sourceId": "src-fandom-gate-quest-f5",
+          "confidence": "confirmed",
+          "locator": {
+            "book": 4
+          }
+        }
+      ],
+      "questId": "quest-the-gate-of-the-feral-gods",
+      "title": "The Gate of the Feral Gods",
+      "urgency": "STANDARD",
+      "status": "active",
+      "rewards": "assembled Gate of the Feral Gods artifact",
+      "notificationDelivery": {
+        "delivered": true,
+        "kind": "quest",
+        "severity": "info",
+        "title": "Quest Started: The Gate of the Feral Gods"
+      }
+    },
+    {
+      "id": "evt-f5-f5-qst-013",
+      "sequence": 319,
+      "type": "QuestUpdated",
+      "position": {
+        "floor": 5,
+        "book": 4,
+        "chapter": 26
+      },
+      "summary": "The Royal Court completes The Gate of the Feral Gods in Book 4, Chapters 26-27 by collecting and assembling all three pieces.",
+      "evidence": [
+        {
+          "sourceId": "src-fandom-gate-quest-f5",
+          "confidence": "confirmed",
+          "locator": {
+            "book": 4
+          }
+        },
+        {
+          "sourceId": "src-fandom-bk4-summaries-p355-f5",
+          "confidence": "confirmed",
+          "locator": {
+            "book": 4,
+            "chapter": 26
+          }
+        }
+      ],
+      "questId": "quest-the-gate-of-the-feral-gods",
+      "title": "The Gate of the Feral Gods",
+      "urgency": "COMPLETED",
+      "status": "completed",
+      "rewards": "Gate of the Feral Gods artifact (no Quest Box listed)",
+      "notificationDelivery": {
+        "delivered": true,
+        "kind": "quest",
+        "severity": "success",
+        "title": "Quest Completed: The Gate of the Feral Gods"
+      }
+    },
+    {
+      "id": "evt-f5-f5-ach-009",
+      "sequence": 320,
+      "type": "AchievementUnlocked",
+      "position": {
+        "floor": 5,
+        "book": 4,
+        "chapter": 27
+      },
+      "summary": "Carl unlocks Who Let the Gods Out? on Floor 5 for allowing a feral god to enter the current realm (exact chapter disputed between Ch. 24 and Ch. 27).",
+      "evidence": [
+        {
+          "sourceId": "src-s-056",
+          "confidence": "confirmed",
+          "locator": {
+            "book": 4
+          }
+        },
+        {
+          "sourceId": "src-fandom-bk4-summaries-p355-f5",
+          "confidence": "disputed",
+          "locator": {
+            "book": 4,
+            "chapter": 27
+          }
+        }
+      ],
+      "notificationDelivery": {
+        "delivered": true,
+        "kind": "achievement",
+        "severity": "warning",
+        "title": "Achievement Unlocked: Who Let the Gods Out?"
+      },
+      "achievement": {
+        "id": "achievement-f5-who-let-the-gods-out",
+        "title": "Who Let the Gods Out?",
+        "recipient": "carl",
+        "description": "Carl unlocks Who Let the Gods Out? on Floor 5 for allowing a feral god to enter the current realm (exact chapter disputed between Ch. 24 and Ch. 27).",
+        "reward": []
+      }
+    },
+    {
       "id": "evt-f5-samantha-hired-trainer",
-      "sequence": 283,
+      "sequence": 321,
       "type": "NarrativeEvent",
       "position": {
         "floor": 5,
@@ -10099,7 +11907,7 @@
     },
     {
       "id": "evt-f5-mongo-shrapnel-injury",
-      "sequence": 284,
+      "sequence": 322,
       "type": "PetUpdated",
       "position": {
         "floor": 5,
@@ -10120,7 +11928,7 @@
     },
     {
       "id": "evt-f5-mongo-level-33",
-      "sequence": 285,
+      "sequence": 323,
       "type": "PetUpdated",
       "position": {
         "floor": 5,
@@ -10142,8 +11950,185 @@
       "conditionStatus": "Healthy"
     },
     {
+      "id": "evt-f5-f5-ach-011",
+      "sequence": 324,
+      "type": "AchievementUnlocked",
+      "position": {
+        "floor": 5,
+        "book": 4,
+        "chapter": 28
+      },
+      "summary": "Carl unlocks Fight the Power! seven times simultaneously in Book 4, Chapter 28 and receives seven Silver Summary Judgement Boxes.",
+      "evidence": [
+        {
+          "sourceId": "src-s-056",
+          "confidence": "confirmed",
+          "locator": {
+            "book": 4
+          }
+        },
+        {
+          "sourceId": "src-fandom-bk4-summaries-p355-f5",
+          "confidence": "confirmed",
+          "locator": {
+            "book": 4,
+            "chapter": 28
+          }
+        }
+      ],
+      "notificationDelivery": {
+        "delivered": true,
+        "kind": "achievement",
+        "severity": "success",
+        "title": "Achievement Unlocked: Fight the Power! (x7)"
+      },
+      "achievement": {
+        "id": "achievement-f5-fight-the-power-x7",
+        "title": "Fight the Power! (x7)",
+        "recipient": "carl",
+        "description": "Carl unlocks Fight the Power! seven times simultaneously in Book 4, Chapter 28 and receives seven Silver Summary Judgement Boxes.",
+        "reward": [
+          {
+            "kind": "box",
+            "boxType": "summary-judgement",
+            "rarity": "silver",
+            "amount": 7,
+            "description": "Silver Summary Judgement Box (Silver, 7x)"
+          }
+        ]
+      }
+    },
+    {
+      "id": "evt-f5-f5-qst-014",
+      "sequence": 325,
+      "type": "QuestUpdated",
+      "position": {
+        "floor": 5,
+        "book": 4,
+        "chapter": 29
+      },
+      "summary": "Mandatory Group Quest Where the Red God Glows is issued to all Bubble 543 crawlers in Book 4, Chapter 29 with the Royal Court as Host.",
+      "evidence": [
+        {
+          "sourceId": "src-s-107",
+          "confidence": "confirmed",
+          "locator": {
+            "book": 4,
+            "chapter": 29
+          }
+        }
+      ],
+      "questId": "quest-where-the-red-god-glows",
+      "title": "Where the Red God Glows",
+      "urgency": "STANDARD",
+      "status": "active",
+      "rewards": "chains into The Dumber of the Flunkies; penalty:Emberus turns Bubble 543 into a kiln on failure",
+      "notificationDelivery": {
+        "delivered": true,
+        "kind": "quest",
+        "severity": "warning",
+        "title": "Quest Started: Where the Red God Glows"
+      }
+    },
+    {
+      "id": "evt-f5-f5-qst-015",
+      "sequence": 326,
+      "type": "QuestUpdated",
+      "position": {
+        "floor": 5,
+        "book": 4,
+        "chapter": 30
+      },
+      "summary": "Bubble 543 crawlers complete Where the Red God Glows in Book 4, Chapter 30, immediately triggering The Dumber of the Flunkies.",
+      "evidence": [
+        {
+          "sourceId": "src-s-107",
+          "confidence": "confirmed",
+          "locator": {
+            "book": 4,
+            "chapter": 30
+          }
+        }
+      ],
+      "questId": "quest-where-the-red-god-glows",
+      "title": "Where the Red God Glows",
+      "urgency": "COMPLETED",
+      "status": "completed",
+      "rewards": "none (triggers The Dumber of the Flunkies)",
+      "notificationDelivery": {
+        "delivered": true,
+        "kind": "quest",
+        "severity": "success",
+        "title": "Quest Completed: Where the Red God Glows"
+      }
+    },
+    {
+      "id": "evt-f5-f5-qst-016",
+      "sequence": 327,
+      "type": "QuestUpdated",
+      "position": {
+        "floor": 5,
+        "book": 4,
+        "chapter": 30
+      },
+      "summary": "Mandatory Group Quest The Dumber of the Flunkies is issued in Book 4, Chapter 30 to Bubble 543 survivors and Bubble 18 crawlers.",
+      "evidence": [
+        {
+          "sourceId": "src-s-108",
+          "confidence": "confirmed",
+          "locator": {
+            "book": 4,
+            "chapter": 30
+          }
+        }
+      ],
+      "questId": "quest-the-dumber-of-the-flunkies",
+      "title": "The Dumber of the Flunkies",
+      "urgency": "STANDARD",
+      "status": "active",
+      "rewards": "Platinum Quest Box (promised on completion); penalty:each participant smote by Emberus regardless of floor on failure",
+      "notificationDelivery": {
+        "delivered": true,
+        "kind": "quest",
+        "severity": "warning",
+        "title": "Quest Started: The Dumber of the Flunkies"
+      }
+    },
+    {
+      "id": "evt-f5-f5-qst-018",
+      "sequence": 328,
+      "type": "QuestUpdated",
+      "position": {
+        "floor": 5,
+        "book": 4,
+        "chapter": 30
+      },
+      "summary": "World Quest Get Orthrus is issued to all Floor 5 crawlers in Book 4, Chapter 30 to kill Orthrus before he reunites with Emberus.",
+      "evidence": [
+        {
+          "sourceId": "src-s-119",
+          "confidence": "confirmed",
+          "locator": {
+            "book": 4,
+            "chapter": 30
+          }
+        }
+      ],
+      "questId": "quest-get-orthrus",
+      "title": "Get Orthrus",
+      "urgency": "URGENT",
+      "status": "active",
+      "rewards": "1,000,000 gold, 5x Level-Up Potions, pet monkey Jimbo (promised to killer)",
+      "notificationDelivery": {
+        "delivered": true,
+        "kind": "quest",
+        "severity": "warning",
+        "title": "Quest Started: Get Orthrus"
+      }
+    },
+    {
       "id": "evt-f5-skill-carl-emberus-worship",
-      "sequence": 286,
+      "sequence": 329,
       "type": "SkillGranted",
       "position": {
         "floor": 5,
@@ -10192,8 +12177,80 @@
       }
     },
     {
+      "id": "evt-f5-f5-qst-017",
+      "sequence": 330,
+      "type": "QuestUpdated",
+      "position": {
+        "floor": 5,
+        "book": 4,
+        "chapter": 31
+      },
+      "summary": "Participants complete The Dumber of the Flunkies in Book 4, Chapter 31 and each receives a Platinum Quest Box.",
+      "evidence": [
+        {
+          "sourceId": "src-s-108",
+          "confidence": "confirmed",
+          "locator": {
+            "book": 4,
+            "chapter": 31
+          }
+        },
+        {
+          "sourceId": "src-s-110",
+          "confidence": "confirmed",
+          "locator": {
+            "book": 4,
+            "chapter": 31
+          }
+        }
+      ],
+      "questId": "quest-the-dumber-of-the-flunkies",
+      "title": "The Dumber of the Flunkies",
+      "urgency": "COMPLETED",
+      "status": "completed",
+      "rewards": "Platinum Quest Box (Platinum, 1x per participant)",
+      "notificationDelivery": {
+        "delivered": true,
+        "kind": "quest",
+        "severity": "success",
+        "title": "Quest Completed: The Dumber of the Flunkies"
+      }
+    },
+    {
+      "id": "evt-f5-f5-qst-019",
+      "sequence": 331,
+      "type": "QuestUpdated",
+      "position": {
+        "floor": 5,
+        "book": 4,
+        "chapter": 31
+      },
+      "summary": "All Floor 5 crawlers fail Get Orthrus in Book 4, Chapter 31, restricting Floor 5 safe rooms to monkey soup and saltine crackers.",
+      "evidence": [
+        {
+          "sourceId": "src-s-119",
+          "confidence": "confirmed",
+          "locator": {
+            "book": 4,
+            "chapter": 31
+          }
+        }
+      ],
+      "questId": "quest-get-orthrus",
+      "title": "Get Orthrus",
+      "urgency": "URGENT",
+      "status": "failed",
+      "rewards": "penalty:all Floor 5 safe rooms serve only monkey soup and saltine crackers for the remainder of the floor",
+      "notificationDelivery": {
+        "delivered": true,
+        "kind": "quest",
+        "severity": "warning",
+        "title": "Quest Failed: Get Orthrus"
+      }
+    },
+    {
       "id": "evt-f5-spine-004",
-      "sequence": 287,
+      "sequence": 332,
       "type": "NarrativeEvent",
       "position": {
         "floor": 5,
@@ -10227,8 +12284,123 @@
       "kind": "encounter-resolved"
     },
     {
+      "id": "evt-f5-f5-qst-020",
+      "sequence": 333,
+      "type": "QuestUpdated",
+      "position": {
+        "floor": 5,
+        "book": 4,
+        "chapter": 32
+      },
+      "summary": "Emberus issues the Deity Quest Find Out Who Killed My Son to Carl in Book 4, Chapter 32.",
+      "evidence": [
+        {
+          "sourceId": "src-s-118",
+          "confidence": "confirmed",
+          "locator": {
+            "book": 4,
+            "chapter": 32
+          }
+        },
+        {
+          "sourceId": "src-s-002",
+          "confidence": "confirmed",
+          "locator": {
+            "book": 4,
+            "chapter": 32
+          }
+        }
+      ],
+      "questId": "quest-find-out-who-killed-my-son",
+      "title": "Find Out Who Killed My Son",
+      "urgency": "URGENT",
+      "status": "active",
+      "rewards": "unstated (depends on culprit); penalty:smite if attempting to exit Floor 18 before completion",
+      "notificationDelivery": {
+        "delivered": true,
+        "kind": "quest",
+        "severity": "warning",
+        "title": "Quest Started: Find Out Who Killed My Son"
+      }
+    },
+    {
+      "id": "evt-f5-f5-qst-021",
+      "sequence": 334,
+      "type": "QuestUpdated",
+      "position": {
+        "floor": 5,
+        "book": 4,
+        "chapter": 32
+      },
+      "summary": "Emberus issues the Deity Quest Kill Hellik to Carl in Book 4, Chapter 32, promising a Celestial God Box.",
+      "evidence": [
+        {
+          "sourceId": "src-s-109",
+          "confidence": "confirmed",
+          "locator": {
+            "book": 4,
+            "chapter": 32
+          }
+        },
+        {
+          "sourceId": "src-s-002",
+          "confidence": "confirmed",
+          "locator": {
+            "book": 4,
+            "chapter": 32
+          }
+        }
+      ],
+      "questId": "quest-kill-hellik",
+      "title": "Kill Hellik",
+      "urgency": "URGENT",
+      "status": "active",
+      "rewards": "Celestial God Box (promised on completion); penalty:smite if Hellik still lives when Carl reaches Floor 12",
+      "notificationDelivery": {
+        "delivered": true,
+        "kind": "quest",
+        "severity": "warning",
+        "title": "Quest Started: Kill Hellik"
+      }
+    },
+    {
+      "id": "evt-f5-f5-ttl-001",
+      "sequence": 335,
+      "type": "NarrativeEvent",
+      "position": {
+        "floor": 5,
+        "book": 4,
+        "chapter": 32
+      },
+      "summary": "Carl gains Adherent of Emberus deity worship status in Book 4, Chapter 32.",
+      "evidence": [
+        {
+          "sourceId": "src-s-109",
+          "confidence": "confirmed",
+          "locator": {
+            "book": 4,
+            "chapter": 32
+          }
+        },
+        {
+          "sourceId": "src-s-127",
+          "confidence": "confirmed",
+          "locator": {
+            "book": 4
+          }
+        }
+      ],
+      "kind": "other",
+      "notificationDelivery": {
+        "delivered": true,
+        "kind": "progression",
+        "severity": "info",
+        "title": "Adherent of Emberus"
+      }
+    },
+    {
       "id": "evt-f5-final-crystal",
-      "sequence": 288,
+      "sequence": 336,
       "type": "NarrativeEvent",
       "position": {
         "floor": 5,
@@ -10249,7 +12421,7 @@
     },
     {
       "id": "evt-f5-samantha-launched-slit",
-      "sequence": 289,
+      "sequence": 337,
       "type": "NarrativeEvent",
       "position": {
         "floor": 5,
@@ -10279,7 +12451,7 @@
     },
     {
       "id": "evt-f5-skill-carl-sticky-feet",
-      "sequence": 290,
+      "sequence": 338,
       "type": "SkillGranted",
       "position": {
         "floor": 5,
@@ -10303,7 +12475,7 @@
     },
     {
       "id": "evt-f5-skill-carl-super-spreader",
-      "sequence": 291,
+      "sequence": 339,
       "type": "SkillGranted",
       "position": {
         "floor": 5,
@@ -10326,8 +12498,523 @@
       "description": "Passive contagion benefit granted by the Toe Ring of the Leprous Bandit on Floor 5."
     },
     {
+      "id": "evt-f5-f5-ach-001",
+      "sequence": 340,
+      "type": "AchievementUnlocked",
+      "position": {
+        "floor": 5,
+        "book": 4
+      },
+      "summary": "Carl unlocks The Quarry Sees Another Spring upon entering Floor 5 while ranked Top 10, receiving a Gold Venison Box and a permanent x2 bounty modifier.",
+      "evidence": [
+        {
+          "sourceId": "src-s-138",
+          "confidence": "confirmed",
+          "locator": {
+            "book": 4
+          }
+        },
+        {
+          "sourceId": "src-fandom-carl-f5",
+          "confidence": "confirmed",
+          "locator": {
+            "book": 4
+          }
+        }
+      ],
+      "notificationDelivery": {
+        "delivered": true,
+        "kind": "achievement",
+        "severity": "success",
+        "title": "Achievement Unlocked: The Quarry Sees Another Spring"
+      },
+      "achievement": {
+        "id": "achievement-f5-the-quarry-sees-another-spring",
+        "title": "The Quarry Sees Another Spring",
+        "recipient": "carl",
+        "description": "Carl unlocks The Quarry Sees Another Spring upon entering Floor 5 while ranked Top 10, receiving a Gold Venison Box and a permanent x2 bounty modifier.",
+        "reward": [
+          {
+            "kind": "box",
+            "boxType": "venison",
+            "rarity": "gold",
+            "description": "Gold Venison Box (Gold, 1x; contains money) and permanent (x2) bounty modifier"
+          }
+        ]
+      }
+    },
+    {
+      "id": "evt-f5-f5-ach-004",
+      "sequence": 341,
+      "type": "AchievementUnlocked",
+      "position": {
+        "floor": 5,
+        "book": 4
+      },
+      "summary": "Carl unlocks Cannonball! on Floor 5 and receives a Silver Skydiver's Box.",
+      "evidence": [
+        {
+          "sourceId": "src-s-056",
+          "confidence": "confirmed",
+          "locator": {
+            "book": 4
+          }
+        },
+        {
+          "sourceId": "src-fandom-fifth-floor-f5",
+          "confidence": "confirmed",
+          "locator": {
+            "book": 4
+          }
+        }
+      ],
+      "notificationDelivery": {
+        "delivered": true,
+        "kind": "achievement",
+        "severity": "success",
+        "title": "Achievement Unlocked: Cannonball!"
+      },
+      "achievement": {
+        "id": "achievement-f5-cannonball",
+        "title": "Cannonball!",
+        "recipient": "carl",
+        "description": "Carl unlocks Cannonball! on Floor 5 and receives a Silver Skydiver's Box.",
+        "reward": [
+          {
+            "kind": "box",
+            "boxType": "skydiver-s",
+            "rarity": "silver",
+            "description": "Silver Skydiver's Box (Silver, 1x)"
+          }
+        ]
+      }
+    },
+    {
+      "id": "evt-f5-f5-ach-006",
+      "sequence": 342,
+      "type": "AchievementUnlocked",
+      "position": {
+        "floor": 5,
+        "book": 4
+      },
+      "summary": "Carl unlocks Wild Goose Chase! on Floor 5 for mistaking lemonade for an important potion.",
+      "evidence": [
+        {
+          "sourceId": "src-s-056",
+          "confidence": "confirmed",
+          "locator": {
+            "book": 4
+          }
+        },
+        {
+          "sourceId": "src-fandom-fifth-floor-f5",
+          "confidence": "confirmed",
+          "locator": {
+            "book": 4
+          }
+        }
+      ],
+      "notificationDelivery": {
+        "delivered": true,
+        "kind": "achievement",
+        "severity": "info",
+        "title": "Achievement Unlocked: Wild Goose Chase!"
+      },
+      "achievement": {
+        "id": "achievement-f5-wild-goose-chase",
+        "title": "Wild Goose Chase!",
+        "recipient": "carl",
+        "description": "Carl unlocks Wild Goose Chase! on Floor 5 for mistaking lemonade for an important potion.",
+        "reward": []
+      }
+    },
+    {
+      "id": "evt-f5-f5-ach-007",
+      "sequence": 343,
+      "type": "AchievementUnlocked",
+      "position": {
+        "floor": 5,
+        "book": 4
+      },
+      "summary": "Carl unlocks Milquetoast on Floor 5 and receives a Silver Pacifist's Box.",
+      "evidence": [
+        {
+          "sourceId": "src-s-056",
+          "confidence": "confirmed",
+          "locator": {
+            "book": 4
+          }
+        },
+        {
+          "sourceId": "src-fandom-fifth-floor-f5",
+          "confidence": "confirmed",
+          "locator": {
+            "book": 4
+          }
+        }
+      ],
+      "notificationDelivery": {
+        "delivered": true,
+        "kind": "achievement",
+        "severity": "success",
+        "title": "Achievement Unlocked: Milquetoast"
+      },
+      "achievement": {
+        "id": "achievement-f5-milquetoast",
+        "title": "Milquetoast",
+        "recipient": "carl",
+        "description": "Carl unlocks Milquetoast on Floor 5 and receives a Silver Pacifist's Box.",
+        "reward": [
+          {
+            "kind": "box",
+            "boxType": "pacifist-s",
+            "rarity": "silver",
+            "description": "Silver Pacifist's Box (Silver, 1x)"
+          }
+        ]
+      }
+    },
+    {
+      "id": "evt-f5-f5-ach-008",
+      "sequence": 344,
+      "type": "AchievementUnlocked",
+      "position": {
+        "floor": 5,
+        "book": 4
+      },
+      "summary": "Carl unlocks I was in the Pool! on Floor 5 and receives a Bronze I'm Wet Box.",
+      "evidence": [
+        {
+          "sourceId": "src-s-056",
+          "confidence": "confirmed",
+          "locator": {
+            "book": 4
+          }
+        },
+        {
+          "sourceId": "src-fandom-fifth-floor-f5",
+          "confidence": "confirmed",
+          "locator": {
+            "book": 4
+          }
+        }
+      ],
+      "notificationDelivery": {
+        "delivered": true,
+        "kind": "achievement",
+        "severity": "success",
+        "title": "Achievement Unlocked: I was in the Pool!"
+      },
+      "achievement": {
+        "id": "achievement-f5-i-was-in-the-pool",
+        "title": "I was in the Pool!",
+        "recipient": "carl",
+        "description": "Carl unlocks I was in the Pool! on Floor 5 and receives a Bronze I'm Wet Box.",
+        "reward": [
+          {
+            "kind": "box",
+            "boxType": "i-m-wet",
+            "rarity": "bronze",
+            "description": "Bronze I'm Wet Box (Bronze, 1x)"
+          }
+        ]
+      }
+    },
+    {
+      "id": "evt-f5-f5-ach-010",
+      "sequence": 345,
+      "type": "AchievementUnlocked",
+      "position": {
+        "floor": 5,
+        "book": 4
+      },
+      "summary": "Carl unlocks Rock Bottom on Floor 5 and receives a Gold I'm Wet Box.",
+      "evidence": [
+        {
+          "sourceId": "src-s-056",
+          "confidence": "confirmed",
+          "locator": {
+            "book": 4
+          }
+        },
+        {
+          "sourceId": "src-fandom-fifth-floor-f5",
+          "confidence": "confirmed",
+          "locator": {
+            "book": 4
+          }
+        }
+      ],
+      "notificationDelivery": {
+        "delivered": true,
+        "kind": "achievement",
+        "severity": "success",
+        "title": "Achievement Unlocked: Rock Bottom"
+      },
+      "achievement": {
+        "id": "achievement-f5-rock-bottom",
+        "title": "Rock Bottom",
+        "recipient": "carl",
+        "description": "Carl unlocks Rock Bottom on Floor 5 and receives a Gold I'm Wet Box.",
+        "reward": [
+          {
+            "kind": "box",
+            "boxType": "i-m-wet",
+            "rarity": "gold",
+            "description": "Gold I'm Wet Box (Gold, 1x)"
+          }
+        ]
+      }
+    },
+    {
+      "id": "evt-f5-f5-ach-012",
+      "sequence": 346,
+      "type": "AchievementUnlocked",
+      "position": {
+        "floor": 5,
+        "book": 4
+      },
+      "summary": "Carl unlocks Janet Jackson's Nipple on Floor 5 and receives a Platinum Fan Box.",
+      "evidence": [
+        {
+          "sourceId": "src-fandom-fifth-floor-f5",
+          "confidence": "confirmed",
+          "locator": {
+            "book": 4
+          }
+        },
+        {
+          "sourceId": "src-s-030",
+          "confidence": "confirmed",
+          "locator": {
+            "book": 4
+          }
+        }
+      ],
+      "notificationDelivery": {
+        "delivered": true,
+        "kind": "achievement",
+        "severity": "success",
+        "title": "Achievement Unlocked: Janet Jackson's Nipple"
+      },
+      "achievement": {
+        "id": "achievement-f5-janet-jackson-s-nipple",
+        "title": "Janet Jackson's Nipple",
+        "recipient": "carl",
+        "description": "Carl unlocks Janet Jackson's Nipple on Floor 5 and receives a Platinum Fan Box.",
+        "reward": [
+          {
+            "kind": "box",
+            "boxType": "fan",
+            "rarity": "platinum",
+            "description": "Platinum Fan Box (Platinum, 1x)"
+          }
+        ]
+      }
+    },
+    {
+      "id": "evt-f5-f5-ach-013",
+      "sequence": 347,
+      "type": "AchievementUnlocked",
+      "position": {
+        "floor": 5,
+        "book": 4
+      },
+      "summary": "Carl unlocks Soft Vore on Floor 5 and receives a Platinum Spicy Box.",
+      "evidence": [
+        {
+          "sourceId": "src-fandom-fifth-floor-f5",
+          "confidence": "confirmed",
+          "locator": {
+            "book": 4
+          }
+        },
+        {
+          "sourceId": "src-s-056",
+          "confidence": "confirmed",
+          "locator": {
+            "book": 4
+          }
+        }
+      ],
+      "notificationDelivery": {
+        "delivered": true,
+        "kind": "achievement",
+        "severity": "success",
+        "title": "Achievement Unlocked: Soft Vore"
+      },
+      "achievement": {
+        "id": "achievement-f5-soft-vore",
+        "title": "Soft Vore",
+        "recipient": "carl",
+        "description": "Carl unlocks Soft Vore on Floor 5 and receives a Platinum Spicy Box.",
+        "reward": [
+          {
+            "kind": "box",
+            "boxType": "spicy",
+            "rarity": "platinum",
+            "description": "Platinum Spicy Box (Platinum, 1x)"
+          }
+        ]
+      }
+    },
+    {
+      "id": "evt-f5-f5-ach-014",
+      "sequence": 348,
+      "type": "AchievementUnlocked",
+      "position": {
+        "floor": 5,
+        "book": 4
+      },
+      "summary": "Carl unlocks Flex in the City on Floor 5 for killing a City Boss with five or fewer crawlers.",
+      "evidence": [
+        {
+          "sourceId": "src-fandom-fifth-floor-f5",
+          "confidence": "corroborated",
+          "locator": {
+            "book": 4
+          }
+        },
+        {
+          "sourceId": "src-s-056",
+          "confidence": "corroborated",
+          "locator": {
+            "book": 4
+          }
+        }
+      ],
+      "notificationDelivery": {
+        "delivered": true,
+        "kind": "achievement",
+        "severity": "info",
+        "title": "Achievement Unlocked: Flex in the City"
+      },
+      "achievement": {
+        "id": "achievement-f5-flex-in-the-city",
+        "title": "Flex in the City",
+        "recipient": "carl",
+        "description": "Carl unlocks Flex in the City on Floor 5 for killing a City Boss with five or fewer crawlers.",
+        "reward": []
+      }
+    },
+    {
+      "id": "evt-f5-f5-ach-015",
+      "sequence": 349,
+      "type": "AchievementUnlocked",
+      "position": {
+        "floor": 5,
+        "book": 4
+      },
+      "summary": "Carl unlocks Man of God on Floor 5 for choosing to worship Emberus.",
+      "evidence": [
+        {
+          "sourceId": "src-fandom-fifth-floor-f5",
+          "confidence": "confirmed",
+          "locator": {
+            "book": 4
+          }
+        },
+        {
+          "sourceId": "src-s-127",
+          "confidence": "confirmed",
+          "locator": {
+            "book": 4
+          }
+        }
+      ],
+      "notificationDelivery": {
+        "delivered": true,
+        "kind": "achievement",
+        "severity": "info",
+        "title": "Achievement Unlocked: Man of God"
+      },
+      "achievement": {
+        "id": "achievement-f5-man-of-god",
+        "title": "Man of God",
+        "recipient": "carl",
+        "description": "Carl unlocks Man of God on Floor 5 for choosing to worship Emberus.",
+        "reward": []
+      }
+    },
+    {
+      "id": "evt-f5-f5-ach-016",
+      "sequence": 350,
+      "type": "AchievementUnlocked",
+      "position": {
+        "floor": 5,
+        "book": 4
+      },
+      "summary": "Carl unlocks Disarming Personality on Floor 5 and receives a Silver Savage Box.",
+      "evidence": [
+        {
+          "sourceId": "src-s-056",
+          "confidence": "confirmed",
+          "locator": {
+            "book": 4
+          }
+        },
+        {
+          "sourceId": "src-fandom-fifth-floor-f5",
+          "confidence": "confirmed",
+          "locator": {
+            "book": 4
+          }
+        }
+      ],
+      "notificationDelivery": {
+        "delivered": true,
+        "kind": "achievement",
+        "severity": "success",
+        "title": "Achievement Unlocked: Disarming Personality"
+      },
+      "achievement": {
+        "id": "achievement-f5-disarming-personality",
+        "title": "Disarming Personality",
+        "recipient": "carl",
+        "description": "Carl unlocks Disarming Personality on Floor 5 and receives a Silver Savage Box.",
+        "reward": [
+          {
+            "kind": "box",
+            "boxType": "savage",
+            "rarity": "silver",
+            "description": "Silver Savage Box (Silver, 1x)"
+          }
+        ]
+      }
+    },
+    {
+      "id": "evt-f5-f5-qst-005",
+      "sequence": 351,
+      "type": "QuestUpdated",
+      "position": {
+        "floor": 5,
+        "book": 4
+      },
+      "summary": "Bubble 543 Quadrant Conquest completes when The Necropolis of Anser is conquered, popping the bubble dome.",
+      "evidence": [
+        {
+          "sourceId": "src-fandom-fifth-floor-f5",
+          "confidence": "corroborated",
+          "locator": {
+            "book": 4
+          }
+        }
+      ],
+      "questId": "quest-bubble-543-quadrant-conquest",
+      "title": "Bubble 543 Quadrant Conquest",
+      "urgency": "COMPLETED",
+      "status": "completed",
+      "rewards": "bubble dome pops, unlocking stairwells and Lacuna transit (Quest Box tier unstated)",
+      "notificationDelivery": {
+        "delivered": true,
+        "kind": "quest",
+        "severity": "success",
+        "title": "Quest Completed: Bubble 543 Quadrant Conquest"
+      }
+    },
+    {
       "id": "evt-f5-descended",
-      "sequence": 292,
+      "sequence": 352,
       "type": "NarrativeEvent",
       "position": {
         "floor": 5,
@@ -10356,7 +13043,7 @@
     },
     {
       "id": "evt-f6-entered",
-      "sequence": 293,
+      "sequence": 353,
       "type": "NarrativeEvent",
       "position": {
         "floor": 6,
@@ -10400,7 +13087,7 @@
     },
     {
       "id": "evt-f6-mordecai-pocket-kuma",
-      "sequence": 294,
+      "sequence": 354,
       "type": "NarrativeEvent",
       "position": {
         "floor": 6,
@@ -10430,7 +13117,7 @@
     },
     {
       "id": "evt-f6-skill-carl-explosives-agent-provocateur",
-      "sequence": 295,
+      "sequence": 355,
       "type": "SkillGranted",
       "position": {
         "floor": 6,
@@ -10473,7 +13160,7 @@
     },
     {
       "id": "evt-f6-spell-donut-standing-ovation",
-      "sequence": 296,
+      "sequence": 356,
       "type": "SpellGranted",
       "position": {
         "floor": 6,
@@ -10520,7 +13207,7 @@
     },
     {
       "id": "evt-f6-spell-donut-encore",
-      "sequence": 297,
+      "sequence": 357,
       "type": "SpellGranted",
       "position": {
         "floor": 6,
@@ -10567,7 +13254,7 @@
     },
     {
       "id": "evt-f6-crafting-sappers-table-lvl5",
-      "sequence": 298,
+      "sequence": 358,
       "type": "NarrativeEvent",
       "position": {
         "floor": 6,
@@ -10597,7 +13284,7 @@
     },
     {
       "id": "evt-f6-cretin-mercenaries-hired",
-      "sequence": 299,
+      "sequence": 359,
       "type": "NarrativeEvent",
       "position": {
         "floor": 6,
@@ -10655,7 +13342,7 @@
     },
     {
       "id": "evt-f6-spell-donut-laundry-day-lvl1",
-      "sequence": 300,
+      "sequence": 360,
       "type": "SpellGranted",
       "position": {
         "floor": 6,
@@ -10695,7 +13382,7 @@
     },
     {
       "id": "evt-f6-mongo-mates-kiwi",
-      "sequence": 301,
+      "sequence": 361,
       "type": "NarrativeEvent",
       "position": {
         "floor": 6,
@@ -10725,7 +13412,7 @@
     },
     {
       "id": "evt-f6-rule-hunters",
-      "sequence": 302,
+      "sequence": 362,
       "type": "NarrativeEvent",
       "position": {
         "floor": 6,
@@ -10759,7 +13446,7 @@
     },
     {
       "id": "evt-f6-rule-guild-marketplace",
-      "sequence": 303,
+      "sequence": 363,
       "type": "NarrativeEvent",
       "position": {
         "floor": 6,
@@ -10780,7 +13467,7 @@
     },
     {
       "id": "evt-f6-spine-001",
-      "sequence": 304,
+      "sequence": 364,
       "type": "NarrativeEvent",
       "position": {
         "floor": 6,
@@ -10801,8 +13488,78 @@
       "kind": "other"
     },
     {
+      "id": "evt-f6-f6-qst-001",
+      "sequence": 365,
+      "type": "QuestUpdated",
+      "position": {
+        "floor": 6,
+        "book": 5,
+        "chapter": 11
+      },
+      "summary": "The Royal Court accepts The Recital in Book 5, Chapter 11 regarding dinosaur attacks on Point Mongo.",
+      "evidence": [
+        {
+          "sourceId": "src-s-091",
+          "confidence": "confirmed",
+          "locator": {
+            "book": 5,
+            "chapter": 11
+          }
+        },
+        {
+          "sourceId": "src-fandom-bk5-summaries-p355-f6",
+          "confidence": "confirmed",
+          "locator": {
+            "book": 5,
+            "chapter": 11
+          }
+        }
+      ],
+      "questId": "quest-the-recital",
+      "title": "The Recital",
+      "urgency": "STANDARD",
+      "status": "active",
+      "rewards": "Gold Quest Box and free town upgrade (promised on completion)",
+      "notificationDelivery": {
+        "delivered": true,
+        "kind": "quest",
+        "severity": "info",
+        "title": "Quest Started: The Recital"
+      }
+    },
+    {
+      "id": "evt-f6-f6-ttl-001",
+      "sequence": 366,
+      "type": "NarrativeEvent",
+      "position": {
+        "floor": 6,
+        "book": 5,
+        "chapter": 11
+      },
+      "summary": "Princess Donut gains the title Mayor of Point Mongo on Floor 6 prior to Book 5, Chapter 11.",
+      "evidence": [
+        {
+          "sourceId": "src-fandom-bk5-summaries-p355-f6",
+          "confidence": "corroborated",
+          "locator": {
+            "book": 5,
+            "chapter": 11
+          }
+        },
+        {
+          "sourceId": "src-s-091",
+          "confidence": "corroborated",
+          "locator": {
+            "book": 5,
+            "chapter": 11
+          }
+        }
+      ],
+      "kind": "other"
+    },
+    {
       "id": "evt-f6-spine-002",
-      "sequence": 305,
+      "sequence": 367,
       "type": "NarrativeEvent",
       "position": {
         "floor": 6,
@@ -10832,7 +13589,7 @@
     },
     {
       "id": "evt-f6-safehome-yolanda-founded",
-      "sequence": 306,
+      "sequence": 368,
       "type": "NarrativeEvent",
       "position": {
         "floor": 6,
@@ -10862,7 +13619,7 @@
     },
     {
       "id": "evt-f6-royal-court-joins-guild",
-      "sequence": 307,
+      "sequence": 369,
       "type": "NarrativeEvent",
       "position": {
         "floor": 6,
@@ -10906,7 +13663,7 @@
     },
     {
       "id": "evt-f6-katia-party-left",
-      "sequence": 308,
+      "sequence": 370,
       "type": "PartyMemberLeft",
       "position": {
         "floor": 6,
@@ -10957,7 +13714,7 @@
     },
     {
       "id": "evt-f6-kiwi-charmed-minion",
-      "sequence": 309,
+      "sequence": 371,
       "type": "NarrativeEvent",
       "position": {
         "floor": 6,
@@ -10976,8 +13733,56 @@
       "kind": "other"
     },
     {
+      "id": "evt-f6-f6-ach-016",
+      "sequence": 372,
+      "type": "AchievementUnlocked",
+      "position": {
+        "floor": 6,
+        "book": 5,
+        "chapter": 22
+      },
+      "summary": "Carl unlocks B'sieging on Floor 6 and receives a Silver Siege Master Box.",
+      "evidence": [
+        {
+          "sourceId": "src-fandom-sixth-floor-f6",
+          "confidence": "corroborated",
+          "locator": {
+            "book": 5
+          }
+        },
+        {
+          "sourceId": "src-s-027",
+          "confidence": "corroborated",
+          "locator": {
+            "book": 5,
+            "chapter": 22
+          }
+        }
+      ],
+      "notificationDelivery": {
+        "delivered": true,
+        "kind": "achievement",
+        "severity": "success",
+        "title": "Achievement Unlocked: B'sieging"
+      },
+      "achievement": {
+        "id": "achievement-f6-b-sieging",
+        "title": "B'sieging",
+        "recipient": "carl",
+        "description": "Carl unlocks B'sieging on Floor 6 and receives a Silver Siege Master Box.",
+        "reward": [
+          {
+            "kind": "box",
+            "boxType": "siege-master",
+            "rarity": "silver",
+            "description": "Silver Siege Master Box (Silver, 1x)"
+          }
+        ]
+      }
+    },
+    {
       "id": "evt-f6-spell-donut-fireball-lvl10",
-      "sequence": 310,
+      "sequence": 373,
       "type": "SpellGranted",
       "position": {
         "floor": 6,
@@ -11019,8 +13824,148 @@
       }
     },
     {
+      "id": "evt-f6-f6-qst-002",
+      "sequence": 374,
+      "type": "QuestUpdated",
+      "position": {
+        "floor": 6,
+        "book": 5,
+        "chapter": 28
+      },
+      "summary": "The Recital updates in Book 5, Chapter 28 when Allosaurus Big Tina is revealed as the cause of the attacks; final resolution is unrecorded.",
+      "evidence": [
+        {
+          "sourceId": "src-fandom-bk5-summaries-p355-f6",
+          "confidence": "corroborated",
+          "locator": {
+            "book": 5,
+            "chapter": 28
+          }
+        }
+      ],
+      "questId": "quest-the-recital",
+      "title": "The Recital",
+      "urgency": "STANDARD",
+      "status": "active",
+      "notificationDelivery": {
+        "delivered": true,
+        "kind": "quest",
+        "severity": "info",
+        "title": "Quest Updated: The Recital"
+      }
+    },
+    {
+      "id": "evt-f6-f6-qst-003",
+      "sequence": 375,
+      "type": "QuestUpdated",
+      "position": {
+        "floor": 6,
+        "book": 5
+      },
+      "summary": "Carl alone accepts The Vengeance of the Daughter — Part One of Two on Floor 6.",
+      "evidence": [
+        {
+          "sourceId": "src-s-098",
+          "confidence": "confirmed",
+          "locator": {
+            "book": 5
+          }
+        },
+        {
+          "sourceId": "src-s-002",
+          "confidence": "confirmed",
+          "locator": {
+            "book": 5
+          }
+        }
+      ],
+      "questId": "quest-the-vengeance-of-the-daughter-part-one-of-two",
+      "title": "The Vengeance of the Daughter — Part One of Two",
+      "urgency": "STANDARD",
+      "status": "active",
+      "rewards": "advance to Part Two and +20% assault survivor compliance",
+      "notificationDelivery": {
+        "delivered": true,
+        "kind": "quest",
+        "severity": "info",
+        "title": "Quest Started: The Vengeance of the Daughter — Part One of Two"
+      }
+    },
+    {
+      "id": "evt-f6-f6-qst-004",
+      "sequence": 376,
+      "type": "QuestUpdated",
+      "position": {
+        "floor": 6,
+        "book": 5,
+        "chapter": 28
+      },
+      "summary": "Carl completes The Vengeance of the Daughter — Part One of Two in Book 5, Chapter 28.",
+      "evidence": [
+        {
+          "sourceId": "src-s-098",
+          "confidence": "confirmed",
+          "locator": {
+            "book": 5,
+            "chapter": 28
+          }
+        },
+        {
+          "sourceId": "src-fandom-bk5-summaries-p355-f6",
+          "confidence": "confirmed",
+          "locator": {
+            "book": 5,
+            "chapter": 28
+          }
+        }
+      ],
+      "questId": "quest-the-vengeance-of-the-daughter-part-one-of-two",
+      "title": "The Vengeance of the Daughter — Part One of Two",
+      "urgency": "COMPLETED",
+      "status": "completed",
+      "rewards": "+20% survivor compliance buff and unlocks Part Two (no box)",
+      "notificationDelivery": {
+        "delivered": true,
+        "kind": "quest",
+        "severity": "success",
+        "title": "Quest Completed: The Vengeance of the Daughter — Part One of Two"
+      }
+    },
+    {
+      "id": "evt-f6-f6-qst-005",
+      "sequence": 377,
+      "type": "QuestUpdated",
+      "position": {
+        "floor": 6,
+        "book": 5,
+        "chapter": 28
+      },
+      "summary": "Carl alone accepts The Vengeance of the Daughter — Part Two of Two in Book 5, Chapter 28 to help Signet kill Queen Imogen.",
+      "evidence": [
+        {
+          "sourceId": "src-s-098",
+          "confidence": "confirmed",
+          "locator": {
+            "book": 5,
+            "chapter": 28
+          }
+        }
+      ],
+      "questId": "quest-the-vengeance-of-the-daughter-part-two-of-two",
+      "title": "The Vengeance of the Daughter — Part Two of Two",
+      "urgency": "STANDARD",
+      "status": "active",
+      "rewards": "High Elf Castle loot access (promised on completion)",
+      "notificationDelivery": {
+        "delivered": true,
+        "kind": "quest",
+        "severity": "info",
+        "title": "Quest Started: The Vengeance of the Daughter — Part Two of Two"
+      }
+    },
+    {
       "id": "evt-f6-skill-carl-dangerous-explosives",
-      "sequence": 311,
+      "sequence": 378,
       "type": "SkillGranted",
       "position": {
         "floor": 6,
@@ -11055,7 +14000,7 @@
     },
     {
       "id": "evt-f6-spell-donut-laundry-day-lvl9",
-      "sequence": 312,
+      "sequence": 379,
       "type": "SpellGranted",
       "position": {
         "floor": 6,
@@ -11088,7 +14033,7 @@
     },
     {
       "id": "evt-f6-creeping-apocalypse",
-      "sequence": 313,
+      "sequence": 380,
       "type": "NarrativeEvent",
       "position": {
         "floor": 6,
@@ -11124,7 +14069,7 @@
     },
     {
       "id": "evt-f6-rule-blood-bar",
-      "sequence": 314,
+      "sequence": 381,
       "type": "NarrativeEvent",
       "position": {
         "floor": 6,
@@ -11160,7 +14105,7 @@
     },
     {
       "id": "evt-f6-spine-003",
-      "sequence": 315,
+      "sequence": 382,
       "type": "NarrativeEvent",
       "position": {
         "floor": 6,
@@ -11190,7 +14135,7 @@
     },
     {
       "id": "evt-f6-spell-donut-laundry-day-lvl12",
-      "sequence": 316,
+      "sequence": 383,
       "type": "SpellGranted",
       "position": {
         "floor": 6,
@@ -11238,7 +14183,7 @@
     },
     {
       "id": "evt-f6-katia-floor6-skills-spells",
-      "sequence": 317,
+      "sequence": 384,
       "type": "NarrativeEvent",
       "position": {
         "floor": 6,
@@ -11276,7 +14221,7 @@
     },
     {
       "id": "evt-f6-cookbook-masquerade-plans",
-      "sequence": 318,
+      "sequence": 385,
       "type": "NarrativeEvent",
       "position": {
         "floor": 6,
@@ -11306,7 +14251,7 @@
     },
     {
       "id": "evt-f6-rule-masquerade",
-      "sequence": 319,
+      "sequence": 386,
       "type": "NarrativeEvent",
       "position": {
         "floor": 6,
@@ -11334,7 +14279,7 @@
     },
     {
       "id": "evt-f6-masquerade-start",
-      "sequence": 320,
+      "sequence": 387,
       "type": "NarrativeEvent",
       "position": {
         "floor": 6,
@@ -11363,7 +14308,7 @@
     },
     {
       "id": "evt-f6-spell-donut-all-eyes-on-me",
-      "sequence": 321,
+      "sequence": 388,
       "type": "SpellGranted",
       "position": {
         "floor": 6,
@@ -11404,7 +14349,7 @@
     },
     {
       "id": "evt-f6-mongo-level-34",
-      "sequence": 322,
+      "sequence": 389,
       "type": "PetUpdated",
       "position": {
         "floor": 6,
@@ -11435,7 +14380,7 @@
     },
     {
       "id": "evt-f6-ferdinand-charmed-minion",
-      "sequence": 323,
+      "sequence": 390,
       "type": "NarrativeEvent",
       "position": {
         "floor": 6,
@@ -11473,7 +14418,7 @@
     },
     {
       "id": "evt-f6-kiwi-reverted",
-      "sequence": 324,
+      "sequence": 391,
       "type": "NarrativeEvent",
       "position": {
         "floor": 6,
@@ -11515,7 +14460,7 @@
     },
     {
       "id": "evt-f6-katia-crown-sepsis-whore",
-      "sequence": 325,
+      "sequence": 392,
       "type": "NarrativeEvent",
       "position": {
         "floor": 6,
@@ -11556,7 +14501,7 @@
     },
     {
       "id": "evt-f6-samantha-masquerade-flight",
-      "sequence": 326,
+      "sequence": 393,
       "type": "NarrativeEvent",
       "position": {
         "floor": 6,
@@ -11585,7 +14530,7 @@
     },
     {
       "id": "evt-f6-spine-004",
-      "sequence": 327,
+      "sequence": 394,
       "type": "NarrativeEvent",
       "position": {
         "floor": 6,
@@ -11623,7 +14568,7 @@
     },
     {
       "id": "evt-f6-spell-donut-laundry-day-lvl15",
-      "sequence": 328,
+      "sequence": 395,
       "type": "SpellGranted",
       "position": {
         "floor": 6,
@@ -11671,7 +14616,7 @@
     },
     {
       "id": "evt-f6-prepotente-party-joined",
-      "sequence": 329,
+      "sequence": 396,
       "type": "PartyMemberJoined",
       "position": {
         "floor": 6,
@@ -11712,7 +14657,7 @@
     },
     {
       "id": "evt-f6-mongo-stowed-carrier",
-      "sequence": 330,
+      "sequence": 397,
       "type": "PetUpdated",
       "position": {
         "floor": 6,
@@ -11734,8 +14679,1143 @@
       "deployment": "stored"
     },
     {
+      "id": "evt-f6-f6-ach-001",
+      "sequence": 398,
+      "type": "AchievementUnlocked",
+      "position": {
+        "floor": 6,
+        "book": 5
+      },
+      "summary": "Carl unlocks I Wanna Go Home! on Floor 6 for teleporting to a stairwell station within the first 30 hours.",
+      "evidence": [
+        {
+          "sourceId": "src-s-056",
+          "confidence": "confirmed",
+          "locator": {
+            "book": 5
+          }
+        },
+        {
+          "sourceId": "src-fandom-sixth-floor-f6",
+          "confidence": "confirmed",
+          "locator": {
+            "book": 5
+          }
+        }
+      ],
+      "notificationDelivery": {
+        "delivered": true,
+        "kind": "achievement",
+        "severity": "info",
+        "title": "Achievement Unlocked: I Wanna Go Home!"
+      },
+      "achievement": {
+        "id": "achievement-f6-i-wanna-go-home",
+        "title": "I Wanna Go Home!",
+        "recipient": "carl",
+        "description": "Carl unlocks I Wanna Go Home! on Floor 6 for teleporting to a stairwell station within the first 30 hours.",
+        "reward": []
+      }
+    },
+    {
+      "id": "evt-f6-f6-ach-002",
+      "sequence": 399,
+      "type": "AchievementUnlocked",
+      "position": {
+        "floor": 6,
+        "book": 5
+      },
+      "summary": "Carl unlocks You Crossed a Line You Didn't Even Know Was There on Floor 6 and receives a Gold Junkie's Box.",
+      "evidence": [
+        {
+          "sourceId": "src-s-056",
+          "confidence": "confirmed",
+          "locator": {
+            "book": 5
+          }
+        },
+        {
+          "sourceId": "src-fandom-sixth-floor-f6",
+          "confidence": "confirmed",
+          "locator": {
+            "book": 5
+          }
+        }
+      ],
+      "notificationDelivery": {
+        "delivered": true,
+        "kind": "achievement",
+        "severity": "warning",
+        "title": "Achievement Unlocked: You Crossed a Line You Didn't Even Know Was There"
+      },
+      "achievement": {
+        "id": "achievement-f6-you-crossed-a-line-you-didn-t-even-know-was-ther",
+        "title": "You Crossed a Line You Didn't Even Know Was There",
+        "recipient": "carl",
+        "description": "Carl unlocks You Crossed a Line You Didn't Even Know Was There on Floor 6 and receives a Gold Junkie's Box.",
+        "reward": [
+          {
+            "kind": "box",
+            "boxType": "junkie-s",
+            "rarity": "gold",
+            "description": "Gold Junkie's Box (Gold, 1x)"
+          }
+        ]
+      }
+    },
+    {
+      "id": "evt-f6-f6-ach-003",
+      "sequence": 400,
+      "type": "AchievementUnlocked",
+      "position": {
+        "floor": 6,
+        "book": 5
+      },
+      "summary": "Carl triggers The Hand that Claws the Master 35 times on Floor 6, receiving 34 Gold Hunter-Killer Boxes.",
+      "evidence": [
+        {
+          "sourceId": "src-s-056",
+          "confidence": "confirmed",
+          "locator": {
+            "book": 5
+          }
+        },
+        {
+          "sourceId": "src-fandom-sixth-floor-f6",
+          "confidence": "confirmed",
+          "locator": {
+            "book": 5
+          }
+        }
+      ],
+      "notificationDelivery": {
+        "delivered": true,
+        "kind": "achievement",
+        "severity": "success",
+        "title": "Achievement Unlocked: The Hand that Claws the Master (x35)"
+      },
+      "achievement": {
+        "id": "achievement-f6-the-hand-that-claws-the-master-x35",
+        "title": "The Hand that Claws the Master (x35)",
+        "recipient": "carl",
+        "description": "Carl triggers The Hand that Claws the Master 35 times on Floor 6, receiving 34 Gold Hunter-Killer Boxes.",
+        "reward": [
+          {
+            "kind": "box",
+            "boxType": "hunter-killer",
+            "rarity": "gold",
+            "amount": 34,
+            "description": "Gold Hunter-Killer Box (Gold, 34x; Hunter-Killer Boxes awarded only on Floor 6)"
+          }
+        ]
+      }
+    },
+    {
+      "id": "evt-f6-f6-ach-004",
+      "sequence": 401,
+      "type": "AchievementUnlocked",
+      "position": {
+        "floor": 6,
+        "book": 5
+      },
+      "summary": "Carl unlocks Mass Casualty Event on Floor 6 and receives a Platinum Asshole's Box.",
+      "evidence": [
+        {
+          "sourceId": "src-s-056",
+          "confidence": "confirmed",
+          "locator": {
+            "book": 5
+          }
+        },
+        {
+          "sourceId": "src-fandom-sixth-floor-f6",
+          "confidence": "confirmed",
+          "locator": {
+            "book": 5
+          }
+        }
+      ],
+      "notificationDelivery": {
+        "delivered": true,
+        "kind": "achievement",
+        "severity": "success",
+        "title": "Achievement Unlocked: Mass Casualty Event"
+      },
+      "achievement": {
+        "id": "achievement-f6-mass-casualty-event",
+        "title": "Mass Casualty Event",
+        "recipient": "carl",
+        "description": "Carl unlocks Mass Casualty Event on Floor 6 and receives a Platinum Asshole's Box.",
+        "reward": [
+          {
+            "kind": "box",
+            "boxType": "asshole-s",
+            "rarity": "platinum",
+            "description": "Platinum Asshole's Box (Platinum, 1x)"
+          }
+        ]
+      }
+    },
+    {
+      "id": "evt-f6-f6-ach-005",
+      "sequence": 402,
+      "type": "AchievementUnlocked",
+      "position": {
+        "floor": 6,
+        "book": 5
+      },
+      "summary": "Carl unlocks Insurgent on Floor 6 and receives a Gold Trapmaster Box.",
+      "evidence": [
+        {
+          "sourceId": "src-s-056",
+          "confidence": "confirmed",
+          "locator": {
+            "book": 5
+          }
+        },
+        {
+          "sourceId": "src-fandom-sixth-floor-f6",
+          "confidence": "confirmed",
+          "locator": {
+            "book": 5
+          }
+        }
+      ],
+      "notificationDelivery": {
+        "delivered": true,
+        "kind": "achievement",
+        "severity": "success",
+        "title": "Achievement Unlocked: Insurgent"
+      },
+      "achievement": {
+        "id": "achievement-f6-insurgent",
+        "title": "Insurgent",
+        "recipient": "carl",
+        "description": "Carl unlocks Insurgent on Floor 6 and receives a Gold Trapmaster Box.",
+        "reward": [
+          {
+            "kind": "box",
+            "boxType": "trapmaster",
+            "rarity": "gold",
+            "description": "Gold Trapmaster Box (Gold, 1x)"
+          }
+        ]
+      }
+    },
+    {
+      "id": "evt-f6-f6-ach-006",
+      "sequence": 403,
+      "type": "AchievementUnlocked",
+      "position": {
+        "floor": 6,
+        "book": 5
+      },
+      "summary": "Carl unlocks Double-Billed on Floor 6 and receives a Platinum Fan Box.",
+      "evidence": [
+        {
+          "sourceId": "src-fandom-sixth-floor-f6",
+          "confidence": "corroborated",
+          "locator": {
+            "book": 5
+          }
+        },
+        {
+          "sourceId": "src-s-056",
+          "confidence": "corroborated",
+          "locator": {
+            "book": 5
+          }
+        }
+      ],
+      "notificationDelivery": {
+        "delivered": true,
+        "kind": "achievement",
+        "severity": "success",
+        "title": "Achievement Unlocked: Double-Billed"
+      },
+      "achievement": {
+        "id": "achievement-f6-double-billed",
+        "title": "Double-Billed",
+        "recipient": "carl",
+        "description": "Carl unlocks Double-Billed on Floor 6 and receives a Platinum Fan Box.",
+        "reward": [
+          {
+            "kind": "box",
+            "boxType": "fan",
+            "rarity": "platinum",
+            "description": "Platinum Fan Box (Platinum, 1x)"
+          }
+        ]
+      }
+    },
+    {
+      "id": "evt-f6-f6-ach-007",
+      "sequence": 404,
+      "type": "AchievementUnlocked",
+      "position": {
+        "floor": 6,
+        "book": 5
+      },
+      "summary": "Carl unlocks Premature Questjaculation on Floor 6 for beating a quest before it starts.",
+      "evidence": [
+        {
+          "sourceId": "src-fandom-sixth-floor-f6",
+          "confidence": "corroborated",
+          "locator": {
+            "book": 5
+          }
+        },
+        {
+          "sourceId": "src-s-056",
+          "confidence": "corroborated",
+          "locator": {
+            "book": 5
+          }
+        }
+      ],
+      "notificationDelivery": {
+        "delivered": true,
+        "kind": "achievement",
+        "severity": "info",
+        "title": "Achievement Unlocked: Premature Questjaculation"
+      },
+      "achievement": {
+        "id": "achievement-f6-premature-questjaculation",
+        "title": "Premature Questjaculation",
+        "recipient": "carl",
+        "description": "Carl unlocks Premature Questjaculation on Floor 6 for beating a quest before it starts.",
+        "reward": []
+      }
+    },
+    {
+      "id": "evt-f6-f6-ach-008",
+      "sequence": 405,
+      "type": "AchievementUnlocked",
+      "position": {
+        "floor": 6,
+        "book": 5
+      },
+      "summary": "Carl unlocks Uprooted on Floor 6 for causing a rooted-in-place boss to move and then killing it.",
+      "evidence": [
+        {
+          "sourceId": "src-fandom-sixth-floor-f6",
+          "confidence": "corroborated",
+          "locator": {
+            "book": 5
+          }
+        },
+        {
+          "sourceId": "src-s-056",
+          "confidence": "corroborated",
+          "locator": {
+            "book": 5
+          }
+        }
+      ],
+      "notificationDelivery": {
+        "delivered": true,
+        "kind": "achievement",
+        "severity": "info",
+        "title": "Achievement Unlocked: Uprooted"
+      },
+      "achievement": {
+        "id": "achievement-f6-uprooted",
+        "title": "Uprooted",
+        "recipient": "carl",
+        "description": "Carl unlocks Uprooted on Floor 6 for causing a rooted-in-place boss to move and then killing it.",
+        "reward": []
+      }
+    },
+    {
+      "id": "evt-f6-f6-ach-009",
+      "sequence": 406,
+      "type": "AchievementUnlocked",
+      "position": {
+        "floor": 6,
+        "book": 5
+      },
+      "summary": "Carl unlocks Bisected on Floor 6 upon teleporting into a door returning from CrawlCon and receives a Silver Lucky Bastard Box.",
+      "evidence": [
+        {
+          "sourceId": "src-s-147",
+          "confidence": "confirmed",
+          "locator": {
+            "book": 5
+          }
+        },
+        {
+          "sourceId": "src-fandom-sixth-floor-f6",
+          "confidence": "confirmed",
+          "locator": {
+            "book": 5
+          }
+        }
+      ],
+      "notificationDelivery": {
+        "delivered": true,
+        "kind": "achievement",
+        "severity": "success",
+        "title": "Achievement Unlocked: Bisected"
+      },
+      "achievement": {
+        "id": "achievement-f6-bisected",
+        "title": "Bisected",
+        "recipient": "carl",
+        "description": "Carl unlocks Bisected on Floor 6 upon teleporting into a door returning from CrawlCon and receives a Silver Lucky Bastard Box.",
+        "reward": [
+          {
+            "kind": "box",
+            "boxType": "lucky-bastard",
+            "rarity": "silver",
+            "description": "Silver Lucky Bastard Box (Silver, 1x)"
+          }
+        ]
+      }
+    },
+    {
+      "id": "evt-f6-f6-ach-010",
+      "sequence": 407,
+      "type": "AchievementUnlocked",
+      "position": {
+        "floor": 6,
+        "book": 5
+      },
+      "summary": "Carl unlocks Desecrated on Floor 6 for finding a desecrated temple.",
+      "evidence": [
+        {
+          "sourceId": "src-fandom-sixth-floor-f6",
+          "confidence": "corroborated",
+          "locator": {
+            "book": 5
+          }
+        },
+        {
+          "sourceId": "src-s-056",
+          "confidence": "corroborated",
+          "locator": {
+            "book": 5
+          }
+        }
+      ],
+      "notificationDelivery": {
+        "delivered": true,
+        "kind": "achievement",
+        "severity": "info",
+        "title": "Achievement Unlocked: Desecrated"
+      },
+      "achievement": {
+        "id": "achievement-f6-desecrated",
+        "title": "Desecrated",
+        "recipient": "carl",
+        "description": "Carl unlocks Desecrated on Floor 6 for finding a desecrated temple.",
+        "reward": []
+      }
+    },
+    {
+      "id": "evt-f6-f6-ach-011",
+      "sequence": 408,
+      "type": "AchievementUnlocked",
+      "position": {
+        "floor": 6,
+        "book": 5
+      },
+      "summary": "Carl unlocks Temple Defiler on Floor 6 and receives a Gold Apostate Box.",
+      "evidence": [
+        {
+          "sourceId": "src-fandom-sixth-floor-f6",
+          "confidence": "corroborated",
+          "locator": {
+            "book": 5
+          }
+        },
+        {
+          "sourceId": "src-s-056",
+          "confidence": "corroborated",
+          "locator": {
+            "book": 5
+          }
+        }
+      ],
+      "notificationDelivery": {
+        "delivered": true,
+        "kind": "achievement",
+        "severity": "success",
+        "title": "Achievement Unlocked: Temple Defiler"
+      },
+      "achievement": {
+        "id": "achievement-f6-temple-defiler",
+        "title": "Temple Defiler",
+        "recipient": "carl",
+        "description": "Carl unlocks Temple Defiler on Floor 6 and receives a Gold Apostate Box.",
+        "reward": [
+          {
+            "kind": "box",
+            "boxType": "apostate",
+            "rarity": "gold",
+            "description": "Gold Apostate Box (Gold, 1x)"
+          }
+        ]
+      }
+    },
+    {
+      "id": "evt-f6-f6-ach-012",
+      "sequence": 409,
+      "type": "AchievementUnlocked",
+      "position": {
+        "floor": 6,
+        "book": 5
+      },
+      "summary": "Carl unlocks That's not how you use arrows, dumbass on Floor 6 and receives a Gold Ranged Weapon Box.",
+      "evidence": [
+        {
+          "sourceId": "src-fandom-sixth-floor-f6",
+          "confidence": "corroborated",
+          "locator": {
+            "book": 5
+          }
+        },
+        {
+          "sourceId": "src-s-032",
+          "confidence": "corroborated",
+          "locator": {
+            "book": 5
+          }
+        }
+      ],
+      "notificationDelivery": {
+        "delivered": true,
+        "kind": "achievement",
+        "severity": "success",
+        "title": "Achievement Unlocked: That's not how you use arrows, dumbass"
+      },
+      "achievement": {
+        "id": "achievement-f6-that-s-not-how-you-use-arrows-dumbass",
+        "title": "That's not how you use arrows, dumbass",
+        "recipient": "carl",
+        "description": "Carl unlocks That's not how you use arrows, dumbass on Floor 6 and receives a Gold Ranged Weapon Box.",
+        "reward": [
+          {
+            "kind": "box",
+            "boxType": "ranged-weapon",
+            "rarity": "gold",
+            "description": "Gold Ranged Weapon Box (Gold, 1x)"
+          }
+        ]
+      }
+    },
+    {
+      "id": "evt-f6-f6-ach-013",
+      "sequence": 410,
+      "type": "AchievementUnlocked",
+      "position": {
+        "floor": 6,
+        "book": 5
+      },
+      "summary": "Carl unlocks It itches when I pee! on Floor 6 and receives a Bronze Condom.",
+      "evidence": [
+        {
+          "sourceId": "src-fandom-sixth-floor-f6",
+          "confidence": "corroborated",
+          "locator": {
+            "book": 5
+          }
+        },
+        {
+          "sourceId": "src-s-032",
+          "confidence": "corroborated",
+          "locator": {
+            "book": 5
+          }
+        }
+      ],
+      "notificationDelivery": {
+        "delivered": true,
+        "kind": "achievement",
+        "severity": "info",
+        "title": "Achievement Unlocked: It itches when I pee!"
+      },
+      "achievement": {
+        "id": "achievement-f6-it-itches-when-i-pee",
+        "title": "It itches when I pee!",
+        "recipient": "carl",
+        "description": "Carl unlocks It itches when I pee! on Floor 6 and receives a Bronze Condom.",
+        "reward": [
+          {
+            "kind": "other",
+            "description": "Bronze Condom (item or box tier unconfirmed)"
+          }
+        ]
+      }
+    },
+    {
+      "id": "evt-f6-f6-ach-014",
+      "sequence": 411,
+      "type": "AchievementUnlocked",
+      "position": {
+        "floor": 6,
+        "book": 5
+      },
+      "summary": "Carl unlocks This Little Piggy Made a Boom Boom! on Floor 6 and receives a Gold Spicy Box.",
+      "evidence": [
+        {
+          "sourceId": "src-fandom-sixth-floor-f6",
+          "confidence": "corroborated",
+          "locator": {
+            "book": 5
+          }
+        },
+        {
+          "sourceId": "src-s-032",
+          "confidence": "corroborated",
+          "locator": {
+            "book": 5
+          }
+        }
+      ],
+      "notificationDelivery": {
+        "delivered": true,
+        "kind": "achievement",
+        "severity": "success",
+        "title": "Achievement Unlocked: This Little Piggy Made a Boom Boom!"
+      },
+      "achievement": {
+        "id": "achievement-f6-this-little-piggy-made-a-boom-boom",
+        "title": "This Little Piggy Made a Boom Boom!",
+        "recipient": "carl",
+        "description": "Carl unlocks This Little Piggy Made a Boom Boom! on Floor 6 and receives a Gold Spicy Box.",
+        "reward": [
+          {
+            "kind": "box",
+            "boxType": "spicy",
+            "rarity": "gold",
+            "description": "Gold Spicy Box (Gold, 1x)"
+          }
+        ]
+      }
+    },
+    {
+      "id": "evt-f6-f6-ach-015",
+      "sequence": 412,
+      "type": "AchievementUnlocked",
+      "position": {
+        "floor": 6,
+        "book": 5
+      },
+      "summary": "Carl unlocks What Big Muscles You Have! on Floor 6 for raising base Strength over 100, gaining the Swole Upgrade Benefit.",
+      "evidence": [
+        {
+          "sourceId": "src-fandom-sixth-floor-f6",
+          "confidence": "corroborated",
+          "locator": {
+            "book": 5
+          }
+        },
+        {
+          "sourceId": "src-s-032",
+          "confidence": "corroborated",
+          "locator": {
+            "book": 5
+          }
+        }
+      ],
+      "notificationDelivery": {
+        "delivered": true,
+        "kind": "achievement",
+        "severity": "success",
+        "title": "Achievement Unlocked: What Big Muscles You Have!"
+      },
+      "achievement": {
+        "id": "achievement-f6-what-big-muscles-you-have",
+        "title": "What Big Muscles You Have!",
+        "recipient": "carl",
+        "description": "Carl unlocks What Big Muscles You Have! on Floor 6 for raising base Strength over 100, gaining the Swole Upgrade Benefit.",
+        "reward": [
+          {
+            "kind": "other",
+            "description": "Swole Upgrade Benefit (no Reward Box)"
+          }
+        ]
+      }
+    },
+    {
+      "id": "evt-f6-f6-ach-017",
+      "sequence": 413,
+      "type": "AchievementUnlocked",
+      "position": {
+        "floor": 6,
+        "book": 5
+      },
+      "summary": "Carl unlocks Sex Pervert on Floor 6 for putting on the Enchanted Nipple Ring of the Defiler, receiving no Reward Box.",
+      "evidence": [
+        {
+          "sourceId": "src-s-144",
+          "confidence": "confirmed",
+          "locator": {
+            "book": 5
+          }
+        },
+        {
+          "sourceId": "src-s-056",
+          "confidence": "confirmed",
+          "locator": {
+            "book": 5
+          }
+        }
+      ],
+      "notificationDelivery": {
+        "delivered": true,
+        "kind": "achievement",
+        "severity": "info",
+        "title": "Achievement Unlocked: Sex Pervert"
+      },
+      "achievement": {
+        "id": "achievement-f6-sex-pervert",
+        "title": "Sex Pervert",
+        "recipient": "carl",
+        "description": "Carl unlocks Sex Pervert on Floor 6 for putting on the Enchanted Nipple Ring of the Defiler, receiving no Reward Box.",
+        "reward": []
+      }
+    },
+    {
+      "id": "evt-f6-f6-ach-018",
+      "sequence": 414,
+      "type": "AchievementUnlocked",
+      "position": {
+        "floor": 6,
+        "book": 5
+      },
+      "summary": "Carl unlocks Oh Shit! A Country Boss! during the Butcher's Masquerade for seeing Queen Imogen.",
+      "evidence": [
+        {
+          "sourceId": "src-fandom-sixth-floor-f6",
+          "confidence": "corroborated",
+          "locator": {
+            "book": 5
+          }
+        },
+        {
+          "sourceId": "src-s-032",
+          "confidence": "corroborated",
+          "locator": {
+            "book": 5
+          }
+        }
+      ],
+      "notificationDelivery": {
+        "delivered": true,
+        "kind": "achievement",
+        "severity": "info",
+        "title": "Achievement Unlocked: Oh Shit! A Country Boss!"
+      },
+      "achievement": {
+        "id": "achievement-f6-oh-shit-a-country-boss",
+        "title": "Oh Shit! A Country Boss!",
+        "recipient": "carl",
+        "description": "Carl unlocks Oh Shit! A Country Boss! during the Butcher's Masquerade for seeing Queen Imogen.",
+        "reward": []
+      }
+    },
+    {
+      "id": "evt-f6-f6-ach-019",
+      "sequence": 415,
+      "type": "AchievementUnlocked",
+      "position": {
+        "floor": 6,
+        "book": 5
+      },
+      "summary": "Carl unlocks The Scourge at the start of the Butcher's Masquerade and receives a Legendary Hunter Champion Box (also called Legendary Scourge Box).",
+      "evidence": [
+        {
+          "sourceId": "src-s-148",
+          "confidence": "confirmed",
+          "locator": {
+            "book": 5
+          }
+        },
+        {
+          "sourceId": "src-s-152",
+          "confidence": "confirmed",
+          "locator": {
+            "book": 5
+          }
+        }
+      ],
+      "notificationDelivery": {
+        "delivered": true,
+        "kind": "achievement",
+        "severity": "success",
+        "title": "Achievement Unlocked: The Scourge"
+      },
+      "achievement": {
+        "id": "achievement-f6-the-scourge",
+        "title": "The Scourge",
+        "recipient": "carl",
+        "description": "Carl unlocks The Scourge at the start of the Butcher's Masquerade and receives a Legendary Hunter Champion Box (also called Legendary Scourge Box).",
+        "reward": [
+          {
+            "kind": "box",
+            "boxType": "hunter-champion",
+            "rarity": "legendary",
+            "description": "Legendary Hunter Champion Box (Legendary, 1x; later referred to as Legendary Scourge Box when opened)"
+          }
+        ]
+      }
+    },
+    {
+      "id": "evt-f6-f6-ach-020",
+      "sequence": 416,
+      "type": "AchievementUnlocked",
+      "position": {
+        "floor": 6,
+        "book": 5
+      },
+      "summary": "Carl unlocks Marked for Life during the Butcher's Masquerade climax and receives a Platinum Apostate Box.",
+      "evidence": [
+        {
+          "sourceId": "src-s-150",
+          "confidence": "confirmed",
+          "locator": {
+            "book": 5
+          }
+        },
+        {
+          "sourceId": "src-fandom-sixth-floor-f6",
+          "confidence": "confirmed",
+          "locator": {
+            "book": 5
+          }
+        }
+      ],
+      "notificationDelivery": {
+        "delivered": true,
+        "kind": "achievement",
+        "severity": "warning",
+        "title": "Achievement Unlocked: Marked for Life"
+      },
+      "achievement": {
+        "id": "achievement-f6-marked-for-life",
+        "title": "Marked for Life",
+        "recipient": "carl",
+        "description": "Carl unlocks Marked for Life during the Butcher's Masquerade climax and receives a Platinum Apostate Box.",
+        "reward": [
+          {
+            "kind": "box",
+            "boxType": "apostate",
+            "rarity": "platinum",
+            "description": "Platinum Apostate Box (Platinum, 1x)"
+          }
+        ]
+      }
+    },
+    {
+      "id": "evt-f6-f6-ach-021",
+      "sequence": 417,
+      "type": "AchievementUnlocked",
+      "position": {
+        "floor": 6,
+        "book": 5
+      },
+      "summary": "Carl unlocks Apex Predator during the Butcher's Masquerade climax and receives a Celestial Predator Box.",
+      "evidence": [
+        {
+          "sourceId": "src-s-145",
+          "confidence": "confirmed",
+          "locator": {
+            "book": 5
+          }
+        },
+        {
+          "sourceId": "src-fandom-sixth-floor-f6",
+          "confidence": "confirmed",
+          "locator": {
+            "book": 5
+          }
+        }
+      ],
+      "notificationDelivery": {
+        "delivered": true,
+        "kind": "achievement",
+        "severity": "success",
+        "title": "Achievement Unlocked: Apex Predator"
+      },
+      "achievement": {
+        "id": "achievement-f6-apex-predator",
+        "title": "Apex Predator",
+        "recipient": "carl",
+        "description": "Carl unlocks Apex Predator during the Butcher's Masquerade climax and receives a Celestial Predator Box.",
+        "reward": [
+          {
+            "kind": "box",
+            "boxType": "predator",
+            "rarity": "celestial",
+            "description": "Celestial Predator Box (Celestial, 1x; contents excluded per Floor 7 upper cap)"
+          }
+        ]
+      }
+    },
+    {
+      "id": "evt-f6-f6-ach-022",
+      "sequence": 418,
+      "type": "AchievementUnlocked",
+      "position": {
+        "floor": 6,
+        "book": 5
+      },
+      "summary": "Carl unlocks Ménage à Quatro during the Butcher's Masquerade climax and receives a Platinum Orgy Guy Box.",
+      "evidence": [
+        {
+          "sourceId": "src-s-143",
+          "confidence": "confirmed",
+          "locator": {
+            "book": 5
+          }
+        },
+        {
+          "sourceId": "src-fandom-sixth-floor-f6",
+          "confidence": "confirmed",
+          "locator": {
+            "book": 5
+          }
+        }
+      ],
+      "notificationDelivery": {
+        "delivered": true,
+        "kind": "achievement",
+        "severity": "success",
+        "title": "Achievement Unlocked: Ménage à Quatro"
+      },
+      "achievement": {
+        "id": "achievement-f6-menage-a-quatro",
+        "title": "Ménage à Quatro",
+        "recipient": "carl",
+        "description": "Carl unlocks Ménage à Quatro during the Butcher's Masquerade climax and receives a Platinum Orgy Guy Box.",
+        "reward": [
+          {
+            "kind": "box",
+            "boxType": "orgy-guy",
+            "rarity": "platinum",
+            "description": "Platinum Orgy Guy Box (Platinum, 1x; AI text also notes a separate Boss Box)"
+          }
+        ]
+      }
+    },
+    {
+      "id": "evt-f6-f6-qst-006",
+      "sequence": 419,
+      "type": "QuestUpdated",
+      "position": {
+        "floor": 6,
+        "book": 5
+      },
+      "summary": "Carl completes The Vengeance of the Daughter — Part Two of Two during the Butcher's Masquerade climax.",
+      "evidence": [
+        {
+          "sourceId": "src-s-051",
+          "confidence": "confirmed",
+          "locator": {
+            "book": 5
+          }
+        },
+        {
+          "sourceId": "src-s-002",
+          "confidence": "confirmed",
+          "locator": {
+            "book": 5
+          }
+        }
+      ],
+      "questId": "quest-the-vengeance-of-the-daughter-part-two-of-two",
+      "title": "The Vengeance of the Daughter — Part Two of Two",
+      "urgency": "COMPLETED",
+      "status": "completed",
+      "rewards": "High Elf Castle loot unlocked and Carl-only Quest Box (exact box tier unstated)",
+      "notificationDelivery": {
+        "delivered": true,
+        "kind": "quest",
+        "severity": "success",
+        "title": "Quest Completed: The Vengeance of the Daughter — Part Two of Two"
+      }
+    },
+    {
+      "id": "evt-f6-f6-qst-007",
+      "sequence": 420,
+      "type": "QuestUpdated",
+      "position": {
+        "floor": 6,
+        "book": 5
+      },
+      "summary": "Mandatory World Quest The Creeping Apocalypse is issued to all Floor 6 crawlers and Hunters at dawn.",
+      "evidence": [
+        {
+          "sourceId": "src-fandom-creeping-quest-f6",
+          "confidence": "confirmed",
+          "locator": {
+            "book": 5
+          }
+        },
+        {
+          "sourceId": "src-fandom-sixth-floor-f6",
+          "confidence": "confirmed",
+          "locator": {
+            "book": 5
+          }
+        }
+      ],
+      "questId": "quest-the-creeping-apocalypse",
+      "title": "The Creeping Apocalypse",
+      "urgency": "URGENT",
+      "status": "active",
+      "rewards": "+5 random stat per Creeper killed, +5 levels per 5 killed, top-killer prize",
+      "notificationDelivery": {
+        "delivered": true,
+        "kind": "quest",
+        "severity": "warning",
+        "title": "Quest Started: The Creeping Apocalypse"
+      }
+    },
+    {
+      "id": "evt-f6-f6-qst-008",
+      "sequence": 421,
+      "type": "QuestUpdated",
+      "position": {
+        "floor": 6,
+        "book": 5
+      },
+      "summary": "Floor 6 crawlers and Hunters fail The Creeping Apocalypse at sunset with two Odious Creepers surviving, activating Blood Bars and Gehenna Bramble.",
+      "evidence": [
+        {
+          "sourceId": "src-fandom-creeping-quest-f6",
+          "confidence": "confirmed",
+          "locator": {
+            "book": 5
+          }
+        },
+        {
+          "sourceId": "src-fandom-sixth-floor-f6",
+          "confidence": "confirmed",
+          "locator": {
+            "book": 5
+          }
+        }
+      ],
+      "questId": "quest-the-creeping-apocalypse",
+      "title": "The Creeping Apocalypse",
+      "urgency": "URGENT",
+      "status": "failed",
+      "rewards": "penalty:retroactive 10-hour Blood Bars on safe rooms and lethal Gehenna Bramble vines spreading across Floor 6",
+      "notificationDelivery": {
+        "delivered": true,
+        "kind": "quest",
+        "severity": "critical",
+        "title": "Quest Failed: The Creeping Apocalypse"
+      }
+    },
+    {
+      "id": "evt-f6-f6-qst-009",
+      "sequence": 422,
+      "type": "QuestUpdated",
+      "position": {
+        "floor": 6,
+        "book": 5
+      },
+      "summary": "Carl's Floor 5 Deity Quest Find Out Who Killed My Son receives Update 1 post-Masquerade directing him to obtain Memorial Crystal: Apito.",
+      "evidence": [
+        {
+          "sourceId": "src-s-118",
+          "confidence": "confirmed",
+          "locator": {
+            "book": 5
+          }
+        }
+      ],
+      "questId": "quest-find-out-who-killed-my-son",
+      "title": "Find Out Who Killed My Son",
+      "urgency": "URGENT",
+      "status": "active",
+      "notificationDelivery": {
+        "delivered": true,
+        "kind": "quest",
+        "severity": "info",
+        "title": "Quest Updated: Find Out Who Killed My Son"
+      }
+    },
+    {
+      "id": "evt-f6-f6-ttl-002",
+      "sequence": 423,
+      "type": "NarrativeEvent",
+      "position": {
+        "floor": 6,
+        "book": 5
+      },
+      "summary": "Katia Grim is forced into the Blood Sultanate line of succession at the Butcher's Masquerade climax when Eva's dying act equips the Enchanted Crown of the Sepsis Whore onto Katia.",
+      "evidence": [
+        {
+          "sourceId": "src-fandom-katia-p355-f6",
+          "confidence": "confirmed",
+          "locator": {
+            "book": 5
+          }
+        },
+        {
+          "sourceId": "src-fandom-crown-p355-f6",
+          "confidence": "confirmed",
+          "locator": {
+            "book": 5
+          }
+        },
+        {
+          "sourceId": "src-fandom-eva-p355-f6",
+          "confidence": "confirmed",
+          "locator": {
+            "book": 5
+          }
+        },
+        {
+          "sourceId": "src-s-157",
+          "confidence": "confirmed",
+          "locator": {
+            "book": 5
+          }
+        }
+      ],
+      "kind": "other"
+    },
+    {
+      "id": "evt-f6-f6-ttl-003",
+      "sequence": 424,
+      "type": "NarrativeEvent",
+      "position": {
+        "floor": 6,
+        "book": 5
+      },
+      "summary": "Carl carries the Enemy of the Church (Diwata) / Marked for Death deity hostility flag on Floor 6.",
+      "evidence": [
+        {
+          "sourceId": "src-fandom-carl",
+          "confidence": "corroborated",
+          "locator": {
+            "book": 5
+          }
+        },
+        {
+          "sourceId": "src-s-150",
+          "confidence": "corroborated",
+          "locator": {
+            "book": 5
+          }
+        }
+      ],
+      "kind": "other",
+      "notificationDelivery": {
+        "delivered": true,
+        "kind": "progression",
+        "severity": "warning",
+        "title": "Enemy of the Church (Diwata) / Marked for Death"
+      }
+    },
+    {
       "id": "evt-f6-descended",
-      "sequence": 331,
+      "sequence": 425,
       "type": "NarrativeEvent",
       "position": {
         "floor": 6,
@@ -11757,7 +15837,7 @@
     },
     {
       "id": "evt-f7-entered",
-      "sequence": 332,
+      "sequence": 426,
       "type": "NarrativeEvent",
       "position": {
         "floor": 7,
@@ -11786,7 +15866,7 @@
     },
     {
       "id": "evt-f7-mordecai-slime",
-      "sequence": 333,
+      "sequence": 427,
       "type": "NarrativeEvent",
       "position": {
         "floor": 7,
@@ -11807,7 +15887,7 @@
     },
     {
       "id": "evt-f7-prepotente-party-left",
-      "sequence": 334,
+      "sequence": 428,
       "type": "PartyMemberLeft",
       "position": {
         "floor": 7,
@@ -11842,7 +15922,7 @@
     },
     {
       "id": "evt-f7-rule-great-race",
-      "sequence": 335,
+      "sequence": 429,
       "type": "NarrativeEvent",
       "position": {
         "floor": 7,
@@ -11870,7 +15950,7 @@
     },
     {
       "id": "evt-f7-rule-prepotente-exploit",
-      "sequence": 336,
+      "sequence": 430,
       "type": "NarrativeEvent",
       "position": {
         "floor": 7,
@@ -11899,7 +15979,7 @@
     },
     {
       "id": "evt-f7-spine-001",
-      "sequence": 337,
+      "sequence": 431,
       "type": "NarrativeEvent",
       "position": {
         "floor": 7,
@@ -11928,7 +16008,7 @@
     },
     {
       "id": "evt-f7-skill-donut-spit-poison",
-      "sequence": 338,
+      "sequence": 432,
       "type": "SkillGranted",
       "position": {
         "floor": 7,
@@ -11972,8 +16052,167 @@
       }
     },
     {
+      "id": "evt-f7-f7-awd-001",
+      "sequence": 433,
+      "type": "NarrativeEvent",
+      "position": {
+        "floor": 7,
+        "book": 5
+      },
+      "summary": "Carl receives a Platinum Venison Box upon arriving on Floor 7 while ranked #3 on the Leaderboard.",
+      "evidence": [
+        {
+          "sourceId": "src-fandom-carl-f7-p355-f7",
+          "confidence": "corroborated",
+          "locator": {
+            "book": 5
+          }
+        },
+        {
+          "sourceId": "src-s-017",
+          "confidence": "corroborated",
+          "locator": {
+            "book": 5
+          }
+        }
+      ],
+      "kind": "other",
+      "notificationDelivery": {
+        "delivered": true,
+        "kind": "reward",
+        "severity": "success",
+        "title": "Floor 7 Arrival Top-10 Grant"
+      }
+    },
+    {
+      "id": "evt-f7-f7-ach-001",
+      "sequence": 434,
+      "type": "AchievementUnlocked",
+      "position": {
+        "floor": 7,
+        "book": 5
+      },
+      "summary": "Carl, Donut, Katia, and all surviving Floor 7 crawlers unlock Fuck This Floor and each receives a Platinum Here's-Some-Good-Shit-Because-You're-Gonna-Need-It-Box.",
+      "evidence": [
+        {
+          "sourceId": "src-s-059",
+          "confidence": "confirmed",
+          "locator": {
+            "book": 5
+          }
+        },
+        {
+          "sourceId": "src-fandom-seventh-floor-p355-f7",
+          "confidence": "confirmed",
+          "locator": {
+            "book": 5
+          }
+        },
+        {
+          "sourceId": "src-s-064",
+          "confidence": "confirmed",
+          "locator": {
+            "book": 5
+          }
+        }
+      ],
+      "notificationDelivery": {
+        "delivered": true,
+        "kind": "achievement",
+        "severity": "success",
+        "title": "Achievement Unlocked: Fuck This Floor"
+      },
+      "achievement": {
+        "id": "achievement-f7-fuck-this-floor",
+        "title": "Fuck This Floor",
+        "recipient": "party",
+        "description": "Carl, Donut, Katia, and all surviving Floor 7 crawlers unlock Fuck This Floor and each receives a Platinum Here's-Some-Good-Shit-Because-You're-Gonna-Need-It-Box.",
+        "reward": [
+          {
+            "kind": "box",
+            "boxType": "here-s-some-good-shit-because-you-re-gonna-need-",
+            "rarity": "platinum",
+            "description": "Platinum Here's-Some-Good-Shit-Because-You're-Gonna-Need-It-Box (Platinum, 1x per recipient; contents excluded per Floor 7 upper cap)"
+          }
+        ]
+      }
+    },
+    {
+      "id": "evt-f7-f7-ach-002",
+      "sequence": 435,
+      "type": "AchievementUnlocked",
+      "position": {
+        "floor": 7,
+        "book": 5
+      },
+      "summary": "Carl, Donut, Katia, and all surviving Floor 7 crawlers unlock Pacifist and each receives a Gold Pacifist's Box.",
+      "evidence": [
+        {
+          "sourceId": "src-s-061",
+          "confidence": "confirmed",
+          "locator": {
+            "book": 5
+          }
+        },
+        {
+          "sourceId": "src-fandom-seventh-floor-p355-f7",
+          "confidence": "confirmed",
+          "locator": {
+            "book": 5
+          }
+        }
+      ],
+      "notificationDelivery": {
+        "delivered": true,
+        "kind": "achievement",
+        "severity": "success",
+        "title": "Achievement Unlocked: Pacifist"
+      },
+      "achievement": {
+        "id": "achievement-f7-pacifist",
+        "title": "Pacifist",
+        "recipient": "party",
+        "description": "Carl, Donut, Katia, and all surviving Floor 7 crawlers unlock Pacifist and each receives a Gold Pacifist's Box.",
+        "reward": [
+          {
+            "kind": "box",
+            "boxType": "pacifist-s",
+            "rarity": "gold",
+            "description": "Gold Pacifist's Box (Gold, 1x per recipient)"
+          }
+        ]
+      }
+    },
+    {
+      "id": "evt-f7-f7-ach-003",
+      "sequence": 436,
+      "type": "NarrativeEvent",
+      "position": {
+        "floor": 7,
+        "book": 5
+      },
+      "summary": "Collective Bargaining appears as a Table of Contents entry under Floor 7 on the Achievement wiki page without corroborating details.",
+      "evidence": [
+        {
+          "sourceId": "src-s-056",
+          "confidence": "candidate",
+          "locator": {
+            "book": 5
+          }
+        },
+        {
+          "sourceId": "src-fandom-seventh-floor-p355-f7",
+          "confidence": "candidate",
+          "locator": {
+            "book": 5
+          }
+        }
+      ],
+      "kind": "other"
+    },
+    {
       "id": "evt-f7-collapsed",
-      "sequence": 339,
+      "sequence": 437,
       "type": "NarrativeEvent",
       "position": {
         "floor": 7,
@@ -12652,7 +16891,7 @@
           "note": "Fourth Floor opens with a 10-day (864,000s) collapse countdown."
         },
         {
-          "sequence": 256,
+          "sequence": 267,
           "remainingSeconds": 86400,
           "evidence": [
             {
@@ -12675,7 +16914,7 @@
           "note": "At 1 day (86,400s) remaining, management initiates the Floor 4 self-destruct sequence."
         },
         {
-          "sequence": 260,
+          "sequence": 271,
           "remainingSeconds": 21600,
           "evidence": [
             {
@@ -12713,7 +16952,7 @@
       "target": "floor-collapse",
       "references": [
         {
-          "sequence": 264,
+          "sequence": 286,
           "remainingSeconds": 1296000,
           "activationOffset": 0,
           "evidence": [
@@ -12745,7 +16984,7 @@
       "target": "floor-collapse",
       "references": [
         {
-          "sequence": 293,
+          "sequence": 353,
           "remainingSeconds": 1468800,
           "activationOffset": 0,
           "evidence": [
@@ -12778,7 +17017,7 @@
           "note": "Sixth Floor opens with a 17-day (1,468,800s) collapse countdown."
         },
         {
-          "sequence": 320,
+          "sequence": 387,
           "remainingSeconds": 108000,
           "evidence": [
             {
@@ -12808,7 +17047,7 @@
       "target": "floor-collapse",
       "references": [
         {
-          "sequence": 332,
+          "sequence": 426,
           "remainingSeconds": 1728000,
           "activationOffset": 0,
           "evidence": [
@@ -12824,7 +17063,7 @@
           "note": "Seventh Floor opens with a scheduled 20-day (1,728,000s) collapse countdown."
         },
         {
-          "sequence": 339,
+          "sequence": 437,
           "remainingSeconds": 0,
           "evidence": [
             {
@@ -14432,7 +18671,7 @@
           }
         }
       ],
-      "sequence": 256
+      "sequence": 267
     },
     {
       "id": "obs-countdown-floor-4-collapse-stairwells-unlocked",
@@ -14465,7 +18704,7 @@
           }
         }
       ],
-      "sequence": 260
+      "sequence": 271
     },
     {
       "id": "obs-f4-pop-exited",
@@ -14497,7 +18736,7 @@
           }
         }
       ],
-      "sequence": 263
+      "sequence": 285
     },
     {
       "id": "obs-f4-bc-ep16",
@@ -14515,7 +18754,7 @@
           "confidence": "confirmed"
         }
       ],
-      "sequence": 235
+      "sequence": 238
     },
     {
       "id": "obs-f4-bc-ep21",
@@ -14532,7 +18771,7 @@
           "confidence": "confirmed"
         }
       ],
-      "sequence": 254
+      "sequence": 265
     },
     {
       "id": "obs-countdown-floor-5-collapse-entered",
@@ -14559,7 +18798,7 @@
           }
         }
       ],
-      "sequence": 264
+      "sequence": 286
     },
     {
       "id": "obs-f5-pop-entered",
@@ -14583,7 +18822,7 @@
           }
         }
       ],
-      "sequence": 264
+      "sequence": 286
     },
     {
       "id": "obs-f5-pop-exited",
@@ -14615,7 +18854,7 @@
           }
         }
       ],
-      "sequence": 292
+      "sequence": 352
     },
     {
       "id": "obs-countdown-floor-6-collapse-entered",
@@ -14651,7 +18890,7 @@
           "note": "Supplies verbatim tail 'They will be released in 30 hours. Run.'"
         }
       ],
-      "sequence": 293
+      "sequence": 353
     },
     {
       "id": "obs-f6-pop-entered",
@@ -14683,7 +18922,7 @@
           }
         }
       ],
-      "sequence": 293
+      "sequence": 353
     },
     {
       "id": "obs-countdown-floor-6-collapse-masquerade",
@@ -14708,7 +18947,7 @@
           }
         }
       ],
-      "sequence": 320
+      "sequence": 387
     },
     {
       "id": "obs-f6-pop-exited",
@@ -14739,7 +18978,7 @@
           }
         }
       ],
-      "sequence": 331
+      "sequence": 425
     },
     {
       "id": "obs-countdown-floor-7-collapse-entered",
@@ -14758,7 +18997,7 @@
           }
         }
       ],
-      "sequence": 332
+      "sequence": 426
     },
     {
       "id": "obs-f7-pop-entered",
@@ -14782,7 +19021,7 @@
           }
         }
       ],
-      "sequence": 332
+      "sequence": 426
     },
     {
       "id": "obs-countdown-floor-7-collapse-broken",
@@ -14816,7 +19055,7 @@
           }
         }
       ],
-      "sequence": 339
+      "sequence": 437
     },
     {
       "id": "obs-f7-pop-exited",
@@ -14840,7 +19079,7 @@
           }
         }
       ],
-      "sequence": 339
+      "sequence": 437
     }
   ]
 }

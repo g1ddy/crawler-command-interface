@@ -434,6 +434,74 @@
     ]
   },
   {
+    "id": "evt-f6-f6-qst-001",
+    "type": "QuestUpdated",
+    "questId": "quest-the-recital",
+    "title": "The Recital",
+    "urgency": "STANDARD",
+    "status": "active",
+    "rewards": "Gold Quest Box and free town upgrade (promised on completion)",
+    "position": {
+      "floor": 6,
+      "book": 5,
+      "chapter": 11
+    },
+    "summary": "The Royal Court accepts The Recital in Book 5, Chapter 11 regarding dinosaur attacks on Point Mongo.",
+    "evidence": [
+      {
+        "sourceId": "src-s-091",
+        "confidence": "confirmed",
+        "locator": {
+          "book": 5,
+          "chapter": 11
+        }
+      },
+      {
+        "sourceId": "src-fandom-bk5-summaries-p355-f6",
+        "confidence": "confirmed",
+        "locator": {
+          "book": 5,
+          "chapter": 11
+        }
+      }
+    ],
+    "notificationDelivery": {
+      "delivered": true,
+      "kind": "quest",
+      "severity": "info",
+      "title": "Quest Started: The Recital"
+    }
+  },
+  {
+    "id": "evt-f6-f6-ttl-001",
+    "type": "NarrativeEvent",
+    "kind": "other",
+    "position": {
+      "floor": 6,
+      "book": 5,
+      "chapter": 11
+    },
+    "summary": "Princess Donut gains the title Mayor of Point Mongo on Floor 6 prior to Book 5, Chapter 11.",
+    "evidence": [
+      {
+        "sourceId": "src-fandom-bk5-summaries-p355-f6",
+        "confidence": "corroborated",
+        "locator": {
+          "book": 5,
+          "chapter": 11
+        }
+      },
+      {
+        "sourceId": "src-s-091",
+        "confidence": "corroborated",
+        "locator": {
+          "book": 5,
+          "chapter": 11
+        }
+      }
+    ]
+  },
+  {
     "id": "evt-f6-spine-002",
     "type": "NarrativeEvent",
     "kind": "other",
@@ -604,6 +672,40 @@
     ]
   },
   {
+    "id": "evt-f6-f6-ach-016",
+    "type": "AchievementUnlocked",
+    "achievementId": "achievement-f6-b-sieging",
+    "position": {
+      "floor": 6,
+      "book": 5,
+      "chapter": 22
+    },
+    "summary": "Carl unlocks B'sieging on Floor 6 and receives a Silver Siege Master Box.",
+    "evidence": [
+      {
+        "sourceId": "src-fandom-sixth-floor-f6",
+        "confidence": "corroborated",
+        "locator": {
+          "book": 5
+        }
+      },
+      {
+        "sourceId": "src-s-027",
+        "confidence": "corroborated",
+        "locator": {
+          "book": 5,
+          "chapter": 22
+        }
+      }
+    ],
+    "notificationDelivery": {
+      "delivered": true,
+      "kind": "achievement",
+      "severity": "success",
+      "title": "Achievement Unlocked: B'sieging"
+    }
+  },
+  {
     "id": "evt-f6-spell-donut-fireball-lvl10",
     "type": "SpellGranted",
     "spell": {
@@ -644,6 +746,142 @@
         }
       }
     ]
+  },
+  {
+    "id": "evt-f6-f6-qst-002",
+    "type": "QuestUpdated",
+    "questId": "quest-the-recital",
+    "title": "The Recital",
+    "urgency": "STANDARD",
+    "status": "active",
+    "position": {
+      "floor": 6,
+      "book": 5,
+      "chapter": 28
+    },
+    "summary": "The Recital updates in Book 5, Chapter 28 when Allosaurus Big Tina is revealed as the cause of the attacks; final resolution is unrecorded.",
+    "evidence": [
+      {
+        "sourceId": "src-fandom-bk5-summaries-p355-f6",
+        "confidence": "corroborated",
+        "locator": {
+          "book": 5,
+          "chapter": 28
+        }
+      }
+    ],
+    "notificationDelivery": {
+      "delivered": true,
+      "kind": "quest",
+      "severity": "info",
+      "title": "Quest Updated: The Recital"
+    }
+  },
+  {
+    "id": "evt-f6-f6-qst-003",
+    "type": "QuestUpdated",
+    "questId": "quest-the-vengeance-of-the-daughter-part-one-of-two",
+    "title": "The Vengeance of the Daughter — Part One of Two",
+    "urgency": "STANDARD",
+    "status": "active",
+    "rewards": "advance to Part Two and +20% assault survivor compliance",
+    "position": {
+      "floor": 6,
+      "book": 5
+    },
+    "summary": "Carl alone accepts The Vengeance of the Daughter — Part One of Two on Floor 6.",
+    "evidence": [
+      {
+        "sourceId": "src-s-098",
+        "confidence": "confirmed",
+        "locator": {
+          "book": 5
+        }
+      },
+      {
+        "sourceId": "src-s-002",
+        "confidence": "confirmed",
+        "locator": {
+          "book": 5
+        }
+      }
+    ],
+    "notificationDelivery": {
+      "delivered": true,
+      "kind": "quest",
+      "severity": "info",
+      "title": "Quest Started: The Vengeance of the Daughter — Part One of Two"
+    }
+  },
+  {
+    "id": "evt-f6-f6-qst-004",
+    "type": "QuestUpdated",
+    "questId": "quest-the-vengeance-of-the-daughter-part-one-of-two",
+    "title": "The Vengeance of the Daughter — Part One of Two",
+    "urgency": "COMPLETED",
+    "status": "completed",
+    "rewards": "+20% survivor compliance buff and unlocks Part Two (no box)",
+    "position": {
+      "floor": 6,
+      "book": 5,
+      "chapter": 28
+    },
+    "summary": "Carl completes The Vengeance of the Daughter — Part One of Two in Book 5, Chapter 28.",
+    "evidence": [
+      {
+        "sourceId": "src-s-098",
+        "confidence": "confirmed",
+        "locator": {
+          "book": 5,
+          "chapter": 28
+        }
+      },
+      {
+        "sourceId": "src-fandom-bk5-summaries-p355-f6",
+        "confidence": "confirmed",
+        "locator": {
+          "book": 5,
+          "chapter": 28
+        }
+      }
+    ],
+    "notificationDelivery": {
+      "delivered": true,
+      "kind": "quest",
+      "severity": "success",
+      "title": "Quest Completed: The Vengeance of the Daughter — Part One of Two"
+    }
+  },
+  {
+    "id": "evt-f6-f6-qst-005",
+    "type": "QuestUpdated",
+    "questId": "quest-the-vengeance-of-the-daughter-part-two-of-two",
+    "title": "The Vengeance of the Daughter — Part Two of Two",
+    "urgency": "STANDARD",
+    "status": "active",
+    "rewards": "High Elf Castle loot access (promised on completion)",
+    "position": {
+      "floor": 6,
+      "book": 5,
+      "chapter": 28
+    },
+    "summary": "Carl alone accepts The Vengeance of the Daughter — Part Two of Two in Book 5, Chapter 28 to help Signet kill Queen Imogen.",
+    "evidence": [
+      {
+        "sourceId": "src-s-098",
+        "confidence": "confirmed",
+        "locator": {
+          "book": 5,
+          "chapter": 28
+        }
+      }
+    ],
+    "notificationDelivery": {
+      "delivered": true,
+      "kind": "quest",
+      "severity": "info",
+      "title": "Quest Started: The Vengeance of the Daughter — Part Two of Two"
+    }
   },
   {
     "id": "evt-f6-skill-carl-dangerous-explosives",
@@ -1339,6 +1577,886 @@
         }
       }
     ]
+  },
+  {
+    "id": "evt-f6-f6-ach-001",
+    "type": "AchievementUnlocked",
+    "achievementId": "achievement-f6-i-wanna-go-home",
+    "position": {
+      "floor": 6,
+      "book": 5
+    },
+    "summary": "Carl unlocks I Wanna Go Home! on Floor 6 for teleporting to a stairwell station within the first 30 hours.",
+    "evidence": [
+      {
+        "sourceId": "src-s-056",
+        "confidence": "confirmed",
+        "locator": {
+          "book": 5
+        }
+      },
+      {
+        "sourceId": "src-fandom-sixth-floor-f6",
+        "confidence": "confirmed",
+        "locator": {
+          "book": 5
+        }
+      }
+    ],
+    "notificationDelivery": {
+      "delivered": true,
+      "kind": "achievement",
+      "severity": "info",
+      "title": "Achievement Unlocked: I Wanna Go Home!"
+    }
+  },
+  {
+    "id": "evt-f6-f6-ach-002",
+    "type": "AchievementUnlocked",
+    "achievementId": "achievement-f6-you-crossed-a-line-you-didn-t-even-know-was-ther",
+    "position": {
+      "floor": 6,
+      "book": 5
+    },
+    "summary": "Carl unlocks You Crossed a Line You Didn't Even Know Was There on Floor 6 and receives a Gold Junkie's Box.",
+    "evidence": [
+      {
+        "sourceId": "src-s-056",
+        "confidence": "confirmed",
+        "locator": {
+          "book": 5
+        }
+      },
+      {
+        "sourceId": "src-fandom-sixth-floor-f6",
+        "confidence": "confirmed",
+        "locator": {
+          "book": 5
+        }
+      }
+    ],
+    "notificationDelivery": {
+      "delivered": true,
+      "kind": "achievement",
+      "severity": "warning",
+      "title": "Achievement Unlocked: You Crossed a Line You Didn't Even Know Was There"
+    }
+  },
+  {
+    "id": "evt-f6-f6-ach-003",
+    "type": "AchievementUnlocked",
+    "achievementId": "achievement-f6-the-hand-that-claws-the-master-x35",
+    "position": {
+      "floor": 6,
+      "book": 5
+    },
+    "summary": "Carl triggers The Hand that Claws the Master 35 times on Floor 6, receiving 34 Gold Hunter-Killer Boxes.",
+    "evidence": [
+      {
+        "sourceId": "src-s-056",
+        "confidence": "confirmed",
+        "locator": {
+          "book": 5
+        }
+      },
+      {
+        "sourceId": "src-fandom-sixth-floor-f6",
+        "confidence": "confirmed",
+        "locator": {
+          "book": 5
+        }
+      }
+    ],
+    "notificationDelivery": {
+      "delivered": true,
+      "kind": "achievement",
+      "severity": "success",
+      "title": "Achievement Unlocked: The Hand that Claws the Master (x35)"
+    }
+  },
+  {
+    "id": "evt-f6-f6-ach-004",
+    "type": "AchievementUnlocked",
+    "achievementId": "achievement-f6-mass-casualty-event",
+    "position": {
+      "floor": 6,
+      "book": 5
+    },
+    "summary": "Carl unlocks Mass Casualty Event on Floor 6 and receives a Platinum Asshole's Box.",
+    "evidence": [
+      {
+        "sourceId": "src-s-056",
+        "confidence": "confirmed",
+        "locator": {
+          "book": 5
+        }
+      },
+      {
+        "sourceId": "src-fandom-sixth-floor-f6",
+        "confidence": "confirmed",
+        "locator": {
+          "book": 5
+        }
+      }
+    ],
+    "notificationDelivery": {
+      "delivered": true,
+      "kind": "achievement",
+      "severity": "success",
+      "title": "Achievement Unlocked: Mass Casualty Event"
+    }
+  },
+  {
+    "id": "evt-f6-f6-ach-005",
+    "type": "AchievementUnlocked",
+    "achievementId": "achievement-f6-insurgent",
+    "position": {
+      "floor": 6,
+      "book": 5
+    },
+    "summary": "Carl unlocks Insurgent on Floor 6 and receives a Gold Trapmaster Box.",
+    "evidence": [
+      {
+        "sourceId": "src-s-056",
+        "confidence": "confirmed",
+        "locator": {
+          "book": 5
+        }
+      },
+      {
+        "sourceId": "src-fandom-sixth-floor-f6",
+        "confidence": "confirmed",
+        "locator": {
+          "book": 5
+        }
+      }
+    ],
+    "notificationDelivery": {
+      "delivered": true,
+      "kind": "achievement",
+      "severity": "success",
+      "title": "Achievement Unlocked: Insurgent"
+    }
+  },
+  {
+    "id": "evt-f6-f6-ach-006",
+    "type": "AchievementUnlocked",
+    "achievementId": "achievement-f6-double-billed",
+    "position": {
+      "floor": 6,
+      "book": 5
+    },
+    "summary": "Carl unlocks Double-Billed on Floor 6 and receives a Platinum Fan Box.",
+    "evidence": [
+      {
+        "sourceId": "src-fandom-sixth-floor-f6",
+        "confidence": "corroborated",
+        "locator": {
+          "book": 5
+        }
+      },
+      {
+        "sourceId": "src-s-056",
+        "confidence": "corroborated",
+        "locator": {
+          "book": 5
+        }
+      }
+    ],
+    "notificationDelivery": {
+      "delivered": true,
+      "kind": "achievement",
+      "severity": "success",
+      "title": "Achievement Unlocked: Double-Billed"
+    }
+  },
+  {
+    "id": "evt-f6-f6-ach-007",
+    "type": "AchievementUnlocked",
+    "achievementId": "achievement-f6-premature-questjaculation",
+    "position": {
+      "floor": 6,
+      "book": 5
+    },
+    "summary": "Carl unlocks Premature Questjaculation on Floor 6 for beating a quest before it starts.",
+    "evidence": [
+      {
+        "sourceId": "src-fandom-sixth-floor-f6",
+        "confidence": "corroborated",
+        "locator": {
+          "book": 5
+        }
+      },
+      {
+        "sourceId": "src-s-056",
+        "confidence": "corroborated",
+        "locator": {
+          "book": 5
+        }
+      }
+    ],
+    "notificationDelivery": {
+      "delivered": true,
+      "kind": "achievement",
+      "severity": "info",
+      "title": "Achievement Unlocked: Premature Questjaculation"
+    }
+  },
+  {
+    "id": "evt-f6-f6-ach-008",
+    "type": "AchievementUnlocked",
+    "achievementId": "achievement-f6-uprooted",
+    "position": {
+      "floor": 6,
+      "book": 5
+    },
+    "summary": "Carl unlocks Uprooted on Floor 6 for causing a rooted-in-place boss to move and then killing it.",
+    "evidence": [
+      {
+        "sourceId": "src-fandom-sixth-floor-f6",
+        "confidence": "corroborated",
+        "locator": {
+          "book": 5
+        }
+      },
+      {
+        "sourceId": "src-s-056",
+        "confidence": "corroborated",
+        "locator": {
+          "book": 5
+        }
+      }
+    ],
+    "notificationDelivery": {
+      "delivered": true,
+      "kind": "achievement",
+      "severity": "info",
+      "title": "Achievement Unlocked: Uprooted"
+    }
+  },
+  {
+    "id": "evt-f6-f6-ach-009",
+    "type": "AchievementUnlocked",
+    "achievementId": "achievement-f6-bisected",
+    "position": {
+      "floor": 6,
+      "book": 5
+    },
+    "summary": "Carl unlocks Bisected on Floor 6 upon teleporting into a door returning from CrawlCon and receives a Silver Lucky Bastard Box.",
+    "evidence": [
+      {
+        "sourceId": "src-s-147",
+        "confidence": "confirmed",
+        "locator": {
+          "book": 5
+        }
+      },
+      {
+        "sourceId": "src-fandom-sixth-floor-f6",
+        "confidence": "confirmed",
+        "locator": {
+          "book": 5
+        }
+      }
+    ],
+    "notificationDelivery": {
+      "delivered": true,
+      "kind": "achievement",
+      "severity": "success",
+      "title": "Achievement Unlocked: Bisected"
+    }
+  },
+  {
+    "id": "evt-f6-f6-ach-010",
+    "type": "AchievementUnlocked",
+    "achievementId": "achievement-f6-desecrated",
+    "position": {
+      "floor": 6,
+      "book": 5
+    },
+    "summary": "Carl unlocks Desecrated on Floor 6 for finding a desecrated temple.",
+    "evidence": [
+      {
+        "sourceId": "src-fandom-sixth-floor-f6",
+        "confidence": "corroborated",
+        "locator": {
+          "book": 5
+        }
+      },
+      {
+        "sourceId": "src-s-056",
+        "confidence": "corroborated",
+        "locator": {
+          "book": 5
+        }
+      }
+    ],
+    "notificationDelivery": {
+      "delivered": true,
+      "kind": "achievement",
+      "severity": "info",
+      "title": "Achievement Unlocked: Desecrated"
+    }
+  },
+  {
+    "id": "evt-f6-f6-ach-011",
+    "type": "AchievementUnlocked",
+    "achievementId": "achievement-f6-temple-defiler",
+    "position": {
+      "floor": 6,
+      "book": 5
+    },
+    "summary": "Carl unlocks Temple Defiler on Floor 6 and receives a Gold Apostate Box.",
+    "evidence": [
+      {
+        "sourceId": "src-fandom-sixth-floor-f6",
+        "confidence": "corroborated",
+        "locator": {
+          "book": 5
+        }
+      },
+      {
+        "sourceId": "src-s-056",
+        "confidence": "corroborated",
+        "locator": {
+          "book": 5
+        }
+      }
+    ],
+    "notificationDelivery": {
+      "delivered": true,
+      "kind": "achievement",
+      "severity": "success",
+      "title": "Achievement Unlocked: Temple Defiler"
+    }
+  },
+  {
+    "id": "evt-f6-f6-ach-012",
+    "type": "AchievementUnlocked",
+    "achievementId": "achievement-f6-that-s-not-how-you-use-arrows-dumbass",
+    "position": {
+      "floor": 6,
+      "book": 5
+    },
+    "summary": "Carl unlocks That's not how you use arrows, dumbass on Floor 6 and receives a Gold Ranged Weapon Box.",
+    "evidence": [
+      {
+        "sourceId": "src-fandom-sixth-floor-f6",
+        "confidence": "corroborated",
+        "locator": {
+          "book": 5
+        }
+      },
+      {
+        "sourceId": "src-s-032",
+        "confidence": "corroborated",
+        "locator": {
+          "book": 5
+        }
+      }
+    ],
+    "notificationDelivery": {
+      "delivered": true,
+      "kind": "achievement",
+      "severity": "success",
+      "title": "Achievement Unlocked: That's not how you use arrows, dumbass"
+    }
+  },
+  {
+    "id": "evt-f6-f6-ach-013",
+    "type": "AchievementUnlocked",
+    "achievementId": "achievement-f6-it-itches-when-i-pee",
+    "position": {
+      "floor": 6,
+      "book": 5
+    },
+    "summary": "Carl unlocks It itches when I pee! on Floor 6 and receives a Bronze Condom.",
+    "evidence": [
+      {
+        "sourceId": "src-fandom-sixth-floor-f6",
+        "confidence": "corroborated",
+        "locator": {
+          "book": 5
+        }
+      },
+      {
+        "sourceId": "src-s-032",
+        "confidence": "corroborated",
+        "locator": {
+          "book": 5
+        }
+      }
+    ],
+    "notificationDelivery": {
+      "delivered": true,
+      "kind": "achievement",
+      "severity": "info",
+      "title": "Achievement Unlocked: It itches when I pee!"
+    }
+  },
+  {
+    "id": "evt-f6-f6-ach-014",
+    "type": "AchievementUnlocked",
+    "achievementId": "achievement-f6-this-little-piggy-made-a-boom-boom",
+    "position": {
+      "floor": 6,
+      "book": 5
+    },
+    "summary": "Carl unlocks This Little Piggy Made a Boom Boom! on Floor 6 and receives a Gold Spicy Box.",
+    "evidence": [
+      {
+        "sourceId": "src-fandom-sixth-floor-f6",
+        "confidence": "corroborated",
+        "locator": {
+          "book": 5
+        }
+      },
+      {
+        "sourceId": "src-s-032",
+        "confidence": "corroborated",
+        "locator": {
+          "book": 5
+        }
+      }
+    ],
+    "notificationDelivery": {
+      "delivered": true,
+      "kind": "achievement",
+      "severity": "success",
+      "title": "Achievement Unlocked: This Little Piggy Made a Boom Boom!"
+    }
+  },
+  {
+    "id": "evt-f6-f6-ach-015",
+    "type": "AchievementUnlocked",
+    "achievementId": "achievement-f6-what-big-muscles-you-have",
+    "position": {
+      "floor": 6,
+      "book": 5
+    },
+    "summary": "Carl unlocks What Big Muscles You Have! on Floor 6 for raising base Strength over 100, gaining the Swole Upgrade Benefit.",
+    "evidence": [
+      {
+        "sourceId": "src-fandom-sixth-floor-f6",
+        "confidence": "corroborated",
+        "locator": {
+          "book": 5
+        }
+      },
+      {
+        "sourceId": "src-s-032",
+        "confidence": "corroborated",
+        "locator": {
+          "book": 5
+        }
+      }
+    ],
+    "notificationDelivery": {
+      "delivered": true,
+      "kind": "achievement",
+      "severity": "success",
+      "title": "Achievement Unlocked: What Big Muscles You Have!"
+    }
+  },
+  {
+    "id": "evt-f6-f6-ach-017",
+    "type": "AchievementUnlocked",
+    "achievementId": "achievement-f6-sex-pervert",
+    "position": {
+      "floor": 6,
+      "book": 5
+    },
+    "summary": "Carl unlocks Sex Pervert on Floor 6 for putting on the Enchanted Nipple Ring of the Defiler, receiving no Reward Box.",
+    "evidence": [
+      {
+        "sourceId": "src-s-144",
+        "confidence": "confirmed",
+        "locator": {
+          "book": 5
+        }
+      },
+      {
+        "sourceId": "src-s-056",
+        "confidence": "confirmed",
+        "locator": {
+          "book": 5
+        }
+      }
+    ],
+    "notificationDelivery": {
+      "delivered": true,
+      "kind": "achievement",
+      "severity": "info",
+      "title": "Achievement Unlocked: Sex Pervert"
+    }
+  },
+  {
+    "id": "evt-f6-f6-ach-018",
+    "type": "AchievementUnlocked",
+    "achievementId": "achievement-f6-oh-shit-a-country-boss",
+    "position": {
+      "floor": 6,
+      "book": 5
+    },
+    "summary": "Carl unlocks Oh Shit! A Country Boss! during the Butcher's Masquerade for seeing Queen Imogen.",
+    "evidence": [
+      {
+        "sourceId": "src-fandom-sixth-floor-f6",
+        "confidence": "corroborated",
+        "locator": {
+          "book": 5
+        }
+      },
+      {
+        "sourceId": "src-s-032",
+        "confidence": "corroborated",
+        "locator": {
+          "book": 5
+        }
+      }
+    ],
+    "notificationDelivery": {
+      "delivered": true,
+      "kind": "achievement",
+      "severity": "info",
+      "title": "Achievement Unlocked: Oh Shit! A Country Boss!"
+    }
+  },
+  {
+    "id": "evt-f6-f6-ach-019",
+    "type": "AchievementUnlocked",
+    "achievementId": "achievement-f6-the-scourge",
+    "position": {
+      "floor": 6,
+      "book": 5
+    },
+    "summary": "Carl unlocks The Scourge at the start of the Butcher's Masquerade and receives a Legendary Hunter Champion Box (also called Legendary Scourge Box).",
+    "evidence": [
+      {
+        "sourceId": "src-s-148",
+        "confidence": "confirmed",
+        "locator": {
+          "book": 5
+        }
+      },
+      {
+        "sourceId": "src-s-152",
+        "confidence": "confirmed",
+        "locator": {
+          "book": 5
+        }
+      }
+    ],
+    "notificationDelivery": {
+      "delivered": true,
+      "kind": "achievement",
+      "severity": "success",
+      "title": "Achievement Unlocked: The Scourge"
+    }
+  },
+  {
+    "id": "evt-f6-f6-ach-020",
+    "type": "AchievementUnlocked",
+    "achievementId": "achievement-f6-marked-for-life",
+    "position": {
+      "floor": 6,
+      "book": 5
+    },
+    "summary": "Carl unlocks Marked for Life during the Butcher's Masquerade climax and receives a Platinum Apostate Box.",
+    "evidence": [
+      {
+        "sourceId": "src-s-150",
+        "confidence": "confirmed",
+        "locator": {
+          "book": 5
+        }
+      },
+      {
+        "sourceId": "src-fandom-sixth-floor-f6",
+        "confidence": "confirmed",
+        "locator": {
+          "book": 5
+        }
+      }
+    ],
+    "notificationDelivery": {
+      "delivered": true,
+      "kind": "achievement",
+      "severity": "warning",
+      "title": "Achievement Unlocked: Marked for Life"
+    }
+  },
+  {
+    "id": "evt-f6-f6-ach-021",
+    "type": "AchievementUnlocked",
+    "achievementId": "achievement-f6-apex-predator",
+    "position": {
+      "floor": 6,
+      "book": 5
+    },
+    "summary": "Carl unlocks Apex Predator during the Butcher's Masquerade climax and receives a Celestial Predator Box.",
+    "evidence": [
+      {
+        "sourceId": "src-s-145",
+        "confidence": "confirmed",
+        "locator": {
+          "book": 5
+        }
+      },
+      {
+        "sourceId": "src-fandom-sixth-floor-f6",
+        "confidence": "confirmed",
+        "locator": {
+          "book": 5
+        }
+      }
+    ],
+    "notificationDelivery": {
+      "delivered": true,
+      "kind": "achievement",
+      "severity": "success",
+      "title": "Achievement Unlocked: Apex Predator"
+    }
+  },
+  {
+    "id": "evt-f6-f6-ach-022",
+    "type": "AchievementUnlocked",
+    "achievementId": "achievement-f6-menage-a-quatro",
+    "position": {
+      "floor": 6,
+      "book": 5
+    },
+    "summary": "Carl unlocks Ménage à Quatro during the Butcher's Masquerade climax and receives a Platinum Orgy Guy Box.",
+    "evidence": [
+      {
+        "sourceId": "src-s-143",
+        "confidence": "confirmed",
+        "locator": {
+          "book": 5
+        }
+      },
+      {
+        "sourceId": "src-fandom-sixth-floor-f6",
+        "confidence": "confirmed",
+        "locator": {
+          "book": 5
+        }
+      }
+    ],
+    "notificationDelivery": {
+      "delivered": true,
+      "kind": "achievement",
+      "severity": "success",
+      "title": "Achievement Unlocked: Ménage à Quatro"
+    }
+  },
+  {
+    "id": "evt-f6-f6-qst-006",
+    "type": "QuestUpdated",
+    "questId": "quest-the-vengeance-of-the-daughter-part-two-of-two",
+    "title": "The Vengeance of the Daughter — Part Two of Two",
+    "urgency": "COMPLETED",
+    "status": "completed",
+    "rewards": "High Elf Castle loot unlocked and Carl-only Quest Box (exact box tier unstated)",
+    "position": {
+      "floor": 6,
+      "book": 5
+    },
+    "summary": "Carl completes The Vengeance of the Daughter — Part Two of Two during the Butcher's Masquerade climax.",
+    "evidence": [
+      {
+        "sourceId": "src-s-051",
+        "confidence": "confirmed",
+        "locator": {
+          "book": 5
+        }
+      },
+      {
+        "sourceId": "src-s-002",
+        "confidence": "confirmed",
+        "locator": {
+          "book": 5
+        }
+      }
+    ],
+    "notificationDelivery": {
+      "delivered": true,
+      "kind": "quest",
+      "severity": "success",
+      "title": "Quest Completed: The Vengeance of the Daughter — Part Two of Two"
+    }
+  },
+  {
+    "id": "evt-f6-f6-qst-007",
+    "type": "QuestUpdated",
+    "questId": "quest-the-creeping-apocalypse",
+    "title": "The Creeping Apocalypse",
+    "urgency": "URGENT",
+    "status": "active",
+    "rewards": "+5 random stat per Creeper killed, +5 levels per 5 killed, top-killer prize",
+    "position": {
+      "floor": 6,
+      "book": 5
+    },
+    "summary": "Mandatory World Quest The Creeping Apocalypse is issued to all Floor 6 crawlers and Hunters at dawn.",
+    "evidence": [
+      {
+        "sourceId": "src-fandom-creeping-quest-f6",
+        "confidence": "confirmed",
+        "locator": {
+          "book": 5
+        }
+      },
+      {
+        "sourceId": "src-fandom-sixth-floor-f6",
+        "confidence": "confirmed",
+        "locator": {
+          "book": 5
+        }
+      }
+    ],
+    "notificationDelivery": {
+      "delivered": true,
+      "kind": "quest",
+      "severity": "warning",
+      "title": "Quest Started: The Creeping Apocalypse"
+    }
+  },
+  {
+    "id": "evt-f6-f6-qst-008",
+    "type": "QuestUpdated",
+    "questId": "quest-the-creeping-apocalypse",
+    "title": "The Creeping Apocalypse",
+    "urgency": "URGENT",
+    "status": "failed",
+    "rewards": "penalty:retroactive 10-hour Blood Bars on safe rooms and lethal Gehenna Bramble vines spreading across Floor 6",
+    "position": {
+      "floor": 6,
+      "book": 5
+    },
+    "summary": "Floor 6 crawlers and Hunters fail The Creeping Apocalypse at sunset with two Odious Creepers surviving, activating Blood Bars and Gehenna Bramble.",
+    "evidence": [
+      {
+        "sourceId": "src-fandom-creeping-quest-f6",
+        "confidence": "confirmed",
+        "locator": {
+          "book": 5
+        }
+      },
+      {
+        "sourceId": "src-fandom-sixth-floor-f6",
+        "confidence": "confirmed",
+        "locator": {
+          "book": 5
+        }
+      }
+    ],
+    "notificationDelivery": {
+      "delivered": true,
+      "kind": "quest",
+      "severity": "critical",
+      "title": "Quest Failed: The Creeping Apocalypse"
+    }
+  },
+  {
+    "id": "evt-f6-f6-qst-009",
+    "type": "QuestUpdated",
+    "questId": "quest-find-out-who-killed-my-son",
+    "title": "Find Out Who Killed My Son",
+    "urgency": "URGENT",
+    "status": "active",
+    "position": {
+      "floor": 6,
+      "book": 5
+    },
+    "summary": "Carl's Floor 5 Deity Quest Find Out Who Killed My Son receives Update 1 post-Masquerade directing him to obtain Memorial Crystal: Apito.",
+    "evidence": [
+      {
+        "sourceId": "src-s-118",
+        "confidence": "confirmed",
+        "locator": {
+          "book": 5
+        }
+      }
+    ],
+    "notificationDelivery": {
+      "delivered": true,
+      "kind": "quest",
+      "severity": "info",
+      "title": "Quest Updated: Find Out Who Killed My Son"
+    }
+  },
+  {
+    "id": "evt-f6-f6-ttl-002",
+    "type": "NarrativeEvent",
+    "kind": "other",
+    "position": {
+      "floor": 6,
+      "book": 5
+    },
+    "summary": "Katia Grim is forced into the Blood Sultanate line of succession at the Butcher's Masquerade climax when Eva's dying act equips the Enchanted Crown of the Sepsis Whore onto Katia.",
+    "evidence": [
+      {
+        "sourceId": "src-fandom-katia-p355-f6",
+        "confidence": "confirmed",
+        "locator": {
+          "book": 5
+        }
+      },
+      {
+        "sourceId": "src-fandom-crown-p355-f6",
+        "confidence": "confirmed",
+        "locator": {
+          "book": 5
+        }
+      },
+      {
+        "sourceId": "src-fandom-eva-p355-f6",
+        "confidence": "confirmed",
+        "locator": {
+          "book": 5
+        }
+      },
+      {
+        "sourceId": "src-s-157",
+        "confidence": "confirmed",
+        "locator": {
+          "book": 5
+        }
+      }
+    ]
+  },
+  {
+    "id": "evt-f6-f6-ttl-003",
+    "type": "NarrativeEvent",
+    "kind": "other",
+    "position": {
+      "floor": 6,
+      "book": 5
+    },
+    "summary": "Carl carries the Enemy of the Church (Diwata) / Marked for Death deity hostility flag on Floor 6.",
+    "evidence": [
+      {
+        "sourceId": "src-fandom-carl",
+        "confidence": "corroborated",
+        "locator": {
+          "book": 5
+        }
+      },
+      {
+        "sourceId": "src-s-150",
+        "confidence": "corroborated",
+        "locator": {
+          "book": 5
+        }
+      }
+    ],
+    "notificationDelivery": {
+      "delivered": true,
+      "kind": "progression",
+      "severity": "warning",
+      "title": "Enemy of the Church (Diwata) / Marked for Death"
+    }
   },
   {
     "id": "evt-f6-descended",

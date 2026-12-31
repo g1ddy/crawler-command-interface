@@ -515,5 +515,662 @@
         "description": "Fan Boxes"
       }
     ]
+  },
+  {
+    "id": "achievement-f4-they-like-me-they-really-like-me",
+    "title": "They like me! They really like me!",
+    "recipient": "carl",
+    "description": "Carl unlocks They like me! They really like me! and receives a Platinum Fan Box on Floor 4 (trigger floor disputed between Floor 3 and Floor 4).",
+    "reward": [
+      {
+        "kind": "box",
+        "boxType": "fan",
+        "rarity": "platinum",
+        "description": "Platinum Fan Box (Platinum, 1x; voting enabled, 30-hour unlock)"
+      }
+    ]
+  },
+  {
+    "id": "achievement-f4-they-like-me-they-really-like-me-donut",
+    "title": "They like me! They really like me!",
+    "recipient": "donut",
+    "description": "Princess Donut also receives They like me! They really like me! and a Fan Box in Book 3, Chapter 2.",
+    "reward": [
+      {
+        "kind": "box",
+        "boxType": "fan",
+        "rarity": "platinum",
+        "description": "Platinum Fan Box (Platinum, 1x)"
+      }
+    ]
+  },
+  {
+    "id": "achievement-f4-i-m-on-a-train",
+    "title": "I'm on a train",
+    "recipient": "carl",
+    "description": "Carl unlocks I'm on a train on Floor 4 in Book 3, Chapter 1 and receives a Train Conductor's Souvenir Hat.",
+    "reward": [
+      {
+        "kind": "other",
+        "description": "Train Conductor's Souvenir Hat (item, no Reward Box)"
+      }
+    ]
+  },
+  {
+    "id": "achievement-f4-welcome-to-the-neighborhood",
+    "title": "Welcome to the Neighborhood!",
+    "recipient": "party",
+    "description": "The Royal Court unlocks Welcome to the Neighborhood! upon purchasing a Personal Space on Floor 4.",
+    "reward": []
+  },
+  {
+    "id": "achievement-f4-well-rested",
+    "title": "Well-Rested!",
+    "recipient": "carl",
+    "description": "Carl unlocks Well-Rested! in Book 3, Chapter 3 by using a well-rested bed.",
+    "reward": [
+      {
+        "kind": "other",
+        "description": "Good Rest Buff (no Reward Box)"
+      }
+    ]
+  },
+  {
+    "id": "achievement-f4-martha-stewart",
+    "title": "Martha Stewart",
+    "recipient": "carl",
+    "description": "Carl unlocks Martha Stewart in Book 3, Chapter 4 and receives a Bronze Crafter's Box.",
+    "reward": [
+      {
+        "kind": "box",
+        "boxType": "crafter-s",
+        "rarity": "bronze",
+        "description": "Bronze Crafter's Box (Bronze, 1x)"
+      }
+    ]
+  },
+  {
+    "id": "achievement-f4-locomotive-breath",
+    "title": "Locomotive Breath",
+    "recipient": "carl",
+    "description": "Carl unlocks Locomotive Breath in Book 3, Chapter 11 and receives a Gold Engineering Box.",
+    "reward": [
+      {
+        "kind": "box",
+        "boxType": "engineering",
+        "rarity": "gold",
+        "description": "Gold Engineering Box (Gold, 1x)"
+      }
+    ]
+  },
+  {
+    "id": "achievement-f4-kept-a-rollin",
+    "title": "Kept A Rollin'",
+    "recipient": "carl",
+    "description": "Carl unlocks Kept A Rollin' on Floor 4 for driving a train, receiving no Reward Box.",
+    "reward": []
+  },
+  {
+    "id": "achievement-f4-three-cheers-for-slaughter",
+    "title": "Three Cheers for Slaughter",
+    "recipient": "carl",
+    "description": "Carl unlocks Three Cheers for Slaughter in Book 3, Chapter 14 and receives a Platinum Big Daddy Box.",
+    "reward": [
+      {
+        "kind": "box",
+        "boxType": "big-daddy",
+        "rarity": "platinum",
+        "description": "Platinum Big Daddy Box (Platinum, 1x)"
+      }
+    ]
+  },
+  {
+    "id": "achievement-f4-mentally-unstable-clothing-hoarder",
+    "title": "Mentally Unstable Clothing Hoarder",
+    "recipient": "carl",
+    "description": "Carl unlocks Mentally Unstable Clothing Hoarder on Floor 4 for possessing over 500 of the same piece of clothing.",
+    "reward": []
+  },
+  {
+    "id": "achievement-f4-let-there-be-chaos",
+    "title": "Let There Be Chaos",
+    "recipient": "carl",
+    "description": "Carl unlocks Let There Be Chaos during the Floor 4 climax for summoning the deity Grull (opened in Book 4, Chapter 2).",
+    "reward": []
+  },
+  {
+    "id": "achievement-f4-divine-epiphany",
+    "title": "Divine Epiphany",
+    "recipient": "carl",
+    "description": "Carl unlocks Divine Epiphany during the Floor 4 climax for seeing Grull, granting the option to worship Grull.",
+    "reward": [
+      {
+        "kind": "other",
+        "description": "option to worship Grull (no Reward Box)"
+      }
+    ]
+  },
+  {
+    "id": "achievement-f4-indomitable",
+    "title": "Indomitable",
+    "recipient": "carl",
+    "description": "Carl unlocks Indomitable during the Floor 4 climax and receives a Legendary Deity's Box.",
+    "reward": [
+      {
+        "kind": "box",
+        "boxType": "deity-s",
+        "rarity": "legendary",
+        "description": "Legendary Deity's Box (Legendary, 1x)"
+      }
+    ]
+  },
+  {
+    "id": "achievement-f4-smushed-for-daddy",
+    "title": "Smushed for Daddy",
+    "recipient": "carl",
+    "description": "Carl unlocks Smushed for Daddy during the Floor 4 climax and receives a Platinum Spicy Box.",
+    "reward": [
+      {
+        "kind": "box",
+        "boxType": "spicy",
+        "rarity": "platinum",
+        "description": "Platinum Spicy Box (Platinum, 1x; yields Enchanted Toe Ring of the Leprous Bandit)"
+      }
+    ]
+  },
+  {
+    "id": "achievement-f4-hail-mary",
+    "title": "Hail Mary",
+    "recipient": "carl",
+    "description": "Carl unlocks Hail Mary during the Floor 4 climax and receives a Gold Sniper's Box.",
+    "reward": [
+      {
+        "kind": "box",
+        "boxType": "sniper-s",
+        "rarity": "gold",
+        "description": "Gold Sniper's Box (Gold, 1x)"
+      }
+    ]
+  },
+  {
+    "id": "achievement-f4-extinction-event",
+    "title": "Extinction Event",
+    "recipient": "carl",
+    "description": "Carl unlocks Extinction Event during the Floor 4 climax and receives a Platinum Asshole's Box.",
+    "reward": [
+      {
+        "kind": "box",
+        "boxType": "asshole-s",
+        "rarity": "platinum",
+        "description": "Platinum Asshole's Box (Platinum, 1x)"
+      }
+    ]
+  },
+  {
+    "id": "achievement-f5-the-quarry-sees-another-spring",
+    "title": "The Quarry Sees Another Spring",
+    "recipient": "carl",
+    "description": "Carl unlocks The Quarry Sees Another Spring upon entering Floor 5 while ranked Top 10, receiving a Gold Venison Box and a permanent x2 bounty modifier.",
+    "reward": [
+      {
+        "kind": "box",
+        "boxType": "venison",
+        "rarity": "gold",
+        "description": "Gold Venison Box (Gold, 1x; contains money) and permanent (x2) bounty modifier"
+      }
+    ]
+  },
+  {
+    "id": "achievement-f5-total-utter-failure",
+    "title": "Total, Utter Failure",
+    "recipient": "carl",
+    "description": "Carl unlocks Total, Utter Failure in Book 4, Chapter 6 after failing Free Wynne from His Bondage in under five minutes.",
+    "reward": []
+  },
+  {
+    "id": "achievement-f5-cannonball",
+    "title": "Cannonball!",
+    "recipient": "carl",
+    "description": "Carl unlocks Cannonball! on Floor 5 and receives a Silver Skydiver's Box.",
+    "reward": [
+      {
+        "kind": "box",
+        "boxType": "skydiver-s",
+        "rarity": "silver",
+        "description": "Silver Skydiver's Box (Silver, 1x)"
+      }
+    ]
+  },
+  {
+    "id": "achievement-f5-you-re-the-reason-why-daddy-drinks",
+    "title": "You're the Reason Why Daddy Drinks!",
+    "recipient": "carl",
+    "description": "Carl unlocks You're the Reason Why Daddy Drinks! in Book 4, Chapter 13 and receives a Gold Makeup Sex is the Best Sex Box.",
+    "reward": [
+      {
+        "kind": "box",
+        "boxType": "makeup-sex-is-the-best-sex",
+        "rarity": "gold",
+        "description": "Gold Makeup Sex is the Best Sex Box (Gold, 1x)"
+      }
+    ]
+  },
+  {
+    "id": "achievement-f5-wild-goose-chase",
+    "title": "Wild Goose Chase!",
+    "recipient": "carl",
+    "description": "Carl unlocks Wild Goose Chase! on Floor 5 for mistaking lemonade for an important potion.",
+    "reward": []
+  },
+  {
+    "id": "achievement-f5-milquetoast",
+    "title": "Milquetoast",
+    "recipient": "carl",
+    "description": "Carl unlocks Milquetoast on Floor 5 and receives a Silver Pacifist's Box.",
+    "reward": [
+      {
+        "kind": "box",
+        "boxType": "pacifist-s",
+        "rarity": "silver",
+        "description": "Silver Pacifist's Box (Silver, 1x)"
+      }
+    ]
+  },
+  {
+    "id": "achievement-f5-i-was-in-the-pool",
+    "title": "I was in the Pool!",
+    "recipient": "carl",
+    "description": "Carl unlocks I was in the Pool! on Floor 5 and receives a Bronze I'm Wet Box.",
+    "reward": [
+      {
+        "kind": "box",
+        "boxType": "i-m-wet",
+        "rarity": "bronze",
+        "description": "Bronze I'm Wet Box (Bronze, 1x)"
+      }
+    ]
+  },
+  {
+    "id": "achievement-f5-who-let-the-gods-out",
+    "title": "Who Let the Gods Out?",
+    "recipient": "carl",
+    "description": "Carl unlocks Who Let the Gods Out? on Floor 5 for allowing a feral god to enter the current realm (exact chapter disputed between Ch. 24 and Ch. 27).",
+    "reward": []
+  },
+  {
+    "id": "achievement-f5-rock-bottom",
+    "title": "Rock Bottom",
+    "recipient": "carl",
+    "description": "Carl unlocks Rock Bottom on Floor 5 and receives a Gold I'm Wet Box.",
+    "reward": [
+      {
+        "kind": "box",
+        "boxType": "i-m-wet",
+        "rarity": "gold",
+        "description": "Gold I'm Wet Box (Gold, 1x)"
+      }
+    ]
+  },
+  {
+    "id": "achievement-f5-fight-the-power-x7",
+    "title": "Fight the Power! (x7)",
+    "recipient": "carl",
+    "description": "Carl unlocks Fight the Power! seven times simultaneously in Book 4, Chapter 28 and receives seven Silver Summary Judgement Boxes.",
+    "reward": [
+      {
+        "kind": "box",
+        "boxType": "summary-judgement",
+        "rarity": "silver",
+        "amount": 7,
+        "description": "Silver Summary Judgement Box (Silver, 7x)"
+      }
+    ]
+  },
+  {
+    "id": "achievement-f5-janet-jackson-s-nipple",
+    "title": "Janet Jackson's Nipple",
+    "recipient": "carl",
+    "description": "Carl unlocks Janet Jackson's Nipple on Floor 5 and receives a Platinum Fan Box.",
+    "reward": [
+      {
+        "kind": "box",
+        "boxType": "fan",
+        "rarity": "platinum",
+        "description": "Platinum Fan Box (Platinum, 1x)"
+      }
+    ]
+  },
+  {
+    "id": "achievement-f5-soft-vore",
+    "title": "Soft Vore",
+    "recipient": "carl",
+    "description": "Carl unlocks Soft Vore on Floor 5 and receives a Platinum Spicy Box.",
+    "reward": [
+      {
+        "kind": "box",
+        "boxType": "spicy",
+        "rarity": "platinum",
+        "description": "Platinum Spicy Box (Platinum, 1x)"
+      }
+    ]
+  },
+  {
+    "id": "achievement-f5-flex-in-the-city",
+    "title": "Flex in the City",
+    "recipient": "carl",
+    "description": "Carl unlocks Flex in the City on Floor 5 for killing a City Boss with five or fewer crawlers.",
+    "reward": []
+  },
+  {
+    "id": "achievement-f5-man-of-god",
+    "title": "Man of God",
+    "recipient": "carl",
+    "description": "Carl unlocks Man of God on Floor 5 for choosing to worship Emberus.",
+    "reward": []
+  },
+  {
+    "id": "achievement-f5-disarming-personality",
+    "title": "Disarming Personality",
+    "recipient": "carl",
+    "description": "Carl unlocks Disarming Personality on Floor 5 and receives a Silver Savage Box.",
+    "reward": [
+      {
+        "kind": "box",
+        "boxType": "savage",
+        "rarity": "silver",
+        "description": "Silver Savage Box (Silver, 1x)"
+      }
+    ]
+  },
+  {
+    "id": "achievement-f6-i-wanna-go-home",
+    "title": "I Wanna Go Home!",
+    "recipient": "carl",
+    "description": "Carl unlocks I Wanna Go Home! on Floor 6 for teleporting to a stairwell station within the first 30 hours.",
+    "reward": []
+  },
+  {
+    "id": "achievement-f6-you-crossed-a-line-you-didn-t-even-know-was-ther",
+    "title": "You Crossed a Line You Didn't Even Know Was There",
+    "recipient": "carl",
+    "description": "Carl unlocks You Crossed a Line You Didn't Even Know Was There on Floor 6 and receives a Gold Junkie's Box.",
+    "reward": [
+      {
+        "kind": "box",
+        "boxType": "junkie-s",
+        "rarity": "gold",
+        "description": "Gold Junkie's Box (Gold, 1x)"
+      }
+    ]
+  },
+  {
+    "id": "achievement-f6-the-hand-that-claws-the-master-x35",
+    "title": "The Hand that Claws the Master (x35)",
+    "recipient": "carl",
+    "description": "Carl triggers The Hand that Claws the Master 35 times on Floor 6, receiving 34 Gold Hunter-Killer Boxes.",
+    "reward": [
+      {
+        "kind": "box",
+        "boxType": "hunter-killer",
+        "rarity": "gold",
+        "amount": 34,
+        "description": "Gold Hunter-Killer Box (Gold, 34x; Hunter-Killer Boxes awarded only on Floor 6)"
+      }
+    ]
+  },
+  {
+    "id": "achievement-f6-mass-casualty-event",
+    "title": "Mass Casualty Event",
+    "recipient": "carl",
+    "description": "Carl unlocks Mass Casualty Event on Floor 6 and receives a Platinum Asshole's Box.",
+    "reward": [
+      {
+        "kind": "box",
+        "boxType": "asshole-s",
+        "rarity": "platinum",
+        "description": "Platinum Asshole's Box (Platinum, 1x)"
+      }
+    ]
+  },
+  {
+    "id": "achievement-f6-insurgent",
+    "title": "Insurgent",
+    "recipient": "carl",
+    "description": "Carl unlocks Insurgent on Floor 6 and receives a Gold Trapmaster Box.",
+    "reward": [
+      {
+        "kind": "box",
+        "boxType": "trapmaster",
+        "rarity": "gold",
+        "description": "Gold Trapmaster Box (Gold, 1x)"
+      }
+    ]
+  },
+  {
+    "id": "achievement-f6-double-billed",
+    "title": "Double-Billed",
+    "recipient": "carl",
+    "description": "Carl unlocks Double-Billed on Floor 6 and receives a Platinum Fan Box.",
+    "reward": [
+      {
+        "kind": "box",
+        "boxType": "fan",
+        "rarity": "platinum",
+        "description": "Platinum Fan Box (Platinum, 1x)"
+      }
+    ]
+  },
+  {
+    "id": "achievement-f6-premature-questjaculation",
+    "title": "Premature Questjaculation",
+    "recipient": "carl",
+    "description": "Carl unlocks Premature Questjaculation on Floor 6 for beating a quest before it starts.",
+    "reward": []
+  },
+  {
+    "id": "achievement-f6-uprooted",
+    "title": "Uprooted",
+    "recipient": "carl",
+    "description": "Carl unlocks Uprooted on Floor 6 for causing a rooted-in-place boss to move and then killing it.",
+    "reward": []
+  },
+  {
+    "id": "achievement-f6-bisected",
+    "title": "Bisected",
+    "recipient": "carl",
+    "description": "Carl unlocks Bisected on Floor 6 upon teleporting into a door returning from CrawlCon and receives a Silver Lucky Bastard Box.",
+    "reward": [
+      {
+        "kind": "box",
+        "boxType": "lucky-bastard",
+        "rarity": "silver",
+        "description": "Silver Lucky Bastard Box (Silver, 1x)"
+      }
+    ]
+  },
+  {
+    "id": "achievement-f6-desecrated",
+    "title": "Desecrated",
+    "recipient": "carl",
+    "description": "Carl unlocks Desecrated on Floor 6 for finding a desecrated temple.",
+    "reward": []
+  },
+  {
+    "id": "achievement-f6-temple-defiler",
+    "title": "Temple Defiler",
+    "recipient": "carl",
+    "description": "Carl unlocks Temple Defiler on Floor 6 and receives a Gold Apostate Box.",
+    "reward": [
+      {
+        "kind": "box",
+        "boxType": "apostate",
+        "rarity": "gold",
+        "description": "Gold Apostate Box (Gold, 1x)"
+      }
+    ]
+  },
+  {
+    "id": "achievement-f6-that-s-not-how-you-use-arrows-dumbass",
+    "title": "That's not how you use arrows, dumbass",
+    "recipient": "carl",
+    "description": "Carl unlocks That's not how you use arrows, dumbass on Floor 6 and receives a Gold Ranged Weapon Box.",
+    "reward": [
+      {
+        "kind": "box",
+        "boxType": "ranged-weapon",
+        "rarity": "gold",
+        "description": "Gold Ranged Weapon Box (Gold, 1x)"
+      }
+    ]
+  },
+  {
+    "id": "achievement-f6-it-itches-when-i-pee",
+    "title": "It itches when I pee!",
+    "recipient": "carl",
+    "description": "Carl unlocks It itches when I pee! on Floor 6 and receives a Bronze Condom.",
+    "reward": [
+      {
+        "kind": "other",
+        "description": "Bronze Condom (item or box tier unconfirmed)"
+      }
+    ]
+  },
+  {
+    "id": "achievement-f6-this-little-piggy-made-a-boom-boom",
+    "title": "This Little Piggy Made a Boom Boom!",
+    "recipient": "carl",
+    "description": "Carl unlocks This Little Piggy Made a Boom Boom! on Floor 6 and receives a Gold Spicy Box.",
+    "reward": [
+      {
+        "kind": "box",
+        "boxType": "spicy",
+        "rarity": "gold",
+        "description": "Gold Spicy Box (Gold, 1x)"
+      }
+    ]
+  },
+  {
+    "id": "achievement-f6-what-big-muscles-you-have",
+    "title": "What Big Muscles You Have!",
+    "recipient": "carl",
+    "description": "Carl unlocks What Big Muscles You Have! on Floor 6 for raising base Strength over 100, gaining the Swole Upgrade Benefit.",
+    "reward": [
+      {
+        "kind": "other",
+        "description": "Swole Upgrade Benefit (no Reward Box)"
+      }
+    ]
+  },
+  {
+    "id": "achievement-f6-b-sieging",
+    "title": "B'sieging",
+    "recipient": "carl",
+    "description": "Carl unlocks B'sieging on Floor 6 and receives a Silver Siege Master Box.",
+    "reward": [
+      {
+        "kind": "box",
+        "boxType": "siege-master",
+        "rarity": "silver",
+        "description": "Silver Siege Master Box (Silver, 1x)"
+      }
+    ]
+  },
+  {
+    "id": "achievement-f6-sex-pervert",
+    "title": "Sex Pervert",
+    "recipient": "carl",
+    "description": "Carl unlocks Sex Pervert on Floor 6 for putting on the Enchanted Nipple Ring of the Defiler, receiving no Reward Box.",
+    "reward": []
+  },
+  {
+    "id": "achievement-f6-oh-shit-a-country-boss",
+    "title": "Oh Shit! A Country Boss!",
+    "recipient": "carl",
+    "description": "Carl unlocks Oh Shit! A Country Boss! during the Butcher's Masquerade for seeing Queen Imogen.",
+    "reward": []
+  },
+  {
+    "id": "achievement-f6-the-scourge",
+    "title": "The Scourge",
+    "recipient": "carl",
+    "description": "Carl unlocks The Scourge at the start of the Butcher's Masquerade and receives a Legendary Hunter Champion Box (also called Legendary Scourge Box).",
+    "reward": [
+      {
+        "kind": "box",
+        "boxType": "hunter-champion",
+        "rarity": "legendary",
+        "description": "Legendary Hunter Champion Box (Legendary, 1x; later referred to as Legendary Scourge Box when opened)"
+      }
+    ]
+  },
+  {
+    "id": "achievement-f6-marked-for-life",
+    "title": "Marked for Life",
+    "recipient": "carl",
+    "description": "Carl unlocks Marked for Life during the Butcher's Masquerade climax and receives a Platinum Apostate Box.",
+    "reward": [
+      {
+        "kind": "box",
+        "boxType": "apostate",
+        "rarity": "platinum",
+        "description": "Platinum Apostate Box (Platinum, 1x)"
+      }
+    ]
+  },
+  {
+    "id": "achievement-f6-apex-predator",
+    "title": "Apex Predator",
+    "recipient": "carl",
+    "description": "Carl unlocks Apex Predator during the Butcher's Masquerade climax and receives a Celestial Predator Box.",
+    "reward": [
+      {
+        "kind": "box",
+        "boxType": "predator",
+        "rarity": "celestial",
+        "description": "Celestial Predator Box (Celestial, 1x; contents excluded per Floor 7 upper cap)"
+      }
+    ]
+  },
+  {
+    "id": "achievement-f6-menage-a-quatro",
+    "title": "Ménage à Quatro",
+    "recipient": "carl",
+    "description": "Carl unlocks Ménage à Quatro during the Butcher's Masquerade climax and receives a Platinum Orgy Guy Box.",
+    "reward": [
+      {
+        "kind": "box",
+        "boxType": "orgy-guy",
+        "rarity": "platinum",
+        "description": "Platinum Orgy Guy Box (Platinum, 1x; AI text also notes a separate Boss Box)"
+      }
+    ]
+  },
+  {
+    "id": "achievement-f7-fuck-this-floor",
+    "title": "Fuck This Floor",
+    "recipient": "party",
+    "description": "Carl, Donut, Katia, and all surviving Floor 7 crawlers unlock Fuck This Floor and each receives a Platinum Here's-Some-Good-Shit-Because-You're-Gonna-Need-It-Box.",
+    "reward": [
+      {
+        "kind": "box",
+        "boxType": "here-s-some-good-shit-because-you-re-gonna-need-",
+        "rarity": "platinum",
+        "description": "Platinum Here's-Some-Good-Shit-Because-You're-Gonna-Need-It-Box (Platinum, 1x per recipient; contents excluded per Floor 7 upper cap)"
+      }
+    ]
+  },
+  {
+    "id": "achievement-f7-pacifist",
+    "title": "Pacifist",
+    "recipient": "party",
+    "description": "Carl, Donut, Katia, and all surviving Floor 7 crawlers unlock Pacifist and each receives a Gold Pacifist's Box.",
+    "reward": [
+      {
+        "kind": "box",
+        "boxType": "pacifist-s",
+        "rarity": "gold",
+        "description": "Gold Pacifist's Box (Gold, 1x per recipient)"
+      }
+    ]
   }
 ]

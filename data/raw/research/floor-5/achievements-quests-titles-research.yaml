@@ -1,0 +1,786 @@
+schemaVersion: crawler-research/v1
+storyId: dcc
+floor: 5
+sources:
+  - id: src-s-002
+    kind: wiki
+    trust: corroborating
+    title: Quest | Dungeon Crawler Carl Wiki
+    url: https://dungeon-crawler-carl.fandom.com/wiki/Quest
+  - id: src-s-005
+    kind: wiki
+    trust: corroborating
+    title: Fifth Floor | Dungeon Crawler Carl Wiki
+    url: https://dungeon-crawler-carl.fandom.com/wiki/Fifth_Floor
+  - id: src-s-014
+    kind: wiki
+    trust: corroborating
+    title: Carl | Dungeon Crawler Carl Wiki
+    url: https://dungeon-crawler-carl.fandom.com/wiki/Carl
+  - id: src-s-030
+    kind: wiki
+    trust: corroborating
+    title: Category:Floor 5 | Dungeon Crawler Carl Wiki
+    url: https://dungeon-crawler-carl.fandom.com/wiki/Category:Floor_5
+  - id: src-s-042
+    kind: wiki
+    trust: corroborating
+    title: Book 4 Chapter Summaries | Dungeon Crawler Carl Wiki
+    url: https://dungeon-crawler-carl.fandom.com/wiki/Book_4_Chapter_Summaries
+  - id: src-s-052
+    kind: wiki
+    trust: corroborating
+    title: Gate of the Feral Gods Quest | Dungeon Crawler Carl Wiki
+    url: https://dungeon-crawler-carl.fandom.com/wiki/Gate_of_the_Feral_Gods_Quest
+  - id: src-s-056
+    kind: wiki
+    trust: corroborating
+    title: Achievement | Dungeon Crawler Carl Wiki
+    url: https://dungeon-crawler-carl.fandom.com/wiki/Achievement
+  - id: src-s-097
+    kind: wiki
+    trust: corroborating
+    title: Squeeze Out the Juice Box | Dungeon Crawler Carl Wiki
+    url: https://dungeon-crawler-carl.fandom.com/wiki/Squeeze_out_the_Juice_Box_Quest
+  - id: src-s-099
+    kind: wiki
+    trust: corroborating
+    title: Stay Out of City Hall Quest | Dungeon Crawler Carl Wiki
+    url: https://dungeon-crawler-carl.fandom.com/wiki/Stay_Out_of_City_Hall_Quest
+  - id: src-s-100
+    kind: wiki
+    trust: corroborating
+    title: Free Wynne from His Bondage | Dungeon Crawler Carl Wiki
+    url: https://dungeon-crawler-carl.fandom.com/wiki/Free_Wynne_from_His_Bondage_Quest
+  - id: src-s-102
+    kind: wiki
+    trust: corroborating
+    title: Juice Box | Dungeon Crawler Carl Wiki
+    url: https://dungeon-crawler-carl.fandom.com/wiki/Juice_Box
+  - id: src-s-103
+    kind: wiki
+    trust: corroborating
+    title: Wynne | Dungeon Crawler Carl Wiki
+    url: https://dungeon-crawler-carl.fandom.com/wiki/Wynne
+  - id: src-s-107
+    kind: wiki
+    trust: corroborating
+    title: Where the Red God Glows Quest | Dungeon Crawler Carl Wiki
+    url: https://dungeon-crawler-carl.fandom.com/wiki/Where_the_Red_God_Glows_Quest
+  - id: src-s-108
+    kind: wiki
+    trust: corroborating
+    title: Dumber of the Flunkies Quest | Dungeon Crawler Carl Wiki
+    url: https://dungeon-crawler-carl.fandom.com/wiki/Dumber_of_the_Flunkies_Quest
+  - id: src-s-109
+    kind: wiki
+    trust: corroborating
+    title: Kill Hellik Quest | Dungeon Crawler Carl Wiki
+    url: https://dungeon-crawler-carl.fandom.com/wiki/Kill_Hellik_Quest
+  - id: src-s-110
+    kind: wiki
+    trust: corroborating
+    title: Orthrus | Dungeon Crawler Carl Wiki
+    url: https://dungeon-crawler-carl.fandom.com/wiki/Orthrus
+  - id: src-s-118
+    kind: wiki
+    trust: corroborating
+    title: Find Out Who Killed My Son Quest | Dungeon Crawler Carl Wiki
+    url: https://dungeon-crawler-carl.fandom.com/wiki/Find_Out_Who_Killed_My_Son_Quest
+  - id: src-s-119
+    kind: wiki
+    trust: corroborating
+    title: Get Orthrus Quest | Dungeon Crawler Carl Wiki
+    url: https://dungeon-crawler-carl.fandom.com/wiki/Get_Orthrus_Quest
+  - id: src-s-127
+    kind: wiki
+    trust: corroborating
+    title: Hellik | Dungeon Crawler Carl Wiki
+    url: https://dungeon-crawler-carl.fandom.com/wiki/Hellik
+  - id: src-s-138
+    kind: wiki
+    trust: corroborating
+    title: Quarry Sees Another Spring Achievement | Dungeon Crawler Carl Wiki
+    url: https://dungeon-crawler-carl.fandom.com/wiki/Quarry_Sees_Another_Spring_Achievement
+claims:
+  - id: F5-ACH-001
+    domain: achievement
+    kind: event
+    claim:
+      summary: Carl unlocks The Quarry Sees Another Spring upon entering Floor 5 while ranked Top 10, receiving a Gold Venison Box and a permanent x2 bounty modifier.
+      detail: "concept: achievement-unlock | subject: The Quarry Sees Another Spring | owner: carl | witness: party | triggeredBy: floor-rule:entering a stairwell while listed in the current Top 10 | grantsReward: Gold Venison Box (Gold, 1x; contains money) and permanent (x2) bounty modifier | book: 4 | chapter: unstated | delivery: delivered-hud-notice | kind: achievement | severity: success | Triggered in Book 4, Chapters 1-2; verbatim AI notice sourced in Stage 1."
+    evidence:
+      - sourceId: src-s-138
+        locator:
+          book: 4
+        relationship: supports
+        confidence: confirmed
+      - sourceId: src-s-014
+        locator:
+          book: 4
+        relationship: corroborates
+        confidence: confirmed
+  - id: F5-ACH-002
+    domain: achievement
+    kind: event
+    claim:
+      summary: Carl unlocks Total, Utter Failure in Book 4, Chapter 6 after failing Free Wynne from His Bondage in under five minutes.
+      detail: "concept: achievement-unlock | subject: Total, Utter Failure | owner: carl | witness: party | triggeredBy: quest:failing Free Wynne from His Bondage less than five minutes after receiving it | grantsReward: none | book: 4 | chapter: 6 | delivery: delivered-hud-notice | kind: achievement | severity: warning | Grants no Reward Box."
+    evidence:
+      - sourceId: src-s-005
+        locator:
+          book: 4
+        relationship: supports
+        confidence: confirmed
+      - sourceId: src-s-103
+        locator:
+          book: 4
+          chapter: 6
+        relationship: corroborates
+        confidence: confirmed
+    dependencies:
+      - F5-QST-009
+    unknowns:
+      - verbatim_notice_text_unrecorded
+  - id: F5-ACH-003
+    domain: achievement
+    kind: event
+    claim:
+      summary: Crawler Low Thi unlocks CockBlock in Book 4, Chapter 6 by spearing Wynne.
+      detail: "concept: achievement-unlock | subject: CockBlock | owner: other:Low Thi | witness: carl | triggeredBy: kill:spearing Wynne in the Hump Town hall basement, causing Carl's quest to fail | grantsReward: unstated | book: 4 | chapter: 6 | delivery: non-carl-recipient | Reward box status unstated in accessible sources."
+    evidence:
+      - sourceId: src-s-103
+        locator:
+          book: 4
+          chapter: 6
+        relationship: supports
+        confidence: corroborated
+  - id: F5-ACH-004
+    domain: achievement
+    kind: event
+    claim:
+      summary: Carl unlocks Cannonball! on Floor 5 and receives a Silver Skydiver's Box.
+      detail: "concept: achievement-unlock | subject: Cannonball! | owner: carl | witness: party | triggeredBy: action:falling from a great height and surviving | grantsReward: Silver Skydiver's Box (Silver, 1x) | book: 4 | chapter: unstated | delivery: delivered-hud-notice | kind: achievement | severity: success | Occurs between Chapters 6 and 13; verbatim AI notice sourced in Stage 1."
+    evidence:
+      - sourceId: src-s-056
+        locator:
+          book: 4
+        relationship: supports
+        confidence: confirmed
+      - sourceId: src-s-005
+        locator:
+          book: 4
+        relationship: corroborates
+        confidence: confirmed
+  - id: F5-ACH-005
+    domain: achievement
+    kind: event
+    claim:
+      summary: Carl unlocks You're the Reason Why Daddy Drinks! in Book 4, Chapter 13 and receives a Gold Makeup Sex is the Best Sex Box.
+      detail: "concept: achievement-unlock | subject: You're the Reason Why Daddy Drinks! | owner: carl | witness: party | triggeredBy: action:raising the ire of the System AI and correcting the issue | grantsReward: Gold Makeup Sex is the Best Sex Box (Gold, 1x) | book: 4 | chapter: 13 | delivery: delivered-hud-notice | kind: achievement | severity: success | Verbatim AI notice sourced in Stage 1; un-obfuscated box name verified via Category:Floor_5."
+    evidence:
+      - sourceId: src-s-056
+        locator:
+          book: 4
+        relationship: supports
+        confidence: confirmed
+      - sourceId: src-s-042
+        locator:
+          book: 4
+          chapter: 13
+        relationship: corroborates
+        confidence: confirmed
+      - sourceId: src-s-030
+        locator:
+          book: 4
+        relationship: corroborates
+        confidence: confirmed
+  - id: F5-ACH-006
+    domain: achievement
+    kind: event
+    claim:
+      summary: Carl unlocks Wild Goose Chase! on Floor 5 for mistaking lemonade for an important potion.
+      detail: "concept: achievement-unlock | subject: Wild Goose Chase! | owner: carl | witness: party | triggeredBy: action:mistaking lemonade for an important potion when magic does not work | grantsReward: none | book: 4 | chapter: unstated | delivery: delivered-hud-notice | kind: achievement | severity: info | Occurs between Chapters 13 and 22; verbatim AI notice sourced in Stage 1."
+    evidence:
+      - sourceId: src-s-056
+        locator:
+          book: 4
+        relationship: supports
+        confidence: confirmed
+      - sourceId: src-s-005
+        locator:
+          book: 4
+        relationship: corroborates
+        confidence: confirmed
+  - id: F5-ACH-007
+    domain: achievement
+    kind: event
+    claim:
+      summary: Carl unlocks Milquetoast on Floor 5 and receives a Silver Pacifist's Box.
+      detail: "concept: achievement-unlock | subject: Milquetoast | owner: carl | witness: party | triggeredBy: action:winning an important boss battle without killing the boss | grantsReward: Silver Pacifist's Box (Silver, 1x) | book: 4 | chapter: unstated | delivery: delivered-hud-notice | kind: achievement | severity: success | Verbatim AI notice sourced in Stage 1."
+    evidence:
+      - sourceId: src-s-056
+        locator:
+          book: 4
+        relationship: supports
+        confidence: confirmed
+      - sourceId: src-s-005
+        locator:
+          book: 4
+        relationship: corroborates
+        confidence: confirmed
+  - id: F5-ACH-008
+    domain: achievement
+    kind: event
+    claim:
+      summary: Carl unlocks I was in the Pool! on Floor 5 and receives a Bronze I'm Wet Box.
+      detail: "concept: achievement-unlock | subject: I was in the Pool! | owner: carl | witness: donut | triggeredBy: action:spending more than 60 seconds fully submerged underwater and surviving | grantsReward: Bronze I'm Wet Box (Bronze, 1x) | book: 4 | chapter: unstated | delivery: delivered-hud-notice | kind: achievement | severity: success | Occurs in Book 4, Chapters 22-23; verbatim AI notice sourced in Stage 1."
+    evidence:
+      - sourceId: src-s-056
+        locator:
+          book: 4
+        relationship: supports
+        confidence: confirmed
+      - sourceId: src-s-005
+        locator:
+          book: 4
+        relationship: corroborates
+        confidence: confirmed
+  - id: F5-ACH-009
+    domain: achievement
+    kind: event
+    claim:
+      summary: Carl unlocks Who Let the Gods Out? on Floor 5 for allowing a feral god to enter the current realm (exact chapter disputed between Ch. 24 and Ch. 27).
+      detail: "concept: achievement-unlock | subject: Who Let the Gods Out? | owner: carl | witness: party | triggeredBy: deity:allowing a feral god to enter the current realm | grantsReward: none | book: 4 | chapter: unstated | delivery: delivered-hud-notice | kind: achievement | severity: warning | Verbatim AI notice sourced in Stage 1; chapter anchor disputed between Ch. 24 and Ch. 27."
+    evidence:
+      - sourceId: src-s-056
+        locator:
+          book: 4
+        relationship: supports
+        confidence: confirmed
+        note: Achievement TOC places this before Rock Bottom (Ch. 25-26), aligning with Ch. 24.
+      - sourceId: src-s-042
+        locator:
+          book: 4
+          chapter: 27
+        relationship: corroborates
+        confidence: disputed
+        note: Ch. 27 summary cites Gate use releasing a feral god.
+  - id: F5-ACH-010
+    domain: achievement
+    kind: event
+    claim:
+      summary: Carl unlocks Rock Bottom on Floor 5 and receives a Gold I'm Wet Box.
+      detail: "concept: achievement-unlock | subject: Rock Bottom | owner: carl | witness: party | triggeredBy: action:diving more than 1,000 meters below the surface without a deep-diving suit and surviving | grantsReward: Gold I'm Wet Box (Gold, 1x) | book: 4 | chapter: unstated | delivery: delivered-hud-notice | kind: achievement | severity: success | Occurs during the Ch. 25-26 submarine dive; verbatim AI notice sourced in Stage 1."
+    evidence:
+      - sourceId: src-s-056
+        locator:
+          book: 4
+        relationship: supports
+        confidence: confirmed
+      - sourceId: src-s-005
+        locator:
+          book: 4
+        relationship: corroborates
+        confidence: confirmed
+  - id: F5-ACH-011
+    domain: achievement
+    kind: event
+    claim:
+      summary: Carl unlocks Fight the Power! seven times simultaneously in Book 4, Chapter 28 and receives seven Silver Summary Judgement Boxes.
+      detail: "concept: achievement-unlock | subject: Fight the Power! (x7) | owner: carl | witness: party | triggeredBy: action:being named co-defendant with the System AI in seven lawsuits and winning all seven simultaneously | grantsReward: Silver Summary Judgement Box (Silver, 7x) | book: 4 | chapter: 28 | delivery: delivered-hud-notice | kind: achievement | severity: success | Partial verbatim AI notice sourced in Stage 1."
+    evidence:
+      - sourceId: src-s-056
+        locator:
+          book: 4
+        relationship: supports
+        confidence: confirmed
+      - sourceId: src-s-042
+        locator:
+          book: 4
+          chapter: 28
+        relationship: corroborates
+        confidence: confirmed
+  - id: F5-ACH-012
+    domain: achievement
+    kind: event
+    claim:
+      summary: Carl unlocks Janet Jackson's Nipple on Floor 5 and receives a Platinum Fan Box.
+      detail: "concept: achievement-unlock | subject: Janet Jackson's Nipple | owner: carl | witness: party | triggeredBy: action:being featured during a live special event | grantsReward: Platinum Fan Box (Platinum, 1x) | book: 4 | chapter: unstated | delivery: delivered-hud-notice | kind: achievement | severity: success | Un-obfuscated name verified via Category:Floor_5."
+    evidence:
+      - sourceId: src-s-005
+        locator:
+          book: 4
+        relationship: supports
+        confidence: confirmed
+      - sourceId: src-s-030
+        locator:
+          book: 4
+        relationship: corroborates
+        confidence: confirmed
+    unknowns:
+      - verbatim_notice_text_unrecorded
+  - id: F5-ACH-013
+    domain: achievement
+    kind: event
+    claim:
+      summary: Carl unlocks Soft Vore on Floor 5 and receives a Platinum Spicy Box.
+      detail: "concept: achievement-unlock | subject: Soft Vore | owner: carl | witness: party | triggeredBy: action:being eaten by a much bigger monster and escaping unchewed | grantsReward: Platinum Spicy Box (Platinum, 1x) | book: 4 | chapter: unstated | delivery: delivered-hud-notice | kind: achievement | severity: success | Triggered late on Floor 5."
+    evidence:
+      - sourceId: src-s-005
+        locator:
+          book: 4
+        relationship: supports
+        confidence: confirmed
+      - sourceId: src-s-056
+        locator:
+          book: 4
+        relationship: corroborates
+        confidence: confirmed
+    unknowns:
+      - verbatim_notice_text_unrecorded
+  - id: F5-ACH-014
+    domain: achievement
+    kind: event
+    claim:
+      summary: Carl unlocks Flex in the City on Floor 5 for killing a City Boss with five or fewer crawlers.
+      detail: "concept: achievement-unlock | subject: Flex in the City | owner: carl | witness: party | triggeredBy: kill:killing a City Boss with five or fewer crawlers | grantsReward: none (references separate Boss Box) | book: 4 | chapter: unstated | delivery: delivered-hud-notice | kind: achievement | severity: info | Grants no separate achievement box."
+    evidence:
+      - sourceId: src-s-005
+        locator:
+          book: 4
+        relationship: supports
+        confidence: corroborated
+      - sourceId: src-s-056
+        locator:
+          book: 4
+        relationship: corroborates
+        confidence: corroborated
+    unknowns:
+      - verbatim_notice_text_unrecorded
+  - id: F5-ACH-015
+    domain: achievement
+    kind: event
+    claim:
+      summary: Carl unlocks Man of God on Floor 5 for choosing to worship Emberus.
+      detail: "concept: achievement-unlock | subject: Man of God | owner: carl | witness: party | triggeredBy: deity:selecting Emberus as deity | grantsReward: none | book: 4 | chapter: unstated | delivery: delivered-hud-notice | kind: achievement | severity: info | Aligned with Emberus's Ch. 32 deity quests; grants no Reward Box."
+    evidence:
+      - sourceId: src-s-005
+        locator:
+          book: 4
+        relationship: supports
+        confidence: confirmed
+      - sourceId: src-s-127
+        locator:
+          book: 4
+        relationship: corroborates
+        confidence: confirmed
+    unknowns:
+      - verbatim_notice_text_unrecorded
+  - id: F5-ACH-016
+    domain: achievement
+    kind: event
+    claim:
+      summary: Carl unlocks Disarming Personality on Floor 5 and receives a Silver Savage Box.
+      detail: "concept: achievement-unlock | subject: Disarming Personality | owner: carl | witness: party | triggeredBy: action:ripping off a fellow crawler's arm with bare hands | grantsReward: Silver Savage Box (Silver, 1x) | book: 4 | chapter: unstated | delivery: delivered-hud-notice | kind: achievement | severity: success | Verbatim AI notice sourced in Stage 1."
+    evidence:
+      - sourceId: src-s-056
+        locator:
+          book: 4
+        relationship: supports
+        confidence: confirmed
+      - sourceId: src-s-005
+        locator:
+          book: 4
+        relationship: corroborates
+        confidence: confirmed
+  - id: F5-QST-001
+    domain: quest
+    kind: event
+    claim:
+      summary: The Bubble 543 Quadrant Conquest 4-stage tracker begins at Stage 1 upon Floor 5 arrival in Book 4, Chapter 1.
+      detail: "concept: quest-accepted | subject: Bubble 543 Quadrant Conquest | owner: party | questScope: party | status: accepted | triggeredBy: floor-rule:arriving in Bubble 543 on Floor 5 | grantsReward: unstated (unlocks bubble dome and stairwells upon conquering all four castles) | book: 4 | chapter: 1 | delivery: delivered-hud-notice | kind: quest | severity: info | Phase One of Four: The Gnomes."
+    evidence:
+      - sourceId: src-s-005
+        locator:
+          book: 4
+        relationship: supports
+        confidence: corroborated
+      - sourceId: src-s-042
+        locator:
+          book: 4
+          chapter: 1
+        relationship: corroborates
+        confidence: corroborated
+    unknowns:
+      - verbatim_notice_text_unrecorded
+  - id: F5-QST-002
+    domain: quest
+    kind: event
+    claim:
+      summary: Bubble 543 Quadrant Conquest updates to Stage 2 in Book 4, Chapter 9 after Chris liberates the Water Quadrant.
+      detail: "concept: quest-updated | subject: Bubble 543 Quadrant Conquest | owner: party | questScope: party | status: updated | triggeredBy: action:Chris liberating the Water Quadrant (Bridge of the Akula) | grantsReward: none | book: 4 | chapter: 9 | delivery: delivered-hud-notice | kind: quest | severity: info | Updates to Stage 2 of 4: Still on the gnomes."
+    evidence:
+      - sourceId: src-s-005
+        locator:
+          book: 4
+        relationship: supports
+        confidence: confirmed
+      - sourceId: src-s-042
+        locator:
+          book: 4
+          chapter: 9
+        relationship: corroborates
+        confidence: confirmed
+    dependencies:
+      - F5-QST-001
+    unknowns:
+      - verbatim_notice_text_unrecorded
+  - id: F5-QST-003
+    domain: quest
+    kind: event
+    claim:
+      summary: Bubble 543 Quadrant Conquest updates to Stage 3 in Book 4, Chapter 16 after Carl and Donut liberate the Air Quadrant.
+      detail: "concept: quest-updated | subject: Bubble 543 Quadrant Conquest | owner: party | questScope: party | status: updated | triggeredBy: kill:defeating Denise and liberating the Air Quadrant (Wasteland Fortress of the Dirigible Gnomes) | grantsReward: none | book: 4 | chapter: 16 | delivery: delivered-hud-notice | kind: quest | severity: info | Updates to Stage 3 of 4: The Mad Dune Mage."
+    evidence:
+      - sourceId: src-s-005
+        locator:
+          book: 4
+        relationship: supports
+        confidence: confirmed
+      - sourceId: src-s-042
+        locator:
+          book: 4
+          chapter: 16
+        relationship: corroborates
+        confidence: confirmed
+    dependencies:
+      - F5-QST-002
+    unknowns:
+      - verbatim_notice_text_unrecorded
+  - id: F5-QST-004
+    domain: quest
+    kind: event
+    claim:
+      summary: Bubble 543 Quadrant Conquest updates to Stage 4 in Book 4, Chapter 22 after the Land Quadrant is conquered.
+      detail: "concept: quest-updated | subject: Bubble 543 Quadrant Conquest | owner: party | questScope: party | status: updated | triggeredBy: kill:defeating the sand ooze boss and Katia killing Ghazi to conquer the Sandcastle of the Mad Dune Mage | grantsReward: none | book: 4 | chapter: 22 | delivery: delivered-hud-notice | kind: quest | severity: info | Updates to Stage 4 of 4: The Necropolis of Anser."
+    evidence:
+      - sourceId: src-s-005
+        locator:
+          book: 4
+        relationship: supports
+        confidence: confirmed
+      - sourceId: src-s-042
+        locator:
+          book: 4
+          chapter: 22
+        relationship: corroborates
+        confidence: confirmed
+    dependencies:
+      - F5-QST-003
+    unknowns:
+      - verbatim_notice_text_unrecorded
+  - id: F5-QST-005
+    domain: quest
+    kind: event
+    claim:
+      summary: Bubble 543 Quadrant Conquest completes when The Necropolis of Anser is conquered, popping the bubble dome.
+      detail: "concept: quest-resolved | subject: Bubble 543 Quadrant Conquest | owner: party | questScope: party | status: completed | triggeredBy: action:conquering the fourth castle (The Necropolis of Anser) | grantsReward: bubble dome pops, unlocking stairwells and Lacuna transit (Quest Box tier unstated) | book: 4 | chapter: unstated | delivery: delivered-hud-notice | kind: quest | severity: success | Completed in Book 4, Chapters 27-30."
+    evidence:
+      - sourceId: src-s-005
+        locator:
+          book: 4
+        relationship: supports
+        confidence: corroborated
+    dependencies:
+      - F5-QST-004
+    unknowns:
+      - verbatim_notice_text_unrecorded
+  - id: F5-QST-006
+    domain: quest
+    kind: event
+    claim:
+      summary: Carl accepts the personal quest Stay Out of City Hall on Floor 5.
+      detail: "concept: quest-accepted | subject: Stay Out of City Hall | owner: carl | questScope: personal | status: accepted | triggeredBy: action:investigating Hump Town prior to city hall infiltration | grantsReward: Silver Quest Box (promised on completion) | book: 4 | chapter: unstated | delivery: delivered-hud-notice | kind: quest | severity: info | Issued in Book 4, Chapters 2-6; verbatim AI notice sourced in Stage 1."
+    evidence:
+      - sourceId: src-s-099
+        locator:
+          book: 4
+        relationship: supports
+        confidence: confirmed
+  - id: F5-QST-007
+    domain: quest
+    kind: event
+    claim:
+      summary: Carl completes Stay Out of City Hall in Book 4, Chapter 6 and earns a Silver Quest Box.
+      detail: "concept: quest-resolved | subject: Stay Out of City Hall | owner: carl | questScope: personal | status: completed | triggeredBy: action:discovering changeling guards and hostage Wynne in the Hump Town hall basement | grantsReward: Silver Quest Box (Silver, 1x) | book: 4 | chapter: 6 | delivery: delivered-hud-notice | kind: quest | severity: success | Completion notice text unrecorded."
+    evidence:
+      - sourceId: src-s-099
+        locator:
+          book: 4
+        relationship: supports
+        confidence: corroborated
+      - sourceId: src-s-103
+        locator:
+          book: 4
+          chapter: 6
+        relationship: corroborates
+        confidence: corroborated
+    dependencies:
+      - F5-QST-006
+    unknowns:
+      - verbatim_notice_text_unrecorded
+  - id: F5-QST-008
+    domain: quest
+    kind: event
+    claim:
+      summary: Carl accepts Free Wynne from His Bondage in Book 4, Chapter 6 upon finding Wynne chained in the basement.
+      detail: "concept: quest-accepted | subject: Free Wynne from His Bondage | owner: carl | questScope: personal | status: accepted | triggeredBy: action:finding Wynne the Dirigible Gnome chained in the Hump Town hall basement | grantsReward: Silver Quest Box (promised on completion) | book: 4 | chapter: 6 | delivery: delivered-hud-notice | kind: quest | severity: info | Verbatim AI notice sourced in Stage 1."
+    evidence:
+      - sourceId: src-s-100
+        locator:
+          book: 4
+          chapter: 6
+        relationship: supports
+        confidence: confirmed
+  - id: F5-QST-009
+    domain: quest
+    kind: event
+    claim:
+      summary: Carl fails Free Wynne from His Bondage in Book 4, Chapter 6 less than five minutes after receiving it when Low Thi kills Wynne.
+      detail: "concept: quest-resolved | subject: Free Wynne from His Bondage | owner: carl | questScope: personal | status: failed | triggeredBy: kill:Low Thi spearing and killing Wynne | grantsReward: none (triggers Total, Utter Failure for Carl and CockBlock for Low Thi) | book: 4 | chapter: 6 | delivery: delivered-hud-notice | kind: quest | severity: warning | Failed under five minutes after issuance."
+    evidence:
+      - sourceId: src-s-103
+        locator:
+          book: 4
+          chapter: 6
+        relationship: supports
+        confidence: confirmed
+      - sourceId: src-s-005
+        locator:
+          book: 4
+        relationship: corroborates
+        confidence: confirmed
+    dependencies:
+      - F5-QST-008
+    unknowns:
+      - verbatim_notice_text_unrecorded
+  - id: F5-QST-010
+    domain: quest
+    kind: event
+    claim:
+      summary: The Royal Court and Air Quadrant crawlers receive Squeeze out the Juice Box in Book 4, Chapter 10.
+      detail: "concept: quest-accepted | subject: Squeeze out the Juice Box | owner: party | questScope: party | status: accepted | triggeredBy: floor-rule:imminent gnome bombardment of Hump Town | grantsReward: Platinum Quest Box and permanent +50% Charisma bonus with Changelings (promised on completion) | book: 4 | chapter: 10 | delivery: delivered-hud-notice | kind: quest | severity: warning | Verbatim AI notice sourced in Stage 1."
+    evidence:
+      - sourceId: src-s-097
+        locator:
+          book: 4
+          chapter: 10
+        relationship: supports
+        confidence: confirmed
+  - id: F5-QST-011
+    domain: quest
+    kind: event
+    claim:
+      summary: The Royal Court completes Squeeze out the Juice Box in Book 4, Chapter 12, earning a Platinum Quest Box and a permanent +50% Charisma bonus with Changelings.
+      detail: "concept: quest-resolved | subject: Squeeze out the Juice Box | owner: party | questScope: party | status: completed | triggeredBy: action:hijacking the Vahana and detonating the Wasteland's bombs before it bombs Hump Town | grantsReward: Platinum Quest Box (Platinum, 1x) and permanent +50% Charisma bonus with Changelings for Air Quadrant crawlers | book: 4 | chapter: 12 | delivery: delivered-hud-notice | kind: quest | severity: success | Verbatim completion notice sourced in Stage 1."
+    evidence:
+      - sourceId: src-s-097
+        locator:
+          book: 4
+          chapter: 12
+        relationship: supports
+        confidence: confirmed
+      - sourceId: src-s-102
+        locator:
+          book: 4
+        relationship: corroborates
+        confidence: confirmed
+    dependencies:
+      - F5-QST-010
+  - id: F5-QST-012
+    domain: quest
+    kind: event
+    claim:
+      summary: The Royal Court accepts The Gate of the Feral Gods quest on Floor 5 to collect all three artifact pieces.
+      detail: "concept: quest-accepted | subject: The Gate of the Feral Gods | owner: party | questScope: party | status: accepted | triggeredBy: other:System AI issuance targeting pieces held by Henrik, Commandant Kane, and the Mad Dune Mage | grantsReward: assembled Gate of the Feral Gods artifact | book: 4 | chapter: unstated | delivery: delivered-hud-notice | kind: quest | severity: info | Issued approx. Chapters 9-15; verbatim AI notice sourced in Stage 1."
+    evidence:
+      - sourceId: src-s-052
+        locator:
+          book: 4
+        relationship: supports
+        confidence: confirmed
+  - id: F5-QST-013
+    domain: quest
+    kind: event
+    claim:
+      summary: The Royal Court completes The Gate of the Feral Gods in Book 4, Chapters 26-27 by collecting and assembling all three pieces.
+      detail: "concept: quest-resolved | subject: The Gate of the Feral Gods | owner: party | questScope: party | status: completed | triggeredBy: action:collecting Kane's, Ghazi's, and Henrik's pieces and assembling the artifact | grantsReward: Gate of the Feral Gods artifact (no Quest Box listed) | book: 4 | chapter: unstated | delivery: delivered-hud-notice | kind: quest | severity: success | Completed in Book 4, Chapters 26-27."
+    evidence:
+      - sourceId: src-s-052
+        locator:
+          book: 4
+        relationship: supports
+        confidence: confirmed
+      - sourceId: src-s-042
+        locator:
+          book: 4
+          chapter: 26
+        relationship: corroborates
+        confidence: confirmed
+    dependencies:
+      - F5-QST-012
+    unknowns:
+      - verbatim_notice_text_unrecorded
+  - id: F5-QST-014
+    domain: quest
+    kind: event
+    claim:
+      summary: Mandatory Group Quest Where the Red God Glows is issued to all Bubble 543 crawlers in Book 4, Chapter 29 with the Royal Court as Host.
+      detail: "concept: quest-accepted | subject: Where the Red God Glows | owner: party | questScope: party | status: accepted | triggeredBy: action:Carl using the Gate and pulling Level 10 puppy Orthrus into Bubble 543 | grantsReward: chains into The Dumber of the Flunkies; penalty:Emberus turns Bubble 543 into a kiln on failure | book: 4 | chapter: 29 | delivery: delivered-hud-notice | kind: quest | severity: warning | Mandatory no-opt-out Group Quest across all Bubble 543 crawlers; verbatim AI notice sourced in Stage 1."
+    evidence:
+      - sourceId: src-s-107
+        locator:
+          book: 4
+          chapter: 29
+        relationship: supports
+        confidence: confirmed
+  - id: F5-QST-015
+    domain: quest
+    kind: event
+    claim:
+      summary: Bubble 543 crawlers complete Where the Red God Glows in Book 4, Chapter 30, immediately triggering The Dumber of the Flunkies.
+      detail: "concept: quest-resolved | subject: Where the Red God Glows | owner: party | questScope: party | status: completed | triggeredBy: action:removing Orthrus from immediate lightning and shark danger | grantsReward: none (triggers The Dumber of the Flunkies) | book: 4 | chapter: 30 | delivery: delivered-hud-notice | kind: quest | severity: success | Verbatim completion notice sourced in Stage 1."
+    evidence:
+      - sourceId: src-s-107
+        locator:
+          book: 4
+          chapter: 30
+        relationship: supports
+        confidence: confirmed
+    dependencies:
+      - F5-QST-014
+  - id: F5-QST-016
+    domain: quest
+    kind: event
+    claim:
+      summary: Mandatory Group Quest The Dumber of the Flunkies is issued in Book 4, Chapter 30 to Bubble 543 survivors and Bubble 18 crawlers.
+      detail: "concept: quest-accepted | subject: The Dumber of the Flunkies | owner: party | questScope: party | status: accepted | triggeredBy: quest:completing Where the Red God Glows | grantsReward: Platinum Quest Box (promised on completion); penalty:each participant smote by Emberus regardless of floor on failure | book: 4 | chapter: 30 | delivery: delivered-hud-notice | kind: quest | severity: warning | Objective is to reunite Orthrus with Emberus; verbatim AI notice sourced in Stage 1."
+    evidence:
+      - sourceId: src-s-108
+        locator:
+          book: 4
+          chapter: 30
+        relationship: supports
+        confidence: confirmed
+    dependencies:
+      - F5-QST-015
+  - id: F5-QST-017
+    domain: quest
+    kind: event
+    claim:
+      summary: Participants complete The Dumber of the Flunkies in Book 4, Chapter 31 and each receives a Platinum Quest Box.
+      detail: "concept: quest-resolved | subject: The Dumber of the Flunkies | owner: party | questScope: party | status: completed | triggeredBy: deity:Emberus retrieving Orthrus and returning to the Twelfth Floor | grantsReward: Platinum Quest Box (Platinum, 1x per participant) | book: 4 | chapter: 31 | delivery: delivered-hud-notice | kind: quest | severity: success | Verbatim completion notice sourced in Stage 1."
+    evidence:
+      - sourceId: src-s-108
+        locator:
+          book: 4
+          chapter: 31
+        relationship: supports
+        confidence: confirmed
+      - sourceId: src-s-110
+        locator:
+          book: 4
+          chapter: 31
+        relationship: corroborates
+        confidence: confirmed
+    dependencies:
+      - F5-QST-016
+  - id: F5-QST-018
+    domain: quest
+    kind: event
+    claim:
+      summary: World Quest Get Orthrus is issued to all Floor 5 crawlers in Book 4, Chapter 30 to kill Orthrus before he reunites with Emberus.
+      detail: "concept: quest-accepted | subject: Get Orthrus | owner: all-crawlers | questScope: world | status: accepted | triggeredBy: quest:System AI countering The Dumber of the Flunkies | grantsReward: 1,000,000 gold, 5x Level-Up Potions, pet monkey Jimbo (promised to killer) | book: 4 | chapter: 30 | delivery: delivered-hud-notice | kind: quest | severity: warning | Verbatim AI notice sourced in Stage 1."
+    evidence:
+      - sourceId: src-s-119
+        locator:
+          book: 4
+          chapter: 30
+        relationship: supports
+        confidence: confirmed
+  - id: F5-QST-019
+    domain: quest
+    kind: event
+    claim:
+      summary: All Floor 5 crawlers fail Get Orthrus in Book 4, Chapter 31, restricting Floor 5 safe rooms to monkey soup and saltine crackers.
+      detail: "concept: quest-resolved | subject: Get Orthrus | owner: all-crawlers | questScope: world | status: failed | triggeredBy: deity:Emberus safely retrieving Orthrus | grantsReward: penalty:all Floor 5 safe rooms serve only monkey soup and saltine crackers for the remainder of the floor | book: 4 | chapter: 31 | delivery: delivered-hud-notice | kind: quest | severity: warning | Verbatim failure notice sourced in Stage 1."
+    evidence:
+      - sourceId: src-s-119
+        locator:
+          book: 4
+          chapter: 31
+        relationship: supports
+        confidence: confirmed
+    dependencies:
+      - F5-QST-018
+  - id: F5-QST-020
+    domain: quest
+    kind: event
+    claim:
+      summary: Emberus issues the Deity Quest Find Out Who Killed My Son to Carl in Book 4, Chapter 32.
+      detail: "concept: quest-accepted | subject: Find Out Who Killed My Son | owner: carl | questScope: deity | status: accepted | triggeredBy: deity:Carl worshipping Emberus | grantsReward: unstated (depends on culprit); penalty:smite if attempting to exit Floor 18 before completion | book: 4 | chapter: 32 | delivery: delivered-hud-notice | kind: quest | severity: warning | Remains active past Floor 7; verbatim AI notice sourced in Stage 1."
+    evidence:
+      - sourceId: src-s-118
+        locator:
+          book: 4
+          chapter: 32
+        relationship: supports
+        confidence: confirmed
+      - sourceId: src-s-002
+        locator:
+          book: 4
+          chapter: 32
+        relationship: corroborates
+        confidence: confirmed
+  - id: F5-QST-021
+    domain: quest
+    kind: event
+    claim:
+      summary: Emberus issues the Deity Quest Kill Hellik to Carl in Book 4, Chapter 32, promising a Celestial God Box.
+      detail: "concept: quest-accepted | subject: Kill Hellik | owner: carl | questScope: deity | status: accepted | triggeredBy: deity:Carl worshipping Emberus | grantsReward: Celestial God Box (promised on completion); penalty:smite if Hellik still lives when Carl reaches Floor 12 | book: 4 | chapter: 32 | delivery: delivered-hud-notice | kind: quest | severity: warning | Remains active past Floor 7; verbatim AI notice sourced in Stage 1."
+    evidence:
+      - sourceId: src-s-109
+        locator:
+          book: 4
+          chapter: 32
+        relationship: supports
+        confidence: confirmed
+      - sourceId: src-s-002
+        locator:
+          book: 4
+          chapter: 32
+        relationship: corroborates
+        confidence: confirmed
+  - id: F5-TTL-001
+    domain: crawler
+    kind: state
+    claim:
+      summary: Carl gains Adherent of Emberus deity worship status in Book 4, Chapter 32.
+      detail: "concept: title-grant | subject: Adherent of Emberus | owner: carl | triggeredBy: deity:choosing to worship Emberus (Man of God achievement) | grantsReward: deity faction flag unlocking Emberus Deity Quests and an Emberus boon (passive stat bonuses unstated) | book: 4 | chapter: 32 | delivery: delivered-hud-notice | kind: progression | severity: info | Emberus addresses Carl as an adherent when issuing his Floor 5 deity quests."
+    evidence:
+      - sourceId: src-s-109
+        locator:
+          book: 4
+          chapter: 32
+        relationship: supports
+        confidence: confirmed
+      - sourceId: src-s-127
+        locator:
+          book: 4
+        relationship: corroborates
+        confidence: confirmed
+    dependencies:
+      - F5-ACH-015
+    unknowns:
+      - verbatim_notice_text_unrecordedFloor 6
