@@ -1,0 +1,319 @@
+schemaVersion: crawler-research/v1
+storyId: dcc
+floor: 6
+sources:
+  - id: src-wiki-book5-ch
+    kind: wiki
+    trust: corroborating
+    title: Book 5 Chapter Summaries (Dungeon Crawler Carl Wiki)
+    url: https://dungeon-crawler-carl.fandom.com/wiki/Book_5_Chapter_Summaries
+  - id: src-wiki-leaderboard
+    kind: wiki
+    trust: corroborating
+    title: Leaderboard (Dungeon Crawler Carl Wiki)
+    url: https://dungeon-crawler-carl.fandom.com/wiki/Leaderboard
+  - id: src-wiki-floor6
+    kind: wiki
+    trust: corroborating
+    title: Sixth Floor (Dungeon Crawler Carl Wiki)
+    url: https://dungeon-crawler-carl.fandom.com/wiki/Sixth_Floor
+  - id: src-wiki-crawler
+    kind: wiki
+    trust: corroborating
+    title: Crawler (Dungeon Crawler Carl Wiki)
+    url: https://dungeon-crawler-carl.fandom.com/wiki/Crawler
+  - id: src-wiki-classes
+    kind: wiki
+    trust: corroborating
+    title: List of Classes (Dungeon Crawler Carl Wiki)
+    url: https://dungeon-crawler-carl.fandom.com/wiki/List_of_Classes
+  - id: src-wiki-ratings
+    kind: wiki
+    trust: corroborating
+    title: Ratings (Dungeon Crawler Carl Wiki)
+    url: https://dungeon-crawler-carl.fandom.com/wiki/Ratings
+  - id: src-abld-b5
+    kind: fan-compendium
+    trust: corroborating
+    title: 'The Butcher''s Masquerade: Dungeon Crawler Carl 5 (A Book Lover''s Digest)'
+    url: https://www.abookloversdigest.com/post/the-butcher-s-masquerade-dungeon-crawler-carl-5
+  - id: src-abld-ref
+    kind: fan-compendium
+    trust: corroborating
+    title: Dungeon Crawler Carl Quick Reference Guide (A Book Lover's Digest)
+    url: https://www.abookloversdigest.com/post/dungeon-crawler-carl-quick-reference-guide
+  - id: src-crawlerscookbook-b5
+    kind: fan-compendium
+    trust: corroborating
+    title: Book 5 Recap (Crawler's Cookbook)
+    url: https://crawlerscookbook.com/recaps/book-5/
+  - id: src-supersummary-b5
+    kind: editorial
+    trust: corroborating
+    title: The Butcher's Masquerade Summary (SuperSummary)
+    url: https://www.supersummary.com/the-butchers-masquerade/summary/
+  - id: src-sparknotesai-b5
+    kind: editorial
+    trust: candidate
+    title: The Butcher's Masquerade Overview (SparkNotesAI)
+    url: https://www.sparknotesai.com/books/bda1df1a-1a5a-40b1-a906-3993f3022bdb
+claims:
+  - id: F6-BC-001
+    domain: broadcast
+    kind: event
+    claim:
+      summary: Cascadia announces Floor 6's 17-day timer, 360 initial hunters, and Round 3 auction.
+      detail: 'concept: broadcast-recap | subject: Floor 6 Introductory Announcement (Cascadia) | owner: audience | recipient: all-crawlers | witness: carl | triggeredBy: floor-rule:arrival-on-floor-6 | book: 5 | chapter: 1 | delivery: delivered-hud-notice | kind: floor | severity: info | 85,223 crawlers enter; >1,000 hunters eventually enter.'
+    evidence:
+      - sourceId: src-wiki-floor6
+        locator:
+          book: 5
+          chapter: 1
+        relationship: supports
+        confidence: confirmed
+      - sourceId: src-abld-b5
+        locator:
+          book: 5
+        relationship: corroborates
+        confidence: confirmed
+    unknowns:
+      - verbatim_notice_text_unrecorded
+  - id: F6-BC-002
+    domain: broadcast
+    kind: observation
+    claim:
+      summary: Carl opens Floor 6 with 512 Sextillion cumulative views and a 3,000,000 gold bounty.
+      detail: 'concept: audience-telemetry | subject: Carl Floor 6 entry Ratings telemetry | owner: carl | witness: carl | triggeredBy: floor-rule:stairwell-multiplier-x3 | book: 5 | chapter: 1 | delivery: viewer-broadcast | Bounty equals 1,000,000 x3 at Rank #1; Valtay sponsorship ends after Ch. 19 takeover and shifts to The Plenty.'
+    evidence:
+      - sourceId: src-wiki-ratings
+        locator:
+          book: 5
+        relationship: supports
+        confidence: corroborated
+      - sourceId: src-wiki-leaderboard
+        locator:
+          book: 5
+        relationship: supports
+        confidence: confirmed
+    unknowns:
+      - followers_unknown
+      - favorites_unknown
+      - patrons_count_unknown
+  - id: F6-BC-003
+    domain: floor-system
+    kind: observation
+    claim:
+      summary: 85,223 crawlers enter Floor 6 and 38,532 advance to Floor 7.
+      detail: 'concept: audience-telemetry | subject: Floor 6 remainingCrawlers population and hunter attrition | owner: all-crawlers | triggeredBy: floor-rule:floor-6-collapse-and-masquerade | book: 5 | delivery: viewer-broadcast | Derived attrition: 46,691 deaths (54.79%); 0 hunters survive the climax.'
+    evidence:
+      - sourceId: src-wiki-crawler
+        locator:
+          book: 5
+        relationship: supports
+        confidence: confirmed
+      - sourceId: src-wiki-floor6
+        locator:
+          book: 5
+        relationship: supports
+        confidence: confirmed
+      - sourceId: src-abld-ref
+        locator:
+          book: 5
+        relationship: corroborates
+        confidence: confirmed
+    contradictions:
+      - claimId: F6-BC-001
+        relationship: unresolved
+        note: src-abld-b5 cites ~83,995 early Floor 6 crawlers versus 85,223 confirmed entry population.
+    unknowns:
+      - collapse_deaths_subset_unrecorded
+  - id: F6-BC-004
+    domain: broadcast
+    kind: event
+    claim:
+      summary: Chapter 8 recap announces the live Guild system and Butcher's Masquerade gala.
+      detail: 'concept: broadcast-recap | subject: Floor 6 Opening Recap Episode | owner: audience | witness: carl | triggeredBy: broadcast:scheduled-floor-6-recap | book: 5 | chapter: 8 | delivery: viewer-broadcast | Masquerade targets top 50 crawlers.'
+    evidence:
+      - sourceId: src-wiki-book5-ch
+        locator:
+          book: 5
+          chapter: 8
+        relationship: supports
+        confidence: confirmed
+    unknowns: []
+  - id: F6-BC-005
+    domain: broadcast
+    kind: event
+    claim:
+      summary: Zev coordinates Odette's show scheduling update for Carl and Donut in Chapter 12.
+      detail: 'concept: broadcast-recap | subject: Odette Show Scheduling Notice | owner: other:Odette | recipient: carl | triggeredBy: action:odette-booking-beatrice-reveal | book: 5 | chapter: 12 | delivery: timeline-event-only-unestablished | Atomic invitation/scheduling step prior to extraction.'
+    evidence:
+      - sourceId: src-wiki-book5-ch
+        locator:
+          book: 5
+          chapter: 12
+        relationship: supports
+        confidence: corroborated
+    unknowns:
+      - notification_delivery_unestablished
+  - id: F6-BC-006
+    domain: broadcast
+    kind: event
+    claim:
+      summary: Odette and Zev reveal Beatrice survived backstage before the Chapter 19 broadcast.
+      detail: 'concept: broadcast-recap | subject: Odette Show Extraction & Backstage Reveal | owner: other:Odette | recipient: carl | witness: carl | triggeredBy: action:valtay-smuggling-operation | book: 5 | chapter: 17 | delivery: timeline-event-only-unestablished | Atomic backstage reveal separate from live broadcast.'
+    evidence:
+      - sourceId: src-wiki-book5-ch
+        locator:
+          book: 5
+          chapter: 17
+        relationship: supports
+        confidence: confirmed
+      - sourceId: src-abld-b5
+        locator:
+          book: 5
+        relationship: corroborates
+        confidence: confirmed
+    dependencies:
+      - F6-BC-005
+    unknowns:
+      - notification_delivery_unestablished
+  - id: F6-BC-007
+    domain: broadcast
+    kind: event
+    claim:
+      summary: Odette hosts Carl, Donut, and Beatrice's hologram on-air in Chapter 19.
+      detail: 'concept: broadcast-recap | subject: Dungeon Crawler After Hours with Odette Broadcast | owner: audience | witness: carl | triggeredBy: broadcast:scheduled-odette-interview | book: 5 | chapter: 19 | delivery: viewer-broadcast | Aired under cover story that pirates tried to sell Bea.'
+    evidence:
+      - sourceId: src-wiki-book5-ch
+        locator:
+          book: 5
+          chapter: 19
+        relationship: supports
+        confidence: confirmed
+      - sourceId: src-supersummary-b5
+        locator:
+          book: 5
+        relationship: corroborates
+        confidence: confirmed
+    dependencies:
+      - F6-BC-006
+    unknowns: []
+  - id: F6-BC-008
+    domain: broadcast
+    kind: event
+    claim:
+      summary: Planet-wide announcement declares Borant independent with Valtay owning 51% in Chapter 19.
+      detail: 'concept: broadcast-recap | subject: Borant / Valtay Ownership Announcement | owner: all-crawlers | recipient: all-crawlers | witness: carl | triggeredBy: action:valtay-corporate-coup | book: 5 | chapter: 19 | delivery: delivered-hud-notice | kind: system | severity: warning | Also aired to viewers.'
+    evidence:
+      - sourceId: src-wiki-book5-ch
+        locator:
+          book: 5
+          chapter: 19
+        relationship: supports
+        confidence: confirmed
+      - sourceId: src-abld-b5
+        locator:
+          book: 5
+        relationship: corroborates
+        confidence: confirmed
+    unknowns:
+      - verbatim_notice_text_unrecorded
+  - id: F6-BC-009
+    domain: broadcast
+    kind: event
+    claim:
+      summary: Carl appears on a 4-hour CrawlCon hologram panel with Circe Took in Chapter 33.
+      detail: 'concept: broadcast-recap | subject: CrawlCon 4-Hour Hologram Panel | owner: audience | witness: carl | triggeredBy: broadcast:crawlcon-panel-schedule | book: 5 | chapter: 33 | delivery: viewer-broadcast | Preceded by Ch. 21 fan booth award; cloaked sponsor halts Circe from cutting Carl off.'
+    evidence:
+      - sourceId: src-wiki-book5-ch
+        locator:
+          book: 5
+          chapter: 33
+        relationship: supports
+        confidence: confirmed
+      - sourceId: src-abld-b5
+        locator:
+          book: 5
+        relationship: corroborates
+        confidence: confirmed
+    unknowns: []
+  - id: F6-BC-010
+    domain: broadcast
+    kind: event
+    claim:
+      summary: Chapter 37 recap airs Donut's solo battle against Lucia Mar and Cici's death.
+      detail: 'concept: broadcast-recap | subject: Floor 6 Recap Episode (Donut vs. Lucia Mar) | owner: audience | witness: carl | triggeredBy: broadcast:scheduled-floor-6-recap | book: 5 | chapter: 37 | delivery: viewer-broadcast | Underlying fight occurred during Carl''s CrawlCon absence.'
+    evidence:
+      - sourceId: src-wiki-book5-ch
+        locator:
+          book: 5
+          chapter: 37
+        relationship: supports
+        confidence: confirmed
+      - sourceId: src-sparknotesai-b5
+        locator:
+          book: 5
+        relationship: corroborates
+        confidence: candidate
+    unknowns: []
+  - id: F6-BC-011
+    domain: broadcast
+    kind: event
+    claim:
+      summary: Butcher's Masquerade gala and four-way boss battle air before the feed cuts off.
+      detail: 'concept: broadcast-recap | subject: Butcher''s Masquerade Gala & Climax Broadcast | owner: audience | witness: carl | triggeredBy: floor-rule:floor-6-climax-and-ai-escalation | book: 5 | chapter: 66 | delivery: viewer-broadcast | Spans Ch. 56 countdown through Ch. 72-77 climax.'
+    evidence:
+      - sourceId: src-wiki-book5-ch
+        locator:
+          book: 5
+          chapter: 66
+        relationship: supports
+        confidence: confirmed
+      - sourceId: src-crawlerscookbook-b5
+        locator:
+          book: 5
+        relationship: corroborates
+        confidence: corroborated
+    unknowns: []
+  - id: F6-LB-001
+    domain: broadcast
+    kind: observation
+    claim:
+      summary: 'Floor 6 Opening official leaderboard keeps Carl #1 with 3,000,000 gold bounty.'
+      detail: 'concept: leaderboard-snapshot | subject: Floor 6 Opening Top-10 Crawler Leaderboard | owner: all-crawlers | witness: carl | status: official | triggeredBy: floor-rule:floor-6-descent-and-subclass-specialization | book: 5 | delivery: delivered-hud-notice | kind: system | severity: info | #1 Carl Agent Provocateur (L54, 3,000,000 x3); #2 Lucia Mar (L48, 1,500,000 x3); #3 Prepotente Profane Vitiate (L55, 1,200,000 x3); #4 Donut (L41, 900,000 x3); #5 Dmitri & Maxim Popov (L44, 600,000 x3); #6 Miriam Dom Vampire (L52, 300,000 x3); #7 Elle McGib Tundra Princess (L47, 200,000 x2); #8 Bogdon Ro (L44, 200,000 x2); #9 Eva Sigrid (L40, 200,000 x2); #10 Quan Ch Sergeant-at-Arms (L48, 300,000 x3). No ties.'
+    evidence:
+      - sourceId: src-wiki-leaderboard
+        locator:
+          book: 5
+        relationship: supports
+        confidence: corroborated
+      - sourceId: src-wiki-classes
+        locator:
+          book: 5
+        relationship: corroborates
+        confidence: corroborated
+    unknowns:
+      - exact_chapter_unstated
+      - verbatim_notice_text_unrecorded
+  - id: F6-LB-002
+    domain: broadcast
+    kind: event
+    claim:
+      summary: Miriam Dom dies on Floor 6 in Chapter 47, triggering a champion-fallen notice.
+      detail: 'concept: leaderboard-snapshot | subject: Miriam Dom Top-10 departure | owner: all-crawlers | witness: carl | status: official | triggeredBy: action:sunrise-sacrifice-for-prepotente | book: 5 | chapter: 47 | delivery: delivered-hud-notice | kind: system | severity: critical | Template: A champion has fallen.'
+    evidence:
+      - sourceId: src-wiki-leaderboard
+        locator:
+          book: 5
+        relationship: supports
+        confidence: corroborated
+      - sourceId: src-sparknotesai-b5
+        locator:
+          book: 5
+          chapter: 47
+        relationship: corroborates
+        confidence: candidate
+    dependencies:
+      - F6-LB-001
+    unknowns: []

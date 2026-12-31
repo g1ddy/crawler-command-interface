@@ -1,0 +1,170 @@
+schemaVersion: crawler-research/v1
+storyId: dcc
+floor: 5
+sources:
+  - id: src-wiki-book4-ch
+    kind: wiki
+    trust: corroborating
+    title: Book 4 Chapter Summaries (Dungeon Crawler Carl Wiki)
+    url: https://dungeon-crawler-carl.fandom.com/wiki/Book_4_Chapter_Summaries
+  - id: src-wiki-chat
+    kind: wiki
+    trust: corroborating
+    title: Chat (Dungeon Crawler Carl Wiki)
+    url: https://dungeon-crawler-carl.fandom.com/wiki/Chat
+  - id: src-wiki-cookbook-item
+    kind: wiki
+    trust: corroborating
+    title: Dungeon Anarchist's Cookbook (Item) (Dungeon Crawler Carl Wiki)
+    url: https://dungeon-crawler-carl.fandom.com/wiki/Dungeon_Anarchist%27s_Cookbook_(Item)
+  - id: src-wiki-carl-cookbook
+    kind: wiki
+    trust: corroborating
+    title: Carl/Cookbook Entries (Dungeon Crawler Carl Wiki)
+    url: https://dungeon-crawler-carl.fandom.com/wiki/Carl/Cookbook_Entries
+  - id: src-abld-b4
+    kind: fan-compendium
+    trust: corroborating
+    title: 'Gate of the Feral Gods: Dungeon Crawler Carl 4 (A Book Lover''s Digest)'
+    url: https://www.abookloversdigest.com/post/gate-of-the-feral-gods-dungeon-crawler-carl-4
+  - id: src-parapith-b4
+    kind: fan-compendium
+    trust: corroborating
+    title: The Gate of the Feral Gods (Parapith Book Summaries)
+    url: https://parapith.weebly.com/book-summaries/the-gate-of-the-feral-gods
+  - id: src-reddit-zev-donut
+    kind: discussion
+    trust: candidate
+    title: 'Major spoiler Book 5: Zev/Donut communication summary (r/DungeonCrawlerCarl)'
+    url: https://www.reddit.com/r/DungeonCrawlerCarl/comments/1tlu3lt/major_spoiler_book_5_im_on_book_6_should_i/
+claims:
+  - id: F5-MSG-001
+    domain: party
+    kind: state
+    claim:
+      summary: Cross-quadrant bubble chat enables HUD messaging across Floor 5 elemental quadrants.
+      detail: 'concept: chat-channel-unlock | subject: Cross-Quadrant Bubble Chat | owner: all-crawlers | triggeredBy: floor-rule:floor-5-bubble-partitioning | book: 4 | chapter: 1 | delivery: timeline-event-only-unestablished | Allows crawlers across quadrants in the same bubble to message.'
+    evidence:
+      - sourceId: src-abld-b4
+        locator:
+          book: 4
+          chapter: 1
+        relationship: supports
+        confidence: corroborated
+    unknowns:
+      - notification_delivery_unestablished
+  - id: F5-MSG-002
+    domain: party
+    kind: state
+    claim:
+      summary: Manager-included private chats remain exempt from paid viewer subscriptions on Floor 5.
+      detail: 'concept: chat-channel-unlock | subject: Viewer Private-Chat Subscription & Manager Exemption | owner: all-crawlers | triggeredBy: floor-rule:late-floor-4-monetization | book: 4 | delivery: timeline-event-only-unestablished | Mordecai confirms chats including a manager stay protected from viewers.'
+    evidence:
+      - sourceId: src-wiki-chat
+        locator:
+          book: 4
+        relationship: supports
+        confidence: corroborated
+    unknowns:
+      - notification_delivery_unestablished
+  - id: F5-MSG-003
+    domain: party
+    kind: state
+    claim:
+      summary: NPC chat approval requires manual menu consent on Floor 5, blocking Juice Box for Donut.
+      detail: 'concept: chat-channel-unlock | subject: NPC Chat Approval Rules | owner: donut | triggeredBy: action:npc-recruitment-on-floor-5 | book: 4 | delivery: timeline-event-only-unestablished | Donut approves Samantha but cannot add Juice Box.'
+    evidence:
+      - sourceId: src-wiki-chat
+        locator:
+          book: 4
+        relationship: supports
+        confidence: corroborated
+    unknowns:
+      - notification_delivery_unestablished
+  - id: F5-MSG-004
+    domain: party
+    kind: event
+    claim:
+      summary: Carl messages bubble crawlers and chats directly with Gwen in Chapter 2.
+      detail: 'concept: message-exchange | subject: Floor 5 bubble ally inquiry and Gwen reply | sender: carl | recipient: other:Gwen | channel: private-chat | owner: carl | triggeredBy: floor-rule:arrival-in-air-quadrant | book: 4 | chapter: 2 | delivery: personal-message-127 | Bubble-wide query followed by direct exchange.'
+    evidence:
+      - sourceId: src-wiki-book4-ch
+        locator:
+          book: 4
+          chapter: 2
+        relationship: supports
+        confidence: corroborated
+      - sourceId: src-parapith-b4
+        locator:
+          book: 4
+          chapter: 2
+        relationship: corroborates
+        confidence: corroborated
+    dependencies:
+      - F5-MSG-001
+    unknowns:
+      - verbatim_message_text_unrecorded
+  - id: F5-MSG-005
+    domain: party
+    kind: event
+    claim:
+      summary: Elle messages Carl in Chapter 28 that Emberus appeared outside after bubble popping.
+      detail: 'concept: message-exchange | subject: Emberus rampage alert | sender: other:Elle | recipient: carl | channel: private-chat | owner: carl | triggeredBy: action:gate-of-the-feral-gods-activation | book: 4 | chapter: 28 | delivery: personal-message-127 | Reports Emberus searching for Orthrus.'
+    evidence:
+      - sourceId: src-wiki-book4-ch
+        locator:
+          book: 4
+          chapter: 28
+        relationship: supports
+        confidence: corroborated
+    unknowns:
+      - verbatim_message_text_unrecorded
+  - id: F5-MSG-006
+    domain: party
+    kind: event
+    claim:
+      summary: Donut verifies post-reeducation Zev via a Gossip Girl reference in written chat.
+      detail: 'concept: message-exchange | subject: Zev authenticity check | sender: donut | recipient: other:Zev | channel: private-chat | owner: donut | triggeredBy: event:zev-reeducation-chat-restriction | book: 4 | delivery: non-carl-recipient | Discussion-sourced candidate exchange.'
+    evidence:
+      - sourceId: src-reddit-zev-donut
+        locator:
+          book: 4
+        relationship: supports
+        confidence: candidate
+    unknowns:
+      - exact_chapter_unstated
+      - verbatim_message_text_unrecorded
+  - id: F5-NOTE-001
+    domain: crawler
+    kind: event
+    claim:
+      summary: Coffee Shop Author Kit adds a second HUD notepad tab used for bathroom coordination.
+      detail: 'concept: scratchpad-note | subject: Coffee Shop Author Kit sync tab & fake-Gate plan | owner: carl | witness: katia | noteSurface: hud-scratchpad | triggeredBy: action:camera-blind-spot-planning | book: 4 | delivery: personal-message-127 | Shifts hidden Cookbook tab to third position; coordinates fake-Gate deception with Donut and Katia.'
+    evidence:
+      - sourceId: src-wiki-cookbook-item
+        locator:
+          book: 4
+        relationship: supports
+        confidence: corroborated
+      - sourceId: src-abld-b4
+        locator:
+          book: 4
+        relationship: corroborates
+        confidence: confirmed
+    unknowns:
+      - verbatim_message_text_unrecorded
+  - id: F5-NOTE-002
+    domain: crawler
+    kind: event
+    claim:
+      summary: Carl writes a 25th Edition Cookbook entry dedicating Loita's assassination to Coolie and Bonnie.
+      detail: 'concept: scratchpad-note | subject: Post-Loita 25th Edition Cookbook entry | owner: carl | recipient: other:Future Cookbook Authors | noteSurface: cookbook | triggeredBy: action:loita-assassination-using-coolie-intel | book: 4 | chapter: 18 | delivery: personal-message-127 | Distinct from HUD scratchpad; ends with ''They will not [expletive] break me. One.'''
+    evidence:
+      - sourceId: src-wiki-carl-cookbook
+        locator:
+          book: 4
+          chapter: 18
+        relationship: supports
+        confidence: corroborated
+    unknowns:
+      - wiki_transcript_corruption_laiqotmFloor 6

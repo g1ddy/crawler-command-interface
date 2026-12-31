@@ -546,6 +546,69 @@
     "url": "https://dungeon-crawler-carl.fandom.com/wiki/Player_Killer_Skull"
   },
   {
+    "id": "src-wiki-crawler",
+    "kind": "wiki",
+    "trust": "corroborating",
+    "title": "Crawler (Dungeon Crawler Carl Wiki)",
+    "url": "https://dungeon-crawler-carl.fandom.com/wiki/Crawler"
+  },
+  {
+    "id": "src-wiki-classes",
+    "kind": "wiki",
+    "trust": "corroborating",
+    "title": "List of Classes (Dungeon Crawler Carl Wiki)",
+    "url": "https://dungeon-crawler-carl.fandom.com/wiki/List_of_Classes"
+  },
+  {
+    "id": "src-wiki-ratings",
+    "kind": "wiki",
+    "trust": "corroborating",
+    "title": "Ratings (Dungeon Crawler Carl Wiki)",
+    "url": "https://dungeon-crawler-carl.fandom.com/wiki/Ratings"
+  },
+  {
+    "id": "src-abld-ref",
+    "kind": "fan-compendium",
+    "trust": "corroborating",
+    "title": "Dungeon Crawler Carl Quick Reference Guide (A Book Lover's Digest)",
+    "url": "https://www.abookloversdigest.com/post/dungeon-crawler-carl-quick-reference-guide"
+  },
+  {
+    "id": "src-crawlerscookbook-b5",
+    "kind": "fan-compendium",
+    "trust": "corroborating",
+    "title": "Book 5 Recap (Crawler's Cookbook)",
+    "url": "https://crawlerscookbook.com/recaps/book-5/"
+  },
+  {
+    "id": "src-supersummary-b5",
+    "kind": "editorial",
+    "trust": "corroborating",
+    "title": "The Butcher's Masquerade Summary (SuperSummary)",
+    "url": "https://www.supersummary.com/the-butchers-masquerade/summary/"
+  },
+  {
+    "id": "src-sparknotesai-b5",
+    "kind": "editorial",
+    "trust": "candidate",
+    "title": "The Butcher's Masquerade Overview (SparkNotesAI)",
+    "url": "https://www.sparknotesai.com/books/bda1df1a-1a5a-40b1-a906-3993f3022bdb"
+  },
+  {
+    "id": "src-wiki-chat",
+    "kind": "wiki",
+    "trust": "corroborating",
+    "title": "Chat (Dungeon Crawler Carl Wiki)",
+    "url": "https://dungeon-crawler-carl.fandom.com/wiki/Chat"
+  },
+  {
+    "id": "src-wiki-personal-space",
+    "kind": "wiki",
+    "trust": "corroborating",
+    "title": "Personal Space (Dungeon Crawler Carl Wiki)",
+    "url": "https://dungeon-crawler-carl.fandom.com/wiki/Personal_Space"
+  },
+  {
     "id": "src-fandom-sponsors-p125-f6",
     "kind": "wiki",
     "trust": "corroborating",

@@ -12,7 +12,7 @@
       }
     },
     "createdAt": "2026-09-28T00:55:16.404Z",
-    "updatedAt": "2026-12-31T03:16:29.700Z"
+    "updatedAt": "2026-12-31T05:19:20.984Z"
   },
   "floors": [
     {
@@ -58,7 +58,7 @@
       "book": 4,
       "bookTitle": "The Gate of the Feral Gods",
       "startSequence": 289,
-      "endSequence": 358
+      "endSequence": 367
     },
     {
       "id": "floor-6",
@@ -66,8 +66,8 @@
       "title": "The Hunting Grounds",
       "book": 5,
       "bookTitle": "The Butcher's Masquerade",
-      "startSequence": 359,
-      "endSequence": 437
+      "startSequence": 368,
+      "endSequence": 454
     },
     {
       "id": "floor-7",
@@ -75,8 +75,8 @@
       "title": "The Great Race",
       "book": 5,
       "bookTitle": "The Butcher's Masquerade",
-      "startSequence": 438,
-      "endSequence": 449
+      "startSequence": 455,
+      "endSequence": 468
     }
   ],
   "sources": [
@@ -1476,11 +1476,74 @@
       "url": "https://dungeon-crawler-carl.fandom.com/wiki/Quarry_Sees_Another_Spring_Achievement"
     },
     {
-      "id": "src-fandom-sponsors-p125-f5",
+      "id": "src-prh-b4",
+      "kind": "official-preview",
+      "trust": "primary",
+      "title": "The Gate of the Feral Gods (Penguin Random House Retail)",
+      "url": "https://www.penguinrandomhouseretail.com/book/?isbn=9780593955970"
+    },
+    {
+      "id": "src-wiki-crawler",
       "kind": "wiki",
       "trust": "corroborating",
-      "title": "Sponsors | Dungeon Crawler Carl Wiki",
+      "title": "Crawler (Dungeon Crawler Carl Wiki)",
+      "url": "https://dungeon-crawler-carl.fandom.com/wiki/Crawler"
+    },
+    {
+      "id": "src-wiki-ratings",
+      "kind": "wiki",
+      "trust": "corroborating",
+      "title": "Ratings (Dungeon Crawler Carl Wiki)",
+      "url": "https://dungeon-crawler-carl.fandom.com/wiki/Ratings"
+    },
+    {
+      "id": "src-wiki-sponsors",
+      "kind": "wiki",
+      "trust": "corroborating",
+      "title": "Sponsors (Dungeon Crawler Carl Wiki)",
       "url": "https://dungeon-crawler-carl.fandom.com/wiki/Sponsors"
+    },
+    {
+      "id": "src-wiki-party",
+      "kind": "wiki",
+      "trust": "corroborating",
+      "title": "Party (Dungeon Crawler Carl Wiki)",
+      "url": "https://dungeon-crawler-carl.fandom.com/wiki/Party"
+    },
+    {
+      "id": "src-wiki-carl-f5",
+      "kind": "wiki",
+      "trust": "corroborating",
+      "title": "Carl/Floor 5 (Dungeon Crawler Carl Wiki)",
+      "url": "https://dungeon-crawler-carl.fandom.com/wiki/Carl/Floor_5"
+    },
+    {
+      "id": "src-bookworm-timeline",
+      "kind": "wiki",
+      "trust": "candidate",
+      "title": "Dungeon Crawler Carl Timeline (Bookworm Wiki)",
+      "url": "https://wiki.bookwormai.app/dungeon-crawler-carl/timeline"
+    },
+    {
+      "id": "src-wiki-chat",
+      "kind": "wiki",
+      "trust": "corroborating",
+      "title": "Chat (Dungeon Crawler Carl Wiki)",
+      "url": "https://dungeon-crawler-carl.fandom.com/wiki/Chat"
+    },
+    {
+      "id": "src-wiki-carl-cookbook",
+      "kind": "wiki",
+      "trust": "corroborating",
+      "title": "Carl/Cookbook Entries (Dungeon Crawler Carl Wiki)",
+      "url": "https://dungeon-crawler-carl.fandom.com/wiki/Carl/Cookbook_Entries"
+    },
+    {
+      "id": "src-reddit-zev-donut",
+      "kind": "discussion",
+      "trust": "candidate",
+      "title": "Major spoiler Book 5: Zev/Donut communication summary (r/DungeonCrawlerCarl)",
+      "url": "https://www.reddit.com/r/DungeonCrawlerCarl/comments/1tlu3lt/major_spoiler_book_5_im_on_book_6_should_i/"
     },
     {
       "id": "src-fandom-oipan",
@@ -1980,6 +2043,48 @@
       "url": "https://dungeon-crawler-carl.fandom.com/wiki/Hunter_Champion_Box"
     },
     {
+      "id": "src-wiki-classes",
+      "kind": "wiki",
+      "trust": "corroborating",
+      "title": "List of Classes (Dungeon Crawler Carl Wiki)",
+      "url": "https://dungeon-crawler-carl.fandom.com/wiki/List_of_Classes"
+    },
+    {
+      "id": "src-abld-ref",
+      "kind": "fan-compendium",
+      "trust": "corroborating",
+      "title": "Dungeon Crawler Carl Quick Reference Guide (A Book Lover's Digest)",
+      "url": "https://www.abookloversdigest.com/post/dungeon-crawler-carl-quick-reference-guide"
+    },
+    {
+      "id": "src-crawlerscookbook-b5",
+      "kind": "fan-compendium",
+      "trust": "corroborating",
+      "title": "Book 5 Recap (Crawler's Cookbook)",
+      "url": "https://crawlerscookbook.com/recaps/book-5/"
+    },
+    {
+      "id": "src-supersummary-b5",
+      "kind": "editorial",
+      "trust": "corroborating",
+      "title": "The Butcher's Masquerade Summary (SuperSummary)",
+      "url": "https://www.supersummary.com/the-butchers-masquerade/summary/"
+    },
+    {
+      "id": "src-sparknotesai-b5",
+      "kind": "editorial",
+      "trust": "candidate",
+      "title": "The Butcher's Masquerade Overview (SparkNotesAI)",
+      "url": "https://www.sparknotesai.com/books/bda1df1a-1a5a-40b1-a906-3993f3022bdb"
+    },
+    {
+      "id": "src-wiki-personal-space",
+      "kind": "wiki",
+      "trust": "corroborating",
+      "title": "Personal Space (Dungeon Crawler Carl Wiki)",
+      "url": "https://dungeon-crawler-carl.fandom.com/wiki/Personal_Space"
+    },
+    {
       "id": "src-fandom-sponsors-p125-f6",
       "kind": "wiki",
       "trust": "corroborating",
@@ -2153,6 +2258,27 @@
       "trust": "corroborating",
       "title": "Here's Some Good Shit Because You're Gonna Need It Box | Dungeon Crawler Carl Wiki",
       "url": "https://dungeon-crawler-carl.fandom.com/wiki/Here%27s_Some_Good_Shit_Because_You%27re_Gonna_Need_It_Box"
+    },
+    {
+      "id": "src-wikipedia-dcc",
+      "kind": "wiki",
+      "trust": "corroborating",
+      "title": "Dungeon Crawler Carl (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Dungeon_Crawler_Carl"
+    },
+    {
+      "id": "src-sparknotesai-epilogue",
+      "kind": "editorial",
+      "trust": "candidate",
+      "title": "Epilogue — The Butcher's Masquerade (StoriLuna / SparkNotesAI)",
+      "url": "https://www.sparknotesai.com/books/bda1df1a-1a5a-40b1-a906-3993f3022bdb/chapters/5789747f-213a-4761-806f-1cc584b0103b"
+    },
+    {
+      "id": "src-reddit-b5-lb",
+      "kind": "discussion",
+      "trust": "candidate",
+      "title": "Leaderboard at end of Book 5 (r/DungeonCrawlerCarl)",
+      "url": "https://www.reddit.com/r/DungeonCrawlerCarl/comments/1norsem/leaderboard_at_end_of_book_5/"
     }
   ],
   "initialState": {
@@ -11165,8 +11291,80 @@
       }
     },
     {
-      "id": "evt-f5-crafting-surefire",
+      "id": "evt-f5-broadcast-entry-telemetry",
       "sequence": 294,
+      "type": "BroadcastUpdated",
+      "position": {
+        "floor": 5,
+        "book": 4,
+        "chapter": 1
+      },
+      "summary": "Carl enters Floor 5 with 1.43 Quintillion views, 7 Quadrillion followers, and an 800,000-gold bounty (x2 stairwell multiplier).",
+      "evidence": [
+        {
+          "sourceId": "src-wiki-carl-f5",
+          "confidence": "confirmed",
+          "locator": {
+            "book": 4,
+            "chapter": 1
+          }
+        },
+        {
+          "sourceId": "src-wiki-ratings",
+          "confidence": "confirmed",
+          "locator": {
+            "book": 4,
+            "chapter": 1
+          }
+        },
+        {
+          "sourceId": "src-fandom-leaderboard-f5",
+          "confidence": "confirmed",
+          "locator": {
+            "book": 4,
+            "chapter": 1
+          }
+        }
+      ],
+      "viewers": 1430000000000000000,
+      "followers": 7000000000000000
+    },
+    {
+      "id": "evt-f5-chat-bubble-quadrant-unlocked",
+      "sequence": 295,
+      "type": "ChatChannelUnlocked",
+      "position": {
+        "floor": 5,
+        "book": 4,
+        "chapter": 1
+      },
+      "summary": "Cross-Quadrant Bubble Chat enables HUD messaging across all four elemental quadrants inside Bubble #543.",
+      "evidence": [
+        {
+          "sourceId": "src-wiki-chat",
+          "confidence": "confirmed",
+          "locator": {
+            "book": 4,
+            "chapter": 1
+          }
+        }
+      ],
+      "channel": {
+        "channelId": "ch-f5-bubble-543",
+        "kind": "external",
+        "label": "Bubble #543 Cross-Quadrant Chat",
+        "participants": [
+          "Carl",
+          "Bubble #543 Crawlers"
+        ],
+        "direction": "two-way",
+        "ephemeral": false,
+        "note": "Allows crawlers across Air, Land, Sea, and Subterranean quadrants within Bubble #543 to communicate."
+      }
+    },
+    {
+      "id": "evt-f5-crafting-surefire",
+      "sequence": 296,
       "type": "NarrativeEvent",
       "position": {
         "floor": 5,
@@ -11195,8 +11393,131 @@
       "kind": "other"
     },
     {
+      "id": "evt-f5-msg-gwen-air-quadrant",
+      "sequence": 297,
+      "type": "MessageReceived",
+      "position": {
+        "floor": 5,
+        "book": 4,
+        "chapter": 2
+      },
+      "summary": "Carl messages Bubble #543 crawlers and exchanges direct messages with Gwen in Book 4, Chapter 2.",
+      "evidence": [
+        {
+          "sourceId": "src-booklovers-bk4-p355-f5",
+          "confidence": "corroborated",
+          "locator": {
+            "book": 4,
+            "chapter": 2
+          }
+        }
+      ],
+      "message": {
+        "messageId": "msg-f5-gwen-air-quadrant",
+        "channelId": "ch-f5-bubble-543",
+        "channelKind": "external",
+        "sender": "Gwen",
+        "recipients": [
+          "Carl"
+        ],
+        "direction": "two-way",
+        "ephemeral": false,
+        "summary": "Replies to Carl’s Bubble #543 ally inquiry after arrival in the Air Quadrant.",
+        "verbatimTextKnown": false
+      }
+    },
+    {
+      "id": "evt-f5-leaderboard-opening",
+      "sequence": 298,
+      "type": "LeaderboardPublished",
+      "position": {
+        "floor": 5,
+        "book": 4,
+        "chapter": 4
+      },
+      "summary": "Floor 5 Opening Official Top-10 Leaderboard ranks Lucia Mar #1, Carl #2 (Level 41, 1,000,000g), Prepotente #3, and Princess Donut #4 (Level 33, 600,000g).",
+      "evidence": [
+        {
+          "sourceId": "src-fandom-leaderboard-f5",
+          "confidence": "confirmed",
+          "locator": {
+            "book": 4,
+            "chapter": 4
+          }
+        }
+      ],
+      "status": "official",
+      "label": "Floor 5 Opening · Official Top-10",
+      "note": "Consecutive Top-10 crawlers carry x2 multiplied bounties; Katia drops off and Ifechi is removed after Floor 4 death.",
+      "entries": [
+        {
+          "rank": 1,
+          "crawlerName": "Lucia Mar",
+          "level": 38,
+          "bountyGold": 2000000
+        },
+        {
+          "rank": 2,
+          "crawlerName": "Carl",
+          "crawlerId": "crawler-carl",
+          "level": 41,
+          "bountyGold": 1000000
+        },
+        {
+          "rank": 3,
+          "crawlerName": "Prepotente",
+          "crawlerId": "crawler-prepotente",
+          "level": 35,
+          "bountyGold": 800000
+        },
+        {
+          "rank": 4,
+          "crawlerName": "Princess Donut",
+          "crawlerId": "crawler-donut",
+          "level": 33,
+          "bountyGold": 600000
+        },
+        {
+          "rank": 5,
+          "crawlerName": "Quan Ch",
+          "level": 43,
+          "bountyGold": 400000
+        },
+        {
+          "rank": 6,
+          "crawlerName": "Dmitri & Maxim Popov",
+          "level": 33,
+          "bountyGold": 200000
+        },
+        {
+          "rank": 7,
+          "crawlerName": "Miriam Dom",
+          "level": 31,
+          "bountyGold": 200000
+        },
+        {
+          "rank": 8,
+          "crawlerName": "Elle McGib",
+          "level": 33,
+          "bountyGold": 100000
+        },
+        {
+          "rank": 9,
+          "crawlerName": "Bogdon Ro",
+          "level": 31,
+          "bountyGold": 100000
+        },
+        {
+          "rank": 10,
+          "crawlerName": "Florin",
+          "level": 33,
+          "bountyGold": 200000
+        }
+      ]
+    },
+    {
       "id": "evt-f5-spell-donut-astral-paw",
-      "sequence": 295,
+      "sequence": 299,
       "type": "SpellGranted",
       "position": {
         "floor": 5,
@@ -11243,7 +11564,7 @@
     },
     {
       "id": "evt-f5-f5-ach-002",
-      "sequence": 296,
+      "sequence": 300,
       "type": "AchievementUnlocked",
       "position": {
         "floor": 5,
@@ -11284,7 +11605,7 @@
     },
     {
       "id": "evt-f5-f5-ach-003",
-      "sequence": 297,
+      "sequence": 301,
       "type": "NarrativeEvent",
       "position": {
         "floor": 5,
@@ -11306,7 +11627,7 @@
     },
     {
       "id": "evt-f5-f5-qst-006",
-      "sequence": 298,
+      "sequence": 302,
       "type": "QuestUpdated",
       "position": {
         "floor": 5,
@@ -11336,7 +11657,7 @@
     },
     {
       "id": "evt-f5-f5-qst-007",
-      "sequence": 299,
+      "sequence": 303,
       "type": "QuestUpdated",
       "position": {
         "floor": 5,
@@ -11375,7 +11696,7 @@
     },
     {
       "id": "evt-f5-f5-qst-008",
-      "sequence": 300,
+      "sequence": 304,
       "type": "QuestUpdated",
       "position": {
         "floor": 5,
@@ -11407,7 +11728,7 @@
     },
     {
       "id": "evt-f5-f5-qst-009",
-      "sequence": 301,
+      "sequence": 305,
       "type": "QuestUpdated",
       "position": {
         "floor": 5,
@@ -11446,7 +11767,7 @@
     },
     {
       "id": "evt-f5-sponsorship-carl-oipan",
-      "sequence": 302,
+      "sequence": 306,
       "type": "SponsorshipUpdated",
       "position": {
         "floor": 5,
@@ -11489,7 +11810,7 @@
     },
     {
       "id": "evt-f5-sponsorship-donut-veriluxx",
-      "sequence": 303,
+      "sequence": 307,
       "type": "SponsorshipUpdated",
       "position": {
         "floor": 5,
@@ -11526,7 +11847,7 @@
     },
     {
       "id": "evt-f5-spine-001",
-      "sequence": 304,
+      "sequence": 308,
       "type": "NarrativeEvent",
       "position": {
         "floor": 5,
@@ -11554,7 +11875,7 @@
     },
     {
       "id": "evt-f5-rule-gate-feral-gods",
-      "sequence": 305,
+      "sequence": 309,
       "type": "NarrativeEvent",
       "position": {
         "floor": 5,
@@ -11595,7 +11916,7 @@
     },
     {
       "id": "evt-f5-f5-qst-002",
-      "sequence": 306,
+      "sequence": 310,
       "type": "QuestUpdated",
       "position": {
         "floor": 5,
@@ -11633,7 +11954,7 @@
     },
     {
       "id": "evt-f5-rule-emberus-worship",
-      "sequence": 307,
+      "sequence": 311,
       "type": "NarrativeEvent",
       "position": {
         "floor": 5,
@@ -11661,7 +11982,7 @@
     },
     {
       "id": "evt-f5-spell-donut-wall-of-fire",
-      "sequence": 308,
+      "sequence": 312,
       "type": "SpellGranted",
       "position": {
         "floor": 5,
@@ -11695,7 +12016,7 @@
     },
     {
       "id": "evt-f5-f5-qst-010",
-      "sequence": 309,
+      "sequence": 313,
       "type": "QuestUpdated",
       "position": {
         "floor": 5,
@@ -11727,7 +12048,7 @@
     },
     {
       "id": "evt-f5-f5-qst-011",
-      "sequence": 310,
+      "sequence": 314,
       "type": "QuestUpdated",
       "position": {
         "floor": 5,
@@ -11766,7 +12087,7 @@
     },
     {
       "id": "evt-f5-crafting-coffee-shop-author-kit",
-      "sequence": 311,
+      "sequence": 315,
       "type": "NarrativeEvent",
       "position": {
         "floor": 5,
@@ -11796,7 +12117,7 @@
     },
     {
       "id": "evt-f5-f5-ach-005",
-      "sequence": 312,
+      "sequence": 316,
       "type": "AchievementUnlocked",
       "position": {
         "floor": 5,
@@ -11851,7 +12172,7 @@
     },
     {
       "id": "evt-f5-sponsorship-katia-squim",
-      "sequence": 313,
+      "sequence": 317,
       "type": "SponsorshipUpdated",
       "position": {
         "floor": 5,
@@ -11869,7 +12190,7 @@
           }
         },
         {
-          "sourceId": "src-fandom-sponsors-p125-f5",
+          "sourceId": "src-wiki-sponsors",
           "confidence": "confirmed",
           "locator": {
             "book": 4,
@@ -11886,7 +12207,7 @@
     },
     {
       "id": "evt-f5-spine-002",
-      "sequence": 314,
+      "sequence": 318,
       "type": "NarrativeEvent",
       "position": {
         "floor": 5,
@@ -11908,7 +12229,7 @@
     },
     {
       "id": "evt-f5-mongo-level-29",
-      "sequence": 315,
+      "sequence": 319,
       "type": "PetUpdated",
       "position": {
         "floor": 5,
@@ -11930,7 +12251,7 @@
     },
     {
       "id": "evt-f5-f5-qst-003",
-      "sequence": 316,
+      "sequence": 320,
       "type": "QuestUpdated",
       "position": {
         "floor": 5,
@@ -11967,8 +12288,95 @@
       }
     },
     {
+      "id": "evt-f5-leaderboard-midfloor",
+      "sequence": 321,
+      "type": "LeaderboardPublished",
+      "position": {
+        "floor": 5,
+        "book": 4
+      },
+      "summary": "Floor 5 Mid-Floor Official Top-10 Leaderboard keeps Carl #2 (Level 44) and Donut #4 (Level 36) while Chirag Ali enters at #10.",
+      "evidence": [
+        {
+          "sourceId": "src-fandom-leaderboard-f5",
+          "confidence": "confirmed",
+          "locator": {
+            "book": 4
+          }
+        }
+      ],
+      "status": "official",
+      "label": "Floor 5 Mid-Floor · Official Top-10",
+      "note": "Scheduled mid-floor update: Carl remains #2 at Level 44 while Chirag Ali replaces Florin at #10.",
+      "entries": [
+        {
+          "rank": 1,
+          "crawlerName": "Lucia Mar",
+          "level": 41,
+          "bountyGold": 2000000
+        },
+        {
+          "rank": 2,
+          "crawlerName": "Carl",
+          "crawlerId": "crawler-carl",
+          "level": 44,
+          "bountyGold": 1000000
+        },
+        {
+          "rank": 3,
+          "crawlerName": "Prepotente",
+          "crawlerId": "crawler-prepotente",
+          "level": 38,
+          "bountyGold": 800000
+        },
+        {
+          "rank": 4,
+          "crawlerName": "Princess Donut",
+          "crawlerId": "crawler-donut",
+          "level": 36,
+          "bountyGold": 600000
+        },
+        {
+          "rank": 5,
+          "crawlerName": "Dmitri & Maxim Popov",
+          "level": 37,
+          "bountyGold": 400000
+        },
+        {
+          "rank": 6,
+          "crawlerName": "Miriam Dom",
+          "level": 34,
+          "bountyGold": 200000
+        },
+        {
+          "rank": 7,
+          "crawlerName": "Quan Ch",
+          "level": 45,
+          "bountyGold": 200000
+        },
+        {
+          "rank": 8,
+          "crawlerName": "Elle McGib",
+          "level": 35,
+          "bountyGold": 100000
+        },
+        {
+          "rank": 9,
+          "crawlerName": "Bogdon Ro",
+          "level": 35,
+          "bountyGold": 100000
+        },
+        {
+          "rank": 10,
+          "crawlerName": "Chirag Ali",
+          "level": 35,
+          "bountyGold": 100000
+        }
+      ]
+    },
+    {
       "id": "evt-f5-crafting-robot-donut-trap",
-      "sequence": 317,
+      "sequence": 322,
       "type": "NarrativeEvent",
       "position": {
         "floor": 5,
@@ -12005,8 +12413,52 @@
       "kind": "other"
     },
     {
+      "id": "evt-f5-broadcast-veriluxx-infomercial",
+      "sequence": 323,
+      "type": "NarrativeEvent",
+      "position": {
+        "floor": 5,
+        "book": 4,
+        "chapter": 18
+      },
+      "summary": "Carl and Donut film the off-dungeon Veriluxx RealPet infomercial broadcast while Carl’s rigged Robot Donut kills Borant liaison Loita backstage.",
+      "evidence": [
+        {
+          "sourceId": "src-booklovers-bk4-p355-f5",
+          "confidence": "confirmed",
+          "locator": {
+            "book": 4,
+            "chapter": 18
+          }
+        }
+      ],
+      "kind": "other"
+    },
+    {
+      "id": "evt-f5-note-cookbook-loita-dedication",
+      "sequence": 324,
+      "type": "NarrativeEvent",
+      "position": {
+        "floor": 5,
+        "book": 4,
+        "chapter": 18
+      },
+      "summary": "Carl writes a 25th Edition Dungeon Anarchist’s Cookbook entry dedicating Loita’s assassination to Coolie and Bonnie (“They will not break me. One.”).",
+      "evidence": [
+        {
+          "sourceId": "src-booklovers-bk4-p355-f5",
+          "confidence": "confirmed",
+          "locator": {
+            "book": 4,
+            "chapter": 18
+          }
+        }
+      ],
+      "kind": "other"
+    },
+    {
       "id": "evt-f5-off-dungeon-gap",
-      "sequence": 318,
+      "sequence": 325,
       "type": "NarrativeEvent",
       "position": {
         "floor": 5,
@@ -12028,7 +12480,7 @@
     },
     {
       "id": "evt-f5-samantha-recovered",
-      "sequence": 319,
+      "sequence": 326,
       "type": "NarrativeEvent",
       "position": {
         "floor": 5,
@@ -12063,7 +12515,7 @@
     },
     {
       "id": "evt-f5-f5-qst-004",
-      "sequence": 320,
+      "sequence": 327,
       "type": "QuestUpdated",
       "position": {
         "floor": 5,
@@ -12101,7 +12553,7 @@
     },
     {
       "id": "evt-f5-spine-003",
-      "sequence": 321,
+      "sequence": 328,
       "type": "NarrativeEvent",
       "position": {
         "floor": 5,
@@ -12130,7 +12582,7 @@
     },
     {
       "id": "evt-f5-samantha-awakened",
-      "sequence": 322,
+      "sequence": 329,
       "type": "NarrativeEvent",
       "position": {
         "floor": 5,
@@ -12166,7 +12618,7 @@
     },
     {
       "id": "evt-f5-katia-hanzo-spell",
-      "sequence": 323,
+      "sequence": 330,
       "type": "NarrativeEvent",
       "position": {
         "floor": 5,
@@ -12196,7 +12648,7 @@
     },
     {
       "id": "evt-f5-f5-qst-012",
-      "sequence": 324,
+      "sequence": 331,
       "type": "QuestUpdated",
       "position": {
         "floor": 5,
@@ -12226,7 +12678,7 @@
     },
     {
       "id": "evt-f5-f5-qst-013",
-      "sequence": 325,
+      "sequence": 332,
       "type": "QuestUpdated",
       "position": {
         "floor": 5,
@@ -12265,7 +12717,7 @@
     },
     {
       "id": "evt-f5-f5-ach-009",
-      "sequence": 326,
+      "sequence": 333,
       "type": "AchievementUnlocked",
       "position": {
         "floor": 5,
@@ -12306,7 +12758,7 @@
     },
     {
       "id": "evt-f5-samantha-hired-trainer",
-      "sequence": 327,
+      "sequence": 334,
       "type": "NarrativeEvent",
       "position": {
         "floor": 5,
@@ -12335,7 +12787,7 @@
     },
     {
       "id": "evt-f5-mongo-shrapnel-injury",
-      "sequence": 328,
+      "sequence": 335,
       "type": "PetUpdated",
       "position": {
         "floor": 5,
@@ -12356,7 +12808,7 @@
     },
     {
       "id": "evt-f5-mongo-level-33",
-      "sequence": 329,
+      "sequence": 336,
       "type": "PetUpdated",
       "position": {
         "floor": 5,
@@ -12379,7 +12831,7 @@
     },
     {
       "id": "evt-f5-f5-ach-011",
-      "sequence": 330,
+      "sequence": 337,
       "type": "AchievementUnlocked",
       "position": {
         "floor": 5,
@@ -12427,8 +12879,42 @@
       }
     },
     {
+      "id": "evt-f5-msg-elle-emberus-alert",
+      "sequence": 338,
+      "type": "MessageReceived",
+      "position": {
+        "floor": 5,
+        "book": 4,
+        "chapter": 28
+      },
+      "summary": "Elle McGib messages Carl in Book 4, Chapter 28 warning that Emberus appeared outside searching for Orthrus.",
+      "evidence": [
+        {
+          "sourceId": "src-booklovers-bk4-p355-f5",
+          "confidence": "confirmed",
+          "locator": {
+            "book": 4,
+            "chapter": 28
+          }
+        }
+      ],
+      "message": {
+        "messageId": "msg-f5-elle-emberus-alert",
+        "channelId": "ch-f5-bubble-543",
+        "channelKind": "external",
+        "sender": "Elle McGib",
+        "recipients": [
+          "Carl"
+        ],
+        "direction": "two-way",
+        "ephemeral": false,
+        "summary": "Alerts Carl that the fire god Emberus has materialized outside searching for Orthrus.",
+        "verbatimTextKnown": false
+      }
+    },
+    {
       "id": "evt-f5-f5-qst-014",
-      "sequence": 331,
+      "sequence": 339,
       "type": "QuestUpdated",
       "position": {
         "floor": 5,
@@ -12460,7 +12946,7 @@
     },
     {
       "id": "evt-f5-f5-qst-015",
-      "sequence": 332,
+      "sequence": 340,
       "type": "QuestUpdated",
       "position": {
         "floor": 5,
@@ -12492,7 +12978,7 @@
     },
     {
       "id": "evt-f5-f5-qst-016",
-      "sequence": 333,
+      "sequence": 341,
       "type": "QuestUpdated",
       "position": {
         "floor": 5,
@@ -12524,7 +13010,7 @@
     },
     {
       "id": "evt-f5-f5-qst-018",
-      "sequence": 334,
+      "sequence": 342,
       "type": "QuestUpdated",
       "position": {
         "floor": 5,
@@ -12556,7 +13042,7 @@
     },
     {
       "id": "evt-f5-skill-carl-emberus-worship",
-      "sequence": 335,
+      "sequence": 343,
       "type": "SkillGranted",
       "position": {
         "floor": 5,
@@ -12606,7 +13092,7 @@
     },
     {
       "id": "evt-f5-f5-qst-017",
-      "sequence": 336,
+      "sequence": 344,
       "type": "QuestUpdated",
       "position": {
         "floor": 5,
@@ -12646,7 +13132,7 @@
     },
     {
       "id": "evt-f5-f5-qst-019",
-      "sequence": 337,
+      "sequence": 345,
       "type": "QuestUpdated",
       "position": {
         "floor": 5,
@@ -12678,7 +13164,7 @@
     },
     {
       "id": "evt-f5-spine-004",
-      "sequence": 338,
+      "sequence": 346,
       "type": "NarrativeEvent",
       "position": {
         "floor": 5,
@@ -12713,7 +13199,7 @@
     },
     {
       "id": "evt-f5-f5-qst-020",
-      "sequence": 339,
+      "sequence": 347,
       "type": "QuestUpdated",
       "position": {
         "floor": 5,
@@ -12753,7 +13239,7 @@
     },
     {
       "id": "evt-f5-f5-qst-021",
-      "sequence": 340,
+      "sequence": 348,
       "type": "QuestUpdated",
       "position": {
         "floor": 5,
@@ -12793,7 +13279,7 @@
     },
     {
       "id": "evt-f5-f5-ttl-001",
-      "sequence": 341,
+      "sequence": 349,
       "type": "NarrativeEvent",
       "position": {
         "floor": 5,
@@ -12828,7 +13314,7 @@
     },
     {
       "id": "evt-f5-final-crystal",
-      "sequence": 342,
+      "sequence": 350,
       "type": "NarrativeEvent",
       "position": {
         "floor": 5,
@@ -12849,7 +13335,7 @@
     },
     {
       "id": "evt-f5-samantha-launched-slit",
-      "sequence": 343,
+      "sequence": 351,
       "type": "NarrativeEvent",
       "position": {
         "floor": 5,
@@ -12879,7 +13365,7 @@
     },
     {
       "id": "evt-f5-skill-carl-sticky-feet",
-      "sequence": 344,
+      "sequence": 352,
       "type": "SkillGranted",
       "position": {
         "floor": 5,
@@ -12903,7 +13389,7 @@
     },
     {
       "id": "evt-f5-skill-carl-super-spreader",
-      "sequence": 345,
+      "sequence": 353,
       "type": "SkillGranted",
       "position": {
         "floor": 5,
@@ -12927,7 +13413,7 @@
     },
     {
       "id": "evt-f5-f5-ach-001",
-      "sequence": 346,
+      "sequence": 354,
       "type": "AchievementUnlocked",
       "position": {
         "floor": 5,
@@ -12973,7 +13459,7 @@
     },
     {
       "id": "evt-f5-f5-ach-004",
-      "sequence": 347,
+      "sequence": 355,
       "type": "AchievementUnlocked",
       "position": {
         "floor": 5,
@@ -13019,7 +13505,7 @@
     },
     {
       "id": "evt-f5-f5-ach-006",
-      "sequence": 348,
+      "sequence": 356,
       "type": "AchievementUnlocked",
       "position": {
         "floor": 5,
@@ -13058,7 +13544,7 @@
     },
     {
       "id": "evt-f5-f5-ach-007",
-      "sequence": 349,
+      "sequence": 357,
       "type": "AchievementUnlocked",
       "position": {
         "floor": 5,
@@ -13104,7 +13590,7 @@
     },
     {
       "id": "evt-f5-f5-ach-008",
-      "sequence": 350,
+      "sequence": 358,
       "type": "AchievementUnlocked",
       "position": {
         "floor": 5,
@@ -13150,7 +13636,7 @@
     },
     {
       "id": "evt-f5-f5-ach-010",
-      "sequence": 351,
+      "sequence": 359,
       "type": "AchievementUnlocked",
       "position": {
         "floor": 5,
@@ -13196,7 +13682,7 @@
     },
     {
       "id": "evt-f5-f5-ach-012",
-      "sequence": 352,
+      "sequence": 360,
       "type": "AchievementUnlocked",
       "position": {
         "floor": 5,
@@ -13242,7 +13728,7 @@
     },
     {
       "id": "evt-f5-f5-ach-013",
-      "sequence": 353,
+      "sequence": 361,
       "type": "AchievementUnlocked",
       "position": {
         "floor": 5,
@@ -13288,7 +13774,7 @@
     },
     {
       "id": "evt-f5-f5-ach-014",
-      "sequence": 354,
+      "sequence": 362,
       "type": "AchievementUnlocked",
       "position": {
         "floor": 5,
@@ -13327,7 +13813,7 @@
     },
     {
       "id": "evt-f5-f5-ach-015",
-      "sequence": 355,
+      "sequence": 363,
       "type": "AchievementUnlocked",
       "position": {
         "floor": 5,
@@ -13366,7 +13852,7 @@
     },
     {
       "id": "evt-f5-f5-ach-016",
-      "sequence": 356,
+      "sequence": 364,
       "type": "AchievementUnlocked",
       "position": {
         "floor": 5,
@@ -13412,7 +13898,7 @@
     },
     {
       "id": "evt-f5-f5-qst-005",
-      "sequence": 357,
+      "sequence": 365,
       "type": "QuestUpdated",
       "position": {
         "floor": 5,
@@ -13441,8 +13927,95 @@
       }
     },
     {
+      "id": "evt-f5-leaderboard-final",
+      "sequence": 366,
+      "type": "LeaderboardPublished",
+      "position": {
+        "floor": 5,
+        "book": 4
+      },
+      "summary": "Floor 5 Final Official Top-10 Leaderboard elevates Carl to #1 (Level 47, 2,000,000g bounty) ahead of Lucia Mar (#2) and Prepotente (#3), with Princess Donut #4.",
+      "evidence": [
+        {
+          "sourceId": "src-fandom-leaderboard-f5",
+          "confidence": "confirmed",
+          "locator": {
+            "book": 4
+          }
+        }
+      ],
+      "status": "official",
+      "label": "Floor 5 Final · Official Top-10",
+      "note": "Final Floor 5 recap elevates Carl to #1 (2,000,000g x2 bounty) and moves Eva Sigrid into #9; Carl’s level is reported as L47 on wiki (L38 in secondary summary).",
+      "entries": [
+        {
+          "rank": 1,
+          "crawlerName": "Carl",
+          "crawlerId": "crawler-carl",
+          "level": 47,
+          "bountyGold": 2000000
+        },
+        {
+          "rank": 2,
+          "crawlerName": "Lucia Mar",
+          "level": 48,
+          "bountyGold": 1000000
+        },
+        {
+          "rank": 3,
+          "crawlerName": "Prepotente",
+          "crawlerId": "crawler-prepotente",
+          "level": 55,
+          "bountyGold": 800000
+        },
+        {
+          "rank": 4,
+          "crawlerName": "Princess Donut",
+          "crawlerId": "crawler-donut",
+          "level": 39,
+          "bountyGold": 600000
+        },
+        {
+          "rank": 5,
+          "crawlerName": "Dmitri & Maxim Popov",
+          "level": 43,
+          "bountyGold": 400000
+        },
+        {
+          "rank": 6,
+          "crawlerName": "Miriam Dom",
+          "level": 52,
+          "bountyGold": 200000
+        },
+        {
+          "rank": 7,
+          "crawlerName": "Elle McGib",
+          "level": 47,
+          "bountyGold": 100000
+        },
+        {
+          "rank": 8,
+          "crawlerName": "Bogdon Ro",
+          "level": 44,
+          "bountyGold": 100000
+        },
+        {
+          "rank": 9,
+          "crawlerName": "Eva Sigrid",
+          "level": 40,
+          "bountyGold": 100000
+        },
+        {
+          "rank": 10,
+          "crawlerName": "Quan Ch",
+          "level": 48,
+          "bountyGold": 200000
+        }
+      ]
+    },
+    {
       "id": "evt-f5-descended",
-      "sequence": 358,
+      "sequence": 367,
       "type": "NarrativeEvent",
       "position": {
         "floor": 5,
@@ -13471,7 +14044,7 @@
     },
     {
       "id": "evt-f6-entered",
-      "sequence": 359,
+      "sequence": 368,
       "type": "NarrativeEvent",
       "position": {
         "floor": 6,
@@ -13515,7 +14088,7 @@
     },
     {
       "id": "evt-f6-mordecai-pocket-kuma",
-      "sequence": 360,
+      "sequence": 369,
       "type": "NarrativeEvent",
       "position": {
         "floor": 6,
@@ -13545,7 +14118,7 @@
     },
     {
       "id": "evt-f6-skill-carl-explosives-agent-provocateur",
-      "sequence": 361,
+      "sequence": 370,
       "type": "SkillGranted",
       "position": {
         "floor": 6,
@@ -13588,7 +14161,7 @@
     },
     {
       "id": "evt-f6-spell-donut-standing-ovation",
-      "sequence": 362,
+      "sequence": 371,
       "type": "SpellGranted",
       "position": {
         "floor": 6,
@@ -13635,7 +14208,7 @@
     },
     {
       "id": "evt-f6-spell-donut-encore",
-      "sequence": 363,
+      "sequence": 372,
       "type": "SpellGranted",
       "position": {
         "floor": 6,
@@ -13682,7 +14255,7 @@
     },
     {
       "id": "evt-f6-crafting-sappers-table-lvl5",
-      "sequence": 364,
+      "sequence": 373,
       "type": "NarrativeEvent",
       "position": {
         "floor": 6,
@@ -13711,8 +14284,125 @@
       "kind": "other"
     },
     {
+      "id": "evt-f6-broadcast-opening-telemetry",
+      "sequence": 374,
+      "type": "BroadcastUpdated",
+      "position": {
+        "floor": 6,
+        "book": 5,
+        "chapter": 1
+      },
+      "summary": "Carl opens Floor 6 with 512 Sextillion cumulative views and a 3,000,000-gold bounty (x3 consecutive Top-10 multiplier).",
+      "evidence": [
+        {
+          "sourceId": "src-wiki-ratings",
+          "confidence": "confirmed",
+          "locator": {
+            "book": 5,
+            "chapter": 1
+          }
+        },
+        {
+          "sourceId": "src-fandom-leaderboard-f6",
+          "confidence": "confirmed",
+          "locator": {
+            "book": 5,
+            "chapter": 1
+          }
+        }
+      ],
+      "viewers": 5.12e+23
+    },
+    {
+      "id": "evt-f6-leaderboard-opening",
+      "sequence": 375,
+      "type": "LeaderboardPublished",
+      "position": {
+        "floor": 6,
+        "book": 5
+      },
+      "summary": "Floor 6 Opening Official Top-10 Leaderboard keeps Carl #1 (Level 54, 3,000,000g bounty), Lucia Mar #2, Prepotente #3 (Level 55), and Princess Donut #4 (Level 41, 900,000g).",
+      "evidence": [
+        {
+          "sourceId": "src-fandom-leaderboard-f6",
+          "confidence": "confirmed",
+          "locator": {
+            "book": 5
+          }
+        }
+      ],
+      "status": "official",
+      "label": "Floor 6 Opening · Official Top-10",
+      "note": "Floor 6 opening leaderboard with x3 consecutive Top-10 bounty multipliers; Carl holds #1 at Level 54 (3,000,000g).",
+      "entries": [
+        {
+          "rank": 1,
+          "crawlerName": "Carl",
+          "crawlerId": "crawler-carl",
+          "level": 54,
+          "bountyGold": 3000000
+        },
+        {
+          "rank": 2,
+          "crawlerName": "Lucia Mar",
+          "level": 48,
+          "bountyGold": 1500000
+        },
+        {
+          "rank": 3,
+          "crawlerName": "Prepotente",
+          "crawlerId": "crawler-prepotente",
+          "level": 55,
+          "bountyGold": 1200000
+        },
+        {
+          "rank": 4,
+          "crawlerName": "Princess Donut",
+          "crawlerId": "crawler-donut",
+          "level": 41,
+          "bountyGold": 900000
+        },
+        {
+          "rank": 5,
+          "crawlerName": "Dmitri & Maxim Popov",
+          "level": 44,
+          "bountyGold": 600000
+        },
+        {
+          "rank": 6,
+          "crawlerName": "Miriam Dom",
+          "level": 52,
+          "bountyGold": 300000
+        },
+        {
+          "rank": 7,
+          "crawlerName": "Elle McGib",
+          "level": 47,
+          "bountyGold": 200000
+        },
+        {
+          "rank": 8,
+          "crawlerName": "Bogdon Ro",
+          "level": 44,
+          "bountyGold": 200000
+        },
+        {
+          "rank": 9,
+          "crawlerName": "Eva Sigrid",
+          "level": 40,
+          "bountyGold": 200000
+        },
+        {
+          "rank": 10,
+          "crawlerName": "Quan Ch",
+          "level": 48,
+          "bountyGold": 300000
+        }
+      ]
+    },
+    {
       "id": "evt-f6-cretin-mercenaries-hired",
-      "sequence": 365,
+      "sequence": 376,
       "type": "NarrativeEvent",
       "position": {
         "floor": 6,
@@ -13770,7 +14460,7 @@
     },
     {
       "id": "evt-f6-spell-donut-laundry-day-lvl1",
-      "sequence": 366,
+      "sequence": 377,
       "type": "SpellGranted",
       "position": {
         "floor": 6,
@@ -13810,7 +14500,7 @@
     },
     {
       "id": "evt-f6-mongo-mates-kiwi",
-      "sequence": 367,
+      "sequence": 378,
       "type": "NarrativeEvent",
       "position": {
         "floor": 6,
@@ -13840,7 +14530,7 @@
     },
     {
       "id": "evt-f6-rule-hunters",
-      "sequence": 368,
+      "sequence": 379,
       "type": "NarrativeEvent",
       "position": {
         "floor": 6,
@@ -13874,7 +14564,7 @@
     },
     {
       "id": "evt-f6-rule-guild-marketplace",
-      "sequence": 369,
+      "sequence": 380,
       "type": "NarrativeEvent",
       "position": {
         "floor": 6,
@@ -13895,7 +14585,7 @@
     },
     {
       "id": "evt-f6-spine-001",
-      "sequence": 370,
+      "sequence": 381,
       "type": "NarrativeEvent",
       "position": {
         "floor": 6,
@@ -13917,7 +14607,7 @@
     },
     {
       "id": "evt-f6-f6-qst-001",
-      "sequence": 371,
+      "sequence": 382,
       "type": "QuestUpdated",
       "position": {
         "floor": 6,
@@ -13957,7 +14647,7 @@
     },
     {
       "id": "evt-f6-f6-ttl-001",
-      "sequence": 372,
+      "sequence": 383,
       "type": "NarrativeEvent",
       "position": {
         "floor": 6,
@@ -13987,7 +14677,7 @@
     },
     {
       "id": "evt-f6-sponsorship-carl-apothecary",
-      "sequence": 373,
+      "sequence": 384,
       "type": "SponsorshipUpdated",
       "position": {
         "floor": 6,
@@ -14037,7 +14727,7 @@
     },
     {
       "id": "evt-f6-sponsorship-donut-apothecary",
-      "sequence": 374,
+      "sequence": 385,
       "type": "SponsorshipUpdated",
       "position": {
         "floor": 6,
@@ -14080,7 +14770,7 @@
     },
     {
       "id": "evt-f6-sponsorship-katia-apothecary",
-      "sequence": 375,
+      "sequence": 386,
       "type": "SponsorshipUpdated",
       "position": {
         "floor": 6,
@@ -14122,7 +14812,7 @@
     },
     {
       "id": "evt-f6-spine-002",
-      "sequence": 376,
+      "sequence": 387,
       "type": "NarrativeEvent",
       "position": {
         "floor": 6,
@@ -14151,8 +14841,30 @@
       "kind": "other"
     },
     {
+      "id": "evt-f6-broadcast-odette-beatrice-show",
+      "sequence": 388,
+      "type": "NarrativeEvent",
+      "position": {
+        "floor": 6,
+        "book": 5,
+        "chapter": 19
+      },
+      "summary": "Odette hosts Carl, Princess Donut, and Beatrice’s hologram live on-air in Book 5, Chapter 19, alongside a planet-wide announcement that Valtay acquired 51% of Borant.",
+      "evidence": [
+        {
+          "sourceId": "src-booklovers-bk5-p355-f6",
+          "confidence": "confirmed",
+          "locator": {
+            "book": 5,
+            "chapter": 19
+          }
+        }
+      ],
+      "kind": "other"
+    },
+    {
       "id": "evt-f6-sponsorship-carl-valtay-voided",
-      "sequence": 377,
+      "sequence": 389,
       "type": "SponsorshipUpdated",
       "position": {
         "floor": 6,
@@ -14203,7 +14915,7 @@
     },
     {
       "id": "evt-f6-safehome-yolanda-founded",
-      "sequence": 378,
+      "sequence": 390,
       "type": "NarrativeEvent",
       "position": {
         "floor": 6,
@@ -14233,7 +14945,7 @@
     },
     {
       "id": "evt-f6-royal-court-joins-guild",
-      "sequence": 379,
+      "sequence": 391,
       "type": "NarrativeEvent",
       "position": {
         "floor": 6,
@@ -14277,7 +14989,7 @@
     },
     {
       "id": "evt-f6-katia-party-left",
-      "sequence": 380,
+      "sequence": 392,
       "type": "PartyMemberLeft",
       "position": {
         "floor": 6,
@@ -14328,7 +15040,7 @@
     },
     {
       "id": "evt-f6-kiwi-charmed-minion",
-      "sequence": 381,
+      "sequence": 393,
       "type": "NarrativeEvent",
       "position": {
         "floor": 6,
@@ -14347,8 +15059,45 @@
       "kind": "other"
     },
     {
+      "id": "evt-f6-chat-guild-safehome-yolanda-unlocked",
+      "sequence": 394,
+      "type": "ChatChannelUnlocked",
+      "position": {
+        "floor": 6,
+        "book": 5,
+        "chapter": 21
+      },
+      "summary": "Joining Safehome Yolanda unlocks shared Guild Chat uniting allied crawler parties under Guildmaster Imani.",
+      "evidence": [
+        {
+          "sourceId": "src-fandom-safehome-yolanda-p355-f6",
+          "confidence": "confirmed",
+          "locator": {
+            "book": 5,
+            "chapter": 21
+          }
+        }
+      ],
+      "channel": {
+        "channelId": "ch-f6-guild-safehome-yolanda",
+        "kind": "external",
+        "label": "Safehome Yolanda Guild Chat",
+        "participants": [
+          "Carl",
+          "Princess Donut",
+          "Imani",
+          "Katia Grim",
+          "Elle McGib",
+          "Safehome Yolanda Members"
+        ],
+        "direction": "two-way",
+        "ephemeral": false,
+        "note": "Shared guild messaging channel connecting personal spaces around Safehome Yolanda."
+      }
+    },
+    {
       "id": "evt-f6-f6-ach-016",
-      "sequence": 382,
+      "sequence": 395,
       "type": "AchievementUnlocked",
       "position": {
         "floor": 6,
@@ -14396,7 +15145,7 @@
     },
     {
       "id": "evt-f6-spell-donut-fireball-lvl10",
-      "sequence": 383,
+      "sequence": 396,
       "type": "SpellGranted",
       "position": {
         "floor": 6,
@@ -14438,8 +15187,42 @@
       }
     },
     {
+      "id": "evt-f6-msg-katia-langley-wipeout",
+      "sequence": 397,
+      "type": "MessageReceived",
+      "position": {
+        "floor": 6,
+        "book": 5,
+        "chapter": 25
+      },
+      "summary": "Katia Grim messages Carl in Book 5, Chapter 25 reporting that Hunter Vrah wiped out Langley and his entire team.",
+      "evidence": [
+        {
+          "sourceId": "src-booklovers-bk5-p355-f6",
+          "confidence": "confirmed",
+          "locator": {
+            "book": 5,
+            "chapter": 25
+          }
+        }
+      ],
+      "message": {
+        "messageId": "msg-f6-katia-langley-wipeout",
+        "channelId": "ch-f6-guild-safehome-yolanda",
+        "channelKind": "external",
+        "sender": "Katia Grim",
+        "recipients": [
+          "Carl"
+        ],
+        "direction": "two-way",
+        "ephemeral": false,
+        "summary": "Reports Vrah eliminated Langley and his team while cornering Bogdon Ro.",
+        "verbatimTextKnown": false
+      }
+    },
+    {
       "id": "evt-f6-f6-qst-002",
-      "sequence": 384,
+      "sequence": 398,
       "type": "QuestUpdated",
       "position": {
         "floor": 6,
@@ -14470,7 +15253,7 @@
     },
     {
       "id": "evt-f6-f6-qst-003",
-      "sequence": 385,
+      "sequence": 399,
       "type": "QuestUpdated",
       "position": {
         "floor": 6,
@@ -14507,7 +15290,7 @@
     },
     {
       "id": "evt-f6-f6-qst-004",
-      "sequence": 386,
+      "sequence": 400,
       "type": "QuestUpdated",
       "position": {
         "floor": 6,
@@ -14547,7 +15330,7 @@
     },
     {
       "id": "evt-f6-f6-qst-005",
-      "sequence": 387,
+      "sequence": 401,
       "type": "QuestUpdated",
       "position": {
         "floor": 6,
@@ -14579,7 +15362,7 @@
     },
     {
       "id": "evt-f6-skill-carl-dangerous-explosives",
-      "sequence": 388,
+      "sequence": 402,
       "type": "SkillGranted",
       "position": {
         "floor": 6,
@@ -14613,8 +15396,30 @@
       "description": "Specialized explosive handling skill boosted by +2 from Carl’s Bomb Upgrade Patch on Floor 6."
     },
     {
+      "id": "evt-f6-broadcast-crawlcon-panel",
+      "sequence": 403,
+      "type": "NarrativeEvent",
+      "position": {
+        "floor": 6,
+        "book": 5,
+        "chapter": 33
+      },
+      "summary": "Carl appears on a 4-hour CrawlCon hologram panel with Circe Took in Book 5, Chapter 33.",
+      "evidence": [
+        {
+          "sourceId": "src-booklovers-bk5-p355-f6",
+          "confidence": "confirmed",
+          "locator": {
+            "book": 5,
+            "chapter": 33
+          }
+        }
+      ],
+      "kind": "other"
+    },
+    {
       "id": "evt-f6-sponsorship-carl-plenty",
-      "sequence": 389,
+      "sequence": 404,
       "type": "SponsorshipUpdated",
       "position": {
         "floor": 6,
@@ -14665,7 +15470,7 @@
     },
     {
       "id": "evt-f6-spell-donut-laundry-day-lvl9",
-      "sequence": 390,
+      "sequence": 405,
       "type": "SpellGranted",
       "position": {
         "floor": 6,
@@ -14697,8 +15502,37 @@
       }
     },
     {
+      "id": "evt-f6-leaderboard-miriam-fallen",
+      "sequence": 406,
+      "type": "NarrativeEvent",
+      "position": {
+        "floor": 6,
+        "book": 5,
+        "chapter": 47
+      },
+      "summary": "Top-10 crawler Miriam Dom (#6) dies at sunrise in Book 5, Chapter 47, triggering a system-wide “A champion has fallen.” notice.",
+      "evidence": [
+        {
+          "sourceId": "src-fandom-leaderboard-f6",
+          "confidence": "confirmed",
+          "locator": {
+            "book": 5,
+            "chapter": 47
+          }
+        }
+      ],
+      "kind": "other",
+      "notificationDelivery": {
+        "delivered": true,
+        "kind": "system",
+        "severity": "critical",
+        "title": "A Champion Has Fallen",
+        "message": "Top-10 crawler Miriam Dom (#6) has died on Floor 6."
+      }
+    },
+    {
       "id": "evt-f6-creeping-apocalypse",
-      "sequence": 391,
+      "sequence": 407,
       "type": "NarrativeEvent",
       "position": {
         "floor": 6,
@@ -14734,7 +15568,7 @@
     },
     {
       "id": "evt-f6-rule-blood-bar",
-      "sequence": 392,
+      "sequence": 408,
       "type": "NarrativeEvent",
       "position": {
         "floor": 6,
@@ -14770,7 +15604,7 @@
     },
     {
       "id": "evt-f6-spine-003",
-      "sequence": 393,
+      "sequence": 409,
       "type": "NarrativeEvent",
       "position": {
         "floor": 6,
@@ -14800,7 +15634,7 @@
     },
     {
       "id": "evt-f6-spell-donut-laundry-day-lvl12",
-      "sequence": 394,
+      "sequence": 410,
       "type": "SpellGranted",
       "position": {
         "floor": 6,
@@ -14848,7 +15682,7 @@
     },
     {
       "id": "evt-f6-katia-floor6-skills-spells",
-      "sequence": 395,
+      "sequence": 411,
       "type": "NarrativeEvent",
       "position": {
         "floor": 6,
@@ -14886,7 +15720,7 @@
     },
     {
       "id": "evt-f6-cookbook-masquerade-plans",
-      "sequence": 396,
+      "sequence": 412,
       "type": "NarrativeEvent",
       "position": {
         "floor": 6,
@@ -14916,7 +15750,7 @@
     },
     {
       "id": "evt-f6-rule-masquerade",
-      "sequence": 397,
+      "sequence": 413,
       "type": "NarrativeEvent",
       "position": {
         "floor": 6,
@@ -14944,7 +15778,7 @@
     },
     {
       "id": "evt-f6-masquerade-start",
-      "sequence": 398,
+      "sequence": 414,
       "type": "NarrativeEvent",
       "position": {
         "floor": 6,
@@ -14973,7 +15807,7 @@
     },
     {
       "id": "evt-f6-sponsorship-donut-empress-dnadia",
-      "sequence": 399,
+      "sequence": 415,
       "type": "SponsorshipUpdated",
       "position": {
         "floor": 6,
@@ -15008,8 +15842,42 @@
       "note": "Ascended from Princess to Empress; at The Butcher's Masquerade, speaking directly to Carl instead of Donut highlights strict patron-to-crawler speech restrictions."
     },
     {
+      "id": "evt-f6-msg-carl-mordecai-prize-counter",
+      "sequence": 416,
+      "type": "MessageReceived",
+      "position": {
+        "floor": 6,
+        "book": 5,
+        "chapter": 68
+      },
+      "summary": "Carl messages Mordecai in Book 5, Chapter 68 regarding the 100-hunter-hands cost of Queen’s memorial crystal at Chaco’s Masquerade prize counter.",
+      "evidence": [
+        {
+          "sourceId": "src-booklovers-bk5-p355-f6",
+          "confidence": "confirmed",
+          "locator": {
+            "book": 5,
+            "chapter": 68
+          }
+        }
+      ],
+      "message": {
+        "messageId": "msg-f6-carl-mordecai-prize",
+        "channelId": "ch-party-royal-court",
+        "channelKind": "manager",
+        "sender": "Carl",
+        "recipients": [
+          "Mordecai (Manager)"
+        ],
+        "direction": "two-way",
+        "ephemeral": false,
+        "summary": "Asks Mordecai about Queen’s memorial crystal at Chaco’s Butcher’s Masquerade prize counter.",
+        "verbatimTextKnown": false
+      }
+    },
+    {
       "id": "evt-f6-spell-donut-all-eyes-on-me",
-      "sequence": 400,
+      "sequence": 417,
       "type": "SpellGranted",
       "position": {
         "floor": 6,
@@ -15050,7 +15918,7 @@
     },
     {
       "id": "evt-f6-mongo-level-34",
-      "sequence": 401,
+      "sequence": 418,
       "type": "PetUpdated",
       "position": {
         "floor": 6,
@@ -15081,7 +15949,7 @@
     },
     {
       "id": "evt-f6-ferdinand-charmed-minion",
-      "sequence": 402,
+      "sequence": 419,
       "type": "NarrativeEvent",
       "position": {
         "floor": 6,
@@ -15119,7 +15987,7 @@
     },
     {
       "id": "evt-f6-kiwi-reverted",
-      "sequence": 403,
+      "sequence": 420,
       "type": "NarrativeEvent",
       "position": {
         "floor": 6,
@@ -15161,7 +16029,7 @@
     },
     {
       "id": "evt-f6-katia-crown-sepsis-whore",
-      "sequence": 404,
+      "sequence": 421,
       "type": "NarrativeEvent",
       "position": {
         "floor": 6,
@@ -15202,7 +16070,7 @@
     },
     {
       "id": "evt-f6-samantha-masquerade-flight",
-      "sequence": 405,
+      "sequence": 422,
       "type": "NarrativeEvent",
       "position": {
         "floor": 6,
@@ -15231,7 +16099,7 @@
     },
     {
       "id": "evt-f6-spine-004",
-      "sequence": 406,
+      "sequence": 423,
       "type": "NarrativeEvent",
       "position": {
         "floor": 6,
@@ -15269,7 +16137,7 @@
     },
     {
       "id": "evt-f6-spell-donut-laundry-day-lvl15",
-      "sequence": 407,
+      "sequence": 424,
       "type": "SpellGranted",
       "position": {
         "floor": 6,
@@ -15317,7 +16185,7 @@
     },
     {
       "id": "evt-f6-prepotente-party-joined",
-      "sequence": 408,
+      "sequence": 425,
       "type": "PartyMemberJoined",
       "position": {
         "floor": 6,
@@ -15358,7 +16226,7 @@
     },
     {
       "id": "evt-f6-mongo-stowed-carrier",
-      "sequence": 409,
+      "sequence": 426,
       "type": "PetUpdated",
       "position": {
         "floor": 6,
@@ -15381,7 +16249,7 @@
     },
     {
       "id": "evt-f6-f6-ach-001",
-      "sequence": 410,
+      "sequence": 427,
       "type": "AchievementUnlocked",
       "position": {
         "floor": 6,
@@ -15420,7 +16288,7 @@
     },
     {
       "id": "evt-f6-f6-ach-002",
-      "sequence": 411,
+      "sequence": 428,
       "type": "AchievementUnlocked",
       "position": {
         "floor": 6,
@@ -15466,7 +16334,7 @@
     },
     {
       "id": "evt-f6-f6-ach-003",
-      "sequence": 412,
+      "sequence": 429,
       "type": "AchievementUnlocked",
       "position": {
         "floor": 6,
@@ -15513,7 +16381,7 @@
     },
     {
       "id": "evt-f6-f6-ach-004",
-      "sequence": 413,
+      "sequence": 430,
       "type": "AchievementUnlocked",
       "position": {
         "floor": 6,
@@ -15559,7 +16427,7 @@
     },
     {
       "id": "evt-f6-f6-ach-005",
-      "sequence": 414,
+      "sequence": 431,
       "type": "AchievementUnlocked",
       "position": {
         "floor": 6,
@@ -15605,7 +16473,7 @@
     },
     {
       "id": "evt-f6-f6-ach-006",
-      "sequence": 415,
+      "sequence": 432,
       "type": "AchievementUnlocked",
       "position": {
         "floor": 6,
@@ -15651,7 +16519,7 @@
     },
     {
       "id": "evt-f6-f6-ach-007",
-      "sequence": 416,
+      "sequence": 433,
       "type": "AchievementUnlocked",
       "position": {
         "floor": 6,
@@ -15690,7 +16558,7 @@
     },
     {
       "id": "evt-f6-f6-ach-008",
-      "sequence": 417,
+      "sequence": 434,
       "type": "AchievementUnlocked",
       "position": {
         "floor": 6,
@@ -15729,7 +16597,7 @@
     },
     {
       "id": "evt-f6-f6-ach-009",
-      "sequence": 418,
+      "sequence": 435,
       "type": "AchievementUnlocked",
       "position": {
         "floor": 6,
@@ -15775,7 +16643,7 @@
     },
     {
       "id": "evt-f6-f6-ach-010",
-      "sequence": 419,
+      "sequence": 436,
       "type": "AchievementUnlocked",
       "position": {
         "floor": 6,
@@ -15814,7 +16682,7 @@
     },
     {
       "id": "evt-f6-f6-ach-011",
-      "sequence": 420,
+      "sequence": 437,
       "type": "AchievementUnlocked",
       "position": {
         "floor": 6,
@@ -15860,7 +16728,7 @@
     },
     {
       "id": "evt-f6-f6-ach-012",
-      "sequence": 421,
+      "sequence": 438,
       "type": "AchievementUnlocked",
       "position": {
         "floor": 6,
@@ -15906,7 +16774,7 @@
     },
     {
       "id": "evt-f6-f6-ach-013",
-      "sequence": 422,
+      "sequence": 439,
       "type": "AchievementUnlocked",
       "position": {
         "floor": 6,
@@ -15950,7 +16818,7 @@
     },
     {
       "id": "evt-f6-f6-ach-014",
-      "sequence": 423,
+      "sequence": 440,
       "type": "AchievementUnlocked",
       "position": {
         "floor": 6,
@@ -15996,7 +16864,7 @@
     },
     {
       "id": "evt-f6-f6-ach-015",
-      "sequence": 424,
+      "sequence": 441,
       "type": "AchievementUnlocked",
       "position": {
         "floor": 6,
@@ -16040,7 +16908,7 @@
     },
     {
       "id": "evt-f6-f6-ach-017",
-      "sequence": 425,
+      "sequence": 442,
       "type": "AchievementUnlocked",
       "position": {
         "floor": 6,
@@ -16079,7 +16947,7 @@
     },
     {
       "id": "evt-f6-f6-ach-018",
-      "sequence": 426,
+      "sequence": 443,
       "type": "AchievementUnlocked",
       "position": {
         "floor": 6,
@@ -16118,7 +16986,7 @@
     },
     {
       "id": "evt-f6-f6-ach-019",
-      "sequence": 427,
+      "sequence": 444,
       "type": "AchievementUnlocked",
       "position": {
         "floor": 6,
@@ -16164,7 +17032,7 @@
     },
     {
       "id": "evt-f6-f6-ach-020",
-      "sequence": 428,
+      "sequence": 445,
       "type": "AchievementUnlocked",
       "position": {
         "floor": 6,
@@ -16210,7 +17078,7 @@
     },
     {
       "id": "evt-f6-f6-ach-021",
-      "sequence": 429,
+      "sequence": 446,
       "type": "AchievementUnlocked",
       "position": {
         "floor": 6,
@@ -16256,7 +17124,7 @@
     },
     {
       "id": "evt-f6-f6-ach-022",
-      "sequence": 430,
+      "sequence": 447,
       "type": "AchievementUnlocked",
       "position": {
         "floor": 6,
@@ -16302,7 +17170,7 @@
     },
     {
       "id": "evt-f6-f6-qst-006",
-      "sequence": 431,
+      "sequence": 448,
       "type": "QuestUpdated",
       "position": {
         "floor": 6,
@@ -16339,7 +17207,7 @@
     },
     {
       "id": "evt-f6-f6-qst-007",
-      "sequence": 432,
+      "sequence": 449,
       "type": "QuestUpdated",
       "position": {
         "floor": 6,
@@ -16376,7 +17244,7 @@
     },
     {
       "id": "evt-f6-f6-qst-008",
-      "sequence": 433,
+      "sequence": 450,
       "type": "QuestUpdated",
       "position": {
         "floor": 6,
@@ -16413,7 +17281,7 @@
     },
     {
       "id": "evt-f6-f6-qst-009",
-      "sequence": 434,
+      "sequence": 451,
       "type": "QuestUpdated",
       "position": {
         "floor": 6,
@@ -16442,7 +17310,7 @@
     },
     {
       "id": "evt-f6-f6-ttl-002",
-      "sequence": 435,
+      "sequence": 452,
       "type": "NarrativeEvent",
       "position": {
         "floor": 6,
@@ -16483,7 +17351,7 @@
     },
     {
       "id": "evt-f6-f6-ttl-003",
-      "sequence": 436,
+      "sequence": 453,
       "type": "NarrativeEvent",
       "position": {
         "floor": 6,
@@ -16516,7 +17384,7 @@
     },
     {
       "id": "evt-f6-descended",
-      "sequence": 437,
+      "sequence": 454,
       "type": "NarrativeEvent",
       "position": {
         "floor": 6,
@@ -16538,7 +17406,7 @@
     },
     {
       "id": "evt-f7-entered",
-      "sequence": 438,
+      "sequence": 455,
       "type": "NarrativeEvent",
       "position": {
         "floor": 7,
@@ -16567,7 +17435,7 @@
     },
     {
       "id": "evt-f7-mordecai-slime",
-      "sequence": 439,
+      "sequence": 456,
       "type": "NarrativeEvent",
       "position": {
         "floor": 7,
@@ -16588,7 +17456,7 @@
     },
     {
       "id": "evt-f7-prepotente-party-left",
-      "sequence": 440,
+      "sequence": 457,
       "type": "PartyMemberLeft",
       "position": {
         "floor": 7,
@@ -16623,7 +17491,7 @@
     },
     {
       "id": "evt-f7-rule-great-race",
-      "sequence": 441,
+      "sequence": 458,
       "type": "NarrativeEvent",
       "position": {
         "floor": 7,
@@ -16651,7 +17519,7 @@
     },
     {
       "id": "evt-f7-rule-prepotente-exploit",
-      "sequence": 442,
+      "sequence": 459,
       "type": "NarrativeEvent",
       "position": {
         "floor": 7,
@@ -16680,7 +17548,7 @@
     },
     {
       "id": "evt-f7-spine-001",
-      "sequence": 443,
+      "sequence": 460,
       "type": "NarrativeEvent",
       "position": {
         "floor": 7,
@@ -16709,7 +17577,7 @@
     },
     {
       "id": "evt-f7-skill-donut-spit-poison",
-      "sequence": 444,
+      "sequence": 461,
       "type": "SkillGranted",
       "position": {
         "floor": 7,
@@ -16754,7 +17622,7 @@
     },
     {
       "id": "evt-f7-f7-awd-001",
-      "sequence": 445,
+      "sequence": 462,
       "type": "NarrativeEvent",
       "position": {
         "floor": 7,
@@ -16787,7 +17655,7 @@
     },
     {
       "id": "evt-f7-f7-ach-001",
-      "sequence": 446,
+      "sequence": 463,
       "type": "AchievementUnlocked",
       "position": {
         "floor": 7,
@@ -16840,7 +17708,7 @@
     },
     {
       "id": "evt-f7-f7-ach-002",
-      "sequence": 447,
+      "sequence": 464,
       "type": "AchievementUnlocked",
       "position": {
         "floor": 7,
@@ -16886,7 +17754,7 @@
     },
     {
       "id": "evt-f7-f7-ach-003",
-      "sequence": 448,
+      "sequence": 465,
       "type": "NarrativeEvent",
       "position": {
         "floor": 7,
@@ -16912,8 +17780,77 @@
       "kind": "other"
     },
     {
+      "id": "evt-f7-leaderboard-entry",
+      "sequence": 466,
+      "type": "LeaderboardPublished",
+      "position": {
+        "floor": 7,
+        "book": 5
+      },
+      "summary": "Floor 7 Entry Official Top-10 Leaderboard places Princess Donut #1 and Carl #3 with a 1,600,000-gold (400,000 x4) bounty.",
+      "evidence": [
+        {
+          "sourceId": "src-s-017",
+          "confidence": "confirmed",
+          "locator": {
+            "book": 5
+          }
+        }
+      ],
+      "status": "official",
+      "label": "Floor 7 Entry · Official Top-10 (Partial)",
+      "note": "Book 5 Epilogue Floor 7 entry standings: Princess Donut rises to #1 and Carl holds #3 with a 1,600,000-gold (x4) bounty; remaining slots unstated.",
+      "entries": [
+        {
+          "rank": 1,
+          "crawlerName": "Princess Donut",
+          "crawlerId": "crawler-donut"
+        },
+        {
+          "rank": 3,
+          "crawlerName": "Carl",
+          "crawlerId": "crawler-carl",
+          "bountyGold": 1600000
+        }
+      ]
+    },
+    {
+      "id": "evt-f7-chat-pod-lockout",
+      "sequence": 467,
+      "type": "NarrativeEvent",
+      "position": {
+        "floor": 7,
+        "book": 5
+      },
+      "summary": "Floor 7 Pole Position starting pods disable all HUD chat and spellcasting, resulting in zero HUD messages during Floor 7’s ~10-minute lifespan.",
+      "evidence": [
+        {
+          "sourceId": "src-fandom-seventh-floor-p355-f7",
+          "confidence": "confirmed",
+          "locator": {
+            "book": 5
+          }
+        },
+        {
+          "sourceId": "src-fandom-pole-position",
+          "confidence": "confirmed",
+          "locator": {
+            "book": 5
+          }
+        }
+      ],
+      "kind": "other",
+      "notificationDelivery": {
+        "delivered": true,
+        "kind": "floor",
+        "severity": "warning",
+        "title": "Floor 7 Pod Lockout",
+        "message": "All HUD chat and spellcasting are disabled inside Floor 7 starting pods."
+      }
+    },
+    {
       "id": "evt-f7-collapsed",
-      "sequence": 449,
+      "sequence": 468,
       "type": "NarrativeEvent",
       "position": {
         "floor": 7,
@@ -17685,7 +18622,7 @@
       "target": "floor-collapse",
       "references": [
         {
-          "sequence": 359,
+          "sequence": 368,
           "remainingSeconds": 1468800,
           "activationOffset": 0,
           "evidence": [
@@ -17718,7 +18655,7 @@
           "note": "Sixth Floor opens with a 17-day (1,468,800s) collapse countdown."
         },
         {
-          "sequence": 398,
+          "sequence": 414,
           "remainingSeconds": 108000,
           "evidence": [
             {
@@ -17748,7 +18685,7 @@
       "target": "floor-collapse",
       "references": [
         {
-          "sequence": 438,
+          "sequence": 455,
           "remainingSeconds": 1728000,
           "activationOffset": 0,
           "evidence": [
@@ -17764,7 +18701,7 @@
           "note": "Seventh Floor opens with a scheduled 20-day (1,728,000s) collapse countdown."
         },
         {
-          "sequence": 449,
+          "sequence": 468,
           "remainingSeconds": 0,
           "evidence": [
             {
@@ -19555,7 +20492,7 @@
           }
         }
       ],
-      "sequence": 358
+      "sequence": 367
     },
     {
       "id": "obs-countdown-floor-6-collapse-entered",
@@ -19591,7 +20528,7 @@
           "note": "Supplies verbatim tail 'They will be released in 30 hours. Run.'"
         }
       ],
-      "sequence": 359
+      "sequence": 368
     },
     {
       "id": "obs-f6-pop-entered",
@@ -19623,7 +20560,7 @@
           }
         }
       ],
-      "sequence": 359
+      "sequence": 368
     },
     {
       "id": "obs-countdown-floor-6-collapse-masquerade",
@@ -19648,7 +20585,7 @@
           }
         }
       ],
-      "sequence": 398
+      "sequence": 414
     },
     {
       "id": "obs-f6-pop-exited",
@@ -19679,7 +20616,7 @@
           }
         }
       ],
-      "sequence": 437
+      "sequence": 454
     },
     {
       "id": "obs-countdown-floor-7-collapse-entered",
@@ -19698,7 +20635,7 @@
           }
         }
       ],
-      "sequence": 438
+      "sequence": 455
     },
     {
       "id": "obs-f7-pop-entered",
@@ -19722,7 +20659,7 @@
           }
         }
       ],
-      "sequence": 438
+      "sequence": 455
     },
     {
       "id": "obs-countdown-floor-7-collapse-broken",
@@ -19756,7 +20693,7 @@
           }
         }
       ],
-      "sequence": 449
+      "sequence": 468
     },
     {
       "id": "obs-f7-pop-exited",
@@ -19780,7 +20717,7 @@
           }
         }
       ],
-      "sequence": 449
+      "sequence": 468
     }
   ]
 }
