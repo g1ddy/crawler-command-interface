@@ -376,5 +376,75 @@
     "trust": "corroborating",
     "title": "Quarry Sees Another Spring Achievement | Dungeon Crawler Carl Wiki",
     "url": "https://dungeon-crawler-carl.fandom.com/wiki/Quarry_Sees_Another_Spring_Achievement"
+  },
+  {
+    "id": "src-prh-b4",
+    "kind": "official-preview",
+    "trust": "primary",
+    "title": "The Gate of the Feral Gods (Penguin Random House Retail)",
+    "url": "https://www.penguinrandomhouseretail.com/book/?isbn=9780593955970"
+  },
+  {
+    "id": "src-wiki-crawler",
+    "kind": "wiki",
+    "trust": "corroborating",
+    "title": "Crawler (Dungeon Crawler Carl Wiki)",
+    "url": "https://dungeon-crawler-carl.fandom.com/wiki/Crawler"
+  },
+  {
+    "id": "src-wiki-ratings",
+    "kind": "wiki",
+    "trust": "corroborating",
+    "title": "Ratings (Dungeon Crawler Carl Wiki)",
+    "url": "https://dungeon-crawler-carl.fandom.com/wiki/Ratings"
+  },
+  {
+    "id": "src-wiki-sponsors",
+    "kind": "wiki",
+    "trust": "corroborating",
+    "title": "Sponsors (Dungeon Crawler Carl Wiki)",
+    "url": "https://dungeon-crawler-carl.fandom.com/wiki/Sponsors"
+  },
+  {
+    "id": "src-wiki-party",
+    "kind": "wiki",
+    "trust": "corroborating",
+    "title": "Party (Dungeon Crawler Carl Wiki)",
+    "url": "https://dungeon-crawler-carl.fandom.com/wiki/Party"
+  },
+  {
+    "id": "src-wiki-carl-f5",
+    "kind": "wiki",
+    "trust": "corroborating",
+    "title": "Carl/Floor 5 (Dungeon Crawler Carl Wiki)",
+    "url": "https://dungeon-crawler-carl.fandom.com/wiki/Carl/Floor_5"
+  },
+  {
+    "id": "src-bookworm-timeline",
+    "kind": "wiki",
+    "trust": "candidate",
+    "title": "Dungeon Crawler Carl Timeline (Bookworm Wiki)",
+    "url": "https://wiki.bookwormai.app/dungeon-crawler-carl/timeline"
+  },
+  {
+    "id": "src-wiki-chat",
+    "kind": "wiki",
+    "trust": "corroborating",
+    "title": "Chat (Dungeon Crawler Carl Wiki)",
+    "url": "https://dungeon-crawler-carl.fandom.com/wiki/Chat"
+  },
+  {
+    "id": "src-wiki-carl-cookbook",
+    "kind": "wiki",
+    "trust": "corroborating",
+    "title": "Carl/Cookbook Entries (Dungeon Crawler Carl Wiki)",
+    "url": "https://dungeon-crawler-carl.fandom.com/wiki/Carl/Cookbook_Entries"
+  },
+  {
+    "id": "src-reddit-zev-donut",
+    "kind": "discussion",
+    "trust": "candidate",
+    "title": "Major spoiler Book 5: Zev/Donut communication summary (r/DungeonCrawlerCarl)",
+    "url": "https://www.reddit.com/r/DungeonCrawlerCarl/comments/1tlu3lt/major_spoiler_book_5_im_on_book_6_should_i/"
   }
 ]

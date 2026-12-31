@@ -164,6 +164,76 @@
     }
   },
   {
+    "id": "evt-f5-broadcast-entry-telemetry",
+    "type": "BroadcastUpdated",
+    "position": {
+      "floor": 5,
+      "book": 4,
+      "chapter": 1
+    },
+    "summary": "Carl enters Floor 5 with 1.43 Quintillion views, 7 Quadrillion followers, and an 800,000-gold bounty (x2 stairwell multiplier).",
+    "viewers": 1430000000000000000,
+    "followers": 7000000000000000,
+    "evidence": [
+      {
+        "sourceId": "src-wiki-carl-f5",
+        "confidence": "confirmed",
+        "locator": {
+          "book": 4,
+          "chapter": 1
+        }
+      },
+      {
+        "sourceId": "src-wiki-ratings",
+        "confidence": "confirmed",
+        "locator": {
+          "book": 4,
+          "chapter": 1
+        }
+      },
+      {
+        "sourceId": "src-fandom-leaderboard-f5",
+        "confidence": "confirmed",
+        "locator": {
+          "book": 4,
+          "chapter": 1
+        }
+      }
+    ]
+  },
+  {
+    "id": "evt-f5-chat-bubble-quadrant-unlocked",
+    "type": "ChatChannelUnlocked",
+    "position": {
+      "floor": 5,
+      "book": 4,
+      "chapter": 1
+    },
+    "summary": "Cross-Quadrant Bubble Chat enables HUD messaging across all four elemental quadrants inside Bubble #543.",
+    "channel": {
+      "channelId": "ch-f5-bubble-543",
+      "kind": "external",
+      "label": "Bubble #543 Cross-Quadrant Chat",
+      "participants": [
+        "Carl",
+        "Bubble #543 Crawlers"
+      ],
+      "direction": "two-way",
+      "ephemeral": false,
+      "note": "Allows crawlers across Air, Land, Sea, and Subterranean quadrants within Bubble #543 to communicate."
+    },
+    "evidence": [
+      {
+        "sourceId": "src-wiki-chat",
+        "confidence": "confirmed",
+        "locator": {
+          "book": 4,
+          "chapter": 1
+        }
+      }
+    ]
+  },
+  {
     "id": "evt-f5-crafting-surefire",
     "type": "NarrativeEvent",
     "kind": "other",
@@ -188,6 +258,127 @@
         "locator": {
           "book": 4,
           "chapter": 2
+        }
+      }
+    ]
+  },
+  {
+    "id": "evt-f5-msg-gwen-air-quadrant",
+    "type": "MessageReceived",
+    "position": {
+      "floor": 5,
+      "book": 4,
+      "chapter": 2
+    },
+    "summary": "Carl messages Bubble #543 crawlers and exchanges direct messages with Gwen in Book 4, Chapter 2.",
+    "message": {
+      "messageId": "msg-f5-gwen-air-quadrant",
+      "channelId": "ch-f5-bubble-543",
+      "channelKind": "external",
+      "sender": "Gwen",
+      "recipients": [
+        "Carl"
+      ],
+      "direction": "two-way",
+      "ephemeral": false,
+      "summary": "Replies to Carl’s Bubble #543 ally inquiry after arrival in the Air Quadrant.",
+      "verbatimTextKnown": false
+    },
+    "evidence": [
+      {
+        "sourceId": "src-booklovers-bk4-p355-f5",
+        "confidence": "corroborated",
+        "locator": {
+          "book": 4,
+          "chapter": 2
+        }
+      }
+    ]
+  },
+  {
+    "id": "evt-f5-leaderboard-opening",
+    "type": "LeaderboardPublished",
+    "status": "official",
+    "label": "Floor 5 Opening · Official Top-10",
+    "note": "Consecutive Top-10 crawlers carry x2 multiplied bounties; Katia drops off and Ifechi is removed after Floor 4 death.",
+    "entries": [
+      {
+        "rank": 1,
+        "crawlerName": "Lucia Mar",
+        "level": 38,
+        "bountyGold": 2000000
+      },
+      {
+        "rank": 2,
+        "crawlerName": "Carl",
+        "crawlerId": "crawler-carl",
+        "level": 41,
+        "bountyGold": 1000000
+      },
+      {
+        "rank": 3,
+        "crawlerName": "Prepotente",
+        "crawlerId": "crawler-prepotente",
+        "level": 35,
+        "bountyGold": 800000
+      },
+      {
+        "rank": 4,
+        "crawlerName": "Princess Donut",
+        "crawlerId": "crawler-donut",
+        "level": 33,
+        "bountyGold": 600000
+      },
+      {
+        "rank": 5,
+        "crawlerName": "Quan Ch",
+        "level": 43,
+        "bountyGold": 400000
+      },
+      {
+        "rank": 6,
+        "crawlerName": "Dmitri & Maxim Popov",
+        "level": 33,
+        "bountyGold": 200000
+      },
+      {
+        "rank": 7,
+        "crawlerName": "Miriam Dom",
+        "level": 31,
+        "bountyGold": 200000
+      },
+      {
+        "rank": 8,
+        "crawlerName": "Elle McGib",
+        "level": 33,
+        "bountyGold": 100000
+      },
+      {
+        "rank": 9,
+        "crawlerName": "Bogdon Ro",
+        "level": 31,
+        "bountyGold": 100000
+      },
+      {
+        "rank": 10,
+        "crawlerName": "Florin",
+        "level": 33,
+        "bountyGold": 200000
+      }
+    ],
+    "position": {
+      "floor": 5,
+      "book": 4,
+      "chapter": 4
+    },
+    "summary": "Floor 5 Opening Official Top-10 Leaderboard ranks Lucia Mar #1, Carl #2 (Level 41, 1,000,000g), Prepotente #3, and Princess Donut #4 (Level 33, 600,000g).",
+    "evidence": [
+      {
+        "sourceId": "src-fandom-leaderboard-f5",
+        "confidence": "confirmed",
+        "locator": {
+          "book": 4,
+          "chapter": 4
         }
       }
     ]
@@ -812,6 +1003,93 @@
     }
   },
   {
+    "id": "evt-f5-leaderboard-midfloor",
+    "type": "LeaderboardPublished",
+    "status": "official",
+    "label": "Floor 5 Mid-Floor · Official Top-10",
+    "note": "Scheduled mid-floor update: Carl remains #2 at Level 44 while Chirag Ali replaces Florin at #10.",
+    "entries": [
+      {
+        "rank": 1,
+        "crawlerName": "Lucia Mar",
+        "level": 41,
+        "bountyGold": 2000000
+      },
+      {
+        "rank": 2,
+        "crawlerName": "Carl",
+        "crawlerId": "crawler-carl",
+        "level": 44,
+        "bountyGold": 1000000
+      },
+      {
+        "rank": 3,
+        "crawlerName": "Prepotente",
+        "crawlerId": "crawler-prepotente",
+        "level": 38,
+        "bountyGold": 800000
+      },
+      {
+        "rank": 4,
+        "crawlerName": "Princess Donut",
+        "crawlerId": "crawler-donut",
+        "level": 36,
+        "bountyGold": 600000
+      },
+      {
+        "rank": 5,
+        "crawlerName": "Dmitri & Maxim Popov",
+        "level": 37,
+        "bountyGold": 200000
+      },
+      {
+        "rank": 6,
+        "crawlerName": "Miriam Dom",
+        "level": 34,
+        "bountyGold": 200000
+      },
+      {
+        "rank": 7,
+        "crawlerName": "Quan Ch",
+        "level": 45,
+        "bountyGold": 200000
+      },
+      {
+        "rank": 8,
+        "crawlerName": "Elle McGib",
+        "level": 35,
+        "bountyGold": 100000
+      },
+      {
+        "rank": 9,
+        "crawlerName": "Bogdon Ro",
+        "level": 35,
+        "bountyGold": 100000
+      },
+      {
+        "rank": 10,
+        "crawlerName": "Chirag Ali",
+        "level": 35,
+        "bountyGold": 100000
+      }
+    ],
+    "position": {
+      "floor": 5,
+      "book": 4,
+      "chapter": 16
+    },
+    "summary": "Floor 5 Mid-Floor Official Top-10 Leaderboard keeps Carl #2 (Level 44) and Donut #4 (Level 36) while Chirag Ali enters at #10.",
+    "evidence": [
+      {
+        "sourceId": "src-fandom-leaderboard-f5",
+        "confidence": "confirmed",
+        "locator": {
+          "book": 4
+        }
+      }
+    ]
+  },
+  {
     "id": "evt-f5-crafting-robot-donut-trap",
     "type": "NarrativeEvent",
     "kind": "other",
@@ -840,6 +1118,48 @@
       },
       {
         "sourceId": "src-fandom-bk4-summaries-p355-f5",
+        "confidence": "confirmed",
+        "locator": {
+          "book": 4,
+          "chapter": 18
+        }
+      }
+    ]
+  },
+  {
+    "id": "evt-f5-broadcast-veriluxx-infomercial",
+    "type": "NarrativeEvent",
+    "kind": "other",
+    "position": {
+      "floor": 5,
+      "book": 4,
+      "chapter": 18
+    },
+    "summary": "Carl and Donut film the off-dungeon Veriluxx RealPet infomercial broadcast while Carl’s rigged Robot Donut kills Borant liaison Loita backstage.",
+    "evidence": [
+      {
+        "sourceId": "src-booklovers-bk4-p355-f5",
+        "confidence": "confirmed",
+        "locator": {
+          "book": 4,
+          "chapter": 18
+        }
+      }
+    ]
+  },
+  {
+    "id": "evt-f5-note-cookbook-loita-dedication",
+    "type": "NarrativeEvent",
+    "kind": "other",
+    "position": {
+      "floor": 5,
+      "book": 4,
+      "chapter": 18
+    },
+    "summary": "Carl writes a 25th Edition Dungeon Anarchist’s Cookbook entry dedicating Loita’s assassination to Coolie and Bonnie (“They will not break me. One.”).",
+    "evidence": [
+      {
+        "sourceId": "src-booklovers-bk4-p355-f5",
         "confidence": "confirmed",
         "locator": {
           "book": 4,
@@ -1236,6 +1556,39 @@
       "severity": "success",
       "title": "Achievement Unlocked: Fight the Power! (x7)"
     }
+  },
+  {
+    "id": "evt-f5-msg-elle-emberus-alert",
+    "type": "MessageReceived",
+    "position": {
+      "floor": 5,
+      "book": 4,
+      "chapter": 28
+    },
+    "summary": "Elle McGib messages Carl in Book 4, Chapter 28 warning that Emberus appeared outside searching for Orthrus.",
+    "message": {
+      "messageId": "msg-f5-elle-emberus-alert",
+      "channelId": "ch-f5-bubble-543",
+      "channelKind": "external",
+      "sender": "Elle McGib",
+      "recipients": [
+        "Carl"
+      ],
+      "direction": "two-way",
+      "ephemeral": false,
+      "summary": "Alerts Carl that the fire god Emberus has materialized outside searching for Orthrus.",
+      "verbatimTextKnown": false
+    },
+    "evidence": [
+      {
+        "sourceId": "src-booklovers-bk4-p355-f5",
+        "confidence": "confirmed",
+        "locator": {
+          "book": 4,
+          "chapter": 28
+        }
+      }
+    ]
   },
   {
     "id": "evt-f5-f5-qst-014",
@@ -2101,6 +2454,93 @@
       "severity": "success",
       "title": "Quest Completed: Bubble 543 Quadrant Conquest"
     }
+  },
+  {
+    "id": "evt-f5-leaderboard-final",
+    "type": "LeaderboardPublished",
+    "status": "official",
+    "label": "Floor 5 Final · Official Top-10",
+    "note": "Final Floor 5 recap elevates Carl to #1 (2,000,000g x2 bounty) and moves Eva Sigrid into #9; Carl’s level is reported as L47 on wiki (L38 in secondary summary).",
+    "entries": [
+      {
+        "rank": 1,
+        "crawlerName": "Carl",
+        "crawlerId": "crawler-carl",
+        "level": 47,
+        "bountyGold": 2000000
+      },
+      {
+        "rank": 2,
+        "crawlerName": "Lucia Mar",
+        "level": 48,
+        "bountyGold": 1000000
+      },
+      {
+        "rank": 3,
+        "crawlerName": "Prepotente",
+        "crawlerId": "crawler-prepotente",
+        "level": 55,
+        "bountyGold": 800000
+      },
+      {
+        "rank": 4,
+        "crawlerName": "Princess Donut",
+        "crawlerId": "crawler-donut",
+        "level": 39,
+        "bountyGold": 600000
+      },
+      {
+        "rank": 5,
+        "crawlerName": "Dmitri & Maxim Popov",
+        "level": 43,
+        "bountyGold": 200000
+      },
+      {
+        "rank": 6,
+        "crawlerName": "Miriam Dom",
+        "level": 52,
+        "bountyGold": 200000
+      },
+      {
+        "rank": 7,
+        "crawlerName": "Elle McGib",
+        "level": 47,
+        "bountyGold": 100000
+      },
+      {
+        "rank": 8,
+        "crawlerName": "Bogdon Ro",
+        "level": 44,
+        "bountyGold": 100000
+      },
+      {
+        "rank": 9,
+        "crawlerName": "Eva Sigrid",
+        "level": 40,
+        "bountyGold": 100000
+      },
+      {
+        "rank": 10,
+        "crawlerName": "Quan Ch",
+        "level": 48,
+        "bountyGold": 200000
+      }
+    ],
+    "position": {
+      "floor": 5,
+      "book": 4,
+      "chapter": 34
+    },
+    "summary": "Floor 5 Final Official Top-10 Leaderboard elevates Carl to #1 (Level 47, 2,000,000g bounty) ahead of Lucia Mar (#2) and Prepotente (#3), with Princess Donut #4.",
+    "evidence": [
+      {
+        "sourceId": "src-fandom-leaderboard-f5",
+        "confidence": "confirmed",
+        "locator": {
+          "book": 4
+        }
+      }
+    ]
   },
   {
     "id": "evt-f5-descended",

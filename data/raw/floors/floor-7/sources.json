@@ -138,5 +138,33 @@
     "trust": "corroborating",
     "title": "Here's Some Good Shit Because You're Gonna Need It Box | Dungeon Crawler Carl Wiki",
     "url": "https://dungeon-crawler-carl.fandom.com/wiki/Here%27s_Some_Good_Shit_Because_You%27re_Gonna_Need_It_Box"
+  },
+  {
+    "id": "src-wiki-crawler",
+    "kind": "wiki",
+    "trust": "corroborating",
+    "title": "Crawler (Dungeon Crawler Carl Wiki)",
+    "url": "https://dungeon-crawler-carl.fandom.com/wiki/Crawler"
+  },
+  {
+    "id": "src-wikipedia-dcc",
+    "kind": "wiki",
+    "trust": "corroborating",
+    "title": "Dungeon Crawler Carl (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Dungeon_Crawler_Carl"
+  },
+  {
+    "id": "src-sparknotesai-epilogue",
+    "kind": "editorial",
+    "trust": "candidate",
+    "title": "Epilogue — The Butcher's Masquerade (StoriLuna / SparkNotesAI)",
+    "url": "https://www.sparknotesai.com/books/bda1df1a-1a5a-40b1-a906-3993f3022bdb/chapters/5789747f-213a-4761-806f-1cc584b0103b"
+  },
+  {
+    "id": "src-reddit-b5-lb",
+    "kind": "discussion",
+    "trust": "candidate",
+    "title": "Leaderboard at end of Book 5 (r/DungeonCrawlerCarl)",
+    "url": "https://www.reddit.com/r/DungeonCrawlerCarl/comments/1norsem/leaderboard_at_end_of_book_5/"
   }
 ]

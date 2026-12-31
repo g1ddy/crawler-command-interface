@@ -235,6 +235,123 @@
     ]
   },
   {
+    "id": "evt-f6-broadcast-opening-telemetry",
+    "type": "BroadcastUpdated",
+    "position": {
+      "floor": 6,
+      "book": 5,
+      "chapter": 1
+    },
+    "summary": "Carl opens Floor 6 with 512 Sextillion cumulative views and a 3,000,000-gold bounty (x3 consecutive Top-10 multiplier).",
+    "viewers": 5.12e+23,
+    "evidence": [
+      {
+        "sourceId": "src-wiki-ratings",
+        "confidence": "confirmed",
+        "locator": {
+          "book": 5,
+          "chapter": 1
+        }
+      },
+      {
+        "sourceId": "src-fandom-leaderboard-f6",
+        "confidence": "confirmed",
+        "locator": {
+          "book": 5,
+          "chapter": 1
+        }
+      }
+    ]
+  },
+  {
+    "id": "evt-f6-leaderboard-opening",
+    "type": "LeaderboardPublished",
+    "status": "official",
+    "label": "Floor 6 Opening · Official Top-10",
+    "note": "Floor 6 opening leaderboard with x3 consecutive Top-10 bounty multipliers; Carl holds #1 at Level 54 (3,000,000g).",
+    "entries": [
+      {
+        "rank": 1,
+        "crawlerName": "Carl",
+        "crawlerId": "crawler-carl",
+        "level": 54,
+        "bountyGold": 3000000
+      },
+      {
+        "rank": 2,
+        "crawlerName": "Lucia Mar",
+        "level": 48,
+        "bountyGold": 1500000
+      },
+      {
+        "rank": 3,
+        "crawlerName": "Prepotente",
+        "crawlerId": "crawler-prepotente",
+        "level": 55,
+        "bountyGold": 1200000
+      },
+      {
+        "rank": 4,
+        "crawlerName": "Princess Donut",
+        "crawlerId": "crawler-donut",
+        "level": 41,
+        "bountyGold": 900000
+      },
+      {
+        "rank": 5,
+        "crawlerName": "Dmitri & Maxim Popov",
+        "level": 44,
+        "bountyGold": 600000
+      },
+      {
+        "rank": 6,
+        "crawlerName": "Miriam Dom",
+        "level": 52,
+        "bountyGold": 300000
+      },
+      {
+        "rank": 7,
+        "crawlerName": "Elle McGib",
+        "level": 47,
+        "bountyGold": 200000
+      },
+      {
+        "rank": 8,
+        "crawlerName": "Bogdon Ro",
+        "level": 44,
+        "bountyGold": 200000
+      },
+      {
+        "rank": 9,
+        "crawlerName": "Eva Sigrid",
+        "level": 40,
+        "bountyGold": 200000
+      },
+      {
+        "rank": 10,
+        "crawlerName": "Quan Ch",
+        "level": 48,
+        "bountyGold": 300000
+      }
+    ],
+    "position": {
+      "floor": 6,
+      "book": 5,
+      "chapter": 1
+    },
+    "summary": "Floor 6 Opening Official Top-10 Leaderboard keeps Carl #1 (Level 54, 3,000,000g bounty), Lucia Mar #2, Prepotente #3 (Level 55), and Princess Donut #4 (Level 41, 900,000g).",
+    "evidence": [
+      {
+        "sourceId": "src-fandom-leaderboard-f6",
+        "confidence": "confirmed",
+        "locator": {
+          "book": 5,
+          "chapter": 1
+        }
+      }
+    ]
+  },
+  {
     "id": "evt-f6-cretin-mercenaries-hired",
     "type": "NarrativeEvent",
     "kind": "party-changed",
@@ -531,6 +648,27 @@
     ]
   },
   {
+    "id": "evt-f6-broadcast-odette-beatrice-show",
+    "type": "NarrativeEvent",
+    "kind": "other",
+    "position": {
+      "floor": 6,
+      "book": 5,
+      "chapter": 19
+    },
+    "summary": "Odette hosts Carl, Princess Donut, and Beatrice’s hologram live on-air in Book 5, Chapter 19, alongside a planet-wide announcement that Valtay acquired 51% of Borant.",
+    "evidence": [
+      {
+        "sourceId": "src-booklovers-bk5-p355-f6",
+        "confidence": "confirmed",
+        "locator": {
+          "book": 5,
+          "chapter": 19
+        }
+      }
+    ]
+  },
+  {
     "id": "evt-f6-safehome-yolanda-founded",
     "type": "NarrativeEvent",
     "kind": "party-changed",
@@ -672,6 +810,42 @@
     ]
   },
   {
+    "id": "evt-f6-chat-guild-safehome-yolanda-unlocked",
+    "type": "ChatChannelUnlocked",
+    "position": {
+      "floor": 6,
+      "book": 5,
+      "chapter": 21
+    },
+    "summary": "Joining Safehome Yolanda unlocks shared Guild Chat uniting allied crawler parties under Guildmaster Imani.",
+    "channel": {
+      "channelId": "ch-f6-guild-safehome-yolanda",
+      "kind": "external",
+      "label": "Safehome Yolanda Guild Chat",
+      "participants": [
+        "Carl",
+        "Princess Donut",
+        "Imani",
+        "Katia Grim",
+        "Elle McGib",
+        "Safehome Yolanda Members"
+      ],
+      "direction": "two-way",
+      "ephemeral": false,
+      "note": "Shared guild messaging channel connecting personal spaces around Safehome Yolanda."
+    },
+    "evidence": [
+      {
+        "sourceId": "src-fandom-safehome-yolanda-p355-f6",
+        "confidence": "confirmed",
+        "locator": {
+          "book": 5,
+          "chapter": 21
+        }
+      }
+    ]
+  },
+  {
     "id": "evt-f6-f6-ach-016",
     "type": "AchievementUnlocked",
     "achievementId": "achievement-f6-b-sieging",
@@ -743,6 +917,39 @@
         "locator": {
           "book": 5,
           "chapter": 23
+        }
+      }
+    ]
+  },
+  {
+    "id": "evt-f6-msg-katia-langley-wipeout",
+    "type": "MessageReceived",
+    "position": {
+      "floor": 6,
+      "book": 5,
+      "chapter": 25
+    },
+    "summary": "Katia Grim messages Carl in Book 5, Chapter 25 reporting that Hunter Vrah wiped out Langley and his entire team.",
+    "message": {
+      "messageId": "msg-f6-katia-langley-wipeout",
+      "channelId": "ch-f6-guild-safehome-yolanda",
+      "channelKind": "external",
+      "sender": "Katia Grim",
+      "recipients": [
+        "Carl"
+      ],
+      "direction": "two-way",
+      "ephemeral": false,
+      "summary": "Reports Vrah eliminated Langley and his team while cornering Bogdon Ro.",
+      "verbatimTextKnown": false
+    },
+    "evidence": [
+      {
+        "sourceId": "src-booklovers-bk5-p355-f6",
+        "confidence": "confirmed",
+        "locator": {
+          "book": 5,
+          "chapter": 25
         }
       }
     ]
@@ -918,6 +1125,27 @@
     ]
   },
   {
+    "id": "evt-f6-broadcast-crawlcon-panel",
+    "type": "NarrativeEvent",
+    "kind": "other",
+    "position": {
+      "floor": 6,
+      "book": 5,
+      "chapter": 33
+    },
+    "summary": "Carl appears on a 4-hour CrawlCon hologram panel with Circe Took in Book 5, Chapter 33.",
+    "evidence": [
+      {
+        "sourceId": "src-booklovers-bk5-p355-f6",
+        "confidence": "confirmed",
+        "locator": {
+          "book": 5,
+          "chapter": 33
+        }
+      }
+    ]
+  },
+  {
     "id": "evt-f6-spell-donut-laundry-day-lvl9",
     "type": "SpellGranted",
     "spell": {
@@ -945,6 +1173,34 @@
         "locator": {
           "book": 5,
           "chapter": 45
+        }
+      }
+    ]
+  },
+  {
+    "id": "evt-f6-leaderboard-miriam-fallen",
+    "type": "NarrativeEvent",
+    "kind": "other",
+    "position": {
+      "floor": 6,
+      "book": 5,
+      "chapter": 47
+    },
+    "summary": "Top-10 crawler Miriam Dom (#6) dies at sunrise in Book 5, Chapter 47, triggering a system-wide “A champion has fallen.” notice.",
+    "notificationDelivery": {
+      "delivered": true,
+      "kind": "system",
+      "severity": "critical",
+      "title": "A Champion Has Fallen",
+      "message": "Top-10 crawler Miriam Dom (#6) has died on Floor 6."
+    },
+    "evidence": [
+      {
+        "sourceId": "src-fandom-leaderboard-f6",
+        "confidence": "confirmed",
+        "locator": {
+          "book": 5,
+          "chapter": 47
         }
       }
     ]
@@ -1212,6 +1468,39 @@
         "confidence": "confirmed",
         "locator": {
           "book": 5
+        }
+      }
+    ]
+  },
+  {
+    "id": "evt-f6-msg-carl-mordecai-prize-counter",
+    "type": "MessageReceived",
+    "position": {
+      "floor": 6,
+      "book": 5,
+      "chapter": 68
+    },
+    "summary": "Carl messages Mordecai in Book 5, Chapter 68 regarding the 100-hunter-hands cost of Queen’s memorial crystal at Chaco’s Masquerade prize counter.",
+    "message": {
+      "messageId": "msg-f6-carl-mordecai-prize",
+      "channelId": "ch-party-royal-court",
+      "channelKind": "manager",
+      "sender": "Carl",
+      "recipients": [
+        "Mordecai (Manager)"
+      ],
+      "direction": "two-way",
+      "ephemeral": false,
+      "summary": "Asks Mordecai about Queen’s memorial crystal at Chaco’s Butcher’s Masquerade prize counter.",
+      "verbatimTextKnown": false
+    },
+    "evidence": [
+      {
+        "sourceId": "src-booklovers-bk5-p355-f6",
+        "confidence": "confirmed",
+        "locator": {
+          "book": 5,
+          "chapter": 68
         }
       }
     ]

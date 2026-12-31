@@ -561,6 +561,69 @@
       "trust": "corroborating",
       "title": "Player Killer Skull | Dungeon Crawler Carl Wiki",
       "url": "https://dungeon-crawler-carl.fandom.com/wiki/Player_Killer_Skull"
+    },
+    {
+      "id": "src-wiki-crawler",
+      "kind": "wiki",
+      "trust": "corroborating",
+      "title": "Crawler (Dungeon Crawler Carl Wiki)",
+      "url": "https://dungeon-crawler-carl.fandom.com/wiki/Crawler"
+    },
+    {
+      "id": "src-wiki-classes",
+      "kind": "wiki",
+      "trust": "corroborating",
+      "title": "List of Classes (Dungeon Crawler Carl Wiki)",
+      "url": "https://dungeon-crawler-carl.fandom.com/wiki/List_of_Classes"
+    },
+    {
+      "id": "src-wiki-ratings",
+      "kind": "wiki",
+      "trust": "corroborating",
+      "title": "Ratings (Dungeon Crawler Carl Wiki)",
+      "url": "https://dungeon-crawler-carl.fandom.com/wiki/Ratings"
+    },
+    {
+      "id": "src-abld-ref",
+      "kind": "fan-compendium",
+      "trust": "corroborating",
+      "title": "Dungeon Crawler Carl Quick Reference Guide (A Book Lover's Digest)",
+      "url": "https://www.abookloversdigest.com/post/dungeon-crawler-carl-quick-reference-guide"
+    },
+    {
+      "id": "src-crawlerscookbook-b5",
+      "kind": "fan-compendium",
+      "trust": "corroborating",
+      "title": "Book 5 Recap (Crawler's Cookbook)",
+      "url": "https://crawlerscookbook.com/recaps/book-5/"
+    },
+    {
+      "id": "src-supersummary-b5",
+      "kind": "editorial",
+      "trust": "corroborating",
+      "title": "The Butcher's Masquerade Summary (SuperSummary)",
+      "url": "https://www.supersummary.com/the-butchers-masquerade/summary/"
+    },
+    {
+      "id": "src-sparknotesai-b5",
+      "kind": "editorial",
+      "trust": "candidate",
+      "title": "The Butcher's Masquerade Overview (SparkNotesAI)",
+      "url": "https://www.sparknotesai.com/books/bda1df1a-1a5a-40b1-a906-3993f3022bdb"
+    },
+    {
+      "id": "src-wiki-chat",
+      "kind": "wiki",
+      "trust": "corroborating",
+      "title": "Chat (Dungeon Crawler Carl Wiki)",
+      "url": "https://dungeon-crawler-carl.fandom.com/wiki/Chat"
+    },
+    {
+      "id": "src-wiki-personal-space",
+      "kind": "wiki",
+      "trust": "corroborating",
+      "title": "Personal Space (Dungeon Crawler Carl Wiki)",
+      "url": "https://dungeon-crawler-carl.fandom.com/wiki/Personal_Space"
     }
   ],
   "catalog": {
@@ -1138,6 +1201,125 @@
       "order": 6
     },
     {
+      "id": "evt-f6-broadcast-opening-telemetry",
+      "type": "BroadcastUpdated",
+      "position": {
+        "floor": 6,
+        "book": 5,
+        "chapter": 1
+      },
+      "summary": "Carl opens Floor 6 with 512 Sextillion cumulative views and a 3,000,000-gold bounty (x3 consecutive Top-10 multiplier).",
+      "viewers": 5.12e+23,
+      "evidence": [
+        {
+          "sourceId": "src-wiki-ratings",
+          "confidence": "confirmed",
+          "locator": {
+            "book": 5,
+            "chapter": 1
+          }
+        },
+        {
+          "sourceId": "src-fandom-leaderboard-f6",
+          "confidence": "confirmed",
+          "locator": {
+            "book": 5,
+            "chapter": 1
+          }
+        }
+      ],
+      "order": 7
+    },
+    {
+      "id": "evt-f6-leaderboard-opening",
+      "type": "LeaderboardPublished",
+      "status": "official",
+      "label": "Floor 6 Opening · Official Top-10",
+      "note": "Floor 6 opening leaderboard with x3 consecutive Top-10 bounty multipliers; Carl holds #1 at Level 54 (3,000,000g).",
+      "entries": [
+        {
+          "rank": 1,
+          "crawlerName": "Carl",
+          "crawlerId": "crawler-carl",
+          "level": 54,
+          "bountyGold": 3000000
+        },
+        {
+          "rank": 2,
+          "crawlerName": "Lucia Mar",
+          "level": 48,
+          "bountyGold": 1500000
+        },
+        {
+          "rank": 3,
+          "crawlerName": "Prepotente",
+          "crawlerId": "crawler-prepotente",
+          "level": 55,
+          "bountyGold": 1200000
+        },
+        {
+          "rank": 4,
+          "crawlerName": "Princess Donut",
+          "crawlerId": "crawler-donut",
+          "level": 41,
+          "bountyGold": 900000
+        },
+        {
+          "rank": 5,
+          "crawlerName": "Dmitri & Maxim Popov",
+          "level": 44,
+          "bountyGold": 600000
+        },
+        {
+          "rank": 6,
+          "crawlerName": "Miriam Dom",
+          "level": 52,
+          "bountyGold": 300000
+        },
+        {
+          "rank": 7,
+          "crawlerName": "Elle McGib",
+          "level": 47,
+          "bountyGold": 200000
+        },
+        {
+          "rank": 8,
+          "crawlerName": "Bogdon Ro",
+          "level": 44,
+          "bountyGold": 200000
+        },
+        {
+          "rank": 9,
+          "crawlerName": "Eva Sigrid",
+          "level": 40,
+          "bountyGold": 200000
+        },
+        {
+          "rank": 10,
+          "crawlerName": "Quan Ch",
+          "level": 48,
+          "bountyGold": 300000
+        }
+      ],
+      "position": {
+        "floor": 6,
+        "book": 5,
+        "chapter": 1
+      },
+      "summary": "Floor 6 Opening Official Top-10 Leaderboard keeps Carl #1 (Level 54, 3,000,000g bounty), Lucia Mar #2, Prepotente #3 (Level 55), and Princess Donut #4 (Level 41, 900,000g).",
+      "evidence": [
+        {
+          "sourceId": "src-fandom-leaderboard-f6",
+          "confidence": "confirmed",
+          "locator": {
+            "book": 5,
+            "chapter": 1
+          }
+        }
+      ],
+      "order": 8
+    },
+    {
       "id": "evt-f6-cretin-mercenaries-hired",
       "type": "NarrativeEvent",
       "kind": "party-changed",
@@ -1193,7 +1375,7 @@
           }
         }
       ],
-      "order": 7
+      "order": 9
     },
     {
       "id": "evt-f6-spell-donut-laundry-day-lvl1",
@@ -1233,7 +1415,7 @@
           }
         }
       ],
-      "order": 8
+      "order": 10
     },
     {
       "id": "evt-f6-mongo-mates-kiwi",
@@ -1263,7 +1445,7 @@
           }
         }
       ],
-      "order": 9
+      "order": 11
     },
     {
       "id": "evt-f6-rule-hunters",
@@ -1297,7 +1479,7 @@
         "severity": "warning",
         "title": "Off-world Hunters on Floor 6 lose tourist immortality, start boosted to Level 50, and are confined to Zockau for 30 hours."
       },
-      "order": 10
+      "order": 12
     },
     {
       "id": "evt-f6-rule-guild-marketplace",
@@ -1318,7 +1500,7 @@
           }
         }
       ],
-      "order": 11
+      "order": 13
     },
     {
       "id": "evt-f6-spine-001",
@@ -1340,7 +1522,7 @@
           }
         }
       ],
-      "order": 12
+      "order": 14
     },
     {
       "id": "evt-f6-f6-qst-001",
@@ -1380,7 +1562,7 @@
         "severity": "info",
         "title": "Quest Started: The Recital"
       },
-      "order": 13
+      "order": 15
     },
     {
       "id": "evt-f6-f6-ttl-001",
@@ -1410,7 +1592,7 @@
           }
         }
       ],
-      "order": 14
+      "order": 16
     },
     {
       "id": "evt-f6-spine-002",
@@ -1440,7 +1622,29 @@
           }
         }
       ],
-      "order": 15
+      "order": 17
+    },
+    {
+      "id": "evt-f6-broadcast-odette-beatrice-show",
+      "type": "NarrativeEvent",
+      "kind": "other",
+      "position": {
+        "floor": 6,
+        "book": 5,
+        "chapter": 19
+      },
+      "summary": "Odette hosts Carl, Princess Donut, and Beatrice’s hologram live on-air in Book 5, Chapter 19, alongside a planet-wide announcement that Valtay acquired 51% of Borant.",
+      "evidence": [
+        {
+          "sourceId": "src-booklovers-bk5-p355-f6",
+          "confidence": "confirmed",
+          "locator": {
+            "book": 5,
+            "chapter": 19
+          }
+        }
+      ],
+      "order": 18
     },
     {
       "id": "evt-f6-safehome-yolanda-founded",
@@ -1470,7 +1674,7 @@
           }
         }
       ],
-      "order": 16
+      "order": 19
     },
     {
       "id": "evt-f6-royal-court-joins-guild",
@@ -1514,7 +1718,7 @@
         "severity": "info",
         "title": "The Royal Court of Princess Donut joins Safehome Yolanda in Book 5, Chapter 21."
       },
-      "order": 17
+      "order": 20
     },
     {
       "id": "evt-f6-katia-party-left",
@@ -1565,7 +1769,7 @@
         "severity": "warning",
         "title": "Katia Grim formally leaves The Royal Court of Princess Donut in Book 5, Chapter 21 to lead Team Katia."
       },
-      "order": 18
+      "order": 21
     },
     {
       "id": "evt-f6-kiwi-charmed-minion",
@@ -1585,7 +1789,44 @@
           }
         }
       ],
-      "order": 19
+      "order": 22
+    },
+    {
+      "id": "evt-f6-chat-guild-safehome-yolanda-unlocked",
+      "type": "ChatChannelUnlocked",
+      "position": {
+        "floor": 6,
+        "book": 5,
+        "chapter": 21
+      },
+      "summary": "Joining Safehome Yolanda unlocks shared Guild Chat uniting allied crawler parties under Guildmaster Imani.",
+      "channel": {
+        "channelId": "ch-f6-guild-safehome-yolanda",
+        "kind": "external",
+        "label": "Safehome Yolanda Guild Chat",
+        "participants": [
+          "Carl",
+          "Princess Donut",
+          "Imani",
+          "Katia Grim",
+          "Elle McGib",
+          "Safehome Yolanda Members"
+        ],
+        "direction": "two-way",
+        "ephemeral": false,
+        "note": "Shared guild messaging channel connecting personal spaces around Safehome Yolanda."
+      },
+      "evidence": [
+        {
+          "sourceId": "src-fandom-safehome-yolanda-p355-f6",
+          "confidence": "confirmed",
+          "locator": {
+            "book": 5,
+            "chapter": 21
+          }
+        }
+      ],
+      "order": 23
     },
     {
       "id": "evt-f6-f6-ach-016",
@@ -1620,7 +1861,7 @@
         "severity": "success",
         "title": "Achievement Unlocked: B'sieging"
       },
-      "order": 20
+      "order": 24
     },
     {
       "id": "evt-f6-spell-donut-fireball-lvl10",
@@ -1663,7 +1904,41 @@
           }
         }
       ],
-      "order": 21
+      "order": 25
+    },
+    {
+      "id": "evt-f6-msg-katia-langley-wipeout",
+      "type": "MessageReceived",
+      "position": {
+        "floor": 6,
+        "book": 5,
+        "chapter": 25
+      },
+      "summary": "Katia Grim messages Carl in Book 5, Chapter 25 reporting that Hunter Vrah wiped out Langley and his entire team.",
+      "message": {
+        "messageId": "msg-f6-katia-langley-wipeout",
+        "channelId": "ch-f6-guild-safehome-yolanda",
+        "channelKind": "external",
+        "sender": "Katia Grim",
+        "recipients": [
+          "Carl"
+        ],
+        "direction": "two-way",
+        "ephemeral": false,
+        "summary": "Reports Vrah eliminated Langley and his team while cornering Bogdon Ro.",
+        "verbatimTextKnown": false
+      },
+      "evidence": [
+        {
+          "sourceId": "src-booklovers-bk5-p355-f6",
+          "confidence": "confirmed",
+          "locator": {
+            "book": 5,
+            "chapter": 25
+          }
+        }
+      ],
+      "order": 26
     },
     {
       "id": "evt-f6-f6-qst-002",
@@ -1694,7 +1969,7 @@
         "severity": "info",
         "title": "Quest Updated: The Recital"
       },
-      "order": 22
+      "order": 27
     },
     {
       "id": "evt-f6-f6-qst-003",
@@ -1731,7 +2006,7 @@
         "severity": "info",
         "title": "Quest Started: The Vengeance of the Daughter — Part One of Two"
       },
-      "order": 23
+      "order": 28
     },
     {
       "id": "evt-f6-f6-qst-004",
@@ -1771,7 +2046,7 @@
         "severity": "success",
         "title": "Quest Completed: The Vengeance of the Daughter — Part One of Two"
       },
-      "order": 24
+      "order": 29
     },
     {
       "id": "evt-f6-f6-qst-005",
@@ -1803,7 +2078,7 @@
         "severity": "info",
         "title": "Quest Started: The Vengeance of the Daughter — Part Two of Two"
       },
-      "order": 25
+      "order": 30
     },
     {
       "id": "evt-f6-skill-carl-dangerous-explosives",
@@ -1838,7 +2113,29 @@
           }
         }
       ],
-      "order": 26
+      "order": 31
+    },
+    {
+      "id": "evt-f6-broadcast-crawlcon-panel",
+      "type": "NarrativeEvent",
+      "kind": "other",
+      "position": {
+        "floor": 6,
+        "book": 5,
+        "chapter": 33
+      },
+      "summary": "Carl appears on a 4-hour CrawlCon hologram panel with Circe Took in Book 5, Chapter 33.",
+      "evidence": [
+        {
+          "sourceId": "src-booklovers-bk5-p355-f6",
+          "confidence": "confirmed",
+          "locator": {
+            "book": 5,
+            "chapter": 33
+          }
+        }
+      ],
+      "order": 32
     },
     {
       "id": "evt-f6-spell-donut-laundry-day-lvl9",
@@ -1871,7 +2168,36 @@
           }
         }
       ],
-      "order": 27
+      "order": 33
+    },
+    {
+      "id": "evt-f6-leaderboard-miriam-fallen",
+      "type": "NarrativeEvent",
+      "kind": "other",
+      "position": {
+        "floor": 6,
+        "book": 5,
+        "chapter": 47
+      },
+      "summary": "Top-10 crawler Miriam Dom (#6) dies at sunrise in Book 5, Chapter 47, triggering a system-wide “A champion has fallen.” notice.",
+      "notificationDelivery": {
+        "delivered": true,
+        "kind": "system",
+        "severity": "critical",
+        "title": "A Champion Has Fallen",
+        "message": "Top-10 crawler Miriam Dom (#6) has died on Floor 6."
+      },
+      "evidence": [
+        {
+          "sourceId": "src-fandom-leaderboard-f6",
+          "confidence": "confirmed",
+          "locator": {
+            "book": 5,
+            "chapter": 47
+          }
+        }
+      ],
+      "order": 34
     },
     {
       "id": "evt-f6-creeping-apocalypse",
@@ -1907,7 +2233,7 @@
         "severity": "critical",
         "title": "In Chapter 48, The Creeping Apocalypse mandatory world quest runs from dawn to sunset before failing."
       },
-      "order": 28
+      "order": 35
     },
     {
       "id": "evt-f6-rule-blood-bar",
@@ -1943,7 +2269,7 @@
         "severity": "critical",
         "title": "Failing The Creeping Apocalypse in Chapter 48 permanently activates 10-hour Blood Bar safe-area limits and 4.5 km/hr lethal Gehenna Bramble walls."
       },
-      "order": 29
+      "order": 36
     },
     {
       "id": "evt-f6-spine-003",
@@ -1973,7 +2299,7 @@
           }
         }
       ],
-      "order": 30
+      "order": 37
     },
     {
       "id": "evt-f6-spell-donut-laundry-day-lvl12",
@@ -2021,7 +2347,7 @@
           }
         }
       ],
-      "order": 31
+      "order": 38
     },
     {
       "id": "evt-f6-katia-floor6-skills-spells",
@@ -2059,7 +2385,7 @@
           }
         }
       ],
-      "order": 32
+      "order": 39
     },
     {
       "id": "evt-f6-cookbook-masquerade-plans",
@@ -2089,7 +2415,7 @@
           }
         }
       ],
-      "order": 33
+      "order": 40
     },
     {
       "id": "evt-f6-rule-masquerade",
@@ -2117,7 +2443,7 @@
           }
         }
       ],
-      "order": 34
+      "order": 41
     },
     {
       "id": "evt-f6-masquerade-start",
@@ -2146,7 +2472,41 @@
           }
         }
       ],
-      "order": 35
+      "order": 42
+    },
+    {
+      "id": "evt-f6-msg-carl-mordecai-prize-counter",
+      "type": "MessageReceived",
+      "position": {
+        "floor": 6,
+        "book": 5,
+        "chapter": 68
+      },
+      "summary": "Carl messages Mordecai in Book 5, Chapter 68 regarding the 100-hunter-hands cost of Queen’s memorial crystal at Chaco’s Masquerade prize counter.",
+      "message": {
+        "messageId": "msg-f6-carl-mordecai-prize",
+        "channelId": "ch-party-royal-court",
+        "channelKind": "manager",
+        "sender": "Carl",
+        "recipients": [
+          "Mordecai (Manager)"
+        ],
+        "direction": "two-way",
+        "ephemeral": false,
+        "summary": "Asks Mordecai about Queen’s memorial crystal at Chaco’s Butcher’s Masquerade prize counter.",
+        "verbatimTextKnown": false
+      },
+      "evidence": [
+        {
+          "sourceId": "src-booklovers-bk5-p355-f6",
+          "confidence": "confirmed",
+          "locator": {
+            "book": 5,
+            "chapter": 68
+          }
+        }
+      ],
+      "order": 43
     },
     {
       "id": "evt-f6-spell-donut-all-eyes-on-me",
@@ -2187,7 +2547,7 @@
           }
         }
       ],
-      "order": 36
+      "order": 44
     },
     {
       "id": "evt-f6-mongo-level-34",
@@ -2218,7 +2578,7 @@
           }
         }
       ],
-      "order": 37
+      "order": 45
     },
     {
       "id": "evt-f6-ferdinand-charmed-minion",
@@ -2256,7 +2616,7 @@
           }
         }
       ],
-      "order": 38
+      "order": 46
     },
     {
       "id": "evt-f6-kiwi-reverted",
@@ -2298,7 +2658,7 @@
         "severity": "success",
         "title": "Donut reverts Kiwi to her Ursine form in Book 5, Chapter 75, ending her minion status, completing the Recital quest, and teleporting Kiwi and Big Tina via Zerzura."
       },
-      "order": 39
+      "order": 47
     },
     {
       "id": "evt-f6-katia-crown-sepsis-whore",
@@ -2339,7 +2699,7 @@
           }
         }
       ],
-      "order": 40
+      "order": 48
     },
     {
       "id": "evt-f6-samantha-masquerade-flight",
@@ -2368,7 +2728,7 @@
           "note": "Samantha wiki erroneously cites Chapter 26 (Fort Freedom) for the Masquerade control-room climax."
         }
       ],
-      "order": 41
+      "order": 49
     },
     {
       "id": "evt-f6-spine-004",
@@ -2406,7 +2766,7 @@
           }
         }
       ],
-      "order": 42
+      "order": 50
     },
     {
       "id": "evt-f6-spell-donut-laundry-day-lvl15",
@@ -2454,7 +2814,7 @@
           }
         }
       ],
-      "order": 43
+      "order": 51
     },
     {
       "id": "evt-f6-prepotente-party-joined",
@@ -2495,7 +2855,7 @@
         "severity": "info",
         "title": "Prepotente formally joins The Royal Court of Princess Donut in Book 5, Chapter 77 and automatically assumes Party Leader."
       },
-      "order": 44
+      "order": 52
     },
     {
       "id": "evt-f6-mongo-stowed-carrier",
@@ -2518,7 +2878,7 @@
           }
         }
       ],
-      "order": 45
+      "order": 53
     },
     {
       "id": "evt-f6-f6-ach-001",
@@ -2551,7 +2911,7 @@
         "severity": "info",
         "title": "Achievement Unlocked: I Wanna Go Home!"
       },
-      "order": 46
+      "order": 54
     },
     {
       "id": "evt-f6-f6-ach-002",
@@ -2584,7 +2944,7 @@
         "severity": "warning",
         "title": "Achievement Unlocked: You Crossed a Line You Didn't Even Know Was There"
       },
-      "order": 47
+      "order": 55
     },
     {
       "id": "evt-f6-f6-ach-003",
@@ -2617,7 +2977,7 @@
         "severity": "success",
         "title": "Achievement Unlocked: The Hand that Claws the Master (x35)"
       },
-      "order": 48
+      "order": 56
     },
     {
       "id": "evt-f6-f6-ach-004",
@@ -2650,7 +3010,7 @@
         "severity": "success",
         "title": "Achievement Unlocked: Mass Casualty Event"
       },
-      "order": 49
+      "order": 57
     },
     {
       "id": "evt-f6-f6-ach-005",
@@ -2683,7 +3043,7 @@
         "severity": "success",
         "title": "Achievement Unlocked: Insurgent"
       },
-      "order": 50
+      "order": 58
     },
     {
       "id": "evt-f6-f6-ach-006",
@@ -2716,7 +3076,7 @@
         "severity": "success",
         "title": "Achievement Unlocked: Double-Billed"
       },
-      "order": 51
+      "order": 59
     },
     {
       "id": "evt-f6-f6-ach-007",
@@ -2749,7 +3109,7 @@
         "severity": "info",
         "title": "Achievement Unlocked: Premature Questjaculation"
       },
-      "order": 52
+      "order": 60
     },
     {
       "id": "evt-f6-f6-ach-008",
@@ -2782,7 +3142,7 @@
         "severity": "info",
         "title": "Achievement Unlocked: Uprooted"
       },
-      "order": 53
+      "order": 61
     },
     {
       "id": "evt-f6-f6-ach-009",
@@ -2815,7 +3175,7 @@
         "severity": "success",
         "title": "Achievement Unlocked: Bisected"
       },
-      "order": 54
+      "order": 62
     },
     {
       "id": "evt-f6-f6-ach-010",
@@ -2848,7 +3208,7 @@
         "severity": "info",
         "title": "Achievement Unlocked: Desecrated"
       },
-      "order": 55
+      "order": 63
     },
     {
       "id": "evt-f6-f6-ach-011",
@@ -2881,7 +3241,7 @@
         "severity": "success",
         "title": "Achievement Unlocked: Temple Defiler"
       },
-      "order": 56
+      "order": 64
     },
     {
       "id": "evt-f6-f6-ach-012",
@@ -2914,7 +3274,7 @@
         "severity": "success",
         "title": "Achievement Unlocked: That's not how you use arrows, dumbass"
       },
-      "order": 57
+      "order": 65
     },
     {
       "id": "evt-f6-f6-ach-013",
@@ -2947,7 +3307,7 @@
         "severity": "info",
         "title": "Achievement Unlocked: It itches when I pee!"
       },
-      "order": 58
+      "order": 66
     },
     {
       "id": "evt-f6-f6-ach-014",
@@ -2980,7 +3340,7 @@
         "severity": "success",
         "title": "Achievement Unlocked: This Little Piggy Made a Boom Boom!"
       },
-      "order": 59
+      "order": 67
     },
     {
       "id": "evt-f6-f6-ach-015",
@@ -3013,7 +3373,7 @@
         "severity": "success",
         "title": "Achievement Unlocked: What Big Muscles You Have!"
       },
-      "order": 60
+      "order": 68
     },
     {
       "id": "evt-f6-f6-ach-017",
@@ -3046,7 +3406,7 @@
         "severity": "info",
         "title": "Achievement Unlocked: Sex Pervert"
       },
-      "order": 61
+      "order": 69
     },
     {
       "id": "evt-f6-f6-ach-018",
@@ -3079,7 +3439,7 @@
         "severity": "info",
         "title": "Achievement Unlocked: Oh Shit! A Country Boss!"
       },
-      "order": 62
+      "order": 70
     },
     {
       "id": "evt-f6-f6-ach-019",
@@ -3112,7 +3472,7 @@
         "severity": "success",
         "title": "Achievement Unlocked: The Scourge"
       },
-      "order": 63
+      "order": 71
     },
     {
       "id": "evt-f6-f6-ach-020",
@@ -3145,7 +3505,7 @@
         "severity": "warning",
         "title": "Achievement Unlocked: Marked for Life"
       },
-      "order": 64
+      "order": 72
     },
     {
       "id": "evt-f6-f6-ach-021",
@@ -3178,7 +3538,7 @@
         "severity": "success",
         "title": "Achievement Unlocked: Apex Predator"
       },
-      "order": 65
+      "order": 73
     },
     {
       "id": "evt-f6-f6-ach-022",
@@ -3211,7 +3571,7 @@
         "severity": "success",
         "title": "Achievement Unlocked: Ménage à Quatro"
       },
-      "order": 66
+      "order": 74
     },
     {
       "id": "evt-f6-f6-qst-006",
@@ -3248,7 +3608,7 @@
         "severity": "success",
         "title": "Quest Completed: The Vengeance of the Daughter — Part Two of Two"
       },
-      "order": 67
+      "order": 75
     },
     {
       "id": "evt-f6-f6-qst-007",
@@ -3285,7 +3645,7 @@
         "severity": "warning",
         "title": "Quest Started: The Creeping Apocalypse"
       },
-      "order": 68
+      "order": 76
     },
     {
       "id": "evt-f6-f6-qst-008",
@@ -3322,7 +3682,7 @@
         "severity": "critical",
         "title": "Quest Failed: The Creeping Apocalypse"
       },
-      "order": 69
+      "order": 77
     },
     {
       "id": "evt-f6-f6-qst-009",
@@ -3351,7 +3711,7 @@
         "severity": "info",
         "title": "Quest Updated: Find Out Who Killed My Son"
       },
-      "order": 70
+      "order": 78
     },
     {
       "id": "evt-f6-f6-ttl-002",
@@ -3392,7 +3752,7 @@
           }
         }
       ],
-      "order": 71
+      "order": 79
     },
     {
       "id": "evt-f6-f6-ttl-003",
@@ -3425,7 +3785,7 @@
         "severity": "warning",
         "title": "Enemy of the Church (Diwata) / Marked for Death"
       },
-      "order": 72
+      "order": 80
     },
     {
       "id": "evt-f6-descended",
@@ -3447,7 +3807,7 @@
           }
         }
       ],
-      "order": 73
+      "order": 81
     }
   ]
 }

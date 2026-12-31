@@ -1,0 +1,114 @@
+schemaVersion: crawler-research/v1
+storyId: dcc
+floor: 7
+sources:
+  - id: src-wiki-floor7
+    kind: wiki
+    trust: corroborating
+    title: Seventh Floor (Dungeon Crawler Carl Wiki)
+    url: https://dungeon-crawler-carl.fandom.com/wiki/Seventh_Floor
+  - id: src-wiki-leaderboard
+    kind: wiki
+    trust: corroborating
+    title: Leaderboard (Dungeon Crawler Carl Wiki)
+    url: https://dungeon-crawler-carl.fandom.com/wiki/Leaderboard
+  - id: src-wiki-crawler
+    kind: wiki
+    trust: corroborating
+    title: Crawler (Dungeon Crawler Carl Wiki)
+    url: https://dungeon-crawler-carl.fandom.com/wiki/Crawler
+  - id: src-wikipedia-dcc
+    kind: wiki
+    trust: corroborating
+    title: Dungeon Crawler Carl (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Dungeon_Crawler_Carl
+  - id: src-sparknotesai-epilogue
+    kind: editorial
+    trust: candidate
+    title: Epilogue — The Butcher's Masquerade (StoriLuna / SparkNotesAI)
+    url: https://www.sparknotesai.com/books/bda1df1a-1a5a-40b1-a906-3993f3022bdb/chapters/5789747f-213a-4761-806f-1cc584b0103b
+  - id: src-reddit-b5-lb
+    kind: discussion
+    trust: candidate
+    title: Leaderboard at end of Book 5 (r/DungeonCrawlerCarl)
+    url: https://www.reddit.com/r/DungeonCrawlerCarl/comments/1norsem/leaderboard_at_end_of_book_5/
+claims:
+  - id: F7-BC-001
+    domain: broadcast
+    kind: event
+    claim:
+      summary: Cascadia's hurried Floor 7 rules broadcast breaks into a plea to Prepotente.
+      detail: 'concept: broadcast-recap | subject: Cascadia''s Hurried Floor 7 Rules Announcement & Plea | owner: audience | recipient: all-crawlers | witness: carl | triggeredBy: action:prepotente-preparing-pole-position-exploit | book: 5 | delivery: delivered-hud-notice | kind: floor | severity: critical | Verbatim plea: Godsdamnit, Prepotente. Don''t do it. Please. I worked so hard to make this floor happen.'
+    evidence:
+      - sourceId: src-wiki-floor7
+        locator:
+          book: 5
+        relationship: supports
+        confidence: confirmed
+      - sourceId: src-sparknotesai-epilogue
+        locator:
+          book: 5
+        relationship: corroborates
+        confidence: candidate
+    unknowns: []
+  - id: F7-BC-002
+    domain: floor-system
+    kind: observation
+    claim:
+      summary: All 38,532 crawlers survive Floor 7 with zero deaths after ~10 minutes.
+      detail: 'concept: audience-telemetry | subject: Floor 7 remainingCrawlers and collapseDeaths | owner: all-crawlers | triggeredBy: action:prepotente-shattering-floor-7 | book: 5 | delivery: delivered-hud-notice | kind: achievement | severity: success | Unlocks Fuck This Floor and Pacifist achievements; pulls crawlers into Floor 8 selection chambers.'
+    evidence:
+      - sourceId: src-wiki-crawler
+        locator:
+          book: 5
+        relationship: supports
+        confidence: confirmed
+      - sourceId: src-wiki-floor7
+        locator:
+          book: 5
+        relationship: supports
+        confidence: confirmed
+      - sourceId: src-wikipedia-dcc
+        locator:
+          book: 5
+        relationship: corroborates
+        confidence: confirmed
+    dependencies:
+      - F7-BC-001
+    unknowns: []
+  - id: F7-BC-003
+    domain: broadcast
+    kind: event
+    claim:
+      summary: Valtay and the Syndicate take unrefundable livestream losses after Floor 7 collapses.
+      detail: 'concept: broadcast-recap | subject: Syndicate Broadcast & Corporate Fallout | owner: audience | triggeredBy: floor-rule:nonrefundable-livestream-tunnel-contracts | book: 5 | delivery: timeline-event-only-unestablished | The Apothecary and The Plenty profit; Cascadia suffers public humiliation.'
+    evidence:
+      - sourceId: src-wiki-floor7
+        locator:
+          book: 5
+        relationship: supports
+        confidence: corroborated
+    dependencies:
+      - F7-BC-002
+    unknowns:
+      - notification_delivery_unestablished
+  - id: F7-LB-001
+    domain: broadcast
+    kind: observation
+    claim:
+      summary: 'Floor 7 entry leaderboard places Donut #1 and Carl #3 with 1,600,000 gold bounty.'
+      detail: 'concept: leaderboard-snapshot | subject: Floor 7 Entry Top-10 Crawler Leaderboard | owner: all-crawlers | witness: carl | status: official | triggeredBy: floor-rule:floor-6-survival-and-masquerade | book: 5 | delivery: delivered-hud-notice | kind: system | severity: info | #1 Donut; #2 unknown; #3 Carl (1,600,000 = 400,000 x4); #4-#10 unknown; no ties reported.'
+    evidence:
+      - sourceId: src-wiki-leaderboard
+        locator:
+          book: 5
+        relationship: supports
+        confidence: confirmed
+      - sourceId: src-reddit-b5-lb
+        locator:
+          book: 5
+        relationship: corroborates
+        confidence: candidate
+    unknowns:
+      - rank_2_and_ranks_4_to_10_unreported
+      - donut_exact_bounty_unreported
