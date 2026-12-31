@@ -25,11 +25,12 @@ export function RootNavigation({
   contract,
 }: RootNavigationProps) {
   const items = contract
-    ? contract.items.filter((item) => item.isAvailable)
-    : ROOT_NAVIGATION.filter((item) => capabilities[item.id]).map((item) => ({
+    ? contract.items.filter((item) => item.isAvailable || item.isActive)
+    : ROOT_NAVIGATION.filter((item) => capabilities[item.id] || active === item.id).map((item) => ({
         id: item.id,
         label: item.label,
-        isAvailable: true,
+        isAvailable: Boolean(capabilities[item.id]),
+        isActive: active === item.id,
       }));
 
   const activeView = contract ? contract.activeView : active;
@@ -39,6 +40,7 @@ export function RootNavigation({
       <nav className={styles.navigation} aria-label="Main Navigation">
         {items.map((item) => {
           const badge = "badge" in item ? item.badge : undefined;
+          const isLocked = !item.isAvailable;
           const ariaLabel = badge ? `${item.label} · ${badge.label}` : undefined;
           return (
             <button
@@ -46,10 +48,16 @@ export function RootNavigation({
               type="button"
               className={styles.destination}
               aria-pressed={activeView === item.id}
+              data-locked={isLocked ? "true" : undefined}
               onClick={() => set(item.id)}
               aria-label={ariaLabel}
             >
               <span>{item.label}</span>
+              {isLocked && (
+                <span className={styles.lockedTag} aria-hidden="true">
+                  LOCKED
+                </span>
+              )}
               {badge && (
                 <span
                   className={`${styles.badge} ${badge.hasActiveAlerts ? styles.alertBadge : ""}`}

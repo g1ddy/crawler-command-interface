@@ -9,32 +9,6 @@ import {
   resolveTabFromSearch,
 } from "../../src/shell/navigation/public.ts";
 
-const allUnlockedCapabilities = {
-  crawler: true,
-  inventory: true,
-  skills: true,
-  magic: true,
-  quests: true,
-  ratings: true,
-  party: true,
-  pet: true,
-  messages: true,
-  notifications: true,
-};
-
-const earlyCapabilities = {
-  crawler: true,
-  inventory: true,
-  skills: true,
-  magic: false,
-  quests: false,
-  ratings: false,
-  party: false,
-  pet: false,
-  messages: false,
-  notifications: false,
-};
-
 test("isRootView accepts all canonical tab IDs and rejects invalid values", () => {
   for (const view of ROOT_VIEW_ORDER) {
     assert.strictEqual(isRootView(view), true);
@@ -55,56 +29,51 @@ test("parseTabFromSearch parses valid tab query params and ignores invalid or mi
   assert.strictEqual(parseTabFromSearch("?tab=crawler"), "crawler");
 });
 
-test("resolveTabFromSearch resolves unlocked tabs and flags invalid, default, or locked tabs for URL cleanup", () => {
-  assert.deepEqual(resolveTabFromSearch("", allUnlockedCapabilities), {
+test("resolveTabFromSearch resolves valid tabs (including canon-gated tabs) and flags invalid or explicit default tabs for URL cleanup", () => {
+  assert.deepEqual(resolveTabFromSearch(""), {
     view: DEFAULT_ROOT_VIEW,
     shouldReplaceUrl: false,
   });
 
-  assert.deepEqual(resolveTabFromSearch("?hud=tactical", allUnlockedCapabilities), {
+  assert.deepEqual(resolveTabFromSearch("?hud=tactical"), {
     view: DEFAULT_ROOT_VIEW,
     shouldReplaceUrl: false,
   });
 
-  assert.deepEqual(resolveTabFromSearch("?tab=skills", allUnlockedCapabilities), {
+  assert.deepEqual(resolveTabFromSearch("?tab=skills"), {
     view: "skills",
     shouldReplaceUrl: false,
   });
 
-  assert.deepEqual(resolveTabFromSearch("?tab=magic", allUnlockedCapabilities), {
+  assert.deepEqual(resolveTabFromSearch("?tab=magic"), {
     view: "magic",
     shouldReplaceUrl: false,
   });
 
+  assert.deepEqual(resolveTabFromSearch("?tab=party"), {
+    view: "party",
+    shouldReplaceUrl: false,
+  });
+
   // Default tab explicitly present in URL should be stripped to keep root URL clean
-  assert.deepEqual(resolveTabFromSearch("?tab=crawler", allUnlockedCapabilities), {
+  assert.deepEqual(resolveTabFromSearch("?tab=crawler"), {
     view: "crawler",
     shouldReplaceUrl: true,
   });
 
   // Invalid tab falls back to crawler and replaces URL
-  assert.deepEqual(resolveTabFromSearch("?tab=nonexistent", allUnlockedCapabilities), {
+  assert.deepEqual(resolveTabFromSearch("?tab=nonexistent"), {
     view: "crawler",
     shouldReplaceUrl: true,
   });
 
-  assert.deepEqual(resolveTabFromSearch("?tab=", allUnlockedCapabilities), {
+  assert.deepEqual(resolveTabFromSearch("?tab="), {
     view: "crawler",
     shouldReplaceUrl: true,
   });
 
-  // Locked canon-gated tab falls back to crawler and replaces URL
-  assert.deepEqual(resolveTabFromSearch("?tab=magic", earlyCapabilities), {
-    view: "crawler",
-    shouldReplaceUrl: true,
-  });
-  assert.deepEqual(resolveTabFromSearch("?tab=party", earlyCapabilities), {
-    view: "crawler",
-    shouldReplaceUrl: true,
-  });
-
-  // Duplicate tab params resolve first valid unlocked tab and normalize URL
-  assert.deepEqual(resolveTabFromSearch("?tab=skills&tab=magic", allUnlockedCapabilities), {
+  // Duplicate tab params resolve first valid tab and normalize URL
+  assert.deepEqual(resolveTabFromSearch("?tab=skills&tab=magic"), {
     view: "skills",
     shouldReplaceUrl: true,
   });
@@ -171,4 +140,39 @@ test("buildTabUrl serializes tab params, omits default crawler, and preserves pa
     ),
     "/crawler-command-interface/?hud=tactical&note=a%20b",
   );
+});
+
+test("findCapabilityUnlockBoundary derives exact unlock sequences for canon-gated tabs", async () => {
+  const { compiledTimeline } = await import("../../app/domain/fixtures/compiled-timeline.ts");
+  const { findCapabilityUnlockBoundary } = await import("../../src/application/capabilities.ts");
+
+  assert.strictEqual(findCapabilityUnlockBoundary(compiledTimeline, "crawler"), null);
+  assert.strictEqual(findCapabilityUnlockBoundary(compiledTimeline, "inventory"), null);
+  assert.strictEqual(findCapabilityUnlockBoundary(compiledTimeline, "skills"), null);
+
+  const magicUnlock = findCapabilityUnlockBoundary(compiledTimeline, "magic");
+  const firstSpell = compiledTimeline.events.find((e) => e.type === "SpellGranted");
+  assert.ok(magicUnlock && firstSpell);
+  assert.strictEqual(magicUnlock.sequence, firstSpell.sequence);
+  assert.strictEqual(magicUnlock.floor, firstSpell.position?.floor);
+
+  const partyUnlock = findCapabilityUnlockBoundary(compiledTimeline, "party");
+  const partyFormed = compiledTimeline.events.find((e) => e.type === "PartyFormed");
+  assert.ok(partyUnlock && partyFormed);
+  assert.strictEqual(partyUnlock.sequence, partyFormed.sequence);
+
+  const petUnlock = findCapabilityUnlockBoundary(compiledTimeline, "pet");
+  const petAcquired = compiledTimeline.events.find((e) => e.type === "PetAcquired");
+  assert.ok(petUnlock && petAcquired);
+  assert.strictEqual(petUnlock.sequence, petAcquired.sequence);
+
+  const ratingsUnlock = findCapabilityUnlockBoundary(compiledTimeline, "ratings");
+  const firstBroadcastObs = [...(compiledTimeline.observations ?? [])]
+    .filter((obs) => obs.kind === "broadcast-metrics")
+    .sort((a, b) => a.sequence - b.sequence)[0];
+  assert.ok(ratingsUnlock && firstBroadcastObs);
+  assert.strictEqual(ratingsUnlock.sequence, firstBroadcastObs.sequence);
+
+  // Empty timeline returns null gracefully
+  assert.strictEqual(findCapabilityUnlockBoundary({ events: [], observations: [] }, "magic"), null);
 });

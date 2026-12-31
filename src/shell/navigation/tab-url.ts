@@ -1,5 +1,3 @@
-import type { CanonCapabilities } from "../../application/capabilities";
-import { resolveRootView } from "./capabilities.ts";
 import { ROOT_VIEW_ORDER, type RootView } from "./navigation-model.ts";
 
 export const TAB_QUERY_PARAM = "tab";
@@ -31,10 +29,7 @@ export function parseTabFromSearch(search: string): RootView | null {
   return raw;
 }
 
-export function resolveTabFromSearch(
-  search: string,
-  capabilities: CanonCapabilities,
-): ResolvedTabUrl {
+export function resolveTabFromSearch(search: string): ResolvedTabUrl {
   const params = new URLSearchParams(search);
   if (!params.has(TAB_QUERY_PARAM)) {
     return { view: DEFAULT_ROOT_VIEW, shouldReplaceUrl: false };
@@ -46,13 +41,12 @@ export function resolveTabFromSearch(
     return { view: DEFAULT_ROOT_VIEW, shouldReplaceUrl: true };
   }
 
-  const resolved = resolveRootView(rawTab, capabilities);
-  if (resolved === DEFAULT_ROOT_VIEW) {
+  if (rawTab === DEFAULT_ROOT_VIEW) {
     return { view: DEFAULT_ROOT_VIEW, shouldReplaceUrl: true };
   }
 
   return {
-    view: resolved,
+    view: rawTab,
     shouldReplaceUrl: allTabValues.length > 1,
   };
 }

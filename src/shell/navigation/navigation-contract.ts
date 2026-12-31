@@ -1,6 +1,6 @@
 import type { CanonCapabilities } from "../../application/capabilities";
 import type { HudAttentionSummary } from "../hud/hud-composition.ts";
-import { availableRootViews, resolveRootView } from "./capabilities.ts";
+import { availableRootViews } from "./capabilities.ts";
 import { ROOT_NAVIGATION, type RootView } from "./navigation-model.ts";
 
 export interface NavigationBadgeContract {
@@ -46,7 +46,6 @@ export function deriveNavigationContract({
   notificationsSummary,
 }: DeriveNavigationContractInput): SystemChromeContract {
   const available = availableRootViews(capabilities);
-  const resolvedActive = resolveRootView(activeView, capabilities);
 
   const items: NavigationItemContract[] = ROOT_NAVIGATION.map((item) => {
     const isAvailable = Boolean(capabilities[item.id]);
@@ -78,7 +77,7 @@ export function deriveNavigationContract({
       id: item.id,
       label: item.label,
       isAvailable,
-      isActive: resolvedActive === item.id,
+      isActive: activeView === item.id,
       badge,
     };
   });
@@ -86,7 +85,7 @@ export function deriveNavigationContract({
   return {
     primaryNavigation: {
       items,
-      activeView: resolvedActive,
+      activeView,
       availableViews: available,
     },
   };

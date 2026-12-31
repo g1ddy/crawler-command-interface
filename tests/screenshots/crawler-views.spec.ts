@@ -86,16 +86,22 @@ test("Possessions replay boundary and mutation gating: disables actions when scr
 
 test("root navigation follows the real Party capability boundary during replay", async ({ page }) => {
   const navigation = page.getByRole("navigation", { name: "Main Navigation" });
+  const partyTab = navigation.getByRole("button", { name: "PARTY", exact: true });
   await enterReplayByScrubbing(page);
   const slider = page.getByRole("slider", { name: "Selected timeline sequence" });
   await slider.fill("2");
-  await expect(navigation.getByRole("button", { name: "PARTY", exact: true })).toHaveCount(0);
+  await expect(partyTab).toHaveCount(0);
   await slider.fill("3");
-  await expect(navigation.getByRole("button", { name: "PARTY", exact: true })).toBeVisible();
+  await expect(partyTab).toBeVisible();
   await selectTopLevelTab(page, "PARTY");
   await slider.fill("2");
-  await expect(navigation.getByRole("button", { name: "PARTY", exact: true })).toHaveCount(0);
-  await expect(navigation.getByRole("button", { name: "CRAWLER", exact: true })).toHaveAttribute("aria-pressed", "true");
+  await expect(partyTab).toHaveAttribute("aria-pressed", "true");
+  await expect(partyTab).toHaveAttribute("data-locked", "true");
+  await expect(page.getByTestId("locked-tab-placeholder")).toBeVisible();
+  await slider.fill("3");
+  await expect(page.getByTestId("locked-tab-placeholder")).toHaveCount(0);
+  await expect(partyTab).toHaveAttribute("aria-pressed", "true");
+  await expect(partyTab).not.toHaveAttribute("data-locked", "true");
 });
 
 test("export Crawler Stats", async ({ page }) => { await selectCrawlerSubTab(page, "STATS"); await expect(page.getByText("AVAILABLE STAT POINTS", { exact: true })).toBeVisible(); await capture(page, "crawlerStats"); });

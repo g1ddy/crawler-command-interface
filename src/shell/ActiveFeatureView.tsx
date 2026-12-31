@@ -18,9 +18,11 @@ import { MagicView } from "../features/magic/public.tsx";
 import { SkillsView } from "../features/skills/public.tsx";
 import { MessagesView } from "../features/messages/public.tsx";
 import type { RootView } from "./navigation/public";
+import type { CapabilityUnlockBoundary } from "../application/capabilities";
 import type { ApplicationActions, EquipmentSlot } from "../application/crawler-action-contracts";
+import { LockedTabPlaceholder } from "./LockedTabPlaceholder";
 
-export function ActiveFeatureView({ view, state, observations, projectedNotifications, events, sequence, isLive, provenanceItem, setProvenanceItem, inventoryFilter, setInventoryFilter, equipmentSlot, setEquipmentSlot, onNavigateToSequence, actions, onInspectObservation, onInspectStat }: {
+export function ActiveFeatureView({ view, state, observations, projectedNotifications, events, sequence, isLive, isLocked = false, unlockBoundary = null, onSelectView, provenanceItem, setProvenanceItem, inventoryFilter, setInventoryFilter, equipmentSlot, setEquipmentSlot, onNavigateToSequence, actions, onInspectObservation, onInspectStat }: {
   view: RootView;
   state: CrawlerState;
   liveState: CrawlerState;
@@ -30,6 +32,9 @@ export function ActiveFeatureView({ view, state, observations, projectedNotifica
   events: CrawlerEvent[];
   sequence: number;
   isLive: boolean;
+  isLocked?: boolean;
+  unlockBoundary?: CapabilityUnlockBoundary | null;
+  onSelectView?: (view: RootView) => void;
   provenanceItem: InventoryItem | null;
   setProvenanceItem: (item: InventoryItem | null) => void;
   inventoryFilter: string;
@@ -69,6 +74,18 @@ export function ActiveFeatureView({ view, state, observations, projectedNotifica
     () => deriveNotificationsPresentation({ notifications: projectedNotifications, sequence }),
     [projectedNotifications, sequence],
   );
+
+  if (isLocked && onSelectView) {
+    return (
+      <LockedTabPlaceholder
+        view={view}
+        sequence={sequence}
+        unlock={unlockBoundary}
+        onNavigateToSequence={onNavigateToSequence}
+        onSelectView={onSelectView}
+      />
+    );
+  }
 
   switch (view) {
     case "crawler": return <CrawlerView presentation={crawler} isLive={isLive} onInspectStat={onInspectStat} onInspectObservation={onInspectObservation} actions={actions.crawler} />;
