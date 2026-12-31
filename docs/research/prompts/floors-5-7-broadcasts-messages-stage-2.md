@@ -53,30 +53,32 @@ This is structured evidence extraction, not CCI runtime modeling or semantic val
 
 ## YAML contract
 
-The repository schema (`app/domain/schema/research-claim.schema.json`) is authoritative. Emit one YAML code block per floor (`floor: 5`, `floor: 6`, `floor: 7`), labeled with a brief floor heading (e.g., `### Floor 5`, `### Floor 6`, `### Floor 7`) and no other prose:
+The repository schema (`app/domain/schema/research-claim.schema.json`) is authoritative. Emit one YAML code block per floor (`floor: 5`, `floor: 6`, `floor: 7`), labeled with a brief floor heading (e.g., `### Floor 5`, `### Floor 6`, `### Floor 7`) and no other prose.
+
+> **Template Notice:** The YAML block below is strictly an illustrative schema template using placeholder values (`<...>`). None of the example claims are factual and none may be copied into your output — extract only claims directly supported by the supplied Stage 1 report.
 
 ```yaml
 schemaVersion: crawler-research/v1
 storyId: dcc
 floor: 6
 sources:
-  - id: src-fandom-book5
+  - id: src-example-source
     kind: wiki
     trust: corroborating
-    title: Book 5 Chapter Summaries | Dungeon Crawler Carl Wiki
-    url: https://dungeon-crawler-carl.fandom.com/wiki/Book_5_Chapter_Summaries
+    title: "<Exact Source Title from Stage 1>"
+    url: https://example-wiki-url-from-stage-1.invalid/page
 claims:
   - id: F6-LB-001
     domain: broadcast
     kind: observation
     claim:
-      summary: "Official Floor 6 Top-10 Leaderboard lists Carl at #3 and Princess Donut at #5 following early Hunting Grounds kills."
-      detail: "concept: leaderboard-snapshot | subject: Floor 6 Top-10 Crawler Leaderboard | owner: all-crawlers | status: official | triggeredBy: floor-rule:scheduled Floor 6 Top-10 publication | book: 5 | chapter: 14 | delivery: viewer-broadcast | Illustrative format example: record every sourced #1-#10 crawler name, level, multiplied bounty, ties, and deaths/departures verbatim from Stage 1."
+      summary: "<Draft or Official> Floor 6 Top-10 Leaderboard lists <Crawler A> at #<Rank> and <Crawler B> at #<Rank>."
+      detail: "concept: leaderboard-snapshot | subject: Floor 6 Top-10 Crawler Leaderboard | owner: all-crawlers | status: <draft|official> | triggeredBy: floor-rule:<publication trigger from Stage 1> | book: 5 | chapter: <N or unstated> | delivery: viewer-broadcast | Record every sourced #1-#10 crawler name, level, multiplied bounty, ties, and deaths/departures verbatim from Stage 1."
     evidence:
-      - sourceId: src-fandom-book5
+      - sourceId: src-example-source
         locator:
           book: 5
-          chapter: 14
+          chapter: 1
         relationship: supports
         confidence: corroborated
     unknowns:
@@ -85,13 +87,13 @@ claims:
     domain: party
     kind: event
     claim:
-      summary: "Safehome Yolanda guild chat channel unlocks for Carl's allied crawlers on Floor 6."
-      detail: "concept: chat-channel-unlock | subject: Safehome Yolanda Guild Chat | owner: guild:safehome-yolanda | triggeredBy: action:Safehome Yolanda guild formation on Floor 6 | book: 5 | chapter: 12 | delivery: delivered-hud-notice | kind: system | severity: info | Unlocks shared guild messaging across allied crawlers in the Hunting Grounds."
+      summary: "<Channel Name> unlocks on Floor 6."
+      detail: "concept: chat-channel-unlock | subject: <Channel Name> | owner: <owner scope> | triggeredBy: action:<unlock trigger from Stage 1> | book: 5 | chapter: <N or unstated> | delivery: delivered-hud-notice | kind: system | severity: info | <Channel unlock mechanics from Stage 1>."
     evidence:
-      - sourceId: src-fandom-book5
+      - sourceId: src-example-source
         locator:
           book: 5
-          chapter: 12
+          chapter: 1
         relationship: supports
         confidence: confirmed
     unknowns:
@@ -100,13 +102,13 @@ claims:
     domain: party
     kind: event
     claim:
-      summary: "Carl coordinates Hunting Grounds strategy via Safehome Yolanda guild chat."
-      detail: "concept: message-exchange | subject: Safehome Yolanda tactical coordination | sender: carl | recipient: guild:safehome-yolanda | channel: guild-chat | owner: guild:safehome-yolanda | triggeredBy: event:Hunter ambush coordination | book: 5 | chapter: 18 | delivery: personal-message-127 | Private guild messaging exchange distinct from System/HUD notifications."
+      summary: "<Sender> messages <Recipient> via <Channel Name>."
+      detail: "concept: message-exchange | subject: <Message topic from Stage 1> | sender: <sender> | recipient: <recipient> | channel: <channel-id> | owner: <owner> | triggeredBy: event:<trigger from Stage 1> | book: 5 | chapter: <N or unstated> | delivery: personal-message-127 | Private messaging exchange distinct from System/HUD notifications."
     evidence:
-      - sourceId: src-fandom-book5
+      - sourceId: src-example-source
         locator:
           book: 5
-          chapter: 18
+          chapter: 1
         relationship: supports
         confidence: corroborated
     dependencies:
