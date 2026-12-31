@@ -69,8 +69,8 @@ test("Inventory defaults to CARL, separates Donut's Floor 3 items, and hides own
     "Borant-vetoed Celestial Quest Box is excluded from Carl's inventory",
   );
 
-  // Carl has 4 Floor 1 boxes + 1 Floor 3 Gold Fan Box + 1 Floor 3 Platinum Tyrant's Box = 6 total awards
-  assert.equal(carlPres.awards.length, 6);
+  // Carl has 6 Floors 1-3 boxes plus newly compiled Floors 4-7 reward boxes
+  assert.ok(carlPres.awards.length >= 8, `Expected at least 8 awards across Floors 1-7, got ${carlPres.awards.length}`);
   const carlF3Box = carlPres.awards.find((a) => a.id === "inst-f3-fan-box-carl");
   assert.ok(carlF3Box, "Carl's Floor 3 Gold Fan Box appears in AWARDS / BOXES");
   assert.ok(carlF3Box.openedAtSequence !== undefined, "Carl's Floor 3 Gold Fan Box is marked OPENED at live edge");

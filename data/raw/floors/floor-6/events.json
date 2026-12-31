@@ -264,6 +264,103 @@
     ]
   },
   {
+    "id": "evt-f6-rule-hunters",
+    "type": "NarrativeEvent",
+    "kind": "rule-changed",
+    "position": {
+      "floor": 6,
+      "book": 5,
+      "chapter": 1
+    },
+    "summary": "Off-world Hunters on Floor 6 lose tourist immortality, start boosted to Level 50, and are confined to Zockau for 30 hours.",
+    "evidence": [
+      {
+        "sourceId": "src-fandom-sixth-floor-f6",
+        "confidence": "confirmed",
+        "locator": {
+          "book": 5
+        }
+      },
+      {
+        "sourceId": "src-fandom-leaderboard-f6",
+        "confidence": "confirmed",
+        "locator": {
+          "book": 5
+        }
+      }
+    ],
+    "notificationDelivery": {
+      "delivered": true,
+      "kind": "system",
+      "severity": "warning",
+      "title": "Off-world Hunters on Floor 6 lose tourist immortality, start boosted to Level 50, and are confined to Zockau for 30 hours."
+    }
+  },
+  {
+    "id": "evt-f6-rule-guild-marketplace",
+    "type": "NarrativeEvent",
+    "kind": "rule-changed",
+    "position": {
+      "floor": 6,
+      "book": 5,
+      "chapter": 1
+    },
+    "summary": "Floor 6 unlocks the Official Guild System, System Marketplace, Tier-2 personal spaces, final patron slot, and zero-cooldown Marked for Death Ring rules.",
+    "evidence": [
+      {
+        "sourceId": "src-fandom-sixth-floor-f6",
+        "confidence": "confirmed",
+        "locator": {
+          "book": 5
+        }
+      }
+    ]
+  },
+  {
+    "id": "evt-f6-spine-001",
+    "type": "NarrativeEvent",
+    "kind": "other",
+    "position": {
+      "floor": 6,
+      "book": 5,
+      "chapter": 1
+    },
+    "summary": "In Book 5 Chapters 1–15, Quasar negotiates Carl's Gate surrender, Carl raids Zockau, Miriam Dom is revealed as a vampire, and Signet initiates Vengeance of the Daughter.",
+    "evidence": [
+      {
+        "sourceId": "src-fandom-book5-chapters-f6",
+        "confidence": "confirmed",
+        "locator": {
+          "book": 5,
+          "chapter": 15
+        }
+      }
+    ]
+  },
+  {
+    "id": "evt-f6-carl-subclass-agent-provocateur",
+    "type": "RaceClassSelected",
+    "crawlerId": "carl",
+    "race": "Primal",
+    "class": "Compensated Anarchist (Agent Provocateur)",
+    "position": {
+      "floor": 6,
+      "book": 5,
+      "chapter": 1
+    },
+    "summary": "Entering Floor 6 at Level 47, Carl selects the Agent Provocateur subclass granting +1 INT per level-up.",
+    "evidence": [
+      {
+        "sourceId": "src-fandom-book5-summaries",
+        "locator": {
+          "book": 5,
+          "chapter": 1
+        },
+        "confidence": "corroborated"
+      }
+    ]
+  },
+  {
     "id": "evt-f6-leaderboard-opening",
     "type": "LeaderboardPublished",
     "status": "official",
@@ -350,6 +447,26 @@
     ]
   },
   {
+    "id": "evt-f6-carl-level-54",
+    "type": "LevelChanged",
+    "level": 54,
+    "position": {
+      "floor": 6,
+      "book": 5,
+      "chapter": 2
+    },
+    "summary": "Carl reaches Level 54 by the Floor 6 Opening Official Top-10 Leaderboard (#1, 3,000,000g bounty).",
+    "evidence": [
+      {
+        "sourceId": "src-fandom-book5-summaries",
+        "locator": {
+          "book": 5
+        },
+        "confidence": "confirmed"
+      }
+    ]
+  },
+  {
     "id": "evt-f6-cretin-mercenaries-hired",
     "type": "NarrativeEvent",
     "kind": "party-changed",
@@ -405,6 +522,105 @@
         }
       }
     ]
+  },
+  {
+    "id": "evt-f6-f6-ach-001",
+    "type": "AchievementUnlocked",
+    "achievementId": "achievement-f6-i-wanna-go-home",
+    "position": {
+      "floor": 6,
+      "book": 5,
+      "chapter": 4
+    },
+    "summary": "Carl unlocks I Wanna Go Home! on Floor 6 for teleporting to a stairwell station within the first 30 hours.",
+    "evidence": [
+      {
+        "sourceId": "src-s-056",
+        "confidence": "confirmed",
+        "locator": {
+          "book": 5
+        }
+      },
+      {
+        "sourceId": "src-fandom-sixth-floor-f6",
+        "confidence": "confirmed",
+        "locator": {
+          "book": 5
+        }
+      }
+    ],
+    "notificationDelivery": {
+      "delivered": true,
+      "kind": "achievement",
+      "severity": "info",
+      "title": "Achievement Unlocked: I Wanna Go Home!"
+    }
+  },
+  {
+    "id": "evt-f6-f6-ach-002",
+    "type": "AchievementUnlocked",
+    "achievementId": "achievement-f6-you-crossed-a-line-you-didn-t-even-know-was-ther",
+    "position": {
+      "floor": 6,
+      "book": 5,
+      "chapter": 5
+    },
+    "summary": "Carl unlocks You Crossed a Line You Didn't Even Know Was There on Floor 6 and receives a Gold Junkie's Box.",
+    "evidence": [
+      {
+        "sourceId": "src-s-056",
+        "confidence": "confirmed",
+        "locator": {
+          "book": 5
+        }
+      },
+      {
+        "sourceId": "src-fandom-sixth-floor-f6",
+        "confidence": "confirmed",
+        "locator": {
+          "book": 5
+        }
+      }
+    ],
+    "notificationDelivery": {
+      "delivered": true,
+      "kind": "achievement",
+      "severity": "warning",
+      "title": "Achievement Unlocked: You Crossed a Line You Didn't Even Know Was There"
+    }
+  },
+  {
+    "id": "evt-f6-f6-ach-003",
+    "type": "AchievementUnlocked",
+    "achievementId": "achievement-f6-the-hand-that-claws-the-master-x35",
+    "position": {
+      "floor": 6,
+      "book": 5,
+      "chapter": 6
+    },
+    "summary": "Carl triggers The Hand that Claws the Master 35 times on Floor 6, receiving 34 Gold Hunter-Killer Boxes.",
+    "evidence": [
+      {
+        "sourceId": "src-s-056",
+        "confidence": "confirmed",
+        "locator": {
+          "book": 5
+        }
+      },
+      {
+        "sourceId": "src-fandom-sixth-floor-f6",
+        "confidence": "confirmed",
+        "locator": {
+          "book": 5
+        }
+      }
+    ],
+    "notificationDelivery": {
+      "delivered": true,
+      "kind": "achievement",
+      "severity": "success",
+      "title": "Achievement Unlocked: The Hand that Claws the Master (x35)"
+    }
   },
   {
     "id": "evt-f6-spell-donut-laundry-day-lvl1",
@@ -470,80 +686,6 @@
         "locator": {
           "book": 5,
           "chapter": 11
-        }
-      }
-    ]
-  },
-  {
-    "id": "evt-f6-rule-hunters",
-    "type": "NarrativeEvent",
-    "kind": "rule-changed",
-    "position": {
-      "floor": 6,
-      "book": 5,
-      "chapter": 1
-    },
-    "summary": "Off-world Hunters on Floor 6 lose tourist immortality, start boosted to Level 50, and are confined to Zockau for 30 hours.",
-    "evidence": [
-      {
-        "sourceId": "src-fandom-sixth-floor-f6",
-        "confidence": "confirmed",
-        "locator": {
-          "book": 5
-        }
-      },
-      {
-        "sourceId": "src-fandom-leaderboard-f6",
-        "confidence": "confirmed",
-        "locator": {
-          "book": 5
-        }
-      }
-    ],
-    "notificationDelivery": {
-      "delivered": true,
-      "kind": "system",
-      "severity": "warning",
-      "title": "Off-world Hunters on Floor 6 lose tourist immortality, start boosted to Level 50, and are confined to Zockau for 30 hours."
-    }
-  },
-  {
-    "id": "evt-f6-rule-guild-marketplace",
-    "type": "NarrativeEvent",
-    "kind": "rule-changed",
-    "position": {
-      "floor": 6,
-      "book": 5,
-      "chapter": 1
-    },
-    "summary": "Floor 6 unlocks the Official Guild System, System Marketplace, Tier-2 personal spaces, final patron slot, and zero-cooldown Marked for Death Ring rules.",
-    "evidence": [
-      {
-        "sourceId": "src-fandom-sixth-floor-f6",
-        "confidence": "confirmed",
-        "locator": {
-          "book": 5
-        }
-      }
-    ]
-  },
-  {
-    "id": "evt-f6-spine-001",
-    "type": "NarrativeEvent",
-    "kind": "other",
-    "position": {
-      "floor": 6,
-      "book": 5,
-      "chapter": 1
-    },
-    "summary": "In Book 5 Chapters 1–15, Quasar negotiates Carl's Gate surrender, Carl raids Zockau, Miriam Dom is revealed as a vampire, and Signet initiates Vengeance of the Daughter.",
-    "evidence": [
-      {
-        "sourceId": "src-fandom-book5-chapters-f6",
-        "confidence": "confirmed",
-        "locator": {
-          "book": 5,
-          "chapter": 15
         }
       }
     ]
@@ -615,6 +757,43 @@
         }
       }
     ]
+  },
+  {
+    "id": "evt-f6-f6-qst-003",
+    "type": "QuestUpdated",
+    "questId": "quest-the-vengeance-of-the-daughter-part-one-of-two",
+    "title": "The Vengeance of the Daughter — Part One of Two",
+    "urgency": "STANDARD",
+    "status": "active",
+    "rewards": "advance to Part Two and +20% assault survivor compliance",
+    "position": {
+      "floor": 6,
+      "book": 5,
+      "chapter": 15
+    },
+    "summary": "Carl alone accepts The Vengeance of the Daughter — Part One of Two on Floor 6.",
+    "evidence": [
+      {
+        "sourceId": "src-s-098",
+        "confidence": "confirmed",
+        "locator": {
+          "book": 5
+        }
+      },
+      {
+        "sourceId": "src-s-002",
+        "confidence": "confirmed",
+        "locator": {
+          "book": 5
+        }
+      }
+    ],
+    "notificationDelivery": {
+      "delivered": true,
+      "kind": "quest",
+      "severity": "info",
+      "title": "Quest Started: The Vengeance of the Daughter — Part One of Two"
+    }
   },
   {
     "id": "evt-f6-sponsorship-carl-apothecary",
@@ -971,25 +1150,6 @@
     }
   },
   {
-    "id": "evt-f6-kiwi-charmed-minion",
-    "type": "NarrativeEvent",
-    "kind": "other",
-    "position": {
-      "floor": 6,
-      "book": 5
-    },
-    "summary": "Donut converts wild Pack Leader Kiwi into a temporary minion using the Charm Mongoliensis potion.",
-    "evidence": [
-      {
-        "sourceId": "src-fandom-mongo-p355-f6",
-        "confidence": "confirmed",
-        "locator": {
-          "book": 5
-        }
-      }
-    ]
-  },
-  {
     "id": "evt-f6-chat-guild-safehome-yolanda-unlocked",
     "type": "ChatChannelUnlocked",
     "position": {
@@ -1102,6 +1262,34 @@
     ]
   },
   {
+    "id": "evt-f6-obsidian-bracelet-acquired",
+    "type": "ItemAcquired",
+    "position": {
+      "floor": 6,
+      "book": 5,
+      "chapter": 23
+    },
+    "item": {
+      "instanceId": "inst-f6-obsidian-bracelet",
+      "itemId": "item-obsidian-bracelet-raggle-rouser",
+      "quantity": {
+        "known": true,
+        "value": 1
+      }
+    },
+    "summary": "After killing Akland in Book 5, Chapter 22, Carl equips Donut with the Enchanted Obsidian Bracelet of the Raggle Rouser in Chapter 23, granting Level 10 Fireball.",
+    "evidence": [
+      {
+        "sourceId": "src-fandom-book5-summaries",
+        "locator": {
+          "book": 5,
+          "chapter": 23
+        },
+        "confidence": "confirmed"
+      }
+    ]
+  },
+  {
     "id": "evt-f6-msg-katia-langley-wipeout",
     "type": "MessageReceived",
     "position": {
@@ -1162,42 +1350,6 @@
       "kind": "quest",
       "severity": "info",
       "title": "Quest Updated: The Recital"
-    }
-  },
-  {
-    "id": "evt-f6-f6-qst-003",
-    "type": "QuestUpdated",
-    "questId": "quest-the-vengeance-of-the-daughter-part-one-of-two",
-    "title": "The Vengeance of the Daughter — Part One of Two",
-    "urgency": "STANDARD",
-    "status": "active",
-    "rewards": "advance to Part Two and +20% assault survivor compliance",
-    "position": {
-      "floor": 6,
-      "book": 5
-    },
-    "summary": "Carl alone accepts The Vengeance of the Daughter — Part One of Two on Floor 6.",
-    "evidence": [
-      {
-        "sourceId": "src-s-098",
-        "confidence": "confirmed",
-        "locator": {
-          "book": 5
-        }
-      },
-      {
-        "sourceId": "src-s-002",
-        "confidence": "confirmed",
-        "locator": {
-          "book": 5
-        }
-      }
-    ],
-    "notificationDelivery": {
-      "delivered": true,
-      "kind": "quest",
-      "severity": "info",
-      "title": "Quest Started: The Vengeance of the Daughter — Part One of Two"
     }
   },
   {
@@ -1324,6 +1476,39 @@
         }
       }
     ]
+  },
+  {
+    "id": "evt-f6-f6-ach-009",
+    "type": "AchievementUnlocked",
+    "achievementId": "achievement-f6-bisected",
+    "position": {
+      "floor": 6,
+      "book": 5,
+      "chapter": 35
+    },
+    "summary": "Carl unlocks Bisected on Floor 6 upon teleporting into a door returning from CrawlCon and receives a Silver Lucky Bastard Box.",
+    "evidence": [
+      {
+        "sourceId": "src-s-147",
+        "confidence": "confirmed",
+        "locator": {
+          "book": 5
+        }
+      },
+      {
+        "sourceId": "src-fandom-sixth-floor-f6",
+        "confidence": "confirmed",
+        "locator": {
+          "book": 5
+        }
+      }
+    ],
+    "notificationDelivery": {
+      "delivered": true,
+      "kind": "achievement",
+      "severity": "success",
+      "title": "Achievement Unlocked: Bisected"
+    }
   },
   {
     "id": "evt-f6-sponsorship-carl-plenty",
@@ -1535,6 +1720,136 @@
     ]
   },
   {
+    "id": "evt-f6-f6-qst-007",
+    "type": "QuestUpdated",
+    "questId": "quest-the-creeping-apocalypse",
+    "title": "The Creeping Apocalypse",
+    "urgency": "URGENT",
+    "status": "active",
+    "rewards": "+5 random stat per Creeper killed, +5 levels per 5 killed, top-killer prize",
+    "position": {
+      "floor": 6,
+      "book": 5,
+      "chapter": 48
+    },
+    "summary": "Mandatory World Quest The Creeping Apocalypse is issued to all Floor 6 crawlers and Hunters at dawn.",
+    "evidence": [
+      {
+        "sourceId": "src-fandom-creeping-quest-f6",
+        "confidence": "confirmed",
+        "locator": {
+          "book": 5
+        }
+      },
+      {
+        "sourceId": "src-fandom-sixth-floor-f6",
+        "confidence": "confirmed",
+        "locator": {
+          "book": 5
+        }
+      }
+    ],
+    "notificationDelivery": {
+      "delivered": true,
+      "kind": "quest",
+      "severity": "warning",
+      "title": "Quest Started: The Creeping Apocalypse"
+    }
+  },
+  {
+    "id": "evt-f6-charm-animal-potion-acquired",
+    "type": "ItemAcquired",
+    "position": {
+      "floor": 6,
+      "book": 5,
+      "chapter": 49
+    },
+    "item": {
+      "instanceId": "inst-f6-charm-animal-potion",
+      "itemId": "item-charm-animal-potion",
+      "quantity": {
+        "known": true,
+        "value": 1
+      }
+    },
+    "summary": "Princess Donut prepares a Charm Animal Potion in Book 5, Chapter 49 to charm Pack Leader Kiwi.",
+    "evidence": [
+      {
+        "sourceId": "src-fandom-book5-summaries",
+        "locator": {
+          "book": 5,
+          "chapter": 49
+        },
+        "confidence": "confirmed"
+      }
+    ]
+  },
+  {
+    "id": "evt-f6-charm-animal-potion-consumed",
+    "type": "ItemConsumed",
+    "position": {
+      "floor": 6,
+      "book": 5,
+      "chapter": 49
+    },
+    "causationId": "evt-f6-charm-animal-potion-acquired",
+    "itemInstanceId": "inst-f6-charm-animal-potion",
+    "quantity": {
+      "known": true,
+      "value": 1
+    },
+    "outcome": "Princess Donut consumes the Charm Animal Potion in Book 5, Chapter 49, charming Pack Leader Kiwi.",
+    "summary": "Princess Donut consumes a Charm Animal Potion in Book 5, Chapter 49 to temporarily charm Pack Leader Kiwi.",
+    "evidence": [
+      {
+        "sourceId": "src-fandom-book5-summaries",
+        "locator": {
+          "book": 5,
+          "chapter": 49
+        },
+        "confidence": "confirmed"
+      }
+    ]
+  },
+  {
+    "id": "evt-f6-f6-qst-008",
+    "type": "QuestUpdated",
+    "questId": "quest-the-creeping-apocalypse",
+    "title": "The Creeping Apocalypse",
+    "urgency": "URGENT",
+    "status": "failed",
+    "rewards": "penalty:retroactive 10-hour Blood Bars on safe rooms and lethal Gehenna Bramble vines spreading across Floor 6",
+    "position": {
+      "floor": 6,
+      "book": 5,
+      "chapter": 54
+    },
+    "summary": "Floor 6 crawlers and Hunters fail The Creeping Apocalypse at sunset with two Odious Creepers surviving, activating Blood Bars and Gehenna Bramble.",
+    "evidence": [
+      {
+        "sourceId": "src-fandom-creeping-quest-f6",
+        "confidence": "confirmed",
+        "locator": {
+          "book": 5
+        }
+      },
+      {
+        "sourceId": "src-fandom-sixth-floor-f6",
+        "confidence": "confirmed",
+        "locator": {
+          "book": 5
+        }
+      }
+    ],
+    "notificationDelivery": {
+      "delivered": true,
+      "kind": "quest",
+      "severity": "critical",
+      "title": "Quest Failed: The Creeping Apocalypse"
+    },
+    "causationId": "evt-f6-f6-qst-007"
+  },
+  {
     "id": "evt-f6-spell-donut-laundry-day-lvl12",
     "type": "SpellGranted",
     "spell": {
@@ -1619,6 +1934,60 @@
     ]
   },
   {
+    "id": "evt-f6-carl-str-100",
+    "type": "NarrativeEvent",
+    "kind": "other",
+    "position": {
+      "floor": 6,
+      "book": 5,
+      "chapter": 60
+    },
+    "summary": "On Floor 6, Carl surpasses 100 base Strength, unlocking What Big Muscles You Have!.",
+    "evidence": [
+      {
+        "sourceId": "src-fandom-book5-summaries",
+        "locator": {
+          "book": 5
+        },
+        "confidence": "confirmed"
+      }
+    ]
+  },
+  {
+    "id": "evt-f6-f6-ach-015",
+    "type": "AchievementUnlocked",
+    "achievementId": "achievement-f6-what-big-muscles-you-have",
+    "position": {
+      "floor": 6,
+      "book": 5,
+      "chapter": 60
+    },
+    "summary": "Carl unlocks What Big Muscles You Have! on Floor 6 for raising base Strength over 100, gaining the Swole Upgrade Benefit.",
+    "evidence": [
+      {
+        "sourceId": "src-fandom-sixth-floor-f6",
+        "confidence": "corroborated",
+        "locator": {
+          "book": 5
+        }
+      },
+      {
+        "sourceId": "src-s-032",
+        "confidence": "corroborated",
+        "locator": {
+          "book": 5
+        }
+      }
+    ],
+    "notificationDelivery": {
+      "delivered": true,
+      "kind": "achievement",
+      "severity": "success",
+      "title": "Achievement Unlocked: What Big Muscles You Have!"
+    },
+    "causationId": "evt-f6-carl-str-100"
+  },
+  {
     "id": "evt-f6-cookbook-masquerade-plans",
     "type": "NarrativeEvent",
     "kind": "other",
@@ -1648,275 +2017,23 @@
     ]
   },
   {
-    "id": "evt-f6-rule-masquerade",
+    "id": "evt-f6-kiwi-charmed-minion",
     "type": "NarrativeEvent",
-    "kind": "rule-changed",
+    "kind": "other",
     "position": {
       "floor": 6,
-      "book": 5,
-      "chapter": 66
+      "book": 5
     },
-    "summary": "The Butcher's Masquerade traps the Top 50 crawlers, their guests, and all surviving hunters under Apito's celestial peace seal while Chaco runs a hunter-hand Prize Counter.",
-    "evidence": [
-      {
-        "sourceId": "src-fandom-masquerade-ball-f6",
-        "confidence": "confirmed",
-        "locator": {
-          "book": 5
-        }
-      },
-      {
-        "sourceId": "src-fandom-masquerade-spell-f6",
-        "confidence": "confirmed",
-        "locator": {
-          "book": 5
-        }
-      }
-    ]
-  },
-  {
-    "id": "evt-f6-masquerade-start",
-    "type": "NarrativeEvent",
-    "kind": "encounter-started",
-    "position": {
-      "floor": 6,
-      "book": 5,
-      "chapter": 66
-    },
-    "summary": "The mandatory Butcher's Masquerade gala begins at 30 hours before collapse and is scheduled to last 4–5 hours.",
-    "evidence": [
-      {
-        "sourceId": "src-fandom-masquerade-ball-f6",
-        "confidence": "confirmed",
-        "locator": {
-          "book": 5,
-          "chapter": 65
-        }
-      },
-      {
-        "sourceId": "src-fandom-sixth-floor-f6",
-        "confidence": "confirmed",
-        "locator": {
-          "book": 5
-        }
-      }
-    ]
-  },
-  {
-    "id": "evt-f6-sponsorship-donut-empress-dnadia",
-    "type": "SponsorshipUpdated",
-    "sponsorshipId": "spon-donut-s1-dnadia",
-    "recipient": "donut",
-    "slot": 1,
-    "sponsorName": "Empress D'nadia",
-    "organization": "Prism Kingdom",
-    "status": "active",
-    "note": "Ascended from Princess to Empress; at The Butcher's Masquerade, speaking directly to Carl instead of Donut highlights strict patron-to-crawler speech restrictions.",
-    "position": {
-      "floor": 6,
-      "book": 5,
-      "chapter": 66
-    },
-    "summary": "Princess Donut’s Slot 1 sponsor appears as Empress D'nadia at The Butcher’s Masquerade.",
-    "evidence": [
-      {
-        "sourceId": "src-fandom-dnadia-p125-f6",
-        "confidence": "confirmed",
-        "locator": {
-          "book": 5,
-          "chapter": 66
-        }
-      },
-      {
-        "sourceId": "src-fandom-sponsors-p125-f6",
-        "confidence": "confirmed",
-        "locator": {
-          "book": 5,
-          "chapter": 66
-        }
-      }
-    ]
-  },
-  {
-    "id": "evt-f6-msg-carl-mordecai-prize-counter",
-    "type": "MessageReceived",
-    "position": {
-      "floor": 6,
-      "book": 5,
-      "chapter": 68
-    },
-    "summary": "Carl messages Mordecai in Book 5, Chapter 68 regarding the 100-hunter-hands cost of Queen’s memorial crystal at Chaco’s Masquerade prize counter.",
-    "message": {
-      "messageId": "msg-f6-carl-mordecai-prize",
-      "channelId": "ch-party-royal-court",
-      "channelKind": "manager",
-      "sender": "Carl",
-      "recipients": [
-        "Mordecai (Manager)"
-      ],
-      "direction": "two-way",
-      "ephemeral": false,
-      "summary": "Asks Mordecai about Queen’s memorial crystal at Chaco’s Butcher’s Masquerade prize counter.",
-      "verbatimTextKnown": false
-    },
-    "evidence": [
-      {
-        "sourceId": "src-booklovers-bk5-p355-f6",
-        "confidence": "confirmed",
-        "locator": {
-          "book": 5,
-          "chapter": 68
-        }
-      }
-    ]
-  },
-  {
-    "id": "evt-f6-spell-donut-all-eyes-on-me",
-    "type": "SpellGranted",
-    "spell": {
-      "spellId": "spell-all-eyes-on-me",
-      "name": "All Eyes on Me",
-      "owner": "donut",
-      "abilityKind": "spell",
-      "manaCost": "0 MP",
-      "acquisitionSource": {
-        "kind": "dungeon-book",
-        "name": "Sheet Music (Flawless Performance)"
-      },
-      "description": "Draws intense focus and magical attention onto Princess Donut at The Butcher’s Masquerade; mastered via flawless sheet music performance (0 MP)."
-    },
-    "position": {
-      "floor": 6,
-      "book": 5,
-      "chapter": 69
-    },
-    "summary": "Princess Donut masters and performs All Eyes on Me from sheet music during The Butcher’s Masquerade in Book 5, Chapter 69.",
-    "evidence": [
-      {
-        "sourceId": "src-fandom-all-eyes-on-me",
-        "confidence": "confirmed",
-        "locator": {
-          "book": 5,
-          "chapter": 69
-        }
-      },
-      {
-        "sourceId": "src-fandom-magic",
-        "confidence": "confirmed",
-        "locator": {
-          "book": 5,
-          "chapter": 69
-        }
-      }
-    ]
-  },
-  {
-    "id": "evt-f6-mongo-level-34",
-    "type": "PetUpdated",
-    "petId": "pet-mongo",
-    "level": 34,
-    "position": {
-      "floor": 6,
-      "book": 5,
-      "chapter": 70
-    },
-    "summary": "Mongo reaches Level 34 by the Butcher's Masquerade pet pageant in Book 5, Chapter 70.",
+    "summary": "Donut converts wild Pack Leader Kiwi into a temporary minion using the Charm Mongoliensis potion.",
     "evidence": [
       {
         "sourceId": "src-fandom-mongo-p355-f6",
         "confidence": "confirmed",
         "locator": {
-          "book": 5,
-          "chapter": 70
-        }
-      },
-      {
-        "sourceId": "src-fandom-bk5-summaries-p355-f6",
-        "confidence": "confirmed",
-        "locator": {
-          "book": 5,
-          "chapter": 70
-        }
-      }
-    ]
-  },
-  {
-    "id": "evt-f6-ferdinand-charmed-minion",
-    "type": "NarrativeEvent",
-    "kind": "other",
-    "position": {
-      "floor": 6,
-      "book": 5,
-      "chapter": 74
-    },
-    "summary": "Donut charms Ferdinand into becoming her minion (Sir Ferdinand) attached to the Royal Court.",
-    "evidence": [
-      {
-        "sourceId": "src-fandom-royal-court-p355-f6",
-        "confidence": "corroborated",
-        "locator": {
-          "book": 5,
-          "chapter": 74
-        }
-      },
-      {
-        "sourceId": "src-fandom-bk5-summaries-p355-f6",
-        "confidence": "corroborated",
-        "locator": {
-          "book": 5,
-          "chapter": 74
-        },
-        "note": "Chapter 72 records initial charisma lure; Chapter 74 records charm-potion minion binding."
-      },
-      {
-        "sourceId": "src-fandom-ferdinand-p355-f6",
-        "confidence": "corroborated",
-        "locator": {
           "book": 5
         }
       }
     ]
-  },
-  {
-    "id": "evt-f6-kiwi-reverted",
-    "type": "NarrativeEvent",
-    "kind": "other",
-    "position": {
-      "floor": 6,
-      "book": 5,
-      "chapter": 75
-    },
-    "summary": "Donut reverts Kiwi to her Ursine form in Book 5, Chapter 75, ending her minion status, completing the Recital quest, and teleporting Kiwi and Big Tina via Zerzura.",
-    "evidence": [
-      {
-        "sourceId": "src-fandom-big-tina-p355-f6",
-        "confidence": "confirmed",
-        "locator": {
-          "book": 5
-        }
-      },
-      {
-        "sourceId": "src-fandom-bk5-summaries-p355-f6",
-        "confidence": "confirmed",
-        "locator": {
-          "book": 5,
-          "chapter": 75
-        }
-      },
-      {
-        "sourceId": "src-fandom-zerzura-p355-f6",
-        "confidence": "confirmed",
-        "locator": {
-          "book": 5
-        }
-      }
-    ],
-    "notificationDelivery": {
-      "delivered": true,
-      "kind": "quest",
-      "severity": "success",
-      "title": "Donut reverts Kiwi to her Ursine form in Book 5, Chapter 75, ending her minion status, completing the Recital quest, and teleporting Kiwi and Big Tina via Zerzura."
-    }
   },
   {
     "id": "evt-f6-katia-crown-sepsis-whore",
@@ -1985,248 +2102,6 @@
         "note": "Samantha wiki erroneously cites Chapter 26 (Fort Freedom) for the Masquerade control-room climax."
       }
     ]
-  },
-  {
-    "id": "evt-f6-spine-004",
-    "type": "NarrativeEvent",
-    "kind": "encounter-resolved",
-    "position": {
-      "floor": 6,
-      "book": 5,
-      "chapter": 69
-    },
-    "summary": "In Book 5 Chapters 66–77, Prepotente buys Seventh Floor Pole Position (Ch. 69), Signet shatters the Masquerade peace seal (Ch. 74), all hunters and Queen Imogen die, and the merged party descends.",
-    "evidence": [
-      {
-        "sourceId": "src-fandom-book5-chapters-f6",
-        "confidence": "confirmed",
-        "locator": {
-          "book": 5,
-          "chapter": 74
-        }
-      },
-      {
-        "sourceId": "src-fandom-masquerade-ball-f6",
-        "confidence": "confirmed",
-        "locator": {
-          "book": 5,
-          "chapter": 74
-        }
-      },
-      {
-        "sourceId": "src-fandom-seventh-floor-f6",
-        "confidence": "confirmed",
-        "locator": {
-          "book": 5,
-          "chapter": 69
-        }
-      }
-    ]
-  },
-  {
-    "id": "evt-f6-spell-donut-laundry-day-lvl15",
-    "type": "SpellGranted",
-    "spell": {
-      "spellId": "spell-laundry-day",
-      "name": "Laundry Day",
-      "owner": "donut",
-      "abilityKind": "spell",
-      "level": 15,
-      "acquisitionSource": {
-        "kind": "dungeon-book",
-        "name": "Floor 6 Dungeon Book of the Floor Club"
-      },
-      "description": "Reaches Level 15 during the climax of The Butcher’s Masquerade, capable of stripping legendary-grade magical protections."
-    },
-    "position": {
-      "floor": 6,
-      "book": 5,
-      "chapter": 76
-    },
-    "summary": "Princess Donut levels Laundry Day to Level 15 during the Butcher’s Masquerade climax in Book 5, Chapter 76.",
-    "notificationDelivery": {
-      "delivered": true,
-      "kind": "progression",
-      "severity": "success",
-      "title": "Spell Milestone: Laundry Day (Level 15)",
-      "message": "Princess Donut’s Laundry Day spell reached Level 15!"
-    },
-    "evidence": [
-      {
-        "sourceId": "src-fandom-laundry-day",
-        "confidence": "confirmed",
-        "locator": {
-          "book": 5,
-          "chapter": 76
-        }
-      },
-      {
-        "sourceId": "src-fandom-bk5-summaries-p355-f6",
-        "confidence": "confirmed",
-        "locator": {
-          "book": 5,
-          "chapter": 76
-        }
-      }
-    ]
-  },
-  {
-    "id": "evt-f6-prepotente-party-joined",
-    "type": "PartyMemberJoined",
-    "member": {
-      "crawlerId": "crawler-prepotente",
-      "name": "Prepotente",
-      "role": "leader"
-    },
-    "promoteToLeader": true,
-    "position": {
-      "floor": 6,
-      "book": 5,
-      "chapter": 77
-    },
-    "summary": "Prepotente formally joins The Royal Court of Princess Donut in Book 5, Chapter 77 and automatically assumes Party Leader.",
-    "evidence": [
-      {
-        "sourceId": "src-fandom-royal-court-p355-f6",
-        "confidence": "confirmed",
-        "locator": {
-          "book": 5,
-          "chapter": 77
-        }
-      },
-      {
-        "sourceId": "src-sparknotes-bk5-end-p355-f6",
-        "confidence": "candidate",
-        "locator": {
-          "book": 5,
-          "chapter": 77
-        }
-      }
-    ],
-    "notificationDelivery": {
-      "delivered": true,
-      "kind": "system",
-      "severity": "info",
-      "title": "Prepotente formally joins The Royal Court of Princess Donut in Book 5, Chapter 77 and automatically assumes Party Leader."
-    }
-  },
-  {
-    "id": "evt-f6-mongo-stowed-carrier",
-    "type": "PetUpdated",
-    "petId": "pet-mongo",
-    "deployment": "stored",
-    "position": {
-      "floor": 6,
-      "book": 5,
-      "chapter": 77
-    },
-    "summary": "Prepotente orders everyone to stow their pets in carriers for immediate descent at the end of Floor 6.",
-    "evidence": [
-      {
-        "sourceId": "src-sparknotes-bk5-end-p355-f6",
-        "confidence": "candidate",
-        "locator": {
-          "book": 5,
-          "chapter": 77
-        }
-      }
-    ]
-  },
-  {
-    "id": "evt-f6-f6-ach-001",
-    "type": "AchievementUnlocked",
-    "achievementId": "achievement-f6-i-wanna-go-home",
-    "position": {
-      "floor": 6,
-      "book": 5
-    },
-    "summary": "Carl unlocks I Wanna Go Home! on Floor 6 for teleporting to a stairwell station within the first 30 hours.",
-    "evidence": [
-      {
-        "sourceId": "src-s-056",
-        "confidence": "confirmed",
-        "locator": {
-          "book": 5
-        }
-      },
-      {
-        "sourceId": "src-fandom-sixth-floor-f6",
-        "confidence": "confirmed",
-        "locator": {
-          "book": 5
-        }
-      }
-    ],
-    "notificationDelivery": {
-      "delivered": true,
-      "kind": "achievement",
-      "severity": "info",
-      "title": "Achievement Unlocked: I Wanna Go Home!"
-    }
-  },
-  {
-    "id": "evt-f6-f6-ach-002",
-    "type": "AchievementUnlocked",
-    "achievementId": "achievement-f6-you-crossed-a-line-you-didn-t-even-know-was-ther",
-    "position": {
-      "floor": 6,
-      "book": 5
-    },
-    "summary": "Carl unlocks You Crossed a Line You Didn't Even Know Was There on Floor 6 and receives a Gold Junkie's Box.",
-    "evidence": [
-      {
-        "sourceId": "src-s-056",
-        "confidence": "confirmed",
-        "locator": {
-          "book": 5
-        }
-      },
-      {
-        "sourceId": "src-fandom-sixth-floor-f6",
-        "confidence": "confirmed",
-        "locator": {
-          "book": 5
-        }
-      }
-    ],
-    "notificationDelivery": {
-      "delivered": true,
-      "kind": "achievement",
-      "severity": "warning",
-      "title": "Achievement Unlocked: You Crossed a Line You Didn't Even Know Was There"
-    }
-  },
-  {
-    "id": "evt-f6-f6-ach-003",
-    "type": "AchievementUnlocked",
-    "achievementId": "achievement-f6-the-hand-that-claws-the-master-x35",
-    "position": {
-      "floor": 6,
-      "book": 5
-    },
-    "summary": "Carl triggers The Hand that Claws the Master 35 times on Floor 6, receiving 34 Gold Hunter-Killer Boxes.",
-    "evidence": [
-      {
-        "sourceId": "src-s-056",
-        "confidence": "confirmed",
-        "locator": {
-          "book": 5
-        }
-      },
-      {
-        "sourceId": "src-fandom-sixth-floor-f6",
-        "confidence": "confirmed",
-        "locator": {
-          "book": 5
-        }
-      }
-    ],
-    "notificationDelivery": {
-      "delivered": true,
-      "kind": "achievement",
-      "severity": "success",
-      "title": "Achievement Unlocked: The Hand that Claws the Master (x35)"
-    }
   },
   {
     "id": "evt-f6-f6-ach-004",
@@ -2386,38 +2261,6 @@
       "kind": "achievement",
       "severity": "info",
       "title": "Achievement Unlocked: Uprooted"
-    }
-  },
-  {
-    "id": "evt-f6-f6-ach-009",
-    "type": "AchievementUnlocked",
-    "achievementId": "achievement-f6-bisected",
-    "position": {
-      "floor": 6,
-      "book": 5
-    },
-    "summary": "Carl unlocks Bisected on Floor 6 upon teleporting into a door returning from CrawlCon and receives a Silver Lucky Bastard Box.",
-    "evidence": [
-      {
-        "sourceId": "src-s-147",
-        "confidence": "confirmed",
-        "locator": {
-          "book": 5
-        }
-      },
-      {
-        "sourceId": "src-fandom-sixth-floor-f6",
-        "confidence": "confirmed",
-        "locator": {
-          "book": 5
-        }
-      }
-    ],
-    "notificationDelivery": {
-      "delivered": true,
-      "kind": "achievement",
-      "severity": "success",
-      "title": "Achievement Unlocked: Bisected"
     }
   },
   {
@@ -2581,38 +2424,6 @@
     }
   },
   {
-    "id": "evt-f6-f6-ach-015",
-    "type": "AchievementUnlocked",
-    "achievementId": "achievement-f6-what-big-muscles-you-have",
-    "position": {
-      "floor": 6,
-      "book": 5
-    },
-    "summary": "Carl unlocks What Big Muscles You Have! on Floor 6 for raising base Strength over 100, gaining the Swole Upgrade Benefit.",
-    "evidence": [
-      {
-        "sourceId": "src-fandom-sixth-floor-f6",
-        "confidence": "corroborated",
-        "locator": {
-          "book": 5
-        }
-      },
-      {
-        "sourceId": "src-s-032",
-        "confidence": "corroborated",
-        "locator": {
-          "book": 5
-        }
-      }
-    ],
-    "notificationDelivery": {
-      "delivered": true,
-      "kind": "achievement",
-      "severity": "success",
-      "title": "Achievement Unlocked: What Big Muscles You Have!"
-    }
-  },
-  {
     "id": "evt-f6-f6-ach-017",
     "type": "AchievementUnlocked",
     "achievementId": "achievement-f6-sex-pervert",
@@ -2645,12 +2456,135 @@
     }
   },
   {
+    "id": "evt-f6-f6-ttl-003",
+    "type": "NarrativeEvent",
+    "kind": "other",
+    "position": {
+      "floor": 6,
+      "book": 5
+    },
+    "summary": "Carl carries the Enemy of the Church (Diwata) / Marked for Death deity hostility flag on Floor 6.",
+    "evidence": [
+      {
+        "sourceId": "src-fandom-carl",
+        "confidence": "corroborated",
+        "locator": {
+          "book": 5
+        }
+      },
+      {
+        "sourceId": "src-s-150",
+        "confidence": "corroborated",
+        "locator": {
+          "book": 5
+        }
+      }
+    ],
+    "notificationDelivery": {
+      "delivered": true,
+      "kind": "progression",
+      "severity": "warning",
+      "title": "Enemy of the Church (Diwata) / Marked for Death"
+    }
+  },
+  {
+    "id": "evt-f6-rule-masquerade",
+    "type": "NarrativeEvent",
+    "kind": "rule-changed",
+    "position": {
+      "floor": 6,
+      "book": 5,
+      "chapter": 66
+    },
+    "summary": "The Butcher's Masquerade traps the Top 50 crawlers, their guests, and all surviving hunters under Apito's celestial peace seal while Chaco runs a hunter-hand Prize Counter.",
+    "evidence": [
+      {
+        "sourceId": "src-fandom-masquerade-ball-f6",
+        "confidence": "confirmed",
+        "locator": {
+          "book": 5
+        }
+      },
+      {
+        "sourceId": "src-fandom-masquerade-spell-f6",
+        "confidence": "confirmed",
+        "locator": {
+          "book": 5
+        }
+      }
+    ]
+  },
+  {
+    "id": "evt-f6-masquerade-start",
+    "type": "NarrativeEvent",
+    "kind": "encounter-started",
+    "position": {
+      "floor": 6,
+      "book": 5,
+      "chapter": 66
+    },
+    "summary": "The mandatory Butcher's Masquerade gala begins at 30 hours before collapse and is scheduled to last 4–5 hours.",
+    "evidence": [
+      {
+        "sourceId": "src-fandom-masquerade-ball-f6",
+        "confidence": "confirmed",
+        "locator": {
+          "book": 5,
+          "chapter": 65
+        }
+      },
+      {
+        "sourceId": "src-fandom-sixth-floor-f6",
+        "confidence": "confirmed",
+        "locator": {
+          "book": 5
+        }
+      }
+    ]
+  },
+  {
+    "id": "evt-f6-sponsorship-donut-empress-dnadia",
+    "type": "SponsorshipUpdated",
+    "sponsorshipId": "spon-donut-s1-dnadia",
+    "recipient": "donut",
+    "slot": 1,
+    "sponsorName": "Empress D'nadia",
+    "organization": "Prism Kingdom",
+    "status": "active",
+    "note": "Ascended from Princess to Empress; at The Butcher's Masquerade, speaking directly to Carl instead of Donut highlights strict patron-to-crawler speech restrictions.",
+    "position": {
+      "floor": 6,
+      "book": 5,
+      "chapter": 66
+    },
+    "summary": "Princess Donut’s Slot 1 sponsor appears as Empress D'nadia at The Butcher’s Masquerade.",
+    "evidence": [
+      {
+        "sourceId": "src-fandom-dnadia-p125-f6",
+        "confidence": "confirmed",
+        "locator": {
+          "book": 5,
+          "chapter": 66
+        }
+      },
+      {
+        "sourceId": "src-fandom-sponsors-p125-f6",
+        "confidence": "confirmed",
+        "locator": {
+          "book": 5,
+          "chapter": 66
+        }
+      }
+    ]
+  },
+  {
     "id": "evt-f6-f6-ach-018",
     "type": "AchievementUnlocked",
     "achievementId": "achievement-f6-oh-shit-a-country-boss",
     "position": {
       "floor": 6,
-      "book": 5
+      "book": 5,
+      "chapter": 66
     },
     "summary": "Carl unlocks Oh Shit! A Country Boss! during the Butcher's Masquerade for seeing Queen Imogen.",
     "evidence": [
@@ -2682,7 +2616,8 @@
     "achievementId": "achievement-f6-the-scourge",
     "position": {
       "floor": 6,
-      "book": 5
+      "book": 5,
+      "chapter": 66
     },
     "summary": "Carl unlocks The Scourge at the start of the Butcher's Masquerade and receives a Legendary Hunter Champion Box (also called Legendary Scourge Box).",
     "evidence": [
@@ -2709,12 +2644,231 @@
     }
   },
   {
+    "id": "evt-f6-msg-carl-mordecai-prize-counter",
+    "type": "MessageReceived",
+    "position": {
+      "floor": 6,
+      "book": 5,
+      "chapter": 68
+    },
+    "summary": "Carl messages Mordecai in Book 5, Chapter 68 regarding the 100-hunter-hands cost of Queen’s memorial crystal at Chaco’s Masquerade prize counter.",
+    "message": {
+      "messageId": "msg-f6-carl-mordecai-prize",
+      "channelId": "ch-party-royal-court",
+      "channelKind": "manager",
+      "sender": "Carl",
+      "recipients": [
+        "Mordecai (Manager)"
+      ],
+      "direction": "two-way",
+      "ephemeral": false,
+      "summary": "Asks Mordecai about Queen’s memorial crystal at Chaco’s Butcher’s Masquerade prize counter.",
+      "verbatimTextKnown": false
+    },
+    "evidence": [
+      {
+        "sourceId": "src-booklovers-bk5-p355-f6",
+        "confidence": "confirmed",
+        "locator": {
+          "book": 5,
+          "chapter": 68
+        }
+      }
+    ]
+  },
+  {
+    "id": "evt-f6-spine-004",
+    "type": "NarrativeEvent",
+    "kind": "encounter-resolved",
+    "position": {
+      "floor": 6,
+      "book": 5,
+      "chapter": 69
+    },
+    "summary": "In Book 5 Chapters 66–77, Prepotente buys Seventh Floor Pole Position (Ch. 69), Signet shatters the Masquerade peace seal (Ch. 74), all hunters and Queen Imogen die, and the merged party descends.",
+    "evidence": [
+      {
+        "sourceId": "src-fandom-book5-chapters-f6",
+        "confidence": "confirmed",
+        "locator": {
+          "book": 5,
+          "chapter": 74
+        }
+      },
+      {
+        "sourceId": "src-fandom-masquerade-ball-f6",
+        "confidence": "confirmed",
+        "locator": {
+          "book": 5,
+          "chapter": 74
+        }
+      },
+      {
+        "sourceId": "src-fandom-seventh-floor-f6",
+        "confidence": "confirmed",
+        "locator": {
+          "book": 5,
+          "chapter": 69
+        }
+      }
+    ]
+  },
+  {
+    "id": "evt-f6-mongo-level-34",
+    "type": "PetUpdated",
+    "petId": "pet-mongo",
+    "level": 34,
+    "position": {
+      "floor": 6,
+      "book": 5,
+      "chapter": 70
+    },
+    "summary": "Mongo reaches Level 34 by the Butcher's Masquerade pet pageant in Book 5, Chapter 70.",
+    "evidence": [
+      {
+        "sourceId": "src-fandom-mongo-p355-f6",
+        "confidence": "confirmed",
+        "locator": {
+          "book": 5,
+          "chapter": 70
+        }
+      },
+      {
+        "sourceId": "src-fandom-bk5-summaries-p355-f6",
+        "confidence": "confirmed",
+        "locator": {
+          "book": 5,
+          "chapter": 70
+        }
+      }
+    ]
+  },
+  {
+    "id": "evt-f6-spell-donut-all-eyes-on-me",
+    "type": "SpellGranted",
+    "spell": {
+      "spellId": "spell-all-eyes-on-me",
+      "name": "All Eyes on Me",
+      "owner": "donut",
+      "abilityKind": "spell",
+      "manaCost": "0 MP",
+      "acquisitionSource": {
+        "kind": "dungeon-book",
+        "name": "Sheet Music (Flawless Performance)"
+      },
+      "description": "Draws intense focus and magical attention onto Princess Donut at The Butcher’s Masquerade; mastered via flawless sheet music performance (0 MP)."
+    },
+    "position": {
+      "floor": 6,
+      "book": 5,
+      "chapter": 74
+    },
+    "summary": "Princess Donut masters and performs All Eyes on Me from sheet music during The Butcher’s Masquerade in Book 5, Chapter 74.",
+    "evidence": [
+      {
+        "sourceId": "src-fandom-all-eyes-on-me",
+        "confidence": "confirmed",
+        "locator": {
+          "book": 5,
+          "chapter": 74
+        }
+      },
+      {
+        "sourceId": "src-fandom-magic",
+        "confidence": "confirmed",
+        "locator": {
+          "book": 5,
+          "chapter": 74
+        }
+      }
+    ]
+  },
+  {
+    "id": "evt-f6-ferdinand-charmed-minion",
+    "type": "NarrativeEvent",
+    "kind": "other",
+    "position": {
+      "floor": 6,
+      "book": 5,
+      "chapter": 74
+    },
+    "summary": "Donut charms Ferdinand into becoming her minion (Sir Ferdinand) attached to the Royal Court.",
+    "evidence": [
+      {
+        "sourceId": "src-fandom-royal-court-p355-f6",
+        "confidence": "corroborated",
+        "locator": {
+          "book": 5,
+          "chapter": 74
+        }
+      },
+      {
+        "sourceId": "src-fandom-bk5-summaries-p355-f6",
+        "confidence": "corroborated",
+        "locator": {
+          "book": 5,
+          "chapter": 74
+        },
+        "note": "Chapter 72 records initial charisma lure; Chapter 74 records charm-potion minion binding."
+      },
+      {
+        "sourceId": "src-fandom-ferdinand-p355-f6",
+        "confidence": "corroborated",
+        "locator": {
+          "book": 5
+        }
+      }
+    ]
+  },
+  {
+    "id": "evt-f6-kiwi-reverted",
+    "type": "NarrativeEvent",
+    "kind": "other",
+    "position": {
+      "floor": 6,
+      "book": 5,
+      "chapter": 75
+    },
+    "summary": "Donut reverts Kiwi to her Ursine form in Book 5, Chapter 75, ending her minion status, completing the Recital quest, and teleporting Kiwi and Big Tina via Zerzura.",
+    "evidence": [
+      {
+        "sourceId": "src-fandom-big-tina-p355-f6",
+        "confidence": "confirmed",
+        "locator": {
+          "book": 5
+        }
+      },
+      {
+        "sourceId": "src-fandom-bk5-summaries-p355-f6",
+        "confidence": "confirmed",
+        "locator": {
+          "book": 5,
+          "chapter": 75
+        }
+      },
+      {
+        "sourceId": "src-fandom-zerzura-p355-f6",
+        "confidence": "confirmed",
+        "locator": {
+          "book": 5
+        }
+      }
+    ],
+    "notificationDelivery": {
+      "delivered": true,
+      "kind": "quest",
+      "severity": "success",
+      "title": "Donut reverts Kiwi to her Ursine form in Book 5, Chapter 75, ending her minion status, completing the Recital quest, and teleporting Kiwi and Big Tina via Zerzura."
+    }
+  },
+  {
     "id": "evt-f6-f6-ach-020",
     "type": "AchievementUnlocked",
     "achievementId": "achievement-f6-marked-for-life",
     "position": {
       "floor": 6,
-      "book": 5
+      "book": 5,
+      "chapter": 76
     },
     "summary": "Carl unlocks Marked for Life during the Butcher's Masquerade climax and receives a Platinum Apostate Box.",
     "evidence": [
@@ -2741,44 +2895,13 @@
     }
   },
   {
-    "id": "evt-f6-f6-ach-021",
-    "type": "AchievementUnlocked",
-    "achievementId": "achievement-f6-apex-predator",
-    "position": {
-      "floor": 6,
-      "book": 5
-    },
-    "summary": "Carl unlocks Apex Predator during the Butcher's Masquerade climax and receives a Celestial Predator Box.",
-    "evidence": [
-      {
-        "sourceId": "src-s-145",
-        "confidence": "confirmed",
-        "locator": {
-          "book": 5
-        }
-      },
-      {
-        "sourceId": "src-fandom-sixth-floor-f6",
-        "confidence": "confirmed",
-        "locator": {
-          "book": 5
-        }
-      }
-    ],
-    "notificationDelivery": {
-      "delivered": true,
-      "kind": "achievement",
-      "severity": "success",
-      "title": "Achievement Unlocked: Apex Predator"
-    }
-  },
-  {
     "id": "evt-f6-f6-ach-022",
     "type": "AchievementUnlocked",
     "achievementId": "achievement-f6-menage-a-quatro",
     "position": {
       "floor": 6,
-      "book": 5
+      "book": 5,
+      "chapter": 76
     },
     "summary": "Carl unlocks Ménage à Quatro during the Butcher's Masquerade climax and receives a Platinum Orgy Guy Box.",
     "evidence": [
@@ -2814,7 +2937,8 @@
     "rewards": "High Elf Castle loot unlocked and Carl-only Quest Box (exact box tier unstated)",
     "position": {
       "floor": 6,
-      "book": 5
+      "book": 5,
+      "chapter": 76
     },
     "summary": "Carl completes The Vengeance of the Daughter — Part Two of Two during the Butcher's Masquerade climax.",
     "evidence": [
@@ -2841,21 +2965,93 @@
     }
   },
   {
-    "id": "evt-f6-f6-qst-007",
-    "type": "QuestUpdated",
-    "questId": "quest-the-creeping-apocalypse",
-    "title": "The Creeping Apocalypse",
-    "urgency": "URGENT",
-    "status": "active",
-    "rewards": "+5 random stat per Creeper killed, +5 levels per 5 killed, top-killer prize",
+    "id": "evt-f6-pawnas-tears-consumed",
+    "type": "ItemConsumed",
     "position": {
       "floor": 6,
-      "book": 5
+      "book": 5,
+      "chapter": 76
     },
-    "summary": "Mandatory World Quest The Creeping Apocalypse is issued to all Floor 6 crawlers and Hunters at dawn.",
+    "causationId": "evt-f5-pawnas-tears-acquired",
+    "itemInstanceId": "inst-f5-pawnas-tears",
+    "quantity": {
+      "known": true,
+      "value": 1
+    },
+    "outcome": "Carl transfers Pawna's Tears to Princess Donut, who consumes it in Book 5, Chapter 76 to max Laundry Day to Level 15.",
+    "summary": "Princess Donut consumes Pawna's Tears in Book 5, Chapter 76 to max Laundry Day to Level 15 against Diwata.",
     "evidence": [
       {
-        "sourceId": "src-fandom-creeping-quest-f6",
+        "sourceId": "src-fandom-book5-summaries",
+        "locator": {
+          "book": 5,
+          "chapter": 76
+        },
+        "confidence": "confirmed"
+      }
+    ]
+  },
+  {
+    "id": "evt-f6-spell-donut-laundry-day-lvl15",
+    "type": "SpellGranted",
+    "spell": {
+      "spellId": "spell-laundry-day",
+      "name": "Laundry Day",
+      "owner": "donut",
+      "abilityKind": "spell",
+      "level": 15,
+      "acquisitionSource": {
+        "kind": "dungeon-book",
+        "name": "Floor 6 Dungeon Book of the Floor Club"
+      },
+      "description": "Reaches Level 15 during the climax of The Butcher’s Masquerade, capable of stripping legendary-grade magical protections."
+    },
+    "position": {
+      "floor": 6,
+      "book": 5,
+      "chapter": 76
+    },
+    "summary": "Princess Donut levels Laundry Day to Level 15 during the Butcher’s Masquerade climax in Book 5, Chapter 76.",
+    "notificationDelivery": {
+      "delivered": true,
+      "kind": "progression",
+      "severity": "success",
+      "title": "Spell Milestone: Laundry Day (Level 15)",
+      "message": "Princess Donut’s Laundry Day spell reached Level 15!"
+    },
+    "evidence": [
+      {
+        "sourceId": "src-fandom-laundry-day",
+        "confidence": "confirmed",
+        "locator": {
+          "book": 5,
+          "chapter": 76
+        }
+      },
+      {
+        "sourceId": "src-fandom-bk5-summaries-p355-f6",
+        "confidence": "confirmed",
+        "locator": {
+          "book": 5,
+          "chapter": 76
+        }
+      }
+    ],
+    "causationId": "evt-f6-pawnas-tears-consumed"
+  },
+  {
+    "id": "evt-f6-f6-ach-021",
+    "type": "AchievementUnlocked",
+    "achievementId": "achievement-f6-apex-predator",
+    "position": {
+      "floor": 6,
+      "book": 5,
+      "chapter": 76
+    },
+    "summary": "Carl unlocks Apex Predator during the Butcher's Masquerade climax and receives a Celestial Predator Box.",
+    "evidence": [
+      {
+        "sourceId": "src-s-145",
         "confidence": "confirmed",
         "locator": {
           "book": 5
@@ -2871,46 +3067,39 @@
     ],
     "notificationDelivery": {
       "delivered": true,
-      "kind": "quest",
-      "severity": "warning",
-      "title": "Quest Started: The Creeping Apocalypse"
+      "kind": "achievement",
+      "severity": "success",
+      "title": "Achievement Unlocked: Apex Predator"
     }
   },
   {
-    "id": "evt-f6-f6-qst-008",
-    "type": "QuestUpdated",
-    "questId": "quest-the-creeping-apocalypse",
-    "title": "The Creeping Apocalypse",
-    "urgency": "URGENT",
-    "status": "failed",
-    "rewards": "penalty:retroactive 10-hour Blood Bars on safe rooms and lethal Gehenna Bramble vines spreading across Floor 6",
+    "id": "evt-f6-celestial-predator-box-acquired",
+    "type": "ItemAcquired",
     "position": {
       "floor": 6,
-      "book": 5
+      "book": 5,
+      "chapter": 76
     },
-    "summary": "Floor 6 crawlers and Hunters fail The Creeping Apocalypse at sunset with two Odious Creepers surviving, activating Blood Bars and Gehenna Bramble.",
+    "causationId": "evt-f6-f6-ach-021",
+    "item": {
+      "instanceId": "inst-f6-celestial-predator-box",
+      "itemId": "item-f6-celestial-predator-box",
+      "quantity": {
+        "known": true,
+        "value": 1
+      }
+    },
+    "summary": "Carl receives a Celestial Predator Box in Book 5, Chapter 76 upon unlocking Apex Predator during the Butcher's Masquerade climax.",
     "evidence": [
       {
-        "sourceId": "src-fandom-creeping-quest-f6",
-        "confidence": "confirmed",
+        "sourceId": "src-fandom-book5-summaries",
         "locator": {
-          "book": 5
-        }
-      },
-      {
-        "sourceId": "src-fandom-sixth-floor-f6",
-        "confidence": "confirmed",
-        "locator": {
-          "book": 5
-        }
+          "book": 5,
+          "chapter": 76
+        },
+        "confidence": "confirmed"
       }
-    ],
-    "notificationDelivery": {
-      "delivered": true,
-      "kind": "quest",
-      "severity": "critical",
-      "title": "Quest Failed: The Creeping Apocalypse"
-    }
+    ]
   },
   {
     "id": "evt-f6-f6-qst-009",
@@ -2921,7 +3110,8 @@
     "status": "active",
     "position": {
       "floor": 6,
-      "book": 5
+      "book": 5,
+      "chapter": 77
     },
     "summary": "Carl's Floor 5 Deity Quest Find Out Who Killed My Son receives Update 1 post-Masquerade directing him to obtain Memorial Crystal: Apito.",
     "evidence": [
@@ -2946,7 +3136,8 @@
     "kind": "other",
     "position": {
       "floor": 6,
-      "book": 5
+      "book": 5,
+      "chapter": 77
     },
     "summary": "Katia Grim is forced into the Blood Sultanate line of succession at the Butcher's Masquerade climax when Eva's dying act equips the Enchanted Crown of the Sepsis Whore onto Katia.",
     "evidence": [
@@ -2981,36 +3172,66 @@
     ]
   },
   {
-    "id": "evt-f6-f6-ttl-003",
-    "type": "NarrativeEvent",
-    "kind": "other",
+    "id": "evt-f6-prepotente-party-joined",
+    "type": "PartyMemberJoined",
+    "member": {
+      "crawlerId": "crawler-prepotente",
+      "name": "Prepotente",
+      "role": "leader"
+    },
+    "promoteToLeader": true,
     "position": {
       "floor": 6,
-      "book": 5
+      "book": 5,
+      "chapter": 77
     },
-    "summary": "Carl carries the Enemy of the Church (Diwata) / Marked for Death deity hostility flag on Floor 6.",
+    "summary": "Prepotente formally joins The Royal Court of Princess Donut in Book 5, Chapter 77 and automatically assumes Party Leader.",
     "evidence": [
       {
-        "sourceId": "src-fandom-carl",
-        "confidence": "corroborated",
+        "sourceId": "src-fandom-royal-court-p355-f6",
+        "confidence": "confirmed",
         "locator": {
-          "book": 5
+          "book": 5,
+          "chapter": 77
         }
       },
       {
-        "sourceId": "src-s-150",
-        "confidence": "corroborated",
+        "sourceId": "src-sparknotes-bk5-end-p355-f6",
+        "confidence": "candidate",
         "locator": {
-          "book": 5
+          "book": 5,
+          "chapter": 77
         }
       }
     ],
     "notificationDelivery": {
       "delivered": true,
-      "kind": "progression",
-      "severity": "warning",
-      "title": "Enemy of the Church (Diwata) / Marked for Death"
+      "kind": "system",
+      "severity": "info",
+      "title": "Prepotente formally joins The Royal Court of Princess Donut in Book 5, Chapter 77 and automatically assumes Party Leader."
     }
+  },
+  {
+    "id": "evt-f6-mongo-stowed-carrier",
+    "type": "PetUpdated",
+    "petId": "pet-mongo",
+    "deployment": "stored",
+    "position": {
+      "floor": 6,
+      "book": 5,
+      "chapter": 77
+    },
+    "summary": "Prepotente orders everyone to stow their pets in carriers for immediate descent at the end of Floor 6.",
+    "evidence": [
+      {
+        "sourceId": "src-sparknotes-bk5-end-p355-f6",
+        "confidence": "candidate",
+        "locator": {
+          "book": 5,
+          "chapter": 77
+        }
+      }
+    ]
   },
   {
     "id": "evt-f6-descended",

@@ -1,0 +1,625 @@
+schemaVersion: crawler-research/v1
+storyId: dcc
+floor: 6
+sources:
+  - id: src-fandom-book5-summaries
+    kind: wiki
+    trust: corroborating
+    title: "Book 5 Chapter Summaries"
+    url: https://dungeon-crawler-carl.fandom.com/wiki/Book_5_Chapter_Summaries
+  - id: src-fandom-sixth-floor
+    kind: wiki
+    trust: corroborating
+    title: "Sixth Floor"
+    url: https://dungeon-crawler-carl.fandom.com/wiki/Sixth_Floor
+  - id: src-fandom-seventh-floor
+    kind: wiki
+    trust: corroborating
+    title: "Seventh Floor"
+    url: https://dungeon-crawler-carl.fandom.com/wiki/Seventh_Floor
+  - id: src-fandom-i-wanna-go-home
+    kind: wiki
+    trust: corroborating
+    title: "I Wanna Go Home Achievement"
+    url: https://dungeon-crawler-carl.fandom.com/wiki/I_Wanna_Go_Home_Achievement
+  - id: src-fandom-zockau
+    kind: wiki
+    trust: corroborating
+    title: "Zockau"
+    url: https://dungeon-crawler-carl.fandom.com/wiki/Zockau
+  - id: src-fandom-crossed-a-line
+    kind: wiki
+    trust: corroborating
+    title: "You Crossed a Line You Didn't Even Know Was There Achievement"
+    url: https://dungeon-crawler-carl.fandom.com/wiki/You_Crossed_a_Line_You_Didn%27t_Even_Know_Was_There_Achievement
+  - id: src-fandom-hand-claws-master
+    kind: wiki
+    trust: corroborating
+    title: "Hand that Claws the Master Achievement"
+    url: https://dungeon-crawler-carl.fandom.com/wiki/Hand_that_Claws_the_Master_Achievement
+  - id: src-fandom-vengeance-quest
+    kind: wiki
+    trust: corroborating
+    title: "Vengeance of the Daughter Quest"
+    url: https://dungeon-crawler-carl.fandom.com/wiki/Vengeance_of_the_Daughter_Quest
+  - id: src-fandom-akland
+    kind: wiki
+    trust: corroborating
+    title: "Akland"
+    url: https://dungeon-crawler-carl.fandom.com/wiki/Akland
+  - id: src-fandom-obsidian-bracelet
+    kind: wiki
+    trust: corroborating
+    title: "Enchanted Obsidian Bracelet of the Raggle Rouser"
+    url: https://dungeon-crawler-carl.fandom.com/wiki/Enchanted_Obsidian_Bracelet_of_the_Raggle_Rouser
+  - id: src-fandom-bisected
+    kind: wiki
+    trust: corroborating
+    title: "Bisected Achievement"
+    url: https://dungeon-crawler-carl.fandom.com/wiki/Bisected_Achievement
+  - id: src-fandom-crawlcon
+    kind: wiki
+    trust: corroborating
+    title: "CrawlCon"
+    url: https://dungeon-crawler-carl.fandom.com/wiki/CrawlCon
+  - id: src-fandom-creeping-apocalypse
+    kind: wiki
+    trust: corroborating
+    title: "Creeping Apocalypse Quest"
+    url: https://dungeon-crawler-carl.fandom.com/wiki/Creeping_Apocalypse_Quest
+  - id: src-fandom-kiwi
+    kind: wiki
+    trust: corroborating
+    title: "Kiwi"
+    url: https://dungeon-crawler-carl.fandom.com/wiki/Kiwi
+  - id: src-fandom-donut-floor6
+    kind: wiki
+    trust: corroborating
+    title: "Donut/Floor 6"
+    url: https://dungeon-crawler-carl.fandom.com/wiki/Donut/Floor_6
+  - id: src-fandom-butchers-masquerade
+    kind: wiki
+    trust: corroborating
+    title: "Butcher's Masquerade Ball"
+    url: https://dungeon-crawler-carl.fandom.com/wiki/Butcher%27s_Masquerade_Ball
+  - id: src-fandom-country-boss
+    kind: wiki
+    trust: corroborating
+    title: "Oh shit! A country Boss! Achievement"
+    url: https://dungeon-crawler-carl.fandom.com/wiki/Oh_shit!_A_country_Boss!_Achievement
+  - id: src-fandom-scourge
+    kind: wiki
+    trust: corroborating
+    title: "Scourge Achievement"
+    url: https://dungeon-crawler-carl.fandom.com/wiki/Scourge_Achievement
+  - id: src-fandom-pole-position
+    kind: wiki
+    trust: corroborating
+    title: "Seventh Floor Pole Position"
+    url: https://dungeon-crawler-carl.fandom.com/wiki/Seventh_Floor_Pole_Position
+  - id: src-fandom-mongo
+    kind: wiki
+    trust: corroborating
+    title: "Mongo"
+    url: https://dungeon-crawler-carl.fandom.com/wiki/Mongo
+  - id: src-fandom-all-eyes-on-me
+    kind: wiki
+    trust: corroborating
+    title: "All Eyes on Me Spell"
+    url: https://dungeon-crawler-carl.fandom.com/wiki/All_Eyes_on_Me_Spell
+  - id: src-storiluna-book5-ch74
+    kind: fan-compendium
+    trust: candidate
+    title: "StoriLuna — Book 5 Chapter 74 Summary"
+    url: https://www.sparknotesai.com/books/bda1df1a-1a5a-40b1-a906-3993f3022bdb/chapters/c00a0730-66d9-4bd1-bd14-d8b262878f32
+  - id: src-fandom-soul-crystals
+    kind: wiki
+    trust: corroborating
+    title: "Soul Crystals"
+    url: https://dungeon-crawler-carl.fandom.com/wiki/Soul_Crystals
+  - id: src-fandom-high-elf-castle
+    kind: wiki
+    trust: corroborating
+    title: "High Elf Castle"
+    url: https://dungeon-crawler-carl.fandom.com/wiki/High_Elf_Castle
+  - id: src-fandom-diwata
+    kind: wiki
+    trust: corroborating
+    title: "Diwata"
+    url: https://dungeon-crawler-carl.fandom.com/wiki/Diwata
+  - id: src-fandom-marked-for-life
+    kind: wiki
+    trust: corroborating
+    title: "Marked for Life Achievement"
+    url: https://dungeon-crawler-carl.fandom.com/wiki/Marked_for_Life_Achievement
+  - id: src-fandom-apex-predator
+    kind: wiki
+    trust: corroborating
+    title: "Apex Predator Achievement"
+    url: https://dungeon-crawler-carl.fandom.com/wiki/Apex_Predator_Achievement
+  - id: src-fandom-menage-a-quatro
+    kind: wiki
+    trust: corroborating
+    title: "Ménage à Quatro Achievement"
+    url: https://dungeon-crawler-carl.fandom.com/wiki/M%C3%A9nage_%C3%A0_Quatro_Achievement
+  - id: src-fandom-find-out-who-killed-son
+    kind: wiki
+    trust: corroborating
+    title: "Find Out Who Killed My Son Quest"
+    url: https://dungeon-crawler-carl.fandom.com/wiki/Find_Out_Who_Killed_My_Son_Quest
+  - id: src-fandom-donut-floor7
+    kind: wiki
+    trust: corroborating
+    title: "Donut/Floor 7"
+    url: https://dungeon-crawler-carl.fandom.com/wiki/Donut/Floor_7
+  - id: src-fandom-carl-floor7
+    kind: wiki
+    trust: corroborating
+    title: "Carl/Floor 7"
+    url: https://dungeon-crawler-carl.fandom.com/wiki/Carl/Floor_7
+  - id: src-fandom-royal-court
+    kind: wiki
+    trust: corroborating
+    title: "Royal Court of Princess Donut"
+    url: https://dungeon-crawler-carl.fandom.com/wiki/Royal_Court_of_Princess_Donut
+  - id: src-storiluna-book5-epilogue
+    kind: fan-compendium
+    trust: candidate
+    title: "StoriLuna — Book 5 Epilogue Summary"
+    url: https://www.sparknotesai.com/books/bda1df1a-1a5a-40b1-a906-3993f3022bdb/chapters/5789747f-213a-4761-806f-1cc584b0103b
+  - id: src-bookworm-book5
+    kind: fan-compendium
+    trust: candidate
+    title: "Bookworm AI — The Butcher's Masquerade Recap"
+    url: https://wiki.bookwormai.app/dungeon-crawler-carl/books/the-butchers-masquerade-dungeon-crawler-carl-book-5
+claims:
+  - id: F6-SEQ-001
+    domain: floor-system
+    kind: event
+    claim:
+      summary: "Floor 6 entry and the 30-hour Hunter grace period rules occur in Book 5: Chapter 1, correcting their prior inversion after Chapter 11."
+      detail: "concept: sequence-order | subject: Floor 6 Hunter rules and 30-hour grace period | owner: all-crawlers | before: Floor 6 entry and Hunter rules (Ch. 1) | after: 30-hour grace period expiration (Ch. 10) and Recital quest (Ch. 11) | triggeredBy: floor-rule:Floor 6 opening announcement | book: 5 | chapter: 1 | delivery: viewer-broadcast | Includes 10-minute specialization booths (Agent Provocateur / Legendary Diva) and Orren's Gate surrender."
+    evidence:
+      - sourceId: src-fandom-book5-summaries
+        locator:
+          book: 5
+          chapter: 1
+        relationship: supports
+        confidence: confirmed
+      - sourceId: src-fandom-sixth-floor
+        locator:
+          book: 5
+        relationship: supports
+        confidence: confirmed
+  - id: F6-ANC-001
+    domain: achievement
+    kind: event
+    claim:
+      summary: "I Wanna Go Home! triggers in Book 5: Chapter 4 (within the confirmed 30-hour window) and is reviewed in Chapter 6."
+      detail: "concept: chapter-anchor | subject: I Wanna Go Home! achievement | owner: carl | triggeredBy: action:Bomo teleporting Carl and Donut to Zockau stairwell within 30 hours | book: 5 | chapter: 4 | delivery: delivered-hud-notice | kind: achievement | severity: info | Verbatim notice text: \"New Achievement! I Wanna Go Home! You teleported to a stairwell station within the first thirty hours of the floor being open... Reward: Your reward is advice...\" Corrects prior post-Ch. 77 stranding."
+    evidence:
+      - sourceId: src-fandom-book5-summaries
+        locator:
+          book: 5
+          chapter: 4
+        relationship: supports
+        confidence: confirmed
+      - sourceId: src-fandom-i-wanna-go-home
+        locator:
+          book: 5
+          chapter: 6
+        relationship: supports
+        confidence: confirmed
+      - sourceId: src-fandom-zockau
+        locator:
+          book: 5
+        relationship: corroborates
+        confidence: confirmed
+  - id: F6-ANC-002
+    domain: achievement
+    kind: event
+    claim:
+      summary: "During the Book 5: Chapter 5 Zockau raid, Carl triggers You Crossed a Line You Didn't Even Know Was There and The Hand that Claws the Master (x35), reviewed in Chapter 6."
+      detail: "concept: chapter-anchor | subject: You Crossed a Line You Didn't Even Know Was There and The Hand that Claws the Master (x35) | owner: carl | triggeredBy: kill:Ring of Divine Suffering kill on Chin'Dua and 34 hunter kills plus retroactive Floor 5 Loita kill | book: 5 | chapter: 5 | delivery: delivered-hud-notice | kind: achievement | severity: warning | Reviewed in Ch. 6 (p. 68); Gold Junkie's Box opened in Ch. 8. Verbatim notices attested for both achievements (34 Gold Hunter-Killer Boxes)."
+    evidence:
+      - sourceId: src-fandom-book5-summaries
+        locator:
+          book: 5
+          chapter: 5
+        relationship: supports
+        confidence: confirmed
+      - sourceId: src-fandom-crossed-a-line
+        locator:
+          book: 5
+          chapter: 6
+        relationship: supports
+        confidence: confirmed
+      - sourceId: src-fandom-hand-claws-master
+        locator:
+          book: 5
+          chapter: 6
+        relationship: supports
+        confidence: confirmed
+  - id: F6-ANC-003
+    domain: quest
+    kind: event
+    claim:
+      summary: "Carl accepts The Vengeance of the Daughter — Part One of Two in Book 5: Chapter 15 (p. 158) and receives Part Two in Chapter 28 (pp. 262-263)."
+      detail: "concept: chapter-anchor | subject: The Vengeance of the Daughter Part One and Part Two | owner: carl | triggeredBy: quest:individual Carl-only quest | book: 5 | chapter: 15 | delivery: delivered-hud-notice | kind: quest | severity: info | Part Two completes when Queen Imogen dies in Chapter 76; verbatim AI notices attested for Part One issuance, Part One completion, and Part Two issuance."
+    evidence:
+      - sourceId: src-fandom-vengeance-quest
+        locator:
+          book: 5
+          chapter: 15
+        relationship: supports
+        confidence: confirmed
+      - sourceId: src-fandom-book5-summaries
+        locator:
+          book: 5
+          chapter: 28
+        relationship: supports
+        confidence: confirmed
+  - id: F6-ANC-004
+    domain: party
+    kind: event
+    claim:
+      summary: "Katia Grim formally leaves The Royal Court in Book 5: Chapter 21, closing her Royal Court membership window."
+      detail: "concept: chapter-anchor | subject: Katia Grim departure from The Royal Court | owner: katia | triggeredBy: party:strategic split to protect former Daughters inside Safehome Yolanda guild | book: 5 | chapter: 21 | delivery: timeline-event-only-unestablished | Closes Katia's Royal Court membership window (Floor 3 through Book 5 Ch. 21); post-Ch. 21 Floor 6 events must not attribute her as an active Royal Court member."
+    evidence:
+      - sourceId: src-fandom-book5-summaries
+        locator:
+          book: 5
+          chapter: 21
+        relationship: supports
+        confidence: confirmed
+      - sourceId: src-bookworm-book5
+        locator:
+          book: 5
+        relationship: corroborates
+        confidence: corroborated
+    unknowns:
+      - notification_delivery_unestablished
+  - id: F6-DEP-001
+    domain: magic
+    kind: event
+    claim:
+      summary: "Carl kills Akland in Book 5: Chapter 22 and equips Donut with the Enchanted Obsidian Bracelet of the Raggle Rouser in Chapter 23, granting her Level 10 Fireball."
+      detail: "concept: causal-dependency | subject: Enchanted Obsidian Bracelet of the Raggle Rouser to Donut Level 10 Fireball | owner: donut | prerequisite: Akland killed (Ch. 22) and bracelet looted and equipped on Donut (Ch. 23) | dependent: Princess Donut unlocks Level 10 Fireball (castable every 20 min) | triggeredBy: item:Enchanted Obsidian Bracelet of the Raggle Rouser | book: 5 | chapter: 23 | delivery: non-carl-recipient | Also grants +10 CON, +5 DEX, and +15% Fire Resistance."
+    evidence:
+      - sourceId: src-fandom-book5-summaries
+        locator:
+          book: 5
+          chapter: 22
+        relationship: supports
+        confidence: confirmed
+      - sourceId: src-fandom-book5-summaries
+        locator:
+          book: 5
+          chapter: 23
+        relationship: supports
+        confidence: confirmed
+      - sourceId: src-fandom-akland
+        locator:
+          book: 5
+          chapter: 22
+        relationship: supports
+        confidence: confirmed
+      - sourceId: src-fandom-obsidian-bracelet
+        locator:
+          book: 5
+          chapter: 23
+        relationship: supports
+        confidence: confirmed
+  - id: F6-ANC-005
+    domain: achievement
+    kind: event
+    claim:
+      summary: "Carl unlocks Bisected upon an administrative CrawlCon return teleport, bounded to Book 5 Chapters 30-42."
+      detail: "concept: chapter-anchor | subject: Bisected achievement | owner: carl | triggeredBy: other:CrawlCon administrative return teleport into a door | book: 5 | chapter: unstated | delivery: delivered-hud-notice | kind: achievement | severity: warning | Verbatim notice text: \"You teleported into a solid object. Congratulations. You've lost your... Oh, wait! You were teleported due to an administrative action... Reward: You've received a Silver Lucky Bastard box!\""
+    evidence:
+      - sourceId: src-fandom-bisected
+        locator:
+          book: 5
+        relationship: supports
+        confidence: corroborated
+      - sourceId: src-fandom-crawlcon
+        locator:
+          book: 5
+        relationship: context
+        confidence: corroborated
+    unknowns:
+      - chapter_unstated
+  - id: F6-ANC-006
+    domain: quest
+    kind: event
+    claim:
+      summary: "Miriam Dom dies at sunrise and The Creeping Apocalypse World Quest is issued in Book 5: Chapter 48."
+      detail: "concept: chapter-anchor | subject: The Creeping Apocalypse World Quest issuance | owner: all-crawlers | triggeredBy: other:Miriam Dom sunrise death | book: 5 | chapter: 48 | delivery: delivered-hud-notice | kind: quest | severity: critical | Verbatim notice text: \"New Quest. The Creeping Apocalypse... This is a world quest!\" Corrects prior post-Ch. 77 stranding."
+    evidence:
+      - sourceId: src-fandom-book5-summaries
+        locator:
+          book: 5
+          chapter: 48
+        relationship: supports
+        confidence: confirmed
+      - sourceId: src-fandom-creeping-apocalypse
+        locator:
+          book: 5
+        relationship: supports
+        confidence: confirmed
+  - id: F6-ANC-007
+    domain: quest
+    kind: event
+    claim:
+      summary: "The Creeping Apocalypse fails at sunset in Book 5 Chapters 50-54, permanently activating 10-hour Blood Bars and Gehenna Bramble."
+      detail: "concept: chapter-anchor | subject: The Creeping Apocalypse sunset failure | owner: all-crawlers | triggeredBy: quest:The Creeping Apocalypse timeout with 2 Odious Creepers surviving | book: 5 | chapter: unstated | delivery: delivered-hud-notice | kind: quest | severity: critical | Verbatim notice text: \"Quest Failed. The Creeping Apocalypse... All saferoom access is now timed...\" Bounded after Ch. 50 hunt and before Ch. 55 bramble warning."
+    evidence:
+      - sourceId: src-fandom-creeping-apocalypse
+        locator:
+          book: 5
+        relationship: supports
+        confidence: corroborated
+      - sourceId: src-fandom-book5-summaries
+        locator:
+          book: 5
+          chapter: 50
+        relationship: context
+        confidence: corroborated
+    dependencies:
+      - F6-ANC-006
+    unknowns:
+      - chapter_unstated
+  - id: F6-DEP-002
+    domain: pet
+    kind: event
+    claim:
+      summary: "Princess Donut charms Pack Leader Kiwi in Book 5: Chapter 49 and reverts her to Ursine form in Chapter 75, completing the Recital quest."
+      detail: "concept: causal-dependency | subject: Kiwi minion window (Ch. 49 to Ch. 75) | owner: donut | prerequisite: Mongo blood drawn (Ch. 45) and charm potion used on Kiwi (Ch. 49) | dependent: Kiwi reverted via I Take It All Back potion (Ch. 75), completing Recital quest | triggeredBy: item:charm potion and I Take It All Back potion | book: 5 | chapter: 49 | delivery: non-carl-recipient | Strict minion window spans Book 5 Chapters 49-75."
+    evidence:
+      - sourceId: src-fandom-book5-summaries
+        locator:
+          book: 5
+          chapter: 49
+        relationship: supports
+        confidence: confirmed
+      - sourceId: src-fandom-book5-summaries
+        locator:
+          book: 5
+          chapter: 75
+        relationship: supports
+        confidence: confirmed
+      - sourceId: src-fandom-kiwi
+        locator:
+          book: 5
+        relationship: supports
+        confidence: confirmed
+      - sourceId: src-fandom-donut-floor6
+        locator:
+          book: 5
+        relationship: corroborates
+        confidence: confirmed
+  - id: F6-ANC-008
+    domain: floor-system
+    kind: event
+    claim:
+      summary: "The Butcher's Masquerade begins in Book 5: Chapter 66, bounded alongside Oh Shit! A Country Boss! (Ch. 65-66) and The Scourge (Ch. 66-67)."
+      detail: "concept: chapter-anchor | subject: The Butcher's Masquerade start, Oh Shit! A Country Boss!, and The Scourge | owner: party | triggeredBy: floor-rule:30 hours prior to Floor 6 collapse | book: 5 | chapter: 66 | delivery: delivered-hud-notice | kind: achievement | severity: critical | Oh Shit! A Country Boss! and The Scourge (Legendary Hunter Champion Box) trigger at castle arrival/ball start and are reviewed post-Floor 7."
+    evidence:
+      - sourceId: src-fandom-book5-summaries
+        locator:
+          book: 5
+          chapter: 66
+        relationship: supports
+        confidence: confirmed
+      - sourceId: src-fandom-butchers-masquerade
+        locator:
+          book: 5
+        relationship: supports
+        confidence: confirmed
+      - sourceId: src-fandom-country-boss
+        locator:
+          book: 5
+        relationship: corroborates
+        confidence: corroborated
+      - sourceId: src-fandom-scourge
+        locator:
+          book: 5
+        relationship: corroborates
+        confidence: corroborated
+  - id: F6-SEQ-002
+    domain: equipment
+    kind: event
+    claim:
+      summary: "Prepotente buys Seventh Floor Pole Position at Chaco's prize counter in Book 5: Chapter 69 (disputed vs. Ch. 67), correcting its prior inversion after Chapter 75."
+      detail: "concept: sequence-order | subject: Prepotente Seventh Floor Pole Position purchase | owner: prepotente | before: Seventh Floor Pole Position purchase (Ch. 69) and Mongo Lv. 34 pageant (Ch. 69-70) | after: Donut All Eyes on Me (Ch. 74) and Kiwi reversion (Ch. 75) | triggeredBy: action:redeeming 30 of 33 hunter hands at Chaco's prize counter | book: 5 | chapter: 69 | delivery: non-carl-recipient | Seventh Floor wiki and Ch. 69-70 summaries support Ch. 69; Pole Position wiki page cites Ch. 67."
+    evidence:
+      - sourceId: src-fandom-seventh-floor
+        locator:
+          book: 5
+          chapter: 69
+        relationship: supports
+        confidence: disputed
+      - sourceId: src-fandom-pole-position
+        locator:
+          book: 5
+          chapter: 67
+        relationship: contradicts
+        confidence: disputed
+        note: "Cites Ch. 67 (when Prepotente proposes merging parties) instead of Ch. 69."
+      - sourceId: src-fandom-mongo
+        locator:
+          book: 5
+        relationship: context
+        confidence: corroborated
+  - id: F6-CON-001
+    domain: magic
+    kind: event
+    claim:
+      summary: "Princess Donut performs All Eyes on Me in Book 5: Chapter 74, not Chapter 69, immediately preceding Signet's blood sacrifice."
+      detail: "concept: contradiction-resolution | subject: Donut All Eyes on Me performance chapter | owner: donut | triggeredBy: action:bard spell performance | book: 5 | chapter: 74 | delivery: non-carl-recipient | Corrects Ch. 69 misattribution (Ch. 69 only records Carl telling Chaco how quickly Donut learned the song)."
+    evidence:
+      - sourceId: src-fandom-book5-summaries
+        locator:
+          book: 5
+          chapter: 74
+        relationship: supports
+        confidence: confirmed
+      - sourceId: src-fandom-all-eyes-on-me
+        locator:
+          book: 5
+          chapter: 74
+        relationship: supports
+        confidence: confirmed
+      - sourceId: src-storiluna-book5-ch74
+        locator:
+          book: 5
+          chapter: 74
+        relationship: corroborates
+        confidence: confirmed
+  - id: F6-ANC-009
+    domain: other
+    kind: event
+    claim:
+      summary: "Samantha detonates third-floor control room soul crystals in Book 5 Chapters 74-75, blasting open the floor between Ballrooms A and B."
+      detail: "concept: chapter-anchor | subject: Samantha soul-crystal detonation | owner: other:samantha | triggeredBy: item:soul crystals bitten/detonated | book: 5 | chapter: unstated | delivery: timeline-event-only-unestablished | Bounded post-Ch. 74 seal break and pre-Ch. 75 Zerzura; independent flight and detonation specifically against Diwata are unattested in accessible online sources."
+    evidence:
+      - sourceId: src-fandom-soul-crystals
+        locator:
+          book: 5
+        relationship: supports
+        confidence: corroborated
+      - sourceId: src-fandom-high-elf-castle
+        locator:
+          book: 5
+        relationship: corroborates
+        confidence: corroborated
+    unknowns:
+      - chapter_unstated
+      - notification_delivery_unestablished
+  - id: F6-ANC-010
+    domain: achievement
+    kind: event
+    claim:
+      summary: "In Book 5: Chapter 76, Donut levels Laundry Day to 15 against Diwata, Imogen dies completing Vengeance of the Daughter Part Two, and Carl triggers Marked for Life, Apex Predator, and Ménage à Quatro."
+      detail: "concept: chapter-anchor | subject: Floor 6 climax battle, Laundry Day Lv. 15, and climax achievement triggers | owner: carl | triggeredBy: kill:four-way boss battle and Diwata banishment | book: 5 | chapter: 76 | delivery: delivered-hud-notice | kind: achievement | severity: success | Verbatim notices attested for Marked for Life (Platinum Apostate Box), Apex Predator (Celestial Predator Box), and Ménage à Quatro (Platinum Orgy Guy Box); HUD reviews and box openings are deferred past the Floor 7 cap."
+    evidence:
+      - sourceId: src-fandom-book5-summaries
+        locator:
+          book: 5
+          chapter: 76
+        relationship: supports
+        confidence: confirmed
+      - sourceId: src-fandom-diwata
+        locator:
+          book: 5
+        relationship: supports
+        confidence: confirmed
+      - sourceId: src-fandom-marked-for-life
+        locator:
+          book: 5
+        relationship: supports
+        confidence: confirmed
+      - sourceId: src-fandom-apex-predator
+        locator:
+          book: 5
+        relationship: supports
+        confidence: confirmed
+      - sourceId: src-fandom-menage-a-quatro
+        locator:
+          book: 5
+        relationship: supports
+        confidence: confirmed
+  - id: F6-DEP-003
+    domain: equipment
+    kind: event
+    claim:
+      summary: "Eva Sigrid forces the Enchanted Crown of the Sepsis Whore onto Katia Grim in Book 5: Chapter 77 (detailed in Epilogue), locking the Blood Sultanate succession conflict with Donut."
+      detail: "concept: causal-dependency | subject: Enchanted Crown of the Sepsis Whore forced onto Katia to Blood Sultanate succession lock | owner: katia | prerequisite: Katia kills Eva Sigrid and Eva forces Crown onto Katia (Ch. 77 / Epilogue) | dependent: Blood Sultanate succession conflict locked between Katia and Donut | triggeredBy: item:Enchanted Crown of the Sepsis Whore | book: 5 | chapter: 77 | delivery: non-carl-recipient | Occurs off-screen from Carl; locks rule that only one of Katia or Donut may pass from Floor 9 to Floor 10."
+    evidence:
+      - sourceId: src-fandom-book5-summaries
+        locator:
+          book: 5
+          chapter: 77
+        relationship: supports
+        confidence: confirmed
+      - sourceId: src-storiluna-book5-epilogue
+        locator:
+          book: 5
+          section: Epilogue
+        relationship: corroborates
+        confidence: confirmed
+      - sourceId: src-fandom-donut-floor7
+        locator:
+          book: 5
+        relationship: corroborates
+        confidence: confirmed
+    dependencies:
+      - F6-ANC-004
+  - id: F6-ANC-011
+    domain: quest
+    kind: event
+    claim:
+      summary: "Carl receives Find Out Who Killed My Son Update 1 in Book 5: Chapter 77 after Osvaldo loots Memorial Crystal: Apito."
+      detail: "concept: chapter-anchor | subject: Find Out Who Killed My Son Update 1 | owner: carl | triggeredBy: deity:Emberus | book: 5 | chapter: 77 | delivery: delivered-hud-notice | kind: quest | severity: info | Verbatim notice text: \"Obtain the item: Memorial Crystal: Apito. See if this has any bearing on Geyrun's murder. You still need to speak with the high cleric at the Emberus Shrine in Club Vanquisher.\""
+    evidence:
+      - sourceId: src-fandom-book5-summaries
+        locator:
+          book: 5
+          chapter: 77
+        relationship: supports
+        confidence: corroborated
+      - sourceId: src-fandom-find-out-who-killed-son
+        locator:
+          book: 5
+        relationship: supports
+        confidence: corroborated
+  - id: F6-BND-001
+    domain: party
+    kind: event
+    claim:
+      summary: "Prepotente joins The Royal Court as Party Leader in Book 5: Chapter 77 and initiates early descent to Floor 7, placing the party in the Pole Position starting pod."
+      detail: "concept: floor-boundary-clarification | subject: Prepotente party merge and early descent to Floor 7 | owner: prepotente | earnedFloor: 6 | resolvedFloor: 7 | triggeredBy: party:Prepotente joining Royal Court and claiming Pole Position | book: 5 | chapter: 77 | delivery: timeline-event-only-unestablished | Combines Ch. 69 Pole Position boon, Ch. 77 party merge (~6 hours remaining), and Donut carrying Floor 6 Apothecary tools into Floor 7; pet-carrier stowing beat is unattested online."
+    evidence:
+      - sourceId: src-fandom-seventh-floor
+        locator:
+          book: 5
+          chapter: 77
+        relationship: supports
+        confidence: confirmed
+      - sourceId: src-fandom-carl-floor7
+        locator:
+          book: 5
+          chapter: 77
+        relationship: supports
+        confidence: confirmed
+      - sourceId: src-fandom-royal-court
+        locator:
+          book: 5
+        relationship: corroborates
+        confidence: confirmed
+    dependencies:
+      - F6-SEQ-002
+    unknowns:
+      - notification_delivery_unestablished
+  - id: F6-CON-002
+    domain: achievement
+    kind: observation
+    claim:
+      summary: "The Hand that Claws the Master canonically belongs to Book 5: Chapter 6 (p. 68), resolving a wiki citation typo naming Book 6."
+      detail: "concept: contradiction-resolution | subject: Hand that Claws the Master Book 5 vs. Book 6 citation typo | owner: carl | triggeredBy: kill:34 Zockau hunters plus Loita | book: 5 | chapter: 6 | delivery: delivered-hud-notice | kind: achievement | severity: success | Reference 1.0/1.1 on the wiki page misprints The Eye of the Bedlam Bride (Chapter 6), contradicting Reference 3 on the same page (The Butcher's Masquerade, p. 68) and You Crossed a Line (Ch. 6, p. 68)."
+    evidence:
+      - sourceId: src-fandom-hand-claws-master
+        locator:
+          book: 5
+          chapter: 6
+        relationship: contradicts
+        confidence: confirmed
+        note: "Internal wiki typo cites Book 6 in Ref 1.0/1.1 while Ref 3 cites Book 5 p. 68."
+      - sourceId: src-fandom-crossed-a-line
+        locator:
+          book: 5
+          chapter: 6
+        relationship: supports
+        confidence: confirmed
+    dependencies:
+      - F6-ANC-002

@@ -234,6 +234,69 @@
     ]
   },
   {
+    "id": "evt-f5-f5-ach-001",
+    "type": "AchievementUnlocked",
+    "achievementId": "achievement-f5-the-quarry-sees-another-spring",
+    "position": {
+      "floor": 5,
+      "book": 4,
+      "chapter": 1
+    },
+    "summary": "Carl unlocks The Quarry Sees Another Spring upon entering Floor 5 while ranked Top 10, receiving a Gold Venison Box and a permanent x2 bounty modifier.",
+    "evidence": [
+      {
+        "sourceId": "src-s-138",
+        "confidence": "confirmed",
+        "locator": {
+          "book": 4
+        }
+      },
+      {
+        "sourceId": "src-fandom-carl-f5",
+        "confidence": "confirmed",
+        "locator": {
+          "book": 4
+        }
+      }
+    ],
+    "notificationDelivery": {
+      "delivered": true,
+      "kind": "achievement",
+      "severity": "success",
+      "title": "Achievement Unlocked: The Quarry Sees Another Spring"
+    }
+  },
+  {
+    "id": "evt-f5-f5-qst-006",
+    "type": "QuestUpdated",
+    "questId": "quest-stay-out-of-city-hall",
+    "title": "Stay Out of City Hall",
+    "urgency": "STANDARD",
+    "status": "active",
+    "rewards": "Silver Quest Box (promised on completion)",
+    "position": {
+      "floor": 5,
+      "book": 4,
+      "chapter": 1
+    },
+    "summary": "Carl accepts the personal quest Stay Out of City Hall on Floor 5.",
+    "evidence": [
+      {
+        "sourceId": "src-s-099",
+        "confidence": "confirmed",
+        "locator": {
+          "book": 4
+        }
+      }
+    ],
+    "notificationDelivery": {
+      "delivered": true,
+      "kind": "quest",
+      "severity": "info",
+      "title": "Quest Started: Stay Out of City Hall"
+    }
+  },
+  {
     "id": "evt-f5-crafting-surefire",
     "type": "NarrativeEvent",
     "kind": "other",
@@ -292,6 +355,135 @@
           "book": 4,
           "chapter": 2
         }
+      }
+    ]
+  },
+  {
+    "id": "evt-f5-toe-ring-leprous-acquired",
+    "type": "ItemAcquired",
+    "position": {
+      "floor": 5,
+      "book": 4,
+      "chapter": 2
+    },
+    "item": {
+      "instanceId": "inst-f5-toe-ring-leprous",
+      "itemId": "item-toe-ring-leprous-bandit",
+      "quantity": {
+        "known": true,
+        "value": 1
+      }
+    },
+    "summary": "Carl opens his Floor 4 climax boxes in Book 4, Chapter 2 and acquires the Enchanted Toe Ring of the Leprous Bandit.",
+    "evidence": [
+      {
+        "sourceId": "src-fandom-book4-summaries",
+        "locator": {
+          "book": 4,
+          "chapter": 2
+        },
+        "confidence": "confirmed"
+      }
+    ]
+  },
+  {
+    "id": "evt-f5-toe-ring-leprous-equipped",
+    "type": "ItemEquipped",
+    "position": {
+      "floor": 5,
+      "book": 4,
+      "chapter": 2
+    },
+    "causationId": "evt-f5-toe-ring-leprous-acquired",
+    "itemInstanceId": "inst-f5-toe-ring-leprous",
+    "slot": "RING",
+    "summary": "Carl equips the Enchanted Toe Ring of the Leprous Bandit on his left pinky toe in Book 4, Chapter 2, granting Sticky Feet and Super Spreader.",
+    "evidence": [
+      {
+        "sourceId": "src-fandom-book4-summaries",
+        "locator": {
+          "book": 4,
+          "chapter": 2
+        },
+        "confidence": "confirmed"
+      }
+    ]
+  },
+  {
+    "id": "evt-f5-skill-carl-sticky-feet",
+    "type": "SkillGranted",
+    "skillId": "skill-sticky-feet-benefit",
+    "name": "Sticky Feet Benefit",
+    "owner": "carl",
+    "category": "passive",
+    "description": "Passive traction and adhesion benefit granted by Carl’s Floor 5 toe ring equipment.",
+    "position": {
+      "floor": 5,
+      "book": 4,
+      "chapter": 2
+    },
+    "summary": "Carl gains the Sticky Feet Benefit passive on Floor 5.",
+    "evidence": [
+      {
+        "sourceId": "src-fandom-carl-f5",
+        "confidence": "corroborated",
+        "locator": {
+          "book": 4
+        }
+      }
+    ],
+    "causationId": "evt-f5-toe-ring-leprous-equipped"
+  },
+  {
+    "id": "evt-f5-skill-carl-super-spreader",
+    "type": "SkillGranted",
+    "skillId": "skill-super-spreader-benefit",
+    "name": "Super Spreader Benefit",
+    "owner": "carl",
+    "category": "passive",
+    "description": "Passive contagion benefit granted by the Toe Ring of the Leprous Bandit on Floor 5.",
+    "position": {
+      "floor": 5,
+      "book": 4,
+      "chapter": 2
+    },
+    "summary": "Carl gains the Super Spreader Benefit passive from the Toe Ring of the Leprous Bandit on Floor 5.",
+    "evidence": [
+      {
+        "sourceId": "src-fandom-carl-f5",
+        "confidence": "corroborated",
+        "locator": {
+          "book": 4
+        }
+      }
+    ],
+    "causationId": "evt-f5-toe-ring-leprous-equipped"
+  },
+  {
+    "id": "evt-f5-pawnas-tears-acquired",
+    "type": "ItemAcquired",
+    "position": {
+      "floor": 5,
+      "book": 4,
+      "chapter": 2
+    },
+    "item": {
+      "instanceId": "inst-f5-pawnas-tears",
+      "itemId": "item-pawnas-tears",
+      "quantity": {
+        "known": true,
+        "value": 1
+      }
+    },
+    "summary": "Carl acquires Pawna's Tears from his Floor 4 climax boxes in Book 4, Chapter 2.",
+    "evidence": [
+      {
+        "sourceId": "src-fandom-book4-summaries",
+        "locator": {
+          "book": 4,
+          "chapter": 2
+        },
+        "confidence": "confirmed"
       }
     ]
   },
@@ -483,35 +675,6 @@
         }
       }
     ]
-  },
-  {
-    "id": "evt-f5-f5-qst-006",
-    "type": "QuestUpdated",
-    "questId": "quest-stay-out-of-city-hall",
-    "title": "Stay Out of City Hall",
-    "urgency": "STANDARD",
-    "status": "active",
-    "rewards": "Silver Quest Box (promised on completion)",
-    "position": {
-      "floor": 5,
-      "book": 4
-    },
-    "summary": "Carl accepts the personal quest Stay Out of City Hall on Floor 5.",
-    "evidence": [
-      {
-        "sourceId": "src-s-099",
-        "confidence": "confirmed",
-        "locator": {
-          "book": 4
-        }
-      }
-    ],
-    "notificationDelivery": {
-      "delivered": true,
-      "kind": "quest",
-      "severity": "info",
-      "title": "Quest Started: Stay Out of City Hall"
-    }
   },
   {
     "id": "evt-f5-f5-qst-007",
@@ -1002,6 +1165,39 @@
     }
   },
   {
+    "id": "evt-f5-f5-ach-004",
+    "type": "AchievementUnlocked",
+    "achievementId": "achievement-f5-cannonball",
+    "position": {
+      "floor": 5,
+      "book": 4,
+      "chapter": 13
+    },
+    "summary": "Carl unlocks Cannonball! on Floor 5 and receives a Silver Skydiver's Box.",
+    "evidence": [
+      {
+        "sourceId": "src-s-056",
+        "confidence": "confirmed",
+        "locator": {
+          "book": 4
+        }
+      },
+      {
+        "sourceId": "src-fandom-fifth-floor-f5",
+        "confidence": "confirmed",
+        "locator": {
+          "book": 4
+        }
+      }
+    ],
+    "notificationDelivery": {
+      "delivered": true,
+      "kind": "achievement",
+      "severity": "success",
+      "title": "Achievement Unlocked: Cannonball!"
+    }
+  },
+  {
     "id": "evt-f5-sponsorship-katia-squim",
     "type": "SponsorshipUpdated",
     "sponsorshipId": "spon-katia-s2-squim",
@@ -1036,25 +1232,83 @@
     ]
   },
   {
-    "id": "evt-f5-spine-002",
-    "type": "NarrativeEvent",
-    "kind": "encounter-resolved",
+    "id": "evt-f5-battle-rattle-acquired",
+    "type": "ItemAcquired",
     "position": {
       "floor": 5,
       "book": 4,
-      "chapter": 16
+      "chapter": 14
     },
-    "summary": "In Book 4 Chapters 11–19, Carl and Donut liberate the Air Quadrant (Ch. 16), kill Loita during an off-dungeon shoot, and undergo interrogation by Orren.",
+    "item": {
+      "instanceId": "inst-f5-battle-rattle",
+      "itemId": "item-anarchists-battle-rattle",
+      "quantity": {
+        "known": true,
+        "value": 1
+      }
+    },
+    "summary": "Carl acquires the Enchanted Anarchist's Battle Rattle on Floor 5.",
     "evidence": [
       {
-        "sourceId": "src-fandom-book4-chapters-f5",
-        "confidence": "confirmed",
+        "sourceId": "src-fandom-book4-summaries",
         "locator": {
-          "book": 4,
-          "chapter": 16
-        }
+          "book": 4
+        },
+        "confidence": "corroborated"
       }
     ]
+  },
+  {
+    "id": "evt-f5-battle-rattle-equipped",
+    "type": "ItemEquipped",
+    "position": {
+      "floor": 5,
+      "book": 4,
+      "chapter": 14
+    },
+    "causationId": "evt-f5-battle-rattle-acquired",
+    "itemInstanceId": "inst-f5-battle-rattle",
+    "slot": "TORSO",
+    "summary": "Carl equips the Enchanted Anarchist's Battle Rattle in his TORSO slot, replacing his Earth leather jacket.",
+    "evidence": [
+      {
+        "sourceId": "src-fandom-book4-summaries",
+        "locator": {
+          "book": 4
+        },
+        "confidence": "corroborated"
+      }
+    ]
+  },
+  {
+    "id": "evt-f5-f5-qst-012",
+    "type": "QuestUpdated",
+    "questId": "quest-the-gate-of-the-feral-gods",
+    "title": "The Gate of the Feral Gods",
+    "urgency": "STANDARD",
+    "status": "active",
+    "rewards": "assembled Gate of the Feral Gods artifact",
+    "position": {
+      "floor": 5,
+      "book": 4,
+      "chapter": 15
+    },
+    "summary": "The Royal Court accepts The Gate of the Feral Gods quest on Floor 5 to collect all three artifact pieces.",
+    "evidence": [
+      {
+        "sourceId": "src-fandom-gate-quest-f5",
+        "confidence": "confirmed",
+        "locator": {
+          "book": 4
+        }
+      }
+    ],
+    "notificationDelivery": {
+      "delivered": true,
+      "kind": "quest",
+      "severity": "info",
+      "title": "Quest Started: The Gate of the Feral Gods"
+    }
   },
   {
     "id": "evt-f5-mongo-level-29",
@@ -1073,6 +1327,27 @@
         "locator": {
           "book": 4,
           "section": "Fifth Floor"
+        }
+      }
+    ]
+  },
+  {
+    "id": "evt-f5-spine-002",
+    "type": "NarrativeEvent",
+    "kind": "encounter-resolved",
+    "position": {
+      "floor": 5,
+      "book": 4,
+      "chapter": 16
+    },
+    "summary": "In Book 4 Chapters 11–19, Carl and Donut liberate the Air Quadrant (Ch. 16), kill Loita during an off-dungeon shoot, and undergo interrogation by Orren.",
+    "evidence": [
+      {
+        "sourceId": "src-fandom-book4-chapters-f5",
+        "confidence": "confirmed",
+        "locator": {
+          "book": 4,
+          "chapter": 16
         }
       }
     ]
@@ -1113,6 +1388,134 @@
       "severity": "info",
       "title": "Quest Updated: Bubble 543 Quadrant Conquest"
     }
+  },
+  {
+    "id": "evt-f5-mongo-shrapnel-injury",
+    "type": "PetUpdated",
+    "petId": "pet-mongo",
+    "conditionStatus": "Injured (shrapnel)",
+    "position": {
+      "floor": 5,
+      "book": 4,
+      "chapter": 16
+    },
+    "summary": "Mongo sustains shrapnel injuries when Clockwork Triplicate copies dispel prematurely against a magic-blocking boss.",
+    "evidence": [
+      {
+        "sourceId": "src-fandom-clockwork-triplicate-p355-f5",
+        "confidence": "corroborated",
+        "locator": {
+          "book": 4
+        }
+      }
+    ]
+  },
+  {
+    "id": "evt-f5-mongo-level-33",
+    "type": "PetUpdated",
+    "petId": "pet-mongo",
+    "level": 33,
+    "conditionStatus": "Healthy",
+    "position": {
+      "floor": 5,
+      "book": 4,
+      "chapter": 16
+    },
+    "summary": "Mongo reaches Level 33 following the battle against Denise, the Feral Goose Mother.",
+    "evidence": [
+      {
+        "sourceId": "src-fandom-mongo-p355-f5",
+        "confidence": "corroborated",
+        "locator": {
+          "book": 4,
+          "section": "Fifth Floor"
+        }
+      }
+    ]
+  },
+  {
+    "id": "evt-f5-f5-ach-006",
+    "type": "AchievementUnlocked",
+    "achievementId": "achievement-f5-wild-goose-chase",
+    "position": {
+      "floor": 5,
+      "book": 4,
+      "chapter": 16
+    },
+    "summary": "Carl unlocks Wild Goose Chase! on Floor 5 for mistaking lemonade for an important potion.",
+    "evidence": [
+      {
+        "sourceId": "src-s-056",
+        "confidence": "confirmed",
+        "locator": {
+          "book": 4
+        }
+      },
+      {
+        "sourceId": "src-fandom-fifth-floor-f5",
+        "confidence": "confirmed",
+        "locator": {
+          "book": 4
+        }
+      }
+    ],
+    "notificationDelivery": {
+      "delivered": true,
+      "kind": "achievement",
+      "severity": "info",
+      "title": "Achievement Unlocked: Wild Goose Chase!"
+    }
+  },
+  {
+    "id": "evt-f5-mongo-teeth-caps-2-acquired",
+    "type": "ItemAcquired",
+    "position": {
+      "floor": 5,
+      "book": 4,
+      "chapter": 17
+    },
+    "item": {
+      "instanceId": "inst-f5-mongo-teeth-caps-2",
+      "itemId": "item-enchanted-teeth-caps-2",
+      "quantity": {
+        "known": true,
+        "value": 1
+      }
+    },
+    "summary": "The party acquires a second pair of enchanted teeth caps (+15% movement speed, +15% Strength) for Mongo on Floor 5.",
+    "evidence": [
+      {
+        "sourceId": "src-fandom-book4-summaries",
+        "locator": {
+          "book": 4
+        },
+        "confidence": "corroborated"
+      }
+    ]
+  },
+  {
+    "id": "evt-f5-mongo-teeth-caps-2-equipped",
+    "type": "PetItemEquipped",
+    "petId": "pet-mongo",
+    "itemInstanceId": "inst-f5-mongo-teeth-caps-2",
+    "name": "Enchanted Teeth Caps (+15% Speed, +15% STR)",
+    "slot": "Fangs",
+    "position": {
+      "floor": 5,
+      "book": 4,
+      "chapter": 17
+    },
+    "summary": "Mongo equips a second pair of enchanted teeth caps (+15% movement speed, +15% Strength) on Floor 5.",
+    "evidence": [
+      {
+        "sourceId": "src-fandom-book4-summaries",
+        "locator": {
+          "book": 4
+        },
+        "confidence": "corroborated"
+      }
+    ],
+    "causationId": "evt-f5-mongo-teeth-caps-2-acquired"
   },
   {
     "id": "evt-f5-leaderboard-midfloor",
@@ -1372,6 +1775,72 @@
     }
   },
   {
+    "id": "evt-f5-f5-ach-007",
+    "type": "AchievementUnlocked",
+    "achievementId": "achievement-f5-milquetoast",
+    "position": {
+      "floor": 5,
+      "book": 4,
+      "chapter": 23
+    },
+    "summary": "Carl unlocks Milquetoast on Floor 5 and receives a Silver Pacifist's Box.",
+    "evidence": [
+      {
+        "sourceId": "src-s-056",
+        "confidence": "confirmed",
+        "locator": {
+          "book": 4
+        }
+      },
+      {
+        "sourceId": "src-fandom-fifth-floor-f5",
+        "confidence": "confirmed",
+        "locator": {
+          "book": 4
+        }
+      }
+    ],
+    "notificationDelivery": {
+      "delivered": true,
+      "kind": "achievement",
+      "severity": "success",
+      "title": "Achievement Unlocked: Milquetoast"
+    }
+  },
+  {
+    "id": "evt-f5-f5-ach-008",
+    "type": "AchievementUnlocked",
+    "achievementId": "achievement-f5-i-was-in-the-pool",
+    "position": {
+      "floor": 5,
+      "book": 4,
+      "chapter": 23
+    },
+    "summary": "Carl unlocks I was in the Pool! on Floor 5 and receives a Bronze I'm Wet Box.",
+    "evidence": [
+      {
+        "sourceId": "src-s-056",
+        "confidence": "confirmed",
+        "locator": {
+          "book": 4
+        }
+      },
+      {
+        "sourceId": "src-fandom-fifth-floor-f5",
+        "confidence": "confirmed",
+        "locator": {
+          "book": 4
+        }
+      }
+    ],
+    "notificationDelivery": {
+      "delivered": true,
+      "kind": "achievement",
+      "severity": "success",
+      "title": "Achievement Unlocked: I was in the Pool!"
+    }
+  },
+  {
     "id": "evt-f5-spine-003",
     "type": "NarrativeEvent",
     "kind": "encounter-resolved",
@@ -1464,35 +1933,6 @@
     ]
   },
   {
-    "id": "evt-f5-f5-qst-012",
-    "type": "QuestUpdated",
-    "questId": "quest-the-gate-of-the-feral-gods",
-    "title": "The Gate of the Feral Gods",
-    "urgency": "STANDARD",
-    "status": "active",
-    "rewards": "assembled Gate of the Feral Gods artifact",
-    "position": {
-      "floor": 5,
-      "book": 4
-    },
-    "summary": "The Royal Court accepts The Gate of the Feral Gods quest on Floor 5 to collect all three artifact pieces.",
-    "evidence": [
-      {
-        "sourceId": "src-fandom-gate-quest-f5",
-        "confidence": "confirmed",
-        "locator": {
-          "book": 4
-        }
-      }
-    ],
-    "notificationDelivery": {
-      "delivered": true,
-      "kind": "quest",
-      "severity": "info",
-      "title": "Quest Started: The Gate of the Feral Gods"
-    }
-  },
-  {
     "id": "evt-f5-f5-qst-013",
     "type": "QuestUpdated",
     "questId": "quest-the-gate-of-the-feral-gods",
@@ -1503,7 +1943,7 @@
     "position": {
       "floor": 5,
       "book": 4,
-      "chapter": 26
+      "chapter": 27
     },
     "summary": "The Royal Court completes The Gate of the Feral Gods in Book 4, Chapters 26-27 by collecting and assembling all three pieces.",
     "evidence": [
@@ -1528,7 +1968,8 @@
       "kind": "quest",
       "severity": "success",
       "title": "Quest Completed: The Gate of the Feral Gods"
-    }
+    },
+    "causationId": "evt-f5-f5-qst-012"
   },
   {
     "id": "evt-f5-f5-ach-009",
@@ -1588,48 +2029,6 @@
         "confidence": "confirmed",
         "locator": {
           "book": 4
-        }
-      }
-    ]
-  },
-  {
-    "id": "evt-f5-mongo-shrapnel-injury",
-    "type": "PetUpdated",
-    "petId": "pet-mongo",
-    "conditionStatus": "Injured (shrapnel)",
-    "position": {
-      "floor": 5,
-      "book": 4
-    },
-    "summary": "Mongo sustains shrapnel injuries when Clockwork Triplicate copies dispel prematurely against a magic-blocking boss.",
-    "evidence": [
-      {
-        "sourceId": "src-fandom-clockwork-triplicate-p355-f5",
-        "confidence": "corroborated",
-        "locator": {
-          "book": 4
-        }
-      }
-    ]
-  },
-  {
-    "id": "evt-f5-mongo-level-33",
-    "type": "PetUpdated",
-    "petId": "pet-mongo",
-    "level": 33,
-    "conditionStatus": "Healthy",
-    "position": {
-      "floor": 5,
-      "book": 4
-    },
-    "summary": "Mongo reaches Level 33 following the battle against Denise, the Feral Goose Mother.",
-    "evidence": [
-      {
-        "sourceId": "src-fandom-mongo-p355-f5",
-        "confidence": "corroborated",
-        "locator": {
-          "book": 4,
-          "section": "Fifth Floor"
         }
       }
     ]
@@ -1702,6 +2101,217 @@
     ]
   },
   {
+    "id": "evt-f5-f5-ach-010",
+    "type": "AchievementUnlocked",
+    "achievementId": "achievement-f5-rock-bottom",
+    "position": {
+      "floor": 5,
+      "book": 4,
+      "chapter": 28
+    },
+    "summary": "Carl unlocks Rock Bottom on Floor 5 and receives a Gold I'm Wet Box.",
+    "evidence": [
+      {
+        "sourceId": "src-s-056",
+        "confidence": "confirmed",
+        "locator": {
+          "book": 4
+        }
+      },
+      {
+        "sourceId": "src-fandom-fifth-floor-f5",
+        "confidence": "confirmed",
+        "locator": {
+          "book": 4
+        }
+      }
+    ],
+    "notificationDelivery": {
+      "delivered": true,
+      "kind": "achievement",
+      "severity": "success",
+      "title": "Achievement Unlocked: Rock Bottom"
+    }
+  },
+  {
+    "id": "evt-f5-f5-ach-012",
+    "type": "AchievementUnlocked",
+    "achievementId": "achievement-f5-janet-jackson-s-nipple",
+    "position": {
+      "floor": 5,
+      "book": 4,
+      "chapter": 28
+    },
+    "summary": "Carl unlocks Janet Jackson's Nipple on Floor 5 and receives a Platinum Fan Box.",
+    "evidence": [
+      {
+        "sourceId": "src-fandom-fifth-floor-f5",
+        "confidence": "confirmed",
+        "locator": {
+          "book": 4
+        }
+      },
+      {
+        "sourceId": "src-s-030",
+        "confidence": "confirmed",
+        "locator": {
+          "book": 4
+        }
+      }
+    ],
+    "notificationDelivery": {
+      "delivered": true,
+      "kind": "achievement",
+      "severity": "success",
+      "title": "Achievement Unlocked: Janet Jackson's Nipple"
+    }
+  },
+  {
+    "id": "evt-f5-f5-ach-013",
+    "type": "AchievementUnlocked",
+    "achievementId": "achievement-f5-soft-vore",
+    "position": {
+      "floor": 5,
+      "book": 4,
+      "chapter": 28
+    },
+    "summary": "Carl unlocks Soft Vore on Floor 5 and receives a Platinum Spicy Box.",
+    "evidence": [
+      {
+        "sourceId": "src-fandom-fifth-floor-f5",
+        "confidence": "confirmed",
+        "locator": {
+          "book": 4
+        }
+      },
+      {
+        "sourceId": "src-s-056",
+        "confidence": "confirmed",
+        "locator": {
+          "book": 4
+        }
+      }
+    ],
+    "notificationDelivery": {
+      "delivered": true,
+      "kind": "achievement",
+      "severity": "success",
+      "title": "Achievement Unlocked: Soft Vore"
+    }
+  },
+  {
+    "id": "evt-f5-f5-ach-014",
+    "type": "AchievementUnlocked",
+    "achievementId": "achievement-f5-flex-in-the-city",
+    "position": {
+      "floor": 5,
+      "book": 4,
+      "chapter": 28
+    },
+    "summary": "Carl unlocks Flex in the City on Floor 5 for killing a City Boss with five or fewer crawlers.",
+    "evidence": [
+      {
+        "sourceId": "src-fandom-fifth-floor-f5",
+        "confidence": "corroborated",
+        "locator": {
+          "book": 4
+        }
+      },
+      {
+        "sourceId": "src-s-056",
+        "confidence": "corroborated",
+        "locator": {
+          "book": 4
+        }
+      }
+    ],
+    "notificationDelivery": {
+      "delivered": true,
+      "kind": "achievement",
+      "severity": "info",
+      "title": "Achievement Unlocked: Flex in the City"
+    }
+  },
+  {
+    "id": "evt-f5-ring-water-breathing-acquired",
+    "type": "ItemAcquired",
+    "position": {
+      "floor": 5,
+      "book": 4,
+      "chapter": 28
+    },
+    "item": {
+      "instanceId": "inst-f5-ring-water-breathing",
+      "itemId": "item-ring-of-water-breathing",
+      "quantity": {
+        "known": true,
+        "value": 1
+      }
+    },
+    "summary": "Carl acquires a Ring of Water Breathing in Book 4, Chapter 28 and keeps it unequipped in inventory.",
+    "evidence": [
+      {
+        "sourceId": "src-fandom-book4-summaries",
+        "locator": {
+          "book": 4,
+          "chapter": 28
+        },
+        "confidence": "confirmed"
+      }
+    ]
+  },
+  {
+    "id": "evt-f5-kerchief-disorder-acquired",
+    "type": "ItemAcquired",
+    "position": {
+      "floor": 5,
+      "book": 4,
+      "chapter": 28
+    },
+    "item": {
+      "instanceId": "inst-f5-kerchief-disorder",
+      "itemId": "item-kerchief-of-disorder",
+      "quantity": {
+        "known": true,
+        "value": 1
+      }
+    },
+    "summary": "Carl acquires Drakea's Enchanted Kerchief of Disorder in Book 4, Chapter 28.",
+    "evidence": [
+      {
+        "sourceId": "src-fandom-book4-summaries",
+        "locator": {
+          "book": 4,
+          "chapter": 28
+        },
+        "confidence": "confirmed"
+      }
+    ]
+  },
+  {
+    "id": "evt-f5-kerchief-disorder-equipped",
+    "type": "ItemEquipped",
+    "position": {
+      "floor": 5,
+      "book": 4,
+      "chapter": 28
+    },
+    "causationId": "evt-f5-kerchief-disorder-acquired",
+    "itemInstanceId": "inst-f5-kerchief-disorder",
+    "slot": "HEAD",
+    "summary": "Carl equips Drakea's Enchanted Kerchief of Disorder in his HEAD slot in Book 4, Chapter 28.",
+    "evidence": [
+      {
+        "sourceId": "src-fandom-book4-summaries",
+        "locator": {
+          "book": 4,
+          "chapter": 28
+        },
+        "confidence": "confirmed"
+      }
+    ]
+  },
+  {
     "id": "evt-f5-f5-qst-014",
     "type": "QuestUpdated",
     "questId": "quest-where-the-red-god-glows",
@@ -1730,6 +2340,36 @@
       "kind": "quest",
       "severity": "warning",
       "title": "Quest Started: Where the Red God Glows"
+    }
+  },
+  {
+    "id": "evt-f5-f5-qst-005",
+    "type": "QuestUpdated",
+    "questId": "quest-bubble-543-quadrant-conquest",
+    "title": "Bubble 543 Quadrant Conquest",
+    "urgency": "COMPLETED",
+    "status": "completed",
+    "rewards": "bubble dome pops, unlocking stairwells and Lacuna transit (Quest Box tier unstated)",
+    "position": {
+      "floor": 5,
+      "book": 4,
+      "chapter": 29
+    },
+    "summary": "Bubble 543 Quadrant Conquest completes when The Necropolis of Anser is conquered, popping the bubble dome.",
+    "evidence": [
+      {
+        "sourceId": "src-fandom-fifth-floor-f5",
+        "confidence": "corroborated",
+        "locator": {
+          "book": 4
+        }
+      }
+    ],
+    "notificationDelivery": {
+      "delivered": true,
+      "kind": "quest",
+      "severity": "success",
+      "title": "Quest Completed: Bubble 543 Quadrant Conquest"
     }
   },
   {
@@ -1945,6 +2585,174 @@
     }
   },
   {
+    "id": "evt-f5-f5-ach-015",
+    "type": "AchievementUnlocked",
+    "achievementId": "achievement-f5-man-of-god",
+    "position": {
+      "floor": 5,
+      "book": 4,
+      "chapter": 31
+    },
+    "summary": "Carl unlocks Man of God on Floor 5 for choosing to worship Emberus.",
+    "evidence": [
+      {
+        "sourceId": "src-fandom-fifth-floor-f5",
+        "confidence": "confirmed",
+        "locator": {
+          "book": 4
+        }
+      },
+      {
+        "sourceId": "src-s-127",
+        "confidence": "confirmed",
+        "locator": {
+          "book": 4
+        }
+      }
+    ],
+    "notificationDelivery": {
+      "delivered": true,
+      "kind": "achievement",
+      "severity": "info",
+      "title": "Achievement Unlocked: Man of God"
+    }
+  },
+  {
+    "id": "evt-f5-f5-ach-016",
+    "type": "AchievementUnlocked",
+    "achievementId": "achievement-f5-disarming-personality",
+    "position": {
+      "floor": 5,
+      "book": 4,
+      "chapter": 31
+    },
+    "summary": "Carl unlocks Disarming Personality on Floor 5 and receives a Silver Savage Box.",
+    "evidence": [
+      {
+        "sourceId": "src-s-056",
+        "confidence": "confirmed",
+        "locator": {
+          "book": 4
+        }
+      },
+      {
+        "sourceId": "src-fandom-fifth-floor-f5",
+        "confidence": "confirmed",
+        "locator": {
+          "book": 4
+        }
+      }
+    ],
+    "notificationDelivery": {
+      "delivered": true,
+      "kind": "achievement",
+      "severity": "success",
+      "title": "Achievement Unlocked: Disarming Personality"
+    }
+  },
+  {
+    "id": "evt-f5-silver-ring-str-acquired",
+    "type": "ItemAcquired",
+    "position": {
+      "floor": 5,
+      "book": 4,
+      "chapter": 31
+    },
+    "item": {
+      "instanceId": "inst-f5-silver-ring-str",
+      "itemId": "item-silver-ring-plus-2-str",
+      "quantity": {
+        "known": true,
+        "value": 1
+      }
+    },
+    "summary": "Carl loots a Silver Ring of +2 STR from Quan Ch's severed arm in Book 4, Chapter 31.",
+    "evidence": [
+      {
+        "sourceId": "src-fandom-book4-summaries",
+        "locator": {
+          "book": 4,
+          "chapter": 31
+        },
+        "confidence": "confirmed"
+      }
+    ]
+  },
+  {
+    "id": "evt-f5-silver-ring-str-equipped",
+    "type": "ItemEquipped",
+    "position": {
+      "floor": 5,
+      "book": 4,
+      "chapter": 31
+    },
+    "causationId": "evt-f5-silver-ring-str-acquired",
+    "itemInstanceId": "inst-f5-silver-ring-str",
+    "slot": "RING",
+    "summary": "Carl equips the Silver Ring of +2 STR looted from Quan Ch in Book 4, Chapter 31.",
+    "evidence": [
+      {
+        "sourceId": "src-fandom-book4-summaries",
+        "locator": {
+          "book": 4,
+          "chapter": 31
+        },
+        "confidence": "confirmed"
+      }
+    ]
+  },
+  {
+    "id": "evt-f5-rockards-ring-acquired",
+    "type": "ItemAcquired",
+    "position": {
+      "floor": 5,
+      "book": 4,
+      "chapter": 31
+    },
+    "item": {
+      "instanceId": "inst-f5-rockards-ring",
+      "itemId": "item-rockards-ring-of-sniping",
+      "quantity": {
+        "known": true,
+        "value": 1
+      }
+    },
+    "summary": "Carl loots Rockard's Ring of Sniping from Quan Ch's severed arm in Book 4, Chapter 31.",
+    "evidence": [
+      {
+        "sourceId": "src-fandom-book4-summaries",
+        "locator": {
+          "book": 4,
+          "chapter": 31
+        },
+        "confidence": "confirmed"
+      }
+    ]
+  },
+  {
+    "id": "evt-f5-rockards-ring-equipped",
+    "type": "ItemEquipped",
+    "position": {
+      "floor": 5,
+      "book": 4,
+      "chapter": 31
+    },
+    "causationId": "evt-f5-rockards-ring-acquired",
+    "itemInstanceId": "inst-f5-rockards-ring",
+    "slot": "RING",
+    "summary": "Carl equips Rockard's Ring of Sniping in Book 4, Chapter 31.",
+    "evidence": [
+      {
+        "sourceId": "src-fandom-book4-summaries",
+        "locator": {
+          "book": 4,
+          "chapter": 31
+        },
+        "confidence": "confirmed"
+      }
+    ]
+  },
+  {
     "id": "evt-f5-spine-004",
     "type": "NarrativeEvent",
     "kind": "encounter-resolved",
@@ -2111,6 +2919,86 @@
     ]
   },
   {
+    "id": "evt-f5-oipan-emergency-box-acquired",
+    "type": "ItemAcquired",
+    "position": {
+      "floor": 5,
+      "book": 4,
+      "chapter": 33
+    },
+    "item": {
+      "instanceId": "inst-f5-oipan-emergency-box",
+      "itemId": "item-f5-oipan-emergency-platinum-box",
+      "quantity": {
+        "known": true,
+        "value": 1
+      }
+    },
+    "summary": "Carl receives an Emergency Platinum Benefactor Box from OIPAN at the climax of Floor 5.",
+    "evidence": [
+      {
+        "sourceId": "src-fandom-book4-summaries",
+        "locator": {
+          "book": 4,
+          "chapter": 33
+        },
+        "confidence": "corroborated"
+      }
+    ]
+  },
+  {
+    "id": "evt-f5-xistera-extension-acquired",
+    "type": "ItemAcquired",
+    "position": {
+      "floor": 5,
+      "book": 4,
+      "chapter": 33
+    },
+    "causationId": "evt-f5-oipan-emergency-box-acquired",
+    "item": {
+      "instanceId": "inst-f5-xistera-extension",
+      "itemId": "item-xistera-extension-slot",
+      "quantity": {
+        "known": true,
+        "value": 1
+      }
+    },
+    "summary": "Carl opens his OIPAN Emergency Platinum Benefactor Box and acquires the Enchanted Xistera Extension Slot.",
+    "evidence": [
+      {
+        "sourceId": "src-fandom-book4-summaries",
+        "locator": {
+          "book": 4,
+          "chapter": 33
+        },
+        "confidence": "corroborated"
+      }
+    ]
+  },
+  {
+    "id": "evt-f5-xistera-extension-equipped",
+    "type": "ItemEquipped",
+    "position": {
+      "floor": 5,
+      "book": 4,
+      "chapter": 33
+    },
+    "causationId": "evt-f5-xistera-extension-acquired",
+    "itemInstanceId": "inst-f5-xistera-extension",
+    "slot": "SPECIAL",
+    "summary": "Carl attaches the Enchanted Xistera Extension Slot to his Xistera before launching Samantha over 50 km.",
+    "evidence": [
+      {
+        "sourceId": "src-fandom-book4-summaries",
+        "locator": {
+          "book": 4,
+          "chapter": 33
+        },
+        "confidence": "corroborated"
+      }
+    ]
+  },
+  {
     "id": "evt-f5-samantha-launched-slit",
     "type": "NarrativeEvent",
     "kind": "encounter-resolved",
@@ -2140,431 +3028,25 @@
     ]
   },
   {
-    "id": "evt-f5-skill-carl-sticky-feet",
-    "type": "SkillGranted",
-    "skillId": "skill-sticky-feet-benefit",
-    "name": "Sticky Feet Benefit",
-    "owner": "carl",
-    "category": "passive",
-    "description": "Passive traction and adhesion benefit granted by Carl’s Floor 5 toe ring equipment.",
+    "id": "evt-f5-carl-level-47",
+    "type": "LevelChanged",
+    "level": 47,
     "position": {
       "floor": 5,
-      "book": 4
+      "book": 4,
+      "chapter": 34
     },
-    "summary": "Carl gains the Sticky Feet Benefit passive on Floor 5.",
+    "summary": "Carl finishes Floor 5 at Level 47, rising to #1 on the Floor 5 Final Official Top-10 Leaderboard.",
     "evidence": [
       {
-        "sourceId": "src-fandom-carl-f5",
-        "confidence": "corroborated",
+        "sourceId": "src-fandom-book4-summaries",
         "locator": {
-          "book": 4
-        }
+          "book": 4,
+          "chapter": 34
+        },
+        "confidence": "confirmed"
       }
     ]
-  },
-  {
-    "id": "evt-f5-skill-carl-super-spreader",
-    "type": "SkillGranted",
-    "skillId": "skill-super-spreader-benefit",
-    "name": "Super Spreader Benefit",
-    "owner": "carl",
-    "category": "passive",
-    "description": "Passive contagion benefit granted by the Toe Ring of the Leprous Bandit on Floor 5.",
-    "position": {
-      "floor": 5,
-      "book": 4
-    },
-    "summary": "Carl gains the Super Spreader Benefit passive from the Toe Ring of the Leprous Bandit on Floor 5.",
-    "evidence": [
-      {
-        "sourceId": "src-fandom-carl-f5",
-        "confidence": "corroborated",
-        "locator": {
-          "book": 4
-        }
-      }
-    ]
-  },
-  {
-    "id": "evt-f5-f5-ach-001",
-    "type": "AchievementUnlocked",
-    "achievementId": "achievement-f5-the-quarry-sees-another-spring",
-    "position": {
-      "floor": 5,
-      "book": 4
-    },
-    "summary": "Carl unlocks The Quarry Sees Another Spring upon entering Floor 5 while ranked Top 10, receiving a Gold Venison Box and a permanent x2 bounty modifier.",
-    "evidence": [
-      {
-        "sourceId": "src-s-138",
-        "confidence": "confirmed",
-        "locator": {
-          "book": 4
-        }
-      },
-      {
-        "sourceId": "src-fandom-carl-f5",
-        "confidence": "confirmed",
-        "locator": {
-          "book": 4
-        }
-      }
-    ],
-    "notificationDelivery": {
-      "delivered": true,
-      "kind": "achievement",
-      "severity": "success",
-      "title": "Achievement Unlocked: The Quarry Sees Another Spring"
-    }
-  },
-  {
-    "id": "evt-f5-f5-ach-004",
-    "type": "AchievementUnlocked",
-    "achievementId": "achievement-f5-cannonball",
-    "position": {
-      "floor": 5,
-      "book": 4
-    },
-    "summary": "Carl unlocks Cannonball! on Floor 5 and receives a Silver Skydiver's Box.",
-    "evidence": [
-      {
-        "sourceId": "src-s-056",
-        "confidence": "confirmed",
-        "locator": {
-          "book": 4
-        }
-      },
-      {
-        "sourceId": "src-fandom-fifth-floor-f5",
-        "confidence": "confirmed",
-        "locator": {
-          "book": 4
-        }
-      }
-    ],
-    "notificationDelivery": {
-      "delivered": true,
-      "kind": "achievement",
-      "severity": "success",
-      "title": "Achievement Unlocked: Cannonball!"
-    }
-  },
-  {
-    "id": "evt-f5-f5-ach-006",
-    "type": "AchievementUnlocked",
-    "achievementId": "achievement-f5-wild-goose-chase",
-    "position": {
-      "floor": 5,
-      "book": 4
-    },
-    "summary": "Carl unlocks Wild Goose Chase! on Floor 5 for mistaking lemonade for an important potion.",
-    "evidence": [
-      {
-        "sourceId": "src-s-056",
-        "confidence": "confirmed",
-        "locator": {
-          "book": 4
-        }
-      },
-      {
-        "sourceId": "src-fandom-fifth-floor-f5",
-        "confidence": "confirmed",
-        "locator": {
-          "book": 4
-        }
-      }
-    ],
-    "notificationDelivery": {
-      "delivered": true,
-      "kind": "achievement",
-      "severity": "info",
-      "title": "Achievement Unlocked: Wild Goose Chase!"
-    }
-  },
-  {
-    "id": "evt-f5-f5-ach-007",
-    "type": "AchievementUnlocked",
-    "achievementId": "achievement-f5-milquetoast",
-    "position": {
-      "floor": 5,
-      "book": 4
-    },
-    "summary": "Carl unlocks Milquetoast on Floor 5 and receives a Silver Pacifist's Box.",
-    "evidence": [
-      {
-        "sourceId": "src-s-056",
-        "confidence": "confirmed",
-        "locator": {
-          "book": 4
-        }
-      },
-      {
-        "sourceId": "src-fandom-fifth-floor-f5",
-        "confidence": "confirmed",
-        "locator": {
-          "book": 4
-        }
-      }
-    ],
-    "notificationDelivery": {
-      "delivered": true,
-      "kind": "achievement",
-      "severity": "success",
-      "title": "Achievement Unlocked: Milquetoast"
-    }
-  },
-  {
-    "id": "evt-f5-f5-ach-008",
-    "type": "AchievementUnlocked",
-    "achievementId": "achievement-f5-i-was-in-the-pool",
-    "position": {
-      "floor": 5,
-      "book": 4
-    },
-    "summary": "Carl unlocks I was in the Pool! on Floor 5 and receives a Bronze I'm Wet Box.",
-    "evidence": [
-      {
-        "sourceId": "src-s-056",
-        "confidence": "confirmed",
-        "locator": {
-          "book": 4
-        }
-      },
-      {
-        "sourceId": "src-fandom-fifth-floor-f5",
-        "confidence": "confirmed",
-        "locator": {
-          "book": 4
-        }
-      }
-    ],
-    "notificationDelivery": {
-      "delivered": true,
-      "kind": "achievement",
-      "severity": "success",
-      "title": "Achievement Unlocked: I was in the Pool!"
-    }
-  },
-  {
-    "id": "evt-f5-f5-ach-010",
-    "type": "AchievementUnlocked",
-    "achievementId": "achievement-f5-rock-bottom",
-    "position": {
-      "floor": 5,
-      "book": 4
-    },
-    "summary": "Carl unlocks Rock Bottom on Floor 5 and receives a Gold I'm Wet Box.",
-    "evidence": [
-      {
-        "sourceId": "src-s-056",
-        "confidence": "confirmed",
-        "locator": {
-          "book": 4
-        }
-      },
-      {
-        "sourceId": "src-fandom-fifth-floor-f5",
-        "confidence": "confirmed",
-        "locator": {
-          "book": 4
-        }
-      }
-    ],
-    "notificationDelivery": {
-      "delivered": true,
-      "kind": "achievement",
-      "severity": "success",
-      "title": "Achievement Unlocked: Rock Bottom"
-    }
-  },
-  {
-    "id": "evt-f5-f5-ach-012",
-    "type": "AchievementUnlocked",
-    "achievementId": "achievement-f5-janet-jackson-s-nipple",
-    "position": {
-      "floor": 5,
-      "book": 4
-    },
-    "summary": "Carl unlocks Janet Jackson's Nipple on Floor 5 and receives a Platinum Fan Box.",
-    "evidence": [
-      {
-        "sourceId": "src-fandom-fifth-floor-f5",
-        "confidence": "confirmed",
-        "locator": {
-          "book": 4
-        }
-      },
-      {
-        "sourceId": "src-s-030",
-        "confidence": "confirmed",
-        "locator": {
-          "book": 4
-        }
-      }
-    ],
-    "notificationDelivery": {
-      "delivered": true,
-      "kind": "achievement",
-      "severity": "success",
-      "title": "Achievement Unlocked: Janet Jackson's Nipple"
-    }
-  },
-  {
-    "id": "evt-f5-f5-ach-013",
-    "type": "AchievementUnlocked",
-    "achievementId": "achievement-f5-soft-vore",
-    "position": {
-      "floor": 5,
-      "book": 4
-    },
-    "summary": "Carl unlocks Soft Vore on Floor 5 and receives a Platinum Spicy Box.",
-    "evidence": [
-      {
-        "sourceId": "src-fandom-fifth-floor-f5",
-        "confidence": "confirmed",
-        "locator": {
-          "book": 4
-        }
-      },
-      {
-        "sourceId": "src-s-056",
-        "confidence": "confirmed",
-        "locator": {
-          "book": 4
-        }
-      }
-    ],
-    "notificationDelivery": {
-      "delivered": true,
-      "kind": "achievement",
-      "severity": "success",
-      "title": "Achievement Unlocked: Soft Vore"
-    }
-  },
-  {
-    "id": "evt-f5-f5-ach-014",
-    "type": "AchievementUnlocked",
-    "achievementId": "achievement-f5-flex-in-the-city",
-    "position": {
-      "floor": 5,
-      "book": 4
-    },
-    "summary": "Carl unlocks Flex in the City on Floor 5 for killing a City Boss with five or fewer crawlers.",
-    "evidence": [
-      {
-        "sourceId": "src-fandom-fifth-floor-f5",
-        "confidence": "corroborated",
-        "locator": {
-          "book": 4
-        }
-      },
-      {
-        "sourceId": "src-s-056",
-        "confidence": "corroborated",
-        "locator": {
-          "book": 4
-        }
-      }
-    ],
-    "notificationDelivery": {
-      "delivered": true,
-      "kind": "achievement",
-      "severity": "info",
-      "title": "Achievement Unlocked: Flex in the City"
-    }
-  },
-  {
-    "id": "evt-f5-f5-ach-015",
-    "type": "AchievementUnlocked",
-    "achievementId": "achievement-f5-man-of-god",
-    "position": {
-      "floor": 5,
-      "book": 4
-    },
-    "summary": "Carl unlocks Man of God on Floor 5 for choosing to worship Emberus.",
-    "evidence": [
-      {
-        "sourceId": "src-fandom-fifth-floor-f5",
-        "confidence": "confirmed",
-        "locator": {
-          "book": 4
-        }
-      },
-      {
-        "sourceId": "src-s-127",
-        "confidence": "confirmed",
-        "locator": {
-          "book": 4
-        }
-      }
-    ],
-    "notificationDelivery": {
-      "delivered": true,
-      "kind": "achievement",
-      "severity": "info",
-      "title": "Achievement Unlocked: Man of God"
-    }
-  },
-  {
-    "id": "evt-f5-f5-ach-016",
-    "type": "AchievementUnlocked",
-    "achievementId": "achievement-f5-disarming-personality",
-    "position": {
-      "floor": 5,
-      "book": 4
-    },
-    "summary": "Carl unlocks Disarming Personality on Floor 5 and receives a Silver Savage Box.",
-    "evidence": [
-      {
-        "sourceId": "src-s-056",
-        "confidence": "confirmed",
-        "locator": {
-          "book": 4
-        }
-      },
-      {
-        "sourceId": "src-fandom-fifth-floor-f5",
-        "confidence": "confirmed",
-        "locator": {
-          "book": 4
-        }
-      }
-    ],
-    "notificationDelivery": {
-      "delivered": true,
-      "kind": "achievement",
-      "severity": "success",
-      "title": "Achievement Unlocked: Disarming Personality"
-    }
-  },
-  {
-    "id": "evt-f5-f5-qst-005",
-    "type": "QuestUpdated",
-    "questId": "quest-bubble-543-quadrant-conquest",
-    "title": "Bubble 543 Quadrant Conquest",
-    "urgency": "COMPLETED",
-    "status": "completed",
-    "rewards": "bubble dome pops, unlocking stairwells and Lacuna transit (Quest Box tier unstated)",
-    "position": {
-      "floor": 5,
-      "book": 4
-    },
-    "summary": "Bubble 543 Quadrant Conquest completes when The Necropolis of Anser is conquered, popping the bubble dome.",
-    "evidence": [
-      {
-        "sourceId": "src-fandom-fifth-floor-f5",
-        "confidence": "corroborated",
-        "locator": {
-          "book": 4
-        }
-      }
-    ],
-    "notificationDelivery": {
-      "delivered": true,
-      "kind": "quest",
-      "severity": "success",
-      "title": "Quest Completed: Bubble 543 Quadrant Conquest"
-    }
   },
   {
     "id": "evt-f5-leaderboard-final",

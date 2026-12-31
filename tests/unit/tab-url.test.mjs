@@ -173,6 +173,36 @@ test("findCapabilityUnlockBoundary derives exact unlock sequences for canon-gate
   assert.ok(ratingsUnlock && firstBroadcastObs);
   assert.strictEqual(ratingsUnlock.sequence, firstBroadcastObs.sequence);
 
+  // Evidence-only broadcast-metrics observations without numeric values are skipped
+  const skippedEmptyRatings = findCapabilityUnlockBoundary(
+    {
+      events: [
+        { id: "e1", sequence: 2, type: "NarrativeEvent", position: { floor: 1, book: 1, chapter: 2 }, summary: "Evidence-only", evidence: [] },
+        { id: "e2", sequence: 5, type: "NarrativeEvent", position: { floor: 1, book: 1, chapter: 4 }, summary: "First metric", evidence: [] },
+      ],
+      observations: [
+        { id: "obs-empty", kind: "broadcast-metrics", sequence: 2, evidence: [] },
+        { id: "obs-numeric", kind: "broadcast-metrics", sequence: 5, viewers: 1000, evidence: [] },
+      ],
+    },
+    "ratings",
+  );
+  assert.ok(skippedEmptyRatings);
+  assert.strictEqual(skippedEmptyRatings.sequence, 5);
+  assert.strictEqual(skippedEmptyRatings.chapter, 4);
+
+  // Timeline with only evidence-only broadcast-metrics returns null
+  assert.strictEqual(
+    findCapabilityUnlockBoundary(
+      {
+        events: [],
+        observations: [{ id: "obs-empty", kind: "broadcast-metrics", sequence: 2, evidence: [] }],
+      },
+      "ratings",
+    ),
+    null,
+  );
+
   // Empty timeline returns null gracefully
   assert.strictEqual(findCapabilityUnlockBoundary({ events: [], observations: [] }, "magic"), null);
 });

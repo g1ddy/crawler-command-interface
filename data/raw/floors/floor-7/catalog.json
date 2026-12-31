@@ -1,7 +1,10 @@
 {
-  "items": [],
+  "items": [
+    "item-f7-platinum-venison-box"
+  ],
   "achievements": [
     "achievement-f7-fuck-this-floor",
-    "achievement-f7-pacifist"
+    "achievement-f7-pacifist",
+    "achievement-f7-collective-bargaining"
   ]
 }

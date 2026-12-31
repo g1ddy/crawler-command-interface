@@ -530,5 +530,523 @@
     "trust": "corroborating",
     "title": "Dungeon Crawler Carl Quick Reference Guide | A Book Lover's Digest",
     "url": "https://www.abookloversdigest.com/post/dungeon-crawler-carl-quick-reference-guide"
+  },
+  {
+    "id": "src-dcc-wiki-chat",
+    "kind": "wiki",
+    "trust": "corroborating",
+    "title": "Chat | Dungeon Crawler Carl Wiki",
+    "url": "https://dungeon-crawler-carl.fandom.com/wiki/Chat"
+  },
+  {
+    "id": "src-dcc-wiki-hud",
+    "kind": "wiki",
+    "trust": "corroborating",
+    "title": "Heads-Up Display (HUD) | Dungeon Crawler Carl Wiki",
+    "url": "https://dungeon-crawler-carl.fandom.com/wiki/Heads-Up_Display_(HUD)"
+  },
+  {
+    "id": "src-dcc-wiki-party",
+    "kind": "wiki",
+    "trust": "corroborating",
+    "title": "Party | Dungeon Crawler Carl Wiki",
+    "url": "https://dungeon-crawler-carl.fandom.com/wiki/Party"
+  },
+  {
+    "id": "src-dcc-wiki-cookbook-item",
+    "kind": "wiki",
+    "trust": "corroborating",
+    "title": "Dungeon Anarchist's Cookbook (Item) | Dungeon Crawler Carl Wiki",
+    "url": "https://dungeon-crawler-carl.fandom.com/wiki/Dungeon_Anarchist%27s_Cookbook_(Item)"
+  },
+  {
+    "id": "src-dcc-wiki-cookbook-book",
+    "kind": "wiki",
+    "trust": "corroborating",
+    "title": "The Dungeon Anarchist's Cookbook | Dungeon Crawler Carl Wiki",
+    "url": "https://dungeon-crawler-carl.fandom.com/wiki/Dungeon_Anarchist%27s_Cookbook_(Book)"
+  },
+  {
+    "id": "src-dcc-wiki-fourth-floor",
+    "kind": "wiki",
+    "trust": "corroborating",
+    "title": "Fourth Floor | Dungeon Crawler Carl Wiki",
+    "url": "https://dungeon-crawler-carl.fandom.com/wiki/Fourth_Floor"
+  },
+  {
+    "id": "src-dcc-wiki-carl",
+    "kind": "wiki",
+    "trust": "corroborating",
+    "title": "Carl | Dungeon Crawler Carl Wiki",
+    "url": "https://dungeon-crawler-carl.fandom.com/wiki/Carl"
+  },
+  {
+    "id": "src-abld-book3",
+    "kind": "editorial",
+    "trust": "corroborating",
+    "title": "The Dungeon Anarchist's Cookbook (Book 3) | A Book Lover's Digest",
+    "url": "https://www.abookloversdigest.com/post/the-dungeon-anarchist-s-cookbook-dungeon-crawler-carl-3"
+  },
+  {
+    "id": "src-mtm-book3",
+    "kind": "editorial",
+    "trust": "corroborating",
+    "title": "Dungeon Crawler Carl Book 3 Summary | Mana Toast Media",
+    "url": "https://manatoastmedia.com/dungeon-crawler-carl-book-3-summary/"
+  },
+  {
+    "id": "src-bookworm-timeline",
+    "kind": "wiki",
+    "trust": "candidate",
+    "title": "Timeline | Bookworm AI Wiki",
+    "url": "https://wiki.bookwormai.app/dungeon-crawler-carl/timeline"
+  },
+  {
+    "id": "src-bookworm-book3",
+    "kind": "wiki",
+    "trust": "candidate",
+    "title": "The Dungeon Anarchist's Cookbook | Bookworm AI Wiki",
+    "url": "https://wiki.bookwormai.app/dungeon-crawler-carl/books/the-dungeon-anarchists-cookbook"
+  },
+  {
+    "id": "src-sparknotes-book3",
+    "kind": "fan-compendium",
+    "trust": "candidate",
+    "title": "The Dungeon Anarchist's Cookbook Chapter Summary | SparkNotes AI",
+    "url": "https://www.sparknotesai.com/books/9980b4a8-7f05-4739-9c93-2d6fdfb0537b/chapters/9923a719-172d-4b8f-834f-a22c71b4d01c"
+  },
+  {
+    "id": "src-reddit-book3-deceased",
+    "kind": "discussion",
+    "trust": "candidate",
+    "title": "Book 3 \"Deceased Crawler\" Re-listen Thread | r/DungeonCrawlerCarl",
+    "url": "https://www.reddit.com/r/DungeonCrawlerCarl/comments/1oja7by/now_that_ive_finished_the_relisten_of_book_3_i/"
+  },
+  {
+    "id": "src-fandom-dcw-episodes",
+    "kind": "wiki",
+    "trust": "corroborating",
+    "title": "Dungeon Crawler World: Earth/Episodes | Fandom Wiki",
+    "url": "https://dungeon-crawler-carl.fandom.com/wiki/Dungeon_Crawler_World:_Earth/Episodes"
+  },
+  {
+    "id": "src-fandom-floor4",
+    "kind": "wiki",
+    "trust": "corroborating",
+    "title": "Fourth Floor | Fandom Wiki",
+    "url": "https://dungeon-crawler-carl.fandom.com/wiki/Fourth_Floor"
+  },
+  {
+    "id": "src-fandom-leaderboard",
+    "kind": "wiki",
+    "trust": "corroborating",
+    "title": "Leaderboard | Fandom Wiki",
+    "url": "https://dungeon-crawler-carl.fandom.com/wiki/Leaderboard"
+  },
+  {
+    "id": "src-fandom-crawler",
+    "kind": "wiki",
+    "trust": "corroborating",
+    "title": "Crawler | Fandom Wiki",
+    "url": "https://dungeon-crawler-carl.fandom.com/wiki/Crawler"
+  },
+  {
+    "id": "src-fandom-carl-f4",
+    "kind": "wiki",
+    "trust": "corroborating",
+    "title": "Carl/Floor 4 | Fandom Wiki",
+    "url": "https://dungeon-crawler-carl.fandom.com/wiki/Carl/Floor_4"
+  },
+  {
+    "id": "src-fandom-donut-f4",
+    "kind": "wiki",
+    "trust": "corroborating",
+    "title": "Donut/Floor 4 | Fandom Wiki",
+    "url": "https://dungeon-crawler-carl.fandom.com/wiki/Donut/Floor_4"
+  },
+  {
+    "id": "src-fandom-planet-beautiful",
+    "kind": "wiki",
+    "trust": "corroborating",
+    "title": "Planet Beautiful | Fandom Wiki",
+    "url": "https://dungeon-crawler-carl.fandom.com/wiki/Planet_Beautiful"
+  },
+  {
+    "id": "src-fandom-death-challenge",
+    "kind": "wiki",
+    "trust": "corroborating",
+    "title": "Death Challenge | Fandom Wiki",
+    "url": "https://dungeon-crawler-carl.fandom.com/wiki/Death_Challenge"
+  },
+  {
+    "id": "src-fandom-maestro",
+    "kind": "wiki",
+    "trust": "corroborating",
+    "title": "Maestro | Fandom Wiki",
+    "url": "https://dungeon-crawler-carl.fandom.com/wiki/Maestro"
+  },
+  {
+    "id": "src-fandom-grull",
+    "kind": "wiki",
+    "trust": "corroborating",
+    "title": "Grull | Fandom Wiki",
+    "url": "https://dungeon-crawler-carl.fandom.com/wiki/Grull"
+  },
+  {
+    "id": "src-fandom-station-mimic",
+    "kind": "wiki",
+    "trust": "corroborating",
+    "title": "Station Mimic | Fandom Wiki",
+    "url": "https://dungeon-crawler-carl.fandom.com/wiki/Station_Mimic"
+  },
+  {
+    "id": "src-fandom-borant",
+    "kind": "wiki",
+    "trust": "corroborating",
+    "title": "Borant Corporation | Fandom Wiki",
+    "url": "https://dungeon-crawler-carl.fandom.com/wiki/Borant_Corporation"
+  },
+  {
+    "id": "src-fandom-odette-show",
+    "kind": "wiki",
+    "trust": "corroborating",
+    "title": "Dungeon Crawler After Hours with Odette | Fandom Wiki",
+    "url": "https://dungeon-crawler-carl.fandom.com/wiki/Dungeon_Crawler_After_Hours_with_Odette"
+  },
+  {
+    "id": "src-fandom-odette",
+    "kind": "wiki",
+    "trust": "corroborating",
+    "title": "Odette | Fandom Wiki",
+    "url": "https://dungeon-crawler-carl.fandom.com/wiki/Odette"
+  },
+  {
+    "id": "src-fandom-b3-summaries",
+    "kind": "wiki",
+    "trust": "corroborating",
+    "title": "Book 3 Chapter Summaries | Fandom Wiki",
+    "url": "https://dungeon-crawler-carl.fandom.com/wiki/Book_3_Chapter_Summaries"
+  },
+  {
+    "id": "src-abld-quickref",
+    "kind": "editorial",
+    "trust": "corroborating",
+    "title": "Dungeon Crawler Carl Quick Reference Guide | A Book Lover's Digest",
+    "url": "https://www.abookloversdigest.com/post/dungeon-crawler-carl-quick-reference-guide"
+  },
+  {
+    "id": "src-fandom-necklace",
+    "kind": "wiki",
+    "trust": "corroborating",
+    "title": "Enchanted Necklace of Haute Bourgeoisie | Dungeon Crawler Carl Wiki | Fandom",
+    "url": "https://dungeon-crawler-carl.fandom.com/wiki/Enchanted_Necklace_of_Haute_Bourgeoisie"
+  },
+  {
+    "id": "src-fandom-trollskin",
+    "kind": "wiki",
+    "trust": "corroborating",
+    "title": "Enchanted Trollskin Shirt of Pummeling | Dungeon Crawler Carl Wiki | Fandom",
+    "url": "https://dungeon-crawler-carl.fandom.com/wiki/Enchanted_Trollskin_Shirt_of_Pummeling"
+  },
+  {
+    "id": "src-fandom-splatter-skunk",
+    "kind": "wiki",
+    "trust": "corroborating",
+    "title": "Enchanted Toe Ring of the Splatter Skunk | Dungeon Crawler Carl Wiki | Fandom",
+    "url": "https://dungeon-crawler-carl.fandom.com/wiki/Enchanted_Toe_Ring_of_the_Splatter_Skunk"
+  },
+  {
+    "id": "src-fandom-scroll-upgrade",
+    "kind": "wiki",
+    "trust": "corroborating",
+    "title": "Scroll of Upgrade | Dungeon Crawler Carl Wiki | Fandom",
+    "url": "https://dungeon-crawler-carl.fandom.com/wiki/Scroll_of_Upgrade"
+  },
+  {
+    "id": "src-fandom-divine-suffering",
+    "kind": "wiki",
+    "trust": "corroborating",
+    "title": "Enchanted Night Wyrm's Ring of Divine Suffering | Dungeon Crawler Carl Wiki | Fandom",
+    "url": "https://dungeon-crawler-carl.fandom.com/wiki/Enchanted_Night_Wyrm%27s_Ring_of_Divine_Suffering"
+  },
+  {
+    "id": "src-fandom-auto-buckler",
+    "kind": "wiki",
+    "trust": "corroborating",
+    "title": "Enchanted Auto Buckler of the Peach Pit | Dungeon Crawler Carl Wiki | Fandom",
+    "url": "https://dungeon-crawler-carl.fandom.com/wiki/Enchanted_Auto_Buckler_of_the_Peach_Pit"
+  },
+  {
+    "id": "src-fandom-saddle",
+    "kind": "wiki",
+    "trust": "corroborating",
+    "title": "Enchanted Mongoliensis Saddle | Dungeon Crawler Carl Wiki | Fandom",
+    "url": "https://dungeon-crawler-carl.fandom.com/wiki/Enchanted_Mongoliensis_Saddle"
+  },
+  {
+    "id": "src-fandom-mongo",
+    "kind": "wiki",
+    "trust": "corroborating",
+    "title": "Mongo - Dungeon Crawler Carl Wiki",
+    "url": "https://dungeon-crawler-carl.fandom.com/wiki/Mongo"
+  },
+  {
+    "id": "src-fandom-engineers-key",
+    "kind": "wiki",
+    "trust": "corroborating",
+    "title": "Engineer's Key | Dungeon Crawler Carl Wiki | Fandom",
+    "url": "https://dungeon-crawler-carl.fandom.com/wiki/Engineer%27s_Key"
+  },
+  {
+    "id": "src-fandom-pvp-coupon",
+    "kind": "wiki",
+    "trust": "corroborating",
+    "title": "PVP Coupon | Dungeon Crawler Carl Wiki | Fandom",
+    "url": "https://dungeon-crawler-carl.fandom.com/wiki/PVP_Coupon"
+  },
+  {
+    "id": "src-fandom-assassins-box",
+    "kind": "wiki",
+    "trust": "corroborating",
+    "title": "Assassin's Box | Dungeon Crawler Carl Wiki",
+    "url": "https://dungeon-crawler-carl.fandom.com/wiki/Assassin%27s_Box"
+  },
+  {
+    "id": "src-fandom-quest-box",
+    "kind": "wiki",
+    "trust": "corroborating",
+    "title": "Quest Box | Dungeon Crawler Carl Wiki",
+    "url": "https://dungeon-crawler-carl.fandom.com/wiki/Quest_Box"
+  },
+  {
+    "id": "src-fandom-bandit",
+    "kind": "wiki",
+    "trust": "corroborating",
+    "title": "Bandit Achievement | Dungeon Crawler Carl Wiki",
+    "url": "https://dungeon-crawler-carl.fandom.com/wiki/Bandit_Achievement"
+  },
+  {
+    "id": "src-fandom-loot-boxes",
+    "kind": "wiki",
+    "trust": "corroborating",
+    "title": "Loot Boxes | Dungeon Crawler Carl Wiki",
+    "url": "https://dungeon-crawler-carl.fandom.com/wiki/Loot_Boxes"
+  },
+  {
+    "id": "src-fandom-royal-palace",
+    "kind": "wiki",
+    "trust": "corroborating",
+    "title": "Royal Palace of Princess Donut | Dungeon Crawler Carl Wiki",
+    "url": "https://dungeon-crawler-carl.fandom.com/wiki/Royal_Palace_of_Princess_Donut"
+  },
+  {
+    "id": "src-fandom-they-like-me",
+    "kind": "wiki",
+    "trust": "corroborating",
+    "title": "They like me! They really like me! Achievement | Dungeon Crawler Carl Wiki",
+    "url": "https://dungeon-crawler-carl.fandom.com/wiki/They_like_me!_They_really_like_me!_Achievement"
+  },
+  {
+    "id": "src-fandom-martha-stewart",
+    "kind": "wiki",
+    "trust": "corroborating",
+    "title": "Martha Stewart Achievement | Dungeon Crawler Carl Wiki",
+    "url": "https://dungeon-crawler-carl.fandom.com/wiki/Martha_Stewart_Achievement"
+  },
+  {
+    "id": "src-fandom-fourth-floor",
+    "kind": "wiki",
+    "trust": "corroborating",
+    "title": "Fourth Floor | Dungeon Crawler Carl Wiki",
+    "url": "https://dungeon-crawler-carl.fandom.com/wiki/Fourth_Floor"
+  },
+  {
+    "id": "src-fandom-locomotive",
+    "kind": "wiki",
+    "trust": "corroborating",
+    "title": "Locomotive Breath Achievement | Dungeon Crawler Carl Wiki",
+    "url": "https://dungeon-crawler-carl.fandom.com/wiki/Locomotive_Breath_Achievement"
+  },
+  {
+    "id": "src-fandom-three-cheers",
+    "kind": "wiki",
+    "trust": "corroborating",
+    "title": "Three Cheers for Slaughter Achievement | Dungeon Crawler Carl Wiki",
+    "url": "https://dungeon-crawler-carl.fandom.com/wiki/Three_Cheers_for_Slaughter_Achievement"
+  },
+  {
+    "id": "src-fandom-looter-box",
+    "kind": "wiki",
+    "trust": "corroborating",
+    "title": "Looter Box | Dungeon Crawler Carl Wiki",
+    "url": "https://dungeon-crawler-carl.fandom.com/wiki/Looter_Box"
+  },
+  {
+    "id": "src-fandom-indomitable",
+    "kind": "wiki",
+    "trust": "corroborating",
+    "title": "Indomitable Achievement | Dungeon Crawler Carl Wiki",
+    "url": "https://dungeon-crawler-carl.fandom.com/wiki/Indomitable_Achievement"
+  },
+  {
+    "id": "src-fandom-deitys-box",
+    "kind": "wiki",
+    "trust": "corroborating",
+    "title": "Deity's Box | Dungeon Crawler Carl Wiki",
+    "url": "https://dungeon-crawler-carl.fandom.com/wiki/Deity%27s_Box"
+  },
+  {
+    "id": "src-fandom-player-stats",
+    "kind": "wiki",
+    "trust": "corroborating",
+    "title": "Player Stats | Dungeon Crawler Carl Wiki",
+    "url": "https://dungeon-crawler-carl.fandom.com/wiki/Player_Stats"
+  },
+  {
+    "id": "src-fandom-book3-summaries",
+    "kind": "wiki",
+    "trust": "corroborating",
+    "title": "Book 3 Chapter Summaries",
+    "url": "https://dungeon-crawler-carl.fandom.com/wiki/Book_3_Chapter_Summaries"
+  },
+  {
+    "id": "src-fandom-achievement-master",
+    "kind": "wiki",
+    "trust": "corroborating",
+    "title": "Achievement (Master List)",
+    "url": "https://dungeon-crawler-carl.fandom.com/wiki/Achievement"
+  },
+  {
+    "id": "src-fandom-welcome-neighborhood",
+    "kind": "wiki",
+    "trust": "corroborating",
+    "title": "Welcome to the Neighborhood! Achievement",
+    "url": "https://dungeon-crawler-carl.fandom.com/wiki/Welcome_to_the_Neighborhood!_Achievement"
+  },
+  {
+    "id": "src-fandom-royal-court",
+    "kind": "wiki",
+    "trust": "corroborating",
+    "title": "Royal Court of Princess Donut",
+    "url": "https://dungeon-crawler-carl.fandom.com/wiki/Royal_Court_of_Princess_Donut"
+  },
+  {
+    "id": "src-fandom-mongoliensis-saddle",
+    "kind": "wiki",
+    "trust": "corroborating",
+    "title": "Enchanted Mongoliensis Saddle",
+    "url": "https://dungeon-crawler-carl.fandom.com/wiki/Enchanted_Mongoliensis_Saddle"
+  },
+  {
+    "id": "src-fandom-donut-floor4",
+    "kind": "wiki",
+    "trust": "corroborating",
+    "title": "Donut/Floor 4",
+    "url": "https://dungeon-crawler-carl.fandom.com/wiki/Donut/Floor_4"
+  },
+  {
+    "id": "src-fandom-donut",
+    "kind": "wiki",
+    "trust": "corroborating",
+    "title": "Donut",
+    "url": "https://dungeon-crawler-carl.fandom.com/wiki/Donut"
+  },
+  {
+    "id": "src-fandom-blood-sultanate",
+    "kind": "wiki",
+    "trust": "corroborating",
+    "title": "Blood Sultanate",
+    "url": "https://dungeon-crawler-carl.fandom.com/wiki/Blood_Sultanate"
+  },
+  {
+    "id": "src-fandom-kept-a-rollin",
+    "kind": "wiki",
+    "trust": "corroborating",
+    "title": "Kept A Rollin' Achievement",
+    "url": "https://dungeon-crawler-carl.fandom.com/wiki/Kept_A_Rollin%27_Achievement"
+  },
+  {
+    "id": "src-fandom-ring-divine-suffering",
+    "kind": "wiki",
+    "trust": "corroborating",
+    "title": "Enchanted Night Wyrm's Ring of Divine Suffering",
+    "url": "https://dungeon-crawler-carl.fandom.com/wiki/Enchanted_Night_Wyrm%27s_Ring_of_Divine_Suffering"
+  },
+  {
+    "id": "src-fandom-marked-for-death",
+    "kind": "wiki",
+    "trust": "corroborating",
+    "title": "Marked For Death Skill",
+    "url": "https://dungeon-crawler-carl.fandom.com/wiki/Marked_For_Death_Skill"
+  },
+  {
+    "id": "src-fandom-clothing-hoarder",
+    "kind": "wiki",
+    "trust": "corroborating",
+    "title": "Mentally Unstable Clothing Hoarder Achievement",
+    "url": "https://dungeon-crawler-carl.fandom.com/wiki/Mentally_Unstable_Clothing_Hoarder_Achievement"
+  },
+  {
+    "id": "src-fandom-katia-grim",
+    "kind": "wiki",
+    "trust": "corroborating",
+    "title": "Katia Grim",
+    "url": "https://dungeon-crawler-carl.fandom.com/wiki/Katia_Grim"
+  },
+  {
+    "id": "src-fandom-war-gauntlet",
+    "kind": "wiki",
+    "trust": "corroborating",
+    "title": "Enchanted War Gauntlet of the Exalted Grull",
+    "url": "https://dungeon-crawler-carl.fandom.com/wiki/Enchanted_War_Gauntlet_of_the_Exalted_Grull"
+  },
+  {
+    "id": "src-fandom-let-there-be-chaos",
+    "kind": "wiki",
+    "trust": "corroborating",
+    "title": "Let There Be Chaos Achievement",
+    "url": "https://dungeon-crawler-carl.fandom.com/wiki/Let_There_Be_Chaos_Achievement"
+  },
+  {
+    "id": "src-fandom-divine-epiphany",
+    "kind": "wiki",
+    "trust": "corroborating",
+    "title": "Divine Epiphany Achievement",
+    "url": "https://dungeon-crawler-carl.fandom.com/wiki/Divine_Epiphany_Achievement"
+  },
+  {
+    "id": "src-fandom-smushed-for-daddy",
+    "kind": "wiki",
+    "trust": "corroborating",
+    "title": "Smushed for Daddy Achievement",
+    "url": "http://dungeon-crawler-carl.fandom.com/wiki/Smushed_for_Daddy_Achievement"
+  },
+  {
+    "id": "src-fandom-hail-mary",
+    "kind": "wiki",
+    "trust": "corroborating",
+    "title": "Hail Mary Achievement",
+    "url": "https://dungeon-crawler-carl.fandom.com/wiki/Hail_Mary_Achievement"
+  },
+  {
+    "id": "src-fandom-extinction-event",
+    "kind": "wiki",
+    "trust": "corroborating",
+    "title": "Extinction Event Achievement",
+    "url": "https://dungeon-crawler-carl.fandom.com/wiki/Extinction_Event_Achievement"
+  },
+  {
+    "id": "src-fandom-mordecai",
+    "kind": "wiki",
+    "trust": "corroborating",
+    "title": "Mordecai",
+    "url": "https://dungeon-crawler-carl.fandom.com/wiki/Mordecai"
+  },
+  {
+    "id": "src-fandom-book4-summaries",
+    "kind": "wiki",
+    "trust": "corroborating",
+    "title": "Book 4 Chapter Summaries",
+    "url": "https://dungeon-crawler-carl.fandom.com/wiki/Book_4_Chapter_Summaries"
   }
 ]

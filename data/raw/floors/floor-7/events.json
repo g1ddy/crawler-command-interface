@@ -28,6 +28,73 @@
     ]
   },
   {
+    "id": "evt-f7-leaderboard-entry",
+    "type": "LeaderboardPublished",
+    "status": "official",
+    "label": "Floor 7 Entry · Official Top-10 (Partial)",
+    "note": "Book 5 Epilogue Floor 7 entry standings: Princess Donut rises to #1 and Carl holds #3 with a 1,600,000-gold (x4) bounty; remaining slots unstated.",
+    "entries": [
+      {
+        "rank": 1,
+        "crawlerName": "Princess Donut",
+        "crawlerId": "crawler-donut"
+      },
+      {
+        "rank": 3,
+        "crawlerName": "Carl",
+        "crawlerId": "crawler-carl",
+        "bountyGold": 1600000
+      }
+    ],
+    "position": {
+      "floor": 7,
+      "book": 5
+    },
+    "summary": "Floor 7 Entry Official Top-10 Leaderboard places Princess Donut #1 and Carl #3 with a 1,600,000-gold (400,000 x4) bounty.",
+    "evidence": [
+      {
+        "sourceId": "src-s-017",
+        "confidence": "confirmed",
+        "locator": {
+          "book": 5
+        }
+      }
+    ]
+  },
+  {
+    "id": "evt-f7-chat-pod-lockout",
+    "type": "NarrativeEvent",
+    "kind": "other",
+    "position": {
+      "floor": 7,
+      "book": 5
+    },
+    "summary": "Floor 7 Pole Position starting pods disable all HUD chat and spellcasting, resulting in zero HUD messages during Floor 7’s ~10-minute lifespan.",
+    "notificationDelivery": {
+      "delivered": true,
+      "kind": "floor",
+      "severity": "warning",
+      "title": "Floor 7 Pod Lockout",
+      "message": "All HUD chat and spellcasting are disabled inside Floor 7 starting pods."
+    },
+    "evidence": [
+      {
+        "sourceId": "src-fandom-seventh-floor-p355-f7",
+        "confidence": "confirmed",
+        "locator": {
+          "book": 5
+        }
+      },
+      {
+        "sourceId": "src-fandom-pole-position",
+        "confidence": "confirmed",
+        "locator": {
+          "book": 5
+        }
+      }
+    ]
+  },
+  {
     "id": "evt-f7-mordecai-slime",
     "type": "NarrativeEvent",
     "kind": "transformation",
@@ -43,6 +110,110 @@
         "locator": {
           "book": 5,
           "section": "Seventh Floor"
+        }
+      }
+    ]
+  },
+  {
+    "id": "evt-f7-f7-awd-001",
+    "type": "NarrativeEvent",
+    "kind": "other",
+    "position": {
+      "floor": 7,
+      "book": 5
+    },
+    "summary": "Carl receives a Platinum Venison Box upon arriving on Floor 7 while ranked #3 on the Leaderboard.",
+    "evidence": [
+      {
+        "sourceId": "src-fandom-carl-f7-p355-f7",
+        "confidence": "corroborated",
+        "locator": {
+          "book": 5
+        }
+      },
+      {
+        "sourceId": "src-s-017",
+        "confidence": "corroborated",
+        "locator": {
+          "book": 5
+        }
+      }
+    ],
+    "notificationDelivery": {
+      "delivered": true,
+      "kind": "reward",
+      "severity": "success",
+      "title": "Floor 7 Arrival Top-10 Grant"
+    }
+  },
+  {
+    "id": "evt-f7-platinum-venison-box-acquired",
+    "type": "ItemAcquired",
+    "position": {
+      "floor": 7,
+      "book": 5
+    },
+    "causationId": "evt-f7-f7-awd-001",
+    "item": {
+      "instanceId": "inst-f7-platinum-venison-box",
+      "itemId": "item-f7-platinum-venison-box",
+      "quantity": {
+        "known": true,
+        "value": 1
+      }
+    },
+    "summary": "Carl receives a Platinum Venison Box upon arriving on Floor 7 in Prepotente's Pole Position pod.",
+    "evidence": [
+      {
+        "sourceId": "src-fandom-seventh-floor",
+        "locator": {
+          "book": 5,
+          "section": "Epilogue"
+        },
+        "confidence": "confirmed"
+      }
+    ]
+  },
+  {
+    "id": "evt-f7-skill-donut-spit-poison",
+    "type": "SkillGranted",
+    "skillId": "skill-spit-poison",
+    "name": "Spit Poison",
+    "owner": "donut",
+    "category": "combat",
+    "description": "Venomous ranged attack skill granted by Princess Donut’s Floor 7 Viper Queen class selection via Character Actor.",
+    "position": {
+      "floor": 7,
+      "book": 5
+    },
+    "summary": "Princess Donut gains the Spit Poison skill upon selecting the Viper Queen class on Floor 7 before Prepotente collapses the floor.",
+    "notificationDelivery": {
+      "delivered": true,
+      "kind": "skill",
+      "severity": "success",
+      "title": "New Skill: Spit Poison",
+      "message": "Princess Donut unlocked Spit Poison via the Viper Queen class on Floor 7."
+    },
+    "evidence": [
+      {
+        "sourceId": "src-fandom-spit-poison",
+        "confidence": "confirmed",
+        "locator": {
+          "book": 5
+        }
+      },
+      {
+        "sourceId": "src-fandom-donut-floor7",
+        "confidence": "confirmed",
+        "locator": {
+          "book": 5
+        }
+      },
+      {
+        "sourceId": "src-fandom-viper-queen",
+        "confidence": "confirmed",
+        "locator": {
+          "book": 5
         }
       }
     ]
@@ -165,82 +336,6 @@
     ]
   },
   {
-    "id": "evt-f7-skill-donut-spit-poison",
-    "type": "SkillGranted",
-    "skillId": "skill-spit-poison",
-    "name": "Spit Poison",
-    "owner": "donut",
-    "category": "combat",
-    "description": "Venomous ranged attack skill granted by Princess Donut’s Floor 7 Viper Queen class selection via Character Actor.",
-    "position": {
-      "floor": 7,
-      "book": 5
-    },
-    "summary": "Princess Donut gains the Spit Poison skill upon selecting the Viper Queen class on Floor 7 before Prepotente collapses the floor.",
-    "notificationDelivery": {
-      "delivered": true,
-      "kind": "skill",
-      "severity": "success",
-      "title": "New Skill: Spit Poison",
-      "message": "Princess Donut unlocked Spit Poison via the Viper Queen class on Floor 7."
-    },
-    "evidence": [
-      {
-        "sourceId": "src-fandom-spit-poison",
-        "confidence": "confirmed",
-        "locator": {
-          "book": 5
-        }
-      },
-      {
-        "sourceId": "src-fandom-donut-floor7",
-        "confidence": "confirmed",
-        "locator": {
-          "book": 5
-        }
-      },
-      {
-        "sourceId": "src-fandom-viper-queen",
-        "confidence": "confirmed",
-        "locator": {
-          "book": 5
-        }
-      }
-    ]
-  },
-  {
-    "id": "evt-f7-f7-awd-001",
-    "type": "NarrativeEvent",
-    "kind": "other",
-    "position": {
-      "floor": 7,
-      "book": 5
-    },
-    "summary": "Carl receives a Platinum Venison Box upon arriving on Floor 7 while ranked #3 on the Leaderboard.",
-    "evidence": [
-      {
-        "sourceId": "src-fandom-carl-f7-p355-f7",
-        "confidence": "corroborated",
-        "locator": {
-          "book": 5
-        }
-      },
-      {
-        "sourceId": "src-s-017",
-        "confidence": "corroborated",
-        "locator": {
-          "book": 5
-        }
-      }
-    ],
-    "notificationDelivery": {
-      "delivered": true,
-      "kind": "reward",
-      "severity": "success",
-      "title": "Floor 7 Arrival Top-10 Grant"
-    }
-  },
-  {
     "id": "evt-f7-f7-ach-001",
     "type": "AchievementUnlocked",
     "achievementId": "achievement-f7-fuck-this-floor",
@@ -313,14 +408,21 @@
   },
   {
     "id": "evt-f7-f7-ach-003",
-    "type": "NarrativeEvent",
-    "kind": "other",
+    "type": "AchievementUnlocked",
     "position": {
       "floor": 7,
       "book": 5
     },
-    "summary": "Collective Bargaining appears as a Table of Contents entry under Floor 7 on the Achievement wiki page without corroborating details.",
+    "summary": "Carl, Donut, Katia, and all surviving Floor 7 crawlers unlock Collective Bargaining when Prepotente disintegrates the Seventh Floor (confirmed by official Penguin UK preview text).",
     "evidence": [
+      {
+        "sourceId": "src-penguin-uk-sample",
+        "confidence": "confirmed",
+        "locator": {
+          "book": 5,
+          "section": "Epilogue"
+        }
+      },
       {
         "sourceId": "src-s-056",
         "confidence": "candidate",
@@ -335,74 +437,8 @@
           "book": 5
         }
       }
-    ]
-  },
-  {
-    "id": "evt-f7-leaderboard-entry",
-    "type": "LeaderboardPublished",
-    "status": "official",
-    "label": "Floor 7 Entry · Official Top-10 (Partial)",
-    "note": "Book 5 Epilogue Floor 7 entry standings: Princess Donut rises to #1 and Carl holds #3 with a 1,600,000-gold (x4) bounty; remaining slots unstated.",
-    "entries": [
-      {
-        "rank": 1,
-        "crawlerName": "Princess Donut",
-        "crawlerId": "crawler-donut"
-      },
-      {
-        "rank": 3,
-        "crawlerName": "Carl",
-        "crawlerId": "crawler-carl",
-        "bountyGold": 1600000
-      }
     ],
-    "position": {
-      "floor": 7,
-      "book": 5
-    },
-    "summary": "Floor 7 Entry Official Top-10 Leaderboard places Princess Donut #1 and Carl #3 with a 1,600,000-gold (400,000 x4) bounty.",
-    "evidence": [
-      {
-        "sourceId": "src-s-017",
-        "confidence": "confirmed",
-        "locator": {
-          "book": 5
-        }
-      }
-    ]
-  },
-  {
-    "id": "evt-f7-chat-pod-lockout",
-    "type": "NarrativeEvent",
-    "kind": "other",
-    "position": {
-      "floor": 7,
-      "book": 5
-    },
-    "summary": "Floor 7 Pole Position starting pods disable all HUD chat and spellcasting, resulting in zero HUD messages during Floor 7’s ~10-minute lifespan.",
-    "notificationDelivery": {
-      "delivered": true,
-      "kind": "floor",
-      "severity": "warning",
-      "title": "Floor 7 Pod Lockout",
-      "message": "All HUD chat and spellcasting are disabled inside Floor 7 starting pods."
-    },
-    "evidence": [
-      {
-        "sourceId": "src-fandom-seventh-floor-p355-f7",
-        "confidence": "confirmed",
-        "locator": {
-          "book": 5
-        }
-      },
-      {
-        "sourceId": "src-fandom-pole-position",
-        "confidence": "confirmed",
-        "locator": {
-          "book": 5
-        }
-      }
-    ]
+    "achievementId": "achievement-f7-collective-bargaining"
   },
   {
     "id": "evt-f7-collapsed",

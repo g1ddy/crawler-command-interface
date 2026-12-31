@@ -113,7 +113,12 @@ test("#355: Compiled Floors 4-7 project Mongo's level progression, saddle equipm
   assert.equal(mongoLive.deployment, "stored");
   assert.deepEqual(
     mongoLive.equippedItems.map((i) => i.name),
-    ["Enchanted Fang Caps", "Location Collar", "Enchanted Mongoliensis Saddle"],
+    [
+      "Enchanted Fang Caps",
+      "Location Collar",
+      "Enchanted Mongoliensis Saddle",
+      "Enchanted Teeth Caps (+15% Speed, +15% STR)",
+    ],
   );
 });
 

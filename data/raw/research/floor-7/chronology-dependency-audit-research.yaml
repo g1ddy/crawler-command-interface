@@ -1,0 +1,264 @@
+schemaVersion: crawler-research/v1
+storyId: dcc
+floor: 7
+sources:
+  - id: src-fandom-seventh-floor
+    kind: wiki
+    trust: corroborating
+    title: "Seventh Floor"
+    url: https://dungeon-crawler-carl.fandom.com/wiki/Seventh_Floor
+  - id: src-fandom-pole-position
+    kind: wiki
+    trust: corroborating
+    title: "Seventh Floor Pole Position"
+    url: https://dungeon-crawler-carl.fandom.com/wiki/Seventh_Floor_Pole_Position
+  - id: src-fandom-mordecai
+    kind: wiki
+    trust: corroborating
+    title: "Mordecai"
+    url: https://dungeon-crawler-carl.fandom.com/wiki/Mordecai
+  - id: src-crawlers-cookbook-book6
+    kind: fan-compendium
+    trust: candidate
+    title: "Crawler's Cookbook — Book 6 Recap (Mordecai Floor 7 state)"
+    url: https://crawlerscookbook.com/recaps/book-6/
+  - id: src-fandom-viper-queen
+    kind: wiki
+    trust: corroborating
+    title: "Viper Queen Class"
+    url: https://dungeon-crawler-carl.fandom.com/wiki/Viper_Queen_Class
+  - id: src-fandom-spit-poison
+    kind: wiki
+    trust: corroborating
+    title: "Spit Poison Skill"
+    url: https://dungeon-crawler-carl.fandom.com/wiki/Spit_Poison_Skill
+  - id: src-fandom-donut-floor7
+    kind: wiki
+    trust: corroborating
+    title: "Donut/Floor 7"
+    url: https://dungeon-crawler-carl.fandom.com/wiki/Donut/Floor_7
+  - id: src-fandom-royal-court
+    kind: wiki
+    trust: corroborating
+    title: "Royal Court of Princess Donut"
+    url: https://dungeon-crawler-carl.fandom.com/wiki/Royal_Court_of_Princess_Donut
+  - id: src-storiluna-book5-epilogue
+    kind: fan-compendium
+    trust: candidate
+    title: "StoriLuna — Book 5 Epilogue Summary"
+    url: https://www.sparknotesai.com/books/bda1df1a-1a5a-40b1-a906-3993f3022bdb/chapters/5789747f-213a-4761-806f-1cc584b0103b
+  - id: src-fandom-prepotente
+    kind: wiki
+    trust: corroborating
+    title: "Prepotente"
+    url: https://dungeon-crawler-carl.fandom.com/wiki/Prepotente
+  - id: src-fandom-achievement-master
+    kind: wiki
+    trust: corroborating
+    title: "Achievement (Master List)"
+    url: https://dungeon-crawler-carl.fandom.com/wiki/Achievement
+  - id: src-penguin-uk-sample
+    kind: official-preview
+    trust: primary
+    title: "Penguin UK Official Book Sample (9780241829899)"
+    url: https://cdn.penguin.co.uk/dam-assets/books/9780241829899/9780241829899-sample.pdf
+  - id: src-chapter-summaries-book6
+    kind: fan-compendium
+    trust: candidate
+    title: "Chapter Summaries — Book 6 Overview (Entrant Count)"
+    url: https://chapter-summaries.com/books/the-eye-of-the-bedlam-bride/
+claims:
+  - id: F7-SEQ-001
+    domain: floor-system
+    kind: event
+    claim:
+      summary: "Step 1-3: Carl, Donut (Rank #1), and Prepotente arrive in the lowest stacked glass Pole Position pod while Mordecai shifts into a Slime off-screen."
+      detail: "concept: sequence-order | subject: Floor 7 Pole Position arrival, debuff volley, and Mordecai Slime shift | owner: party | before: Pole Position Chamber arrival and debuff volley | after: Donut Viper Queen class selection | triggeredBy: floor-rule:Floor 7 entry with Pole Position boon | book: 5 | chapter: unstated | delivery: delivered-hud-notice | kind: floor | severity: info | Verbatim prompt attested: \"Entering Pole Position Chamber.\" Mordecai's concurrent armless Slime form occurs off-screen; Carl's specific Rank #3 / Platinum Venison Box is unverified in accessible Floor 7 sources."
+    evidence:
+      - sourceId: src-fandom-seventh-floor
+        locator:
+          book: 5
+          section: Epilogue
+        relationship: supports
+        confidence: confirmed
+      - sourceId: src-fandom-pole-position
+        locator:
+          book: 5
+          section: Epilogue
+        relationship: supports
+        confidence: confirmed
+      - sourceId: src-fandom-mordecai
+        locator:
+          book: 5
+          section: Epilogue
+        relationship: supports
+        confidence: confirmed
+      - sourceId: src-crawlers-cookbook-book6
+        locator:
+          book: 5
+          section: Epilogue
+        relationship: corroborates
+        confidence: confirmed
+  - id: F7-SEQ-002
+    domain: skills
+    kind: event
+    claim:
+      summary: "Step 4: Princess Donut hastily selects the Viper Queen class on Floor 7 arrival, unlocking Spit Poison before Prepotente leaves the party."
+      detail: "concept: sequence-order | subject: Donut Viper Queen class selection and Spit Poison unlock | owner: donut | before: Pole Position debuff resolution | after: Prepotente leaving The Royal Court | triggeredBy: floor-rule:loss of Floor 6 Legendary Diva specialty on Floor 7 start | book: 5 | chapter: unstated | delivery: non-carl-recipient | Selected via Character Actor without reading description, lowering Donut's health/CON."
+    evidence:
+      - sourceId: src-fandom-viper-queen
+        locator:
+          book: 5
+          section: Epilogue
+        relationship: supports
+        confidence: confirmed
+      - sourceId: src-fandom-spit-poison
+        locator:
+          book: 5
+          section: Epilogue
+        relationship: supports
+        confidence: confirmed
+      - sourceId: src-fandom-donut-floor7
+        locator:
+          book: 5
+          section: Epilogue
+        relationship: supports
+        confidence: confirmed
+    dependencies:
+      - F7-SEQ-001
+  - id: F7-SEQ-003
+    domain: party
+    kind: event
+    claim:
+      summary: "Step 5-6: Prepotente inspects the rear glass wall, voluntarily leaves The Royal Court (reverting Party Leadership to Donut), and receives the Apothecary rod and hammer."
+      detail: "concept: sequence-order | subject: Prepotente party departure and leadership reversion | owner: prepotente | before: Donut Viper Queen selection | after: Chemical softening and Cascadia rules broadcast | triggeredBy: party:Prepotente voluntarily exiting The Royal Court | book: 5 | chapter: unstated | delivery: timeline-event-only-unestablished | Closes Prepotente's brief Royal Court membership window (Book 5 Ch. 77 through Book 5 Epilogue)."
+    evidence:
+      - sourceId: src-fandom-seventh-floor
+        locator:
+          book: 5
+          section: Epilogue
+        relationship: supports
+        confidence: confirmed
+      - sourceId: src-fandom-donut-floor7
+        locator:
+          book: 5
+          section: Epilogue
+        relationship: supports
+        confidence: confirmed
+      - sourceId: src-fandom-royal-court
+        locator:
+          book: 5
+          section: Epilogue
+        relationship: corroborates
+        confidence: confirmed
+    dependencies:
+      - F7-SEQ-002
+    unknowns:
+      - notification_delivery_unestablished
+  - id: F7-SEQ-004
+    domain: broadcast
+    kind: event
+    claim:
+      summary: "Step 7-11: Prepotente softens the glass wall, inserts the Enchanted Stick of Cascadia's Screams during Cascadia's accelerated rules broadcast, and strikes it with the Enchanted Hammer of Fast Forward."
+      detail: "concept: sequence-order | subject: Cascadia rules broadcast and Prince Rupert's drop exploit execution | owner: prepotente | before: Prepotente leaving party and softening glass | after: Floor 7 disintegration and floor-wide achievements | triggeredBy: item:Enchanted Stick of Cascadia's Screams and Enchanted Hammer of Fast Forward | book: 5 | chapter: unstated | delivery: viewer-broadcast | Cascadia trails off mid-announcement pleading with Prepotente to stop before his single strike shatters the floor."
+    evidence:
+      - sourceId: src-fandom-seventh-floor
+        locator:
+          book: 5
+          section: Epilogue
+        relationship: supports
+        confidence: confirmed
+      - sourceId: src-storiluna-book5-epilogue
+        locator:
+          book: 5
+          section: Epilogue
+        relationship: corroborates
+        confidence: confirmed
+      - sourceId: src-fandom-prepotente
+        locator:
+          book: 5
+          section: Epilogue
+        relationship: corroborates
+        confidence: confirmed
+    dependencies:
+      - F7-SEQ-003
+  - id: F7-DEP-001
+    domain: achievement
+    kind: event
+    claim:
+      summary: "Step 12: Prepotente's Prince Rupert's drop strike disintegrates Floor 7 in ~10 minutes, simultaneously triggering Fuck This Floor, Pacifist, and Collective Bargaining for all surviving crawlers."
+      detail: "concept: causal-dependency | subject: Floor 7 collapse to floor-wide achievement cluster | owner: all-crawlers | prerequisite: Prepotente shattering Floor 7 via Prince Rupert's drop exploit | dependent: Fuck This Floor, Pacifist, and Collective Bargaining unlocked simultaneously | triggeredBy: action:Prepotente destroying Floor 7 | book: 5 | chapter: unstated | delivery: delivered-hud-notice | kind: achievement | severity: success | Pacifist verbatim tail: \"...Nobody likes you. Reward: You've received a Gold Pacifist Box.\" Collective Bargaining verbatim: \"New Achievement! Collective Bargaining! More than 1,000 crawlers have received the exact...\" Fuck This Floor grants Platinum \"Here's Some Good Shit Because You're Gonna Need It\" Box."
+    evidence:
+      - sourceId: src-fandom-seventh-floor
+        locator:
+          book: 5
+          section: Epilogue
+        relationship: supports
+        confidence: confirmed
+      - sourceId: src-fandom-achievement-master
+        locator:
+          book: 5
+          section: Epilogue
+        relationship: supports
+        confidence: confirmed
+      - sourceId: src-penguin-uk-sample
+        locator:
+          book: 5
+          section: Epilogue
+        relationship: supports
+        confidence: confirmed
+    dependencies:
+      - F7-SEQ-004
+    unknowns:
+      - verbatim_notice_text_unrecorded
+  - id: F7-BND-001
+    domain: floor-system
+    kind: event
+    claim:
+      summary: "Step 13 (Audit Cap): All 38,532 surviving crawlers drop directly through central exit portals into the Floor 8 transit chamber, terminating the Floors 4-7 audit."
+      detail: "concept: floor-boundary-clarification | subject: Floor 7 collapse to Floor 8 transit drop (upper cap) | owner: all-crawlers | earnedFloor: 7 | resolvedFloor: 8 | triggeredBy: floor-rule:Floor 7 disintegration | book: 5 | chapter: unstated | delivery: timeline-event-only-unestablished | Strict upper cap enforced; no Floor 8+ starting selections, deferred Floor 6/7 box openings, or Book 6+ outcomes are admitted."
+    evidence:
+      - sourceId: src-fandom-seventh-floor
+        locator:
+          book: 5
+          section: Epilogue
+        relationship: supports
+        confidence: confirmed
+      - sourceId: src-chapter-summaries-book6
+        locator:
+          book: 5
+          section: Epilogue
+        relationship: corroborates
+        confidence: corroborated
+    dependencies:
+      - F7-DEP-001
+    unknowns:
+      - notification_delivery_unestablished
+  - id: F7-CON-001
+    domain: achievement
+    kind: observation
+    claim:
+      summary: "Collective Bargaining is a verified Floor 7 canon achievement confirmed by official Penguin UK preview text, not a wiki TOC artifact."
+      detail: "concept: contradiction-resolution | subject: Collective Bargaining Floor 7 canon verification | owner: all-crawlers | triggeredBy: floor-rule:>1,000 crawlers receiving identical reward boxes simultaneously | book: 5 | chapter: unstated | delivery: delivered-hud-notice | kind: achievement | severity: info | Official Penguin UK preview prints \"New Achievement! Collective Bargaining! More than 1,000 crawlers have received the exact...\" directly after Pacifist; omission on Seventh_Floor wiki page is an incomplete table."
+    evidence:
+      - sourceId: src-penguin-uk-sample
+        locator:
+          book: 5
+          section: Epilogue
+        relationship: supports
+        confidence: confirmed
+      - sourceId: src-fandom-achievement-master
+        locator:
+          book: 5
+          section: Epilogue
+        relationship: corroborates
+        confidence: confirmed
+      - sourceId: src-fandom-seventh-floor
+        locator:
+          book: 5
+          section: Epilogue
+        relationship: contradicts
+        confidence: confirmed
+        note: "Lists only Fuck This Floor and Pacifist under Floor 7 achievements, omitting Collective Bargaining."
+    dependencies:
+      - F7-DEP-001

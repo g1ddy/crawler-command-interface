@@ -1,0 +1,578 @@
+schemaVersion: crawler-research/v1
+storyId: dcc
+floor: 4
+sources:
+  - id: src-fandom-book3-summaries
+    kind: wiki
+    trust: corroborating
+    title: "Book 3 Chapter Summaries"
+    url: https://dungeon-crawler-carl.fandom.com/wiki/Book_3_Chapter_Summaries
+  - id: src-fandom-achievement-master
+    kind: wiki
+    trust: corroborating
+    title: "Achievement (Master List)"
+    url: https://dungeon-crawler-carl.fandom.com/wiki/Achievement
+  - id: src-fandom-fourth-floor
+    kind: wiki
+    trust: corroborating
+    title: "Fourth Floor"
+    url: https://dungeon-crawler-carl.fandom.com/wiki/Fourth_Floor
+  - id: src-fandom-welcome-neighborhood
+    kind: wiki
+    trust: corroborating
+    title: "Welcome to the Neighborhood! Achievement"
+    url: https://dungeon-crawler-carl.fandom.com/wiki/Welcome_to_the_Neighborhood!_Achievement
+  - id: src-fandom-royal-palace
+    kind: wiki
+    trust: corroborating
+    title: "Royal Palace of Princess Donut"
+    url: https://dungeon-crawler-carl.fandom.com/wiki/Royal_Palace_of_Princess_Donut
+  - id: src-fandom-royal-court
+    kind: wiki
+    trust: corroborating
+    title: "Royal Court of Princess Donut"
+    url: https://dungeon-crawler-carl.fandom.com/wiki/Royal_Court_of_Princess_Donut
+  - id: src-fandom-mongo
+    kind: wiki
+    trust: corroborating
+    title: "Mongo"
+    url: https://dungeon-crawler-carl.fandom.com/wiki/Mongo
+  - id: src-fandom-mongoliensis-saddle
+    kind: wiki
+    trust: corroborating
+    title: "Enchanted Mongoliensis Saddle"
+    url: https://dungeon-crawler-carl.fandom.com/wiki/Enchanted_Mongoliensis_Saddle
+  - id: src-fandom-donut-floor4
+    kind: wiki
+    trust: corroborating
+    title: "Donut/Floor 4"
+    url: https://dungeon-crawler-carl.fandom.com/wiki/Donut/Floor_4
+  - id: src-fandom-donut
+    kind: wiki
+    trust: corroborating
+    title: "Donut"
+    url: https://dungeon-crawler-carl.fandom.com/wiki/Donut
+  - id: src-fandom-blood-sultanate
+    kind: wiki
+    trust: corroborating
+    title: "Blood Sultanate"
+    url: https://dungeon-crawler-carl.fandom.com/wiki/Blood_Sultanate
+  - id: src-fandom-kept-a-rollin
+    kind: wiki
+    trust: corroborating
+    title: "Kept A Rollin' Achievement"
+    url: https://dungeon-crawler-carl.fandom.com/wiki/Kept_A_Rollin%27_Achievement
+  - id: src-fandom-ring-divine-suffering
+    kind: wiki
+    trust: corroborating
+    title: "Enchanted Night Wyrm's Ring of Divine Suffering"
+    url: https://dungeon-crawler-carl.fandom.com/wiki/Enchanted_Night_Wyrm%27s_Ring_of_Divine_Suffering
+  - id: src-fandom-marked-for-death
+    kind: wiki
+    trust: corroborating
+    title: "Marked For Death Skill"
+    url: https://dungeon-crawler-carl.fandom.com/wiki/Marked_For_Death_Skill
+  - id: src-fandom-clothing-hoarder
+    kind: wiki
+    trust: corroborating
+    title: "Mentally Unstable Clothing Hoarder Achievement"
+    url: https://dungeon-crawler-carl.fandom.com/wiki/Mentally_Unstable_Clothing_Hoarder_Achievement
+  - id: src-fandom-katia-grim
+    kind: wiki
+    trust: corroborating
+    title: "Katia Grim"
+    url: https://dungeon-crawler-carl.fandom.com/wiki/Katia_Grim
+  - id: src-fandom-grull
+    kind: wiki
+    trust: corroborating
+    title: "Grull"
+    url: https://dungeon-crawler-carl.fandom.com/wiki/Grull
+  - id: src-fandom-war-gauntlet
+    kind: wiki
+    trust: corroborating
+    title: "Enchanted War Gauntlet of the Exalted Grull"
+    url: https://dungeon-crawler-carl.fandom.com/wiki/Enchanted_War_Gauntlet_of_the_Exalted_Grull
+  - id: src-fandom-let-there-be-chaos
+    kind: wiki
+    trust: corroborating
+    title: "Let There Be Chaos Achievement"
+    url: https://dungeon-crawler-carl.fandom.com/wiki/Let_There_Be_Chaos_Achievement
+  - id: src-fandom-divine-epiphany
+    kind: wiki
+    trust: corroborating
+    title: "Divine Epiphany Achievement"
+    url: https://dungeon-crawler-carl.fandom.com/wiki/Divine_Epiphany_Achievement
+  - id: src-fandom-indomitable
+    kind: wiki
+    trust: corroborating
+    title: "Indomitable Achievement"
+    url: https://dungeon-crawler-carl.fandom.com/wiki/Indomitable_Achievement
+  - id: src-fandom-smushed-for-daddy
+    kind: wiki
+    trust: corroborating
+    title: "Smushed for Daddy Achievement"
+    url: http://dungeon-crawler-carl.fandom.com/wiki/Smushed_for_Daddy_Achievement
+  - id: src-fandom-hail-mary
+    kind: wiki
+    trust: corroborating
+    title: "Hail Mary Achievement"
+    url: https://dungeon-crawler-carl.fandom.com/wiki/Hail_Mary_Achievement
+  - id: src-fandom-extinction-event
+    kind: wiki
+    trust: corroborating
+    title: "Extinction Event Achievement"
+    url: https://dungeon-crawler-carl.fandom.com/wiki/Extinction_Event_Achievement
+  - id: src-fandom-mordecai
+    kind: wiki
+    trust: corroborating
+    title: "Mordecai"
+    url: https://dungeon-crawler-carl.fandom.com/wiki/Mordecai
+  - id: src-fandom-book4-summaries
+    kind: wiki
+    trust: corroborating
+    title: "Book 4 Chapter Summaries"
+    url: https://dungeon-crawler-carl.fandom.com/wiki/Book_4_Chapter_Summaries
+claims:
+  - id: F4-ANC-001
+    domain: achievement
+    kind: event
+    claim:
+      summary: "Welcome to the Neighborhood! and the merge of three Level-3 personal spaces into the Level-5 Royal Palace occur in Book 3: Chapter 2."
+      detail: "concept: chapter-anchor | subject: Welcome to the Neighborhood! achievement and Level-5 Royal Palace merge | owner: party | triggeredBy: action:purchasing and conjoining three Level-3 personal spaces for 10,000 gold | book: 3 | chapter: 2 | delivery: delivered-hud-notice | kind: achievement | severity: info | Verbatim notice text: \"You have bought a home!... Reward: You're a homeowner now. That is the reward.\""
+    evidence:
+      - sourceId: src-fandom-book3-summaries
+        locator:
+          book: 3
+          chapter: 2
+        relationship: supports
+        confidence: confirmed
+      - sourceId: src-fandom-welcome-neighborhood
+        locator:
+          book: 3
+          chapter: 2
+        relationship: supports
+        confidence: confirmed
+      - sourceId: src-fandom-royal-palace
+        locator:
+          book: 3
+        relationship: corroborates
+        confidence: confirmed
+  - id: F4-ANC-002
+    domain: pet
+    kind: event
+    claim:
+      summary: "Mongo reaches Level 14 during the Red Cornets fight, bounded to Book 3: Chapter 6."
+      detail: "concept: chapter-anchor | subject: Mongo Level 14 milestone | owner: other:mongo | triggeredBy: kill:Red Cornets | book: 3 | chapter: unstated | delivery: non-carl-recipient | Exact chapter unstated on Mongo wiki page; narrative bound is Book 3 Chapter 6 (Station 116 Red Cornets fight)."
+    evidence:
+      - sourceId: src-fandom-mongo
+        locator:
+          book: 3
+        relationship: supports
+        confidence: corroborated
+      - sourceId: src-fandom-book3-summaries
+        locator:
+          book: 3
+          chapter: 6
+        relationship: context
+        confidence: corroborated
+    unknowns:
+      - chapter_unstated
+  - id: F4-ANC-003
+    domain: equipment
+    kind: event
+    claim:
+      summary: "Princess Donut acquires the Enchanted Mongoliensis Saddle from a Platinum Fan Box and affixes it to Mongo in Book 3: Chapter 7."
+      detail: "concept: chapter-anchor | subject: Enchanted Mongoliensis Saddle acquisition and affixing | owner: donut | triggeredBy: item:Platinum Fan Box | book: 3 | chapter: 7 | delivery: non-carl-recipient | Coincides with Mongo reaching full pony size at Level 15 in Chapter 7; Donut rides Mongo in Chapter 10."
+    evidence:
+      - sourceId: src-fandom-book3-summaries
+        locator:
+          book: 3
+          chapter: 7
+        relationship: supports
+        confidence: confirmed
+      - sourceId: src-fandom-mongoliensis-saddle
+        locator:
+          book: 3
+        relationship: supports
+        confidence: confirmed
+      - sourceId: src-fandom-donut-floor4
+        locator:
+          book: 3
+        relationship: corroborates
+        confidence: confirmed
+  - id: F4-ANC-004
+    domain: crawler
+    kind: observation
+    claim:
+      summary: "Princess Donut's Blood Sultanate royal status is confirmed on Floor 4 in Book 3: Chapter 12 via Princess D'nadia's sponsorship gift."
+      detail: "concept: chapter-anchor | subject: Princess Donut Blood Sultanate status confirmation | owner: donut | triggeredBy: other:sponsorship gift from Princess D'nadia | book: 3 | chapter: 12 | delivery: non-carl-recipient | Sponsorship gift addresses Donut as \"Princess Donut of the Blood Sultanate\" despite the physical Crown crumbling at Floor 3's end."
+    evidence:
+      - sourceId: src-fandom-book3-summaries
+        locator:
+          book: 3
+          chapter: 12
+        relationship: supports
+        confidence: confirmed
+      - sourceId: src-fandom-blood-sultanate
+        locator:
+          book: 3
+        relationship: corroborates
+        confidence: confirmed
+  - id: F4-ANC-005
+    domain: achievement
+    kind: event
+    claim:
+      summary: "Carl unlocks Kept A Rollin' in Book 3: Chapter 14 by taking control of the Nightmare Express."
+      detail: "concept: chapter-anchor | subject: Kept A Rollin' achievement | owner: carl | triggeredBy: action:driving the Nightmare Express with Fire Brandy | book: 3 | chapter: 14 | delivery: delivered-hud-notice | kind: achievement | severity: info | Reward attested as \"Driving a Train\"."
+    evidence:
+      - sourceId: src-fandom-book3-summaries
+        locator:
+          book: 3
+          chapter: 14
+        relationship: supports
+        confidence: confirmed
+      - sourceId: src-fandom-kept-a-rollin
+        locator:
+          book: 3
+        relationship: supports
+        confidence: confirmed
+    unknowns:
+      - verbatim_notice_text_unrecorded
+  - id: F4-ANC-006
+    domain: equipment
+    kind: event
+    claim:
+      summary: "Frank Q gives Carl the Enchanted Night Wyrm's Ring of Divine Suffering at the Desperado Club in Book 3: Chapter 19."
+      detail: "concept: chapter-anchor | subject: Enchanted Night Wyrm's Ring of Divine Suffering acquisition | owner: carl | triggeredBy: item:Ring of Divine Suffering gifted by Frank Q | book: 3 | chapter: 19 | delivery: delivered-hud-notice | kind: skill | severity: warning | Equipping the ring confers +5% to all stats and unlocks Marked for Death; notice warning: \"Marked for Death... Warning. Once a mark is set, you may no longer heal...\"."
+    evidence:
+      - sourceId: src-fandom-book3-summaries
+        locator:
+          book: 3
+          chapter: 19
+        relationship: supports
+        confidence: confirmed
+      - sourceId: src-fandom-ring-divine-suffering
+        locator:
+          book: 3
+        relationship: supports
+        confidence: confirmed
+      - sourceId: src-fandom-marked-for-death
+        locator:
+          book: 3
+        relationship: corroborates
+        confidence: corroborated
+  - id: F4-ANC-007
+    domain: achievement
+    kind: event
+    claim:
+      summary: "Carl unlocks Mentally Unstable Clothing Hoarder in Book 3: Chapter 25 after collecting over 700 conductor's hats."
+      detail: "concept: chapter-anchor | subject: Mentally Unstable Clothing Hoarder achievement | owner: carl | triggeredBy: action:hoarding over 500 stackable conductor's hats | book: 3 | chapter: 25 | delivery: delivered-hud-notice | kind: achievement | severity: info | Verbatim notice text: \"You have over 500 of the exact same, stackable clothing item in your inventory... Reward: We don't reward this sort of behavior. It's weird.\""
+    evidence:
+      - sourceId: src-fandom-book3-summaries
+        locator:
+          book: 3
+          chapter: 25
+        relationship: supports
+        confidence: confirmed
+      - sourceId: src-fandom-clothing-hoarder
+        locator:
+          book: 3
+          chapter: 25
+        relationship: supports
+        confidence: confirmed
+  - id: F4-ANC-008
+    domain: pet
+    kind: event
+    claim:
+      summary: "Mongo reaches Level 23 and Level 26 on Floor 4 without cited chapters, bounded between Book 3 Chapters 8 and 33."
+      detail: "concept: chapter-anchor | subject: Mongo Level 23 and Level 26 milestones | owner: other:mongo | triggeredBy: kill:octopus monsters (Level 26) | book: 3 | chapter: unstated | delivery: non-carl-recipient | Level 23 is bounded to Ch. 8-33 (post-Lv. 15, pre-Lv. 26); Level 26 is bounded to late Ch. 25-33 (pre-Ch. 34 descent)."
+    evidence:
+      - sourceId: src-fandom-mongo
+        locator:
+          book: 3
+        relationship: supports
+        confidence: candidate
+    unknowns:
+      - chapter_unstated
+  - id: F4-ANC-009
+    domain: skills
+    kind: event
+    claim:
+      summary: "Princess Donut develops Queasy Resistance on Floor 4 without an exact chapter citation."
+      detail: "concept: chapter-anchor | subject: Donut Queasy Resistance | owner: donut | triggeredBy: unstated | book: 3 | chapter: unstated | delivery: non-carl-recipient | Bounded to Book 3 Chapters 1-34; Donut wiki page records only \"(from floor 4)\"."
+    evidence:
+      - sourceId: src-fandom-donut
+        locator:
+          book: 3
+        relationship: supports
+        confidence: corroborated
+    unknowns:
+      - chapter_unstated
+  - id: F4-ANC-010
+    domain: broadcast
+    kind: event
+    claim:
+      summary: "Episode 21's late-floor Top-10 Leaderboard reshuffle is bounded between Book 3 Chapter 25 and Book 4 Chapter 1."
+      detail: "concept: chapter-anchor | subject: Episode 21 late-floor Top-10 Leaderboard reshuffle | owner: all-crawlers | triggeredBy: broadcast:recap episode | book: 3 | chapter: unstated | delivery: viewer-broadcast | No accessible online source cites an exact chapter for Episode 21."
+    evidence:
+      - sourceId: src-fandom-book3-summaries
+        locator:
+          book: 3
+          chapter: 25
+        relationship: context
+        confidence: candidate
+      - sourceId: src-fandom-katia-grim
+        locator:
+          book: 3
+        relationship: corroborates
+        confidence: candidate
+    unknowns:
+      - chapter_unstated
+  - id: F4-ANC-011
+    domain: achievement
+    kind: event
+    claim:
+      summary: "Carl earns Let There Be Chaos and Divine Epiphany in Book 3: Chapters 32-33 when War God Grull is involuntarily summoned in Trainyard E."
+      detail: "concept: chapter-anchor | subject: Let There Be Chaos and Divine Epiphany achievements | owner: carl | triggeredBy: item:War Gauntlet of the Exalted Grull summoning Grull | book: 3 | chapter: 33 | delivery: delivered-hud-notice | kind: achievement | severity: warning | Let There Be Chaos verbatim: \"New Achievement! Let There Be Chaos. You have successfully summoned a god into the dungeon... Reward: It might've been a bad idea, but it's sure going to be entertaining.\" Divine Epiphany verbatim: \"New Achievement! Divine Epiphany. You have seen a deity... Reward: You now have the option to worship the god Grull. Admin Note: There is a new tab now available in your interface.\""
+    evidence:
+      - sourceId: src-fandom-book3-summaries
+        locator:
+          book: 3
+          chapter: 33
+        relationship: supports
+        confidence: confirmed
+      - sourceId: src-fandom-grull
+        locator:
+          book: 3
+          chapter: 32
+        relationship: corroborates
+        confidence: confirmed
+      - sourceId: src-fandom-let-there-be-chaos
+        locator:
+          book: 3
+        relationship: supports
+        confidence: confirmed
+      - sourceId: src-fandom-divine-epiphany
+        locator:
+          book: 3
+        relationship: supports
+        confidence: confirmed
+  - id: F4-ANC-012
+    domain: achievement
+    kind: event
+    claim:
+      summary: "Carl earns Indomitable and Smushed for Daddy in Book 3: Chapter 33 after surviving Grull's physical attack and stomp."
+      detail: "concept: chapter-anchor | subject: Indomitable and Smushed for Daddy achievements | owner: carl | triggeredBy: deity:Grull physical attack and stomp | book: 3 | chapter: 33 | delivery: delivered-hud-notice | kind: achievement | severity: success | Indomitable verbatim: \"New Achievement! Indomitable. You have been physically attacked by a deity, and you survived... Reward: You have received a Legendary Deity's Box.\" Smushed for Daddy verbatim: \"New Achievement! Smushed for Daddy. You have been stepped upon by a deity. You have survived the encounter... Reward: You have received a Platinum Spicy Box.\""
+    evidence:
+      - sourceId: src-fandom-book3-summaries
+        locator:
+          book: 3
+          chapter: 33
+        relationship: supports
+        confidence: confirmed
+      - sourceId: src-fandom-indomitable
+        locator:
+          book: 3
+        relationship: supports
+        confidence: confirmed
+      - sourceId: src-fandom-smushed-for-daddy
+        locator:
+          book: 3
+        relationship: supports
+        confidence: confirmed
+  - id: F4-ANC-013
+    domain: achievement
+    kind: event
+    claim:
+      summary: "Carl earns Hail Mary and Extinction Event during the Nightmare Express final run, bounded to Book 3 Chapters 33-34."
+      detail: "concept: chapter-anchor | subject: Hail Mary and Extinction Event achievements | owner: carl | triggeredBy: kill:Nightmare Express attack killing >100 targets >100 km away and all Wall Monitors | book: 3 | chapter: unstated | delivery: delivered-hud-notice | kind: achievement | severity: success | Hail Mary verbatim: \"New Achievement! Hail Mary! You have initiated an attack that has caused more than 100 casualties more than 100 kilometers from your current position... Reward: You've received a Gold Sniper's Box.\" Extinction Event verbatim: \"New Achievement! Extinction Event. You have, with a single attack, killed every last member of a non-unique species on a dungeon's floor... Species killed: Wall Monitor. Reward: You have received a Platinum Asshole's Box!\""
+    evidence:
+      - sourceId: src-fandom-book3-summaries
+        locator:
+          book: 3
+          chapter: 34
+        relationship: context
+        confidence: corroborated
+      - sourceId: src-fandom-fourth-floor
+        locator:
+          book: 3
+        relationship: supports
+        confidence: confirmed
+      - sourceId: src-fandom-hail-mary
+        locator:
+          book: 3
+        relationship: supports
+        confidence: confirmed
+      - sourceId: src-fandom-extinction-event
+        locator:
+          book: 3
+        relationship: supports
+        confidence: confirmed
+    unknowns:
+      - chapter_unstated
+  - id: F4-DEP-001
+    domain: skills
+    kind: event
+    claim:
+      summary: "Equipping the Ring of Divine Suffering in Book 3: Chapter 19 causally grants Carl the Marked for Death skill, though he removes it late on Floor 4 without activating it."
+      detail: "concept: causal-dependency | subject: Ring of Divine Suffering to Marked for Death skill grant | owner: carl | prerequisite: Enchanted Night Wyrm's Ring of Divine Suffering acquired and equipped (Ch. 19) | dependent: Marked for Death skill unlocked | triggeredBy: item:Ring of Divine Suffering equipped | book: 3 | chapter: 19 | delivery: delivered-hud-notice | kind: skill | severity: warning | Carl removes the ring late on Floor 4 after Mordecai warns that ring bearers become priority Hunter targets on Floor 6; first activation awaits Book 5 Chapter 5."
+    evidence:
+      - sourceId: src-fandom-ring-divine-suffering
+        locator:
+          book: 3
+        relationship: supports
+        confidence: confirmed
+      - sourceId: src-fandom-marked-for-death
+        locator:
+          book: 3
+        relationship: supports
+        confidence: corroborated
+      - sourceId: src-fandom-mordecai
+        locator:
+          book: 3
+        relationship: corroborates
+        confidence: corroborated
+    dependencies:
+      - F4-ANC-006
+  - id: F4-DEP-002
+    domain: pet
+    kind: event
+    claim:
+      summary: "Acquiring the Enchanted Mongoliensis Saddle in Book 3: Chapter 7 precedes affixing it to Mongo in Chapter 7 and Donut riding him in Chapter 10."
+      detail: "concept: causal-dependency | subject: Enchanted Mongoliensis Saddle acquisition to Mongo mount bonuses | owner: donut | prerequisite: Enchanted Mongoliensis Saddle drawn from Platinum Fan Box (Ch. 7) | dependent: Saddle affixed to Mongo (Ch. 7) and ridden (Ch. 10) | triggeredBy: item:Enchanted Mongoliensis Saddle | book: 3 | chapter: 7 | delivery: non-carl-recipient | Grants Donut +15% offensive spell damage and Anti-Piercing Resistance, and Mongo +20% Constitution and +20% melee damage while mounted."
+    evidence:
+      - sourceId: src-fandom-book3-summaries
+        locator:
+          book: 3
+          chapter: 7
+        relationship: supports
+        confidence: confirmed
+      - sourceId: src-fandom-book3-summaries
+        locator:
+          book: 3
+          chapter: 10
+        relationship: supports
+        confidence: confirmed
+      - sourceId: src-fandom-mongoliensis-saddle
+        locator:
+          book: 3
+        relationship: supports
+        confidence: confirmed
+    dependencies:
+      - F4-ANC-003
+  - id: F4-DEP-003
+    domain: achievement
+    kind: event
+    claim:
+      summary: "Carl's Enchanted War Gauntlet of the Exalted Grull triggers Grull's summoning in Trainyard E, strictly preceding the four Grull climax achievements."
+      detail: "concept: causal-dependency | subject: War Gauntlet summoning Grull to climax achievement cluster | owner: carl | prerequisite: Enchanted War Gauntlet of the Exalted Grull striking Grull adherent | dependent: Let There Be Chaos, Divine Epiphany, Indomitable, and Smushed for Daddy | triggeredBy: item:Enchanted War Gauntlet of the Exalted Grull | book: 3 | chapter: 33 | delivery: timeline-event-only-unestablished | Cumulative summoning chance was demonstrated against Gore-Gore in Chapter 11 before triggering Grull in Chapters 32-33."
+    evidence:
+      - sourceId: src-fandom-war-gauntlet
+        locator:
+          book: 3
+        relationship: supports
+        confidence: confirmed
+      - sourceId: src-fandom-grull
+        locator:
+          book: 3
+          chapter: 32
+        relationship: corroborates
+        confidence: confirmed
+      - sourceId: src-fandom-book3-summaries
+        locator:
+          book: 3
+          chapter: 33
+        relationship: supports
+        confidence: confirmed
+    dependencies:
+      - F4-ANC-011
+      - F4-ANC-012
+    unknowns:
+      - notification_delivery_unestablished
+  - id: F4-BND-001
+    domain: achievement
+    kind: event
+    claim:
+      summary: "All six Floor 4 climax achievements are earned in Book 3 Chapters 32-34, while their HUD notices are reviewed and reward boxes opened on Floor 5 in Book 4 Chapter 2."
+      detail: "concept: floor-boundary-clarification | subject: Floor 4 climax achievements earned vs. Floor 5 box openings | owner: carl | earnedFloor: 4 | resolvedFloor: 5 | triggeredBy: achievement:Let There Be Chaos, Divine Epiphany, Indomitable, Smushed for Daddy, Hail Mary, Extinction Event | book: 3 | chapter: 33 | delivery: delivered-hud-notice | kind: reward | severity: success | Opening these boxes in Book 4 Chapter 2 yields Pawna's Tears, Enchanted Toe Ring of the Leprous Bandit, Extinction Sigil, and Surefire; Divine Epiphany also unlocks the God tab used on Floor 5 Chapter 31."
+    evidence:
+      - sourceId: src-fandom-fourth-floor
+        locator:
+          book: 3
+        relationship: supports
+        confidence: confirmed
+      - sourceId: src-fandom-book4-summaries
+        locator:
+          book: 4
+          chapter: 2
+        relationship: supports
+        confidence: confirmed
+    dependencies:
+      - F4-ANC-011
+      - F4-ANC-012
+      - F4-ANC-013
+    unknowns:
+      - verbatim_notice_text_unrecorded
+  - id: F4-CON-001
+    domain: party
+    kind: state
+    claim:
+      summary: "Katia Grim joined The Royal Court on Floor 3 (Book 2), not Floor 4, entering Floor 4 already an active party member."
+      detail: "concept: contradiction-resolution | subject: Katia Grim Royal Court join floor | owner: katia | triggeredBy: party:joined on Third Floor at Hekla's request | book: 3 | chapter: unstated | delivery: timeline-event-only-unestablished | Corrects ledger assumption that Katia joined on Floor 4; Donut and Royal Court wiki pages confirm she joined on Floor 3 and debuted on Odette's post-Floor-3 show."
+    evidence:
+      - sourceId: src-fandom-donut
+        locator:
+          book: 3
+        relationship: supports
+        confidence: confirmed
+      - sourceId: src-fandom-royal-court
+        locator:
+          book: 3
+        relationship: supports
+        confidence: confirmed
+    unknowns:
+      - notification_delivery_unestablished
+  - id: F4-CON-002
+    domain: achievement
+    kind: observation
+    claim:
+      summary: "Welcome to the Neighborhood! canonically occurs on Floor 4 (Book 3: Chapter 2), resolving its wiki infobox error labeling it Ninth Floor."
+      detail: "concept: contradiction-resolution | subject: Welcome to the Neighborhood! floor assignment | owner: party | triggeredBy: action:purchasing and conjoining personal spaces | book: 3 | chapter: 2 | delivery: delivered-hud-notice | kind: achievement | severity: info | Wiki infobox erroneously states Ninth Floor, contradicting its own Book 3 Chapter 2 (p. 42) citation and Book 3 Chapter Summaries."
+    evidence:
+      - sourceId: src-fandom-welcome-neighborhood
+        locator:
+          book: 3
+          chapter: 2
+        relationship: contradicts
+        confidence: confirmed
+        note: "Infobox prints 'FLOOR: Ninth Floor' in conflict with its own Book 3 Ch. 2 citation."
+      - sourceId: src-fandom-book3-summaries
+        locator:
+          book: 3
+          chapter: 2
+        relationship: supports
+        confidence: confirmed
+    dependencies:
+      - F4-ANC-001
+  - id: F4-CON-003
+    domain: achievement
+    kind: observation
+    claim:
+      summary: "The master Achievement wiki TOC misplaces six Floor 4 climax achievements under Floor 5 because their boxes are opened in Book 4 Chapter 2."
+      detail: "concept: contradiction-resolution | subject: Master Achievement TOC Floor 4 vs. Floor 5 placement | owner: carl | triggeredBy: achievement:Floor 4 climax cluster | book: 3 | chapter: 33 | delivery: timeline-event-only-unestablished | Individual achievement pages and Fourth Floor wiki confirm all six (Let There Be Chaos through Extinction Event) were earned on Floor 4."
+    evidence:
+      - sourceId: src-fandom-achievement-master
+        locator:
+          book: 4
+        relationship: contradicts
+        confidence: confirmed
+        note: "Lists sections 4.5.2 through 4.5.7 under Floor 5."
+      - sourceId: src-fandom-fourth-floor
+        locator:
+          book: 3
+        relationship: supports
+        confidence: confirmed
+    dependencies:
+      - F4-BND-001
+    unknowns:
+      - notification_delivery_unestablished

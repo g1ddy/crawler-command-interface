@@ -1172,5 +1172,19 @@
         "description": "Gold Pacifist's Box (Gold, 1x per recipient)"
       }
     ]
+  },
+  {
+    "id": "achievement-f7-collective-bargaining",
+    "description": "Carl, Donut, Katia, and all surviving Floor 7 crawlers unlock Collective Bargaining when Prepotente disintegrates the Seventh Floor and each receives a Gold Scab Box.",
+    "reward": [
+      {
+        "kind": "box",
+        "boxType": "scab",
+        "rarity": "gold",
+        "description": "Gold Scab Box (Gold, 1x per recipient)"
+      }
+    ],
+    "title": "Collective Bargaining",
+    "recipient": "party"
   }
 ]

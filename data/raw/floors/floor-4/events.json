@@ -409,6 +409,79 @@
     }
   },
   {
+    "id": "evt-f4-broadcast-start-telemetry",
+    "type": "BroadcastUpdated",
+    "position": {
+      "floor": 4,
+      "book": 3,
+      "chapter": 1
+    },
+    "summary": "At the start of Floor 4 (10 d remaining), Carl has 43.1 Quadrillion views, 677 Trillion followers, and 158.1 Trillion favorites, ranked #6.",
+    "viewers": 43100000000000000,
+    "followers": 677000000000000,
+    "evidence": [
+      {
+        "sourceId": "src-fandom-carl-f4",
+        "locator": {
+          "book": 3,
+          "section": "Ratings"
+        },
+        "confidence": "corroborated"
+      }
+    ]
+  },
+  {
+    "id": "evt-f4-necklace-haute-acquired",
+    "type": "ItemAcquired",
+    "position": {
+      "floor": 4,
+      "book": 3,
+      "chapter": 1
+    },
+    "item": {
+      "instanceId": "inst-f4-necklace-haute",
+      "itemId": "item-necklace-haute-bourgeoisie",
+      "quantity": {
+        "known": true,
+        "value": 1
+      }
+    },
+    "summary": "Carl carries the Enchanted Necklace of Haute Bourgeoisie into Floor 4.",
+    "evidence": [
+      {
+        "sourceId": "src-fandom-carl-f4",
+        "locator": {
+          "book": 3,
+          "chapter": 1
+        },
+        "confidence": "corroborated"
+      }
+    ]
+  },
+  {
+    "id": "evt-f4-necklace-haute-equipped",
+    "type": "ItemEquipped",
+    "position": {
+      "floor": 4,
+      "book": 3,
+      "chapter": 1
+    },
+    "itemInstanceId": "inst-f4-necklace-haute",
+    "slot": "NECK",
+    "causationId": "evt-f4-necklace-haute-acquired",
+    "summary": "Carl equips the Enchanted Necklace of Haute Bourgeoisie at the start of Floor 4.",
+    "evidence": [
+      {
+        "sourceId": "src-fandom-carl-f4",
+        "locator": {
+          "book": 3,
+          "chapter": 1
+        },
+        "confidence": "corroborated"
+      }
+    ]
+  },
+  {
     "id": "evt-f4-skill-donut-hover",
     "type": "SkillGranted",
     "skillId": "skill-hover",
@@ -544,6 +617,73 @@
     ]
   },
   {
+    "id": "evt-f4-f4-ach-004",
+    "type": "AchievementUnlocked",
+    "achievementId": "achievement-f4-welcome-to-the-neighborhood",
+    "position": {
+      "floor": 4,
+      "book": 3,
+      "chapter": 2
+    },
+    "summary": "The Royal Court unlocks Welcome to the Neighborhood! upon purchasing a Personal Space on Floor 4.",
+    "evidence": [
+      {
+        "sourceId": "src-fandom-fourth-floor-f4",
+        "confidence": "confirmed",
+        "locator": {
+          "book": 3
+        }
+      },
+      {
+        "sourceId": "src-fandom-royal-court-p355-f4",
+        "confidence": "confirmed",
+        "locator": {
+          "book": 3
+        }
+      }
+    ],
+    "notificationDelivery": {
+      "delivered": true,
+      "kind": "achievement",
+      "severity": "info",
+      "title": "Achievement Unlocked: Welcome to the Neighborhood!"
+    }
+  },
+  {
+    "id": "evt-f4-royal-palace-merged",
+    "type": "NarrativeEvent",
+    "kind": "party-changed",
+    "position": {
+      "floor": 4,
+      "book": 3,
+      "chapter": 2
+    },
+    "summary": "Carl, Donut, and Katia merge their three Level-3 personal spaces into the Level-5 Royal Palace of Princess Donut.",
+    "evidence": [
+      {
+        "sourceId": "src-fandom-royal-palace-p355-f4",
+        "confidence": "confirmed",
+        "locator": {
+          "book": 3
+        }
+      },
+      {
+        "sourceId": "src-fandom-royal-court-p355-f4",
+        "confidence": "confirmed",
+        "locator": {
+          "book": 3
+        }
+      }
+    ],
+    "notificationDelivery": {
+      "delivered": true,
+      "kind": "achievement",
+      "severity": "success",
+      "title": "Carl, Donut, and Katia merge their three Level-3 personal spaces into the Level-5 Royal Palace of Princess Donut."
+    },
+    "causationId": "evt-f4-f4-ach-004"
+  },
+  {
     "id": "evt-f4-leaderboard-ep16",
     "type": "LeaderboardPublished",
     "status": "official",
@@ -633,27 +773,6 @@
     ]
   },
   {
-    "id": "evt-f4-mongo-level-14",
-    "type": "PetUpdated",
-    "petId": "pet-mongo",
-    "level": 14,
-    "position": {
-      "floor": 4,
-      "book": 3
-    },
-    "summary": "Mongo reaches Level 14 fighting cornets on Floor 4.",
-    "evidence": [
-      {
-        "sourceId": "src-fandom-mongo-p355-f4",
-        "confidence": "corroborated",
-        "locator": {
-          "book": 3,
-          "section": "Fourth Floor"
-        }
-      }
-    ]
-  },
-  {
     "id": "evt-f4-f4-ach-005",
     "type": "AchievementUnlocked",
     "achievementId": "achievement-f4-well-rested",
@@ -686,6 +805,38 @@
       "severity": "info",
       "title": "Achievement Unlocked: Well-Rested!"
     }
+  },
+  {
+    "id": "evt-f4-msg-brandon-posthumous",
+    "type": "MessageReceived",
+    "position": {
+      "floor": 4,
+      "book": 3,
+      "chapter": 3
+    },
+    "summary": "Carl opens Brandon's posthumous message inside the Messages from deceased Crawlers folder in Book 3, Chapter 3.",
+    "message": {
+      "messageId": "msg-f4-brandon-posthumous",
+      "channelId": "ch-external-brandon",
+      "channelKind": "external",
+      "sender": "Brandon",
+      "recipients": [
+        "Carl"
+      ],
+      "direction": "one-way",
+      "ephemeral": false,
+      "summary": "Posthumous farewell message from Brandon flagged with a System deceased-crawler warning."
+    },
+    "evidence": [
+      {
+        "sourceId": "src-fandom-book3-summaries",
+        "locator": {
+          "book": 3,
+          "chapter": 3
+        },
+        "confidence": "confirmed"
+      }
+    ]
   },
   {
     "id": "evt-f4-crafting-studio-upgrade",
@@ -759,6 +910,28 @@
     }
   },
   {
+    "id": "evt-f4-mongo-level-14",
+    "type": "PetUpdated",
+    "petId": "pet-mongo",
+    "level": 14,
+    "position": {
+      "floor": 4,
+      "book": 3,
+      "chapter": 6
+    },
+    "summary": "Mongo reaches Level 14 fighting cornets on Floor 4.",
+    "evidence": [
+      {
+        "sourceId": "src-fandom-mongo-p355-f4",
+        "confidence": "corroborated",
+        "locator": {
+          "book": 3,
+          "section": "Fourth Floor"
+        }
+      }
+    ]
+  },
+  {
     "id": "evt-f4-mongo-level-15",
     "type": "PetUpdated",
     "petId": "pet-mongo",
@@ -789,6 +962,56 @@
     ]
   },
   {
+    "id": "evt-f4-broadcast-8d18h-telemetry",
+    "type": "BroadcastUpdated",
+    "position": {
+      "floor": 4,
+      "book": 3,
+      "chapter": 7
+    },
+    "summary": "At 8 d 18 h remaining on Floor 4 (coinciding with the Cookbook), Carl reaches 50.2 Quadrillion views, 890 Trillion followers, and 199.7 Trillion favorites.",
+    "viewers": 50200000000000000,
+    "followers": 890000000000000,
+    "evidence": [
+      {
+        "sourceId": "src-fandom-carl-f4",
+        "locator": {
+          "book": 3,
+          "section": "Ratings"
+        },
+        "confidence": "corroborated"
+      }
+    ]
+  },
+  {
+    "id": "evt-f4-mongo-saddle-acquired",
+    "type": "ItemAcquired",
+    "position": {
+      "floor": 4,
+      "book": 3,
+      "chapter": 7
+    },
+    "item": {
+      "instanceId": "inst-f4-mongo-saddle",
+      "itemId": "item-mongoliensis-saddle",
+      "quantity": {
+        "known": true,
+        "value": 1
+      }
+    },
+    "summary": "Princess Donut acquires the Enchanted Mongoliensis Saddle from a Platinum box in Book 3, Chapter 7.",
+    "evidence": [
+      {
+        "sourceId": "src-fandom-mongoliensis-saddle",
+        "locator": {
+          "book": 3,
+          "chapter": 7
+        },
+        "confidence": "confirmed"
+      }
+    ]
+  },
+  {
     "id": "evt-f4-mongo-saddle-equipped",
     "type": "PetItemEquipped",
     "petId": "pet-mongo",
@@ -796,7 +1019,8 @@
     "slot": "BACK",
     "position": {
       "floor": 4,
-      "book": 3
+      "book": 3,
+      "chapter": 7
     },
     "summary": "Mongo is equipped with the Enchanted Mongoliensis Saddle on Floor 4 and initially bucks Donut before later accepting her as rider.",
     "evidence": [
@@ -814,39 +1038,65 @@
           "book": 3
         }
       }
+    ],
+    "causationId": "evt-f4-mongo-saddle-acquired"
+  },
+  {
+    "id": "evt-f4-platinum-fan-box-acquired",
+    "type": "ItemAcquired",
+    "position": {
+      "floor": 4,
+      "book": 3,
+      "chapter": 7
+    },
+    "item": {
+      "instanceId": "inst-f4-platinum-fan-box",
+      "itemId": "item-f4-platinum-fan-box",
+      "quantity": {
+        "known": true,
+        "value": 1
+      }
+    },
+    "summary": "Carl receives a Platinum Fan Box on Floor 4 upon unlocking They Like Me! They Really Like Me! at 500 trillion views.",
+    "evidence": [
+      {
+        "sourceId": "src-fandom-carl-f4",
+        "locator": {
+          "book": 3,
+          "chapter": 7
+        },
+        "confidence": "corroborated"
+      }
     ]
   },
   {
-    "id": "evt-f4-royal-palace-merged",
-    "type": "NarrativeEvent",
-    "kind": "party-changed",
+    "id": "evt-f4-cookbook-item-acquired",
+    "type": "ItemAcquired",
     "position": {
       "floor": 4,
-      "book": 3
+      "book": 3,
+      "chapter": 7
     },
-    "summary": "Carl, Donut, and Katia merge their three Level-3 personal spaces into the Level-5 Royal Palace of Princess Donut.",
+    "causationId": "evt-f4-platinum-fan-box-acquired",
+    "item": {
+      "instanceId": "inst-f4-cookbook",
+      "itemId": "item-dungeon-anarchists-cookbook",
+      "quantity": {
+        "known": true,
+        "value": 1
+      }
+    },
+    "summary": "Carl selects The Dungeon Anarchist's Cookbook (25th Edition) from his Floor 4 Platinum Fan Box Prize Carousel.",
     "evidence": [
       {
-        "sourceId": "src-fandom-royal-palace-p355-f4",
-        "confidence": "confirmed",
+        "sourceId": "src-fandom-carl-f4",
         "locator": {
-          "book": 3
-        }
-      },
-      {
-        "sourceId": "src-fandom-royal-court-p355-f4",
-        "confidence": "confirmed",
-        "locator": {
-          "book": 3
-        }
+          "book": 3,
+          "chapter": 7
+        },
+        "confidence": "confirmed"
       }
-    ],
-    "notificationDelivery": {
-      "delivered": true,
-      "kind": "achievement",
-      "severity": "success",
-      "title": "Carl, Donut, and Katia merge their three Level-3 personal spaces into the Level-5 Royal Palace of Princess Donut."
-    }
+    ]
   },
   {
     "id": "evt-f4-cookbook-acquired",
@@ -965,6 +1215,40 @@
     ]
   },
   {
+    "id": "evt-f4-f4-ttl-001",
+    "type": "NarrativeEvent",
+    "kind": "other",
+    "position": {
+      "floor": 4,
+      "book": 3,
+      "chapter": 9
+    },
+    "summary": "Princess Donut's status as Princess Donut of the Blood Sultanate is confirmed on Floor 4 as a persistent royal succession flag.",
+    "evidence": [
+      {
+        "sourceId": "src-s-037",
+        "confidence": "confirmed",
+        "locator": {
+          "book": 3
+        }
+      },
+      {
+        "sourceId": "src-s-076",
+        "confidence": "confirmed",
+        "locator": {
+          "book": 3
+        }
+      },
+      {
+        "sourceId": "src-fandom-donut-p355-f4",
+        "confidence": "confirmed",
+        "locator": {
+          "book": 3
+        }
+      }
+    ]
+  },
+  {
     "id": "evt-f4-crafting-train-landmines",
     "type": "NarrativeEvent",
     "kind": "other",
@@ -1075,6 +1359,35 @@
           "book": 3,
           "chapter": 11
         }
+      }
+    ]
+  },
+  {
+    "id": "evt-f4-valtay-neural-enhancer-acquired",
+    "type": "ItemAcquired",
+    "position": {
+      "floor": 4,
+      "book": 3,
+      "chapter": 11
+    },
+    "causationId": "evt-f4-sponsorship-carl-valtay",
+    "item": {
+      "instanceId": "inst-f4-valtay-neural-enhancer",
+      "itemId": "item-valtay-neural-enhancer",
+      "quantity": {
+        "known": true,
+        "value": 1
+      }
+    },
+    "summary": "Carl's Floor 4 Valtay Corporation Benefactor Box yields the Valtay Corp Neural Enhancer.",
+    "evidence": [
+      {
+        "sourceId": "src-fandom-carl-f4",
+        "locator": {
+          "book": 3,
+          "chapter": 11
+        },
+        "confidence": "corroborated"
       }
     ]
   },
@@ -1275,6 +1588,28 @@
     ]
   },
   {
+    "id": "evt-f4-broadcast-6d23h-telemetry",
+    "type": "BroadcastUpdated",
+    "position": {
+      "floor": 4,
+      "book": 3,
+      "chapter": 12
+    },
+    "summary": "At 6 d 23 h remaining on Floor 4, Carl surges to 123.8 Quadrillion views, 1.5 Quadrillion followers, and 372.4 Trillion favorites, ranked #6.",
+    "viewers": 123800000000000000,
+    "followers": 1500000000000000,
+    "evidence": [
+      {
+        "sourceId": "src-fandom-carl-f4",
+        "locator": {
+          "book": 3,
+          "section": "Ratings"
+        },
+        "confidence": "corroborated"
+      }
+    ]
+  },
+  {
     "id": "evt-f4-crafting-sappers-table-lvl3",
     "type": "NarrativeEvent",
     "kind": "other",
@@ -1415,6 +1750,71 @@
     }
   },
   {
+    "id": "evt-f4-f4-ach-008",
+    "type": "AchievementUnlocked",
+    "achievementId": "achievement-f4-kept-a-rollin",
+    "position": {
+      "floor": 4,
+      "book": 3,
+      "chapter": 14
+    },
+    "summary": "Carl unlocks Kept A Rollin' on Floor 4 for driving a train, receiving no Reward Box.",
+    "evidence": [
+      {
+        "sourceId": "src-fandom-fourth-floor-f4",
+        "confidence": "corroborated",
+        "locator": {
+          "book": 3
+        }
+      },
+      {
+        "sourceId": "src-s-056",
+        "confidence": "corroborated",
+        "locator": {
+          "book": 3
+        }
+      }
+    ],
+    "notificationDelivery": {
+      "delivered": true,
+      "kind": "achievement",
+      "severity": "info",
+      "title": "Achievement Unlocked: Kept A Rollin'"
+    }
+  },
+  {
+    "id": "evt-f4-msg-elle-stranded",
+    "type": "MessageReceived",
+    "position": {
+      "floor": 4,
+      "book": 3,
+      "chapter": 14
+    },
+    "summary": "Elle McGibbons messages Carl via external crawler chat that her group is stranded on Floor 4.",
+    "message": {
+      "messageId": "msg-f4-elle-stranded",
+      "channelId": "ch-external-elle",
+      "channelKind": "external",
+      "sender": "Elle McGibbons",
+      "recipients": [
+        "Carl"
+      ],
+      "direction": "two-way",
+      "ephemeral": false,
+      "summary": "Alerts Carl via external crawler chat that her group is stranded and coordinates multi-party chat handshakes."
+    },
+    "evidence": [
+      {
+        "sourceId": "src-fandom-book3-summaries",
+        "locator": {
+          "book": 3,
+          "chapter": 14
+        },
+        "confidence": "corroborated"
+      }
+    ]
+  },
+  {
     "id": "evt-f4-skill-donut-love-vampire",
     "type": "SkillGranted",
     "skillId": "skill-love-vampire",
@@ -1529,6 +1929,136 @@
     ]
   },
   {
+    "id": "evt-f4-ring-divine-suffering-acquired",
+    "type": "ItemAcquired",
+    "position": {
+      "floor": 4,
+      "book": 3,
+      "chapter": 18
+    },
+    "item": {
+      "instanceId": "inst-f4-ring-divine-suffering",
+      "itemId": "item-ring-of-divine-suffering",
+      "quantity": {
+        "known": true,
+        "value": 1
+      }
+    },
+    "summary": "Frank Q gives Carl the Enchanted Night Wyrm's Ring of Divine Suffering at the end of Book 3, Chapter 18.",
+    "evidence": [
+      {
+        "sourceId": "src-fandom-ring-divine-suffering",
+        "locator": {
+          "book": 3,
+          "chapter": 18
+        },
+        "confidence": "confirmed"
+      }
+    ]
+  },
+  {
+    "id": "evt-f4-ring-divine-suffering-equipped",
+    "type": "ItemEquipped",
+    "position": {
+      "floor": 4,
+      "book": 3,
+      "chapter": 19
+    },
+    "causationId": "evt-f4-ring-divine-suffering-acquired",
+    "itemInstanceId": "inst-f4-ring-divine-suffering",
+    "slot": "RING",
+    "summary": "Carl equips the Enchanted Night Wyrm's Ring of Divine Suffering in Book 3, Chapter 19, causally granting Marked for Death.",
+    "evidence": [
+      {
+        "sourceId": "src-fandom-ring-divine-suffering",
+        "locator": {
+          "book": 3,
+          "chapter": 19
+        },
+        "confidence": "confirmed"
+      }
+    ]
+  },
+  {
+    "id": "evt-f4-skill-carl-marked-for-death",
+    "type": "SkillGranted",
+    "skillId": "skill-marked-for-death",
+    "name": "Marked for Death",
+    "owner": "carl",
+    "category": "combat",
+    "description": "Active skill granted by the Ring of Divine Suffering; marks a target so killing them siphons stat points while inflicting severe left-to-fester debuffs.",
+    "position": {
+      "floor": 4,
+      "book": 3,
+      "chapter": 19
+    },
+    "summary": "Carl gains access to the Marked for Death skill via the Ring of Divine Suffering on Floor 4.",
+    "evidence": [
+      {
+        "sourceId": "src-fandom-carl",
+        "confidence": "corroborated",
+        "locator": {
+          "book": 3
+        }
+      }
+    ],
+    "causationId": "evt-f4-ring-divine-suffering-equipped"
+  },
+  {
+    "id": "evt-f4-broadcast-planet-beautiful",
+    "type": "NarrativeEvent",
+    "kind": "episode-released",
+    "position": {
+      "floor": 4,
+      "book": 3,
+      "chapter": 20
+    },
+    "summary": "Carl and Princess Donut appear on Planet Beautiful in Book 3, Chapter 20 inside the ocean-floor production trailer.",
+    "evidence": [
+      {
+        "sourceId": "src-fandom-book3-summaries",
+        "locator": {
+          "book": 3,
+          "chapter": 20
+        },
+        "confidence": "confirmed"
+      }
+    ]
+  },
+  {
+    "id": "evt-f4-msg-sledge-chat",
+    "type": "MessageReceived",
+    "position": {
+      "floor": 4,
+      "book": 3,
+      "chapter": 20
+    },
+    "summary": "Donut teaches Desperado Club guard Sledge to use crawler chat in Book 3, Chapter 20.",
+    "message": {
+      "messageId": "msg-f4-sledge-chat",
+      "channelId": "ch-external-sledge",
+      "channelKind": "external",
+      "sender": "Sledge",
+      "recipients": [
+        "Princess Donut",
+        "Carl"
+      ],
+      "direction": "two-way",
+      "ephemeral": false,
+      "summary": "Exchanges initial crawler chat messages after Donut teaches Sledge how to use the HUD messaging menu."
+    },
+    "evidence": [
+      {
+        "sourceId": "src-fandom-book3-summaries",
+        "locator": {
+          "book": 3,
+          "chapter": 20
+        },
+        "confidence": "confirmed"
+      }
+    ]
+  },
+  {
     "id": "evt-f4-mongo-level-23",
     "type": "PetUpdated",
     "petId": "pet-mongo",
@@ -1606,6 +2136,39 @@
         }
       }
     ]
+  },
+  {
+    "id": "evt-f4-f4-ach-010",
+    "type": "AchievementUnlocked",
+    "achievementId": "achievement-f4-mentally-unstable-clothing-hoarder",
+    "position": {
+      "floor": 4,
+      "book": 3,
+      "chapter": 25
+    },
+    "summary": "Carl unlocks Mentally Unstable Clothing Hoarder on Floor 4 for possessing over 500 of the same piece of clothing.",
+    "evidence": [
+      {
+        "sourceId": "src-fandom-fourth-floor-f4",
+        "confidence": "corroborated",
+        "locator": {
+          "book": 3
+        }
+      },
+      {
+        "sourceId": "src-s-056",
+        "confidence": "corroborated",
+        "locator": {
+          "book": 3
+        }
+      }
+    ],
+    "notificationDelivery": {
+      "delivered": true,
+      "kind": "achievement",
+      "severity": "info",
+      "title": "Achievement Unlocked: Mentally Unstable Clothing Hoarder"
+    }
   },
   {
     "id": "evt-f4-leaderboard-ep21",
@@ -1697,6 +2260,82 @@
     ]
   },
   {
+    "id": "evt-f4-carl-level-34",
+    "type": "LevelChanged",
+    "level": 34,
+    "position": {
+      "floor": 4,
+      "book": 3,
+      "chapter": 25
+    },
+    "summary": "Carl reaches Level 34 by the Episode 21 Late-Floor Official Leaderboard reshuffle.",
+    "evidence": [
+      {
+        "sourceId": "src-fandom-carl-f4",
+        "locator": {
+          "book": 3,
+          "section": "Leaderboard"
+        },
+        "confidence": "confirmed"
+      }
+    ]
+  },
+  {
+    "id": "evt-f4-broadcast-ep21-telemetry",
+    "type": "BroadcastUpdated",
+    "position": {
+      "floor": 4,
+      "book": 3,
+      "chapter": 25
+    },
+    "causationId": "evt-f4-leaderboard-ep21",
+    "summary": "At 3 d 3 h remaining (Episode 21), Carl climbs to 974.1 Quadrillion views, 5.2 Quadrillion followers, and 1.9 Quadrillion favorites, ranked #3.",
+    "viewers": 974100000000000000,
+    "followers": 5200000000000000,
+    "evidence": [
+      {
+        "sourceId": "src-fandom-carl-f4",
+        "locator": {
+          "book": 3,
+          "section": "Ratings"
+        },
+        "confidence": "confirmed"
+      }
+    ]
+  },
+  {
+    "id": "evt-f4-msg-zev-pr-warning",
+    "type": "MessageReceived",
+    "position": {
+      "floor": 4,
+      "book": 3,
+      "chapter": 26
+    },
+    "summary": "Zev contacts the Royal Court via PR admin chat to warn of upcoming chat monetization and Borant scrutiny over Katia.",
+    "message": {
+      "messageId": "msg-f4-zev-pr-warning",
+      "channelId": "ch-admin-zev",
+      "channelKind": "external",
+      "sender": "Zev",
+      "recipients": [
+        "Carl",
+        "Princess Donut"
+      ],
+      "direction": "two-way",
+      "ephemeral": false,
+      "summary": "PR admin liaison warning about Borant scrutiny over Katia and upcoming paid viewer subscriptions to private crawler chat."
+    },
+    "evidence": [
+      {
+        "sourceId": "src-fandom-book3-summaries",
+        "locator": {
+          "book": 3
+        },
+        "confidence": "corroborated"
+      }
+    ]
+  },
+  {
     "id": "evt-f4-skill-carl-explosives-lvl11",
     "type": "SkillGranted",
     "skillId": "skill-explosives-handling",
@@ -1734,6 +2373,38 @@
           "book": 3,
           "chapter": 27
         }
+      }
+    ]
+  },
+  {
+    "id": "evt-f4-msg-donita-grace-stop24",
+    "type": "MessageReceived",
+    "position": {
+      "floor": 4,
+      "book": 3,
+      "chapter": 27
+    },
+    "summary": "Crawler Donita Grace transmits a final warning about Stop 24 moments before dying in Book 3, Chapter 27.",
+    "message": {
+      "messageId": "msg-f4-donita-grace-stop24",
+      "channelId": "ch-external-donita-grace",
+      "channelKind": "external",
+      "sender": "Donita Grace",
+      "recipients": [
+        "Carl"
+      ],
+      "direction": "one-way",
+      "ephemeral": false,
+      "summary": "Final warning about Stop 24 before death, stamped with a System deceased-crawler alert."
+    },
+    "evidence": [
+      {
+        "sourceId": "src-fandom-book3-summaries",
+        "locator": {
+          "book": 3,
+          "chapter": 27
+        },
+        "confidence": "confirmed"
       }
     ]
   },
@@ -1809,6 +2480,57 @@
     ]
   },
   {
+    "id": "evt-f4-auto-buckler-acquired",
+    "type": "ItemAcquired",
+    "position": {
+      "floor": 4,
+      "book": 3,
+      "chapter": 29
+    },
+    "item": {
+      "instanceId": "inst-f4-auto-buckler",
+      "itemId": "item-auto-buckler-peach-pit",
+      "quantity": {
+        "known": true,
+        "value": 1
+      }
+    },
+    "summary": "Katia Grim transfers the Enchanted Auto Buckler of the Peach Pit to Carl in Book 3, Chapter 29.",
+    "evidence": [
+      {
+        "sourceId": "src-fandom-carl-f4",
+        "locator": {
+          "book": 3,
+          "chapter": 29
+        },
+        "confidence": "confirmed"
+      }
+    ]
+  },
+  {
+    "id": "evt-f4-auto-buckler-equipped",
+    "type": "ItemEquipped",
+    "position": {
+      "floor": 4,
+      "book": 3,
+      "chapter": 29
+    },
+    "causationId": "evt-f4-auto-buckler-acquired",
+    "itemInstanceId": "inst-f4-auto-buckler",
+    "slot": "WRISTS",
+    "summary": "Carl equips the Enchanted Auto Buckler of the Peach Pit in Book 3, Chapter 29.",
+    "evidence": [
+      {
+        "sourceId": "src-fandom-carl-f4",
+        "locator": {
+          "book": 3,
+          "chapter": 29
+        },
+        "confidence": "confirmed"
+      }
+    ]
+  },
+  {
     "id": "evt-f4-mongo-level-26",
     "type": "PetUpdated",
     "petId": "pet-mongo",
@@ -1859,6 +2581,63 @@
     ]
   },
   {
+    "id": "evt-f4-skill-donut-queasy-resistance",
+    "type": "SkillGranted",
+    "skillId": "skill-queasy-resistance",
+    "name": "Queasy Resistance",
+    "owner": "donut",
+    "category": "passive",
+    "description": "Passive resistance against nausea and motion sickness gained while navigating the Iron Tangle’s trains.",
+    "position": {
+      "floor": 4,
+      "book": 3
+    },
+    "summary": "Princess Donut develops Queasy Resistance while riding the Abyssal Iron Tangle trains on Floor 4.",
+    "evidence": [
+      {
+        "sourceId": "src-fandom-donut-p355-f4",
+        "confidence": "corroborated",
+        "locator": {
+          "book": 3
+        }
+      }
+    ]
+  },
+  {
+    "id": "evt-f4-f4-ach-011",
+    "type": "AchievementUnlocked",
+    "achievementId": "achievement-f4-let-there-be-chaos",
+    "position": {
+      "floor": 4,
+      "book": 3,
+      "chapter": 32
+    },
+    "summary": "Carl unlocks Let There Be Chaos during the Floor 4 climax for summoning the deity Grull (opened in Book 4, Chapter 2).",
+    "evidence": [
+      {
+        "sourceId": "src-fandom-fourth-floor-f4",
+        "confidence": "corroborated",
+        "locator": {
+          "book": 3
+        }
+      },
+      {
+        "sourceId": "src-s-042",
+        "confidence": "corroborated",
+        "locator": {
+          "book": 4,
+          "chapter": 2
+        }
+      }
+    ],
+    "notificationDelivery": {
+      "delivered": true,
+      "kind": "achievement",
+      "severity": "info",
+      "title": "Achievement Unlocked: Let There Be Chaos"
+    }
+  },
+  {
     "id": "evt-f4-stairwells-unlocked",
     "type": "NarrativeEvent",
     "kind": "rule-changed",
@@ -1895,187 +2674,13 @@
     ]
   },
   {
-    "id": "evt-f4-skill-carl-marked-for-death",
-    "type": "SkillGranted",
-    "skillId": "skill-marked-for-death",
-    "name": "Marked for Death",
-    "owner": "carl",
-    "category": "combat",
-    "description": "Active skill granted by the Ring of Divine Suffering; marks a target so killing them siphons stat points while inflicting severe left-to-fester debuffs.",
-    "position": {
-      "floor": 4,
-      "book": 3
-    },
-    "summary": "Carl gains access to the Marked for Death skill via the Ring of Divine Suffering on Floor 4.",
-    "evidence": [
-      {
-        "sourceId": "src-fandom-carl",
-        "confidence": "corroborated",
-        "locator": {
-          "book": 3
-        }
-      }
-    ]
-  },
-  {
-    "id": "evt-f4-skill-donut-queasy-resistance",
-    "type": "SkillGranted",
-    "skillId": "skill-queasy-resistance",
-    "name": "Queasy Resistance",
-    "owner": "donut",
-    "category": "passive",
-    "description": "Passive resistance against nausea and motion sickness gained while navigating the Iron Tangle’s trains.",
-    "position": {
-      "floor": 4,
-      "book": 3
-    },
-    "summary": "Princess Donut develops Queasy Resistance while riding the Abyssal Iron Tangle trains on Floor 4.",
-    "evidence": [
-      {
-        "sourceId": "src-fandom-donut-p355-f4",
-        "confidence": "corroborated",
-        "locator": {
-          "book": 3
-        }
-      }
-    ]
-  },
-  {
-    "id": "evt-f4-f4-ach-004",
-    "type": "AchievementUnlocked",
-    "achievementId": "achievement-f4-welcome-to-the-neighborhood",
-    "position": {
-      "floor": 4,
-      "book": 3
-    },
-    "summary": "The Royal Court unlocks Welcome to the Neighborhood! upon purchasing a Personal Space on Floor 4.",
-    "evidence": [
-      {
-        "sourceId": "src-fandom-fourth-floor-f4",
-        "confidence": "confirmed",
-        "locator": {
-          "book": 3
-        }
-      },
-      {
-        "sourceId": "src-fandom-royal-court-p355-f4",
-        "confidence": "confirmed",
-        "locator": {
-          "book": 3
-        }
-      }
-    ],
-    "notificationDelivery": {
-      "delivered": true,
-      "kind": "achievement",
-      "severity": "info",
-      "title": "Achievement Unlocked: Welcome to the Neighborhood!"
-    }
-  },
-  {
-    "id": "evt-f4-f4-ach-008",
-    "type": "AchievementUnlocked",
-    "achievementId": "achievement-f4-kept-a-rollin",
-    "position": {
-      "floor": 4,
-      "book": 3
-    },
-    "summary": "Carl unlocks Kept A Rollin' on Floor 4 for driving a train, receiving no Reward Box.",
-    "evidence": [
-      {
-        "sourceId": "src-fandom-fourth-floor-f4",
-        "confidence": "corroborated",
-        "locator": {
-          "book": 3
-        }
-      },
-      {
-        "sourceId": "src-s-056",
-        "confidence": "corroborated",
-        "locator": {
-          "book": 3
-        }
-      }
-    ],
-    "notificationDelivery": {
-      "delivered": true,
-      "kind": "achievement",
-      "severity": "info",
-      "title": "Achievement Unlocked: Kept A Rollin'"
-    }
-  },
-  {
-    "id": "evt-f4-f4-ach-010",
-    "type": "AchievementUnlocked",
-    "achievementId": "achievement-f4-mentally-unstable-clothing-hoarder",
-    "position": {
-      "floor": 4,
-      "book": 3
-    },
-    "summary": "Carl unlocks Mentally Unstable Clothing Hoarder on Floor 4 for possessing over 500 of the same piece of clothing.",
-    "evidence": [
-      {
-        "sourceId": "src-fandom-fourth-floor-f4",
-        "confidence": "corroborated",
-        "locator": {
-          "book": 3
-        }
-      },
-      {
-        "sourceId": "src-s-056",
-        "confidence": "corroborated",
-        "locator": {
-          "book": 3
-        }
-      }
-    ],
-    "notificationDelivery": {
-      "delivered": true,
-      "kind": "achievement",
-      "severity": "info",
-      "title": "Achievement Unlocked: Mentally Unstable Clothing Hoarder"
-    }
-  },
-  {
-    "id": "evt-f4-f4-ach-011",
-    "type": "AchievementUnlocked",
-    "achievementId": "achievement-f4-let-there-be-chaos",
-    "position": {
-      "floor": 4,
-      "book": 3
-    },
-    "summary": "Carl unlocks Let There Be Chaos during the Floor 4 climax for summoning the deity Grull (opened in Book 4, Chapter 2).",
-    "evidence": [
-      {
-        "sourceId": "src-fandom-fourth-floor-f4",
-        "confidence": "corroborated",
-        "locator": {
-          "book": 3
-        }
-      },
-      {
-        "sourceId": "src-s-042",
-        "confidence": "corroborated",
-        "locator": {
-          "book": 4,
-          "chapter": 2
-        }
-      }
-    ],
-    "notificationDelivery": {
-      "delivered": true,
-      "kind": "achievement",
-      "severity": "info",
-      "title": "Achievement Unlocked: Let There Be Chaos"
-    }
-  },
-  {
     "id": "evt-f4-f4-ach-012",
     "type": "AchievementUnlocked",
     "achievementId": "achievement-f4-divine-epiphany",
     "position": {
       "floor": 4,
-      "book": 3
+      "book": 3,
+      "chapter": 33
     },
     "summary": "Carl unlocks Divine Epiphany during the Floor 4 climax for seeing Grull, granting the option to worship Grull.",
     "evidence": [
@@ -2103,45 +2708,13 @@
     }
   },
   {
-    "id": "evt-f4-f4-ach-013",
-    "type": "AchievementUnlocked",
-    "achievementId": "achievement-f4-indomitable",
-    "position": {
-      "floor": 4,
-      "book": 3
-    },
-    "summary": "Carl unlocks Indomitable during the Floor 4 climax and receives a Legendary Deity's Box.",
-    "evidence": [
-      {
-        "sourceId": "src-s-130",
-        "confidence": "confirmed",
-        "locator": {
-          "book": 4,
-          "chapter": 2
-        }
-      },
-      {
-        "sourceId": "src-fandom-fourth-floor-f4",
-        "confidence": "confirmed",
-        "locator": {
-          "book": 3
-        }
-      }
-    ],
-    "notificationDelivery": {
-      "delivered": true,
-      "kind": "achievement",
-      "severity": "success",
-      "title": "Achievement Unlocked: Indomitable"
-    }
-  },
-  {
     "id": "evt-f4-f4-ach-014",
     "type": "AchievementUnlocked",
     "achievementId": "achievement-f4-smushed-for-daddy",
     "position": {
       "floor": 4,
-      "book": 3
+      "book": 3,
+      "chapter": 33
     },
     "summary": "Carl unlocks Smushed for Daddy during the Floor 4 climax and receives a Platinum Spicy Box.",
     "evidence": [
@@ -2169,12 +2742,97 @@
     }
   },
   {
+    "id": "evt-f4-broadcast-death-challenge",
+    "type": "NarrativeEvent",
+    "kind": "episode-released",
+    "position": {
+      "floor": 4,
+      "book": 3,
+      "chapter": 33
+    },
+    "summary": "In Book 3, Chapter 33, the AI initiates a live Death Challenge wagering broadcast setting Carl's survival odds at 50 to 1 against Mimic Rex and War God Grull.",
+    "evidence": [
+      {
+        "sourceId": "src-fandom-book3-summaries",
+        "locator": {
+          "book": 3,
+          "chapter": 33
+        },
+        "confidence": "confirmed"
+      }
+    ]
+  },
+  {
+    "id": "evt-f4-f4-ach-013",
+    "type": "AchievementUnlocked",
+    "achievementId": "achievement-f4-indomitable",
+    "position": {
+      "floor": 4,
+      "book": 3,
+      "chapter": 33
+    },
+    "summary": "Carl unlocks Indomitable during the Floor 4 climax and receives a Legendary Deity's Box.",
+    "evidence": [
+      {
+        "sourceId": "src-s-130",
+        "confidence": "confirmed",
+        "locator": {
+          "book": 4,
+          "chapter": 2
+        }
+      },
+      {
+        "sourceId": "src-fandom-fourth-floor-f4",
+        "confidence": "confirmed",
+        "locator": {
+          "book": 3
+        }
+      }
+    ],
+    "notificationDelivery": {
+      "delivered": true,
+      "kind": "achievement",
+      "severity": "success",
+      "title": "Achievement Unlocked: Indomitable"
+    }
+  },
+  {
+    "id": "evt-f4-legendary-deity-box-acquired",
+    "type": "ItemAcquired",
+    "position": {
+      "floor": 4,
+      "book": 3,
+      "chapter": 33
+    },
+    "causationId": "evt-f4-f4-ach-013",
+    "item": {
+      "instanceId": "inst-f4-legendary-deity-box",
+      "itemId": "item-f4-legendary-deity-box",
+      "quantity": {
+        "known": true,
+        "value": 1
+      }
+    },
+    "summary": "Carl receives a Legendary Deity's Box upon unlocking Indomitable after surviving War God Grull's strike in Book 3, Chapter 33.",
+    "evidence": [
+      {
+        "sourceId": "src-fandom-indomitable",
+        "locator": {
+          "book": 3,
+          "chapter": 33
+        },
+        "confidence": "confirmed"
+      }
+    ]
+  },
+  {
     "id": "evt-f4-f4-ach-015",
     "type": "AchievementUnlocked",
     "achievementId": "achievement-f4-hail-mary",
     "position": {
       "floor": 4,
-      "book": 3
+      "book": 3,
+      "chapter": 34
     },
     "summary": "Carl unlocks Hail Mary during the Floor 4 climax and receives a Gold Sniper's Box.",
     "evidence": [
@@ -2207,7 +2865,8 @@
     "achievementId": "achievement-f4-extinction-event",
     "position": {
       "floor": 4,
-      "book": 3
+      "book": 3,
+      "chapter": 34
     },
     "summary": "Carl unlocks Extinction Event during the Floor 4 climax and receives a Platinum Asshole's Box.",
     "evidence": [
@@ -2235,35 +2894,43 @@
     }
   },
   {
-    "id": "evt-f4-f4-ttl-001",
-    "type": "NarrativeEvent",
-    "kind": "other",
+    "id": "evt-f4-carl-level-41",
+    "type": "LevelChanged",
+    "level": 41,
     "position": {
       "floor": 4,
-      "book": 3
+      "book": 3,
+      "chapter": 34
     },
-    "summary": "Princess Donut's status as Princess Donut of the Blood Sultanate is confirmed on Floor 4 as a persistent royal succession flag.",
+    "summary": "Carl finishes Floor 4 at Level 41 following the Nightmare Express climax.",
     "evidence": [
       {
-        "sourceId": "src-s-037",
-        "confidence": "confirmed",
+        "sourceId": "src-fandom-carl-f4",
         "locator": {
-          "book": 3
-        }
-      },
+          "book": 3,
+          "chapter": 34
+        },
+        "confidence": "confirmed"
+      }
+    ]
+  },
+  {
+    "id": "evt-f4-broadcast-odette-4",
+    "type": "NarrativeEvent",
+    "kind": "episode-released",
+    "position": {
+      "floor": 4,
+      "book": 3,
+      "chapter": 34
+    },
+    "summary": "Carl, Princess Donut, and Katia make their fourth appearance on Dungeon Crawler After Hours with Odette at the end of Floor 4.",
+    "evidence": [
       {
-        "sourceId": "src-s-076",
-        "confidence": "confirmed",
+        "sourceId": "src-fandom-book3-summaries",
         "locator": {
           "book": 3
-        }
-      },
-      {
-        "sourceId": "src-fandom-donut-p355-f4",
-        "confidence": "confirmed",
-        "locator": {
-          "book": 3
-        }
+        },
+        "confidence": "confirmed"
       }
     ]
   },

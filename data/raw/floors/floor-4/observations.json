@@ -181,6 +181,66 @@
         },
         "confidence": "confirmed"
       }
+    ],
+    "viewers": 974100000000000000,
+    "followers": 5200000000000000,
+    "favorites": 1900000000000000
+  },
+  {
+    "id": "obs-f4-bc-start",
+    "kind": "broadcast-metrics",
+    "eventId": "evt-f4-broadcast-start-telemetry",
+    "viewers": 43100000000000000,
+    "followers": 677000000000000,
+    "favorites": 158100000000000,
+    "leaderboardRank": 6,
+    "evidence": [
+      {
+        "sourceId": "src-fandom-carl-f4",
+        "locator": {
+          "book": 3,
+          "section": "Ratings"
+        },
+        "confidence": "corroborated"
+      }
+    ]
+  },
+  {
+    "id": "obs-f4-bc-8d18h",
+    "kind": "broadcast-metrics",
+    "eventId": "evt-f4-broadcast-8d18h-telemetry",
+    "viewers": 50200000000000000,
+    "followers": 890000000000000,
+    "favorites": 199700000000000,
+    "leaderboardRank": 6,
+    "evidence": [
+      {
+        "sourceId": "src-fandom-carl-f4",
+        "locator": {
+          "book": 3,
+          "section": "Ratings"
+        },
+        "confidence": "corroborated"
+      }
+    ]
+  },
+  {
+    "id": "obs-f4-bc-6d23h",
+    "kind": "broadcast-metrics",
+    "eventId": "evt-f4-broadcast-6d23h-telemetry",
+    "viewers": 123800000000000000,
+    "followers": 1500000000000000,
+    "favorites": 372400000000000,
+    "leaderboardRank": 6,
+    "evidence": [
+      {
+        "sourceId": "src-fandom-carl-f4",
+        "locator": {
+          "book": 3,
+          "section": "Ratings"
+        },
+        "confidence": "corroborated"
+      }
     ]
   }
 ]
