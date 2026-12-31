@@ -1,5 +1,5 @@
 "use client";
-import { useCallback, useEffect, useMemo, useRef, useState } from "react";
+import { useCallback, useEffect, useMemo, useRef, useState, useSyncExternalStore } from "react";
 import { flushSync } from "react-dom";
 import { ActiveFeatureView } from "../ActiveFeatureView";
 import { PersistentHud } from "../hud/PersistentHud";
@@ -12,7 +12,13 @@ import { derivePetPresentationSummary } from "../../features/pet/public.ts";
 import {
   availableRootViews,
   deriveNavigationContract,
+  getCurrentLocationSearch,
+  getServerLocationSearch,
+  pushTabUrl,
+  replaceTabUrl,
   resolveRootView,
+  resolveTabFromSearch,
+  subscribeTabUrl,
 } from "../navigation/public";
 import { RootNavigation } from "../navigation/RootNavigation";
 import { ReplaySurface } from "../replay/ReplaySurface";
@@ -84,8 +90,21 @@ export function CrawlerWorkspace({
     floorHudOrdinal,
   } = snapshot;
 
-  const [view, setView] = useState<RootView>("crawler");
-  const resolvedView = resolveRootView(view, capabilities);
+  const locationSearch = useSyncExternalStore(
+    subscribeTabUrl,
+    getCurrentLocationSearch,
+    getServerLocationSearch,
+  );
+  const { view: resolvedView, shouldReplaceUrl } = resolveTabFromSearch(
+    locationSearch,
+    capabilities,
+  );
+
+  useEffect(() => {
+    if (shouldReplaceUrl) {
+      replaceTabUrl(resolvedView);
+    }
+  }, [shouldReplaceUrl, resolvedView]);
 
   const [inspectStat, setInspectStat] = useState<string | null>(null);
   const [inspectObservation, setInspectObservation] = useState<
@@ -106,19 +125,24 @@ export function CrawlerWorkspace({
   const [inventoryFilter, setInventoryFilter] = useState("ALL ITEMS");
   const [equipmentSlot, setEquipmentSlot] = useState<EquipmentSlot>("TORSO");
 
-  const transitionView = useCallback((nextView: RootView) => {
-    const canTransition =
-      typeof document !== "undefined" &&
-      typeof document.startViewTransition === "function" &&
-      !window.matchMedia?.("(prefers-reduced-motion: reduce)").matches;
-    if (!canTransition) {
-      setView(nextView);
-      return;
-    }
-    document.startViewTransition(() => {
-      flushSync(() => setView(nextView));
-    });
-  }, []);
+  const transitionView = useCallback(
+    (nextView: RootView) => {
+      const targetView = resolveRootView(nextView, capabilities);
+      if (targetView === resolvedView) return;
+      const canTransition =
+        typeof document !== "undefined" &&
+        typeof document.startViewTransition === "function" &&
+        !window.matchMedia?.("(prefers-reduced-motion: reduce)").matches;
+      if (!canTransition) {
+        pushTabUrl(targetView);
+        return;
+      }
+      document.startViewTransition(() => {
+        flushSync(() => pushTabUrl(targetView));
+      });
+    },
+    [capabilities, resolvedView],
+  );
 
   useEffect(() => {
     const handleKeyDown = (event: KeyboardEvent) => {
@@ -231,10 +255,10 @@ export function CrawlerWorkspace({
     () =>
       deriveNavigationContract({
         capabilities,
-        activeView: view,
+        activeView: resolvedView,
         notificationsSummary,
       }),
-    [capabilities, view, notificationsSummary]
+    [capabilities, resolvedView, notificationsSummary]
   );
 
   const handleExportJson = useCallback(() => {

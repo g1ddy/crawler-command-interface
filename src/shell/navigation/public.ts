@@ -17,3 +17,18 @@ export {
   type PrimaryNavigationContract,
   type SystemChromeContract,
 } from "./navigation-contract.ts";
+export {
+  DEFAULT_ROOT_VIEW,
+  TAB_QUERY_PARAM,
+  buildTabUrl,
+  getCurrentLocationSearch,
+  getServerLocationSearch,
+  isRootView,
+  parseTabFromSearch,
+  pushTabUrl,
+  replaceTabUrl,
+  resolveTabFromSearch,
+  subscribeTabUrl,
+  type ResolvedTabUrl,
+  type UrlLocationLike,
+} from "./tab-url.ts";
