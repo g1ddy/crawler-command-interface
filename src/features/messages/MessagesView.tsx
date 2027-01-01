@@ -243,12 +243,19 @@ export function MessagesView({
                       />
                       <ChatBubbleMessage variant={entry.bubbleVariant}>
                         <div className={styles.bubbleHeader}>
-                          <span
-                            className={`${styles.senderName} ${
-                              entry.isDeceased ? styles.deceasedName : ""
-                            }`}
-                          >
-                            {entry.sender}
+                          <span className={styles.senderRoute}>
+                            <span
+                              className={`${styles.senderName} ${
+                                entry.isDeceased ? styles.deceasedName : ""
+                              }`}
+                            >
+                              {entry.sender}
+                            </span>
+                            {entry.recipients.length > 0 && (
+                              <span className={styles.recipientRoute}>
+                                → {entry.recipients.join(", ")}
+                              </span>
+                            )}
                           </span>
                           <div className={styles.badgeGroup}>
                             {entry.isOneWay && (

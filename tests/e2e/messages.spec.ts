@@ -20,6 +20,7 @@ test.describe("Messages thread-first shadcn-chat interface", () => {
     await expect(transcript.getByRole("heading", { level: 2 })).toContainText(
       "The Royal Court of Princess Donut",
     );
+    await expect(transcript).toContainText("→ Mordecai (Manager)");
 
     if (isMobile) {
       const channelSelect = messagesView.getByLabel("CHANNEL", { exact: true });

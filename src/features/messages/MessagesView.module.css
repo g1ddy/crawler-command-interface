@@ -328,10 +328,25 @@
   min-inline-size: 0;
 }
 
+.senderRoute {
+  display: inline-flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  gap: var(--hud-space-2xs);
+  min-inline-size: 0;
+}
+
 .senderName {
   font-size: var(--text-sm);
   font-weight: 600;
   color: var(--hud-text-primary);
+  overflow-wrap: anywhere;
+}
+
+.recipientRoute {
+  font-family: var(--hud-font-mono);
+  font-size: var(--text-xs);
+  color: var(--hud-text-subdued);
   overflow-wrap: anywhere;
 }
 

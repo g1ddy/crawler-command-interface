@@ -3,6 +3,7 @@ import path from "node:path";
 import { fileURLToPath } from "node:url";
 
 export const CANONICAL_VIEWPORT = Object.freeze({ width: 1440, height: 1100 });
+export const MOBILE_VIEWPORT = Object.freeze({ width: 390, height: 844 });
 
 // Canonical product screenshots must be backed by real supported application/story
 // state. Synthetic component scenarios belong in Playwright tests, not this manifest.
@@ -19,6 +20,7 @@ export const SCREENSHOTS = {
   party: "screenshot-party.png",
   pet: "screenshot-pet.png",
   messages: "screenshot-messages.png",
+  messagesMobile: "screenshot-messages-mobile.png",
   notifications: "screenshot-notifications.png",
   floorRules: "screenshot-floor-rules.png",
   timelineHistory: "screenshot-timeline-history.png",
@@ -31,6 +33,12 @@ export type ScreenshotKey = keyof typeof SCREENSHOTS;
 export const CANONICAL_SCREENSHOT_FILENAMES = Object.freeze(Object.values(SCREENSHOTS));
 export const CANONICAL_SCREENSHOT_DIR = path.resolve("docs/images");
 export const SCREENSHOT_STAGING_DIR = path.resolve(".screenshots-staging");
+
+const MOBILE_SCREENSHOT_FILENAMES = new Set<string>([SCREENSHOTS.messagesMobile]);
+
+function expectedViewportForFilename(filename: string) {
+  return MOBILE_SCREENSHOT_FILENAMES.has(filename) ? MOBILE_VIEWPORT : CANONICAL_VIEWPORT;
+}
 
 export function assertUniqueCanonicalScreenshotFilenames() {
   const uniqueNames = new Set(CANONICAL_SCREENSHOT_FILENAMES);
@@ -48,7 +56,8 @@ async function assertCanonicalPng(filePath: string, label: string) {
   if (bytes.length < 24 || !bytes.subarray(0, 8).equals(pngSignature)) throw new Error(`${label} is not a valid PNG.`);
   const width = bytes.readUInt32BE(16);
   const height = bytes.readUInt32BE(20);
-  if (width !== CANONICAL_VIEWPORT.width || height !== CANONICAL_VIEWPORT.height) throw new Error(`${label} must be ${CANONICAL_VIEWPORT.width}x${CANONICAL_VIEWPORT.height}; found ${width}x${height}.`);
+  const expected = expectedViewportForFilename(path.basename(filePath));
+  if (width !== expected.width || height !== expected.height) throw new Error(`${label} must be ${expected.width}x${expected.height}; found ${width}x${height}.`);
 }
 
 async function assertCompleteStagedScreenshotSet() {
