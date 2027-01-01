@@ -9,6 +9,7 @@ const mockCapabilitiesAllActive = {
   crawler: true,
   inventory: true,
   workshop: true,
+  cookbook: true,
   skills: true,
   magic: true,
   quests: true,
@@ -24,6 +25,7 @@ const mockCapabilitiesMinimal = {
   crawler: true,
   inventory: true,
   workshop: false,
+  cookbook: false,
   skills: true,
   magic: false,
   quests: false,
@@ -87,8 +89,8 @@ test("Navigation Contract: derives primary navigation given full capability snap
   });
 
   assert.strictEqual(contract.primaryNavigation.activeView, "inventory");
-  assert.strictEqual(contract.primaryNavigation.availableViews.length, 12);
-  assert.strictEqual(contract.primaryNavigation.items.length, 12);
+  assert.strictEqual(contract.primaryNavigation.availableViews.length, 13);
+  assert.strictEqual(contract.primaryNavigation.items.length, 13);
 
   const activeItem = contract.primaryNavigation.items.find((item) => item.id === "inventory");
   assert.ok(activeItem);

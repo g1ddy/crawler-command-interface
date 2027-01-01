@@ -1,0 +1,460 @@
+schemaVersion: crawler-research/v1
+storyId: dcc
+floor: 6
+sources:
+  - id: src-wiki-cookbook-item
+    kind: wiki
+    trust: corroborating
+    title: "Dungeon Anarchist's Cookbook (Item) | Dungeon Crawler Carl Wiki"
+    url: https://dungeon-crawler-carl.fandom.com/wiki/Dungeon_Anarchist%27s_Cookbook_(Item)
+  - id: src-wiki-compensated-anarchist
+    kind: wiki
+    trust: corroborating
+    title: "Compensated Anarchist Class | Dungeon Crawler Carl Wiki"
+    url: https://dungeon-crawler-carl.fandom.com/wiki/Compensated_Anarchist_Class
+  - id: src-wiki-escape-plan
+    kind: wiki
+    trust: corroborating
+    title: "Escape Plan Skill | Dungeon Crawler Carl Wiki"
+    url: https://dungeon-crawler-carl.fandom.com/wiki/Escape_Plan_Skill
+  - id: src-wiki-oipan
+    kind: wiki
+    trust: corroborating
+    title: "Open Intellect Pacifist Action Network | Dungeon Crawler Carl Wiki"
+    url: https://dungeon-crawler-carl.fandom.com/wiki/Open_Intellect_Pacifist_Action_Network
+  - id: src-wiki-chat
+    kind: wiki
+    trust: corroborating
+    title: "Chat | Dungeon Crawler Carl Wiki"
+    url: https://dungeon-crawler-carl.fandom.com/wiki/Chat
+  - id: src-wiki-coffee-shop-author-kit
+    kind: wiki
+    trust: corroborating
+    title: "Coffee Shop Author Kit | Dungeon Crawler Carl Wiki"
+    url: https://dungeon-crawler-carl.fandom.com/wiki/Coffee_Shop_Author_Kit
+  - id: src-reddit-ch64-start
+    kind: discussion
+    trust: candidate
+    title: "Question about the start of Chapter 64 | r/DungeonCrawlerCarl"
+    url: https://www.reddit.com/r/DungeonCrawlerCarl/comments/1myles3/question_about_the_start_of_chapter_64_spoilers/
+  - id: src-wiki-forkith
+    kind: wiki
+    trust: corroborating
+    title: "Forkith | Dungeon Crawler Carl Wiki"
+    url: https://dungeon-crawler-carl.fandom.com/wiki/Forkith
+  - id: src-wiki-everly
+    kind: wiki
+    trust: corroborating
+    title: "Everly | Dungeon Crawler Carl Wiki"
+    url: https://dungeon-crawler-carl.fandom.com/wiki/Everly
+  - id: src-wiki-ikicha
+    kind: wiki
+    trust: corroborating
+    title: "Ikicha | Dungeon Crawler Carl Wiki"
+    url: https://dungeon-crawler-carl.fandom.com/wiki/Ikicha
+  - id: src-wiki-drakea
+    kind: wiki
+    trust: corroborating
+    title: "Drakea | Dungeon Crawler Carl Wiki"
+    url: https://dungeon-crawler-carl.fandom.com/wiki/Drakea
+  - id: src-wiki-herot
+    kind: wiki
+    trust: corroborating
+    title: "Herot | Dungeon Crawler Carl Wiki"
+    url: https://dungeon-crawler-carl.fandom.com/wiki/Herot
+  - id: src-wiki-allister
+    kind: wiki
+    trust: corroborating
+    title: "Allister | Dungeon Crawler Carl Wiki"
+    url: https://dungeon-crawler-carl.fandom.com/wiki/Allister
+  - id: src-wiki-seventh-floor
+    kind: wiki
+    trust: corroborating
+    title: "Seventh Floor | Dungeon Crawler Carl Wiki"
+    url: https://dungeon-crawler-carl.fandom.com/wiki/Seventh_Floor
+  - id: src-wiki-volteeg
+    kind: wiki
+    trust: corroborating
+    title: "Volteeg | Dungeon Crawler Carl Wiki"
+    url: https://dungeon-crawler-carl.fandom.com/wiki/Volteeg
+  - id: src-reddit-volteeg
+    kind: discussion
+    trust: candidate
+    title: "Volteeg & Chapter Volteeg Discussions | r/DungeonCrawlerCarl"
+    url: https://www.reddit.com/r/DungeonCrawlerCarl/comments/1hyc0w4/chapter_volteeg/
+  - id: src-wiki-milk
+    kind: wiki
+    trust: corroborating
+    title: "Milk | Dungeon Crawler Carl Wiki"
+    url: https://dungeon-crawler-carl.fandom.com/wiki/Milk
+  - id: src-wiki-carl-cookbook-entries
+    kind: wiki
+    trust: corroborating
+    title: "Carl/Cookbook Entries | Dungeon Crawler Carl Wiki"
+    url: https://dungeon-crawler-carl.fandom.com/wiki/Carl/Cookbook_Entries
+  - id: src-sparknotesai-book-5-ch64
+    kind: editorial
+    trust: candidate
+    title: "SparkNotesAI — The Butcher's Masquerade Ch. 64 Summary"
+    url: https://www.sparknotesai.com/books/bda1df1a-1a5a-40b1-a906-3993f3022bdb/chapters/e80d314d-5c1a-4f34-9976-692bb602124c
+claims:
+  - id: F6-CBK-UNL-001
+    domain: other
+    kind: event
+    claim:
+      summary: "Carl selects the Agent Provocateur class on Floor 6 to unlock the Bomb Maker's Workshop required by Cookbook recipes."
+      detail: "concept: cookbook-unlock | subject: Agent Provocateur class pick for Cookbook recipes | owner: carl | scratchpadState: unchanged | triggeredBy: cookbook:recipe workshop prerequisites | book: 5 | chapter: unstated | delivery: delivered-hud-notice | Carl chooses the level-47 Agent Provocateur class over Mordecai's favored Revolutionary class specifically to unlock the advanced Bomb Maker's Workshop and raise Intelligence."
+    evidence:
+      - sourceId: src-wiki-compensated-anarchist
+        locator:
+          book: 5
+        relationship: supports
+        confidence: corroborated
+  - id: F6-CBK-UNL-002
+    domain: skills
+    kind: event
+    claim:
+      summary: "Escape Plan uncovers a hidden second message signed \"P. Hu\" on a sponsor benefactor note in Book 5: Chapter 55."
+      detail: "concept: cookbook-unlock | subject: Escape Plan reveals hidden P. Hu sponsor warning | owner: carl | scratchpadState: unchanged | triggeredBy: skill:Escape Plan activation | book: 5 | chapter: 55 | delivery: delivered-hud-notice | Reveals a hidden warning signed \"P. Hu\" stating Circe Took sponsored Diwata and instructing Carl to give the accompanying potion to Donut."
+    evidence:
+      - sourceId: src-wiki-escape-plan
+        locator:
+          book: 5
+          chapter: 55
+        relationship: supports
+        confidence: corroborated
+      - sourceId: src-wiki-oipan
+        locator:
+          book: 5
+          chapter: 55
+        relationship: corroborates
+        confidence: corroborated
+  - id: F6-CBK-UNL-003
+    domain: other
+    kind: event
+    claim:
+      summary: "Carl learns to split the Cookbook's scratchpad tab into separate pages and working drafts in Book 5: Chapter 64."
+      detail: "concept: cookbook-unlock | subject: Split scratchpad pages and draft workflow | owner: carl | scratchpadState: split-drafts | triggeredBy: action:Masquerade off-camera planning | book: 5 | chapter: 64 | delivery: personal-message-127 | Carl learns to split the Cookbook scratchpad tab into separate pages and working drafts, coordinating off-camera Masquerade plans with his team via the Coffee Shop Author Kit in the bathroom and transcribing drafted pages into the 25th Edition."
+    evidence:
+      - sourceId: src-wiki-cookbook-item
+        locator:
+          book: 5
+          chapter: 64
+        relationship: supports
+        confidence: corroborated
+      - sourceId: src-wiki-chat
+        locator:
+          book: 5
+          chapter: 64
+        relationship: corroborates
+        confidence: corroborated
+      - sourceId: src-wiki-coffee-shop-author-kit
+        locator:
+          book: 5
+          chapter: 64
+        relationship: corroborates
+        confidence: corroborated
+      - sourceId: src-reddit-ch64-start
+        locator:
+          book: 5
+          chapter: 64
+        relationship: context
+        confidence: candidate
+  - id: F6-CBK-ENT-001
+    domain: other
+    kind: event
+    claim:
+      summary: "Carl reads Forkith's 20th Edition synthesis On the Hunting Grounds in Book 5: Chapter 5."
+      detail: "concept: cookbook-entry | subject: On the Hunting Grounds | owner: carl | edition: 20 | author: Forkith | category: lore | revealOrder: 1 | linkedOutcome: Frames Carl's Floor 6 strategy regarding city leadership and hunter patterns | triggeredBy: cookbook:Floor 6 arrival | book: 5 | chapter: 5 | delivery: timeline-event-only-unestablished | Synthesizes earlier reports from Herot, Azin, and Ikicha to establish that Floor 6 biomes and monsters vary by season while its map and political dynamics remain constant."
+    evidence:
+      - sourceId: src-wiki-forkith
+        locator:
+          book: 5
+          chapter: 5
+        relationship: supports
+        confidence: corroborated
+    unknowns:
+      - notification_delivery_unestablished
+  - id: F6-CBK-ENT-002
+    domain: other
+    kind: event
+    claim:
+      summary: "Carl reads Everly's 5th Edition warning On Mercenaries in Book 5: Chapter 6."
+      detail: "concept: cookbook-entry | subject: On Mercenaries | owner: carl | edition: 5 | author: Everly | category: tactical-warning | revealOrder: 2 | linkedOutcome: Discourages careless mercenary contracts on Floor 6 | triggeredBy: cookbook:Floor 6 resource planning | book: 5 | chapter: 6 | delivery: timeline-event-only-unestablished | Warns that hiring Desperado Club mercenaries and a Club Vanquisher healer proved disastrous because fallen mercs cannot be looted yet incur daily pay for the entire floor and personal-space exits strand them."
+    evidence:
+      - sourceId: src-wiki-everly
+        locator:
+          book: 5
+          chapter: 6
+        relationship: supports
+        confidence: corroborated
+    unknowns:
+      - notification_delivery_unestablished
+  - id: F6-CBK-ENT-003
+    domain: other
+    kind: event
+    claim:
+      summary: "Carl reads Ikicha's 11th Edition Yenk proverb and Final Entry in Book 5: Chapter 13."
+      detail: "concept: cookbook-entry | subject: Yenk proverb and resurrected loved one trap | owner: carl | edition: 11 | author: Ikicha | category: farewell | revealOrder: 3 | linkedOutcome: Inoculates Carl psychologically against dungeon-resurrected loved ones | triggeredBy: cookbook:Cookbook study | book: 5 | chapter: 13 | delivery: timeline-event-only-unestablished | Quotes the Yenk proverb \"The burning Yenk needs only to embrace their enemies\" and breaks down in the Final Entry upon seeing a lost loved one twisted into a dungeon construct."
+    evidence:
+      - sourceId: src-wiki-ikicha
+        locator:
+          book: 5
+          chapter: 13
+        relationship: supports
+        confidence: corroborated
+    unknowns:
+      - notification_delivery_unestablished
+  - id: F6-CBK-RPL-001
+    domain: other
+    kind: observation
+    claim:
+      summary: "Carl reads Ikicha's 11th Edition reply expressing kinship with York (10th Edition) in Book 5: Chapter 13."
+      detail: "concept: cookbook-reply | subject: Kinship reply to York | owner: carl | edition: 11 | author: Ikicha | inReplyToAuthor: York | inReplyToEdition: 10 | replyRelation: replies-to | revealOrder: 4 | triggeredBy: cookbook:reading Ikicha personal notes | book: 5 | chapter: 13 | delivery: timeline-event-only-unestablished | Expresses deep loneliness and kinship with York's Book 3 Ch. 15 philosophical notes despite opposite backgrounds and wonders if York survived."
+    evidence:
+      - sourceId: src-wiki-ikicha
+        locator:
+          book: 5
+          chapter: 13
+        relationship: supports
+        confidence: corroborated
+    dependencies:
+      - F6-CBK-ENT-003
+    unknowns:
+      - notification_delivery_unestablished
+  - id: F6-CBK-RPL-002
+    domain: other
+    kind: observation
+    claim:
+      summary: "Carl reads Drakea's 22nd Edition reply to Ikicha's Final Entry condemning resurrected enemy puppets on Floor 6."
+      detail: "concept: cookbook-reply | subject: Anti-puppet warning for Ikicha | owner: carl | edition: 22 | author: Drakea | inReplyToAuthor: Ikicha | inReplyToEdition: 11 | replyRelation: warns-about | revealOrder: 5 | triggeredBy: cookbook:reading Ikicha Final Entry | book: 5 | chapter: unstated | delivery: timeline-event-only-unestablished | Confirms Ikicha's final entry, warns resurrected loved ones are a sadistic enemy puppet show, and dedicates his sky-wide Winter Nebula fire dream to Ikicha."
+    evidence:
+      - sourceId: src-wiki-drakea
+        locator:
+          book: 5
+        relationship: supports
+        confidence: corroborated
+    dependencies:
+      - F6-CBK-ENT-003
+    unknowns:
+      - notification_delivery_unestablished
+  - id: F6-CBK-ENT-004
+    domain: other
+    kind: event
+    claim:
+      summary: "Carl reads Drakea's 22nd Edition Note on Sixth Floor Hunting Grounds advising crawlers to target hunters' coin on Floor 6."
+      detail: "concept: cookbook-entry | subject: Note on Sixth Floor Hunting Grounds | owner: carl | edition: 22 | author: Drakea | category: tactical-warning | revealOrder: 6 | linkedOutcome: Guides Carl's systemic anti-hunter campaign | triggeredBy: cookbook:hunter combat planning | book: 5 | chapter: unstated | delivery: timeline-event-only-unestablished | Notes hunters avoid deadlier Elites and argues inflicting systemic financial ruin hurts hunters far more than killing isolated individuals."
+    evidence:
+      - sourceId: src-wiki-drakea
+        locator:
+          book: 5
+        relationship: supports
+        confidence: corroborated
+    unknowns:
+      - notification_delivery_unestablished
+  - id: F6-CBK-ENT-005
+    domain: other
+    kind: event
+    claim:
+      summary: "Carl reads Herot's 16th Edition notes On NPCs (waking Elites) and On Companions on Floor 6."
+      detail: "concept: cookbook-entry | subject: On NPCs (waking Elites) and On Companions | owner: carl | edition: 16 | author: Herot | category: lore | revealOrder: 7 | linkedOutcome: Carl invokes Herot's NPC-waking framework when trying to warn Signet | triggeredBy: cookbook:Signet quest crisis | book: 5 | chapter: unstated | delivery: timeline-event-only-unestablished | Notes even Elites can be woken up and advises surrounding oneself with trustworthy, competent companions."
+    evidence:
+      - sourceId: src-wiki-herot
+        locator:
+          book: 5
+        relationship: supports
+        confidence: corroborated
+    unknowns:
+      - notification_delivery_unestablished
+  - id: F6-CBK-ENT-006
+    domain: other
+    kind: event
+    claim:
+      summary: "Carl reads Allister's 13th Edition entry on Vampires in Book 5: Chapter 45."
+      detail: "concept: cookbook-entry | subject: Vampires - Blood Hunter vs. Plague Bearer | owner: carl | edition: 13 | author: Allister | category: lore | revealOrder: 8 | linkedOutcome: Frames vampire lore surrounding Miriam Dom and the Blood Hunter arc | triggeredBy: cookbook:vampire encounter | book: 5 | chapter: 45 | delivery: timeline-event-only-unestablished | Contrasts the deliberate Blood Hunter with the compounding-choice Plague Bearer, tied to past Floor 7 Guild of Suffering and Night Wyrm lore."
+    evidence:
+      - sourceId: src-wiki-allister
+        locator:
+          book: 5
+          chapter: 45
+        relationship: supports
+        confidence: corroborated
+      - sourceId: src-wiki-seventh-floor
+        locator:
+          book: 5
+          chapter: 45
+        relationship: corroborates
+        confidence: corroborated
+    unknowns:
+      - notification_delivery_unestablished
+  - id: F6-CBK-ENT-007
+    domain: other
+    kind: event
+    claim:
+      summary: "Carl reads Volteeg's 7th Edition lone grief entry in Book 5: Chapter 47."
+      detail: "concept: cookbook-entry | subject: Volteeg sole entry | owner: carl | edition: 7 | author: Volteeg | category: farewell | revealOrder: 9 | linkedOutcome: Parallels Carl's final scene with Miriam Dom | triggeredBy: cookbook:Cookbook reading | book: 5 | chapter: 47 | delivery: timeline-event-only-unestablished | Volteeg's sole entry in the archive mourns a lost loved one and questions whether surviving the dungeon without her is worth it."
+    evidence:
+      - sourceId: src-wiki-volteeg
+        locator:
+          book: 5
+          chapter: 47
+        relationship: supports
+        confidence: corroborated
+      - sourceId: src-reddit-volteeg
+        locator:
+          book: 5
+          chapter: 47
+        relationship: context
+        confidence: candidate
+    unknowns:
+      - notification_delivery_unestablished
+  - id: F6-CBK-RPL-003
+    domain: other
+    kind: observation
+    claim:
+      summary: "Carl reads Drakea's 22nd Edition end-marker beneath Volteeg's lone entry in Book 5: Chapter 47."
+      detail: "concept: cookbook-reply | subject: Volteeg end marker | owner: carl | edition: 22 | author: Drakea | inReplyToAuthor: Volteeg | inReplyToEdition: 7 | replyRelation: replies-to | revealOrder: 10 | triggeredBy: cookbook:reading Volteeg entry | book: 5 | chapter: 47 | delivery: timeline-event-only-unestablished | Notes it as Volteeg's first, last, and only entry in the Cookbook."
+    evidence:
+      - sourceId: src-wiki-volteeg
+        locator:
+          book: 5
+          chapter: 47
+        relationship: supports
+        confidence: corroborated
+      - sourceId: src-wiki-drakea
+        locator:
+          book: 5
+          chapter: 47
+        relationship: corroborates
+        confidence: corroborated
+    dependencies:
+      - F6-CBK-ENT-007
+    unknowns:
+      - notification_delivery_unestablished
+  - id: F6-CBK-ENT-008
+    domain: other
+    kind: event
+    claim:
+      summary: "Carl reads Milk's 6th Edition Note on Country Bosses in Book 5: Chapter 61."
+      detail: "concept: cookbook-entry | subject: Note on Country Bosses | owner: carl | edition: 6 | author: Milk | category: tactical-warning | revealOrder: 11 | linkedOutcome: Alerts Carl to Country Boss mass-kill hazards before Queen Imogen reveals herself | triggeredBy: cookbook:Masquerade preparation | book: 5 | chapter: 61 | delivery: timeline-event-only-unestablished | Warns never to pick up a Country Boss's persistent Treasure Map drop and recounts a 400-crawler cave fight with fewer than 50 survivors and PvP slaughter that gave Milk her first player-killer skull."
+    evidence:
+      - sourceId: src-wiki-milk
+        locator:
+          book: 5
+          chapter: 61
+        relationship: supports
+        confidence: corroborated
+    unknowns:
+      - notification_delivery_unestablished
+  - id: F6-CBK-ENT-009
+    domain: other
+    kind: event
+    claim:
+      summary: "Carl reads Everly's 5th Edition final entry On Her Death detailing sponsor betrayal in Book 5: Chapter 64."
+      detail: "concept: cookbook-entry | subject: On Her Death Sponsor betrayal | owner: carl | edition: 5 | author: Everly | category: farewell | revealOrder: 12 | linkedOutcome: Sharpens Carl's paranoia against staged narrative traps entering the Masquerade | triggeredBy: cookbook:Masquerade preparation | book: 5 | chapter: 64 | delivery: timeline-event-only-unestablished | Details how sponsor Dictum Waystation Controls, Limited earned Everly's trust before sending a Floor 8 maze-shortcut tool engineered to steer her into a tragic, high-ratings death."
+    evidence:
+      - sourceId: src-wiki-everly
+        locator:
+          book: 5
+          chapter: 64
+        relationship: supports
+        confidence: corroborated
+    unknowns:
+      - notification_delivery_unestablished
+  - id: F6-CBK-RPL-004
+    domain: other
+    kind: observation
+    claim:
+      summary: "Carl reads Drakea's 22nd Edition reply to Everly pleading for exhaustive tactical detail in Book 5: Chapter 64."
+      detail: "concept: cookbook-reply | subject: Drakea detail mandate | owner: carl | edition: 22 | author: Drakea | inReplyToAuthor: Everly | inReplyToEdition: 5 | replyRelation: warns-about | revealOrder: 13 | triggeredBy: cookbook:reading Everly final entry | book: 5 | chapter: 64 | delivery: timeline-event-only-unestablished | Marks Everly's final entry, laments she omitted how she was set up, and begs future authors to be as detailed as possible."
+    evidence:
+      - sourceId: src-wiki-everly
+        locator:
+          book: 5
+          chapter: 64
+        relationship: supports
+        confidence: corroborated
+      - sourceId: src-wiki-drakea
+        locator:
+          book: 5
+          chapter: 64
+        relationship: corroborates
+        confidence: corroborated
+    dependencies:
+      - F6-CBK-ENT-009
+    unknowns:
+      - notification_delivery_unestablished
+  - id: F6-CBK-CRL-001
+    domain: other
+    kind: event
+    claim:
+      summary: "Carl drafts and commits multi-page Butcher's Masquerade operational plans to the 25th Edition in Book 5: Chapter 64."
+      detail: "concept: cookbook-carl-entry | subject: Masquerade operational plan pages | owner: carl | edition: 25 | author: Carl | surface: cookbook-25th-edition | inReplyToAuthor: Drakea | triggeredBy: cookbook:Drakea detail mandate and Masquerade trap | book: 5 | chapter: 64 | delivery: personal-message-127 | Drafted via Coffee Shop Author Kit in the bathroom and committed as split Pages 1, 4, 5, 7, and 10, flagging the Masquerade as a trap and listing primary survival and secondary objectives (killing Hunters, Lucia Mar, Queen Imogen, Eva Sigrid, sending Changelings down, solving the Tina Quest)."
+    evidence:
+      - sourceId: src-wiki-carl-cookbook-entries
+        locator:
+          book: 5
+          chapter: 64
+        relationship: supports
+        confidence: corroborated
+      - sourceId: src-sparknotesai-book-5-ch64
+        locator:
+          book: 5
+          chapter: 64
+        relationship: corroborates
+        confidence: candidate
+    dependencies:
+      - F6-CBK-UNL-003
+      - F6-CBK-RPL-004
+  - id: F6-CBK-DOS-001
+    domain: other
+    kind: observation
+    claim:
+      summary: "Carl learns Everly (5th Edition) was a Desperado Club member with chitin who died on Floor 8 via a sponsor trap in Book 5: Chapters 6 and 64."
+      detail: "concept: cookbook-author-dossier | subject: Everly biology and Floor 8 death | owner: carl | edition: 5 | author: Everly | knownStatusAtReveal: deceased | triggeredBy: cookbook:reading Everly entries | book: 5 | chapter: 64 | delivery: timeline-event-only-unestablished | Debuts in Ch. 6 as a Desperado Club member from thousands of cycles ago mentioning chitin, and confirmed deceased in Ch. 64 on Floor 8 via a trap set by sponsor Dictum Waystation Controls, Limited."
+    evidence:
+      - sourceId: src-wiki-everly
+        locator:
+          book: 5
+          chapter: 64
+        relationship: supports
+        confidence: corroborated
+    dependencies:
+      - F6-CBK-ENT-002
+      - F6-CBK-ENT-009
+    unknowns:
+      - notification_delivery_unestablished
+  - id: F6-CBK-DOS-002
+    domain: other
+    kind: observation
+    claim:
+      summary: "Carl learns Ikicha (11th Edition) was a castrated male Yenk whose Floor 6 Hunting Grounds were frozen in Book 5: Chapter 13."
+      detail: "concept: cookbook-author-dossier | subject: Ikicha species and psychological collapse | owner: carl | edition: 11 | author: Ikicha | knownStatusAtReveal: unknown | triggeredBy: cookbook:reading Forkith and Ikicha entries | book: 5 | chapter: 13 | delivery: timeline-event-only-unestablished | Identified as a castrated male Yenk whose Floor 6 Hunting Grounds were frozen and whose final note records collapse over a twisted resurrected loved one."
+    evidence:
+      - sourceId: src-wiki-ikicha
+        locator:
+          book: 5
+          chapter: 13
+        relationship: supports
+        confidence: corroborated
+    dependencies:
+      - F6-CBK-ENT-003
+    unknowns:
+      - notification_delivery_unestablished
+  - id: F6-CBK-DOS-003
+    domain: other
+    kind: observation
+    claim:
+      summary: "Carl learns Milk (6th Edition) has claws and earned her first player-killer skull after a 400-crawler Country Boss fight in Book 5: Chapter 61."
+      detail: "concept: cookbook-author-dossier | subject: Milk claws and Country Boss trauma | owner: carl | edition: 6 | author: Milk | knownStatusAtReveal: unknown | triggeredBy: cookbook:reading Milk Country Boss entry | book: 5 | chapter: 61 | delivery: timeline-event-only-unestablished | Reveals Milk possesses claws, survived a 400-crawler Country Boss battle with fewer than 50 survivors, and earned her first player-killer skull in the Treasure Map aftermath."
+    evidence:
+      - sourceId: src-wiki-milk
+        locator:
+          book: 5
+          chapter: 61
+        relationship: supports
+        confidence: corroborated
+    dependencies:
+      - F6-CBK-ENT-008
+    unknowns:
+      - notification_delivery_unestablished

@@ -2,6 +2,7 @@ export const ROOT_NAVIGATION = [
   { id: "crawler", label: "CRAWLER" },
   { id: "inventory", label: "INVENTORY" },
   { id: "workshop", label: "WORKSHOP" },
+  { id: "cookbook", label: "COOKBOOK" },
   { id: "skills", label: "SKILLS" },
   { id: "magic", label: "MAGIC" },
   { id: "quests", label: "QUESTS" },

@@ -1,0 +1,482 @@
+schemaVersion: crawler-research/v1
+storyId: dcc
+floor: 5
+sources:
+  - id: src-wiki-cookbook-item
+    kind: wiki
+    trust: corroborating
+    title: "Dungeon Anarchist's Cookbook (Item) | Dungeon Crawler Carl Wiki"
+    url: https://dungeon-crawler-carl.fandom.com/wiki/Dungeon_Anarchist%27s_Cookbook_(Item)
+  - id: src-wiki-coffee-shop-author-kit
+    kind: wiki
+    trust: corroborating
+    title: "Coffee Shop Author Kit | Dungeon Crawler Carl Wiki"
+    url: https://dungeon-crawler-carl.fandom.com/wiki/Coffee_Shop_Author_Kit
+  - id: src-wiki-chat
+    kind: wiki
+    trust: corroborating
+    title: "Chat | Dungeon Crawler Carl Wiki"
+    url: https://dungeon-crawler-carl.fandom.com/wiki/Chat
+  - id: src-wiki-batbilge
+    kind: wiki
+    trust: corroborating
+    title: "Batbilge | Dungeon Crawler Carl Wiki"
+    url: https://dungeon-crawler-carl.fandom.com/wiki/Batbilge
+  - id: src-wiki-allister
+    kind: wiki
+    trust: corroborating
+    title: "Allister | Dungeon Crawler Carl Wiki"
+    url: https://dungeon-crawler-carl.fandom.com/wiki/Allister
+  - id: src-wiki-coolie
+    kind: wiki
+    trust: corroborating
+    title: "Coolie | Dungeon Crawler Carl Wiki"
+    url: https://dungeon-crawler-carl.fandom.com/wiki/Coolie
+  - id: src-hallocrawler-coolie
+    kind: fan-compendium
+    trust: corroborating
+    title: "Coolie – Dungeon Crawler Carl character (spoiler-free) | HalloCrawler"
+    url: https://hallocrawler.com/characters/coolie/
+  - id: src-wiki-production-trailer
+    kind: wiki
+    trust: corroborating
+    title: "Production Trailer | Dungeon Crawler Carl Wiki"
+    url: https://dungeon-crawler-carl.fandom.com/wiki/Production_Trailer
+  - id: src-wiki-sinjin
+    kind: wiki
+    trust: corroborating
+    title: "Sinjin | Dungeon Crawler Carl Wiki"
+    url: https://dungeon-crawler-carl.fandom.com/wiki/Sinjin
+  - id: src-wiki-azin
+    kind: wiki
+    trust: corroborating
+    title: "Azin | Dungeon Crawler Carl Wiki"
+    url: https://dungeon-crawler-carl.fandom.com/wiki/Azin
+  - id: src-wiki-priestly
+    kind: wiki
+    trust: corroborating
+    title: "Priestly | Dungeon Crawler Carl Wiki"
+    url: https://dungeon-crawler-carl.fandom.com/wiki/Priestly
+  - id: src-wiki-milk
+    kind: wiki
+    trust: corroborating
+    title: "Milk | Dungeon Crawler Carl Wiki"
+    url: https://dungeon-crawler-carl.fandom.com/wiki/Milk
+  - id: src-wiki-porthus
+    kind: wiki
+    trust: corroborating
+    title: "Porthus | Dungeon Crawler Carl Wiki"
+    url: https://dungeon-crawler-carl.fandom.com/wiki/Porthus
+  - id: src-wiki-justice-light
+    kind: wiki
+    trust: corroborating
+    title: "Justice Light | Dungeon Crawler Carl Wiki"
+    url: https://dungeon-crawler-carl.fandom.com/wiki/Justice_Light
+  - id: src-wiki-rickard
+    kind: wiki
+    trust: corroborating
+    title: "Rickard | Dungeon Crawler Carl Wiki"
+    url: https://dungeon-crawler-carl.fandom.com/wiki/Rickard
+  - id: src-wiki-carl-cookbook-entries
+    kind: wiki
+    trust: corroborating
+    title: "Carl/Cookbook Entries | Dungeon Crawler Carl Wiki"
+    url: https://dungeon-crawler-carl.fandom.com/wiki/Carl/Cookbook_Entries
+  - id: src-wiki-carl-mantra
+    kind: wiki
+    trust: corroborating
+    title: "Evolution of Carl's Mantra & Related Passages | Dungeon Crawler Carl Wiki"
+    url: https://dungeon-crawler-carl.fandom.com/wiki/Evolution_of_Carl%27s_Mantra_%26_Related_Passages
+  - id: src-wiki-drakea-kerchief
+    kind: wiki
+    trust: corroborating
+    title: "Drakea's Enchanted Kerchief of Disorder | Dungeon Crawler Carl Wiki"
+    url: https://dungeon-crawler-carl.fandom.com/wiki/Drakea%27s_Enchanted_Kerchief_of_Disorder
+  - id: src-wiki-compensated-anarchist
+    kind: wiki
+    trust: corroborating
+    title: "Compensated Anarchist Class | Dungeon Crawler Carl Wiki"
+    url: https://dungeon-crawler-carl.fandom.com/wiki/Compensated_Anarchist_Class
+claims:
+  - id: F5-CBK-UNL-001
+    domain: other
+    kind: event
+    claim:
+      summary: "Carl obtains the Coffee Shop Author Kit in Book 4: Chapter 13, shifting the hidden Cookbook scratchpad tab to third position."
+      detail: "concept: cookbook-unlock | subject: Coffee Shop Author Kit tab shift | owner: carl | scratchpadState: shifted-tab-3 | triggeredBy: item:Gold Makeup Sex is the Best Sex Box | book: 4 | chapter: 13 | delivery: personal-message-127 | Grants Interface Enhancement Scratchpad +1 Page via synced magical paper, quill, and ink, inserting a synced-paper tab and shifting the hidden Cookbook tab from second to third position."
+    evidence:
+      - sourceId: src-wiki-coffee-shop-author-kit
+        locator:
+          book: 4
+          chapter: 13
+        relationship: supports
+        confidence: corroborated
+      - sourceId: src-wiki-chat
+        locator:
+          book: 4
+          chapter: 13
+        relationship: corroborates
+        confidence: corroborated
+      - sourceId: src-wiki-cookbook-item
+        locator:
+          book: 4
+          chapter: 13
+        relationship: corroborates
+        confidence: corroborated
+  - id: F5-CBK-UNL-002
+    domain: other
+    kind: event
+    claim:
+      summary: "Carl refuses to name his intelligence source during Borant's Book 4: Chapter 18 assassination inquiry to avoid triggering Cookbook erasure."
+      detail: "concept: cookbook-unlock | subject: Interrogation secrecy preservation | owner: carl | scratchpadState: unchanged | triggeredBy: action:Borant assassination inquiry | book: 4 | chapter: 18 | delivery: timeline-event-only-unestablished | Following Loita's assassination, Carl declines an investigator's offer to name his source because disclosing the Cookbook's existence to anyone triggers instant erasure."
+    evidence:
+      - sourceId: src-wiki-cookbook-item
+        locator:
+          book: 4
+          chapter: 18
+        relationship: supports
+        confidence: corroborated
+    unknowns:
+      - notification_delivery_unestablished
+  - id: F5-CBK-ENT-001
+    domain: other
+    kind: event
+    claim:
+      summary: "Carl reads Batbilge's 12th Edition final entry warning about the Marketplace Interface valuation bug in Book 4: Chapter 3."
+      detail: "concept: cookbook-entry | subject: Marketplace 50M Gold valuation bug | owner: carl | edition: 12 | author: Batbilge | category: tactical-warning | revealOrder: 1 | linkedOutcome: Prevents Carl from exposing the Cookbook to marketplace scans | triggeredBy: cookbook:marketplace preparation | book: 4 | chapter: 3 | delivery: timeline-event-only-unestablished | Warns that the Marketplace Interface uses an alternate valuation engine that flags the Cookbook as a unique heirloom worth roughly 50 million gold, risking exposure."
+    evidence:
+      - sourceId: src-wiki-batbilge
+        locator:
+          book: 4
+          chapter: 3
+        relationship: supports
+        confidence: corroborated
+      - sourceId: src-wiki-cookbook-item
+        locator:
+          book: 4
+          chapter: 3
+        relationship: corroborates
+        confidence: corroborated
+    unknowns:
+      - notification_delivery_unestablished
+  - id: F5-CBK-RPL-001
+    domain: other
+    kind: observation
+    claim:
+      summary: "Carl reads Allister's 13th Edition reply advising owners to stash the Cookbook before using the marketplace in Book 4: Chapter 3."
+      detail: "concept: cookbook-reply | subject: Marketplace stashing countermeasure | owner: carl | edition: 13 | author: Allister | inReplyToAuthor: Batbilge | inReplyToEdition: 12 | replyRelation: warns-about | revealOrder: 2 | triggeredBy: cookbook:reading Batbilge entry | book: 4 | chapter: 3 | delivery: timeline-event-only-unestablished | Notes Batbilge's entry appears to be his last and advises leaving the Cookbook behind (casually on one's bed) whenever accessing the marketplace."
+    evidence:
+      - sourceId: src-wiki-allister
+        locator:
+          book: 4
+          chapter: 3
+        relationship: supports
+        confidence: corroborated
+    dependencies:
+      - F5-CBK-ENT-001
+    unknowns:
+      - notification_delivery_unestablished
+  - id: F5-CBK-ENT-002
+    domain: other
+    kind: event
+    claim:
+      summary: "Carl reads Coolie's 19th Edition entries On Shows and Final Entry in Book 4: Chapters 17–18."
+      detail: "concept: cookbook-entry | subject: On Shows and Orbital Trailer Forcefield | owner: carl | edition: 19 | author: Coolie | category: exploit | revealOrder: 3 | linkedOutcome: Carl exploits production-trailer forcefield integrity to assassinate Borant admin Loita | triggeredBy: cookbook:Loita assassination planning | book: 4 | chapter: 17 | delivery: timeline-event-only-unestablished | Describes a low-orbit production vessel with an open forcefield window and recounts detonating bugbear paste in his boots to kill two admins—the forcefield kept the ship intact and the admins were holos, leaving Coolie freezing and suffocating while looking down at Qurux."
+    evidence:
+      - sourceId: src-wiki-coolie
+        locator:
+          book: 4
+          chapter: 17
+        relationship: supports
+        confidence: corroborated
+      - sourceId: src-hallocrawler-coolie
+        locator:
+          book: 4
+          chapter: 18
+        relationship: corroborates
+        confidence: corroborated
+      - sourceId: src-wiki-production-trailer
+        locator:
+          book: 4
+          chapter: 18
+        relationship: corroborates
+        confidence: corroborated
+    unknowns:
+      - notification_delivery_unestablished
+  - id: F5-CBK-ENT-003
+    domain: other
+    kind: event
+    claim:
+      summary: "Carl reads Sinjin's 15th Edition final entry on Kuraokami worship and automatic smiting in Book 4: Chapter 30."
+      detail: "concept: cookbook-entry | subject: Deity worship and smiting rules | owner: carl | edition: 15 | author: Sinjin | category: tactical-warning | revealOrder: 4 | linkedOutcome: Informs Carl's caution regarding deity-worship obligations and smiting hazards | triggeredBy: cookbook:temple and god research | book: 4 | chapter: 30 | delivery: timeline-event-only-unestablished | Documents deity-worship rules via Kuraokami, noting missed days trigger debuffs and a 50% smite chance, while voluntarily leaving the faith triggers an automatic smite."
+    evidence:
+      - sourceId: src-wiki-sinjin
+        locator:
+          book: 4
+          chapter: 30
+        relationship: supports
+        confidence: corroborated
+    unknowns:
+      - notification_delivery_unestablished
+  - id: F5-CBK-RPL-002
+    domain: other
+    kind: observation
+    claim:
+      summary: "Carl reads Azin's 17th Edition reply marking Sinjin's final entry and warning against gods in Book 4: Chapter 30."
+      detail: "concept: cookbook-reply | subject: Permanent smite warning | owner: carl | edition: 17 | author: Azin | inReplyToAuthor: Sinjin | inReplyToEdition: 15 | replyRelation: warns-about | revealOrder: 5 | triggeredBy: cookbook:reading Sinjin entry | book: 4 | chapter: 30 | delivery: timeline-event-only-unestablished | Confirms Sinjin's final entry, reports a party member whose blindness debuff became permanent after being smitten, and warns future crawlers to stay away from gods."
+    evidence:
+      - sourceId: src-wiki-azin
+        locator:
+          book: 4
+          chapter: 30
+        relationship: supports
+        confidence: corroborated
+    dependencies:
+      - F5-CBK-ENT-003
+    unknowns:
+      - notification_delivery_unestablished
+  - id: F5-CBK-ENT-004
+    domain: other
+    kind: event
+    claim:
+      summary: "Carl reads Priestly's 14th Edition entry and map of Larracos in Book 4: Chapter 33."
+      detail: "concept: cookbook-entry | subject: Larracos map and layout | owner: carl | edition: 14 | author: Priestly | category: lore | revealOrder: 6 | linkedOutcome: Provides Carl's core map and advance intelligence for Floor 9 / Larracos | triggeredBy: cookbook:future floor research | book: 4 | chapter: 33 | delivery: timeline-event-only-unestablished | Depicts Floor 9's central city of Larracos as a layered inverted cone, sketches a detailed map, describes pleasure districts, and warns that once three Faction Wars armies remain the city and its NPCs are wiped out."
+    evidence:
+      - sourceId: src-wiki-priestly
+        locator:
+          book: 4
+          chapter: 33
+        relationship: supports
+        confidence: corroborated
+      - sourceId: src-wiki-cookbook-item
+        locator:
+          book: 4
+          chapter: 33
+        relationship: corroborates
+        confidence: corroborated
+    unknowns:
+      - notification_delivery_unestablished
+  - id: F5-CBK-RPL-003
+    domain: other
+    kind: observation
+    claim:
+      summary: "Carl reads Priestly's 14th Edition expansion on Milk's 6th Edition map of Larracos in Book 4: Chapter 33."
+      detail: "concept: cookbook-reply | subject: Larracos map expansion | owner: carl | edition: 14 | author: Priestly | inReplyToAuthor: Milk | inReplyToEdition: 6 | replyRelation: expands-on | revealOrder: 7 | triggeredBy: cookbook:reading Priestly Larracos entry | book: 4 | chapter: 33 | delivery: timeline-event-only-unestablished | Assesses Milk's original map of Larracos as still accurate though lacking detail and draws a more detailed map."
+    evidence:
+      - sourceId: src-wiki-priestly
+        locator:
+          book: 4
+          chapter: 33
+        relationship: supports
+        confidence: corroborated
+      - sourceId: src-wiki-milk
+        locator:
+          book: 4
+          chapter: 33
+        relationship: corroborates
+        confidence: corroborated
+    dependencies:
+      - F5-CBK-ENT-004
+    unknowns:
+      - notification_delivery_unestablished
+  - id: F5-CBK-ENT-005
+    domain: other
+    kind: event
+    claim:
+      summary: "Carl reads Porthus's 2nd Edition final entry announcing his exit deal and vow to keep fighting in Book 4: Chapter 34."
+      detail: "concept: cookbook-entry | subject: Porthus exit deal vow | owner: carl | edition: 2 | author: Porthus | category: farewell | revealOrder: 8 | linkedOutcome: Establishes that early deal-taking authors may still be resisting outside the dungeon | triggeredBy: cookbook:end-of-book notes study | book: 4 | chapter: 34 | delivery: timeline-event-only-unestablished | Expresses inadequacy as first recipient and 2nd Edition author, declares he is taking a deal, notes outsiders can live thousands of years, and vows to keep fighting."
+    evidence:
+      - sourceId: src-wiki-porthus
+        locator:
+          book: 4
+          chapter: 34
+        relationship: supports
+        confidence: corroborated
+    unknowns:
+      - notification_delivery_unestablished
+  - id: F5-CBK-ENT-006
+    domain: other
+    kind: event
+    claim:
+      summary: "Carl reads Justice Light's 8th Edition trap designs and shopkeeper-killing confession on Floor 5."
+      detail: "concept: cookbook-entry | subject: Trap designs and shopkeeper loot warning | owner: carl | edition: 8 | author: Justice Light | category: recipe | revealOrder: 9 | linkedOutcome: Warns against killing merchant NPCs and provides foundational trap mechanics | triggeredBy: cookbook:Cookbook study | book: 4 | chapter: unstated | delivery: timeline-event-only-unestablished | Pairs trap designs with a confession of killing a 6th-floor trap shopkeeper in anger over an insult, noting killed shopkeepers drop only shelf items and urging crawlers to minimize innocent kills."
+    evidence:
+      - sourceId: src-wiki-justice-light
+        locator:
+          book: 4
+        relationship: supports
+        confidence: corroborated
+      - sourceId: src-wiki-cookbook-item
+        locator:
+          book: 4
+        relationship: corroborates
+        confidence: corroborated
+    unknowns:
+      - notification_delivery_unestablished
+  - id: F5-CBK-ENT-007
+    domain: other
+    kind: event
+    claim:
+      summary: "Carl reads Rickard's sparse 24th Edition personal notes on Floor 5."
+      detail: "concept: cookbook-entry | subject: Rickard 24th Edition notes | owner: carl | edition: 24 | author: Rickard | category: personal-note | revealOrder: 10 | linkedOutcome: Identifies the 24th Edition's immediate prior holder | triggeredBy: cookbook:end-of-book notes study | book: 4 | chapter: unstated | delivery: timeline-event-only-unestablished | Sparse contributions by Carl's immediate predecessor noting his pregnant wife vanished upon passing through the dungeon doors."
+    evidence:
+      - sourceId: src-wiki-rickard
+        locator:
+          book: 4
+        relationship: supports
+        confidence: corroborated
+      - sourceId: src-wiki-cookbook-item
+        locator:
+          book: 4
+        relationship: corroborates
+        confidence: corroborated
+    unknowns:
+      - verbatim_excerpt_unrecorded
+      - notification_delivery_unestablished
+  - id: F5-CBK-CRL-001
+    domain: other
+    kind: event
+    claim:
+      summary: "Carl dedicates Loita's assassination to Coolie and Bonnie in the 25th Edition in Book 4: Chapter 18."
+      detail: "concept: cookbook-carl-entry | subject: Loita assassination dedication | owner: carl | edition: 25 | author: Carl | surface: cookbook-25th-edition | inReplyToAuthor: Coolie | triggeredBy: action:Loita assassination | book: 4 | chapter: 18 | delivery: personal-message-127 | Addresses Coolie directly, credits Coolie's passage for the confidence and knowledge to act, dedicates the kill to Coolie and Bonnie, and logs his first administrator kill as \"One.\""
+    evidence:
+      - sourceId: src-wiki-carl-cookbook-entries
+        locator:
+          book: 4
+          chapter: 18
+        relationship: supports
+        confidence: corroborated
+      - sourceId: src-wiki-carl-mantra
+        locator:
+          book: 4
+          chapter: 18
+        relationship: corroborates
+        confidence: corroborated
+    dependencies:
+      - F5-CBK-ENT-002
+  - id: F5-CBK-DOS-001
+    domain: other
+    kind: observation
+    claim:
+      summary: "Carl learns Allister's 13th Edition Cookbook took the form of T'Ghee playing cards and Batbilge (12th Edition) likely vanished after the marketplace bug in Book 4: Chapter 3."
+      detail: "concept: cookbook-author-dossier | subject: Allister card form and Batbilge fate | owner: carl | edition: 13 | author: Allister | knownStatusAtReveal: unknown | triggeredBy: cookbook:reading marketplace entries | book: 4 | chapter: 3 | delivery: timeline-event-only-unestablished | Reveals Allister's Cookbook manifested as a deck of T'Ghee playing cards tied to his meditation religion while Batbilge's entry appears to be his last."
+    evidence:
+      - sourceId: src-wiki-allister
+        locator:
+          book: 4
+          chapter: 3
+        relationship: supports
+        confidence: corroborated
+      - sourceId: src-wiki-batbilge
+        locator:
+          book: 4
+          chapter: 3
+        relationship: corroborates
+        confidence: corroborated
+    dependencies:
+      - F5-CBK-RPL-001
+    unknowns:
+      - notification_delivery_unestablished
+  - id: F5-CBK-DOS-002
+    domain: other
+    kind: observation
+    claim:
+      summary: "Carl learns Coolie (19th Edition) hailed from Qurux and died in a low-orbit production vessel in Book 4: Chapter 18."
+      detail: "concept: cookbook-author-dossier | subject: Coolie homeworld and death | owner: carl | edition: 19 | author: Coolie | knownStatusAtReveal: deceased | triggeredBy: cookbook:reading Coolie's final entry | book: 4 | chapter: 18 | delivery: timeline-event-only-unestablished | Confirms Coolie's homeworld Qurux and his death by freezing and suffocation in a low-orbit production vessel after a failed attack on holographic admins."
+    evidence:
+      - sourceId: src-wiki-coolie
+        locator:
+          book: 4
+          chapter: 18
+        relationship: supports
+        confidence: corroborated
+      - sourceId: src-hallocrawler-coolie
+        locator:
+          book: 4
+          chapter: 18
+        relationship: corroborates
+        confidence: corroborated
+    dependencies:
+      - F5-CBK-ENT-002
+    unknowns:
+      - notification_delivery_unestablished
+  - id: F5-CBK-DOS-003
+    domain: other
+    kind: observation
+    claim:
+      summary: "Carl learns from Mordecai that Drakea (22nd Edition) held a magic-based equivalent of Compensated Anarchist in Book 4: Chapter 28."
+      detail: "concept: cookbook-author-dossier | subject: Drakea class background | owner: carl | edition: 22 | author: Drakea | knownStatusAtReveal: unknown | triggeredBy: item:Drakea's Enchanted Kerchief of Disorder | book: 4 | chapter: 28 | delivery: timeline-event-only-unestablished | When Drakea's Enchanted Kerchief of Disorder surfaces, Carl feigns ignorance while Mordecai explains Drakea held a more magic-based equivalent of the Compensated Anarchist class."
+    evidence:
+      - sourceId: src-wiki-drakea-kerchief
+        locator:
+          book: 4
+          chapter: 28
+        relationship: supports
+        confidence: corroborated
+      - sourceId: src-wiki-compensated-anarchist
+        locator:
+          book: 4
+          chapter: 28
+        relationship: corroborates
+        confidence: corroborated
+    unknowns:
+      - notification_delivery_unestablished
+  - id: F5-CBK-DOS-004
+    domain: other
+    kind: observation
+    claim:
+      summary: "Carl learns Sinjin (15th Edition) had paws, worshipped Kuraokami, and is presumed smitten to death in Book 4: Chapter 30."
+      detail: "concept: cookbook-author-dossier | subject: Sinjin biology and presumed death | owner: carl | edition: 15 | author: Sinjin | knownStatusAtReveal: deceased | triggeredBy: cookbook:reading Sinjin and Azin entries | book: 4 | chapter: 30 | delivery: timeline-event-only-unestablished | Sinjin is shown to have paws, worshipped Kuraokami, and Azin marks this as Sinjin's final entry."
+    evidence:
+      - sourceId: src-wiki-sinjin
+        locator:
+          book: 4
+          chapter: 30
+        relationship: supports
+        confidence: corroborated
+      - sourceId: src-wiki-azin
+        locator:
+          book: 4
+          chapter: 30
+        relationship: corroborates
+        confidence: corroborated
+    dependencies:
+      - F5-CBK-RPL-002
+    unknowns:
+      - notification_delivery_unestablished
+  - id: F5-CBK-DOS-005
+    domain: other
+    kind: observation
+    claim:
+      summary: "Carl confirms Porthus authored the 2nd Edition and accepted an exit deal in Book 4: Chapter 34."
+      detail: "concept: cookbook-author-dossier | subject: Porthus 2nd Edition and exit deal | owner: carl | edition: 2 | author: Porthus | knownStatusAtReveal: alive-former-crawler | triggeredBy: cookbook:reading Porthus final entry | book: 4 | chapter: 34 | delivery: timeline-event-only-unestablished | Confirms Porthus authored the 2nd Edition and accepted an exit deal, vowing to keep fighting outside."
+    evidence:
+      - sourceId: src-wiki-porthus
+        locator:
+          book: 4
+          chapter: 34
+        relationship: supports
+        confidence: corroborated
+    dependencies:
+      - F5-CBK-ENT-005
+    unknowns:
+      - notification_delivery_unestablished
+  - id: F5-CBK-DOS-006
+    domain: other
+    kind: observation
+    claim:
+      summary: "The Book 4 Epilogue reveals to readers that OIPAN executive Dr. P. Hu is Porthus (2nd Edition), alive after 100 seasons of indentureship."
+      detail: "concept: cookbook-author-dossier | subject: Porthus post-crawl identity as Dr. P. Hu | owner: other:Porthus | edition: 2 | author: Porthus | knownStatusAtReveal: alive-former-crawler | triggeredBy: other:Book 4 Epilogue reader reveal | book: 4 | chapter: unstated | delivery: non-carl-recipient | Reader-only Epilogue reveal showing Dr. P. Hu, CEO and President of Outreach Operations of Carl's sponsor OIPAN, is Porthus after serving 100 seasons of indentureship; Carl remains unaware on Floor 5."
+    evidence:
+      - sourceId: src-wiki-porthus
+        locator:
+          book: 4
+          section: Epilogue
+        relationship: supports
+        confidence: corroborated
+      - sourceId: src-wiki-cookbook-item
+        locator:
+          book: 4
+          section: Epilogue
+        relationship: corroborates
+        confidence: corroborated

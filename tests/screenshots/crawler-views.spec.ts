@@ -10,7 +10,7 @@ async function preparePage(page: Page) {
   await page.evaluate(async () => { await document.fonts.ready; window.scrollTo(0, 0); });
 }
 
-async function selectTopLevelTab(page: Page, name: "CRAWLER" | "INVENTORY" | "SKILLS" | "MAGIC" | "QUESTS" | "MAP" | "RATINGS" | "PARTY" | "PET" | "MESSAGES" | "NOTIFICATIONS") {
+async function selectTopLevelTab(page: Page, name: "CRAWLER" | "INVENTORY" | "COOKBOOK" | "SKILLS" | "MAGIC" | "QUESTS" | "MAP" | "RATINGS" | "PARTY" | "PET" | "MESSAGES" | "NOTIFICATIONS") {
   const navigation = page.getByRole("navigation", { name: "Main Navigation" });
   const tab = navigation.getByRole("button", { name: new RegExp(`^${name}\\b`) });
   await tab.click();
@@ -117,6 +117,14 @@ test("export Map showcasing latest available Floor 7 The Great Race", async ({ p
     return Boolean(img && img.complete && img.naturalWidth > 0);
   });
   await capture(page, "map");
+});
+test("export Cookbook Archive with threaded marginalia", async ({ page }) => {
+  await selectTopLevelTab(page, "COOKBOOK");
+  const cookbookView = page.getByTestId("cookbook-view");
+  await expect(cookbookView).toBeVisible();
+  await expect(cookbookView.getByRole("heading", { level: 1, name: "COOKBOOK" })).toBeVisible();
+  await expect(page.getByTestId("cookbook-archive")).toContainText("Rosetta Thagra");
+  await capture(page, "cookbook");
 });
 test("export Ratings", async ({ page }) => { await selectTopLevelTab(page, "RATINGS"); await expect(page.getByRole("heading", { name: "RATINGS", exact: true })).toBeVisible(); await capture(page, "ratings"); });
 test("export Party after the sourced formation sequence", async ({ page }) => { await selectTopLevelTab(page, "PARTY"); await expect(page.getByRole("heading", { name: "PARTY", exact: true })).toBeVisible(); await expect(page.getByLabel("The Royal Court of Princess Donut roster", { exact: true })).toContainText("Princess Donut"); await capture(page, "party"); });
