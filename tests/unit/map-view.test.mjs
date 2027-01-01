@@ -15,13 +15,15 @@ const compiledTimeline = JSON.parse(
   fs.readFileSync(path.join(REPO_ROOT, "data/compiled-timeline.json"), "utf8"),
 );
 
-test("every Floor 1–6 map node references a valid compiled event ID and base image exists in public/maps/", () => {
-  assert.equal(FLOOR_MAP_DEFINITIONS.length, 6);
+test("all nine Floor 1–9 map assets exist and every Floors 1–7 node references a valid compiled event ID", () => {
+  assert.equal(FLOOR_MAP_DEFINITIONS.length, 9);
   const eventIds = new Set(compiledTimeline.events.map((e) => e.id));
   for (const def of FLOOR_MAP_DEFINITIONS) {
     const imgPath = path.join(REPO_ROOT, "public", def.imagePath);
     assert.ok(fs.existsSync(imgPath), `Missing map image: ${imgPath}`);
-    assert.ok(def.nodes.length > 0, `Floor ${def.floor} should define map nodes`);
+    if (def.floor <= 7) {
+      assert.ok(def.nodes.length > 0, `Floor ${def.floor} should define map nodes`);
+    }
     for (const node of def.nodes) {
       assert.ok(
         eventIds.has(node.discoveredAtEventId),
@@ -32,12 +34,12 @@ test("every Floor 1–6 map node references a valid compiled event ID and base i
   }
 });
 
-test("deriveMapPresentation enforces explicit floor-entry gating and fog-of-war across Floors 1–6", () => {
+test("deriveMapPresentation enforces explicit floor-entry gating and fog-of-war across Floors 1–7 while keeping Floors 8–9 hidden", () => {
   const enteredF1 = compiledTimeline.events.find((e) => e.id === "evt-f1-entered");
   const earlyAccessF2 = compiledTimeline.events.find((e) => e.id === "evt-f2-early-access");
   const enteredF2 = compiledTimeline.events.find((e) => e.id === "evt-f2-entered");
   const hoarderEvt = compiledTimeline.events.find((e) => e.id === "evt-f1-royal-court-hoarder");
-  const exitF6 = compiledTimeline.events.find((e) => e.id === "evt-f6-descended");
+  const collapseF7 = compiledTimeline.events.find((e) => e.id === "evt-f7-collapsed");
 
   const boundary = findCapabilityUnlockBoundary(compiledTimeline, "map");
   assert.equal(boundary?.sequence, enteredF1.sequence);
@@ -92,16 +94,16 @@ test("deriveMapPresentation enforces explicit floor-entry gating and fog-of-war 
     "f1-hoarder-lair",
   );
 
-  // At Floor 6 exit, Floors 1–6 are all charted and Floor 6 has all 7 landmarks & 6 routes
-  const atF6Exit = deriveMapPresentation({
+  // At Floor 7 collapse, Floors 1–7 are charted, Floor 7 auto-selects with 5 nodes & 4 routes, and Floors 8–9 stay hidden
+  const atF7Collapse = deriveMapPresentation({
     events: compiledTimeline.events,
-    sequence: exitF6.sequence,
+    sequence: collapseF7.sequence,
   });
-  assert.equal(atF6Exit.selectedFloor, 6);
+  assert.equal(atF7Collapse.selectedFloor, 7);
   assert.deepEqual(
-    atF6Exit.floorOptions.map((o) => o.floor),
-    [1, 2, 3, 4, 5, 6],
+    atF7Collapse.floorOptions.map((o) => o.floor),
+    [1, 2, 3, 4, 5, 6, 7],
   );
-  assert.equal(atF6Exit.discoveredNodes.length, 7);
-  assert.equal(atF6Exit.discoveredRoutes.length, 6);
+  assert.equal(atF7Collapse.discoveredNodes.length, 5);
+  assert.equal(atF7Collapse.discoveredRoutes.length, 4);
 });

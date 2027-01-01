@@ -111,7 +111,7 @@ export function deriveMapPresentation({
     };
   });
 
-  // If the user hasn't picked an override, follow the current replay floor (or fall back to the highest charted floor if on Floor 4+)
+  // If the user hasn't picked an override, follow the current replay floor.
   const preferredFloor =
     selectedFloorOverride !== undefined &&
     selectedFloorOverride !== null &&

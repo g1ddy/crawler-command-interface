@@ -1,6 +1,6 @@
 import { test, expect } from "@playwright/test";
 
-test("MAP renders interactive Floors 1-6 charts, switches across Floors 4-6, inspects pins, and enforces fog-of-war on backward scrub", async ({ page }) => {
+test("MAP opens on Floor 7 at Live, switches across Floors 4-7, keeps Floors 8-9 hidden, and enforces fog-of-war on backward scrub", async ({ page }) => {
   await page.goto("/?tab=map");
 
   const mapView = page.getByTestId("map-view");
@@ -9,10 +9,18 @@ test("MAP renders interactive Floors 1-6 charts, switches across Floors 4-6, ins
   const mapStage = mapView.getByTestId("map-stage");
   const inspector = mapView.getByTestId("map-location-inspector");
 
+  // At Live (Floor 7), Floor 7 opens automatically and Floors 8-9 are not exposed in the floor switcher
+  const floorSwitcher = mapView.getByRole("group", { name: "Select charted floor map" });
+  await expect(mapView.getByRole("heading", { level: 1 })).toContainText("Floor 7 · The Great Race");
+  await expect(mapStage.locator("img")).toBeVisible();
+  await expect(floorSwitcher.getByRole("button", { name: /FLOOR 8/i })).toHaveCount(0);
+  await expect(floorSwitcher.getByRole("button", { name: /FLOOR 9/i })).toHaveCount(0);
+  await mapStage.getByRole("button", { name: /Prince Rupert's Drop Fracture Point/i }).click();
+  await expect(inspector).toContainText("Prince Rupert's Drop Fracture Point");
+
   // Floor 4: The Iron Tangle
   await mapView.getByRole("button", { name: /FLOOR 4/i }).click();
   await expect(mapView.getByRole("heading", { level: 1 })).toContainText("Floor 4 · The Iron Tangle");
-  await expect(mapStage.locator("img")).toBeVisible();
   await mapStage.getByRole("button", { name: /The Abyss/i }).click();
   await expect(inspector).toContainText("The Abyss (Station 436)");
   await expect(inspector).toContainText("JUMP TO SEQ #");
