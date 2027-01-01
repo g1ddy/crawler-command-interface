@@ -58,8 +58,15 @@ function formatPosition(position?: { floor?: number; book?: number; chapter?: nu
   return parts.length > 0 ? parts.join(" · ") : "FLOOR UNSTATED";
 }
 
+function isFloorEntryEvent(event: CrawlerEvent): boolean {
+  if (event.id === "evt-f1-entered") return true;
+  const kind = (event as { kind?: string }).kind;
+  return event.type === "NarrativeEvent" && kind === "floor-entered";
+}
+
 function resolveCurrentReplayFloor(scopedEvents: readonly CrawlerEvent[]): number {
   for (let i = scopedEvents.length - 1; i >= 0; i--) {
+    if (!isFloorEntryEvent(scopedEvents[i])) continue;
     const floor = scopedEvents[i].position?.floor;
     if (typeof floor === "number" && floor >= 1) {
       return floor;
@@ -85,7 +92,7 @@ export function deriveMapPresentation({
   const reachedFloors = new Set<number>();
   for (const event of scopedEvents) {
     if (event.id) eventById.set(event.id, event);
-    if (typeof event.position?.floor === "number") {
+    if (isFloorEntryEvent(event) && typeof event.position?.floor === "number") {
       reachedFloors.add(event.position.floor);
     }
   }

@@ -10,7 +10,7 @@ async function preparePage(page: Page) {
   await page.evaluate(async () => { await document.fonts.ready; window.scrollTo(0, 0); });
 }
 
-async function selectTopLevelTab(page: Page, name: "CRAWLER" | "INVENTORY" | "SKILLS" | "MAGIC" | "QUESTS" | "RATINGS" | "PARTY" | "PET" | "MESSAGES" | "NOTIFICATIONS") {
+async function selectTopLevelTab(page: Page, name: "CRAWLER" | "INVENTORY" | "SKILLS" | "MAGIC" | "QUESTS" | "MAP" | "RATINGS" | "PARTY" | "PET" | "MESSAGES" | "NOTIFICATIONS") {
   const navigation = page.getByRole("navigation", { name: "Main Navigation" });
   const tab = navigation.getByRole("button", { name: new RegExp(`^${name}\\b`) });
   await tab.click();
@@ -106,6 +106,20 @@ test("root navigation follows the real Party capability boundary during replay",
 
 test("export Crawler Stats", async ({ page }) => { await selectCrawlerSubTab(page, "STATS"); await expect(page.getByText("AVAILABLE STAT POINTS", { exact: true })).toBeVisible(); await capture(page, "crawlerStats"); });
 test("export Crawler Health and Conditions", async ({ page }) => { await selectCrawlerSubTab(page, "HEALTH / CONDITIONS"); await expect(page.getByText("VITALS", { exact: true })).toBeVisible(); await capture(page, "crawlerHealth"); });
+test("export Map showcasing Floor 4 The Iron Tangle", async ({ page }) => {
+  await selectTopLevelTab(page, "MAP");
+  const mapView = page.getByTestId("map-view");
+  await expect(mapView).toBeVisible();
+  await mapView.getByRole("button", { name: /FLOOR 4/i }).click();
+  await expect(mapView.getByRole("heading", { level: 1 })).toContainText("Floor 4 · The Iron Tangle");
+  await mapView.getByTestId("map-stage").getByRole("button", { name: /The Abyss/i }).click();
+  await expect(mapView.getByTestId("map-location-inspector")).toContainText("The Abyss (Station 436)");
+  await page.waitForFunction(() => {
+    const img = document.querySelector('[data-testid="map-stage"] img') as HTMLImageElement | null;
+    return Boolean(img && img.complete && img.naturalWidth > 0);
+  });
+  await capture(page, "map");
+});
 test("export Ratings", async ({ page }) => { await selectTopLevelTab(page, "RATINGS"); await expect(page.getByRole("heading", { name: "RATINGS", exact: true })).toBeVisible(); await capture(page, "ratings"); });
 test("export Party after the sourced formation sequence", async ({ page }) => { await selectTopLevelTab(page, "PARTY"); await expect(page.getByRole("heading", { name: "PARTY", exact: true })).toBeVisible(); await expect(page.getByLabel("The Royal Court of Princess Donut roster", { exact: true })).toContainText("Princess Donut"); await capture(page, "party"); });
 test("export Pet after the sourced bond sequence", async ({ page }) => { await selectTopLevelTab(page, "PET"); await expect(page.getByRole("heading", { name: "PETS", exact: true })).toBeVisible(); await expect(page.getByLabel("Pet Mongo", { exact: true })).toBeVisible(); await capture(page, "pet"); });
