@@ -55,6 +55,11 @@ export function LockedTabPlaceholder({
       />
 
       <Panel title="NOT YET UNLOCKED" className={styles.panel}>
+        {view === "workshop" && (
+          <blockquote className={styles.message}>
+            “You may only access this menu when you&apos;re standing in front of a Sapper&apos;s Table. You may purchase this workbench from a Safe Room store.”
+          </blockquote>
+        )}
         <p className={styles.message}>
           {unlock
             ? `${title} has not unlocked yet at SEQ #${sequence}. Scrub forward to SEQ #${unlock.sequence} or jump directly to its unlock event.`

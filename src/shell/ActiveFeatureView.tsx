@@ -17,6 +17,8 @@ import { QuestsView } from "../features/quests/public.tsx";
 import { MagicView } from "../features/magic/public.tsx";
 import { SkillsView } from "../features/skills/public.tsx";
 import { MessagesView } from "../features/messages/public.tsx";
+import { deriveWorkshopPresentation } from "../features/workshop/public.ts";
+import { WorkshopView } from "../features/workshop/public.tsx";
 import type { RootView } from "./navigation/public";
 import type { CapabilityUnlockBoundary } from "../application/capabilities";
 import type { ApplicationActions, EquipmentSlot } from "../application/crawler-action-contracts";
@@ -74,6 +76,10 @@ export function ActiveFeatureView({ view, state, observations, projectedNotifica
     () => deriveNotificationsPresentation({ notifications: projectedNotifications, sequence }),
     [projectedNotifications, sequence],
   );
+  const workshop = useMemo(
+    () => deriveWorkshopPresentation({ events, inventory: state.inventory, sequence }),
+    [events, state.inventory, sequence],
+  );
 
   if (isLocked && onSelectView) {
     return (
@@ -94,6 +100,7 @@ export function ActiveFeatureView({ view, state, observations, projectedNotifica
     case "pet": return <PetView presentation={pet} />;
     case "messages": return <MessagesView messages={state.messages} sequence={sequence} onNavigateToSequence={onNavigateToSequence} />;
     case "notifications": return <NotificationsView presentation={notifications} onNavigateToSequence={onNavigateToSequence} />;
+    case "workshop": return <WorkshopView presentation={workshop} onNavigateToSequence={onNavigateToSequence} />;
     case "inventory": return (
       <InventoryView
         inventory={state.inventory}

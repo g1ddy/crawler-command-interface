@@ -2360,6 +2360,36 @@
       "order": 24
     },
     {
+      "id": "evt-f4-sappers-table-placed",
+      "type": "NarrativeEvent",
+      "kind": "choice-made",
+      "position": {
+        "floor": 4,
+        "book": 3,
+        "chapter": 4
+      },
+      "summary": "Carl places his Sapper's Table and Engineer's Table in the Royal Palace Enhanced Crafting Studio in Book 3, Chapter 4, unlocking the Demolitions Workshop tab.",
+      "evidence": [
+        {
+          "sourceId": "src-wiki-sappers-table-crafting",
+          "locator": {
+            "book": 3,
+            "chapter": 4
+          },
+          "confidence": "corroborated"
+        },
+        {
+          "sourceId": "src-wiki-book3-summaries-crafting",
+          "locator": {
+            "book": 3,
+            "chapter": 4
+          },
+          "confidence": "corroborated"
+        }
+      ],
+      "order": 25
+    },
+    {
       "id": "evt-f4-f4-ach-006",
       "type": "AchievementUnlocked",
       "achievementId": "achievement-f4-martha-stewart",
@@ -2392,7 +2422,7 @@
         "severity": "success",
         "title": "Achievement Unlocked: Martha Stewart"
       },
-      "order": 25
+      "order": 26
     },
     {
       "id": "evt-f4-mongo-level-14",
@@ -2415,7 +2445,7 @@
           }
         }
       ],
-      "order": 26
+      "order": 27
     },
     {
       "id": "evt-f4-mongo-level-15",
@@ -2446,7 +2476,7 @@
           }
         }
       ],
-      "order": 27
+      "order": 28
     },
     {
       "id": "evt-f4-broadcast-8d18h-telemetry",
@@ -2469,7 +2499,7 @@
           "confidence": "corroborated"
         }
       ],
-      "order": 28
+      "order": 29
     },
     {
       "id": "evt-f4-mongo-saddle-acquired",
@@ -2498,7 +2528,7 @@
           "confidence": "confirmed"
         }
       ],
-      "order": 29
+      "order": 30
     },
     {
       "id": "evt-f4-mongo-saddle-equipped",
@@ -2529,7 +2559,7 @@
         }
       ],
       "causationId": "evt-f4-mongo-saddle-acquired",
-      "order": 30
+      "order": 31
     },
     {
       "id": "evt-f4-platinum-fan-box-acquired",
@@ -2558,7 +2588,7 @@
           "confidence": "corroborated"
         }
       ],
-      "order": 31
+      "order": 32
     },
     {
       "id": "evt-f4-cookbook-item-acquired",
@@ -2588,7 +2618,7 @@
           "confidence": "confirmed"
         }
       ],
-      "order": 32
+      "order": 33
     },
     {
       "id": "evt-f4-cookbook-acquired",
@@ -2626,7 +2656,7 @@
           }
         }
       ],
-      "order": 33
+      "order": 34
     },
     {
       "id": "evt-f4-spine-002",
@@ -2648,7 +2678,7 @@
           }
         }
       ],
-      "order": 34
+      "order": 35
     },
     {
       "id": "evt-f4-cookbook-secrecy-protocol",
@@ -2678,7 +2708,7 @@
           }
         }
       ],
-      "order": 35
+      "order": 36
     },
     {
       "id": "evt-f4-f4-ttl-002",
@@ -2708,7 +2738,7 @@
           }
         }
       ],
-      "order": 36
+      "order": 37
     },
     {
       "id": "evt-f4-f4-ttl-001",
@@ -2743,7 +2773,7 @@
           }
         }
       ],
-      "order": 37
+      "order": 38
     },
     {
       "id": "evt-f4-crafting-train-landmines",
@@ -2773,7 +2803,7 @@
           }
         }
       ],
-      "order": 38
+      "order": 39
     },
     {
       "id": "evt-f4-f4-ach-007",
@@ -2808,7 +2838,7 @@
         "severity": "success",
         "title": "Achievement Unlocked: Locomotive Breath"
       },
-      "order": 39
+      "order": 40
     },
     {
       "id": "evt-f4-sponsorship-carl-valtay",
@@ -2860,7 +2890,7 @@
           }
         }
       ],
-      "order": 40
+      "order": 41
     },
     {
       "id": "evt-f4-valtay-neural-enhancer-acquired",
@@ -2890,7 +2920,7 @@
           "confidence": "corroborated"
         }
       ],
-      "order": 41
+      "order": 42
     },
     {
       "id": "evt-f4-leaderboard-ep18",
@@ -2947,7 +2977,7 @@
           "confidence": "corroborated"
         }
       ],
-      "order": 42
+      "order": 43
     },
     {
       "id": "evt-f4-spell-hole-lvl2",
@@ -2987,7 +3017,7 @@
           }
         }
       ],
-      "order": 43
+      "order": 44
     },
     {
       "id": "evt-f4-f4-qst-001",
@@ -3019,7 +3049,7 @@
         "severity": "warning",
         "title": "Quest Started: Levi is on the Menu!"
       },
-      "order": 44
+      "order": 45
     },
     {
       "id": "evt-f4-sponsorship-donut-dnadia",
@@ -3055,7 +3085,7 @@
           }
         }
       ],
-      "order": 45
+      "order": 46
     },
     {
       "id": "evt-f4-sponsorship-katia-formidable",
@@ -3091,7 +3121,7 @@
           }
         }
       ],
-      "order": 46
+      "order": 47
     },
     {
       "id": "evt-f4-broadcast-6d23h-telemetry",
@@ -3114,7 +3144,7 @@
           "confidence": "corroborated"
         }
       ],
-      "order": 47
+      "order": 48
     },
     {
       "id": "evt-f4-crafting-sappers-table-lvl3",
@@ -3144,7 +3174,7 @@
           }
         }
       ],
-      "order": 48
+      "order": 49
     },
     {
       "id": "evt-f4-f4-qst-002",
@@ -3183,7 +3213,7 @@
         "severity": "success",
         "title": "Quest Completed: Levi is on the Menu!"
       },
-      "order": 49
+      "order": 50
     },
     {
       "id": "evt-f4-jelly-bombs-crafted",
@@ -3229,7 +3259,7 @@
           "confidence": "corroborated"
         }
       ],
-      "order": 50
+      "order": 51
     },
     {
       "id": "evt-f4-healing-smoke-curtain-crafted",
@@ -3272,7 +3302,7 @@
           "confidence": "corroborated"
         }
       ],
-      "order": 51
+      "order": 52
     },
     {
       "id": "evt-f4-spell-hole-lvl3",
@@ -3312,7 +3342,7 @@
           }
         }
       ],
-      "order": 52
+      "order": 53
     },
     {
       "id": "evt-f4-f4-ach-009",
@@ -3347,7 +3377,7 @@
         "severity": "success",
         "title": "Achievement Unlocked: Three Cheers for Slaughter"
       },
-      "order": 53
+      "order": 54
     },
     {
       "id": "evt-f4-f4-ach-008",
@@ -3381,7 +3411,7 @@
         "severity": "info",
         "title": "Achievement Unlocked: Kept A Rollin'"
       },
-      "order": 54
+      "order": 55
     },
     {
       "id": "evt-f4-msg-elle-stranded",
@@ -3414,7 +3444,7 @@
           "confidence": "corroborated"
         }
       ],
-      "order": 55
+      "order": 56
     },
     {
       "id": "evt-f4-skill-donut-love-vampire",
@@ -3455,7 +3485,7 @@
           }
         }
       ],
-      "order": 56
+      "order": 57
     },
     {
       "id": "evt-f4-katia-skills-floor4",
@@ -3509,7 +3539,7 @@
           }
         }
       ],
-      "order": 57
+      "order": 58
     },
     {
       "id": "evt-f4-spine-003",
@@ -3531,7 +3561,7 @@
           }
         }
       ],
-      "order": 58
+      "order": 59
     },
     {
       "id": "evt-f4-ring-divine-suffering-acquired",
@@ -3560,7 +3590,7 @@
           "confidence": "confirmed"
         }
       ],
-      "order": 59
+      "order": 60
     },
     {
       "id": "evt-f4-ring-divine-suffering-equipped",
@@ -3584,7 +3614,7 @@
           "confidence": "confirmed"
         }
       ],
-      "order": 60
+      "order": 61
     },
     {
       "id": "evt-f4-skill-carl-marked-for-death",
@@ -3610,7 +3640,7 @@
         }
       ],
       "causationId": "evt-f4-ring-divine-suffering-equipped",
-      "order": 61
+      "order": 62
     },
     {
       "id": "evt-f4-ring-divine-suffering-unequipped",
@@ -3634,7 +3664,7 @@
           "confidence": "confirmed"
         }
       ],
-      "order": 62
+      "order": 63
     },
     {
       "id": "evt-f4-broadcast-planet-beautiful",
@@ -3656,7 +3686,7 @@
           "confidence": "confirmed"
         }
       ],
-      "order": 63
+      "order": 64
     },
     {
       "id": "evt-f4-msg-sledge-chat",
@@ -3690,7 +3720,7 @@
           "confidence": "confirmed"
         }
       ],
-      "order": 64
+      "order": 65
     },
     {
       "id": "evt-f4-mongo-level-23",
@@ -3712,7 +3742,7 @@
           }
         }
       ],
-      "order": 65
+      "order": 66
     },
     {
       "id": "evt-f4-f4-awd-001",
@@ -3742,7 +3772,7 @@
           }
         }
       ],
-      "order": 66
+      "order": 67
     },
     {
       "id": "evt-f4-katia-permanent-member",
@@ -3772,7 +3802,7 @@
           }
         }
       ],
-      "order": 67
+      "order": 68
     },
     {
       "id": "evt-f4-f4-ach-010",
@@ -3806,7 +3836,7 @@
         "severity": "info",
         "title": "Achievement Unlocked: Mentally Unstable Clothing Hoarder"
       },
-      "order": 68
+      "order": 69
     },
     {
       "id": "evt-f4-leaderboard-ep21",
@@ -3896,7 +3926,7 @@
           "confidence": "confirmed"
         }
       ],
-      "order": 69
+      "order": 70
     },
     {
       "id": "evt-f4-carl-level-34",
@@ -3918,7 +3948,7 @@
           "confidence": "confirmed"
         }
       ],
-      "order": 70
+      "order": 71
     },
     {
       "id": "evt-f4-broadcast-ep21-telemetry",
@@ -3942,7 +3972,7 @@
           "confidence": "confirmed"
         }
       ],
-      "order": 71
+      "order": 72
     },
     {
       "id": "evt-f4-msg-zev-pr-warning",
@@ -3975,7 +4005,7 @@
           "confidence": "corroborated"
         }
       ],
-      "order": 72
+      "order": 73
     },
     {
       "id": "evt-f4-dwarven-batteries-crafted",
@@ -4021,7 +4051,7 @@
           "confidence": "corroborated"
         }
       ],
-      "order": 73
+      "order": 74
     },
     {
       "id": "evt-f4-skill-carl-explosives-lvl11",
@@ -4063,7 +4093,7 @@
           }
         }
       ],
-      "order": 74
+      "order": 75
     },
     {
       "id": "evt-f4-msg-donita-grace-stop24",
@@ -4096,7 +4126,7 @@
           "confidence": "confirmed"
         }
       ],
-      "order": 75
+      "order": 76
     },
     {
       "id": "evt-f4-self-destruct",
@@ -4126,7 +4156,7 @@
           }
         }
       ],
-      "order": 76
+      "order": 77
     },
     {
       "id": "evt-f4-mordecai-chaco-timeout",
@@ -4169,7 +4199,7 @@
           }
         }
       ],
-      "order": 77
+      "order": 78
     },
     {
       "id": "evt-f4-auto-buckler-acquired",
@@ -4198,7 +4228,7 @@
           "confidence": "confirmed"
         }
       ],
-      "order": 78
+      "order": 79
     },
     {
       "id": "evt-f4-auto-buckler-equipped",
@@ -4222,7 +4252,7 @@
           "confidence": "confirmed"
         }
       ],
-      "order": 79
+      "order": 80
     },
     {
       "id": "evt-f4-mongo-level-26",
@@ -4244,7 +4274,7 @@
           }
         }
       ],
-      "order": 80
+      "order": 81
     },
     {
       "id": "evt-f4-spine-004",
@@ -4274,7 +4304,7 @@
           }
         }
       ],
-      "order": 81
+      "order": 82
     },
     {
       "id": "evt-f4-skill-donut-queasy-resistance",
@@ -4298,7 +4328,7 @@
           }
         }
       ],
-      "order": 82
+      "order": 83
     },
     {
       "id": "evt-f4-f4-ach-011",
@@ -4333,7 +4363,7 @@
         "severity": "info",
         "title": "Achievement Unlocked: Let There Be Chaos"
       },
-      "order": 83
+      "order": 84
     },
     {
       "id": "evt-f4-stairwells-unlocked",
@@ -4370,7 +4400,7 @@
           }
         }
       ],
-      "order": 84
+      "order": 85
     },
     {
       "id": "evt-f4-f4-ach-012",
@@ -4405,7 +4435,7 @@
         "severity": "info",
         "title": "Achievement Unlocked: Divine Epiphany"
       },
-      "order": 85
+      "order": 86
     },
     {
       "id": "evt-f4-f4-ach-014",
@@ -4440,7 +4470,7 @@
         "severity": "success",
         "title": "Achievement Unlocked: Smushed for Daddy"
       },
-      "order": 86
+      "order": 87
     },
     {
       "id": "evt-f4-broadcast-death-challenge",
@@ -4462,7 +4492,7 @@
           "confidence": "confirmed"
         }
       ],
-      "order": 87
+      "order": 88
     },
     {
       "id": "evt-f4-f4-ach-013",
@@ -4497,7 +4527,7 @@
         "severity": "success",
         "title": "Achievement Unlocked: Indomitable"
       },
-      "order": 88
+      "order": 89
     },
     {
       "id": "evt-f4-legendary-deity-box-acquired",
@@ -4527,7 +4557,7 @@
           "confidence": "confirmed"
         }
       ],
-      "order": 89
+      "order": 90
     },
     {
       "id": "evt-f4-f4-ach-015",
@@ -4562,7 +4592,7 @@
         "severity": "success",
         "title": "Achievement Unlocked: Hail Mary"
       },
-      "order": 90
+      "order": 91
     },
     {
       "id": "evt-f4-f4-ach-016",
@@ -4597,7 +4627,7 @@
         "severity": "success",
         "title": "Achievement Unlocked: Extinction Event"
       },
-      "order": 91
+      "order": 92
     },
     {
       "id": "evt-f4-carl-level-41",
@@ -4619,7 +4649,7 @@
           "confidence": "confirmed"
         }
       ],
-      "order": 92
+      "order": 93
     },
     {
       "id": "evt-f4-broadcast-odette-4",
@@ -4640,7 +4670,7 @@
           "confidence": "confirmed"
         }
       ],
-      "order": 93
+      "order": 94
     },
     {
       "id": "evt-f4-f4-ttl-003",
@@ -4667,7 +4697,7 @@
           }
         }
       ],
-      "order": 94
+      "order": 95
     },
     {
       "id": "evt-f4-descended",
@@ -4696,7 +4726,7 @@
           }
         }
       ],
-      "order": 95
+      "order": 96
     }
   ]
 }
