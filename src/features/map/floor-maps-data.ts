@@ -524,6 +524,99 @@ export const FLOOR_MAP_DEFINITIONS: readonly FloorMapDefinition[] = [
       { id: "r-f6-6", fromNodeId: "f6-masquerade-palace", toNodeId: "f6-descent-stairwell", color: "#38bdf8" },
     ],
   },
+  {
+    floor: 7,
+    title: "Floor 7 · The Great Race",
+    subtitle: "1,172 exit portals · ~10-minute runtime · Helical Pod Column",
+    archetypeLabel: "HELICAL RACE CORE · THE GREAT RACE",
+    archetypeNote:
+      "Rushed Valtay-funded Kiznet tube labyrinth wrapped around a vertical column of 1,172 exit portals, shattered from the Pole Position Chamber via Prepotente's Prince Rupert's drop exploit.",
+    perspective: "isometric",
+    imagePath: "maps/floor-7.jpg",
+    imageAlt:
+      "Steep 3/4 isometric cutaway of Floor 7 The Great Race showing stacked launch pods coiling around a glowing golden vertical column of exit portals, outer no-backtrack tubes, and a shattering crystal fracture point.",
+    nodes: [
+      {
+        id: "f7-stacked-pods",
+        label: "Stacked Launch Pods (Corkscrew Shaft)",
+        kind: "entrance",
+        x: 41.2,
+        y: 31.5,
+        discoveredAtEventId: "evt-f7-entered",
+        note: "38,532 surviving crawlers arrive inside stacked pods coiled around the central vertical exit shaft.",
+      },
+      {
+        id: "f7-pole-position",
+        label: "Pole Position Chamber (Pod Lockout)",
+        kind: "safe-room",
+        x: 50.0,
+        y: 24.0,
+        discoveredAtEventId: "evt-f7-chat-pod-lockout",
+        note: "Starting pod purchased by Prepotente on Floor 6; chat and spellcasting are locked out while Donut selects Viper Queen.",
+      },
+      {
+        id: "f7-tube-labyrinth",
+        label: "Kiznet No-Backtrack Tube Labyrinth",
+        kind: "landmark",
+        x: 24.8,
+        y: 24.5,
+        discoveredAtEventId: "evt-f7-rule-great-race",
+        note: "Hundreds-of-kilometers one-way racecourse engineered by Borant and Valtay, never run due to Prepotente's exploit.",
+      },
+      {
+        id: "f7-fracture-point",
+        label: "Prince Rupert's Drop Fracture Point",
+        kind: "boss",
+        x: 56.8,
+        y: 42.5,
+        discoveredAtEventId: "evt-f7-rule-prepotente-exploit",
+        note: "Tension flaw exploited by Prepotente with two Apothecary sponsor tools, shattering the entire floor into fine dust.",
+      },
+      {
+        id: "f7-exit-column",
+        label: "Central Column · 1,172 Floor 8 Portals",
+        kind: "stairwell",
+        x: 50.0,
+        y: 74.5,
+        discoveredAtEventId: "evt-f7-collapsed",
+        note: "Glowing golden vertical column of exit portals pulling all 38,532 crawlers directly into Floor 8.",
+      },
+    ],
+    routes: [
+      { id: "r-f7-1", fromNodeId: "f7-stacked-pods", toNodeId: "f7-pole-position", color: "#38bdf8" },
+      { id: "r-f7-2", fromNodeId: "f7-pole-position", toNodeId: "f7-tube-labyrinth", color: "#94a3b8" },
+      { id: "r-f7-3", fromNodeId: "f7-pole-position", toNodeId: "f7-fracture-point", color: "#fbbf24" },
+      { id: "r-f7-4", fromNodeId: "f7-fracture-point", toNodeId: "f7-exit-column", color: "#38bdf8" },
+    ],
+  },
+  {
+    floor: 8,
+    title: "Floor 8 · The Ghosts of Earth",
+    subtitle: "586 exits · Recreated Earth Simulation · Deckmaster Zones",
+    archetypeLabel: "PLANETARY SIMULATION · RECREATED EARTH",
+    archetypeNote:
+      "Planetary memory simulation of Earth with active Deckmaster / T'Ghee Card regions (e.g., Havana, Florida, California, Europe, East Asia). Pre-staged for Floor 8 timeline ingestion.",
+    perspective: "orthographic",
+    imagePath: "maps/floor-8.jpg",
+    imageAlt:
+      "Top-down dark tactical world map of recreated Earth for Floor 8 showing muted slate continents and glowing cyan regional encounter circles.",
+    nodes: [],
+    routes: [],
+  },
+  {
+    floor: 9,
+    title: "Floor 9 · Faction Wars (Larracos)",
+    subtitle: "293 exits · 30-day collapse timer · Volcano Layer 3",
+    archetypeLabel: "SIEGE WARZONE · LARRACOS",
+    archetypeNote:
+      "Third interconnected Volcano / Scolopendra Lair level featuring the inverted-cone fortress city of Larracos surrounded by nine radial Faction Wars army camps. Pre-staged for Floor 9 timeline ingestion.",
+    perspective: "orthographic",
+    imagePath: "maps/floor-9.jpg",
+    imageAlt:
+      "Top-down dark tactical siege schematic for Floor 9 Larracos showing nine radial walled faction camps surrounding a deep terraced inverted-cone chasm fed by a glowing blue river.",
+    nodes: [],
+    routes: [],
+  },
 ];
 
 export function getFloorMapDefinition(floor: number): FloorMapDefinition | undefined {
