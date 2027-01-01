@@ -15,6 +15,7 @@
 }
 
 .stationCard,
+.skillCard,
 .toolCard,
 .recipeCard {
   display: grid;
@@ -24,6 +25,27 @@
   background: var(--hud-panel-sunken-bg);
   border: 1px solid var(--hud-border-subtle);
   align-content: start;
+}
+
+.capabilityList {
+  display: flex;
+  flex-wrap: wrap;
+  flex-wrap: balance;
+  gap: 0.35rem;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.capabilityChip {
+  font-family: var(--hud-font-mono);
+  font-size: 0.7rem;
+  letter-spacing: 0.04em;
+  color: var(--hud-text-secondary);
+  background: var(--hud-panel-raised-bg);
+  border: 1px solid var(--hud-border-subtle);
+  border-radius: var(--hud-radius-xs);
+  padding: 0.15rem 0.45rem;
 }
 
 .cardHeader {

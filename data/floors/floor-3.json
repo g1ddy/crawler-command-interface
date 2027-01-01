@@ -352,6 +352,13 @@
       "trust": "corroborating",
       "title": "Loot Boxes | Dungeon Crawler Carl Wiki",
       "url": "https://dungeon-crawler-carl.fandom.com/wiki/Loot_Boxes"
+    },
+    {
+      "id": "src-wiki-trap-engineer-skill",
+      "kind": "wiki",
+      "trust": "corroborating",
+      "title": "Trap Engineer Skill — Dungeon Crawler Carl Wiki",
+      "url": "https://dungeon-crawler-carl.fandom.com/wiki/Trap_Engineer_Skill"
     }
   ],
   "catalog": {
@@ -727,6 +734,32 @@
       "order": 5
     },
     {
+      "id": "evt-f3-skill-trap-engineer-granted",
+      "type": "SkillGranted",
+      "skillId": "skill-trap-engineer",
+      "name": "Trap Engineer",
+      "owner": "carl",
+      "modifier": "+1",
+      "description": "Trap assembly and programming skill routed through the Demolitions Workshop (Proximity Triggers, Fear-imbued Alarm Modules at Lvl 1, and Summoning Traps at Sapper's Table Lvl 5).",
+      "position": {
+        "floor": 3,
+        "book": 2,
+        "chapter": 1
+      },
+      "summary": "Carl receives +1 to Trap Engineer upon selecting the Compensated Anarchist class.",
+      "evidence": [
+        {
+          "sourceId": "src-wiki-trap-engineer-skill",
+          "locator": {
+            "book": 2,
+            "chapter": 1
+          },
+          "confidence": "confirmed"
+        }
+      ],
+      "order": 6
+    },
+    {
       "id": "evt-f3-manager-benefit-activated",
       "type": "NarrativeEvent",
       "kind": "party-changed",
@@ -742,7 +775,7 @@
           "confidence": "confirmed"
         }
       ],
-      "order": 6
+      "order": 7
     },
     {
       "id": "evt-f3-over-city-entered",
@@ -763,7 +796,7 @@
           "confidence": "corroborated"
         }
       ],
-      "order": 7
+      "order": 8
     },
     {
       "id": "evt-f3-chat-manager-unlocked",
@@ -805,7 +838,7 @@
           "confidence": "confirmed"
         }
       ],
-      "order": 8
+      "order": 9
     },
     {
       "id": "evt-f3-starter-village-departed",
@@ -826,7 +859,7 @@
           "confidence": "corroborated"
         }
       ],
-      "order": 9
+      "order": 10
     },
     {
       "id": "evt-f3-show-must-go-on-triggered",
@@ -856,7 +889,7 @@
         "severity": "info",
         "title": "Quest Started: The Show Must Go On"
       },
-      "order": 10
+      "order": 11
     },
     {
       "id": "evt-f3-big-top-ticket-acquired",
@@ -884,7 +917,7 @@
           "confidence": "confirmed"
         }
       ],
-      "order": 11
+      "order": 12
     },
     {
       "id": "evt-f3-mongo-consumes-terror-clown",
@@ -902,7 +935,7 @@
           "confidence": "corroborated"
         }
       ],
-      "order": 12
+      "order": 13
     },
     {
       "id": "evt-f3-belly-rubbed-pug-reached",
@@ -923,7 +956,7 @@
           "confidence": "confirmed"
         }
       ],
-      "order": 13
+      "order": 14
     },
     {
       "id": "evt-f3-mordecai-incapacitated-safe-room",
@@ -941,7 +974,7 @@
           "confidence": "confirmed"
         }
       ],
-      "order": 14
+      "order": 15
     },
     {
       "id": "evt-f3-earth-hobby-potion-carl-consumed",
@@ -959,7 +992,7 @@
         }
       ],
       "kind": "other",
-      "order": 15
+      "order": 16
     },
     {
       "id": "evt-f3-skill-cesta-punta-granted",
@@ -979,7 +1012,7 @@
           "confidence": "corroborated"
         }
       ],
-      "order": 16
+      "order": 17
     },
     {
       "id": "evt-f3-earth-hobby-potion-donut-consumed",
@@ -997,7 +1030,7 @@
         }
       ],
       "kind": "other",
-      "order": 17
+      "order": 18
     },
     {
       "id": "evt-f3-skill-scutelliphily-granted",
@@ -1017,7 +1050,7 @@
           "confidence": "corroborated"
         }
       ],
-      "order": 18
+      "order": 19
     },
     {
       "id": "evt-f3-louis-lamour-paperbacks-acquired",
@@ -1041,7 +1074,7 @@
           "confidence": "corroborated"
         }
       ],
-      "order": 19
+      "order": 20
     },
     {
       "id": "evt-f3-home-depot-cactus-acquired",
@@ -1066,7 +1099,7 @@
           "confidence": "corroborated"
         }
       ],
-      "order": 20
+      "order": 21
     },
     {
       "id": "evt-f3-cat-tree-acquired",
@@ -1091,7 +1124,7 @@
           "confidence": "corroborated"
         }
       ],
-      "order": 21
+      "order": 22
     },
     {
       "id": "evt-f3-scented-candle-acquired",
@@ -1116,7 +1149,7 @@
           "confidence": "corroborated"
         }
       ],
-      "order": 22
+      "order": 23
     },
     {
       "id": "evt-f3-clockwork-triplicate-spell-granted",
@@ -1143,7 +1176,7 @@
           "confidence": "corroborated"
         }
       ],
-      "order": 23
+      "order": 24
     },
     {
       "id": "evt-f3-clockwork-triplicate-spell-used",
@@ -1161,7 +1194,7 @@
           "confidence": "corroborated"
         }
       ],
-      "order": 24
+      "order": 25
     },
     {
       "id": "evt-f3-enchanted-anklet-acquired",
@@ -1187,7 +1220,7 @@
           "confidence": "corroborated"
         }
       ],
-      "order": 25
+      "order": 26
     },
     {
       "id": "evt-f3-big-top-tickets-looted",
@@ -1214,7 +1247,7 @@
           "confidence": "corroborated"
         }
       ],
-      "order": 26
+      "order": 27
     },
     {
       "id": "evt-f3-msg-brandon-meadow-lark-progress",
@@ -1255,7 +1288,7 @@
           "confidence": "confirmed"
         }
       ],
-      "order": 27
+      "order": 28
     },
     {
       "id": "evt-f3-broadcast-snapshot-pre-signet",
@@ -1286,7 +1319,7 @@
           "confidence": "corroborated"
         }
       ],
-      "order": 28
+      "order": 29
     },
     {
       "id": "evt-f3-parasite-ice-cream-consumed",
@@ -1304,7 +1337,7 @@
         }
       ],
       "kind": "other",
-      "order": 29
+      "order": 30
     },
     {
       "id": "evt-f3-parasite-telepathic-link-established",
@@ -1322,7 +1355,7 @@
           "confidence": "confirmed"
         }
       ],
-      "order": 30
+      "order": 31
     },
     {
       "id": "evt-f3-big-top-ticket-used",
@@ -1349,7 +1382,7 @@
           "confidence": "confirmed"
         }
       ],
-      "order": 31
+      "order": 32
     },
     {
       "id": "evt-f3-lottery-ticket-custard-consumed",
@@ -1367,7 +1400,7 @@
         }
       ],
       "kind": "other",
-      "order": 32
+      "order": 33
     },
     {
       "id": "evt-f3-heather-custard-healed",
@@ -1389,7 +1422,7 @@
           "confidence": "confirmed"
         }
       ],
-      "order": 33
+      "order": 34
     },
     {
       "id": "evt-f3-wisp-armor-spell-granted",
@@ -1416,7 +1449,7 @@
           "confidence": "corroborated"
         }
       ],
-      "order": 34
+      "order": 35
     },
     {
       "id": "evt-f3-show-must-go-on-completed",
@@ -1450,7 +1483,7 @@
         "severity": "success",
         "title": "Quest Completed: The Show Must Go On"
       },
-      "order": 35
+      "order": 36
     },
     {
       "id": "evt-f3-vengeance-of-the-daughter",
@@ -1489,7 +1522,7 @@
           "confidence": "corroborated"
         }
       ],
-      "order": 36
+      "order": 37
     },
     {
       "id": "evt-f3-acute-ears-potion-acquired",
@@ -1515,7 +1548,7 @@
           "confidence": "corroborated"
         }
       ],
-      "order": 37
+      "order": 38
     },
     {
       "id": "evt-f3-acute-ears-potion-consumed",
@@ -1538,7 +1571,7 @@
           "confidence": "corroborated"
         }
       ],
-      "order": 38
+      "order": 39
     },
     {
       "id": "evt-f3-fang-caps-acquired",
@@ -1564,7 +1597,7 @@
           "confidence": "corroborated"
         }
       ],
-      "order": 39
+      "order": 40
     },
     {
       "id": "evt-f3-fang-caps-equipped",
@@ -1585,7 +1618,7 @@
           "confidence": "corroborated"
         }
       ],
-      "order": 40
+      "order": 41
     },
     {
       "id": "evt-f3-mongo-location-collar-equipped",
@@ -1605,7 +1638,7 @@
           "confidence": "corroborated"
         }
       ],
-      "order": 41
+      "order": 42
     },
     {
       "id": "evt-f3-scroll-of-upgrade-acquired",
@@ -1630,7 +1663,7 @@
           "confidence": "corroborated"
         }
       ],
-      "order": 42
+      "order": 43
     },
     {
       "id": "evt-f3-casino-chip-acquired",
@@ -1655,7 +1688,7 @@
           "confidence": "corroborated"
         }
       ],
-      "order": 43
+      "order": 44
     },
     {
       "id": "evt-f3-scroll-of-upgrade-applied",
@@ -1674,7 +1707,7 @@
           "confidence": "corroborated"
         }
       ],
-      "order": 44
+      "order": 45
     },
     {
       "id": "evt-f3-achievement-one-quadrillion-views",
@@ -1709,7 +1742,7 @@
           "confidence": "confirmed"
         }
       ],
-      "order": 45
+      "order": 46
     },
     {
       "id": "evt-f3-fan-box-carl-awarded",
@@ -1752,7 +1785,7 @@
           "confidence": "confirmed"
         }
       ],
-      "order": 46
+      "order": 47
     },
     {
       "id": "evt-f3-fan-box-donut-awarded",
@@ -1788,7 +1821,7 @@
           "confidence": "confirmed"
         }
       ],
-      "order": 47
+      "order": 48
     },
     {
       "id": "evt-f3-medium-skyfowl-settlement-reached",
@@ -1809,7 +1842,7 @@
           "confidence": "corroborated"
         }
       ],
-      "order": 48
+      "order": 49
     },
     {
       "id": "evt-f3-magical-pet-carrier-acquired",
@@ -1838,7 +1871,7 @@
           "confidence": "confirmed"
         }
       ],
-      "order": 49
+      "order": 50
     },
     {
       "id": "evt-f3-desperado-club-reached",
@@ -1859,7 +1892,7 @@
           "confidence": "confirmed"
         }
       ],
-      "order": 50
+      "order": 51
     },
     {
       "id": "evt-f3-sex-workers-quest-triggered",
@@ -1889,7 +1922,7 @@
         "severity": "info",
         "title": "Quest Started: Sex Workers Who Fell from the Heavens"
       },
-      "order": 51
+      "order": 52
     },
     {
       "id": "evt-f3-fan-box-carl-unlocked",
@@ -1907,7 +1940,7 @@
         }
       ],
       "kind": "other",
-      "order": 52
+      "order": 53
     },
     {
       "id": "evt-f3-fan-box-donut-unlocked",
@@ -1925,7 +1958,7 @@
         }
       ],
       "kind": "other",
-      "order": 53
+      "order": 54
     },
     {
       "id": "evt-f3-fan-box-carl-opened",
@@ -1944,7 +1977,7 @@
           "confidence": "corroborated"
         }
       ],
-      "order": 54
+      "order": 55
     },
     {
       "id": "evt-f3-fan-box-donut-opened",
@@ -1963,7 +1996,7 @@
           "confidence": "corroborated"
         }
       ],
-      "order": 55
+      "order": 56
     },
     {
       "id": "evt-f3-picture-of-beatrice-acquired",
@@ -1989,7 +2022,7 @@
           "confidence": "corroborated"
         }
       ],
-      "order": 56
+      "order": 57
     },
     {
       "id": "evt-f3-xistera-acquired",
@@ -2014,7 +2047,7 @@
           "confidence": "corroborated"
         }
       ],
-      "order": 57
+      "order": 58
     },
     {
       "id": "evt-f3-xistera-equipped",
@@ -2033,7 +2066,7 @@
           "confidence": "corroborated"
         }
       ],
-      "order": 58
+      "order": 59
     },
     {
       "id": "evt-f3-danger-zone-appearance",
@@ -2064,7 +2097,7 @@
           "confidence": "confirmed"
         }
       ],
-      "order": 59
+      "order": 60
     },
     {
       "id": "evt-f3-katia-joined",
@@ -2085,7 +2118,7 @@
           "confidence": "confirmed"
         }
       ],
-      "order": 60
+      "order": 61
     },
     {
       "id": "evt-f3-magistrate-office-destroyed",
@@ -2106,7 +2139,7 @@
           "confidence": "confirmed"
         }
       ],
-      "order": 61
+      "order": 62
     },
     {
       "id": "evt-f3-achievement-ultimate-extreme-power",
@@ -2132,7 +2165,7 @@
         "kind": "achievement",
         "severity": "success"
       },
-      "order": 62
+      "order": 63
     },
     {
       "id": "evt-f3-platinum-tyrant-box-awarded",
@@ -2161,7 +2194,7 @@
           "confidence": "confirmed"
         }
       ],
-      "order": 63
+      "order": 64
     },
     {
       "id": "evt-f3-sex-workers-quest-completed",
@@ -2198,7 +2231,7 @@
         "severity": "success",
         "title": "Quest Completed: Sex Workers Who Fell from the Heavens"
       },
-      "order": 64
+      "order": 65
     },
     {
       "id": "evt-f3-fools-who-broke-the-glass",
@@ -2228,7 +2261,7 @@
         "severity": "critical",
         "title": "Emergency Quest: Fools Who Broke the Glass"
       },
-      "order": 65
+      "order": 66
     },
     {
       "id": "evt-f3-chat-quest-unlocked",
@@ -2271,7 +2304,7 @@
           "confidence": "corroborated"
         }
       ],
-      "order": 66
+      "order": 67
     },
     {
       "id": "evt-f3-sepsis-crown-unequipped",
@@ -2289,7 +2322,7 @@
           "confidence": "corroborated"
         }
       ],
-      "order": 67
+      "order": 68
     },
     {
       "id": "evt-f3-doomsday-scenario-created",
@@ -2329,7 +2362,7 @@
         ],
         "recipeSource": "Improvised emergency containment"
       },
-      "order": 68
+      "order": 69
     },
     {
       "id": "evt-f3-wild-magic-potions-autodrunk",
@@ -2347,7 +2380,7 @@
           "confidence": "corroborated"
         }
       ],
-      "order": 69
+      "order": 70
     },
     {
       "id": "evt-f3-remote-detonator-transferred-katia",
@@ -2365,7 +2398,7 @@
           "confidence": "corroborated"
         }
       ],
-      "order": 70
+      "order": 71
     },
     {
       "id": "evt-f3-broadcast-snapshot-pre-descent",
@@ -2396,7 +2429,7 @@
           "confidence": "corroborated"
         }
       ],
-      "order": 71
+      "order": 72
     },
     {
       "id": "evt-f3-floor-4-transition",
@@ -2417,7 +2450,7 @@
           "confidence": "corroborated"
         }
       ],
-      "order": 72
+      "order": 73
     },
     {
       "id": "evt-f3-odette-epilogue",
@@ -2438,7 +2471,7 @@
           "confidence": "corroborated"
         }
       ],
-      "order": 73
+      "order": 74
     },
     {
       "id": "evt-f3-leaderboard-draft",
@@ -2516,7 +2549,7 @@
           "confidence": "corroborated"
         }
       ],
-      "order": 74
+      "order": 75
     },
     {
       "id": "evt-f3-fools-who-broke-the-glass-completed",
@@ -2554,7 +2587,7 @@
         "severity": "success",
         "title": "Quest Completed: Fools Who Broke the Glass"
       },
-      "order": 75
+      "order": 76
     },
     {
       "id": "evt-f3-achievement-bandit",
@@ -2580,7 +2613,7 @@
         "kind": "achievement",
         "severity": "success"
       },
-      "order": 76
+      "order": 77
     },
     {
       "id": "evt-f3-quest-boxes-upgraded-celestial",
@@ -2602,7 +2635,7 @@
           "confidence": "corroborated"
         }
       ],
-      "order": 77
+      "order": 78
     },
     {
       "id": "evt-f3-celestial-box-carl-acquired",
@@ -2620,7 +2653,7 @@
           "confidence": "corroborated"
         }
       ],
-      "order": 78
+      "order": 79
     },
     {
       "id": "evt-f3-celestial-box-quan-ch-acquired",
@@ -2638,7 +2671,7 @@
           "confidence": "confirmed"
         }
       ],
-      "order": 79
+      "order": 80
     },
     {
       "id": "evt-f3-celestial-box-quan-ch-opened",
@@ -2656,7 +2689,7 @@
           "confidence": "confirmed"
         }
       ],
-      "order": 80
+      "order": 81
     },
     {
       "id": "evt-f3-celestial-boxes-vetoed",
@@ -2674,7 +2707,7 @@
           "confidence": "corroborated"
         }
       ],
-      "order": 81
+      "order": 82
     },
     {
       "id": "evt-f3-carl-level-27",
@@ -2692,7 +2725,7 @@
           "confidence": "confirmed"
         }
       ],
-      "order": 82
+      "order": 83
     }
   ]
 }

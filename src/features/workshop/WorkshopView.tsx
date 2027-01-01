@@ -47,6 +47,15 @@ export function WorkshopView({ presentation, onNavigateToSequence }: WorkshopVie
                   <span className={styles.levelBadge}>{station.levelLabel}</span>
                 </div>
                 <p className={styles.description}>{station.statusNote}</p>
+                {station.capabilities && station.capabilities.length > 0 && (
+                  <ul className={styles.capabilityList} role="list" aria-label={`${station.name} capabilities`}>
+                    {station.capabilities.map((cap) => (
+                      <li key={cap} className={styles.capabilityChip}>
+                        {cap}
+                      </li>
+                    ))}
+                  </ul>
+                )}
                 <div className={styles.metaRow}>
                   <span className={styles.floorTag}>{station.floorLabel}</span>
                   <button
@@ -67,6 +76,25 @@ export function WorkshopView({ presentation, onNavigateToSequence }: WorkshopVie
           </p>
         )}
       </Panel>
+
+      {presentation.skills.length > 0 && (
+        <Panel title="DEMOLITIONS & TRAP SKILLS">
+          <ul className={styles.stationGrid} role="list">
+            {presentation.skills.map((skill) => (
+              <li key={skill.skillId} className={styles.skillCard}>
+                <div className={styles.cardHeader}>
+                  <h2 className={styles.cardTitle}>{skill.name}</h2>
+                  <span className={styles.levelBadge}>{skill.rankLabel}</span>
+                </div>
+                <p className={styles.description}>{skill.description}</p>
+                <div className={styles.metaRow}>
+                  <span className={styles.floorTag}>{skill.roleTag} SKILL</span>
+                </div>
+              </li>
+            ))}
+          </ul>
+        </Panel>
+      )}
 
       {presentation.tools.length > 0 && (
         <Panel title="WORKBENCH TOOLS IN INVENTORY">

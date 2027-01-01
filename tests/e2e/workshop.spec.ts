@@ -8,6 +8,11 @@ test("WORKSHOP renders unlocked studio workstations and recipes at Live, shows v
   await expect(workshop.getByRole("heading", { level: 1 })).toContainText("Crafting Studio & Ordnance");
   await expect(workshop).toContainText("Sapper's Table");
   await expect(workshop).toContainText("LVL 5 · ADVANCED BOMBER'S STUDIO");
+  await expect(workshop).toContainText("Summoning Traps");
+  await expect(workshop).toContainText("DEMOLITIONS & TRAP SKILLS");
+  await expect(workshop).toContainText("Trap Engineer");
+  await expect(workshop).toContainText("Find Trap");
+  await expect(workshop).toContainText("Backfire");
   await expect(workshop).toContainText("Bomo's Nitro Sludge Bomb");
 
   // Filter chips narrow recipes cleanly

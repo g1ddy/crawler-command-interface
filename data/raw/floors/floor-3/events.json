@@ -107,6 +107,31 @@
     ]
   },
   {
+    "id": "evt-f3-skill-trap-engineer-granted",
+    "type": "SkillGranted",
+    "skillId": "skill-trap-engineer",
+    "name": "Trap Engineer",
+    "owner": "carl",
+    "modifier": "+1",
+    "description": "Trap assembly and programming skill routed through the Demolitions Workshop (Proximity Triggers, Fear-imbued Alarm Modules at Lvl 1, and Summoning Traps at Sapper's Table Lvl 5).",
+    "position": {
+      "floor": 3,
+      "book": 2,
+      "chapter": 1
+    },
+    "summary": "Carl receives +1 to Trap Engineer upon selecting the Compensated Anarchist class.",
+    "evidence": [
+      {
+        "sourceId": "src-wiki-trap-engineer-skill",
+        "locator": {
+          "book": 2,
+          "chapter": 1
+        },
+        "confidence": "confirmed"
+      }
+    ]
+  },
+  {
     "id": "evt-f3-manager-benefit-activated",
     "type": "NarrativeEvent",
     "kind": "party-changed",
