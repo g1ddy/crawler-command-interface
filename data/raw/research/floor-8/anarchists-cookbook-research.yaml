@@ -1,0 +1,455 @@
+schemaVersion: crawler-research/v1
+storyId: dcc
+floor: 8
+sources:
+  - id: src-wiki-cookbook-item
+    kind: wiki
+    trust: corroborating
+    title: "Dungeon Anarchist's Cookbook (Item) | Dungeon Crawler Carl Wiki"
+    url: https://dungeon-crawler-carl.fandom.com/wiki/Dungeon_Anarchist%27s_Cookbook_(Item)
+  - id: src-wiki-chat
+    kind: wiki
+    trust: corroborating
+    title: "Chat | Dungeon Crawler Carl Wiki"
+    url: https://dungeon-crawler-carl.fandom.com/wiki/Chat
+  - id: src-wiki-milk
+    kind: wiki
+    trust: corroborating
+    title: "Milk | Dungeon Crawler Carl Wiki"
+    url: https://dungeon-crawler-carl.fandom.com/wiki/Milk
+  - id: src-wiki-rosetta-thagra
+    kind: wiki
+    trust: corroborating
+    title: "Rosetta Thagra | Dungeon Crawler Carl Wiki"
+    url: https://dungeon-crawler-carl.fandom.com/wiki/Rosetta_Thagra
+  - id: src-wiki-tipid
+    kind: wiki
+    trust: corroborating
+    title: "Tipid | Dungeon Crawler Carl Wiki"
+    url: https://dungeon-crawler-carl.fandom.com/wiki/Tipid
+  - id: src-wiki-azin
+    kind: wiki
+    trust: corroborating
+    title: "Azin | Dungeon Crawler Carl Wiki"
+    url: https://dungeon-crawler-carl.fandom.com/wiki/Azin
+  - id: src-wiki-tin
+    kind: wiki
+    trust: corroborating
+    title: "Tin | Dungeon Crawler Carl Wiki"
+    url: https://dungeon-crawler-carl.fandom.com/wiki/Tin
+  - id: src-wiki-herot
+    kind: wiki
+    trust: corroborating
+    title: "Herot | Dungeon Crawler Carl Wiki"
+    url: https://dungeon-crawler-carl.fandom.com/wiki/Herot
+  - id: src-wiki-allister
+    kind: wiki
+    trust: corroborating
+    title: "Allister | Dungeon Crawler Carl Wiki"
+    url: https://dungeon-crawler-carl.fandom.com/wiki/Allister
+  - id: src-wiki-ossie
+    kind: wiki
+    trust: corroborating
+    title: "Ossie | Dungeon Crawler Carl Wiki"
+    url: https://dungeon-crawler-carl.fandom.com/wiki/Ossie
+  - id: src-wiki-priestly
+    kind: wiki
+    trust: corroborating
+    title: "Priestly | Dungeon Crawler Carl Wiki"
+    url: https://dungeon-crawler-carl.fandom.com/wiki/Priestly
+  - id: src-wiki-porthus
+    kind: wiki
+    trust: corroborating
+    title: "Porthus | Dungeon Crawler Carl Wiki"
+    url: https://dungeon-crawler-carl.fandom.com/wiki/Porthus
+  - id: src-patreon-ch251-252
+    kind: discussion
+    trust: candidate
+    title: "Patreon Archive Mirror (Patreon Serial Ch. 251–252 Excerpt)"
+    url: https://kemono.cr/patreon/user/5429305/post/81731843
+  - id: src-wiki-carl-cookbook-entries
+    kind: wiki
+    trust: corroborating
+    title: "Carl/Cookbook Entries | Dungeon Crawler Carl Wiki"
+    url: https://dungeon-crawler-carl.fandom.com/wiki/Carl/Cookbook_Entries
+claims:
+  - id: F8-CBK-UNL-001
+    domain: other
+    kind: state
+    claim:
+      summary: "Carl discovers on Floor 8 that ephemeral golden God Messages can be copied and pasted into his scratchpad before closing."
+      detail: "concept: cookbook-unlock | subject: God-message scratchpad archiving | owner: carl | scratchpadState: unchanged | triggeredBy: other:Eileithyia quest cover | book: 6 | chapter: unstated | delivery: personal-message-127 | Golden God Messages vanish permanently once closed, but Carl can copy and paste them into his scratchpad; the System AI may not monitor incoming god messages directly, though it can observe replies."
+    evidence:
+      - sourceId: src-wiki-chat
+        locator:
+          book: 6
+        relationship: supports
+        confidence: corroborated
+  - id: F8-CBK-UNL-002
+    domain: other
+    kind: event
+    claim:
+      summary: "Carl and Rosetta Thagra exchange coded references to Milk's Cookbook entries live on Shadow Boxer in Book 6: Chapter 13."
+      detail: "concept: cookbook-unlock | subject: Rosetta coded broadcast contact | owner: carl | scratchpadState: unchanged | triggeredBy: action:Shadow Boxer interview | book: 6 | chapter: 13 | delivery: viewer-broadcast | Carl recognizes host Rosetta Thagra as the 9th Edition author and exchanges coded references to Milk's entries alongside a staged potato-and-milk photo before Harbinger shuts down the interview, leading Carl to conclude his sponsor employs former Cookbook owners."
+    evidence:
+      - sourceId: src-wiki-cookbook-item
+        locator:
+          book: 6
+          chapter: 13
+        relationship: supports
+        confidence: corroborated
+      - sourceId: src-wiki-milk
+        locator:
+          book: 6
+          chapter: 13
+        relationship: corroborates
+        confidence: corroborated
+  - id: F8-CBK-ENT-001
+    domain: other
+    kind: event
+    claim:
+      summary: "Carl reads Milk's 6th Edition personal notes on island migration stew and ink recipes in Book 6: Chapter 13."
+      detail: "concept: cookbook-entry | subject: Milk migration stew and ink entries | owner: carl | edition: 6 | author: Milk | category: personal-note | revealOrder: 1 | linkedOutcome: Supplies coded terminology Carl and Rosetta exchange on Shadow Boxer | triggeredBy: cookbook:Shadow Boxer clue analysis | book: 6 | chapter: 13 | delivery: timeline-event-only-unestablished | Recalls simmering island migration stew to awaken imprinted routes in her young, grieves abduction before making that year's stew, and wishes to cook a feast for the galaxy to choke on their pain."
+    evidence:
+      - sourceId: src-wiki-milk
+        locator:
+          book: 6
+          chapter: 13
+        relationship: supports
+        confidence: corroborated
+    unknowns:
+      - notification_delivery_unestablished
+  - id: F8-CBK-RPL-001
+    domain: other
+    kind: observation
+    claim:
+      summary: "Carl reads Rosetta's 9th Edition solidarity reply to Milk in Book 6: Chapter 13."
+      detail: "concept: cookbook-reply | subject: Rosetta solidarity reply | owner: carl | edition: 9 | author: Rosetta Thagra | inReplyToAuthor: Milk | inReplyToEdition: 6 | replyRelation: replies-to | revealOrder: 2 | triggeredBy: cookbook:reading Milk entry | book: 6 | chapter: 13 | delivery: timeline-event-only-unestablished | Endorses Milk's vow and swears their words will not be lost."
+    evidence:
+      - sourceId: src-wiki-milk
+        locator:
+          book: 6
+          chapter: 13
+        relationship: supports
+        confidence: corroborated
+    dependencies:
+      - F8-CBK-ENT-001
+    unknowns:
+      - notification_delivery_unestablished
+  - id: F8-CBK-ENT-002
+    domain: other
+    kind: event
+    claim:
+      summary: "Carl reads Tipid's 4th Edition confession of killing his best friend in Book 6: Chapter 16."
+      detail: "concept: cookbook-entry | subject: Tipid betrayal confession | owner: carl | edition: 4 | author: Tipid | category: personal-note | revealOrder: 3 | linkedOutcome: Foreshadows Tipid's psychological guilt before Floor 9 | triggeredBy: cookbook:Cookbook study | book: 6 | chapter: 16 | delivery: timeline-event-only-unestablished | Confesses to reflexively killing his best friend to save himself and wishing he had never made it that far."
+    evidence:
+      - sourceId: src-wiki-tipid
+        locator:
+          book: 6
+          chapter: 16
+        relationship: supports
+        confidence: corroborated
+    unknowns:
+      - notification_delivery_unestablished
+  - id: F8-CBK-ENT-003
+    domain: other
+    kind: event
+    claim:
+      summary: "Carl reads Azin's 17th Edition entry On Spiders in Book 6: Chapter 26."
+      detail: "concept: cookbook-entry | subject: On Spiders | owner: carl | edition: 17 | author: Azin | category: personal-note | revealOrder: 4 | linkedOutcome: Contextualizes Floor 8 arachnid encounters | triggeredBy: cookbook:spider encounter context | book: 6 | chapter: 26 | delivery: timeline-event-only-unestablished | Expresses shock that spiders, mythical on Azin's homeworld, are real and common across the universe."
+    evidence:
+      - sourceId: src-wiki-azin
+        locator:
+          book: 6
+          chapter: 26
+        relationship: supports
+        confidence: corroborated
+    unknowns:
+      - notification_delivery_unestablished
+  - id: F8-CBK-RPL-002
+    domain: other
+    kind: observation
+    claim:
+      summary: "Carl reads Tin's 21st Edition two-part retraction replying to Azin On Spiders in Book 6: Chapter 26."
+      detail: "concept: cookbook-reply | subject: Tin spider retraction | owner: carl | edition: 21 | author: Tin | inReplyToAuthor: Azin | inReplyToEdition: 17 | replyRelation: corrects | revealOrder: 5 | triggeredBy: cookbook:reading Azin spider note | book: 6 | chapter: 26 | delivery: timeline-event-only-unestablished | Calls spiders cute before abruptly retracting in terror."
+    evidence:
+      - sourceId: src-wiki-tin
+        locator:
+          book: 6
+          chapter: 26
+        relationship: supports
+        confidence: corroborated
+    dependencies:
+      - F8-CBK-ENT-003
+    unknowns:
+      - notification_delivery_unestablished
+  - id: F8-CBK-ENT-004
+    domain: other
+    kind: event
+    claim:
+      summary: "Carl reads Milk's 6th Edition Fight Reaction Note in Book 6: Chapter 46."
+      detail: "concept: cookbook-entry | subject: Milk Fight Reaction Note | owner: carl | edition: 6 | author: Milk | category: personal-note | revealOrder: 6 | linkedOutcome: Reflects escalating late-floor combat trauma | triggeredBy: cookbook:Cookbook reading | book: 6 | chapter: 46 | delivery: timeline-event-only-unestablished | Expresses visceral shock following an overwhelming battle."
+    evidence:
+      - sourceId: src-wiki-milk
+        locator:
+          book: 6
+          chapter: 46
+        relationship: supports
+        confidence: corroborated
+    unknowns:
+      - notification_delivery_unestablished
+  - id: F8-CBK-ENT-005
+    domain: other
+    kind: event
+    claim:
+      summary: "Carl reads Milk's 6th Edition Note on Stairwells in Book 6: Chapter 61."
+      detail: "concept: cookbook-entry | subject: Note on Stairwells | owner: carl | edition: 6 | author: Milk | category: lore | revealOrder: 7 | linkedOutcome: Guides Carl's Floor 8 stairwell-defense and extraction planning | triggeredBy: cookbook:Floor 8 exit planning | book: 6 | chapter: 61 | delivery: timeline-event-only-unestablished | Notes stairwell platforms can move, exit portals cannot enter inventories or saferooms, and an Utter Annihilation wand left one unscathed, indicating indestructibility."
+    evidence:
+      - sourceId: src-wiki-milk
+        locator:
+          book: 6
+          chapter: 61
+        relationship: supports
+        confidence: corroborated
+    unknowns:
+      - notification_delivery_unestablished
+  - id: F8-CBK-RPL-003
+    domain: other
+    kind: observation
+    claim:
+      summary: "Carl reads Herot's 16th Edition reply confirming Milk's stairwell indestructibility rule in Book 6: Chapter 61."
+      detail: "concept: cookbook-reply | subject: Stairwell rules manual confirmation | owner: carl | edition: 16 | author: Herot | inReplyToAuthor: Milk | inReplyToEdition: 6 | replyRelation: expands-on | revealOrder: 8 | triggeredBy: cookbook:reading Milk stairwell note | book: 6 | chapter: 61 | delivery: timeline-event-only-unestablished | Corroborates Milk via the dungeon rules manual, stating stairwells may be gated until conditions are met but are never allowed to be removed from the playing field."
+    evidence:
+      - sourceId: src-wiki-milk
+        locator:
+          book: 6
+          chapter: 61
+        relationship: supports
+        confidence: corroborated
+      - sourceId: src-wiki-herot
+        locator:
+          book: 6
+          chapter: 61
+        relationship: corroborates
+        confidence: corroborated
+    dependencies:
+      - F8-CBK-ENT-005
+    unknowns:
+      - notification_delivery_unestablished
+  - id: F8-CBK-ENT-006
+    domain: other
+    kind: event
+    claim:
+      summary: "Carl reads Milk's 6th Edition Note on Demons warning against Sheol fire in Book 6: Chapter 63."
+      detail: "concept: cookbook-entry | subject: Note on Demons Sheol fire warning | owner: carl | edition: 6 | author: Milk | category: tactical-warning | revealOrder: 9 | linkedOutcome: Prevents disastrous empowerment of demons during Floor 8's climax | triggeredBy: cookbook:Floor 8 demon crisis | book: 6 | chapter: 63 | delivery: timeline-event-only-unestablished | Warns never to use Sheol fire against a demon because it makes the creature exponentially stronger."
+    evidence:
+      - sourceId: src-wiki-milk
+        locator:
+          book: 6
+          chapter: 63
+        relationship: supports
+        confidence: corroborated
+    unknowns:
+      - notification_delivery_unestablished
+  - id: F8-CBK-ENT-007
+    domain: other
+    kind: event
+    claim:
+      summary: "Carl reads Allister's 13th Edition Deities entry on the Semeru Dwarves' Earth-and-Water goddess in Book 6: Chapter 64."
+      detail: "concept: cookbook-entry | subject: Deities - Semeru goddess (The Inevitable) | owner: carl | edition: 13 | author: Allister | category: lore | revealOrder: 10 | linkedOutcome: Illuminates Floor 9 Semeru Dwarf religion and divine politics ahead of Faction Wars | triggeredBy: cookbook:deity lore research | book: 6 | chapter: 64 | delivery: timeline-event-only-unestablished | Profiles the Earth-and-Water goddess worshipped by Floor 9's Semeru Dwarves, likened to the T'Ghee card The Inevitable and rumored to be Scolopendra's daughter."
+    evidence:
+      - sourceId: src-wiki-allister
+        locator:
+          book: 6
+          chapter: 64
+        relationship: supports
+        confidence: corroborated
+    unknowns:
+      - notification_delivery_unestablished
+  - id: F8-CBK-ENT-008
+    domain: other
+    kind: event
+    claim:
+      summary: "Carl reads Herot's 16th Edition Worn Path contagion theory on Floor 8."
+      detail: "concept: cookbook-entry | subject: Worn Path Method contagion on deeper floors | owner: carl | edition: 16 | author: Herot | category: lore | revealOrder: 11 | linkedOutcome: Deepens Carl's understanding of awakened NPCs including Samantha | triggeredBy: cookbook:Cookbook transcription and Samantha | book: 6 | chapter: unstated | delivery: timeline-event-only-unestablished | Wonders how the Worn Path Method evolves on deeper, longer-timeline floors; Carl takes Samantha's knowledge as proof of Herot's contagion hypothesis."
+    evidence:
+      - sourceId: src-wiki-herot
+        locator:
+          book: 6
+        relationship: supports
+        confidence: corroborated
+    unknowns:
+      - notification_delivery_unestablished
+  - id: F8-CBK-RPL-004
+    domain: other
+    kind: observation
+    claim:
+      summary: "Carl discovers Ossie's 18th Edition marginal reply to Herot alleging the dungeon lies about NPC origins on Floor 8."
+      detail: "concept: cookbook-reply | subject: NPC origin lie | owner: carl | edition: 18 | author: Ossie | inReplyToAuthor: Herot | inReplyToEdition: 16 | replyRelation: expands-on | revealOrder: 12 | triggeredBy: cookbook:Cookbook transcription pass | book: 6 | chapter: unstated | delivery: timeline-event-only-unestablished | Validates Herot's theories as sound while flagging a monumental omission: the dungeon is lying about the origin of some NPCs, calling them a reused canvas painted over and over."
+    evidence:
+      - sourceId: src-wiki-ossie
+        locator:
+          book: 6
+        relationship: supports
+        confidence: corroborated
+      - sourceId: src-wiki-herot
+        locator:
+          book: 6
+        relationship: corroborates
+        confidence: corroborated
+    dependencies:
+      - F8-CBK-ENT-008
+    unknowns:
+      - notification_delivery_unestablished
+  - id: F8-CBK-ENT-009
+    domain: other
+    kind: event
+    claim:
+      summary: "Carl reads Priestly's 14th Edition Second-to-Last Entry on Skull Empire orcs and Larracos's ruin on Floor 8."
+      detail: "concept: cookbook-entry | subject: Priestly Second-to-Last Entry | owner: carl | edition: 14 | author: Priestly | category: farewell | revealOrder: 13 | linkedOutcome: Foreshadows Skull Empire brutality on Floor 9 | triggeredBy: cookbook:Sheol demon crisis | book: 6 | chapter: unstated | delivery: timeline-event-only-unestablished | Recounts facing brutal Skull Empire orcs as a conscript in the final days of Faction Wars and dreading Larracos's ruin."
+    evidence:
+      - sourceId: src-wiki-priestly
+        locator:
+          book: 6
+        relationship: supports
+        confidence: corroborated
+      - sourceId: src-patreon-ch251-252
+        locator:
+          book: 6
+        relationship: context
+        confidence: candidate
+    unknowns:
+      - verbatim_excerpt_unrecorded
+      - notification_delivery_unestablished
+  - id: F8-CBK-RPL-005
+    domain: other
+    kind: observation
+    claim:
+      summary: "Carl reads Drakea's 22nd Edition warning to skip Priestly's final entry on Floor 8."
+      detail: "concept: cookbook-reply | subject: Warning to skip Priestly final entry | owner: carl | edition: 22 | author: Drakea | inReplyToAuthor: Priestly | inReplyToEdition: 14 | replyRelation: warns-about | revealOrder: 14 | triggeredBy: cookbook:reading Priestly Second-to-Last Entry | book: 6 | chapter: unstated | delivery: timeline-event-only-unestablished | Advises skipping Priestly's final entry, implying Priestly committed suicide before the battle upon seeing Larracos destroyed."
+    evidence:
+      - sourceId: src-wiki-priestly
+        locator:
+          book: 6
+        relationship: supports
+        confidence: corroborated
+      - sourceId: src-patreon-ch251-252
+        locator:
+          book: 6
+        relationship: context
+        confidence: candidate
+    dependencies:
+      - F8-CBK-ENT-009
+    unknowns:
+      - verbatim_excerpt_unrecorded
+      - notification_delivery_unestablished
+  - id: F8-CBK-ENT-010
+    domain: other
+    kind: event
+    claim:
+      summary: "Carl reads Porthus's 2nd Edition entry on Possession by evicted Sheol demons on Floor 8."
+      detail: "concept: cookbook-entry | subject: Possession - Evicted Sheol demons | owner: carl | edition: 2 | author: Porthus | category: tactical-warning | revealOrder: 15 | linkedOutcome: Governs Carl's survival during Floor 8's late demon-possession battle | triggeredBy: cookbook:Sheol demon crisis | book: 6 | chapter: unstated | delivery: timeline-event-only-unestablished | Distinguishes evicted Sheol demons inhabiting shells from ghost possession, warning they drag victims into Hades/Sheol and healing magic unpredictably empowers them."
+    evidence:
+      - sourceId: src-wiki-porthus
+        locator:
+          book: 6
+        relationship: supports
+        confidence: corroborated
+      - sourceId: src-patreon-ch251-252
+        locator:
+          book: 6
+        relationship: context
+        confidence: candidate
+    unknowns:
+      - notification_delivery_unestablished
+  - id: F8-CBK-CRL-001
+    domain: other
+    kind: event
+    claim:
+      summary: "Carl records Floor 8 entries in the 25th Edition, though chapter anchors and verbatim text are unrecorded online."
+      detail: "concept: cookbook-carl-entry | subject: Floor 8 25th Edition entries | owner: carl | edition: 25 | author: Carl | surface: cookbook-25th-edition | inReplyToAuthor: none | triggeredBy: action:Floor 8 events | book: 6 | chapter: unstated | delivery: personal-message-127 | Carl/Cookbook_Entries indexes a dedicated Book 6 section, but exact chapter numbers and verbatim text are not recorded in inspected online sources."
+    evidence:
+      - sourceId: src-wiki-carl-cookbook-entries
+        locator:
+          book: 6
+        relationship: supports
+        confidence: corroborated
+    unknowns:
+      - verbatim_excerpt_unrecorded
+  - id: F8-CBK-DOS-001
+    domain: other
+    kind: observation
+    claim:
+      summary: "Carl identifies Rosetta Thagra (9th Edition) alive as a Crest hosting Shadow Boxer in Book 6: Chapter 13."
+      detail: "concept: cookbook-author-dossier | subject: Rosetta Thagra alive and species | owner: carl | edition: 9 | author: Rosetta Thagra | knownStatusAtReveal: alive-former-crawler | triggeredBy: action:Shadow Boxer interview | book: 6 | chapter: 13 | delivery: viewer-broadcast | Confirmed alive as a Crest (no eyebrows, shifting hair blob, long floral leg tattoo, rejuvenated youthfulness) linked to Carl's sponsor."
+    evidence:
+      - sourceId: src-wiki-rosetta-thagra
+        locator:
+          book: 6
+          chapter: 13
+        relationship: supports
+        confidence: corroborated
+      - sourceId: src-wiki-cookbook-item
+        locator:
+          book: 6
+          chapter: 13
+        relationship: corroborates
+        confidence: corroborated
+    dependencies:
+      - F8-CBK-UNL-002
+  - id: F8-CBK-DOS-002
+    domain: other
+    kind: observation
+    claim:
+      summary: "Carl learns Ossie's (18th Edition) Cookbook manifested as scrolls on Floor 8."
+      detail: "concept: cookbook-author-dossier | subject: Ossie scroll form | owner: carl | edition: 18 | author: Ossie | knownStatusAtReveal: unknown | triggeredBy: cookbook:reading Ossie marginal note | book: 6 | chapter: unstated | delivery: timeline-event-only-unestablished | Ossie debuts in Book 6 with a Cookbook manifested as scrolls."
+    evidence:
+      - sourceId: src-wiki-ossie
+        locator:
+          book: 6
+        relationship: supports
+        confidence: corroborated
+    dependencies:
+      - F8-CBK-RPL-004
+    unknowns:
+      - notification_delivery_unestablished
+  - id: F8-CBK-DOS-003
+    domain: other
+    kind: observation
+    claim:
+      summary: "Carl learns Priestly (14th Edition) was conscripted into a bugbear Faction Wars army and died by implied suicide before the Larracos battle on Floor 8."
+      detail: "concept: cookbook-author-dossier | subject: Priestly conscription and implied suicide | owner: carl | edition: 14 | author: Priestly | knownStatusAtReveal: deceased | triggeredBy: cookbook:reading Priestly and Drakea entries | book: 6 | chapter: unstated | delivery: timeline-event-only-unestablished | Revealed to have been conscripted into a bugbear army against Skull Empire orcs before breaking mentally and dying by implied suicide upon seeing Larracos destroyed."
+    evidence:
+      - sourceId: src-wiki-priestly
+        locator:
+          book: 6
+        relationship: supports
+        confidence: corroborated
+      - sourceId: src-patreon-ch251-252
+        locator:
+          book: 6
+        relationship: context
+        confidence: candidate
+    dependencies:
+      - F8-CBK-RPL-005
+    unknowns:
+      - notification_delivery_unestablished
+  - id: F8-CBK-DOS-004
+    domain: other
+    kind: observation
+    claim:
+      summary: "The Book 6 Epilogue reveals to readers that Dr. Hu (Porthus) recruits Tipid (4th Edition) and Rosetta (9th Edition) to bring 50,000 former crawlers to Floor 9."
+      detail: "concept: cookbook-author-dossier | subject: Tipid and Rosetta OIPAN recruitment | owner: other:Tipid | edition: 4 | author: Tipid | knownStatusAtReveal: alive-former-crawler | triggeredBy: other:Book 6 Epilogue reader reveal | book: 6 | chapter: unstated | delivery: non-carl-recipient | Reader-only Epilogue reveal showing Dr. Hu recruiting Tipid and Rosetta for Faction Wars while Tipid prepares to bring 50,000 former crawlers onto Floor 9; Carl does not meet them until Floor 9."
+    evidence:
+      - sourceId: src-wiki-tipid
+        locator:
+          book: 6
+          section: Epilogue
+        relationship: supports
+        confidence: corroborated
+      - sourceId: src-wiki-porthus
+        locator:
+          book: 6
+          section: Epilogue
+        relationship: corroborates
+        confidence: corroborated

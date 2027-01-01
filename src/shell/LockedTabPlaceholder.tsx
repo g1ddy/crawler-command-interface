@@ -60,6 +60,11 @@ export function LockedTabPlaceholder({
             “You may only access this menu when you&apos;re standing in front of a Sapper&apos;s Table. You may purchase this workbench from a Safe Room store.”
           </blockquote>
         )}
+        {view === "cookbook" && (
+          <blockquote className={styles.message}>
+            “The Dungeon Anarchist&apos;s Cookbook (25th Edition) remains hidden until selected from the Floor 4 Prize Carousel and revealed via the Escape Plan skill.”
+          </blockquote>
+        )}
         <p className={styles.message}>
           {unlock
             ? `${title} has not unlocked yet at SEQ #${sequence}. Scrub forward to SEQ #${unlock.sequence} or jump directly to its unlock event.`

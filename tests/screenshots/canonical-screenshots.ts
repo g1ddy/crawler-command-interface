@@ -14,6 +14,7 @@ export const SCREENSHOTS = {
   skills: "screenshot-skills.png",
   magic: "screenshot-magic.png",
   map: "screenshot-map.png",
+  cookbook: "screenshot-cookbook.png",
   crawlerStats: "screenshot-crawler-stats.png",
   crawlerHealth: "screenshot-crawler-health.png",
   ratings: "screenshot-ratings.png",

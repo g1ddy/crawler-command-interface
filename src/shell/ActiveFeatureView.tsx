@@ -19,6 +19,7 @@ import { SkillsView } from "../features/skills/public.tsx";
 import { MessagesView } from "../features/messages/public.tsx";
 import { deriveWorkshopPresentation } from "../features/workshop/public.ts";
 import { WorkshopView } from "../features/workshop/public.tsx";
+import { CookbookView } from "../features/cookbook/public.tsx";
 import { MapView } from "../features/map/public.tsx";
 import type { RootView } from "./navigation/public";
 import type { CapabilityUnlockBoundary } from "../application/capabilities";
@@ -102,6 +103,7 @@ export function ActiveFeatureView({ view, state, observations, projectedNotifica
     case "messages": return <MessagesView messages={state.messages} sequence={sequence} onNavigateToSequence={onNavigateToSequence} />;
     case "notifications": return <NotificationsView presentation={notifications} onNavigateToSequence={onNavigateToSequence} />;
     case "workshop": return <WorkshopView presentation={workshop} onNavigateToSequence={onNavigateToSequence} />;
+    case "cookbook": return <CookbookView events={events} sequence={sequence} onNavigateToSequence={onNavigateToSequence} />;
     case "inventory": return (
       <InventoryView
         inventory={state.inventory}

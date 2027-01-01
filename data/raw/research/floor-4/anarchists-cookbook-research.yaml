@@ -1,0 +1,571 @@
+schemaVersion: crawler-research/v1
+storyId: dcc
+floor: 4
+sources:
+  - id: src-wiki-cookbook-item
+    kind: wiki
+    trust: corroborating
+    title: "Dungeon Anarchist's Cookbook (Item) | Dungeon Crawler Carl Wiki"
+    url: https://dungeon-crawler-carl.fandom.com/wiki/Dungeon_Anarchist%27s_Cookbook_(Item)
+  - id: src-wiki-escape-plan
+    kind: wiki
+    trust: corroborating
+    title: "Escape Plan Skill | Dungeon Crawler Carl Wiki"
+    url: https://dungeon-crawler-carl.fandom.com/wiki/Escape_Plan_Skill
+  - id: src-wiki-prize-carousel
+    kind: wiki
+    trust: corroborating
+    title: "Prize Carousel | Dungeon Crawler Carl Wiki"
+    url: https://dungeon-crawler-carl.fandom.com/wiki/Prize_Carousel
+  - id: src-wiki-fan-box
+    kind: wiki
+    trust: corroborating
+    title: "Fan Box | Dungeon Crawler Carl Wiki"
+    url: https://dungeon-crawler-carl.fandom.com/wiki/Fan_Box
+  - id: src-wiki-chat
+    kind: wiki
+    trust: corroborating
+    title: "Chat | Dungeon Crawler Carl Wiki"
+    url: https://dungeon-crawler-carl.fandom.com/wiki/Chat
+  - id: src-wiki-party
+    kind: wiki
+    trust: corroborating
+    title: "Party | Dungeon Crawler Carl Wiki"
+    url: https://dungeon-crawler-carl.fandom.com/wiki/Party
+  - id: src-wiki-porthus
+    kind: wiki
+    trust: corroborating
+    title: "Porthus | Dungeon Crawler Carl Wiki"
+    url: https://dungeon-crawler-carl.fandom.com/wiki/Porthus
+  - id: src-wiki-drakea
+    kind: wiki
+    trust: corroborating
+    title: "Drakea | Dungeon Crawler Carl Wiki"
+    url: https://dungeon-crawler-carl.fandom.com/wiki/Drakea
+  - id: src-wiki-sinjin
+    kind: wiki
+    trust: corroborating
+    title: "Sinjin | Dungeon Crawler Carl Wiki"
+    url: https://dungeon-crawler-carl.fandom.com/wiki/Sinjin
+  - id: src-wiki-forkith
+    kind: wiki
+    trust: corroborating
+    title: "Forkith | Dungeon Crawler Carl Wiki"
+    url: https://dungeon-crawler-carl.fandom.com/wiki/Forkith
+  - id: src-wiki-rosetta-thagra
+    kind: wiki
+    trust: corroborating
+    title: "Rosetta Thagra | Dungeon Crawler Carl Wiki"
+    url: https://dungeon-crawler-carl.fandom.com/wiki/Rosetta_Thagra
+  - id: src-wiki-allister
+    kind: wiki
+    trust: corroborating
+    title: "Allister | Dungeon Crawler Carl Wiki"
+    url: https://dungeon-crawler-carl.fandom.com/wiki/Allister
+  - id: src-wiki-york
+    kind: wiki
+    trust: corroborating
+    title: "York | Dungeon Crawler Carl Wiki"
+    url: https://dungeon-crawler-carl.fandom.com/wiki/York
+  - id: src-wiki-herot
+    kind: wiki
+    trust: corroborating
+    title: "Herot | Dungeon Crawler Carl Wiki"
+    url: https://dungeon-crawler-carl.fandom.com/wiki/Herot
+  - id: src-wiki-azin
+    kind: wiki
+    trust: corroborating
+    title: "Azin | Dungeon Crawler Carl Wiki"
+    url: https://dungeon-crawler-carl.fandom.com/wiki/Azin
+  - id: src-wiki-milk
+    kind: wiki
+    trust: corroborating
+    title: "Milk | Dungeon Crawler Carl Wiki"
+    url: https://dungeon-crawler-carl.fandom.com/wiki/Milk
+  - id: src-wiki-coolie
+    kind: wiki
+    trust: corroborating
+    title: "Coolie | Dungeon Crawler Carl Wiki"
+    url: https://dungeon-crawler-carl.fandom.com/wiki/Coolie
+  - id: src-bookworm-coolie
+    kind: fan-compendium
+    trust: corroborating
+    title: "Coolie (Dungeon Crawler Carl) | Bookworm Wiki"
+    url: https://wiki.bookwormai.app/dungeon-crawler-carl/characters/crawler-coolie
+  - id: src-hallocrawler-coolie
+    kind: fan-compendium
+    trust: corroborating
+    title: "Coolie – Dungeon Crawler Carl character (spoiler-free) | HalloCrawler"
+    url: https://hallocrawler.com/characters/coolie/
+  - id: src-wiki-tin
+    kind: wiki
+    trust: corroborating
+    title: "Tin | Dungeon Crawler Carl Wiki"
+    url: https://dungeon-crawler-carl.fandom.com/wiki/Tin
+  - id: src-wiki-carl-cookbook-entries
+    kind: wiki
+    trust: corroborating
+    title: "Carl/Cookbook Entries | Dungeon Crawler Carl Wiki"
+    url: https://dungeon-crawler-carl.fandom.com/wiki/Carl/Cookbook_Entries
+  - id: src-wiki-carl-mantra
+    kind: wiki
+    trust: corroborating
+    title: "Evolution of Carl's Mantra & Related Passages | Dungeon Crawler Carl Wiki"
+    url: https://dungeon-crawler-carl.fandom.com/wiki/Evolution_of_Carl%27s_Mantra_%26_Related_Passages
+claims:
+  - id: F4-CBK-UNL-001
+    domain: other
+    kind: event
+    claim:
+      summary: "Carl selects The Dungeon Anarchist's Cookbook (24th Edition) from Chaco the Bard's Prize Carousel in Book 3: Chapters 7–8."
+      detail: "concept: cookbook-unlock | subject: The Dungeon Anarchist's Cookbook acquisition | owner: carl | scratchpadState: none | triggeredBy: action:viewer Fan Box vote triggering Prize Carousel | book: 3 | chapter: 7 | delivery: viewer-broadcast | Carl selects Option 6, a thick untitled gold-leafed tome bearing an anarchy symbol; observers without the required skill see only a mundane novelty cookbook of chicken and goblin recipes."
+    evidence:
+      - sourceId: src-wiki-cookbook-item
+        locator:
+          book: 3
+          chapter: 7
+        relationship: supports
+        confidence: corroborated
+      - sourceId: src-wiki-prize-carousel
+        locator:
+          book: 3
+          chapter: 7
+        relationship: corroborates
+        confidence: corroborated
+      - sourceId: src-wiki-fan-box
+        locator:
+          book: 3
+          chapter: 7
+        relationship: corroborates
+        confidence: corroborated
+  - id: F4-CBK-UNL-002
+    domain: skills
+    kind: event
+    claim:
+      summary: "Carl's Escape Plan skill reveals the Cookbook's hidden archive and appends a hidden second tab to his Messaging Menu Scratchpad in Book 3: Chapter 8."
+      detail: "concept: cookbook-unlock | subject: Escape Plan unlock and hidden scratchpad tab 2 | owner: carl | scratchpadState: hidden-tab-2 | triggeredBy: skill:Escape Plan activation | book: 3 | chapter: 8 | delivery: personal-message-127 | Escape Plan triggers with a haptic buzz, revealing the 24th Edition's concealed text and adding a hidden second scratchpad tab that commits Carl's mental writing directly to the 25th Edition; hidden text is invisible to viewers and showrunners but visible to the System AI, and verbally quoting or disclosing it triggers permanent erasure."
+    evidence:
+      - sourceId: src-wiki-cookbook-item
+        locator:
+          book: 3
+          chapter: 8
+        relationship: supports
+        confidence: corroborated
+      - sourceId: src-wiki-escape-plan
+        locator:
+          book: 3
+          chapter: 8
+        relationship: corroborates
+        confidence: corroborated
+      - sourceId: src-wiki-chat
+        locator:
+          book: 3
+          chapter: 8
+        relationship: corroborates
+        confidence: corroborated
+    dependencies:
+      - F4-CBK-UNL-001
+  - id: F4-CBK-UNL-003
+    domain: other
+    kind: state
+    claim:
+      summary: "A System update near the end of Floor 4 allows viewers to pay to subscribe to crawlers' private messages."
+      detail: "concept: cookbook-unlock | subject: Paid private chat subscription rule | owner: carl | scratchpadState: unchanged | triggeredBy: floor-rule:System rule update | book: 3 | chapter: unstated | delivery: delivered-hud-notice | Viewers can pay a small fee to subscribe to private crawler-to-crawler messages, reinforcing why Carl cannot discuss the Cookbook even in private chat."
+    evidence:
+      - sourceId: src-wiki-chat
+        locator:
+          book: 3
+        relationship: supports
+        confidence: corroborated
+      - sourceId: src-wiki-party
+        locator:
+          book: 3
+        relationship: corroborates
+        confidence: corroborated
+  - id: F4-CBK-ENT-001
+    domain: other
+    kind: event
+    claim:
+      summary: "Carl reads the 1st Edition origin preamble in Book 3: Chapter 8."
+      detail: "concept: cookbook-entry | subject: Cookbook Origin Preamble | owner: carl | edition: 1 | author: Original (System) | category: lore | revealOrder: 1 | linkedOutcome: Establishes Cookbook lineage and secrecy rules | triggeredBy: cookbook:initial Cookbook reading | book: 3 | chapter: 8 | delivery: timeline-event-only-unestablished | States the guide was generated into the system during the 15th season and awarded to High Elf Crawler Porthus the Rogue on the 9th Floor disguised as a blank sketchbook."
+    evidence:
+      - sourceId: src-wiki-porthus
+        locator:
+          book: 3
+          chapter: 8
+        relationship: supports
+        confidence: corroborated
+      - sourceId: src-wiki-cookbook-item
+        locator:
+          book: 3
+          chapter: 8
+        relationship: corroborates
+        confidence: corroborated
+    dependencies:
+      - F4-CBK-UNL-002
+    unknowns:
+      - notification_delivery_unestablished
+  - id: F4-CBK-ENT-002
+    domain: other
+    kind: event
+    claim:
+      summary: "Carl reads Drakea's 22nd Edition bathroom stealth protocol and vengeance vow in Book 3: Chapter 8."
+      detail: "concept: cookbook-entry | subject: Bathroom stealth protocol and Naga warning | owner: carl | edition: 22 | author: Drakea | category: tactical-warning | revealOrder: 2 | linkedOutcome: Carl uses saferoom bathroom stalls for covert reading | triggeredBy: cookbook:initial Cookbook reading | book: 3 | chapter: 8 | delivery: timeline-event-only-unestablished | Advises reading inside saferoom bathroom stalls without lingering too long, cites Syndicate rules barring stall observation, notes Nagas are suspicious, and vows vengeance."
+    evidence:
+      - sourceId: src-wiki-drakea
+        locator:
+          book: 3
+          chapter: 8
+        relationship: supports
+        confidence: corroborated
+      - sourceId: src-wiki-cookbook-item
+        locator:
+          book: 3
+          chapter: 8
+        relationship: corroborates
+        confidence: corroborated
+    dependencies:
+      - F4-CBK-UNL-002
+    unknowns:
+      - notification_delivery_unestablished
+  - id: F4-CBK-ENT-003
+    domain: other
+    kind: event
+    claim:
+      summary: "Carl reads Sinjin's 15th Edition explosives entry on healing-potion smoke curtains in Book 3: Chapter 8."
+      detail: "concept: cookbook-entry | subject: On Explosives Healing-potion infused Hobgoblin Smoke Curtain | owner: carl | edition: 15 | author: Sinjin | category: recipe | revealOrder: 3 | linkedOutcome: Motivates Carl's Level 3 Sapper's Table upgrade and undead-clearing explosives | triggeredBy: cookbook:explosives section study | book: 3 | chapter: 8 | delivery: timeline-event-only-unestablished | Explains that a level 3 Sapper's Table unlocks bomb infusion and soaking a Hobgoblin Smoke Curtain in a healing potion and drying it mass-kills undead."
+    evidence:
+      - sourceId: src-wiki-sinjin
+        locator:
+          book: 3
+          chapter: 8
+        relationship: supports
+        confidence: corroborated
+    dependencies:
+      - F4-CBK-UNL-002
+    unknowns:
+      - notification_delivery_unestablished
+  - id: F4-CBK-RPL-001
+    domain: other
+    kind: observation
+    claim:
+      summary: "Carl reads Forkith's 20th Edition reply expanding on Sinjin's infused-explosives entry in Book 3: Chapter 8."
+      detail: "concept: cookbook-reply | subject: Infused bombs confirmation and Swamp Wights | owner: carl | edition: 20 | author: Forkith | inReplyToAuthor: Sinjin | inReplyToEdition: 15 | replyRelation: expands-on | revealOrder: 4 | triggeredBy: cookbook:reading margin annotation | book: 3 | chapter: 8 | delivery: timeline-event-only-unestablished | Confirms healing-potion infusion works on bombs too though smoke works better, angers rather than kills high-level undead, and clears invisible Swamp Wights."
+    evidence:
+      - sourceId: src-wiki-forkith
+        locator:
+          book: 3
+          chapter: 8
+        relationship: supports
+        confidence: corroborated
+    dependencies:
+      - F4-CBK-ENT-003
+    unknowns:
+      - notification_delivery_unestablished
+  - id: F4-CBK-ENT-004
+    domain: other
+    kind: event
+    claim:
+      summary: "Carl reads Rosetta's 9th Edition entry on bronze-tier madness satchels and equippable backpacks in Book 3: Chapter 13."
+      detail: "concept: cookbook-entry | subject: On Explosives / Equippable Backpacks | owner: carl | edition: 9 | author: Rosetta | category: exploit | revealOrder: 5 | linkedOutcome: Carl builds an equippable backpack rig for Katia Grim's Doppelganger transformations | triggeredBy: cookbook:solving Katia transformation mass storage | book: 3 | chapter: 13 | delivery: timeline-event-only-unestablished | Reveals high-level bronze-tier madness satchels are useful and details stabilizing explosives inside equipped backpacks."
+    evidence:
+      - sourceId: src-wiki-rosetta-thagra
+        locator:
+          book: 3
+          chapter: 13
+        relationship: supports
+        confidence: corroborated
+      - sourceId: src-wiki-cookbook-item
+        locator:
+          book: 3
+          chapter: 13
+        relationship: corroborates
+        confidence: corroborated
+    dependencies:
+      - F4-CBK-UNL-002
+    unknowns:
+      - notification_delivery_unestablished
+  - id: F4-CBK-RPL-002
+    domain: other
+    kind: observation
+    claim:
+      summary: "Carl reads Allister's 13th Edition corroborating reply on equippable backpacks in Book 3: Chapter 13."
+      detail: "concept: cookbook-reply | subject: Equippable backpack explosives corroboration | owner: carl | edition: 13 | author: Allister | inReplyToAuthor: Rosetta | inReplyToEdition: 9 | replyRelation: expands-on | revealOrder: 6 | triggeredBy: cookbook:reading margin annotation | book: 3 | chapter: 13 | delivery: timeline-event-only-unestablished | Adds corroborating notes on stabilizing explosives inside equipped backpacks."
+    evidence:
+      - sourceId: src-wiki-allister
+        locator:
+          book: 3
+          chapter: 13
+        relationship: supports
+        confidence: corroborated
+    dependencies:
+      - F4-CBK-ENT-004
+    unknowns:
+      - verbatim_excerpt_unrecorded
+      - notification_delivery_unestablished
+  - id: F4-CBK-RPL-003
+    domain: other
+    kind: observation
+    claim:
+      summary: "Carl reads Forkith's 20th Edition corroborating reply on equippable backpacks in Book 3: Chapter 13."
+      detail: "concept: cookbook-reply | subject: Equippable backpack explosives corroboration | owner: carl | edition: 20 | author: Forkith | inReplyToAuthor: Rosetta | inReplyToEdition: 9 | replyRelation: expands-on | revealOrder: 7 | triggeredBy: cookbook:reading margin annotation | book: 3 | chapter: 13 | delivery: timeline-event-only-unestablished | Adds corroborating notes on stabilizing explosives inside equipped backpacks."
+    evidence:
+      - sourceId: src-wiki-cookbook-item
+        locator:
+          book: 3
+          chapter: 13
+        relationship: supports
+        confidence: corroborated
+      - sourceId: src-wiki-rosetta-thagra
+        locator:
+          book: 3
+          chapter: 13
+        relationship: corroborates
+        confidence: corroborated
+    dependencies:
+      - F4-CBK-ENT-004
+    unknowns:
+      - verbatim_excerpt_unrecorded
+      - notification_delivery_unestablished
+  - id: F4-CBK-ENT-005
+    domain: other
+    kind: event
+    claim:
+      summary: "Carl reads York's 10th Edition philosophical note on whom the Cookbook finds in Book 3: Chapter 15."
+      detail: "concept: cookbook-entry | subject: Cookbook selection philosophy | owner: carl | edition: 10 | author: York | category: personal-note | revealOrder: 8 | linkedOutcome: Deepens Carl's psychological solidarity with prior owners | triggeredBy: cookbook:miscellaneous notes study | book: 3 | chapter: 15 | delivery: timeline-event-only-unestablished | States that the Cookbook seeks out kindred spirits across seasons: \"You are me. That is who this book finds.\""
+    evidence:
+      - sourceId: src-wiki-york
+        locator:
+          book: 3
+          chapter: 15
+        relationship: supports
+        confidence: corroborated
+    dependencies:
+      - F4-CBK-UNL-002
+    unknowns:
+      - notification_delivery_unestablished
+  - id: F4-CBK-ENT-006
+    domain: other
+    kind: event
+    claim:
+      summary: "Carl reads Herot's 16th Edition essay on the Worn Path Method for waking NPCs on Floor 4."
+      detail: "concept: cookbook-entry | subject: On NPCs - Worn Path Method | owner: carl | edition: 16 | author: Herot | category: exploit | revealOrder: 9 | linkedOutcome: Carl applies the Worn Path Method to interrogate Iron Tangle NPCs | triggeredBy: cookbook:NPC interrogation need | book: 3 | chapter: unstated | delivery: timeline-event-only-unestablished | Details exposing seams in an NPC's false reality to wake and question them, while warning that NPCs who already realize they are in a dungeon are far deadlier."
+    evidence:
+      - sourceId: src-wiki-herot
+        locator:
+          book: 3
+        relationship: supports
+        confidence: corroborated
+      - sourceId: src-wiki-cookbook-item
+        locator:
+          book: 3
+        relationship: corroborates
+        confidence: corroborated
+    dependencies:
+      - F4-CBK-UNL-002
+    unknowns:
+      - notification_delivery_unestablished
+  - id: F4-CBK-ENT-007
+    domain: other
+    kind: event
+    claim:
+      summary: "Carl reads Azin's 17th Edition entry on indestructible NPCs in Book 3: Chapter 26."
+      detail: "concept: cookbook-entry | subject: On NPCs Indestructible NPCs | owner: carl | edition: 17 | author: Azin | category: lore | revealOrder: 10 | linkedOutcome: Guides Carl's investigation of indestructible NPCs and dwarven batteries in the Iron Tangle | triggeredBy: cookbook:Iron Tangle NPC anomaly | book: 3 | chapter: 26 | delivery: timeline-event-only-unestablished | Explains that indestructible NPCs regenerate within minutes of death, signaling they carry or know something critically important."
+    evidence:
+      - sourceId: src-wiki-azin
+        locator:
+          book: 3
+          chapter: 26
+        relationship: supports
+        confidence: corroborated
+    dependencies:
+      - F4-CBK-UNL-002
+    unknowns:
+      - notification_delivery_unestablished
+  - id: F4-CBK-RPL-004
+    domain: other
+    kind: observation
+    claim:
+      summary: "Carl reads Drakea's 22nd Edition reply to Azin about tying an indestructible NPC to a shield in Book 3: Chapter 26."
+      detail: "concept: cookbook-reply | subject: Indestructible NPC shield exploit | owner: carl | edition: 22 | author: Drakea | inReplyToAuthor: Azin | inReplyToEdition: 17 | replyRelation: expands-on | revealOrder: 11 | triggeredBy: cookbook:reading margin annotation | book: 3 | chapter: 26 | delivery: timeline-event-only-unestablished | Recounts finding an indestructible NPC and tying him to the front of their shield."
+    evidence:
+      - sourceId: src-wiki-drakea
+        locator:
+          book: 3
+          chapter: 26
+        relationship: supports
+        confidence: corroborated
+    dependencies:
+      - F4-CBK-ENT-007
+    unknowns:
+      - notification_delivery_unestablished
+  - id: F4-CBK-ENT-008
+    domain: other
+    kind: event
+    claim:
+      summary: "Carl reads Milk's 6th Edition Note on Portals in Book 3: Chapter 27."
+      detail: "concept: cookbook-entry | subject: Note on Portals | owner: carl | edition: 6 | author: Milk | category: lore | revealOrder: 12 | linkedOutcome: Guides Carl's analysis of Iron Tangle portals and trainyard transfers | triggeredBy: cookbook:Iron Tangle portal navigation | book: 3 | chapter: 27 | delivery: timeline-event-only-unestablished | Catalogs portal inconsistencies including invisible door portals, touch floor entryways, resistible drag-in portals, button-sized portals, and lethal teleport traps."
+    evidence:
+      - sourceId: src-wiki-milk
+        locator:
+          book: 3
+          chapter: 27
+        relationship: supports
+        confidence: corroborated
+    dependencies:
+      - F4-CBK-UNL-002
+    unknowns:
+      - notification_delivery_unestablished
+  - id: F4-CBK-ENT-009
+    domain: other
+    kind: event
+    claim:
+      summary: "Carl reads Coolie's 19th Edition entry On Gods classifying deity summonings in Book 3: Chapter 32."
+      detail: "concept: cookbook-entry | subject: On Gods - Three types of deity summonings | owner: carl | edition: 19 | author: Coolie | category: lore | revealOrder: 13 | linkedOutcome: Guides Carl's survival during the Grull summoning crisis | triggeredBy: cookbook:Grull summoning crisis | book: 3 | chapter: 32 | delivery: timeline-event-only-unestablished | Classifies celestial boon, indentured, and untethered summonings, reveals major deities are sponsored by wealthy outsiders for the 12th-floor Celestial Ascendency, confirms gods are invulnerable below Floor 12, and warns all three summonings kill the summoner; Bookworm AI lists Chapter 30 while Fandom and HalloCrawler list Chapter 32."
+    evidence:
+      - sourceId: src-wiki-coolie
+        locator:
+          book: 3
+          chapter: 32
+        relationship: supports
+        confidence: corroborated
+      - sourceId: src-hallocrawler-coolie
+        locator:
+          book: 3
+          chapter: 32
+        relationship: corroborates
+        confidence: corroborated
+      - sourceId: src-bookworm-coolie
+        locator:
+          book: 3
+          chapter: 30
+        relationship: context
+        confidence: corroborated
+    dependencies:
+      - F4-CBK-UNL-002
+    unknowns:
+      - notification_delivery_unestablished
+  - id: F4-CBK-ENT-010
+    domain: other
+    kind: event
+    claim:
+      summary: "Carl reads Forkith's 20th Edition notes On Gods in Book 3: Chapter 32."
+      detail: "concept: cookbook-entry | subject: On Gods - Deity summoning notes | owner: carl | edition: 20 | author: Forkith | category: lore | revealOrder: 14 | linkedOutcome: Supplements Carl's understanding of deity summonings | triggeredBy: cookbook:Grull summoning crisis | book: 3 | chapter: 32 | delivery: timeline-event-only-unestablished | Adds deity-summoning notes alongside Coolie's entry."
+    evidence:
+      - sourceId: src-wiki-forkith
+        locator:
+          book: 3
+          chapter: 32
+        relationship: supports
+        confidence: corroborated
+    dependencies:
+      - F4-CBK-UNL-002
+    unknowns:
+      - verbatim_excerpt_unrecorded
+      - notification_delivery_unestablished
+  - id: F4-CBK-ENT-011
+    domain: other
+    kind: event
+    claim:
+      summary: "Carl reads Tin's 21st Edition Soul Armor theory On Gods in Book 3: Chapter 32."
+      detail: "concept: cookbook-entry | subject: On Gods - Soul Armor theory | owner: carl | edition: 21 | author: Tin | category: lore | revealOrder: 15 | linkedOutcome: Establishes Soul Armor framework for later anti-deity spellcraft | triggeredBy: cookbook:Grull summoning crisis | book: 3 | chapter: 32 | delivery: timeline-event-only-unestablished | Theorizes gods act as Soul Armor worn by off-world aliens like clothes and suggests shedding off-world influence first."
+    evidence:
+      - sourceId: src-wiki-tin
+        locator:
+          book: 3
+          chapter: 32
+        relationship: supports
+        confidence: corroborated
+    dependencies:
+      - F4-CBK-UNL-002
+    unknowns:
+      - notification_delivery_unestablished
+  - id: F4-CBK-CRL-001
+    domain: other
+    kind: event
+    claim:
+      summary: "Carl appends Mordecai's deity summoning duration formula to Coolie's On Gods entry in Book 3: Chapter 32."
+      detail: "concept: cookbook-carl-entry | subject: Deity summoning duration formula | owner: carl | edition: 25 | author: Carl | surface: cookbook-25th-edition | inReplyToAuthor: Coolie | triggeredBy: action:Mordecai cover questioning | book: 3 | chapter: 32 | delivery: personal-message-127 | Appends Mordecai's formula (god's level plus vessel's level, citing Grull 250 plus level-40 Mantaur equals 290 seconds) directly to Coolie's 19th Edition entry."
+    evidence:
+      - sourceId: src-wiki-coolie
+        locator:
+          book: 3
+          chapter: 32
+        relationship: supports
+        confidence: corroborated
+    dependencies:
+      - F4-CBK-ENT-009
+    unknowns:
+      - verbatim_excerpt_unrecorded
+  - id: F4-CBK-CRL-002
+    domain: other
+    kind: event
+    claim:
+      summary: "Carl writes his inaugural 25th Edition manifesto addressing all 24 prior authors in Book 3: Chapter 34."
+      detail: "concept: cookbook-carl-entry | subject: Inaugural 25th Edition manifesto | owner: carl | edition: 25 | author: Carl | surface: cookbook-25th-edition | inReplyToAuthor: all 24 prior editions | triggeredBy: action:Iron Tangle NPC and mob trauma | book: 3 | chapter: 34 | delivery: personal-message-127 | Declares that NPCs and mobs are victims too, rebukes all 24 predecessors for only talking rather than killing the perpetrators, and vows \"They will not break me. But I will break them. I will break them all.\""
+    evidence:
+      - sourceId: src-wiki-carl-cookbook-entries
+        locator:
+          book: 3
+          chapter: 34
+        relationship: supports
+        confidence: corroborated
+      - sourceId: src-wiki-carl-mantra
+        locator:
+          book: 3
+          chapter: 34
+        relationship: corroborates
+        confidence: corroborated
+    dependencies:
+      - F4-CBK-UNL-002
+  - id: F4-CBK-DOS-001
+    domain: other
+    kind: observation
+    claim:
+      summary: "Carl learns Porthus was a High Elf Rogue from the 15th season who received the original book on Floor 9 in Book 3: Chapter 8."
+      detail: "concept: cookbook-author-dossier | subject: Porthus origin | owner: carl | edition: 2 | author: Porthus | knownStatusAtReveal: unknown | triggeredBy: cookbook:reading 1st Edition origin preamble | book: 3 | chapter: 8 | delivery: timeline-event-only-unestablished | First named as High Elf Crawler Porthus the Rogue who received the original volume disguised as a blank sketchbook on Floor 9 during the 15th season; Carl does not yet know his edition number or post-crawl survival."
+    evidence:
+      - sourceId: src-wiki-porthus
+        locator:
+          book: 3
+          chapter: 8
+        relationship: supports
+        confidence: corroborated
+    dependencies:
+      - F4-CBK-ENT-001
+    unknowns:
+      - notification_delivery_unestablished
+  - id: F4-CBK-DOS-002
+    domain: other
+    kind: observation
+    claim:
+      summary: "Carl learns Drakea (22nd Edition) crawled during the most recent Naga-run season in Book 3: Chapter 8."
+      detail: "concept: cookbook-author-dossier | subject: Drakea season and lineage | owner: carl | edition: 22 | author: Drakea | knownStatusAtReveal: unknown | triggeredBy: cookbook:reading Drakea's entry | book: 3 | chapter: 8 | delivery: timeline-event-only-unestablished | Identified as having crawled during the most recent Naga-run season, with Carl deducing only two crawlers held the book between Drakea and himself."
+    evidence:
+      - sourceId: src-wiki-drakea
+        locator:
+          book: 3
+          chapter: 8
+        relationship: supports
+        confidence: corroborated
+    dependencies:
+      - F4-CBK-ENT-002
+    unknowns:
+      - notification_delivery_unestablished
+  - id: F4-CBK-DOS-003
+    domain: other
+    kind: observation
+    claim:
+      summary: "Carl learns Forkith (20th Edition) was a Sapper with a sister named Barkith who likely reached at least Floor 11 in Book 3: Chapters 8–13."
+      detail: "concept: cookbook-author-dossier | subject: Forkith dossier | owner: carl | edition: 20 | author: Forkith | knownStatusAtReveal: unknown | triggeredBy: cookbook:reading Forkith's annotations | book: 3 | chapter: 13 | delivery: timeline-event-only-unestablished | Established as a Sapper who had a sister named Barkith, authored extensive annotations and instructions for appending notes, and likely reached at least the 11th Floor."
+    evidence:
+      - sourceId: src-wiki-forkith
+        locator:
+          book: 3
+          chapter: 13
+        relationship: supports
+        confidence: corroborated
+    dependencies:
+      - F4-CBK-RPL-001
+    unknowns:
+      - notification_delivery_unestablished

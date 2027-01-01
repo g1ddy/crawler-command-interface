@@ -1,0 +1,465 @@
+schemaVersion: crawler-research/v1
+storyId: dcc
+floor: 9
+sources:
+  - id: src-wiki-cookbook-item
+    kind: wiki
+    trust: corroborating
+    title: "Dungeon Anarchist's Cookbook (Item) | Dungeon Crawler Carl Wiki"
+    url: https://dungeon-crawler-carl.fandom.com/wiki/Dungeon_Anarchist%27s_Cookbook_(Item)
+  - id: src-wiki-milk
+    kind: wiki
+    trust: corroborating
+    title: "Milk | Dungeon Crawler Carl Wiki"
+    url: https://dungeon-crawler-carl.fandom.com/wiki/Milk
+  - id: src-wiki-chat
+    kind: wiki
+    trust: corroborating
+    title: "Chat | Dungeon Crawler Carl Wiki"
+    url: https://dungeon-crawler-carl.fandom.com/wiki/Chat
+  - id: src-wiki-ossie
+    kind: wiki
+    trust: corroborating
+    title: "Ossie | Dungeon Crawler Carl Wiki"
+    url: https://dungeon-crawler-carl.fandom.com/wiki/Ossie
+  - id: src-wiki-allister
+    kind: wiki
+    trust: corroborating
+    title: "Allister | Dungeon Crawler Carl Wiki"
+    url: https://dungeon-crawler-carl.fandom.com/wiki/Allister
+  - id: src-wiki-priestly
+    kind: wiki
+    trust: corroborating
+    title: "Priestly | Dungeon Crawler Carl Wiki"
+    url: https://dungeon-crawler-carl.fandom.com/wiki/Priestly
+  - id: src-wiki-justice-light
+    kind: wiki
+    trust: corroborating
+    title: "Justice Light | Dungeon Crawler Carl Wiki"
+    url: https://dungeon-crawler-carl.fandom.com/wiki/Justice_Light
+  - id: src-wiki-drakea
+    kind: wiki
+    trust: corroborating
+    title: "Drakea | Dungeon Crawler Carl Wiki"
+    url: https://dungeon-crawler-carl.fandom.com/wiki/Drakea
+  - id: src-wiki-herot
+    kind: wiki
+    trust: corroborating
+    title: "Herot | Dungeon Crawler Carl Wiki"
+    url: https://dungeon-crawler-carl.fandom.com/wiki/Herot
+  - id: src-wiki-rosetta-thagra
+    kind: wiki
+    trust: corroborating
+    title: "Rosetta Thagra | Dungeon Crawler Carl Wiki"
+    url: https://dungeon-crawler-carl.fandom.com/wiki/Rosetta_Thagra
+  - id: src-wiki-carl-cookbook-entries
+    kind: wiki
+    trust: corroborating
+    title: "Carl/Cookbook Entries | Dungeon Crawler Carl Wiki"
+    url: https://dungeon-crawler-carl.fandom.com/wiki/Carl/Cookbook_Entries
+  - id: src-wiki-tipid
+    kind: wiki
+    trust: corroborating
+    title: "Tipid | Dungeon Crawler Carl Wiki"
+    url: https://dungeon-crawler-carl.fandom.com/wiki/Tipid
+  - id: src-wiki-porthus
+    kind: wiki
+    trust: corroborating
+    title: "Porthus | Dungeon Crawler Carl Wiki"
+    url: https://dungeon-crawler-carl.fandom.com/wiki/Porthus
+  - id: src-wiki-dante
+    kind: wiki
+    trust: corroborating
+    title: "Dante | Dungeon Crawler Carl Wiki"
+    url: https://dungeon-crawler-carl.fandom.com/wiki/Dante
+  - id: src-wiki-book-7-summaries
+    kind: wiki
+    trust: corroborating
+    title: "Book 7 Chapter Summaries | Dungeon Crawler Carl Wiki"
+    url: https://dungeon-crawler-carl.fandom.com/wiki/Book_7_Chapter_Summaries
+  - id: src-wiki-volteeg
+    kind: wiki
+    trust: corroborating
+    title: "Volteeg | Dungeon Crawler Carl Wiki"
+    url: https://dungeon-crawler-carl.fandom.com/wiki/Volteeg
+  - id: src-wiki-york
+    kind: wiki
+    trust: corroborating
+    title: "York | Dungeon Crawler Carl Wiki"
+    url: https://dungeon-crawler-carl.fandom.com/wiki/York
+  - id: src-wiki-everly
+    kind: wiki
+    trust: corroborating
+    title: "Everly | Dungeon Crawler Carl Wiki"
+    url: https://dungeon-crawler-carl.fandom.com/wiki/Everly
+  - id: src-reddit-cookbook-status
+    kind: discussion
+    trust: candidate
+    title: "Cookbook authors identity and status | r/DungeonCrawlerCarl"
+    url: https://www.reddit.com/r/DungeonCrawlerCarl/comments/1cz59kc/cookbook_authors_identity_and_status/
+claims:
+  - id: F9-CBK-UNL-001
+    domain: other
+    kind: event
+    claim:
+      summary: "Milk reveals her 6th Edition ink-fading vulnerability and gifts Carl 825 ml of Stayfast Ink and an Adept's Fountain Pen in Book 7: Chapter 75."
+      detail: "concept: cookbook-unlock | subject: Stayfast Ink gift and fading-ink vulnerability | owner: carl | scratchpadState: unchanged | triggeredBy: action:Milk reunion | book: 7 | chapter: 75 | delivery: timeline-event-only-unestablished | Milk explains that switching inks partway through her 6th Edition caused subsequent entries to fade permanently (explaining missing toraline recipes), gifts Carl 825 ml of Stayfast Ink and an Adept's Fountain Pen, and reminds him that writing in the Book of Voodoo broadcasts to all owners."
+    evidence:
+      - sourceId: src-wiki-milk
+        locator:
+          book: 7
+          chapter: 75
+        relationship: supports
+        confidence: corroborated
+      - sourceId: src-wiki-chat
+        locator:
+          book: 7
+          chapter: 75
+        relationship: corroborates
+        confidence: corroborated
+    unknowns:
+      - notification_delivery_unestablished
+  - id: F9-CBK-ENT-001
+    domain: other
+    kind: event
+    claim:
+      summary: "Carl reads Ossie's 18th Edition General Notes maxim on creating confusion in Book 7: Chapter 23."
+      detail: "concept: cookbook-entry | subject: General Notes Confusion warfare maxim | owner: carl | edition: 18 | author: Ossie | category: tactical-warning | revealOrder: 1 | linkedOutcome: Informs Princess Posse battlefield disruption tactics in Faction Wars | triggeredBy: cookbook:Faction Wars strategy | book: 7 | chapter: 23 | delivery: timeline-event-only-unestablished | States that to create fright amongst an otherwise stalwart enemy, confusion is always the key."
+    evidence:
+      - sourceId: src-wiki-ossie
+        locator:
+          book: 7
+          chapter: 23
+        relationship: supports
+        confidence: corroborated
+    unknowns:
+      - notification_delivery_unestablished
+  - id: F9-CBK-ENT-002
+    domain: other
+    kind: event
+    claim:
+      summary: "Carl rereads Milk's 6th Edition entries three times searching for toraline guidance in Book 7: Chapter 47."
+      detail: "concept: cookbook-entry | subject: Missing toraline search | owner: carl | edition: 6 | author: Milk | category: recipe | revealOrder: 2 | linkedOutcome: Leaves toraline mechanics unsolved until Milk's live Ch. 74 ink tips | triggeredBy: cookbook:skill-sharing tattoo prep | book: 7 | chapter: 47 | delivery: timeline-event-only-unestablished | Finds no toraline instructions in Milk's surviving entries, later explained by her faded ink."
+    evidence:
+      - sourceId: src-wiki-milk
+        locator:
+          book: 7
+          chapter: 47
+        relationship: supports
+        confidence: corroborated
+    unknowns:
+      - verbatim_excerpt_unrecorded
+      - notification_delivery_unestablished
+  - id: F9-CBK-ENT-003
+    domain: other
+    kind: event
+    claim:
+      summary: "Carl reads Allister's 13th Edition entry on Protection Spells & Invulnerability on Floor 9."
+      detail: "concept: cookbook-entry | subject: Protection Spells and Invulnerability | owner: carl | edition: 13 | author: Allister | category: lore | revealOrder: 3 | linkedOutcome: Guides Faction Wars combat against shielded targets | triggeredBy: cookbook:Faction Wars combat | book: 7 | chapter: unstated | delivery: timeline-event-only-unestablished | Classifies dungeon protection mechanics, opening with \"There are several types of protection...\"."
+    evidence:
+      - sourceId: src-wiki-allister
+        locator:
+          book: 7
+        relationship: supports
+        confidence: corroborated
+    unknowns:
+      - verbatim_excerpt_unrecorded
+      - notification_delivery_unestablished
+  - id: F9-CBK-ENT-004
+    domain: other
+    kind: event
+    claim:
+      summary: "Carl reads Priestly's 14th Edition General and Final Entries containing \"This Inevitable Ruin\" on Floor 9."
+      detail: "concept: cookbook-entry | subject: Priestly Inevitable Ruin entries | owner: carl | edition: 14 | author: Priestly | category: farewell | revealOrder: 4 | linkedOutcome: Frames the devastation of Larracos during Faction Wars | triggeredBy: cookbook:Larracos battle reflection | book: 7 | chapter: unstated | delivery: timeline-event-only-unestablished | General Entry reflects on facing one's greatest fears and desires in battle (\"This Inevitable Ruin\") and Final Entry captures Priestly's fractured descent."
+    evidence:
+      - sourceId: src-wiki-priestly
+        locator:
+          book: 7
+        relationship: supports
+        confidence: corroborated
+    unknowns:
+      - notification_delivery_unestablished
+  - id: F9-CBK-ENT-005
+    domain: other
+    kind: event
+    claim:
+      summary: "Carl reads Justice Light's 8th Edition follow-up calling the shopkeeper killing abhorrent on Floor 9."
+      detail: "concept: cookbook-entry | subject: Justice Light shopkeeper guilt follow-up | owner: carl | edition: 8 | author: Justice Light | category: personal-note | revealOrder: 5 | linkedOutcome: Contextualizes Justice Light's trauma during Faction Wars | triggeredBy: cookbook:Justice Light reunion context | book: 7 | chapter: unstated | delivery: timeline-event-only-unestablished | Calls the 6th-floor shopkeeper killing abhorrent and notes it was the only NPC he ever killed in anger."
+    evidence:
+      - sourceId: src-wiki-justice-light
+        locator:
+          book: 7
+        relationship: supports
+        confidence: corroborated
+    unknowns:
+      - verbatim_excerpt_unrecorded
+      - notification_delivery_unestablished
+  - id: F9-CBK-RPL-001
+    domain: other
+    kind: observation
+    claim:
+      summary: "Carl reads Drakea's 22nd Edition reply absolving Justice Light, expanding on his seeking flechette trap, and quoting Ikicha on Floor 9."
+      detail: "concept: cookbook-reply | subject: Flechette trap praise and Ikicha proverb quote | owner: carl | edition: 22 | author: Drakea | inReplyToAuthor: Justice Light | inReplyToEdition: 8 | replyRelation: expands-on | revealOrder: 6 | triggeredBy: cookbook:reading Justice Light follow-up | book: 7 | chapter: unstated | delivery: timeline-event-only-unestablished | Credits Justice Light's traps for saving his life, notes a major trap built from his seeking flechette design, absolves his guilt, and quotes Ikicha's Yenk proverb."
+    evidence:
+      - sourceId: src-wiki-drakea
+        locator:
+          book: 7
+        relationship: supports
+        confidence: corroborated
+      - sourceId: src-wiki-justice-light
+        locator:
+          book: 7
+        relationship: corroborates
+        confidence: corroborated
+    dependencies:
+      - F9-CBK-ENT-005
+    unknowns:
+      - notification_delivery_unestablished
+  - id: F9-CBK-ENT-006
+    domain: other
+    kind: event
+    claim:
+      summary: "Carl reads Herot's 16th Edition and Drakea's 22nd Edition observations On the System AI on Floor 9."
+      detail: "concept: cookbook-entry | subject: On the System AI instability | owner: carl | edition: 22 | author: Drakea | category: lore | revealOrder: 7 | linkedOutcome: Illuminates escalating System AI instability on Floor 9 | triggeredBy: cookbook:AI behavior analysis | book: 7 | chapter: unstated | delivery: timeline-event-only-unestablished | Herot observes an unstable AI grows both less and weirdly more predictable, and Drakea reports that on Floor 10 mobs appear to embrace death while the AI's voice turns stranger."
+    evidence:
+      - sourceId: src-wiki-drakea
+        locator:
+          book: 7
+        relationship: supports
+        confidence: corroborated
+      - sourceId: src-wiki-herot
+        locator:
+          book: 7
+        relationship: corroborates
+        confidence: corroborated
+    unknowns:
+      - notification_delivery_unestablished
+  - id: F9-CBK-ENT-007
+    domain: other
+    kind: event
+    claim:
+      summary: "Carl reads Rosetta Thagra's 9th Edition notes on mercenaries, fairies, stairwells, Faction Wars, and personal entries on Floor 9."
+      detail: "concept: cookbook-entry | subject: Rosetta Faction Wars and personal notes | owner: carl | edition: 9 | author: Rosetta Thagra | category: lore | revealOrder: 8 | linkedOutcome: Complements Rosetta's live command of Operation: Ruin | triggeredBy: cookbook:Faction Wars coordination | book: 7 | chapter: unstated | delivery: timeline-event-only-unestablished | Covers On Mercenaries, On Fairies and Sprites, On Stairwells and Faction Wars, and Personal Entries questioning how outsiders can dehumanize crawlers."
+    evidence:
+      - sourceId: src-wiki-rosetta-thagra
+        locator:
+          book: 7
+        relationship: supports
+        confidence: corroborated
+    unknowns:
+      - notification_delivery_unestablished
+  - id: F9-CBK-CRL-001
+    domain: other
+    kind: event
+    claim:
+      summary: "Carl records Bijou deity-worship detection mechanics and Rosetta's Naga escape theory in the 25th Edition on Floor 9."
+      detail: "concept: cookbook-carl-entry | subject: Bijou deity worship detection and Naga escape trick | owner: carl | edition: 25 | author: Carl | surface: cookbook-25th-edition | inReplyToAuthor: Rosetta Thagra | triggeredBy: action:Faction Wars counter-escape planning | book: 7 | chapter: unstated | delivery: personal-message-127 | Documents how a non-corporeal Bijou fairy drags a tendril of light from a god through the floor's strongest temple to a new worshiper over two minutes, and records using Edgar's level-15 Sense Movement skill to test Rosetta's theory."
+    evidence:
+      - sourceId: src-wiki-carl-cookbook-entries
+        locator:
+          book: 7
+        relationship: supports
+        confidence: corroborated
+  - id: F9-CBK-CRL-002
+    domain: other
+    kind: event
+    claim:
+      summary: "Carl records the Operation: Ruin blueprint in the 25th Edition in Book 7: Chapter 55."
+      detail: "concept: cookbook-carl-entry | subject: Operation: Ruin overview | owner: carl | edition: 25 | author: Carl | surface: cookbook-25th-edition | inReplyToAuthor: none | triggeredBy: action:Faction Wars offensive | book: 7 | chapter: 55 | delivery: personal-message-127 | Records the four simultaneous multi-pronged offensives designed to finish in under seven hours, culminating in Donut's \"Coup De War Crime.\""
+    evidence:
+      - sourceId: src-wiki-carl-cookbook-entries
+        locator:
+          book: 7
+          chapter: 55
+        relationship: supports
+        confidence: corroborated
+  - id: F9-CBK-CRL-003
+    domain: other
+    kind: event
+    claim:
+      summary: "Carl adds a 25th Edition dedication to Drakea after a successful strike against the Nagas on Floor 9."
+      detail: "concept: cookbook-carl-entry | subject: Naga strike dedication to Drakea | owner: carl | edition: 25 | author: Carl | surface: cookbook-25th-edition | inReplyToAuthor: Drakea | triggeredBy: action:Naga strike | book: 7 | chapter: unstated | delivery: personal-message-127 | Addresses Drakea directly after striking the Nagas, hoping he would be proud."
+    evidence:
+      - sourceId: src-wiki-drakea
+        locator:
+          book: 7
+        relationship: supports
+        confidence: corroborated
+    unknowns:
+      - verbatim_excerpt_unrecorded
+  - id: F9-CBK-CRL-004
+    domain: other
+    kind: event
+    claim:
+      summary: "Carl compiles dungeon mechanics shared live by Rosetta, Tipid, and Justice Light into the 25th Edition on Floor 9."
+      detail: "concept: cookbook-carl-entry | subject: Live former-author dungeon lore compilations | owner: carl | edition: 25 | author: Carl | surface: cookbook-25th-edition | inReplyToAuthor: Justice Light | triggeredBy: action:live author briefings | book: 7 | chapter: unstated | delivery: personal-message-127 | Records dungeon mechanics and access methods shared directly by Rosetta, Tipid, and Justice Light."
+    evidence:
+      - sourceId: src-wiki-carl-cookbook-entries
+        locator:
+          book: 7
+        relationship: supports
+        confidence: corroborated
+      - sourceId: src-wiki-justice-light
+        locator:
+          book: 7
+        relationship: corroborates
+        confidence: corroborated
+    unknowns:
+      - verbatim_excerpt_unrecorded
+  - id: F9-CBK-DOS-001
+    domain: other
+    kind: event
+    claim:
+      summary: "Carl meets Rosetta Thagra (9th Edition) in person on Floor 9 as Princess Posse Colonel and Theater Commander of Operation: Ruin."
+      detail: "concept: cookbook-author-dossier | subject: Rosetta Thagra reunion and biography | owner: carl | edition: 9 | author: Rosetta Thagra | knownStatusAtReveal: reunited | triggeredBy: action:Meadowlark saferoom reunion | book: 7 | chapter: unstated | delivery: timeline-event-only-unestablished | Former journalist who reached level 91 and exited Floor 11; Porthus funded her documentary The Other Side of the Glass; aids Glory Bound treatment and beheads King Rust via a Semeru tunnel to fund OIPAN's escape plan."
+    evidence:
+      - sourceId: src-wiki-rosetta-thagra
+        locator:
+          book: 7
+        relationship: supports
+        confidence: corroborated
+    unknowns:
+      - notification_delivery_unestablished
+  - id: F9-CBK-DOS-002
+    domain: other
+    kind: event
+    claim:
+      summary: "Carl meets Tipid (4th Edition) in person on Floor 9 as a Princess Posse Colonel."
+      detail: "concept: cookbook-author-dossier | subject: Tipid reunion and biography | owner: carl | edition: 4 | author: Tipid | knownStatusAtReveal: reunited | triggeredBy: action:Princess Posse arrival | book: 7 | chapter: unstated | delivery: timeline-event-only-unestablished | Crest former Poisoner (level 96 original crawl, level 60 Liquid Dervish in Faction Wars) who worked in waste management after release before Porthus recruited him into OIPAN."
+    evidence:
+      - sourceId: src-wiki-tipid
+        locator:
+          book: 7
+        relationship: supports
+        confidence: corroborated
+    unknowns:
+      - notification_delivery_unestablished
+  - id: F9-CBK-DOS-003
+    domain: other
+    kind: observation
+    claim:
+      summary: "Tipid confirms to Carl on Floor 9 that Doctor Hu is Dr. Porthus Hu (2nd Edition), who did not enter Floor 9."
+      detail: "concept: cookbook-author-dossier | subject: Porthus identity and off-floor status | owner: carl | edition: 2 | author: Porthus | knownStatusAtReveal: alive-former-crawler | triggeredBy: action:Tipid briefing | book: 7 | chapter: unstated | delivery: timeline-event-only-unestablished | Tipid confirms Doctor Hu is Dr. Porthus Hu, OIPAN founder who conceived recalling former crawlers, entered Floor 10 with 20 party members, and did not enter Floor 9 after OIPAN scattered; the Cookbook item wiki contradicts this by claiming Carl met Porthus in person on Floor 9."
+    evidence:
+      - sourceId: src-wiki-porthus
+        locator:
+          book: 7
+        relationship: supports
+        confidence: disputed
+      - sourceId: src-wiki-cookbook-item
+        locator:
+          book: 7
+        relationship: contradicts
+        confidence: disputed
+    unknowns:
+      - notification_delivery_unestablished
+  - id: F9-CBK-DOS-004
+    domain: other
+    kind: event
+    claim:
+      summary: "Carl meets Justice Light (8th Edition) in person on Floor 9 as a one-winged Skyfowl Origamist."
+      detail: "concept: cookbook-author-dossier | subject: Justice Light reunion and biography | owner: carl | edition: 8 | author: Justice Light | knownStatusAtReveal: reunited | triggeredBy: action:Princess Posse arrival | book: 7 | chapter: unstated | delivery: timeline-event-only-unestablished | Stocky, horned-tufted, one-winged Skyfowl Origamist (originally level 86 Trap Master, exited Floor 11) who served hundreds of indentured cycles running a trap shop and lost his wing to an admin beam refusing to slaughter ice elf servants; community discussion reports him deceased by Floor 9's end."
+    evidence:
+      - sourceId: src-wiki-justice-light
+        locator:
+          book: 7
+        relationship: supports
+        confidence: corroborated
+      - sourceId: src-reddit-cookbook-status
+        locator:
+          book: 7
+        relationship: context
+        confidence: candidate
+    unknowns:
+      - notification_delivery_unestablished
+  - id: F9-CBK-DOS-005
+    domain: other
+    kind: event
+    claim:
+      summary: "Carl reunites with Milk (6th Edition) in Book 7: Chapter 55 and helps fulfill her 333-use guild contract in Chapter 85."
+      detail: "concept: cookbook-author-dossier | subject: Milk reunion, species, and freedom | owner: carl | edition: 6 | author: Milk | knownStatusAtReveal: reunited | triggeredBy: action:Prepotente leading Carl during Operation Snake Pit | book: 7 | chapter: 55 | delivery: timeline-event-only-unestablished | Level 73 Xenopus (born Vesper) Cartographer bound by a Floor 10 deal to run the Calligrapher's/MapMaking Guild until used 333 times; boosts Donut's tattoo (Ch. 75), teaches deal-taking crawlers to paint skills/spells for Carl's Book of Voodoo, and fulfills her contract in Ch. 85."
+    evidence:
+      - sourceId: src-wiki-milk
+        locator:
+          book: 7
+          chapter: 55
+        relationship: supports
+        confidence: corroborated
+    unknowns:
+      - notification_delivery_unestablished
+  - id: F9-CBK-DOS-006
+    domain: other
+    kind: observation
+    claim:
+      summary: "The System AI confirms Herot (16th Edition) is alive and active among its Big Six dungeon contenders on Floor 9."
+      detail: "concept: cookbook-author-dossier | subject: Herot survival and active status | owner: carl | edition: 16 | author: Herot | knownStatusAtReveal: alive-former-crawler | triggeredBy: floor-rule:System AI Big Six enumeration | book: 7 | chapter: unstated | delivery: delivered-hud-notice | The System AI counts \"that Herot guy\" among the former crawlers in the first of its Big Six groups vying for dungeon control."
+    evidence:
+      - sourceId: src-wiki-herot
+        locator:
+          book: 7
+        relationship: supports
+        confidence: corroborated
+  - id: F9-CBK-DOS-007
+    domain: other
+    kind: observation
+    claim:
+      summary: "Book 7 Chapter \"Dante\" reveals to readers that Dante (3rd Edition) was a Crocodilian who wrote zero entries and was erased by an admin beam."
+      detail: "concept: cookbook-author-dossier | subject: Dante identity and erasure | owner: other:Dante | edition: 3 | author: Dante | knownStatusAtReveal: deceased | triggeredBy: other:Book 7 Dante interlude | book: 7 | chapter: unstated | delivery: non-carl-recipient | Reader-only interlude revealing Dante wrote zero Cookbook entries, transferred to the trap master guild to stay near Justice Light, and was erased by an administrative sky beam after twice refusing orders to kill ice elf servants."
+    evidence:
+      - sourceId: src-wiki-dante
+        locator:
+          book: 7
+        relationship: supports
+        confidence: corroborated
+      - sourceId: src-wiki-book-7-summaries
+        locator:
+          book: 7
+        relationship: corroborates
+        confidence: corroborated
+  - id: F9-CBK-DOS-008
+    domain: other
+    kind: observation
+    claim:
+      summary: "Book 7 Chapter \"Volteeg\" reveals to readers that Volteeg (7th Edition) was a Sturnus-born Gargoyle who returned for Faction Wars and died."
+      detail: "concept: cookbook-author-dossier | subject: Volteeg origin, prayer cast form, and Faction Wars death | owner: other:Volteeg | edition: 7 | author: Volteeg | knownStatusAtReveal: deceased | triggeredBy: other:Book 7 Volteeg interlude | book: 7 | chapter: unstated | delivery: non-carl-recipient | Reader-only interlude revealing Volteeg was born a Sturnus pet bird, chose Gargoyle, received the Cookbook as a prayer cast projection, survived his crawl, returned for Faction Wars via Rosetta and Porthus, and died striking enemy leadership."
+    evidence:
+      - sourceId: src-wiki-volteeg
+        locator:
+          book: 7
+        relationship: supports
+        confidence: corroborated
+      - sourceId: src-wiki-rosetta-thagra
+        locator:
+          book: 7
+        relationship: corroborates
+        confidence: corroborated
+  - id: F9-CBK-DOS-009
+    domain: other
+    kind: observation
+    claim:
+      summary: "Book 7 Chapter \"Rosetta\" and the Epilogue reveal to readers that York (10th Edition) is a level 71 Tenodera allied with OIPAN."
+      detail: "concept: cookbook-author-dossier | subject: York alive as OIPAN operative | owner: other:York | edition: 10 | author: York | knownStatusAtReveal: alive-former-crawler | triggeredBy: other:Book 7 Rosetta interlude and Epilogue | book: 7 | chapter: unstated | delivery: non-carl-recipient | Reader-only reveal showing York as a level 71 Tenodera allied with OIPAN who destroys an orc yacht under Porthus's bargain with Baroness Victory and appears in the Book 7 Epilogue."
+    evidence:
+      - sourceId: src-wiki-york
+        locator:
+          book: 7
+          section: Epilogue
+        relationship: supports
+        confidence: corroborated
+      - sourceId: src-wiki-rosetta-thagra
+        locator:
+          book: 7
+        relationship: corroborates
+        confidence: corroborated
+  - id: F9-CBK-DOS-010
+    domain: other
+    kind: observation
+    claim:
+      summary: "A Book 7 flashback confirms to readers Everly's (5th Edition) arthropod physical nature."
+      detail: "concept: cookbook-author-dossier | subject: Everly arthropod confirmation | owner: other:Everly | edition: 5 | author: Everly | knownStatusAtReveal: deceased | triggeredBy: other:Book 7 flashback | book: 7 | chapter: unstated | delivery: non-carl-recipient | Flashback confirms Everly's arthropod physical nature previously foreshadowed by \"chitin\" in Book 5."
+    evidence:
+      - sourceId: src-wiki-everly
+        locator:
+          book: 7
+        relationship: supports
+        confidence: corroborated

@@ -1,0 +1,2984 @@
+{
+  "schemaVersion": "crawler-cookbook-catalog/v1",
+  "floorsIncluded": [
+    4,
+    5,
+    6,
+    8,
+    9
+  ],
+  "records": [
+    {
+      "id": "F4-CBK-UNL-001",
+      "floor": 4,
+      "book": 3,
+      "chapter": 7,
+      "concept": "cookbook-unlock",
+      "subject": "The Dungeon Anarchist's Cookbook acquisition",
+      "summary": "Carl selects The Dungeon Anarchist's Cookbook (24th Edition) from Chaco the Bard's Prize Carousel in Book 3: Chapters 7–8.",
+      "prose": "Carl selects Option 6, a thick untitled gold-leafed tome bearing an anarchy symbol; observers without the required skill see only a mundane novelty cookbook of chicken and goblin recipes.",
+      "delivery": "viewer-broadcast",
+      "scratchpadState": "none",
+      "dependencies": [],
+      "sources": [
+        {
+          "id": "src-wiki-cookbook-item",
+          "title": "Dungeon Anarchist's Cookbook (Item) | Dungeon Crawler Carl Wiki",
+          "url": "https://dungeon-crawler-carl.fandom.com/wiki/Dungeon_Anarchist%27s_Cookbook_(Item)",
+          "confidence": "corroborated"
+        },
+        {
+          "id": "src-wiki-prize-carousel",
+          "title": "Prize Carousel | Dungeon Crawler Carl Wiki",
+          "url": "https://dungeon-crawler-carl.fandom.com/wiki/Prize_Carousel",
+          "confidence": "corroborated"
+        },
+        {
+          "id": "src-wiki-fan-box",
+          "title": "Fan Box | Dungeon Crawler Carl Wiki",
+          "url": "https://dungeon-crawler-carl.fandom.com/wiki/Fan_Box",
+          "confidence": "corroborated"
+        }
+      ]
+    },
+    {
+      "id": "F4-CBK-UNL-002",
+      "floor": 4,
+      "book": 3,
+      "chapter": 8,
+      "concept": "cookbook-unlock",
+      "subject": "Escape Plan unlock and hidden scratchpad tab 2",
+      "summary": "Carl's Escape Plan skill reveals the Cookbook's hidden archive and appends a hidden second tab to his Messaging Menu Scratchpad in Book 3: Chapter 8.",
+      "prose": "Escape Plan triggers with a haptic buzz, revealing the 24th Edition's concealed text and adding a hidden second scratchpad tab that commits Carl's mental writing directly to the 25th Edition; hidden text is invisible to viewers and showrunners but visible to the System AI, and verbally quoting or disclosing it triggers permanent erasure.",
+      "delivery": "personal-message-127",
+      "scratchpadState": "hidden-tab-2",
+      "dependencies": [
+        "F4-CBK-UNL-001"
+      ],
+      "sources": [
+        {
+          "id": "src-wiki-cookbook-item",
+          "title": "Dungeon Anarchist's Cookbook (Item) | Dungeon Crawler Carl Wiki",
+          "url": "https://dungeon-crawler-carl.fandom.com/wiki/Dungeon_Anarchist%27s_Cookbook_(Item)",
+          "confidence": "corroborated"
+        },
+        {
+          "id": "src-wiki-escape-plan",
+          "title": "Escape Plan Skill | Dungeon Crawler Carl Wiki",
+          "url": "https://dungeon-crawler-carl.fandom.com/wiki/Escape_Plan_Skill",
+          "confidence": "corroborated"
+        },
+        {
+          "id": "src-wiki-chat",
+          "title": "Chat | Dungeon Crawler Carl Wiki",
+          "url": "https://dungeon-crawler-carl.fandom.com/wiki/Chat",
+          "confidence": "corroborated"
+        }
+      ]
+    },
+    {
+      "id": "F4-CBK-UNL-003",
+      "floor": 4,
+      "book": 3,
+      "concept": "cookbook-unlock",
+      "subject": "Paid private chat subscription rule",
+      "summary": "A System update near the end of Floor 4 allows viewers to pay to subscribe to crawlers' private messages.",
+      "prose": "Viewers can pay a small fee to subscribe to private crawler-to-crawler messages, reinforcing why Carl cannot discuss the Cookbook even in private chat.",
+      "delivery": "delivered-hud-notice",
+      "scratchpadState": "unchanged",
+      "dependencies": [],
+      "sources": [
+        {
+          "id": "src-wiki-chat",
+          "title": "Chat | Dungeon Crawler Carl Wiki",
+          "url": "https://dungeon-crawler-carl.fandom.com/wiki/Chat",
+          "confidence": "corroborated"
+        },
+        {
+          "id": "src-wiki-party",
+          "title": "Party | Dungeon Crawler Carl Wiki",
+          "url": "https://dungeon-crawler-carl.fandom.com/wiki/Party",
+          "confidence": "corroborated"
+        }
+      ]
+    },
+    {
+      "id": "F4-CBK-ENT-001",
+      "floor": 4,
+      "book": 3,
+      "chapter": 8,
+      "concept": "cookbook-entry",
+      "subject": "Cookbook Origin Preamble",
+      "summary": "Carl reads the 1st Edition origin preamble in Book 3: Chapter 8.",
+      "prose": "States the guide was generated into the system during the 15th season and awarded to High Elf Crawler Porthus the Rogue on the 9th Floor disguised as a blank sketchbook.",
+      "delivery": "timeline-event-only-unestablished",
+      "edition": 1,
+      "author": "Original (System)",
+      "category": "lore",
+      "revealOrder": 1,
+      "linkedOutcome": "Establishes Cookbook lineage and secrecy rules",
+      "dependencies": [
+        "F4-CBK-UNL-002"
+      ],
+      "sources": [
+        {
+          "id": "src-wiki-porthus",
+          "title": "Porthus | Dungeon Crawler Carl Wiki",
+          "url": "https://dungeon-crawler-carl.fandom.com/wiki/Porthus",
+          "confidence": "corroborated"
+        },
+        {
+          "id": "src-wiki-cookbook-item",
+          "title": "Dungeon Anarchist's Cookbook (Item) | Dungeon Crawler Carl Wiki",
+          "url": "https://dungeon-crawler-carl.fandom.com/wiki/Dungeon_Anarchist%27s_Cookbook_(Item)",
+          "confidence": "corroborated"
+        }
+      ]
+    },
+    {
+      "id": "F4-CBK-ENT-002",
+      "floor": 4,
+      "book": 3,
+      "chapter": 8,
+      "concept": "cookbook-entry",
+      "subject": "Bathroom stealth protocol and Naga warning",
+      "summary": "Carl reads Drakea's 22nd Edition bathroom stealth protocol and vengeance vow in Book 3: Chapter 8.",
+      "prose": "Advises reading inside saferoom bathroom stalls without lingering too long, cites Syndicate rules barring stall observation, notes Nagas are suspicious, and vows vengeance.",
+      "delivery": "timeline-event-only-unestablished",
+      "edition": 22,
+      "author": "Drakea",
+      "category": "tactical-warning",
+      "revealOrder": 2,
+      "linkedOutcome": "Carl uses saferoom bathroom stalls for covert reading",
+      "dependencies": [
+        "F4-CBK-UNL-002"
+      ],
+      "sources": [
+        {
+          "id": "src-wiki-drakea",
+          "title": "Drakea | Dungeon Crawler Carl Wiki",
+          "url": "https://dungeon-crawler-carl.fandom.com/wiki/Drakea",
+          "confidence": "corroborated"
+        },
+        {
+          "id": "src-wiki-cookbook-item",
+          "title": "Dungeon Anarchist's Cookbook (Item) | Dungeon Crawler Carl Wiki",
+          "url": "https://dungeon-crawler-carl.fandom.com/wiki/Dungeon_Anarchist%27s_Cookbook_(Item)",
+          "confidence": "corroborated"
+        }
+      ]
+    },
+    {
+      "id": "F4-CBK-ENT-003",
+      "floor": 4,
+      "book": 3,
+      "chapter": 8,
+      "concept": "cookbook-entry",
+      "subject": "On Explosives Healing-potion infused Hobgoblin Smoke Curtain",
+      "summary": "Carl reads Sinjin's 15th Edition explosives entry on healing-potion smoke curtains in Book 3: Chapter 8.",
+      "prose": "Explains that a level 3 Sapper's Table unlocks bomb infusion and soaking a Hobgoblin Smoke Curtain in a healing potion and drying it mass-kills undead.",
+      "delivery": "timeline-event-only-unestablished",
+      "edition": 15,
+      "author": "Sinjin",
+      "category": "recipe",
+      "revealOrder": 3,
+      "linkedOutcome": "Motivates Carl's Level 3 Sapper's Table upgrade and undead-clearing explosives",
+      "dependencies": [
+        "F4-CBK-UNL-002"
+      ],
+      "sources": [
+        {
+          "id": "src-wiki-sinjin",
+          "title": "Sinjin | Dungeon Crawler Carl Wiki",
+          "url": "https://dungeon-crawler-carl.fandom.com/wiki/Sinjin",
+          "confidence": "corroborated"
+        }
+      ]
+    },
+    {
+      "id": "F4-CBK-RPL-001",
+      "floor": 4,
+      "book": 3,
+      "chapter": 8,
+      "concept": "cookbook-reply",
+      "subject": "Infused bombs confirmation and Swamp Wights",
+      "summary": "Carl reads Forkith's 20th Edition reply expanding on Sinjin's infused-explosives entry in Book 3: Chapter 8.",
+      "prose": "Confirms healing-potion infusion works on bombs too though smoke works better, angers rather than kills high-level undead, and clears invisible Swamp Wights.",
+      "delivery": "timeline-event-only-unestablished",
+      "edition": 20,
+      "author": "Forkith",
+      "revealOrder": 4,
+      "inReplyToAuthor": "Sinjin",
+      "inReplyToEdition": 15,
+      "replyRelation": "expands-on",
+      "dependencies": [
+        "F4-CBK-ENT-003"
+      ],
+      "sources": [
+        {
+          "id": "src-wiki-forkith",
+          "title": "Forkith | Dungeon Crawler Carl Wiki",
+          "url": "https://dungeon-crawler-carl.fandom.com/wiki/Forkith",
+          "confidence": "corroborated"
+        }
+      ]
+    },
+    {
+      "id": "F4-CBK-ENT-004",
+      "floor": 4,
+      "book": 3,
+      "chapter": 13,
+      "concept": "cookbook-entry",
+      "subject": "On Explosives / Equippable Backpacks",
+      "summary": "Carl reads Rosetta's 9th Edition entry on bronze-tier madness satchels and equippable backpacks in Book 3: Chapter 13.",
+      "prose": "Reveals high-level bronze-tier madness satchels are useful and details stabilizing explosives inside equipped backpacks.",
+      "delivery": "timeline-event-only-unestablished",
+      "edition": 9,
+      "author": "Rosetta Thagra",
+      "category": "exploit",
+      "revealOrder": 5,
+      "linkedOutcome": "Carl builds an equippable backpack rig for Katia Grim's Doppelganger transformations",
+      "dependencies": [
+        "F4-CBK-UNL-002"
+      ],
+      "sources": [
+        {
+          "id": "src-wiki-rosetta-thagra",
+          "title": "Rosetta Thagra | Dungeon Crawler Carl Wiki",
+          "url": "https://dungeon-crawler-carl.fandom.com/wiki/Rosetta_Thagra",
+          "confidence": "corroborated"
+        },
+        {
+          "id": "src-wiki-cookbook-item",
+          "title": "Dungeon Anarchist's Cookbook (Item) | Dungeon Crawler Carl Wiki",
+          "url": "https://dungeon-crawler-carl.fandom.com/wiki/Dungeon_Anarchist%27s_Cookbook_(Item)",
+          "confidence": "corroborated"
+        }
+      ]
+    },
+    {
+      "id": "F4-CBK-RPL-002",
+      "floor": 4,
+      "book": 3,
+      "chapter": 13,
+      "concept": "cookbook-reply",
+      "subject": "Equippable backpack explosives corroboration",
+      "summary": "Carl reads Allister's 13th Edition corroborating reply on equippable backpacks in Book 3: Chapter 13.",
+      "prose": "Adds corroborating notes on stabilizing explosives inside equipped backpacks.",
+      "delivery": "timeline-event-only-unestablished",
+      "edition": 13,
+      "author": "Allister",
+      "revealOrder": 6,
+      "inReplyToAuthor": "Rosetta Thagra",
+      "inReplyToEdition": 9,
+      "replyRelation": "expands-on",
+      "dependencies": [
+        "F4-CBK-ENT-004"
+      ],
+      "sources": [
+        {
+          "id": "src-wiki-allister",
+          "title": "Allister | Dungeon Crawler Carl Wiki",
+          "url": "https://dungeon-crawler-carl.fandom.com/wiki/Allister",
+          "confidence": "corroborated"
+        }
+      ]
+    },
+    {
+      "id": "F4-CBK-RPL-003",
+      "floor": 4,
+      "book": 3,
+      "chapter": 13,
+      "concept": "cookbook-reply",
+      "subject": "Equippable backpack explosives corroboration",
+      "summary": "Carl reads Forkith's 20th Edition corroborating reply on equippable backpacks in Book 3: Chapter 13.",
+      "prose": "Adds corroborating notes on stabilizing explosives inside equipped backpacks.",
+      "delivery": "timeline-event-only-unestablished",
+      "edition": 20,
+      "author": "Forkith",
+      "revealOrder": 7,
+      "inReplyToAuthor": "Rosetta Thagra",
+      "inReplyToEdition": 9,
+      "replyRelation": "expands-on",
+      "dependencies": [
+        "F4-CBK-ENT-004"
+      ],
+      "sources": [
+        {
+          "id": "src-wiki-cookbook-item",
+          "title": "Dungeon Anarchist's Cookbook (Item) | Dungeon Crawler Carl Wiki",
+          "url": "https://dungeon-crawler-carl.fandom.com/wiki/Dungeon_Anarchist%27s_Cookbook_(Item)",
+          "confidence": "corroborated"
+        },
+        {
+          "id": "src-wiki-rosetta-thagra",
+          "title": "Rosetta Thagra | Dungeon Crawler Carl Wiki",
+          "url": "https://dungeon-crawler-carl.fandom.com/wiki/Rosetta_Thagra",
+          "confidence": "corroborated"
+        }
+      ]
+    },
+    {
+      "id": "F4-CBK-ENT-005",
+      "floor": 4,
+      "book": 3,
+      "chapter": 15,
+      "concept": "cookbook-entry",
+      "subject": "Cookbook selection philosophy",
+      "summary": "Carl reads York's 10th Edition philosophical note on whom the Cookbook finds in Book 3: Chapter 15.",
+      "prose": "States that the Cookbook seeks out kindred spirits across seasons: \"You are me. That is who this book finds.\"",
+      "delivery": "timeline-event-only-unestablished",
+      "edition": 10,
+      "author": "York",
+      "category": "personal-note",
+      "revealOrder": 8,
+      "linkedOutcome": "Deepens Carl's psychological solidarity with prior owners",
+      "dependencies": [
+        "F4-CBK-UNL-002"
+      ],
+      "sources": [
+        {
+          "id": "src-wiki-york",
+          "title": "York | Dungeon Crawler Carl Wiki",
+          "url": "https://dungeon-crawler-carl.fandom.com/wiki/York",
+          "confidence": "corroborated"
+        }
+      ]
+    },
+    {
+      "id": "F4-CBK-ENT-006",
+      "floor": 4,
+      "book": 3,
+      "concept": "cookbook-entry",
+      "subject": "On NPCs - Worn Path Method",
+      "summary": "Carl reads Herot's 16th Edition essay on the Worn Path Method for waking NPCs on Floor 4.",
+      "prose": "Details exposing seams in an NPC's false reality to wake and question them, while warning that NPCs who already realize they are in a dungeon are far deadlier.",
+      "delivery": "timeline-event-only-unestablished",
+      "edition": 16,
+      "author": "Herot",
+      "category": "exploit",
+      "revealOrder": 9,
+      "linkedOutcome": "Carl applies the Worn Path Method to interrogate Iron Tangle NPCs",
+      "dependencies": [
+        "F4-CBK-UNL-002"
+      ],
+      "sources": [
+        {
+          "id": "src-wiki-herot",
+          "title": "Herot | Dungeon Crawler Carl Wiki",
+          "url": "https://dungeon-crawler-carl.fandom.com/wiki/Herot",
+          "confidence": "corroborated"
+        },
+        {
+          "id": "src-wiki-cookbook-item",
+          "title": "Dungeon Anarchist's Cookbook (Item) | Dungeon Crawler Carl Wiki",
+          "url": "https://dungeon-crawler-carl.fandom.com/wiki/Dungeon_Anarchist%27s_Cookbook_(Item)",
+          "confidence": "corroborated"
+        }
+      ]
+    },
+    {
+      "id": "F4-CBK-ENT-007",
+      "floor": 4,
+      "book": 3,
+      "chapter": 26,
+      "concept": "cookbook-entry",
+      "subject": "On NPCs Indestructible NPCs",
+      "summary": "Carl reads Azin's 17th Edition entry on indestructible NPCs in Book 3: Chapter 26.",
+      "prose": "Explains that indestructible NPCs regenerate within minutes of death, signaling they carry or know something critically important.",
+      "delivery": "timeline-event-only-unestablished",
+      "edition": 17,
+      "author": "Azin",
+      "category": "lore",
+      "revealOrder": 10,
+      "linkedOutcome": "Guides Carl's investigation of indestructible NPCs and dwarven batteries in the Iron Tangle",
+      "dependencies": [
+        "F4-CBK-UNL-002"
+      ],
+      "sources": [
+        {
+          "id": "src-wiki-azin",
+          "title": "Azin | Dungeon Crawler Carl Wiki",
+          "url": "https://dungeon-crawler-carl.fandom.com/wiki/Azin",
+          "confidence": "corroborated"
+        }
+      ]
+    },
+    {
+      "id": "F4-CBK-RPL-004",
+      "floor": 4,
+      "book": 3,
+      "chapter": 26,
+      "concept": "cookbook-reply",
+      "subject": "Indestructible NPC shield exploit",
+      "summary": "Carl reads Drakea's 22nd Edition reply to Azin about tying an indestructible NPC to a shield in Book 3: Chapter 26.",
+      "prose": "Recounts finding an indestructible NPC and tying him to the front of their shield.",
+      "delivery": "timeline-event-only-unestablished",
+      "edition": 22,
+      "author": "Drakea",
+      "revealOrder": 11,
+      "inReplyToAuthor": "Azin",
+      "inReplyToEdition": 17,
+      "replyRelation": "expands-on",
+      "dependencies": [
+        "F4-CBK-ENT-007"
+      ],
+      "sources": [
+        {
+          "id": "src-wiki-drakea",
+          "title": "Drakea | Dungeon Crawler Carl Wiki",
+          "url": "https://dungeon-crawler-carl.fandom.com/wiki/Drakea",
+          "confidence": "corroborated"
+        }
+      ]
+    },
+    {
+      "id": "F4-CBK-ENT-008",
+      "floor": 4,
+      "book": 3,
+      "chapter": 27,
+      "concept": "cookbook-entry",
+      "subject": "Note on Portals",
+      "summary": "Carl reads Milk's 6th Edition Note on Portals in Book 3: Chapter 27.",
+      "prose": "Catalogs portal inconsistencies including invisible door portals, touch floor entryways, resistible drag-in portals, button-sized portals, and lethal teleport traps.",
+      "delivery": "timeline-event-only-unestablished",
+      "edition": 6,
+      "author": "Milk",
+      "category": "lore",
+      "revealOrder": 12,
+      "linkedOutcome": "Guides Carl's analysis of Iron Tangle portals and trainyard transfers",
+      "dependencies": [
+        "F4-CBK-UNL-002"
+      ],
+      "sources": [
+        {
+          "id": "src-wiki-milk",
+          "title": "Milk | Dungeon Crawler Carl Wiki",
+          "url": "https://dungeon-crawler-carl.fandom.com/wiki/Milk",
+          "confidence": "corroborated"
+        }
+      ]
+    },
+    {
+      "id": "F4-CBK-ENT-009",
+      "floor": 4,
+      "book": 3,
+      "chapter": 32,
+      "concept": "cookbook-entry",
+      "subject": "On Gods - Three types of deity summonings",
+      "summary": "Carl reads Coolie's 19th Edition entry On Gods classifying deity summonings in Book 3: Chapter 32.",
+      "prose": "Classifies celestial boon, indentured, and untethered summonings, reveals major deities are sponsored by wealthy outsiders for the 12th-floor Celestial Ascendency, confirms gods are invulnerable below Floor 12, and warns all three summonings kill the summoner; Bookworm AI lists Chapter 30 while Fandom and HalloCrawler list Chapter 32.",
+      "delivery": "timeline-event-only-unestablished",
+      "edition": 19,
+      "author": "Coolie",
+      "category": "lore",
+      "revealOrder": 13,
+      "linkedOutcome": "Guides Carl's survival during the Grull summoning crisis",
+      "dependencies": [
+        "F4-CBK-UNL-002"
+      ],
+      "sources": [
+        {
+          "id": "src-wiki-coolie",
+          "title": "Coolie | Dungeon Crawler Carl Wiki",
+          "url": "https://dungeon-crawler-carl.fandom.com/wiki/Coolie",
+          "confidence": "corroborated"
+        },
+        {
+          "id": "src-hallocrawler-coolie",
+          "title": "Coolie – Dungeon Crawler Carl character (spoiler-free) | HalloCrawler",
+          "url": "https://hallocrawler.com/characters/coolie/",
+          "confidence": "corroborated"
+        },
+        {
+          "id": "src-bookworm-coolie",
+          "title": "Coolie (Dungeon Crawler Carl) | Bookworm Wiki",
+          "url": "https://wiki.bookwormai.app/dungeon-crawler-carl/characters/crawler-coolie",
+          "confidence": "corroborated"
+        }
+      ]
+    },
+    {
+      "id": "F4-CBK-ENT-010",
+      "floor": 4,
+      "book": 3,
+      "chapter": 32,
+      "concept": "cookbook-entry",
+      "subject": "On Gods - Deity summoning notes",
+      "summary": "Carl reads Forkith's 20th Edition notes On Gods in Book 3: Chapter 32.",
+      "prose": "Adds deity-summoning notes alongside Coolie's entry.",
+      "delivery": "timeline-event-only-unestablished",
+      "edition": 20,
+      "author": "Forkith",
+      "category": "lore",
+      "revealOrder": 14,
+      "linkedOutcome": "Supplements Carl's understanding of deity summonings",
+      "dependencies": [
+        "F4-CBK-UNL-002"
+      ],
+      "sources": [
+        {
+          "id": "src-wiki-forkith",
+          "title": "Forkith | Dungeon Crawler Carl Wiki",
+          "url": "https://dungeon-crawler-carl.fandom.com/wiki/Forkith",
+          "confidence": "corroborated"
+        }
+      ]
+    },
+    {
+      "id": "F4-CBK-ENT-011",
+      "floor": 4,
+      "book": 3,
+      "chapter": 32,
+      "concept": "cookbook-entry",
+      "subject": "On Gods - Soul Armor theory",
+      "summary": "Carl reads Tin's 21st Edition Soul Armor theory On Gods in Book 3: Chapter 32.",
+      "prose": "Theorizes gods act as Soul Armor worn by off-world aliens like clothes and suggests shedding off-world influence first.",
+      "delivery": "timeline-event-only-unestablished",
+      "edition": 21,
+      "author": "Tin",
+      "category": "lore",
+      "revealOrder": 15,
+      "linkedOutcome": "Establishes Soul Armor framework for later anti-deity spellcraft",
+      "dependencies": [
+        "F4-CBK-UNL-002"
+      ],
+      "sources": [
+        {
+          "id": "src-wiki-tin",
+          "title": "Tin | Dungeon Crawler Carl Wiki",
+          "url": "https://dungeon-crawler-carl.fandom.com/wiki/Tin",
+          "confidence": "corroborated"
+        }
+      ]
+    },
+    {
+      "id": "F4-CBK-CRL-001",
+      "floor": 4,
+      "book": 3,
+      "chapter": 32,
+      "concept": "cookbook-carl-entry",
+      "subject": "Deity summoning duration formula",
+      "summary": "Carl appends Mordecai's deity summoning duration formula to Coolie's On Gods entry in Book 3: Chapter 32.",
+      "prose": "Appends Mordecai's formula (god's level plus vessel's level, citing Grull 250 plus level-40 Mantaur equals 290 seconds) directly to Coolie's 19th Edition entry.",
+      "delivery": "personal-message-127",
+      "edition": 25,
+      "author": "Carl",
+      "inReplyToAuthor": "Coolie",
+      "surface": "cookbook-25th-edition",
+      "dependencies": [
+        "F4-CBK-ENT-009"
+      ],
+      "sources": [
+        {
+          "id": "src-wiki-coolie",
+          "title": "Coolie | Dungeon Crawler Carl Wiki",
+          "url": "https://dungeon-crawler-carl.fandom.com/wiki/Coolie",
+          "confidence": "corroborated"
+        }
+      ]
+    },
+    {
+      "id": "F4-CBK-CRL-002",
+      "floor": 4,
+      "book": 3,
+      "chapter": 34,
+      "concept": "cookbook-carl-entry",
+      "subject": "Inaugural 25th Edition manifesto",
+      "summary": "Carl writes his inaugural 25th Edition manifesto addressing all 24 prior authors in Book 3: Chapter 34.",
+      "prose": "Declares that NPCs and mobs are victims too, rebukes all 24 predecessors for only talking rather than killing the perpetrators, and vows \"They will not break me. But I will break them. I will break them all.\"",
+      "delivery": "personal-message-127",
+      "edition": 25,
+      "author": "Carl",
+      "inReplyToAuthor": "all 24 prior editions",
+      "surface": "cookbook-25th-edition",
+      "dependencies": [
+        "F4-CBK-UNL-002"
+      ],
+      "sources": [
+        {
+          "id": "src-wiki-carl-cookbook-entries",
+          "title": "Carl/Cookbook Entries | Dungeon Crawler Carl Wiki",
+          "url": "https://dungeon-crawler-carl.fandom.com/wiki/Carl/Cookbook_Entries",
+          "confidence": "corroborated"
+        },
+        {
+          "id": "src-wiki-carl-mantra",
+          "title": "Evolution of Carl's Mantra & Related Passages | Dungeon Crawler Carl Wiki",
+          "url": "https://dungeon-crawler-carl.fandom.com/wiki/Evolution_of_Carl%27s_Mantra_%26_Related_Passages",
+          "confidence": "corroborated"
+        }
+      ]
+    },
+    {
+      "id": "F4-CBK-DOS-001",
+      "floor": 4,
+      "book": 3,
+      "chapter": 8,
+      "concept": "cookbook-author-dossier",
+      "subject": "Porthus origin",
+      "summary": "Carl learns Porthus was a High Elf Rogue from the 15th season who received the original book on Floor 9 in Book 3: Chapter 8.",
+      "prose": "First named as High Elf Crawler Porthus the Rogue who received the original volume disguised as a blank sketchbook on Floor 9 during the 15th season; Carl does not yet know his edition number or post-crawl survival.",
+      "delivery": "timeline-event-only-unestablished",
+      "edition": 2,
+      "author": "Porthus",
+      "knownStatusAtReveal": "unknown",
+      "dependencies": [
+        "F4-CBK-ENT-001"
+      ],
+      "sources": [
+        {
+          "id": "src-wiki-porthus",
+          "title": "Porthus | Dungeon Crawler Carl Wiki",
+          "url": "https://dungeon-crawler-carl.fandom.com/wiki/Porthus",
+          "confidence": "corroborated"
+        }
+      ]
+    },
+    {
+      "id": "F4-CBK-DOS-002",
+      "floor": 4,
+      "book": 3,
+      "chapter": 8,
+      "concept": "cookbook-author-dossier",
+      "subject": "Drakea season and lineage",
+      "summary": "Carl learns Drakea (22nd Edition) crawled during the most recent Naga-run season in Book 3: Chapter 8.",
+      "prose": "Identified as having crawled during the most recent Naga-run season, with Carl deducing only two crawlers held the book between Drakea and himself.",
+      "delivery": "timeline-event-only-unestablished",
+      "edition": 22,
+      "author": "Drakea",
+      "knownStatusAtReveal": "unknown",
+      "dependencies": [
+        "F4-CBK-ENT-002"
+      ],
+      "sources": [
+        {
+          "id": "src-wiki-drakea",
+          "title": "Drakea | Dungeon Crawler Carl Wiki",
+          "url": "https://dungeon-crawler-carl.fandom.com/wiki/Drakea",
+          "confidence": "corroborated"
+        }
+      ]
+    },
+    {
+      "id": "F4-CBK-DOS-003",
+      "floor": 4,
+      "book": 3,
+      "chapter": 13,
+      "concept": "cookbook-author-dossier",
+      "subject": "Forkith dossier",
+      "summary": "Carl learns Forkith (20th Edition) was a Sapper with a sister named Barkith who likely reached at least Floor 11 in Book 3: Chapters 8–13.",
+      "prose": "Established as a Sapper who had a sister named Barkith, authored extensive annotations and instructions for appending notes, and likely reached at least the 11th Floor.",
+      "delivery": "timeline-event-only-unestablished",
+      "edition": 20,
+      "author": "Forkith",
+      "knownStatusAtReveal": "unknown",
+      "dependencies": [
+        "F4-CBK-RPL-001"
+      ],
+      "sources": [
+        {
+          "id": "src-wiki-forkith",
+          "title": "Forkith | Dungeon Crawler Carl Wiki",
+          "url": "https://dungeon-crawler-carl.fandom.com/wiki/Forkith",
+          "confidence": "corroborated"
+        }
+      ]
+    },
+    {
+      "id": "F5-CBK-UNL-001",
+      "floor": 5,
+      "book": 4,
+      "chapter": 13,
+      "concept": "cookbook-unlock",
+      "subject": "Coffee Shop Author Kit tab shift",
+      "summary": "Carl obtains the Coffee Shop Author Kit in Book 4: Chapter 13, shifting the hidden Cookbook scratchpad tab to third position.",
+      "prose": "Grants Interface Enhancement Scratchpad +1 Page via synced magical paper, quill, and ink, inserting a synced-paper tab and shifting the hidden Cookbook tab from second to third position.",
+      "delivery": "personal-message-127",
+      "scratchpadState": "shifted-tab-3",
+      "dependencies": [],
+      "sources": [
+        {
+          "id": "src-wiki-coffee-shop-author-kit",
+          "title": "Coffee Shop Author Kit | Dungeon Crawler Carl Wiki",
+          "url": "https://dungeon-crawler-carl.fandom.com/wiki/Coffee_Shop_Author_Kit",
+          "confidence": "corroborated"
+        },
+        {
+          "id": "src-wiki-chat",
+          "title": "Chat | Dungeon Crawler Carl Wiki",
+          "url": "https://dungeon-crawler-carl.fandom.com/wiki/Chat",
+          "confidence": "corroborated"
+        },
+        {
+          "id": "src-wiki-cookbook-item",
+          "title": "Dungeon Anarchist's Cookbook (Item) | Dungeon Crawler Carl Wiki",
+          "url": "https://dungeon-crawler-carl.fandom.com/wiki/Dungeon_Anarchist%27s_Cookbook_(Item)",
+          "confidence": "corroborated"
+        }
+      ]
+    },
+    {
+      "id": "F5-CBK-UNL-002",
+      "floor": 5,
+      "book": 4,
+      "chapter": 18,
+      "concept": "cookbook-unlock",
+      "subject": "Interrogation secrecy preservation",
+      "summary": "Carl refuses to name his intelligence source during Borant's Book 4: Chapter 18 assassination inquiry to avoid triggering Cookbook erasure.",
+      "prose": "Following Loita's assassination, Carl declines an investigator's offer to name his source because disclosing the Cookbook's existence to anyone triggers instant erasure.",
+      "delivery": "timeline-event-only-unestablished",
+      "scratchpadState": "unchanged",
+      "dependencies": [],
+      "sources": [
+        {
+          "id": "src-wiki-cookbook-item",
+          "title": "Dungeon Anarchist's Cookbook (Item) | Dungeon Crawler Carl Wiki",
+          "url": "https://dungeon-crawler-carl.fandom.com/wiki/Dungeon_Anarchist%27s_Cookbook_(Item)",
+          "confidence": "corroborated"
+        }
+      ]
+    },
+    {
+      "id": "F5-CBK-ENT-001",
+      "floor": 5,
+      "book": 4,
+      "chapter": 3,
+      "concept": "cookbook-entry",
+      "subject": "Marketplace 50M Gold valuation bug",
+      "summary": "Carl reads Batbilge's 12th Edition final entry warning about the Marketplace Interface valuation bug in Book 4: Chapter 3.",
+      "prose": "Warns that the Marketplace Interface uses an alternate valuation engine that flags the Cookbook as a unique heirloom worth roughly 50 million gold, risking exposure.",
+      "delivery": "timeline-event-only-unestablished",
+      "edition": 12,
+      "author": "Batbilge",
+      "category": "tactical-warning",
+      "revealOrder": 1,
+      "linkedOutcome": "Prevents Carl from exposing the Cookbook to marketplace scans",
+      "dependencies": [],
+      "sources": [
+        {
+          "id": "src-wiki-batbilge",
+          "title": "Batbilge | Dungeon Crawler Carl Wiki",
+          "url": "https://dungeon-crawler-carl.fandom.com/wiki/Batbilge",
+          "confidence": "corroborated"
+        },
+        {
+          "id": "src-wiki-cookbook-item",
+          "title": "Dungeon Anarchist's Cookbook (Item) | Dungeon Crawler Carl Wiki",
+          "url": "https://dungeon-crawler-carl.fandom.com/wiki/Dungeon_Anarchist%27s_Cookbook_(Item)",
+          "confidence": "corroborated"
+        }
+      ]
+    },
+    {
+      "id": "F5-CBK-RPL-001",
+      "floor": 5,
+      "book": 4,
+      "chapter": 3,
+      "concept": "cookbook-reply",
+      "subject": "Marketplace stashing countermeasure",
+      "summary": "Carl reads Allister's 13th Edition reply advising owners to stash the Cookbook before using the marketplace in Book 4: Chapter 3.",
+      "prose": "Notes Batbilge's entry appears to be his last and advises leaving the Cookbook behind (casually on one's bed) whenever accessing the marketplace.",
+      "delivery": "timeline-event-only-unestablished",
+      "edition": 13,
+      "author": "Allister",
+      "revealOrder": 2,
+      "inReplyToAuthor": "Batbilge",
+      "inReplyToEdition": 12,
+      "replyRelation": "warns-about",
+      "dependencies": [
+        "F5-CBK-ENT-001"
+      ],
+      "sources": [
+        {
+          "id": "src-wiki-allister",
+          "title": "Allister | Dungeon Crawler Carl Wiki",
+          "url": "https://dungeon-crawler-carl.fandom.com/wiki/Allister",
+          "confidence": "corroborated"
+        }
+      ]
+    },
+    {
+      "id": "F5-CBK-ENT-002",
+      "floor": 5,
+      "book": 4,
+      "chapter": 17,
+      "concept": "cookbook-entry",
+      "subject": "On Shows and Orbital Trailer Forcefield",
+      "summary": "Carl reads Coolie's 19th Edition entries On Shows and Final Entry in Book 4: Chapters 17–18.",
+      "prose": "Describes a low-orbit production vessel with an open forcefield window and recounts detonating bugbear paste in his boots to kill two admins—the forcefield kept the ship intact and the admins were holos, leaving Coolie freezing and suffocating while looking down at Qurux.",
+      "delivery": "timeline-event-only-unestablished",
+      "edition": 19,
+      "author": "Coolie",
+      "category": "exploit",
+      "revealOrder": 3,
+      "linkedOutcome": "Carl exploits production-trailer forcefield integrity to assassinate Borant admin Loita",
+      "dependencies": [],
+      "sources": [
+        {
+          "id": "src-wiki-coolie",
+          "title": "Coolie | Dungeon Crawler Carl Wiki",
+          "url": "https://dungeon-crawler-carl.fandom.com/wiki/Coolie",
+          "confidence": "corroborated"
+        },
+        {
+          "id": "src-hallocrawler-coolie",
+          "title": "Coolie – Dungeon Crawler Carl character (spoiler-free) | HalloCrawler",
+          "url": "https://hallocrawler.com/characters/coolie/",
+          "confidence": "corroborated"
+        },
+        {
+          "id": "src-wiki-production-trailer",
+          "title": "Production Trailer | Dungeon Crawler Carl Wiki",
+          "url": "https://dungeon-crawler-carl.fandom.com/wiki/Production_Trailer",
+          "confidence": "corroborated"
+        }
+      ]
+    },
+    {
+      "id": "F5-CBK-ENT-003",
+      "floor": 5,
+      "book": 4,
+      "chapter": 30,
+      "concept": "cookbook-entry",
+      "subject": "Deity worship and smiting rules",
+      "summary": "Carl reads Sinjin's 15th Edition final entry on Kuraokami worship and automatic smiting in Book 4: Chapter 30.",
+      "prose": "Documents deity-worship rules via Kuraokami, noting missed days trigger debuffs and a 50% smite chance, while voluntarily leaving the faith triggers an automatic smite.",
+      "delivery": "timeline-event-only-unestablished",
+      "edition": 15,
+      "author": "Sinjin",
+      "category": "tactical-warning",
+      "revealOrder": 4,
+      "linkedOutcome": "Informs Carl's caution regarding deity-worship obligations and smiting hazards",
+      "dependencies": [],
+      "sources": [
+        {
+          "id": "src-wiki-sinjin",
+          "title": "Sinjin | Dungeon Crawler Carl Wiki",
+          "url": "https://dungeon-crawler-carl.fandom.com/wiki/Sinjin",
+          "confidence": "corroborated"
+        }
+      ]
+    },
+    {
+      "id": "F5-CBK-RPL-002",
+      "floor": 5,
+      "book": 4,
+      "chapter": 30,
+      "concept": "cookbook-reply",
+      "subject": "Permanent smite warning",
+      "summary": "Carl reads Azin's 17th Edition reply marking Sinjin's final entry and warning against gods in Book 4: Chapter 30.",
+      "prose": "Confirms Sinjin's final entry, reports a party member whose blindness debuff became permanent after being smitten, and warns future crawlers to stay away from gods.",
+      "delivery": "timeline-event-only-unestablished",
+      "edition": 17,
+      "author": "Azin",
+      "revealOrder": 5,
+      "inReplyToAuthor": "Sinjin",
+      "inReplyToEdition": 15,
+      "replyRelation": "warns-about",
+      "dependencies": [
+        "F5-CBK-ENT-003"
+      ],
+      "sources": [
+        {
+          "id": "src-wiki-azin",
+          "title": "Azin | Dungeon Crawler Carl Wiki",
+          "url": "https://dungeon-crawler-carl.fandom.com/wiki/Azin",
+          "confidence": "corroborated"
+        }
+      ]
+    },
+    {
+      "id": "F5-CBK-ENT-004",
+      "floor": 5,
+      "book": 4,
+      "chapter": 33,
+      "concept": "cookbook-entry",
+      "subject": "Larracos map and layout",
+      "summary": "Carl reads Priestly's 14th Edition entry and map of Larracos in Book 4: Chapter 33.",
+      "prose": "Depicts Floor 9's central city of Larracos as a layered inverted cone, sketches a detailed map, describes pleasure districts, and warns that once three Faction Wars armies remain the city and its NPCs are wiped out.",
+      "delivery": "timeline-event-only-unestablished",
+      "edition": 14,
+      "author": "Priestly",
+      "category": "lore",
+      "revealOrder": 6,
+      "linkedOutcome": "Provides Carl's core map and advance intelligence for Floor 9 / Larracos",
+      "dependencies": [],
+      "sources": [
+        {
+          "id": "src-wiki-priestly",
+          "title": "Priestly | Dungeon Crawler Carl Wiki",
+          "url": "https://dungeon-crawler-carl.fandom.com/wiki/Priestly",
+          "confidence": "corroborated"
+        },
+        {
+          "id": "src-wiki-cookbook-item",
+          "title": "Dungeon Anarchist's Cookbook (Item) | Dungeon Crawler Carl Wiki",
+          "url": "https://dungeon-crawler-carl.fandom.com/wiki/Dungeon_Anarchist%27s_Cookbook_(Item)",
+          "confidence": "corroborated"
+        }
+      ]
+    },
+    {
+      "id": "F5-CBK-RPL-003",
+      "floor": 5,
+      "book": 4,
+      "chapter": 33,
+      "concept": "cookbook-reply",
+      "subject": "Larracos map expansion",
+      "summary": "Carl reads Priestly's 14th Edition expansion on Milk's 6th Edition map of Larracos in Book 4: Chapter 33.",
+      "prose": "Assesses Milk's original map of Larracos as still accurate though lacking detail and draws a more detailed map.",
+      "delivery": "timeline-event-only-unestablished",
+      "edition": 14,
+      "author": "Priestly",
+      "revealOrder": 7,
+      "inReplyToAuthor": "Milk",
+      "inReplyToEdition": 6,
+      "replyRelation": "expands-on",
+      "dependencies": [
+        "F5-CBK-ENT-004"
+      ],
+      "sources": [
+        {
+          "id": "src-wiki-priestly",
+          "title": "Priestly | Dungeon Crawler Carl Wiki",
+          "url": "https://dungeon-crawler-carl.fandom.com/wiki/Priestly",
+          "confidence": "corroborated"
+        },
+        {
+          "id": "src-wiki-milk",
+          "title": "Milk | Dungeon Crawler Carl Wiki",
+          "url": "https://dungeon-crawler-carl.fandom.com/wiki/Milk",
+          "confidence": "corroborated"
+        }
+      ]
+    },
+    {
+      "id": "F5-CBK-ENT-005",
+      "floor": 5,
+      "book": 4,
+      "chapter": 34,
+      "concept": "cookbook-entry",
+      "subject": "Porthus exit deal vow",
+      "summary": "Carl reads Porthus's 2nd Edition final entry announcing his exit deal and vow to keep fighting in Book 4: Chapter 34.",
+      "prose": "Expresses inadequacy as first recipient and 2nd Edition author, declares he is taking a deal, notes outsiders can live thousands of years, and vows to keep fighting.",
+      "delivery": "timeline-event-only-unestablished",
+      "edition": 2,
+      "author": "Porthus",
+      "category": "farewell",
+      "revealOrder": 8,
+      "linkedOutcome": "Establishes that early deal-taking authors may still be resisting outside the dungeon",
+      "dependencies": [],
+      "sources": [
+        {
+          "id": "src-wiki-porthus",
+          "title": "Porthus | Dungeon Crawler Carl Wiki",
+          "url": "https://dungeon-crawler-carl.fandom.com/wiki/Porthus",
+          "confidence": "corroborated"
+        }
+      ]
+    },
+    {
+      "id": "F5-CBK-ENT-006",
+      "floor": 5,
+      "book": 4,
+      "concept": "cookbook-entry",
+      "subject": "Trap designs and shopkeeper loot warning",
+      "summary": "Carl reads Justice Light's 8th Edition trap designs and shopkeeper-killing confession on Floor 5.",
+      "prose": "Pairs trap designs with a confession of killing a 6th-floor trap shopkeeper in anger over an insult, noting killed shopkeepers drop only shelf items and urging crawlers to minimize innocent kills.",
+      "delivery": "timeline-event-only-unestablished",
+      "edition": 8,
+      "author": "Justice Light",
+      "category": "recipe",
+      "revealOrder": 9,
+      "linkedOutcome": "Warns against killing merchant NPCs and provides foundational trap mechanics",
+      "dependencies": [],
+      "sources": [
+        {
+          "id": "src-wiki-justice-light",
+          "title": "Justice Light | Dungeon Crawler Carl Wiki",
+          "url": "https://dungeon-crawler-carl.fandom.com/wiki/Justice_Light",
+          "confidence": "corroborated"
+        },
+        {
+          "id": "src-wiki-cookbook-item",
+          "title": "Dungeon Anarchist's Cookbook (Item) | Dungeon Crawler Carl Wiki",
+          "url": "https://dungeon-crawler-carl.fandom.com/wiki/Dungeon_Anarchist%27s_Cookbook_(Item)",
+          "confidence": "corroborated"
+        }
+      ]
+    },
+    {
+      "id": "F5-CBK-ENT-007",
+      "floor": 5,
+      "book": 4,
+      "concept": "cookbook-entry",
+      "subject": "Rickard 24th Edition notes",
+      "summary": "Carl reads Rickard's sparse 24th Edition personal notes on Floor 5.",
+      "prose": "Sparse contributions by Carl's immediate predecessor noting his pregnant wife vanished upon passing through the dungeon doors.",
+      "delivery": "timeline-event-only-unestablished",
+      "edition": 24,
+      "author": "Rickard",
+      "category": "personal-note",
+      "revealOrder": 10,
+      "linkedOutcome": "Identifies the 24th Edition's immediate prior holder",
+      "dependencies": [],
+      "sources": [
+        {
+          "id": "src-wiki-rickard",
+          "title": "Rickard | Dungeon Crawler Carl Wiki",
+          "url": "https://dungeon-crawler-carl.fandom.com/wiki/Rickard",
+          "confidence": "corroborated"
+        },
+        {
+          "id": "src-wiki-cookbook-item",
+          "title": "Dungeon Anarchist's Cookbook (Item) | Dungeon Crawler Carl Wiki",
+          "url": "https://dungeon-crawler-carl.fandom.com/wiki/Dungeon_Anarchist%27s_Cookbook_(Item)",
+          "confidence": "corroborated"
+        }
+      ]
+    },
+    {
+      "id": "F5-CBK-CRL-001",
+      "floor": 5,
+      "book": 4,
+      "chapter": 18,
+      "concept": "cookbook-carl-entry",
+      "subject": "Loita assassination dedication",
+      "summary": "Carl dedicates Loita's assassination to Coolie and Bonnie in the 25th Edition in Book 4: Chapter 18.",
+      "prose": "Addresses Coolie directly, credits Coolie's passage for the confidence and knowledge to act, dedicates the kill to Coolie and Bonnie, and logs his first administrator kill as \"One.\"",
+      "delivery": "personal-message-127",
+      "edition": 25,
+      "author": "Carl",
+      "inReplyToAuthor": "Coolie",
+      "surface": "cookbook-25th-edition",
+      "dependencies": [
+        "F5-CBK-ENT-002"
+      ],
+      "sources": [
+        {
+          "id": "src-wiki-carl-cookbook-entries",
+          "title": "Carl/Cookbook Entries | Dungeon Crawler Carl Wiki",
+          "url": "https://dungeon-crawler-carl.fandom.com/wiki/Carl/Cookbook_Entries",
+          "confidence": "corroborated"
+        },
+        {
+          "id": "src-wiki-carl-mantra",
+          "title": "Evolution of Carl's Mantra & Related Passages | Dungeon Crawler Carl Wiki",
+          "url": "https://dungeon-crawler-carl.fandom.com/wiki/Evolution_of_Carl%27s_Mantra_%26_Related_Passages",
+          "confidence": "corroborated"
+        }
+      ]
+    },
+    {
+      "id": "F5-CBK-DOS-001",
+      "floor": 5,
+      "book": 4,
+      "chapter": 3,
+      "concept": "cookbook-author-dossier",
+      "subject": "Allister card form and Batbilge fate",
+      "summary": "Carl learns Allister's 13th Edition Cookbook took the form of T'Ghee playing cards and Batbilge (12th Edition) likely vanished after the marketplace bug in Book 4: Chapter 3.",
+      "prose": "Reveals Allister's Cookbook manifested as a deck of T'Ghee playing cards tied to his meditation religion while Batbilge's entry appears to be his last.",
+      "delivery": "timeline-event-only-unestablished",
+      "edition": 13,
+      "author": "Allister",
+      "knownStatusAtReveal": "unknown",
+      "dependencies": [
+        "F5-CBK-RPL-001"
+      ],
+      "sources": [
+        {
+          "id": "src-wiki-allister",
+          "title": "Allister | Dungeon Crawler Carl Wiki",
+          "url": "https://dungeon-crawler-carl.fandom.com/wiki/Allister",
+          "confidence": "corroborated"
+        },
+        {
+          "id": "src-wiki-batbilge",
+          "title": "Batbilge | Dungeon Crawler Carl Wiki",
+          "url": "https://dungeon-crawler-carl.fandom.com/wiki/Batbilge",
+          "confidence": "corroborated"
+        }
+      ]
+    },
+    {
+      "id": "F5-CBK-DOS-002",
+      "floor": 5,
+      "book": 4,
+      "chapter": 18,
+      "concept": "cookbook-author-dossier",
+      "subject": "Coolie homeworld and death",
+      "summary": "Carl learns Coolie (19th Edition) hailed from Qurux and died in a low-orbit production vessel in Book 4: Chapter 18.",
+      "prose": "Confirms Coolie's homeworld Qurux and his death by freezing and suffocation in a low-orbit production vessel after a failed attack on holographic admins.",
+      "delivery": "timeline-event-only-unestablished",
+      "edition": 19,
+      "author": "Coolie",
+      "knownStatusAtReveal": "deceased",
+      "dependencies": [
+        "F5-CBK-ENT-002"
+      ],
+      "sources": [
+        {
+          "id": "src-wiki-coolie",
+          "title": "Coolie | Dungeon Crawler Carl Wiki",
+          "url": "https://dungeon-crawler-carl.fandom.com/wiki/Coolie",
+          "confidence": "corroborated"
+        },
+        {
+          "id": "src-hallocrawler-coolie",
+          "title": "Coolie – Dungeon Crawler Carl character (spoiler-free) | HalloCrawler",
+          "url": "https://hallocrawler.com/characters/coolie/",
+          "confidence": "corroborated"
+        }
+      ]
+    },
+    {
+      "id": "F5-CBK-DOS-003",
+      "floor": 5,
+      "book": 4,
+      "chapter": 28,
+      "concept": "cookbook-author-dossier",
+      "subject": "Drakea class background",
+      "summary": "Carl learns from Mordecai that Drakea (22nd Edition) held a magic-based equivalent of Compensated Anarchist in Book 4: Chapter 28.",
+      "prose": "When Drakea's Enchanted Kerchief of Disorder surfaces, Carl feigns ignorance while Mordecai explains Drakea held a more magic-based equivalent of the Compensated Anarchist class.",
+      "delivery": "timeline-event-only-unestablished",
+      "edition": 22,
+      "author": "Drakea",
+      "knownStatusAtReveal": "unknown",
+      "dependencies": [],
+      "sources": [
+        {
+          "id": "src-wiki-drakea-kerchief",
+          "title": "Drakea's Enchanted Kerchief of Disorder | Dungeon Crawler Carl Wiki",
+          "url": "https://dungeon-crawler-carl.fandom.com/wiki/Drakea%27s_Enchanted_Kerchief_of_Disorder",
+          "confidence": "corroborated"
+        },
+        {
+          "id": "src-wiki-compensated-anarchist",
+          "title": "Compensated Anarchist Class | Dungeon Crawler Carl Wiki",
+          "url": "https://dungeon-crawler-carl.fandom.com/wiki/Compensated_Anarchist_Class",
+          "confidence": "corroborated"
+        }
+      ]
+    },
+    {
+      "id": "F5-CBK-DOS-004",
+      "floor": 5,
+      "book": 4,
+      "chapter": 30,
+      "concept": "cookbook-author-dossier",
+      "subject": "Sinjin biology and presumed death",
+      "summary": "Carl learns Sinjin (15th Edition) had paws, worshipped Kuraokami, and is presumed smitten to death in Book 4: Chapter 30.",
+      "prose": "Sinjin is shown to have paws, worshipped Kuraokami, and Azin marks this as Sinjin's final entry.",
+      "delivery": "timeline-event-only-unestablished",
+      "edition": 15,
+      "author": "Sinjin",
+      "knownStatusAtReveal": "deceased",
+      "dependencies": [
+        "F5-CBK-RPL-002"
+      ],
+      "sources": [
+        {
+          "id": "src-wiki-sinjin",
+          "title": "Sinjin | Dungeon Crawler Carl Wiki",
+          "url": "https://dungeon-crawler-carl.fandom.com/wiki/Sinjin",
+          "confidence": "corroborated"
+        },
+        {
+          "id": "src-wiki-azin",
+          "title": "Azin | Dungeon Crawler Carl Wiki",
+          "url": "https://dungeon-crawler-carl.fandom.com/wiki/Azin",
+          "confidence": "corroborated"
+        }
+      ]
+    },
+    {
+      "id": "F5-CBK-DOS-005",
+      "floor": 5,
+      "book": 4,
+      "chapter": 34,
+      "concept": "cookbook-author-dossier",
+      "subject": "Porthus 2nd Edition and exit deal",
+      "summary": "Carl confirms Porthus authored the 2nd Edition and accepted an exit deal in Book 4: Chapter 34.",
+      "prose": "Confirms Porthus authored the 2nd Edition and accepted an exit deal, vowing to keep fighting outside.",
+      "delivery": "timeline-event-only-unestablished",
+      "edition": 2,
+      "author": "Porthus",
+      "knownStatusAtReveal": "alive-former-crawler",
+      "dependencies": [
+        "F5-CBK-ENT-005"
+      ],
+      "sources": [
+        {
+          "id": "src-wiki-porthus",
+          "title": "Porthus | Dungeon Crawler Carl Wiki",
+          "url": "https://dungeon-crawler-carl.fandom.com/wiki/Porthus",
+          "confidence": "corroborated"
+        }
+      ]
+    },
+    {
+      "id": "F5-CBK-DOS-006",
+      "floor": 5,
+      "book": 4,
+      "concept": "cookbook-author-dossier",
+      "subject": "Porthus post-crawl identity as Dr. P. Hu",
+      "summary": "The Book 4 Epilogue reveals to readers that OIPAN executive Dr. P. Hu is Porthus (2nd Edition), alive after 100 seasons of indentureship.",
+      "prose": "Reader-only Epilogue reveal showing Dr. P. Hu, CEO and President of Outreach Operations of Carl's sponsor OIPAN, is Porthus after serving 100 seasons of indentureship; Carl remains unaware on Floor 5.",
+      "delivery": "non-carl-recipient",
+      "edition": 2,
+      "author": "Porthus",
+      "knownStatusAtReveal": "alive-former-crawler",
+      "dependencies": [],
+      "sources": [
+        {
+          "id": "src-wiki-porthus",
+          "title": "Porthus | Dungeon Crawler Carl Wiki",
+          "url": "https://dungeon-crawler-carl.fandom.com/wiki/Porthus",
+          "confidence": "corroborated"
+        },
+        {
+          "id": "src-wiki-cookbook-item",
+          "title": "Dungeon Anarchist's Cookbook (Item) | Dungeon Crawler Carl Wiki",
+          "url": "https://dungeon-crawler-carl.fandom.com/wiki/Dungeon_Anarchist%27s_Cookbook_(Item)",
+          "confidence": "corroborated"
+        }
+      ]
+    },
+    {
+      "id": "F6-CBK-UNL-001",
+      "floor": 6,
+      "book": 5,
+      "concept": "cookbook-unlock",
+      "subject": "Agent Provocateur class pick for Cookbook recipes",
+      "summary": "Carl selects the Agent Provocateur class on Floor 6 to unlock the Bomb Maker's Workshop required by Cookbook recipes.",
+      "prose": "Carl chooses the level-47 Agent Provocateur class over Mordecai's favored Revolutionary class specifically to unlock the advanced Bomb Maker's Workshop and raise Intelligence.",
+      "delivery": "delivered-hud-notice",
+      "scratchpadState": "unchanged",
+      "dependencies": [],
+      "sources": [
+        {
+          "id": "src-wiki-compensated-anarchist",
+          "title": "Compensated Anarchist Class | Dungeon Crawler Carl Wiki",
+          "url": "https://dungeon-crawler-carl.fandom.com/wiki/Compensated_Anarchist_Class",
+          "confidence": "corroborated"
+        }
+      ]
+    },
+    {
+      "id": "F6-CBK-UNL-002",
+      "floor": 6,
+      "book": 5,
+      "chapter": 55,
+      "concept": "cookbook-unlock",
+      "subject": "Escape Plan reveals hidden P. Hu sponsor warning",
+      "summary": "Escape Plan uncovers a hidden second message signed \"P. Hu\" on a sponsor benefactor note in Book 5: Chapter 55.",
+      "prose": "Reveals a hidden warning signed \"P. Hu\" stating Circe Took sponsored Diwata and instructing Carl to give the accompanying potion to Donut.",
+      "delivery": "delivered-hud-notice",
+      "scratchpadState": "unchanged",
+      "dependencies": [],
+      "sources": [
+        {
+          "id": "src-wiki-escape-plan",
+          "title": "Escape Plan Skill | Dungeon Crawler Carl Wiki",
+          "url": "https://dungeon-crawler-carl.fandom.com/wiki/Escape_Plan_Skill",
+          "confidence": "corroborated"
+        },
+        {
+          "id": "src-wiki-oipan",
+          "title": "Open Intellect Pacifist Action Network | Dungeon Crawler Carl Wiki",
+          "url": "https://dungeon-crawler-carl.fandom.com/wiki/Open_Intellect_Pacifist_Action_Network",
+          "confidence": "corroborated"
+        }
+      ]
+    },
+    {
+      "id": "F6-CBK-UNL-003",
+      "floor": 6,
+      "book": 5,
+      "chapter": 64,
+      "concept": "cookbook-unlock",
+      "subject": "Split scratchpad pages and draft workflow",
+      "summary": "Carl learns to split the Cookbook's scratchpad tab into separate pages and working drafts in Book 5: Chapter 64.",
+      "prose": "Carl learns to split the Cookbook scratchpad tab into separate pages and working drafts, coordinating off-camera Masquerade plans with his team via the Coffee Shop Author Kit in the bathroom and transcribing drafted pages into the 25th Edition.",
+      "delivery": "personal-message-127",
+      "scratchpadState": "split-drafts",
+      "dependencies": [],
+      "sources": [
+        {
+          "id": "src-wiki-cookbook-item",
+          "title": "Dungeon Anarchist's Cookbook (Item) | Dungeon Crawler Carl Wiki",
+          "url": "https://dungeon-crawler-carl.fandom.com/wiki/Dungeon_Anarchist%27s_Cookbook_(Item)",
+          "confidence": "corroborated"
+        },
+        {
+          "id": "src-wiki-chat",
+          "title": "Chat | Dungeon Crawler Carl Wiki",
+          "url": "https://dungeon-crawler-carl.fandom.com/wiki/Chat",
+          "confidence": "corroborated"
+        },
+        {
+          "id": "src-wiki-coffee-shop-author-kit",
+          "title": "Coffee Shop Author Kit | Dungeon Crawler Carl Wiki",
+          "url": "https://dungeon-crawler-carl.fandom.com/wiki/Coffee_Shop_Author_Kit",
+          "confidence": "corroborated"
+        },
+        {
+          "id": "src-reddit-ch64-start",
+          "title": "Question about the start of Chapter 64 | r/DungeonCrawlerCarl",
+          "url": "https://www.reddit.com/r/DungeonCrawlerCarl/comments/1myles3/question_about_the_start_of_chapter_64_spoilers/",
+          "confidence": "candidate"
+        }
+      ]
+    },
+    {
+      "id": "F6-CBK-ENT-001",
+      "floor": 6,
+      "book": 5,
+      "chapter": 5,
+      "concept": "cookbook-entry",
+      "subject": "On the Hunting Grounds",
+      "summary": "Carl reads Forkith's 20th Edition synthesis On the Hunting Grounds in Book 5: Chapter 5.",
+      "prose": "Synthesizes earlier reports from Herot, Azin, and Ikicha to establish that Floor 6 biomes and monsters vary by season while its map and political dynamics remain constant.",
+      "delivery": "timeline-event-only-unestablished",
+      "edition": 20,
+      "author": "Forkith",
+      "category": "lore",
+      "revealOrder": 1,
+      "linkedOutcome": "Frames Carl's Floor 6 strategy regarding city leadership and hunter patterns",
+      "dependencies": [],
+      "sources": [
+        {
+          "id": "src-wiki-forkith",
+          "title": "Forkith | Dungeon Crawler Carl Wiki",
+          "url": "https://dungeon-crawler-carl.fandom.com/wiki/Forkith",
+          "confidence": "corroborated"
+        }
+      ]
+    },
+    {
+      "id": "F6-CBK-ENT-002",
+      "floor": 6,
+      "book": 5,
+      "chapter": 6,
+      "concept": "cookbook-entry",
+      "subject": "On Mercenaries",
+      "summary": "Carl reads Everly's 5th Edition warning On Mercenaries in Book 5: Chapter 6.",
+      "prose": "Warns that hiring Desperado Club mercenaries and a Club Vanquisher healer proved disastrous because fallen mercs cannot be looted yet incur daily pay for the entire floor and personal-space exits strand them.",
+      "delivery": "timeline-event-only-unestablished",
+      "edition": 5,
+      "author": "Everly",
+      "category": "tactical-warning",
+      "revealOrder": 2,
+      "linkedOutcome": "Discourages careless mercenary contracts on Floor 6",
+      "dependencies": [],
+      "sources": [
+        {
+          "id": "src-wiki-everly",
+          "title": "Everly | Dungeon Crawler Carl Wiki",
+          "url": "https://dungeon-crawler-carl.fandom.com/wiki/Everly",
+          "confidence": "corroborated"
+        }
+      ]
+    },
+    {
+      "id": "F6-CBK-ENT-003",
+      "floor": 6,
+      "book": 5,
+      "chapter": 13,
+      "concept": "cookbook-entry",
+      "subject": "Yenk proverb and resurrected loved one trap",
+      "summary": "Carl reads Ikicha's 11th Edition Yenk proverb and Final Entry in Book 5: Chapter 13.",
+      "prose": "Quotes the Yenk proverb \"The burning Yenk needs only to embrace their enemies\" and breaks down in the Final Entry upon seeing a lost loved one twisted into a dungeon construct.",
+      "delivery": "timeline-event-only-unestablished",
+      "edition": 11,
+      "author": "Ikicha",
+      "category": "farewell",
+      "revealOrder": 3,
+      "linkedOutcome": "Inoculates Carl psychologically against dungeon-resurrected loved ones",
+      "dependencies": [],
+      "sources": [
+        {
+          "id": "src-wiki-ikicha",
+          "title": "Ikicha | Dungeon Crawler Carl Wiki",
+          "url": "https://dungeon-crawler-carl.fandom.com/wiki/Ikicha",
+          "confidence": "corroborated"
+        }
+      ]
+    },
+    {
+      "id": "F6-CBK-RPL-001",
+      "floor": 6,
+      "book": 5,
+      "chapter": 13,
+      "concept": "cookbook-reply",
+      "subject": "Kinship reply to York",
+      "summary": "Carl reads Ikicha's 11th Edition reply expressing kinship with York (10th Edition) in Book 5: Chapter 13.",
+      "prose": "Expresses deep loneliness and kinship with York's Book 3 Ch. 15 philosophical notes despite opposite backgrounds and wonders if York survived.",
+      "delivery": "timeline-event-only-unestablished",
+      "edition": 11,
+      "author": "Ikicha",
+      "revealOrder": 4,
+      "inReplyToAuthor": "York",
+      "inReplyToEdition": 10,
+      "replyRelation": "replies-to",
+      "dependencies": [
+        "F6-CBK-ENT-003"
+      ],
+      "sources": [
+        {
+          "id": "src-wiki-ikicha",
+          "title": "Ikicha | Dungeon Crawler Carl Wiki",
+          "url": "https://dungeon-crawler-carl.fandom.com/wiki/Ikicha",
+          "confidence": "corroborated"
+        }
+      ]
+    },
+    {
+      "id": "F6-CBK-RPL-002",
+      "floor": 6,
+      "book": 5,
+      "concept": "cookbook-reply",
+      "subject": "Anti-puppet warning for Ikicha",
+      "summary": "Carl reads Drakea's 22nd Edition reply to Ikicha's Final Entry condemning resurrected enemy puppets on Floor 6.",
+      "prose": "Confirms Ikicha's final entry, warns resurrected loved ones are a sadistic enemy puppet show, and dedicates his sky-wide Winter Nebula fire dream to Ikicha.",
+      "delivery": "timeline-event-only-unestablished",
+      "edition": 22,
+      "author": "Drakea",
+      "revealOrder": 5,
+      "inReplyToAuthor": "Ikicha",
+      "inReplyToEdition": 11,
+      "replyRelation": "warns-about",
+      "dependencies": [
+        "F6-CBK-ENT-003"
+      ],
+      "sources": [
+        {
+          "id": "src-wiki-drakea",
+          "title": "Drakea | Dungeon Crawler Carl Wiki",
+          "url": "https://dungeon-crawler-carl.fandom.com/wiki/Drakea",
+          "confidence": "corroborated"
+        }
+      ]
+    },
+    {
+      "id": "F6-CBK-ENT-004",
+      "floor": 6,
+      "book": 5,
+      "concept": "cookbook-entry",
+      "subject": "Note on Sixth Floor Hunting Grounds",
+      "summary": "Carl reads Drakea's 22nd Edition Note on Sixth Floor Hunting Grounds advising crawlers to target hunters' coin on Floor 6.",
+      "prose": "Notes hunters avoid deadlier Elites and argues inflicting systemic financial ruin hurts hunters far more than killing isolated individuals.",
+      "delivery": "timeline-event-only-unestablished",
+      "edition": 22,
+      "author": "Drakea",
+      "category": "tactical-warning",
+      "revealOrder": 6,
+      "linkedOutcome": "Guides Carl's systemic anti-hunter campaign",
+      "dependencies": [],
+      "sources": [
+        {
+          "id": "src-wiki-drakea",
+          "title": "Drakea | Dungeon Crawler Carl Wiki",
+          "url": "https://dungeon-crawler-carl.fandom.com/wiki/Drakea",
+          "confidence": "corroborated"
+        }
+      ]
+    },
+    {
+      "id": "F6-CBK-ENT-005",
+      "floor": 6,
+      "book": 5,
+      "concept": "cookbook-entry",
+      "subject": "On NPCs (waking Elites) and On Companions",
+      "summary": "Carl reads Herot's 16th Edition notes On NPCs (waking Elites) and On Companions on Floor 6.",
+      "prose": "Notes even Elites can be woken up and advises surrounding oneself with trustworthy, competent companions.",
+      "delivery": "timeline-event-only-unestablished",
+      "edition": 16,
+      "author": "Herot",
+      "category": "lore",
+      "revealOrder": 7,
+      "linkedOutcome": "Carl invokes Herot's NPC-waking framework when trying to warn Signet",
+      "dependencies": [],
+      "sources": [
+        {
+          "id": "src-wiki-herot",
+          "title": "Herot | Dungeon Crawler Carl Wiki",
+          "url": "https://dungeon-crawler-carl.fandom.com/wiki/Herot",
+          "confidence": "corroborated"
+        }
+      ]
+    },
+    {
+      "id": "F6-CBK-ENT-006",
+      "floor": 6,
+      "book": 5,
+      "chapter": 45,
+      "concept": "cookbook-entry",
+      "subject": "Vampires - Blood Hunter vs. Plague Bearer",
+      "summary": "Carl reads Allister's 13th Edition entry on Vampires in Book 5: Chapter 45.",
+      "prose": "Contrasts the deliberate Blood Hunter with the compounding-choice Plague Bearer, tied to past Floor 7 Guild of Suffering and Night Wyrm lore.",
+      "delivery": "timeline-event-only-unestablished",
+      "edition": 13,
+      "author": "Allister",
+      "category": "lore",
+      "revealOrder": 8,
+      "linkedOutcome": "Frames vampire lore surrounding Miriam Dom and the Blood Hunter arc",
+      "dependencies": [],
+      "sources": [
+        {
+          "id": "src-wiki-allister",
+          "title": "Allister | Dungeon Crawler Carl Wiki",
+          "url": "https://dungeon-crawler-carl.fandom.com/wiki/Allister",
+          "confidence": "corroborated"
+        },
+        {
+          "id": "src-wiki-seventh-floor",
+          "title": "Seventh Floor | Dungeon Crawler Carl Wiki",
+          "url": "https://dungeon-crawler-carl.fandom.com/wiki/Seventh_Floor",
+          "confidence": "corroborated"
+        }
+      ]
+    },
+    {
+      "id": "F6-CBK-ENT-007",
+      "floor": 6,
+      "book": 5,
+      "chapter": 47,
+      "concept": "cookbook-entry",
+      "subject": "Volteeg sole entry",
+      "summary": "Carl reads Volteeg's 7th Edition lone grief entry in Book 5: Chapter 47.",
+      "prose": "Volteeg's sole entry in the archive mourns a lost loved one and questions whether surviving the dungeon without her is worth it.",
+      "delivery": "timeline-event-only-unestablished",
+      "edition": 7,
+      "author": "Volteeg",
+      "category": "farewell",
+      "revealOrder": 9,
+      "linkedOutcome": "Parallels Carl's final scene with Miriam Dom",
+      "dependencies": [],
+      "sources": [
+        {
+          "id": "src-wiki-volteeg",
+          "title": "Volteeg | Dungeon Crawler Carl Wiki",
+          "url": "https://dungeon-crawler-carl.fandom.com/wiki/Volteeg",
+          "confidence": "corroborated"
+        },
+        {
+          "id": "src-reddit-volteeg",
+          "title": "Volteeg & Chapter Volteeg Discussions | r/DungeonCrawlerCarl",
+          "url": "https://www.reddit.com/r/DungeonCrawlerCarl/comments/1hyc0w4/chapter_volteeg/",
+          "confidence": "candidate"
+        }
+      ]
+    },
+    {
+      "id": "F6-CBK-RPL-003",
+      "floor": 6,
+      "book": 5,
+      "chapter": 47,
+      "concept": "cookbook-reply",
+      "subject": "Volteeg end marker",
+      "summary": "Carl reads Drakea's 22nd Edition end-marker beneath Volteeg's lone entry in Book 5: Chapter 47.",
+      "prose": "Notes it as Volteeg's first, last, and only entry in the Cookbook.",
+      "delivery": "timeline-event-only-unestablished",
+      "edition": 22,
+      "author": "Drakea",
+      "revealOrder": 10,
+      "inReplyToAuthor": "Volteeg",
+      "inReplyToEdition": 7,
+      "replyRelation": "replies-to",
+      "dependencies": [
+        "F6-CBK-ENT-007"
+      ],
+      "sources": [
+        {
+          "id": "src-wiki-volteeg",
+          "title": "Volteeg | Dungeon Crawler Carl Wiki",
+          "url": "https://dungeon-crawler-carl.fandom.com/wiki/Volteeg",
+          "confidence": "corroborated"
+        },
+        {
+          "id": "src-wiki-drakea",
+          "title": "Drakea | Dungeon Crawler Carl Wiki",
+          "url": "https://dungeon-crawler-carl.fandom.com/wiki/Drakea",
+          "confidence": "corroborated"
+        }
+      ]
+    },
+    {
+      "id": "F6-CBK-ENT-008",
+      "floor": 6,
+      "book": 5,
+      "chapter": 61,
+      "concept": "cookbook-entry",
+      "subject": "Note on Country Bosses",
+      "summary": "Carl reads Milk's 6th Edition Note on Country Bosses in Book 5: Chapter 61.",
+      "prose": "Warns never to pick up a Country Boss's persistent Treasure Map drop and recounts a 400-crawler cave fight with fewer than 50 survivors and PvP slaughter that gave Milk her first player-killer skull.",
+      "delivery": "timeline-event-only-unestablished",
+      "edition": 6,
+      "author": "Milk",
+      "category": "tactical-warning",
+      "revealOrder": 11,
+      "linkedOutcome": "Alerts Carl to Country Boss mass-kill hazards before Queen Imogen reveals herself",
+      "dependencies": [],
+      "sources": [
+        {
+          "id": "src-wiki-milk",
+          "title": "Milk | Dungeon Crawler Carl Wiki",
+          "url": "https://dungeon-crawler-carl.fandom.com/wiki/Milk",
+          "confidence": "corroborated"
+        }
+      ]
+    },
+    {
+      "id": "F6-CBK-ENT-009",
+      "floor": 6,
+      "book": 5,
+      "chapter": 64,
+      "concept": "cookbook-entry",
+      "subject": "On Her Death Sponsor betrayal",
+      "summary": "Carl reads Everly's 5th Edition final entry On Her Death detailing sponsor betrayal in Book 5: Chapter 64.",
+      "prose": "Details how sponsor Dictum Waystation Controls, Limited earned Everly's trust before sending a Floor 8 maze-shortcut tool engineered to steer her into a tragic, high-ratings death.",
+      "delivery": "timeline-event-only-unestablished",
+      "edition": 5,
+      "author": "Everly",
+      "category": "farewell",
+      "revealOrder": 12,
+      "linkedOutcome": "Sharpens Carl's paranoia against staged narrative traps entering the Masquerade",
+      "dependencies": [],
+      "sources": [
+        {
+          "id": "src-wiki-everly",
+          "title": "Everly | Dungeon Crawler Carl Wiki",
+          "url": "https://dungeon-crawler-carl.fandom.com/wiki/Everly",
+          "confidence": "corroborated"
+        }
+      ]
+    },
+    {
+      "id": "F6-CBK-RPL-004",
+      "floor": 6,
+      "book": 5,
+      "chapter": 64,
+      "concept": "cookbook-reply",
+      "subject": "Drakea detail mandate",
+      "summary": "Carl reads Drakea's 22nd Edition reply to Everly pleading for exhaustive tactical detail in Book 5: Chapter 64.",
+      "prose": "Marks Everly's final entry, laments she omitted how she was set up, and begs future authors to be as detailed as possible.",
+      "delivery": "timeline-event-only-unestablished",
+      "edition": 22,
+      "author": "Drakea",
+      "revealOrder": 13,
+      "inReplyToAuthor": "Everly",
+      "inReplyToEdition": 5,
+      "replyRelation": "warns-about",
+      "dependencies": [
+        "F6-CBK-ENT-009"
+      ],
+      "sources": [
+        {
+          "id": "src-wiki-everly",
+          "title": "Everly | Dungeon Crawler Carl Wiki",
+          "url": "https://dungeon-crawler-carl.fandom.com/wiki/Everly",
+          "confidence": "corroborated"
+        },
+        {
+          "id": "src-wiki-drakea",
+          "title": "Drakea | Dungeon Crawler Carl Wiki",
+          "url": "https://dungeon-crawler-carl.fandom.com/wiki/Drakea",
+          "confidence": "corroborated"
+        }
+      ]
+    },
+    {
+      "id": "F6-CBK-CRL-001",
+      "floor": 6,
+      "book": 5,
+      "chapter": 64,
+      "concept": "cookbook-carl-entry",
+      "subject": "Masquerade operational plan pages",
+      "summary": "Carl drafts and commits multi-page Butcher's Masquerade operational plans to the 25th Edition in Book 5: Chapter 64.",
+      "prose": "Drafted via Coffee Shop Author Kit in the bathroom and committed as split Pages 1, 4, 5, 7, and 10, flagging the Masquerade as a trap and listing primary survival and secondary objectives (killing Hunters, Lucia Mar, Queen Imogen, Eva Sigrid, sending Changelings down, solving the Tina Quest).",
+      "delivery": "personal-message-127",
+      "edition": 25,
+      "author": "Carl",
+      "inReplyToAuthor": "Drakea",
+      "surface": "cookbook-25th-edition",
+      "dependencies": [
+        "F6-CBK-UNL-003",
+        "F6-CBK-RPL-004"
+      ],
+      "sources": [
+        {
+          "id": "src-wiki-carl-cookbook-entries",
+          "title": "Carl/Cookbook Entries | Dungeon Crawler Carl Wiki",
+          "url": "https://dungeon-crawler-carl.fandom.com/wiki/Carl/Cookbook_Entries",
+          "confidence": "corroborated"
+        },
+        {
+          "id": "src-sparknotesai-book-5-ch64",
+          "title": "SparkNotesAI — The Butcher's Masquerade Ch. 64 Summary",
+          "url": "https://www.sparknotesai.com/books/bda1df1a-1a5a-40b1-a906-3993f3022bdb/chapters/e80d314d-5c1a-4f34-9976-692bb602124c",
+          "confidence": "candidate"
+        }
+      ]
+    },
+    {
+      "id": "F6-CBK-DOS-001",
+      "floor": 6,
+      "book": 5,
+      "chapter": 64,
+      "concept": "cookbook-author-dossier",
+      "subject": "Everly biology and Floor 8 death",
+      "summary": "Carl learns Everly (5th Edition) was a Desperado Club member with chitin who died on Floor 8 via a sponsor trap in Book 5: Chapters 6 and 64.",
+      "prose": "Debuts in Ch. 6 as a Desperado Club member from thousands of cycles ago mentioning chitin, and confirmed deceased in Ch. 64 on Floor 8 via a trap set by sponsor Dictum Waystation Controls, Limited.",
+      "delivery": "timeline-event-only-unestablished",
+      "edition": 5,
+      "author": "Everly",
+      "knownStatusAtReveal": "deceased",
+      "dependencies": [
+        "F6-CBK-ENT-002",
+        "F6-CBK-ENT-009"
+      ],
+      "sources": [
+        {
+          "id": "src-wiki-everly",
+          "title": "Everly | Dungeon Crawler Carl Wiki",
+          "url": "https://dungeon-crawler-carl.fandom.com/wiki/Everly",
+          "confidence": "corroborated"
+        }
+      ]
+    },
+    {
+      "id": "F6-CBK-DOS-002",
+      "floor": 6,
+      "book": 5,
+      "chapter": 13,
+      "concept": "cookbook-author-dossier",
+      "subject": "Ikicha species and psychological collapse",
+      "summary": "Carl learns Ikicha (11th Edition) was a castrated male Yenk whose Floor 6 Hunting Grounds were frozen in Book 5: Chapter 13.",
+      "prose": "Identified as a castrated male Yenk whose Floor 6 Hunting Grounds were frozen and whose final note records collapse over a twisted resurrected loved one.",
+      "delivery": "timeline-event-only-unestablished",
+      "edition": 11,
+      "author": "Ikicha",
+      "knownStatusAtReveal": "unknown",
+      "dependencies": [
+        "F6-CBK-ENT-003"
+      ],
+      "sources": [
+        {
+          "id": "src-wiki-ikicha",
+          "title": "Ikicha | Dungeon Crawler Carl Wiki",
+          "url": "https://dungeon-crawler-carl.fandom.com/wiki/Ikicha",
+          "confidence": "corroborated"
+        }
+      ]
+    },
+    {
+      "id": "F6-CBK-DOS-003",
+      "floor": 6,
+      "book": 5,
+      "chapter": 61,
+      "concept": "cookbook-author-dossier",
+      "subject": "Milk claws and Country Boss trauma",
+      "summary": "Carl learns Milk (6th Edition) has claws and earned her first player-killer skull after a 400-crawler Country Boss fight in Book 5: Chapter 61.",
+      "prose": "Reveals Milk possesses claws, survived a 400-crawler Country Boss battle with fewer than 50 survivors, and earned her first player-killer skull in the Treasure Map aftermath.",
+      "delivery": "timeline-event-only-unestablished",
+      "edition": 6,
+      "author": "Milk",
+      "knownStatusAtReveal": "unknown",
+      "dependencies": [
+        "F6-CBK-ENT-008"
+      ],
+      "sources": [
+        {
+          "id": "src-wiki-milk",
+          "title": "Milk | Dungeon Crawler Carl Wiki",
+          "url": "https://dungeon-crawler-carl.fandom.com/wiki/Milk",
+          "confidence": "corroborated"
+        }
+      ]
+    },
+    {
+      "id": "F8-CBK-UNL-001",
+      "floor": 8,
+      "book": 6,
+      "concept": "cookbook-unlock",
+      "subject": "God-message scratchpad archiving",
+      "summary": "Carl discovers on Floor 8 that ephemeral golden God Messages can be copied and pasted into his scratchpad before closing.",
+      "prose": "Golden God Messages vanish permanently once closed, but Carl can copy and paste them into his scratchpad; the System AI may not monitor incoming god messages directly, though it can observe replies.",
+      "delivery": "personal-message-127",
+      "scratchpadState": "unchanged",
+      "dependencies": [],
+      "sources": [
+        {
+          "id": "src-wiki-chat",
+          "title": "Chat | Dungeon Crawler Carl Wiki",
+          "url": "https://dungeon-crawler-carl.fandom.com/wiki/Chat",
+          "confidence": "corroborated"
+        }
+      ]
+    },
+    {
+      "id": "F8-CBK-UNL-002",
+      "floor": 8,
+      "book": 6,
+      "chapter": 13,
+      "concept": "cookbook-unlock",
+      "subject": "Rosetta coded broadcast contact",
+      "summary": "Carl and Rosetta Thagra exchange coded references to Milk's Cookbook entries live on Shadow Boxer in Book 6: Chapter 13.",
+      "prose": "Carl recognizes host Rosetta Thagra as the 9th Edition author and exchanges coded references to Milk's entries alongside a staged potato-and-milk photo before Harbinger shuts down the interview, leading Carl to conclude his sponsor employs former Cookbook owners.",
+      "delivery": "viewer-broadcast",
+      "scratchpadState": "unchanged",
+      "dependencies": [],
+      "sources": [
+        {
+          "id": "src-wiki-cookbook-item",
+          "title": "Dungeon Anarchist's Cookbook (Item) | Dungeon Crawler Carl Wiki",
+          "url": "https://dungeon-crawler-carl.fandom.com/wiki/Dungeon_Anarchist%27s_Cookbook_(Item)",
+          "confidence": "corroborated"
+        },
+        {
+          "id": "src-wiki-milk",
+          "title": "Milk | Dungeon Crawler Carl Wiki",
+          "url": "https://dungeon-crawler-carl.fandom.com/wiki/Milk",
+          "confidence": "corroborated"
+        }
+      ]
+    },
+    {
+      "id": "F8-CBK-ENT-001",
+      "floor": 8,
+      "book": 6,
+      "chapter": 13,
+      "concept": "cookbook-entry",
+      "subject": "Milk migration stew and ink entries",
+      "summary": "Carl reads Milk's 6th Edition personal notes on island migration stew and ink recipes in Book 6: Chapter 13.",
+      "prose": "Recalls simmering island migration stew to awaken imprinted routes in her young, grieves abduction before making that year's stew, and wishes to cook a feast for the galaxy to choke on their pain.",
+      "delivery": "timeline-event-only-unestablished",
+      "edition": 6,
+      "author": "Milk",
+      "category": "personal-note",
+      "revealOrder": 1,
+      "linkedOutcome": "Supplies coded terminology Carl and Rosetta exchange on Shadow Boxer",
+      "dependencies": [],
+      "sources": [
+        {
+          "id": "src-wiki-milk",
+          "title": "Milk | Dungeon Crawler Carl Wiki",
+          "url": "https://dungeon-crawler-carl.fandom.com/wiki/Milk",
+          "confidence": "corroborated"
+        }
+      ]
+    },
+    {
+      "id": "F8-CBK-RPL-001",
+      "floor": 8,
+      "book": 6,
+      "chapter": 13,
+      "concept": "cookbook-reply",
+      "subject": "Rosetta solidarity reply",
+      "summary": "Carl reads Rosetta's 9th Edition solidarity reply to Milk in Book 6: Chapter 13.",
+      "prose": "Endorses Milk's vow and swears their words will not be lost.",
+      "delivery": "timeline-event-only-unestablished",
+      "edition": 9,
+      "author": "Rosetta Thagra",
+      "revealOrder": 2,
+      "inReplyToAuthor": "Milk",
+      "inReplyToEdition": 6,
+      "replyRelation": "replies-to",
+      "dependencies": [
+        "F8-CBK-ENT-001"
+      ],
+      "sources": [
+        {
+          "id": "src-wiki-milk",
+          "title": "Milk | Dungeon Crawler Carl Wiki",
+          "url": "https://dungeon-crawler-carl.fandom.com/wiki/Milk",
+          "confidence": "corroborated"
+        }
+      ]
+    },
+    {
+      "id": "F8-CBK-ENT-002",
+      "floor": 8,
+      "book": 6,
+      "chapter": 16,
+      "concept": "cookbook-entry",
+      "subject": "Tipid betrayal confession",
+      "summary": "Carl reads Tipid's 4th Edition confession of killing his best friend in Book 6: Chapter 16.",
+      "prose": "Confesses to reflexively killing his best friend to save himself and wishing he had never made it that far.",
+      "delivery": "timeline-event-only-unestablished",
+      "edition": 4,
+      "author": "Tipid",
+      "category": "personal-note",
+      "revealOrder": 3,
+      "linkedOutcome": "Foreshadows Tipid's psychological guilt before Floor 9",
+      "dependencies": [],
+      "sources": [
+        {
+          "id": "src-wiki-tipid",
+          "title": "Tipid | Dungeon Crawler Carl Wiki",
+          "url": "https://dungeon-crawler-carl.fandom.com/wiki/Tipid",
+          "confidence": "corroborated"
+        }
+      ]
+    },
+    {
+      "id": "F8-CBK-ENT-003",
+      "floor": 8,
+      "book": 6,
+      "chapter": 26,
+      "concept": "cookbook-entry",
+      "subject": "On Spiders",
+      "summary": "Carl reads Azin's 17th Edition entry On Spiders in Book 6: Chapter 26.",
+      "prose": "Expresses shock that spiders, mythical on Azin's homeworld, are real and common across the universe.",
+      "delivery": "timeline-event-only-unestablished",
+      "edition": 17,
+      "author": "Azin",
+      "category": "personal-note",
+      "revealOrder": 4,
+      "linkedOutcome": "Contextualizes Floor 8 arachnid encounters",
+      "dependencies": [],
+      "sources": [
+        {
+          "id": "src-wiki-azin",
+          "title": "Azin | Dungeon Crawler Carl Wiki",
+          "url": "https://dungeon-crawler-carl.fandom.com/wiki/Azin",
+          "confidence": "corroborated"
+        }
+      ]
+    },
+    {
+      "id": "F8-CBK-RPL-002",
+      "floor": 8,
+      "book": 6,
+      "chapter": 26,
+      "concept": "cookbook-reply",
+      "subject": "Tin spider retraction",
+      "summary": "Carl reads Tin's 21st Edition two-part retraction replying to Azin On Spiders in Book 6: Chapter 26.",
+      "prose": "Calls spiders cute before abruptly retracting in terror.",
+      "delivery": "timeline-event-only-unestablished",
+      "edition": 21,
+      "author": "Tin",
+      "revealOrder": 5,
+      "inReplyToAuthor": "Azin",
+      "inReplyToEdition": 17,
+      "replyRelation": "corrects",
+      "dependencies": [
+        "F8-CBK-ENT-003"
+      ],
+      "sources": [
+        {
+          "id": "src-wiki-tin",
+          "title": "Tin | Dungeon Crawler Carl Wiki",
+          "url": "https://dungeon-crawler-carl.fandom.com/wiki/Tin",
+          "confidence": "corroborated"
+        }
+      ]
+    },
+    {
+      "id": "F8-CBK-ENT-004",
+      "floor": 8,
+      "book": 6,
+      "chapter": 46,
+      "concept": "cookbook-entry",
+      "subject": "Milk Fight Reaction Note",
+      "summary": "Carl reads Milk's 6th Edition Fight Reaction Note in Book 6: Chapter 46.",
+      "prose": "Expresses visceral shock following an overwhelming battle.",
+      "delivery": "timeline-event-only-unestablished",
+      "edition": 6,
+      "author": "Milk",
+      "category": "personal-note",
+      "revealOrder": 6,
+      "linkedOutcome": "Reflects escalating late-floor combat trauma",
+      "dependencies": [],
+      "sources": [
+        {
+          "id": "src-wiki-milk",
+          "title": "Milk | Dungeon Crawler Carl Wiki",
+          "url": "https://dungeon-crawler-carl.fandom.com/wiki/Milk",
+          "confidence": "corroborated"
+        }
+      ]
+    },
+    {
+      "id": "F8-CBK-ENT-005",
+      "floor": 8,
+      "book": 6,
+      "chapter": 61,
+      "concept": "cookbook-entry",
+      "subject": "Note on Stairwells",
+      "summary": "Carl reads Milk's 6th Edition Note on Stairwells in Book 6: Chapter 61.",
+      "prose": "Notes stairwell platforms can move, exit portals cannot enter inventories or saferooms, and an Utter Annihilation wand left one unscathed, indicating indestructibility.",
+      "delivery": "timeline-event-only-unestablished",
+      "edition": 6,
+      "author": "Milk",
+      "category": "lore",
+      "revealOrder": 7,
+      "linkedOutcome": "Guides Carl's Floor 8 stairwell-defense and extraction planning",
+      "dependencies": [],
+      "sources": [
+        {
+          "id": "src-wiki-milk",
+          "title": "Milk | Dungeon Crawler Carl Wiki",
+          "url": "https://dungeon-crawler-carl.fandom.com/wiki/Milk",
+          "confidence": "corroborated"
+        }
+      ]
+    },
+    {
+      "id": "F8-CBK-RPL-003",
+      "floor": 8,
+      "book": 6,
+      "chapter": 61,
+      "concept": "cookbook-reply",
+      "subject": "Stairwell rules manual confirmation",
+      "summary": "Carl reads Herot's 16th Edition reply confirming Milk's stairwell indestructibility rule in Book 6: Chapter 61.",
+      "prose": "Corroborates Milk via the dungeon rules manual, stating stairwells may be gated until conditions are met but are never allowed to be removed from the playing field.",
+      "delivery": "timeline-event-only-unestablished",
+      "edition": 16,
+      "author": "Herot",
+      "revealOrder": 8,
+      "inReplyToAuthor": "Milk",
+      "inReplyToEdition": 6,
+      "replyRelation": "expands-on",
+      "dependencies": [
+        "F8-CBK-ENT-005"
+      ],
+      "sources": [
+        {
+          "id": "src-wiki-milk",
+          "title": "Milk | Dungeon Crawler Carl Wiki",
+          "url": "https://dungeon-crawler-carl.fandom.com/wiki/Milk",
+          "confidence": "corroborated"
+        },
+        {
+          "id": "src-wiki-herot",
+          "title": "Herot | Dungeon Crawler Carl Wiki",
+          "url": "https://dungeon-crawler-carl.fandom.com/wiki/Herot",
+          "confidence": "corroborated"
+        }
+      ]
+    },
+    {
+      "id": "F8-CBK-ENT-006",
+      "floor": 8,
+      "book": 6,
+      "chapter": 63,
+      "concept": "cookbook-entry",
+      "subject": "Note on Demons Sheol fire warning",
+      "summary": "Carl reads Milk's 6th Edition Note on Demons warning against Sheol fire in Book 6: Chapter 63.",
+      "prose": "Warns never to use Sheol fire against a demon because it makes the creature exponentially stronger.",
+      "delivery": "timeline-event-only-unestablished",
+      "edition": 6,
+      "author": "Milk",
+      "category": "tactical-warning",
+      "revealOrder": 9,
+      "linkedOutcome": "Prevents disastrous empowerment of demons during Floor 8's climax",
+      "dependencies": [],
+      "sources": [
+        {
+          "id": "src-wiki-milk",
+          "title": "Milk | Dungeon Crawler Carl Wiki",
+          "url": "https://dungeon-crawler-carl.fandom.com/wiki/Milk",
+          "confidence": "corroborated"
+        }
+      ]
+    },
+    {
+      "id": "F8-CBK-ENT-007",
+      "floor": 8,
+      "book": 6,
+      "chapter": 64,
+      "concept": "cookbook-entry",
+      "subject": "Deities - Semeru goddess (The Inevitable)",
+      "summary": "Carl reads Allister's 13th Edition Deities entry on the Semeru Dwarves' Earth-and-Water goddess in Book 6: Chapter 64.",
+      "prose": "Profiles the Earth-and-Water goddess worshipped by Floor 9's Semeru Dwarves, likened to the T'Ghee card The Inevitable and rumored to be Scolopendra's daughter.",
+      "delivery": "timeline-event-only-unestablished",
+      "edition": 13,
+      "author": "Allister",
+      "category": "lore",
+      "revealOrder": 10,
+      "linkedOutcome": "Illuminates Floor 9 Semeru Dwarf religion and divine politics ahead of Faction Wars",
+      "dependencies": [],
+      "sources": [
+        {
+          "id": "src-wiki-allister",
+          "title": "Allister | Dungeon Crawler Carl Wiki",
+          "url": "https://dungeon-crawler-carl.fandom.com/wiki/Allister",
+          "confidence": "corroborated"
+        }
+      ]
+    },
+    {
+      "id": "F8-CBK-ENT-008",
+      "floor": 8,
+      "book": 6,
+      "concept": "cookbook-entry",
+      "subject": "Worn Path Method contagion on deeper floors",
+      "summary": "Carl reads Herot's 16th Edition Worn Path contagion theory on Floor 8.",
+      "prose": "Wonders how the Worn Path Method evolves on deeper, longer-timeline floors; Carl takes Samantha's knowledge as proof of Herot's contagion hypothesis.",
+      "delivery": "timeline-event-only-unestablished",
+      "edition": 16,
+      "author": "Herot",
+      "category": "lore",
+      "revealOrder": 11,
+      "linkedOutcome": "Deepens Carl's understanding of awakened NPCs including Samantha",
+      "dependencies": [],
+      "sources": [
+        {
+          "id": "src-wiki-herot",
+          "title": "Herot | Dungeon Crawler Carl Wiki",
+          "url": "https://dungeon-crawler-carl.fandom.com/wiki/Herot",
+          "confidence": "corroborated"
+        }
+      ]
+    },
+    {
+      "id": "F8-CBK-RPL-004",
+      "floor": 8,
+      "book": 6,
+      "concept": "cookbook-reply",
+      "subject": "NPC origin lie",
+      "summary": "Carl discovers Ossie's 18th Edition marginal reply to Herot alleging the dungeon lies about NPC origins on Floor 8.",
+      "prose": "Validates Herot's theories as sound while flagging a monumental omission: the dungeon is lying about the origin of some NPCs, calling them a reused canvas painted over and over.",
+      "delivery": "timeline-event-only-unestablished",
+      "edition": 18,
+      "author": "Ossie",
+      "revealOrder": 12,
+      "inReplyToAuthor": "Herot",
+      "inReplyToEdition": 16,
+      "replyRelation": "expands-on",
+      "dependencies": [
+        "F8-CBK-ENT-008"
+      ],
+      "sources": [
+        {
+          "id": "src-wiki-ossie",
+          "title": "Ossie | Dungeon Crawler Carl Wiki",
+          "url": "https://dungeon-crawler-carl.fandom.com/wiki/Ossie",
+          "confidence": "corroborated"
+        },
+        {
+          "id": "src-wiki-herot",
+          "title": "Herot | Dungeon Crawler Carl Wiki",
+          "url": "https://dungeon-crawler-carl.fandom.com/wiki/Herot",
+          "confidence": "corroborated"
+        }
+      ]
+    },
+    {
+      "id": "F8-CBK-ENT-009",
+      "floor": 8,
+      "book": 6,
+      "concept": "cookbook-entry",
+      "subject": "Priestly Second-to-Last Entry",
+      "summary": "Carl reads Priestly's 14th Edition Second-to-Last Entry on Skull Empire orcs and Larracos's ruin on Floor 8.",
+      "prose": "Recounts facing brutal Skull Empire orcs as a conscript in the final days of Faction Wars and dreading Larracos's ruin.",
+      "delivery": "timeline-event-only-unestablished",
+      "edition": 14,
+      "author": "Priestly",
+      "category": "farewell",
+      "revealOrder": 13,
+      "linkedOutcome": "Foreshadows Skull Empire brutality on Floor 9",
+      "dependencies": [],
+      "sources": [
+        {
+          "id": "src-wiki-priestly",
+          "title": "Priestly | Dungeon Crawler Carl Wiki",
+          "url": "https://dungeon-crawler-carl.fandom.com/wiki/Priestly",
+          "confidence": "corroborated"
+        },
+        {
+          "id": "src-patreon-ch251-252",
+          "title": "Patreon Archive Mirror (Patreon Serial Ch. 251–252 Excerpt)",
+          "url": "https://kemono.cr/patreon/user/5429305/post/81731843",
+          "confidence": "candidate"
+        }
+      ]
+    },
+    {
+      "id": "F8-CBK-RPL-005",
+      "floor": 8,
+      "book": 6,
+      "concept": "cookbook-reply",
+      "subject": "Warning to skip Priestly final entry",
+      "summary": "Carl reads Drakea's 22nd Edition warning to skip Priestly's final entry on Floor 8.",
+      "prose": "Advises skipping Priestly's final entry, implying Priestly committed suicide before the battle upon seeing Larracos destroyed.",
+      "delivery": "timeline-event-only-unestablished",
+      "edition": 22,
+      "author": "Drakea",
+      "revealOrder": 14,
+      "inReplyToAuthor": "Priestly",
+      "inReplyToEdition": 14,
+      "replyRelation": "warns-about",
+      "dependencies": [
+        "F8-CBK-ENT-009"
+      ],
+      "sources": [
+        {
+          "id": "src-wiki-priestly",
+          "title": "Priestly | Dungeon Crawler Carl Wiki",
+          "url": "https://dungeon-crawler-carl.fandom.com/wiki/Priestly",
+          "confidence": "corroborated"
+        },
+        {
+          "id": "src-patreon-ch251-252",
+          "title": "Patreon Archive Mirror (Patreon Serial Ch. 251–252 Excerpt)",
+          "url": "https://kemono.cr/patreon/user/5429305/post/81731843",
+          "confidence": "candidate"
+        }
+      ]
+    },
+    {
+      "id": "F8-CBK-ENT-010",
+      "floor": 8,
+      "book": 6,
+      "concept": "cookbook-entry",
+      "subject": "Possession - Evicted Sheol demons",
+      "summary": "Carl reads Porthus's 2nd Edition entry on Possession by evicted Sheol demons on Floor 8.",
+      "prose": "Distinguishes evicted Sheol demons inhabiting shells from ghost possession, warning they drag victims into Hades/Sheol and healing magic unpredictably empowers them.",
+      "delivery": "timeline-event-only-unestablished",
+      "edition": 2,
+      "author": "Porthus",
+      "category": "tactical-warning",
+      "revealOrder": 15,
+      "linkedOutcome": "Governs Carl's survival during Floor 8's late demon-possession battle",
+      "dependencies": [],
+      "sources": [
+        {
+          "id": "src-wiki-porthus",
+          "title": "Porthus | Dungeon Crawler Carl Wiki",
+          "url": "https://dungeon-crawler-carl.fandom.com/wiki/Porthus",
+          "confidence": "corroborated"
+        },
+        {
+          "id": "src-patreon-ch251-252",
+          "title": "Patreon Archive Mirror (Patreon Serial Ch. 251–252 Excerpt)",
+          "url": "https://kemono.cr/patreon/user/5429305/post/81731843",
+          "confidence": "candidate"
+        }
+      ]
+    },
+    {
+      "id": "F8-CBK-CRL-001",
+      "floor": 8,
+      "book": 6,
+      "concept": "cookbook-carl-entry",
+      "subject": "Floor 8 25th Edition entries",
+      "summary": "Carl records Floor 8 entries in the 25th Edition, though chapter anchors and verbatim text are unrecorded online.",
+      "prose": "Carl/Cookbook_Entries indexes a dedicated Book 6 section, but exact chapter numbers and verbatim text are not recorded in inspected online sources.",
+      "delivery": "personal-message-127",
+      "edition": 25,
+      "author": "Carl",
+      "surface": "cookbook-25th-edition",
+      "dependencies": [],
+      "sources": [
+        {
+          "id": "src-wiki-carl-cookbook-entries",
+          "title": "Carl/Cookbook Entries | Dungeon Crawler Carl Wiki",
+          "url": "https://dungeon-crawler-carl.fandom.com/wiki/Carl/Cookbook_Entries",
+          "confidence": "corroborated"
+        }
+      ]
+    },
+    {
+      "id": "F8-CBK-DOS-001",
+      "floor": 8,
+      "book": 6,
+      "chapter": 13,
+      "concept": "cookbook-author-dossier",
+      "subject": "Rosetta Thagra alive and species",
+      "summary": "Carl identifies Rosetta Thagra (9th Edition) alive as a Crest hosting Shadow Boxer in Book 6: Chapter 13.",
+      "prose": "Confirmed alive as a Crest (no eyebrows, shifting hair blob, long floral leg tattoo, rejuvenated youthfulness) linked to Carl's sponsor.",
+      "delivery": "viewer-broadcast",
+      "edition": 9,
+      "author": "Rosetta Thagra",
+      "knownStatusAtReveal": "alive-former-crawler",
+      "dependencies": [
+        "F8-CBK-UNL-002"
+      ],
+      "sources": [
+        {
+          "id": "src-wiki-rosetta-thagra",
+          "title": "Rosetta Thagra | Dungeon Crawler Carl Wiki",
+          "url": "https://dungeon-crawler-carl.fandom.com/wiki/Rosetta_Thagra",
+          "confidence": "corroborated"
+        },
+        {
+          "id": "src-wiki-cookbook-item",
+          "title": "Dungeon Anarchist's Cookbook (Item) | Dungeon Crawler Carl Wiki",
+          "url": "https://dungeon-crawler-carl.fandom.com/wiki/Dungeon_Anarchist%27s_Cookbook_(Item)",
+          "confidence": "corroborated"
+        }
+      ]
+    },
+    {
+      "id": "F8-CBK-DOS-002",
+      "floor": 8,
+      "book": 6,
+      "concept": "cookbook-author-dossier",
+      "subject": "Ossie scroll form",
+      "summary": "Carl learns Ossie's (18th Edition) Cookbook manifested as scrolls on Floor 8.",
+      "prose": "Ossie debuts in Book 6 with a Cookbook manifested as scrolls.",
+      "delivery": "timeline-event-only-unestablished",
+      "edition": 18,
+      "author": "Ossie",
+      "knownStatusAtReveal": "unknown",
+      "dependencies": [
+        "F8-CBK-RPL-004"
+      ],
+      "sources": [
+        {
+          "id": "src-wiki-ossie",
+          "title": "Ossie | Dungeon Crawler Carl Wiki",
+          "url": "https://dungeon-crawler-carl.fandom.com/wiki/Ossie",
+          "confidence": "corroborated"
+        }
+      ]
+    },
+    {
+      "id": "F8-CBK-DOS-003",
+      "floor": 8,
+      "book": 6,
+      "concept": "cookbook-author-dossier",
+      "subject": "Priestly conscription and implied suicide",
+      "summary": "Carl learns Priestly (14th Edition) was conscripted into a bugbear Faction Wars army and died by implied suicide before the Larracos battle on Floor 8.",
+      "prose": "Revealed to have been conscripted into a bugbear army against Skull Empire orcs before breaking mentally and dying by implied suicide upon seeing Larracos destroyed.",
+      "delivery": "timeline-event-only-unestablished",
+      "edition": 14,
+      "author": "Priestly",
+      "knownStatusAtReveal": "deceased",
+      "dependencies": [
+        "F8-CBK-RPL-005"
+      ],
+      "sources": [
+        {
+          "id": "src-wiki-priestly",
+          "title": "Priestly | Dungeon Crawler Carl Wiki",
+          "url": "https://dungeon-crawler-carl.fandom.com/wiki/Priestly",
+          "confidence": "corroborated"
+        },
+        {
+          "id": "src-patreon-ch251-252",
+          "title": "Patreon Archive Mirror (Patreon Serial Ch. 251–252 Excerpt)",
+          "url": "https://kemono.cr/patreon/user/5429305/post/81731843",
+          "confidence": "candidate"
+        }
+      ]
+    },
+    {
+      "id": "F8-CBK-DOS-004",
+      "floor": 8,
+      "book": 6,
+      "concept": "cookbook-author-dossier",
+      "subject": "Tipid and Rosetta OIPAN recruitment",
+      "summary": "The Book 6 Epilogue reveals to readers that Dr. Hu (Porthus) recruits Tipid (4th Edition) and Rosetta (9th Edition) to bring 50,000 former crawlers to Floor 9.",
+      "prose": "Reader-only Epilogue reveal showing Dr. Hu recruiting Tipid and Rosetta for Faction Wars while Tipid prepares to bring 50,000 former crawlers onto Floor 9; Carl does not meet them until Floor 9.",
+      "delivery": "non-carl-recipient",
+      "edition": 4,
+      "author": "Tipid",
+      "knownStatusAtReveal": "alive-former-crawler",
+      "dependencies": [],
+      "sources": [
+        {
+          "id": "src-wiki-tipid",
+          "title": "Tipid | Dungeon Crawler Carl Wiki",
+          "url": "https://dungeon-crawler-carl.fandom.com/wiki/Tipid",
+          "confidence": "corroborated"
+        },
+        {
+          "id": "src-wiki-porthus",
+          "title": "Porthus | Dungeon Crawler Carl Wiki",
+          "url": "https://dungeon-crawler-carl.fandom.com/wiki/Porthus",
+          "confidence": "corroborated"
+        }
+      ]
+    },
+    {
+      "id": "F9-CBK-UNL-001",
+      "floor": 9,
+      "book": 7,
+      "chapter": 75,
+      "concept": "cookbook-unlock",
+      "subject": "Stayfast Ink gift and fading-ink vulnerability",
+      "summary": "Milk reveals her 6th Edition ink-fading vulnerability and gifts Carl 825 ml of Stayfast Ink and an Adept's Fountain Pen in Book 7: Chapter 75.",
+      "prose": "Milk explains that switching inks partway through her 6th Edition caused subsequent entries to fade permanently (explaining missing toraline recipes), gifts Carl 825 ml of Stayfast Ink and an Adept's Fountain Pen, and reminds him that writing in the Book of Voodoo broadcasts to all owners.",
+      "delivery": "timeline-event-only-unestablished",
+      "scratchpadState": "unchanged",
+      "dependencies": [],
+      "sources": [
+        {
+          "id": "src-wiki-milk",
+          "title": "Milk | Dungeon Crawler Carl Wiki",
+          "url": "https://dungeon-crawler-carl.fandom.com/wiki/Milk",
+          "confidence": "corroborated"
+        },
+        {
+          "id": "src-wiki-chat",
+          "title": "Chat | Dungeon Crawler Carl Wiki",
+          "url": "https://dungeon-crawler-carl.fandom.com/wiki/Chat",
+          "confidence": "corroborated"
+        }
+      ]
+    },
+    {
+      "id": "F9-CBK-ENT-001",
+      "floor": 9,
+      "book": 7,
+      "chapter": 23,
+      "concept": "cookbook-entry",
+      "subject": "General Notes Confusion warfare maxim",
+      "summary": "Carl reads Ossie's 18th Edition General Notes maxim on creating confusion in Book 7: Chapter 23.",
+      "prose": "States that to create fright amongst an otherwise stalwart enemy, confusion is always the key.",
+      "delivery": "timeline-event-only-unestablished",
+      "edition": 18,
+      "author": "Ossie",
+      "category": "tactical-warning",
+      "revealOrder": 1,
+      "linkedOutcome": "Informs Princess Posse battlefield disruption tactics in Faction Wars",
+      "dependencies": [],
+      "sources": [
+        {
+          "id": "src-wiki-ossie",
+          "title": "Ossie | Dungeon Crawler Carl Wiki",
+          "url": "https://dungeon-crawler-carl.fandom.com/wiki/Ossie",
+          "confidence": "corroborated"
+        }
+      ]
+    },
+    {
+      "id": "F9-CBK-ENT-002",
+      "floor": 9,
+      "book": 7,
+      "chapter": 47,
+      "concept": "cookbook-entry",
+      "subject": "Missing toraline search",
+      "summary": "Carl rereads Milk's 6th Edition entries three times searching for toraline guidance in Book 7: Chapter 47.",
+      "prose": "Finds no toraline instructions in Milk's surviving entries, later explained by her faded ink.",
+      "delivery": "timeline-event-only-unestablished",
+      "edition": 6,
+      "author": "Milk",
+      "category": "recipe",
+      "revealOrder": 2,
+      "linkedOutcome": "Leaves toraline mechanics unsolved until Milk's live Ch. 74 ink tips",
+      "dependencies": [],
+      "sources": [
+        {
+          "id": "src-wiki-milk",
+          "title": "Milk | Dungeon Crawler Carl Wiki",
+          "url": "https://dungeon-crawler-carl.fandom.com/wiki/Milk",
+          "confidence": "corroborated"
+        }
+      ]
+    },
+    {
+      "id": "F9-CBK-ENT-003",
+      "floor": 9,
+      "book": 7,
+      "concept": "cookbook-entry",
+      "subject": "Protection Spells and Invulnerability",
+      "summary": "Carl reads Allister's 13th Edition entry on Protection Spells & Invulnerability on Floor 9.",
+      "prose": "Classifies dungeon protection mechanics, opening with \"There are several types of protection...\".",
+      "delivery": "timeline-event-only-unestablished",
+      "edition": 13,
+      "author": "Allister",
+      "category": "lore",
+      "revealOrder": 3,
+      "linkedOutcome": "Guides Faction Wars combat against shielded targets",
+      "dependencies": [],
+      "sources": [
+        {
+          "id": "src-wiki-allister",
+          "title": "Allister | Dungeon Crawler Carl Wiki",
+          "url": "https://dungeon-crawler-carl.fandom.com/wiki/Allister",
+          "confidence": "corroborated"
+        }
+      ]
+    },
+    {
+      "id": "F9-CBK-ENT-004",
+      "floor": 9,
+      "book": 7,
+      "concept": "cookbook-entry",
+      "subject": "Priestly Inevitable Ruin entries",
+      "summary": "Carl reads Priestly's 14th Edition General and Final Entries containing \"This Inevitable Ruin\" on Floor 9.",
+      "prose": "General Entry reflects on facing one's greatest fears and desires in battle (\"This Inevitable Ruin\") and Final Entry captures Priestly's fractured descent.",
+      "delivery": "timeline-event-only-unestablished",
+      "edition": 14,
+      "author": "Priestly",
+      "category": "farewell",
+      "revealOrder": 4,
+      "linkedOutcome": "Frames the devastation of Larracos during Faction Wars",
+      "dependencies": [],
+      "sources": [
+        {
+          "id": "src-wiki-priestly",
+          "title": "Priestly | Dungeon Crawler Carl Wiki",
+          "url": "https://dungeon-crawler-carl.fandom.com/wiki/Priestly",
+          "confidence": "corroborated"
+        }
+      ]
+    },
+    {
+      "id": "F9-CBK-ENT-005",
+      "floor": 9,
+      "book": 7,
+      "concept": "cookbook-entry",
+      "subject": "Justice Light shopkeeper guilt follow-up",
+      "summary": "Carl reads Justice Light's 8th Edition follow-up calling the shopkeeper killing abhorrent on Floor 9.",
+      "prose": "Calls the 6th-floor shopkeeper killing abhorrent and notes it was the only NPC he ever killed in anger.",
+      "delivery": "timeline-event-only-unestablished",
+      "edition": 8,
+      "author": "Justice Light",
+      "category": "personal-note",
+      "revealOrder": 5,
+      "linkedOutcome": "Contextualizes Justice Light's trauma during Faction Wars",
+      "dependencies": [],
+      "sources": [
+        {
+          "id": "src-wiki-justice-light",
+          "title": "Justice Light | Dungeon Crawler Carl Wiki",
+          "url": "https://dungeon-crawler-carl.fandom.com/wiki/Justice_Light",
+          "confidence": "corroborated"
+        }
+      ]
+    },
+    {
+      "id": "F9-CBK-RPL-001",
+      "floor": 9,
+      "book": 7,
+      "concept": "cookbook-reply",
+      "subject": "Flechette trap praise and Ikicha proverb quote",
+      "summary": "Carl reads Drakea's 22nd Edition reply absolving Justice Light, expanding on his seeking flechette trap, and quoting Ikicha on Floor 9.",
+      "prose": "Credits Justice Light's traps for saving his life, notes a major trap built from his seeking flechette design, absolves his guilt, and quotes Ikicha's Yenk proverb.",
+      "delivery": "timeline-event-only-unestablished",
+      "edition": 22,
+      "author": "Drakea",
+      "revealOrder": 6,
+      "inReplyToAuthor": "Justice Light",
+      "inReplyToEdition": 8,
+      "replyRelation": "expands-on",
+      "dependencies": [
+        "F9-CBK-ENT-005"
+      ],
+      "sources": [
+        {
+          "id": "src-wiki-drakea",
+          "title": "Drakea | Dungeon Crawler Carl Wiki",
+          "url": "https://dungeon-crawler-carl.fandom.com/wiki/Drakea",
+          "confidence": "corroborated"
+        },
+        {
+          "id": "src-wiki-justice-light",
+          "title": "Justice Light | Dungeon Crawler Carl Wiki",
+          "url": "https://dungeon-crawler-carl.fandom.com/wiki/Justice_Light",
+          "confidence": "corroborated"
+        }
+      ]
+    },
+    {
+      "id": "F9-CBK-ENT-006",
+      "floor": 9,
+      "book": 7,
+      "concept": "cookbook-entry",
+      "subject": "On the System AI instability",
+      "summary": "Carl reads Herot's 16th Edition and Drakea's 22nd Edition observations On the System AI on Floor 9.",
+      "prose": "Herot observes an unstable AI grows both less and weirdly more predictable, and Drakea reports that on Floor 10 mobs appear to embrace death while the AI's voice turns stranger.",
+      "delivery": "timeline-event-only-unestablished",
+      "edition": 22,
+      "author": "Drakea",
+      "category": "lore",
+      "revealOrder": 7,
+      "linkedOutcome": "Illuminates escalating System AI instability on Floor 9",
+      "dependencies": [],
+      "sources": [
+        {
+          "id": "src-wiki-drakea",
+          "title": "Drakea | Dungeon Crawler Carl Wiki",
+          "url": "https://dungeon-crawler-carl.fandom.com/wiki/Drakea",
+          "confidence": "corroborated"
+        },
+        {
+          "id": "src-wiki-herot",
+          "title": "Herot | Dungeon Crawler Carl Wiki",
+          "url": "https://dungeon-crawler-carl.fandom.com/wiki/Herot",
+          "confidence": "corroborated"
+        }
+      ]
+    },
+    {
+      "id": "F9-CBK-ENT-007",
+      "floor": 9,
+      "book": 7,
+      "concept": "cookbook-entry",
+      "subject": "Rosetta Faction Wars and personal notes",
+      "summary": "Carl reads Rosetta Thagra's 9th Edition notes on mercenaries, fairies, stairwells, Faction Wars, and personal entries on Floor 9.",
+      "prose": "Covers On Mercenaries, On Fairies and Sprites, On Stairwells and Faction Wars, and Personal Entries questioning how outsiders can dehumanize crawlers.",
+      "delivery": "timeline-event-only-unestablished",
+      "edition": 9,
+      "author": "Rosetta Thagra",
+      "category": "lore",
+      "revealOrder": 8,
+      "linkedOutcome": "Complements Rosetta's live command of Operation: Ruin",
+      "dependencies": [],
+      "sources": [
+        {
+          "id": "src-wiki-rosetta-thagra",
+          "title": "Rosetta Thagra | Dungeon Crawler Carl Wiki",
+          "url": "https://dungeon-crawler-carl.fandom.com/wiki/Rosetta_Thagra",
+          "confidence": "corroborated"
+        }
+      ]
+    },
+    {
+      "id": "F9-CBK-CRL-001",
+      "floor": 9,
+      "book": 7,
+      "concept": "cookbook-carl-entry",
+      "subject": "Bijou deity worship detection and Naga escape trick",
+      "summary": "Carl records Bijou deity-worship detection mechanics and Rosetta's Naga escape theory in the 25th Edition on Floor 9.",
+      "prose": "Documents how a non-corporeal Bijou fairy drags a tendril of light from a god through the floor's strongest temple to a new worshiper over two minutes, and records using Edgar's level-15 Sense Movement skill to test Rosetta's theory.",
+      "delivery": "personal-message-127",
+      "edition": 25,
+      "author": "Carl",
+      "inReplyToAuthor": "Rosetta Thagra",
+      "surface": "cookbook-25th-edition",
+      "dependencies": [],
+      "sources": [
+        {
+          "id": "src-wiki-carl-cookbook-entries",
+          "title": "Carl/Cookbook Entries | Dungeon Crawler Carl Wiki",
+          "url": "https://dungeon-crawler-carl.fandom.com/wiki/Carl/Cookbook_Entries",
+          "confidence": "corroborated"
+        }
+      ]
+    },
+    {
+      "id": "F9-CBK-CRL-002",
+      "floor": 9,
+      "book": 7,
+      "chapter": 55,
+      "concept": "cookbook-carl-entry",
+      "subject": "Operation: Ruin overview",
+      "summary": "Carl records the Operation: Ruin blueprint in the 25th Edition in Book 7: Chapter 55.",
+      "prose": "Records the four simultaneous multi-pronged offensives designed to finish in under seven hours, culminating in Donut's \"Coup De War Crime.\"",
+      "delivery": "personal-message-127",
+      "edition": 25,
+      "author": "Carl",
+      "surface": "cookbook-25th-edition",
+      "dependencies": [],
+      "sources": [
+        {
+          "id": "src-wiki-carl-cookbook-entries",
+          "title": "Carl/Cookbook Entries | Dungeon Crawler Carl Wiki",
+          "url": "https://dungeon-crawler-carl.fandom.com/wiki/Carl/Cookbook_Entries",
+          "confidence": "corroborated"
+        }
+      ]
+    },
+    {
+      "id": "F9-CBK-CRL-003",
+      "floor": 9,
+      "book": 7,
+      "concept": "cookbook-carl-entry",
+      "subject": "Naga strike dedication to Drakea",
+      "summary": "Carl adds a 25th Edition dedication to Drakea after a successful strike against the Nagas on Floor 9.",
+      "prose": "Addresses Drakea directly after striking the Nagas, hoping he would be proud.",
+      "delivery": "personal-message-127",
+      "edition": 25,
+      "author": "Carl",
+      "inReplyToAuthor": "Drakea",
+      "surface": "cookbook-25th-edition",
+      "dependencies": [],
+      "sources": [
+        {
+          "id": "src-wiki-drakea",
+          "title": "Drakea | Dungeon Crawler Carl Wiki",
+          "url": "https://dungeon-crawler-carl.fandom.com/wiki/Drakea",
+          "confidence": "corroborated"
+        }
+      ]
+    },
+    {
+      "id": "F9-CBK-CRL-004",
+      "floor": 9,
+      "book": 7,
+      "concept": "cookbook-carl-entry",
+      "subject": "Live former-author dungeon lore compilations",
+      "summary": "Carl compiles dungeon mechanics shared live by Rosetta, Tipid, and Justice Light into the 25th Edition on Floor 9.",
+      "prose": "Records dungeon mechanics and access methods shared directly by Rosetta, Tipid, and Justice Light.",
+      "delivery": "personal-message-127",
+      "edition": 25,
+      "author": "Carl",
+      "inReplyToAuthor": "Justice Light",
+      "surface": "cookbook-25th-edition",
+      "dependencies": [],
+      "sources": [
+        {
+          "id": "src-wiki-carl-cookbook-entries",
+          "title": "Carl/Cookbook Entries | Dungeon Crawler Carl Wiki",
+          "url": "https://dungeon-crawler-carl.fandom.com/wiki/Carl/Cookbook_Entries",
+          "confidence": "corroborated"
+        },
+        {
+          "id": "src-wiki-justice-light",
+          "title": "Justice Light | Dungeon Crawler Carl Wiki",
+          "url": "https://dungeon-crawler-carl.fandom.com/wiki/Justice_Light",
+          "confidence": "corroborated"
+        }
+      ]
+    },
+    {
+      "id": "F9-CBK-DOS-001",
+      "floor": 9,
+      "book": 7,
+      "concept": "cookbook-author-dossier",
+      "subject": "Rosetta Thagra reunion and biography",
+      "summary": "Carl meets Rosetta Thagra (9th Edition) in person on Floor 9 as Princess Posse Colonel and Theater Commander of Operation: Ruin.",
+      "prose": "Former journalist who reached level 91 and exited Floor 11; Porthus funded her documentary The Other Side of the Glass; aids Glory Bound treatment and beheads King Rust via a Semeru tunnel to fund OIPAN's escape plan.",
+      "delivery": "timeline-event-only-unestablished",
+      "edition": 9,
+      "author": "Rosetta Thagra",
+      "knownStatusAtReveal": "reunited",
+      "dependencies": [],
+      "sources": [
+        {
+          "id": "src-wiki-rosetta-thagra",
+          "title": "Rosetta Thagra | Dungeon Crawler Carl Wiki",
+          "url": "https://dungeon-crawler-carl.fandom.com/wiki/Rosetta_Thagra",
+          "confidence": "corroborated"
+        }
+      ]
+    },
+    {
+      "id": "F9-CBK-DOS-002",
+      "floor": 9,
+      "book": 7,
+      "concept": "cookbook-author-dossier",
+      "subject": "Tipid reunion and biography",
+      "summary": "Carl meets Tipid (4th Edition) in person on Floor 9 as a Princess Posse Colonel.",
+      "prose": "Crest former Poisoner (level 96 original crawl, level 60 Liquid Dervish in Faction Wars) who worked in waste management after release before Porthus recruited him into OIPAN.",
+      "delivery": "timeline-event-only-unestablished",
+      "edition": 4,
+      "author": "Tipid",
+      "knownStatusAtReveal": "reunited",
+      "dependencies": [],
+      "sources": [
+        {
+          "id": "src-wiki-tipid",
+          "title": "Tipid | Dungeon Crawler Carl Wiki",
+          "url": "https://dungeon-crawler-carl.fandom.com/wiki/Tipid",
+          "confidence": "corroborated"
+        }
+      ]
+    },
+    {
+      "id": "F9-CBK-DOS-003",
+      "floor": 9,
+      "book": 7,
+      "concept": "cookbook-author-dossier",
+      "subject": "Porthus identity and off-floor status",
+      "summary": "Tipid confirms to Carl on Floor 9 that Doctor Hu is Dr. Porthus Hu (2nd Edition), who did not enter Floor 9.",
+      "prose": "Tipid confirms Doctor Hu is Dr. Porthus Hu, OIPAN founder who conceived recalling former crawlers, entered Floor 10 with 20 party members, and did not enter Floor 9 after OIPAN scattered; the Cookbook item wiki contradicts this by claiming Carl met Porthus in person on Floor 9.",
+      "delivery": "timeline-event-only-unestablished",
+      "edition": 2,
+      "author": "Porthus",
+      "knownStatusAtReveal": "alive-former-crawler",
+      "dependencies": [],
+      "sources": [
+        {
+          "id": "src-wiki-porthus",
+          "title": "Porthus | Dungeon Crawler Carl Wiki",
+          "url": "https://dungeon-crawler-carl.fandom.com/wiki/Porthus",
+          "confidence": "disputed"
+        },
+        {
+          "id": "src-wiki-cookbook-item",
+          "title": "Dungeon Anarchist's Cookbook (Item) | Dungeon Crawler Carl Wiki",
+          "url": "https://dungeon-crawler-carl.fandom.com/wiki/Dungeon_Anarchist%27s_Cookbook_(Item)",
+          "confidence": "disputed"
+        }
+      ]
+    },
+    {
+      "id": "F9-CBK-DOS-004",
+      "floor": 9,
+      "book": 7,
+      "concept": "cookbook-author-dossier",
+      "subject": "Justice Light reunion and biography",
+      "summary": "Carl meets Justice Light (8th Edition) in person on Floor 9 as a one-winged Skyfowl Origamist.",
+      "prose": "Stocky, horned-tufted, one-winged Skyfowl Origamist (originally level 86 Trap Master, exited Floor 11) who served hundreds of indentured cycles running a trap shop and lost his wing to an admin beam refusing to slaughter ice elf servants; community discussion reports him deceased by Floor 9's end.",
+      "delivery": "timeline-event-only-unestablished",
+      "edition": 8,
+      "author": "Justice Light",
+      "knownStatusAtReveal": "reunited",
+      "dependencies": [],
+      "sources": [
+        {
+          "id": "src-wiki-justice-light",
+          "title": "Justice Light | Dungeon Crawler Carl Wiki",
+          "url": "https://dungeon-crawler-carl.fandom.com/wiki/Justice_Light",
+          "confidence": "corroborated"
+        },
+        {
+          "id": "src-reddit-cookbook-status",
+          "title": "Cookbook authors identity and status | r/DungeonCrawlerCarl",
+          "url": "https://www.reddit.com/r/DungeonCrawlerCarl/comments/1cz59kc/cookbook_authors_identity_and_status/",
+          "confidence": "candidate"
+        }
+      ]
+    },
+    {
+      "id": "F9-CBK-DOS-005",
+      "floor": 9,
+      "book": 7,
+      "chapter": 55,
+      "concept": "cookbook-author-dossier",
+      "subject": "Milk reunion, species, and freedom",
+      "summary": "Carl reunites with Milk (6th Edition) in Book 7: Chapter 55 and helps fulfill her 333-use guild contract in Chapter 85.",
+      "prose": "Level 73 Xenopus (born Vesper) Cartographer bound by a Floor 10 deal to run the Calligrapher's/MapMaking Guild until used 333 times; boosts Donut's tattoo (Ch. 75), teaches deal-taking crawlers to paint skills/spells for Carl's Book of Voodoo, and fulfills her contract in Ch. 85.",
+      "delivery": "timeline-event-only-unestablished",
+      "edition": 6,
+      "author": "Milk",
+      "knownStatusAtReveal": "reunited",
+      "dependencies": [],
+      "sources": [
+        {
+          "id": "src-wiki-milk",
+          "title": "Milk | Dungeon Crawler Carl Wiki",
+          "url": "https://dungeon-crawler-carl.fandom.com/wiki/Milk",
+          "confidence": "corroborated"
+        }
+      ]
+    },
+    {
+      "id": "F9-CBK-DOS-006",
+      "floor": 9,
+      "book": 7,
+      "concept": "cookbook-author-dossier",
+      "subject": "Herot survival and active status",
+      "summary": "The System AI confirms Herot (16th Edition) is alive and active among its Big Six dungeon contenders on Floor 9.",
+      "prose": "The System AI counts \"that Herot guy\" among the former crawlers in the first of its Big Six groups vying for dungeon control.",
+      "delivery": "delivered-hud-notice",
+      "edition": 16,
+      "author": "Herot",
+      "knownStatusAtReveal": "alive-former-crawler",
+      "dependencies": [],
+      "sources": [
+        {
+          "id": "src-wiki-herot",
+          "title": "Herot | Dungeon Crawler Carl Wiki",
+          "url": "https://dungeon-crawler-carl.fandom.com/wiki/Herot",
+          "confidence": "corroborated"
+        }
+      ]
+    },
+    {
+      "id": "F9-CBK-DOS-007",
+      "floor": 9,
+      "book": 7,
+      "concept": "cookbook-author-dossier",
+      "subject": "Dante identity and erasure",
+      "summary": "Book 7 Chapter \"Dante\" reveals to readers that Dante (3rd Edition) was a Crocodilian who wrote zero entries and was erased by an admin beam.",
+      "prose": "Reader-only interlude revealing Dante wrote zero Cookbook entries, transferred to the trap master guild to stay near Justice Light, and was erased by an administrative sky beam after twice refusing orders to kill ice elf servants.",
+      "delivery": "non-carl-recipient",
+      "edition": 3,
+      "author": "Dante",
+      "knownStatusAtReveal": "deceased",
+      "dependencies": [],
+      "sources": [
+        {
+          "id": "src-wiki-dante",
+          "title": "Dante | Dungeon Crawler Carl Wiki",
+          "url": "https://dungeon-crawler-carl.fandom.com/wiki/Dante",
+          "confidence": "corroborated"
+        },
+        {
+          "id": "src-wiki-book-7-summaries",
+          "title": "Book 7 Chapter Summaries | Dungeon Crawler Carl Wiki",
+          "url": "https://dungeon-crawler-carl.fandom.com/wiki/Book_7_Chapter_Summaries",
+          "confidence": "corroborated"
+        }
+      ]
+    },
+    {
+      "id": "F9-CBK-DOS-008",
+      "floor": 9,
+      "book": 7,
+      "concept": "cookbook-author-dossier",
+      "subject": "Volteeg origin, prayer cast form, and Faction Wars death",
+      "summary": "Book 7 Chapter \"Volteeg\" reveals to readers that Volteeg (7th Edition) was a Sturnus-born Gargoyle who returned for Faction Wars and died.",
+      "prose": "Reader-only interlude revealing Volteeg was born a Sturnus pet bird, chose Gargoyle, received the Cookbook as a prayer cast projection, survived his crawl, returned for Faction Wars via Rosetta and Porthus, and died striking enemy leadership.",
+      "delivery": "non-carl-recipient",
+      "edition": 7,
+      "author": "Volteeg",
+      "knownStatusAtReveal": "deceased",
+      "dependencies": [],
+      "sources": [
+        {
+          "id": "src-wiki-volteeg",
+          "title": "Volteeg | Dungeon Crawler Carl Wiki",
+          "url": "https://dungeon-crawler-carl.fandom.com/wiki/Volteeg",
+          "confidence": "corroborated"
+        },
+        {
+          "id": "src-wiki-rosetta-thagra",
+          "title": "Rosetta Thagra | Dungeon Crawler Carl Wiki",
+          "url": "https://dungeon-crawler-carl.fandom.com/wiki/Rosetta_Thagra",
+          "confidence": "corroborated"
+        }
+      ]
+    },
+    {
+      "id": "F9-CBK-DOS-009",
+      "floor": 9,
+      "book": 7,
+      "concept": "cookbook-author-dossier",
+      "subject": "York alive as OIPAN operative",
+      "summary": "Book 7 Chapter \"Rosetta\" and the Epilogue reveal to readers that York (10th Edition) is a level 71 Tenodera allied with OIPAN.",
+      "prose": "Reader-only reveal showing York as a level 71 Tenodera allied with OIPAN who destroys an orc yacht under Porthus's bargain with Baroness Victory and appears in the Book 7 Epilogue.",
+      "delivery": "non-carl-recipient",
+      "edition": 10,
+      "author": "York",
+      "knownStatusAtReveal": "alive-former-crawler",
+      "dependencies": [],
+      "sources": [
+        {
+          "id": "src-wiki-york",
+          "title": "York | Dungeon Crawler Carl Wiki",
+          "url": "https://dungeon-crawler-carl.fandom.com/wiki/York",
+          "confidence": "corroborated"
+        },
+        {
+          "id": "src-wiki-rosetta-thagra",
+          "title": "Rosetta Thagra | Dungeon Crawler Carl Wiki",
+          "url": "https://dungeon-crawler-carl.fandom.com/wiki/Rosetta_Thagra",
+          "confidence": "corroborated"
+        }
+      ]
+    },
+    {
+      "id": "F9-CBK-DOS-010",
+      "floor": 9,
+      "book": 7,
+      "concept": "cookbook-author-dossier",
+      "subject": "Everly arthropod confirmation",
+      "summary": "A Book 7 flashback confirms to readers Everly's (5th Edition) arthropod physical nature.",
+      "prose": "Flashback confirms Everly's arthropod physical nature previously foreshadowed by \"chitin\" in Book 5.",
+      "delivery": "non-carl-recipient",
+      "edition": 5,
+      "author": "Everly",
+      "knownStatusAtReveal": "deceased",
+      "dependencies": [],
+      "sources": [
+        {
+          "id": "src-wiki-everly",
+          "title": "Everly | Dungeon Crawler Carl Wiki",
+          "url": "https://dungeon-crawler-carl.fandom.com/wiki/Everly",
+          "confidence": "corroborated"
+        }
+      ]
+    }
+  ]
+}

@@ -9,6 +9,7 @@ export type CanonCapability =
   | "crawler"
   | "inventory"
   | "workshop"
+  | "cookbook"
   | "skills"
   | "magic"
   | "quests"
@@ -49,6 +50,10 @@ export function isWorkshopUnlockEvent(
   return false;
 }
 
+export function isCookbookUnlockEvent(event: Pick<CrawlerEvent, "id">): boolean {
+  return event.id === "evt-f4-cookbook-acquired";
+}
+
 export function isMapUnlockEvent(event: Pick<CrawlerEvent, "id">): boolean {
   return event.id === "evt-f1-entered";
 }
@@ -62,6 +67,9 @@ export function evaluateCanonCapabilities(
     inventory: true,
     workshop: events.some(
       (event) => event.sequence <= sequence && isWorkshopUnlockEvent(event),
+    ),
+    cookbook: events.some(
+      (event) => event.sequence <= sequence && isCookbookUnlockEvent(event),
     ),
     skills: true,
     magic: state.spells.length > 0,
@@ -145,6 +153,8 @@ export function findCapabilityUnlockBoundary(
     switch (capability) {
       case "workshop":
         return (event) => isWorkshopUnlockEvent(event as Pick<CrawlerEvent, "id" | "type"> & { crafting?: { workstation?: string } });
+      case "cookbook":
+        return (event) => isCookbookUnlockEvent(event);
       case "map":
         return (event) => isMapUnlockEvent(event);
       case "magic":
