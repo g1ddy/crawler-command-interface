@@ -109,7 +109,7 @@ test("SKILLS matches standardized Carl-default Library + Inspector layout withou
 
   // Carl-default tab order: CARL | DONUT | ALL
   const filterButtons = skillsRegion.getByRole("group", { name: "Filter skills by owner" }).getByRole("button");
-  await expect(filterButtons).toHaveText(["CARL (9)", "DONUT (7)", "ALL (16)"]);
+  await expect(filterButtons).toHaveText(["CARL (10)", "DONUT (7)", "ALL (17)"]);
   await expect(filterButtons.nth(0)).toHaveAttribute("aria-pressed", "true");
   await expect(skillsRegion).toContainText("Find Trap");
   await expect(skillsRegion).toContainText("Explosives Handling");

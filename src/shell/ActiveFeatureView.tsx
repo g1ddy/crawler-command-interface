@@ -77,8 +77,8 @@ export function ActiveFeatureView({ view, state, observations, projectedNotifica
     [projectedNotifications, sequence],
   );
   const workshop = useMemo(
-    () => deriveWorkshopPresentation({ events, inventory: state.inventory, sequence }),
-    [events, state.inventory, sequence],
+    () => deriveWorkshopPresentation({ events, inventory: state.inventory, skills: state.skills, sequence }),
+    [events, state.inventory, state.skills, sequence],
   );
 
   if (isLocked && onSelectView) {

@@ -52,33 +52,54 @@ test("deriveWorkshopPresentation upgrades Sapper's Table across replay and filte
   const lvl4Evt = compiledTimeline.events.find((e) => e.id === "evt-f5-crafting-sappers-table-lvl4");
   const finalSeq = compiledTimeline.events[compiledTimeline.events.length - 1].sequence;
 
+  const placedState = projectState(compiledTimeline, placedEvt.sequence);
   const atPlaced = deriveWorkshopPresentation({
     events: compiledTimeline.events,
-    inventory: projectState(compiledTimeline, placedEvt.sequence).inventory,
+    inventory: placedState.inventory,
+    skills: placedState.skills,
     sequence: placedEvt.sequence,
   });
   assert.equal(atPlaced.stations[0].levelLabel, "LVL 1 · PLACED");
+  assert.ok(atPlaced.stations[0].capabilities?.includes("Proximity Triggers"));
+  assert.ok(!atPlaced.stations[0].capabilities?.includes("Summoning Traps"));
 
+  const lvl3State = projectState(compiledTimeline, lvl3Evt.sequence);
   const atLvl3 = deriveWorkshopPresentation({
     events: compiledTimeline.events,
-    inventory: projectState(compiledTimeline, lvl3Evt.sequence).inventory,
+    inventory: lvl3State.inventory,
+    skills: lvl3State.skills,
     sequence: lvl3Evt.sequence,
   });
   assert.equal(atLvl3.stations[0].levelLabel, "LVL 3 · INFUSION UNLOCKED");
+  assert.ok(atLvl3.stations[0].capabilities?.includes("Potion-to-bomb Infusion"));
 
+  const lvl4State = projectState(compiledTimeline, lvl4Evt.sequence);
   const atLvl4 = deriveWorkshopPresentation({
     events: compiledTimeline.events,
-    inventory: projectState(compiledTimeline, lvl4Evt.sequence).inventory,
+    inventory: lvl4State.inventory,
+    skills: lvl4State.skills,
     sequence: lvl4Evt.sequence,
   });
   assert.equal(atLvl4.stations[0].levelLabel, "LVL 4");
+  assert.ok(atLvl4.stations[0].capabilities?.includes("Surefire guided & trap options"));
 
+  const finalState = projectState(compiledTimeline, finalSeq);
   const atFinal = deriveWorkshopPresentation({
     events: compiledTimeline.events,
-    inventory: projectState(compiledTimeline, finalSeq).inventory,
+    inventory: finalState.inventory,
+    skills: finalState.skills,
     sequence: finalSeq,
   });
   assert.equal(atFinal.stations[0].levelLabel, "LVL 5 · ADVANCED BOMBER'S STUDIO");
+  assert.ok(atFinal.stations[0].capabilities?.includes("Summoning Traps"));
+
+  const skillNames = atFinal.skills.map((s) => s.name);
+  assert.ok(skillNames.includes("Trap Engineer"));
+  assert.ok(skillNames.includes("Find Trap"));
+  assert.ok(skillNames.includes("Backfire"));
+  assert.ok(skillNames.includes("Explosives Handling"));
+  assert.equal(atFinal.skills.find((s) => s.name === "Trap Engineer")?.roleTag, "TRAP");
+
   assert.equal(atFinal.counts.all, 11);
   assert.equal(atFinal.counts["field-crafted"], 2);
   assert.equal(atFinal.counts["sappers-table"], 7);
