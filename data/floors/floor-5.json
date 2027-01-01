@@ -2766,6 +2766,29 @@
       "order": 47
     },
     {
+      "id": "evt-f5-carl-level-44",
+      "type": "LevelChanged",
+      "position": {
+        "floor": 5,
+        "book": 4
+      },
+      "summary": "Carl reaches Level 44 by the Floor 5 Mid-Floor Official Top-10 Leaderboard (#2).",
+      "level": 44,
+      "previousLevel": 41,
+      "reason": "Floor 5 Mid-Floor Official Top-10 Leaderboard progression (F5-LVL-001).",
+      "evidence": [
+        {
+          "sourceId": "src-fandom-leaderboard-f5",
+          "locator": {
+            "book": 4,
+            "section": "Floor 5 Mid-Floor Leaderboard"
+          },
+          "confidence": "corroborated"
+        }
+      ],
+      "order": 48
+    },
+    {
       "id": "evt-f5-leaderboard-midfloor",
       "type": "LeaderboardPublished",
       "status": "official",
@@ -2848,30 +2871,6 @@
           "locator": {
             "book": 4
           }
-        }
-      ],
-      "order": 48
-    },
-    {
-      "id": "evt-f5-carl-level-44",
-      "type": "LevelChanged",
-      "position": {
-        "floor": 5,
-        "book": 4
-      },
-      "summary": "Carl reaches Level 44 by the Floor 5 Mid-Floor Official Top-10 Leaderboard (#2).",
-      "causationId": "evt-f5-leaderboard-midfloor",
-      "level": 44,
-      "previousLevel": 41,
-      "reason": "Floor 5 Mid-Floor Official Top-10 Leaderboard progression (F5-LVL-001).",
-      "evidence": [
-        {
-          "sourceId": "src-fandom-leaderboard-f5",
-          "locator": {
-            "book": 4,
-            "section": "Floor 5 Mid-Floor Leaderboard"
-          },
-          "confidence": "corroborated"
         }
       ],
       "order": 49

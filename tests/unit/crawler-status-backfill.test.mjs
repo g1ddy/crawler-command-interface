@@ -37,10 +37,15 @@ test("compiled timeline includes Floor 4–6 crawler status backfill (Ring unequ
 
   const lvl41 = timeline.events.find((e) => e.id === "evt-f4-carl-level-41");
   const lvl44 = timeline.events.find((e) => e.id === "evt-f5-carl-level-44");
+  const midFloorLb = timeline.events.find((e) => e.id === "evt-f5-leaderboard-midfloor");
   const lvl47 = timeline.events.find((e) => e.id === "evt-f5-carl-level-47");
-  assert.ok(lvl41 && lvl44 && lvl47);
+  assert.ok(lvl41 && lvl44 && midFloorLb && lvl47);
   assert.equal(lvl44.level, 44);
-  assert.ok(lvl41.sequence < lvl44.sequence && lvl44.sequence < lvl47.sequence);
+  assert.ok(
+    lvl41.sequence < lvl44.sequence &&
+      lvl44.sequence < midFloorLb.sequence &&
+      midFloorLb.sequence < lvl47.sequence,
+  );
 
   const str100Evt = timeline.events.find((e) => e.id === "evt-f6-carl-str-100");
   assert.ok(str100Evt);
