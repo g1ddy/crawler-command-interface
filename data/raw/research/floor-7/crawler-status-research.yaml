@@ -1,0 +1,87 @@
+schemaVersion: crawler-research/v1
+storyId: dcc
+floor: 7
+sources:
+  - id: src-02
+    kind: wiki
+    trust: corroborating
+    title: "Donut | Dungeon Crawler Carl Wiki"
+    url: https://dungeon-crawler-carl.fandom.com/wiki/Donut
+  - id: src-05
+    kind: wiki
+    trust: corroborating
+    title: "Mordecai | Dungeon Crawler Carl Wiki"
+    url: https://dungeon-crawler-carl.fandom.com/wiki/Mordecai
+  - id: src-07
+    kind: wiki
+    trust: corroborating
+    title: "Prepotente | Dungeon Crawler Carl Wiki"
+    url: https://dungeon-crawler-carl.fandom.com/wiki/Prepotente
+  - id: src-08
+    kind: wiki
+    trust: corroborating
+    title: "Royal Court of Princess Donut | Dungeon Crawler Carl Wiki"
+    url: https://dungeon-crawler-carl.fandom.com/wiki/Royal_Court_of_Princess_Donut
+  - id: src-10
+    kind: wiki
+    trust: corroborating
+    title: "Leaderboard | Dungeon Crawler Carl Wiki"
+    url: https://dungeon-crawler-carl.fandom.com/wiki/Leaderboard
+claims:
+  - id: F7-IDN-001
+    domain: crawler
+    kind: event
+    claim:
+      summary: "Princess Donut hastily selects Viper Queen as her Floor 7 specialty."
+      detail: "concept: identity-progression | subject: Princess Donut Viper Queen Specialty | owner: donut | triggeredBy: class-selection:Floor 7 Character Actor specialty | book: 5 | chapter: unstated | delivery: non-carl-recipient | Active for roughly 10 minutes before Prepotente shatters the floor."
+    evidence:
+      - sourceId: src-02
+        locator:
+          book: 5
+        relationship: supports
+        confidence: corroborated
+  - id: F7-IDN-002
+    domain: other
+    kind: state
+    claim:
+      summary: "Mordecai occupies an armless Slime form for Floor 7's 10-minute lifespan."
+      detail: "concept: identity-progression | subject: Mordecai Floor 7 Slime Form | owner: mordecai | triggeredBy: floor-rule:Floor 7 transition | book: 5 | chapter: unstated | delivery: timeline-event-only-unestablished | Floor 7 is shattered in ~10 minutes by Prepotente."
+    evidence:
+      - sourceId: src-05
+        locator:
+          book: 5
+        relationship: supports
+        confidence: corroborated
+    unknowns:
+      - notification_delivery_unestablished
+  - id: F7-AFF-001
+    domain: party
+    kind: event
+    claim:
+      summary: "Prepotente leaves the Royal Court in the Floor 7 starting chamber, returning Party Leadership to Princess Donut."
+      detail: "concept: affiliation-rank | subject: Prepotente Royal Court Departure | owner: prepotente | status: left | triggeredBy: party:Floor 7 entry departure | book: 5 | chapter: unstated | delivery: delivered-hud-notice | kind: system | severity: info | Prepotente then shatters Floor 7 using a hammer and Donut's Enchanted Stick of Cascadia's Screams."
+    evidence:
+      - sourceId: src-07
+        locator:
+          book: 5
+        relationship: supports
+        confidence: corroborated
+      - sourceId: src-08
+        locator:
+          book: 5
+        relationship: corroborates
+        confidence: corroborated
+    unknowns:
+      - verbatim_notice_text_unrecorded
+  - id: F7-AFF-002
+    domain: broadcast
+    kind: observation
+    claim:
+      summary: "Floor 7 Leaderboard ranks Princess Donut #1 and Carl #3 (1,600,000 bounty)."
+      detail: "concept: affiliation-rank | subject: Floor 7 Leaderboard Standings | owner: party | rank: 1 | triggeredBy: floor-rule:Floor 7 entry standings | book: 5 | chapter: unstated | delivery: viewer-broadcast | Exact Floor 7 levels for Carl and Donut are unstated."
+    evidence:
+      - sourceId: src-10
+        locator:
+          book: 5
+        relationship: supports
+        confidence: corroborated

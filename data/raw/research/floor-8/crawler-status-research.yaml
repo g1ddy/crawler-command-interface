@@ -1,0 +1,185 @@
+schemaVersion: crawler-research/v1
+storyId: dcc
+floor: 8
+sources:
+  - id: src-01
+    kind: wiki
+    trust: corroborating
+    title: "Carl | Dungeon Crawler Carl Wiki"
+    url: https://dungeon-crawler-carl.fandom.com/wiki/Carl
+  - id: src-02
+    kind: wiki
+    trust: corroborating
+    title: "Donut | Dungeon Crawler Carl Wiki"
+    url: https://dungeon-crawler-carl.fandom.com/wiki/Donut
+  - id: src-03
+    kind: wiki
+    trust: corroborating
+    title: "Katia Grim | Dungeon Crawler Carl Wiki"
+    url: https://dungeon-crawler-carl.fandom.com/wiki/Katia_Grim
+  - id: src-04
+    kind: wiki
+    trust: corroborating
+    title: "Mongo | Dungeon Crawler Carl Wiki"
+    url: https://dungeon-crawler-carl.fandom.com/wiki/Mongo
+  - id: src-05
+    kind: wiki
+    trust: corroborating
+    title: "Mordecai | Dungeon Crawler Carl Wiki"
+    url: https://dungeon-crawler-carl.fandom.com/wiki/Mordecai
+  - id: src-06
+    kind: wiki
+    trust: corroborating
+    title: "Samantha | Dungeon Crawler Carl Wiki"
+    url: https://dungeon-crawler-carl.fandom.com/wiki/Samantha
+  - id: src-07
+    kind: wiki
+    trust: corroborating
+    title: "Prepotente | Dungeon Crawler Carl Wiki"
+    url: https://dungeon-crawler-carl.fandom.com/wiki/Prepotente
+  - id: src-10
+    kind: wiki
+    trust: corroborating
+    title: "Leaderboard | Dungeon Crawler Carl Wiki"
+    url: https://dungeon-crawler-carl.fandom.com/wiki/Leaderboard
+  - id: src-35
+    kind: wiki
+    trust: corroborating
+    title: "Loot Boxes | Dungeon Crawler Carl Wiki"
+    url: https://dungeon-crawler-carl.fandom.com/wiki/Loot_Boxes
+claims:
+  - id: F8-LVL-001
+    domain: crawler
+    kind: observation
+    claim:
+      summary: "Princess Donut exits Floor 8 at Level 63."
+      detail: "concept: level-milestone | subject: Princess Donut Floor 8 Exit Level | owner: donut | level: 63 | previousLevel: 55 | triggeredBy: level-up:Floor 8 combat xp | book: 6 | chapter: unstated | delivery: non-carl-recipient | Numeric stats unstated."
+    evidence:
+      - sourceId: src-02
+        locator:
+          book: 6
+        relationship: supports
+        confidence: corroborated
+  - id: F8-LVL-002
+    domain: pet
+    kind: observation
+    claim:
+      summary: "Mongo reaches Level 40 on Floor 8 during street card battles."
+      detail: "concept: level-milestone | subject: Mongo Floor 8 Level 40 | owner: mongo | level: 40 | previousLevel: 34 | triggeredBy: level-up:street card battles | book: 6 | chapter: 39 | delivery: non-carl-recipient | Loses his right wing during the Floor 8 finale to Shi Maria's Self-Immolation."
+    evidence:
+      - sourceId: src-04
+        locator:
+          book: 6
+          chapter: 39
+        relationship: supports
+        confidence: corroborated
+  - id: F8-IDN-001
+    domain: crawler
+    kind: event
+    claim:
+      summary: "Princess Donut selects Master Telephone Psychic as her Floor 8 specialty."
+      detail: "concept: identity-progression | subject: Princess Donut Master Telephone Psychic Specialty | owner: donut | triggeredBy: class-selection:Floor 8 Character Actor specialty | book: 6 | chapter: unstated | delivery: non-carl-recipient | Rejects Agony Urchin; gains Bad Attitude and Brain Freeze."
+    evidence:
+      - sourceId: src-02
+        locator:
+          book: 6
+        relationship: supports
+        confidence: corroborated
+  - id: F8-IDN-002
+    domain: other
+    kind: state
+    claim:
+      summary: "Mordecai shifts into his Floor 8 Hills Cyclops form, while Samantha regrows her hair and develops an acid-filled extra-dimensional neck cavity (\"Juice\")."
+      detail: "concept: identity-progression | subject: Mordecai Hills Cyclops and Samantha Juice Cavity | owner: mordecai | triggeredBy: floor-rule:Floor 8 transition and power evolution | book: 6 | chapter: unstated | delivery: timeline-event-only-unestablished | Katia also gives Samantha a stick-and-poke Desperado Club neck tattoo."
+    evidence:
+      - sourceId: src-05
+        locator:
+          book: 6
+        relationship: supports
+        confidence: corroborated
+      - sourceId: src-06
+        locator:
+          book: 6
+        relationship: corroborates
+        confidence: corroborated
+    unknowns:
+      - notification_delivery_unestablished
+  - id: F8-GER-001
+    domain: equipment
+    kind: event
+    claim:
+      summary: "Carl reforges and equips the Enchanted Pauper's Ring of the Steadfast Emberus, Enchanted Ring of the Defiler, and White Peace Symbol and Book Burner patches on Floor 8."
+      detail: "concept: gear-loadout | subject: Carl Floor 8 Rings and Patches | owner: carl | action: equipped | slot: Hands / Torso | equippedOn: carl | triggeredBy: action:990,000-gold Emberus loan and Floor 8 loot | book: 6 | chapter: unstated | delivery: delivered-hud-notice | kind: reward | severity: info | Also receives Eye of the Bedlam Bride Tattoo over his sternum from Shi Maria."
+    evidence:
+      - sourceId: src-01
+        locator:
+          book: 6
+        relationship: supports
+        confidence: corroborated
+    unknowns:
+      - verbatim_notice_text_unrecorded
+  - id: F8-GER-002
+    domain: equipment
+    kind: event
+    claim:
+      summary: "Katia Grim acquires the Orchid of Eileithyia's Grace from a Night Wyrm lock box and breaks its final seal via a Guild of Suffering hit on Astrid."
+      detail: "concept: gear-loadout | subject: Orchid of Eileithyia's Grace | owner: katia | action: acquired | slot: Consumable / Utility | equippedOn: katia | triggeredBy: quest:Guild of Suffering contract on Astrid | book: 6 | chapter: unstated | delivery: non-carl-recipient | Refuses to eat the orchid until Floor 9."
+    evidence:
+      - sourceId: src-03
+        locator:
+          book: 6
+        relationship: supports
+        confidence: corroborated
+  - id: F8-TIT-001
+    domain: crawler
+    kind: event
+    claim:
+      summary: "Carl is promoted to Devotee of Emberus after looking into the Bedlam Bride's open eye."
+      detail: "concept: title-deity-sponsor | subject: Devotee of Emberus | owner: carl | triggeredBy: action:looking into Bedlam Bride's open eye | book: 6 | chapter: unstated | delivery: delivered-hud-notice | kind: progression | severity: info | Highest rank attainable without a cleric or paladin class."
+    evidence:
+      - sourceId: src-01
+        locator:
+          book: 6
+        relationship: supports
+        confidence: corroborated
+    unknowns:
+      - verbatim_notice_text_unrecorded
+  - id: F8-TIT-002
+    domain: broadcast
+    kind: event
+    claim:
+      summary: "Empress D'nadia sells Princess Donut's sponsorship contract to Long Haul Biological Waste Management Solutions on Floor 8."
+      detail: "concept: title-deity-sponsor | subject: Long Haul Biological Waste Management Solutions Sponsor | owner: donut | triggeredBy: patron-auction:D'nadia contract sale | book: 6 | chapter: unstated | delivery: viewer-broadcast | Replaces Princess D'nadia as Donut's sponsor."
+    evidence:
+      - sourceId: src-02
+        locator:
+          book: 6
+        relationship: supports
+        confidence: corroborated
+      - sourceId: src-35
+        locator:
+          book: 6
+        relationship: corroborates
+        confidence: corroborated
+  - id: F8-AFF-001
+    domain: broadcast
+    kind: observation
+    claim:
+      summary: "First Floor 8 Recap Leaderboard ranks Prepotente #1 (Level 71+), Princess Donut #2, Carl #3, and Katia Grim #6 (Level 60)."
+      detail: "concept: affiliation-rank | subject: Floor 8 Recap 1 Leaderboard | owner: party | rank: 3 | triggeredBy: floor-rule:Floor 8 Recap Episode 1 | book: 6 | chapter: unstated | delivery: viewer-broadcast | Carl entered Floor 8 at #3 with a 2,000,000 bounty."
+    evidence:
+      - sourceId: src-10
+        locator:
+          book: 6
+        relationship: supports
+        confidence: corroborated
+      - sourceId: src-03
+        locator:
+          book: 6
+        relationship: corroborates
+        confidence: corroborated
+      - sourceId: src-07
+        locator:
+          book: 6
+        relationship: corroborates
+        confidence: corroborated

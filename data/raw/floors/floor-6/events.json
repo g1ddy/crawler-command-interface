@@ -557,6 +557,28 @@
     }
   },
   {
+    "id": "evt-f6-ring-divine-suffering-equipped",
+    "type": "ItemEquipped",
+    "position": {
+      "floor": 6,
+      "book": 5,
+      "chapter": 5
+    },
+    "summary": "Carl re-equips and activates his Enchanted Night Wyrm's Ring of Divine Suffering against hunter Chin'Dua on Floor 6.",
+    "itemInstanceId": "inst-f4-ring-divine-suffering",
+    "slot": "RING",
+    "evidence": [
+      {
+        "sourceId": "src-fandom-ring-divine-suffering",
+        "locator": {
+          "book": 5,
+          "chapter": 5
+        },
+        "confidence": "corroborated"
+      }
+    ]
+  },
+  {
     "id": "evt-f6-f6-ach-002",
     "type": "AchievementUnlocked",
     "achievementId": "achievement-f6-you-crossed-a-line-you-didn-t-even-know-was-ther",

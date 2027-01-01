@@ -1,0 +1,342 @@
+schemaVersion: crawler-research/v1
+storyId: dcc
+floor: 9
+sources:
+  - id: src-01
+    kind: wiki
+    trust: corroborating
+    title: "Carl | Dungeon Crawler Carl Wiki"
+    url: https://dungeon-crawler-carl.fandom.com/wiki/Carl
+  - id: src-02
+    kind: wiki
+    trust: corroborating
+    title: "Donut | Dungeon Crawler Carl Wiki"
+    url: https://dungeon-crawler-carl.fandom.com/wiki/Donut
+  - id: src-03
+    kind: wiki
+    trust: corroborating
+    title: "Katia Grim | Dungeon Crawler Carl Wiki"
+    url: https://dungeon-crawler-carl.fandom.com/wiki/Katia_Grim
+  - id: src-04
+    kind: wiki
+    trust: corroborating
+    title: "Mongo | Dungeon Crawler Carl Wiki"
+    url: https://dungeon-crawler-carl.fandom.com/wiki/Mongo
+  - id: src-05
+    kind: wiki
+    trust: corroborating
+    title: "Mordecai | Dungeon Crawler Carl Wiki"
+    url: https://dungeon-crawler-carl.fandom.com/wiki/Mordecai
+  - id: src-07
+    kind: wiki
+    trust: corroborating
+    title: "Prepotente | Dungeon Crawler Carl Wiki"
+    url: https://dungeon-crawler-carl.fandom.com/wiki/Prepotente
+  - id: src-08
+    kind: wiki
+    trust: corroborating
+    title: "Royal Court of Princess Donut | Dungeon Crawler Carl Wiki"
+    url: https://dungeon-crawler-carl.fandom.com/wiki/Royal_Court_of_Princess_Donut
+  - id: src-11
+    kind: wiki
+    trust: corroborating
+    title: "Player Stats | Dungeon Crawler Carl Wiki"
+    url: https://dungeon-crawler-carl.fandom.com/wiki/Player_Stats
+  - id: src-12
+    kind: wiki
+    trust: corroborating
+    title: "Safehome Yolanda | Dungeon Crawler Carl Wiki"
+    url: https://dungeon-crawler-carl.fandom.com/wiki/Safehome_Yolanda
+  - id: src-17
+    kind: wiki
+    trust: corroborating
+    title: "Enchanted Night Wyrm's Ring of Divine Suffering | Dungeon Crawler Carl Wiki"
+    url: https://dungeon-crawler-carl.fandom.com/wiki/Enchanted_Night_Wyrm%27s_Ring_of_Divine_Suffering
+  - id: src-20
+    kind: wiki
+    trust: corroborating
+    title: "Iron Stomach Skill | Dungeon Crawler Carl Wiki"
+    url: https://dungeon-crawler-carl.fandom.com/wiki/Iron_Stomach_Skill
+  - id: src-34
+    kind: wiki
+    trust: corroborating
+    title: "Book 7 Chapter Summaries | Dungeon Crawler Carl Wiki"
+    url: https://dungeon-crawler-carl.fandom.com/wiki/Book_7_Chapter_Summaries
+  - id: src-35
+    kind: wiki
+    trust: corroborating
+    title: "Loot Boxes | Dungeon Crawler Carl Wiki"
+    url: https://dungeon-crawler-carl.fandom.com/wiki/Loot_Boxes
+claims:
+  - id: F9-LVL-001
+    domain: crawler
+    kind: event
+    claim:
+      summary: "Princess Donut reaches Level 135 in Book 7: Chapter 77, becoming the most powerful crawler in history."
+      detail: "concept: level-milestone | subject: Princess Donut Level 135 | owner: donut | level: 135 | previousLevel: 63 | triggeredBy: kill:deity Meatus via War Crime | book: 7 | chapter: 77 | delivery: viewer-broadcast | Surges from Floor 8 exit Level 63."
+    evidence:
+      - sourceId: src-02
+        locator:
+          book: 7
+          chapter: 77
+        relationship: supports
+        confidence: corroborated
+      - sourceId: src-34
+        locator:
+          book: 7
+          chapter: 77
+        relationship: corroborates
+        confidence: corroborated
+  - id: F9-LVL-002
+    domain: crawler
+    kind: observation
+    claim:
+      summary: "Prepotente advances from Level 99 to Level 100 on Floor 9."
+      detail: "concept: level-milestone | subject: Prepotente Level 100 | owner: prepotente | level: 100 | previousLevel: 99 | triggeredBy: level-up:Faction Wars xp | book: 7 | chapter: unstated | delivery: non-carl-recipient | Serves as Colonel in Princess Posse army."
+    evidence:
+      - sourceId: src-07
+        locator:
+          book: 7
+        relationship: supports
+        confidence: corroborated
+  - id: F9-STA-001
+    domain: crawler
+    kind: event
+    claim:
+      summary: "Princess Donut crosses 100 Base STR (Muscle Mommy, Ch 72), 100 Base INT (Brain Trust), 200 Base CHA (Wholesale Discount), and 300+ Boosted CHA (Monologue) on Floor 9."
+      detail: "concept: stat-snapshot | subject: Princess Donut Floor 9 Stat Milestones | owner: donut | statType: base | STR: 100 | INT: 100 | CHA: 200 | triggeredBy: level-up:stat threshold unlocks | book: 7 | chapter: 72 | delivery: non-carl-recipient | Muscle Mommy boosts Mongo's STR by 25% of Donut's STR."
+    evidence:
+      - sourceId: src-11
+        locator:
+          book: 7
+          chapter: 72
+        relationship: supports
+        confidence: corroborated
+      - sourceId: src-04
+        locator:
+          book: 7
+          chapter: 72
+        relationship: corroborates
+        confidence: corroborated
+  - id: F9-STA-002
+    domain: crawler
+    kind: event
+    claim:
+      summary: "Katia Grim gains +20 permanent Intelligence by eating magical items via Iron Stomach on Floor 9."
+      detail: "concept: stat-snapshot | subject: Katia Grim +20 Permanent INT | owner: katia | statType: delta | INT: 20 | triggeredBy: action:Iron Stomach consumption | book: 7 | chapter: unstated | delivery: non-carl-recipient | Granted by Spiked Knee Pads of the Munificent Goddess Kina."
+    evidence:
+      - sourceId: src-03
+        locator:
+          book: 7
+        relationship: supports
+        confidence: corroborated
+  - id: F9-IDN-001
+    domain: crawler
+    kind: event
+    claim:
+      summary: "Princess Donut selects Deathbed Hellcat as her Floor 9 specialty in Book 7: Chapter 1."
+      detail: "concept: identity-progression | subject: Princess Donut Deathbed Hellcat Specialty | owner: donut | triggeredBy: class-selection:Floor 9 Character Actor specialty | book: 7 | chapter: 1 | delivery: non-carl-recipient | Long-range sniper/assassin granting 4x spell range, higher DEX, and at-will invisibility."
+    evidence:
+      - sourceId: src-02
+        locator:
+          book: 7
+          chapter: 1
+        relationship: supports
+        confidence: corroborated
+      - sourceId: src-34
+        locator:
+          book: 7
+          chapter: 1
+        relationship: corroborates
+        confidence: corroborated
+  - id: F9-IDN-002
+    domain: crawler
+    kind: event
+    claim:
+      summary: "Princess Donut gains the Oak Fell Class simultaneously with Former Child Actor in Book 7: Chapter 76 after killing Meatus."
+      detail: "concept: identity-progression | subject: Princess Donut Oak Fell Class | owner: donut | triggeredBy: kill:deity Meatus (third Atrocity) | book: 7 | chapter: 76 | delivery: viewer-broadcast | Also awards Champion of Nekhebit title."
+    evidence:
+      - sourceId: src-02
+        locator:
+          book: 7
+          chapter: 76
+        relationship: supports
+        confidence: corroborated
+      - sourceId: src-34
+        locator:
+          book: 7
+          chapter: 76
+        relationship: corroborates
+        confidence: corroborated
+  - id: F9-IDN-003
+    domain: crawler
+    kind: event
+    claim:
+      summary: "Katia Grim consumes the Orchid of Eileithyia's Grace, restoring her from Doppelganger to Human and making her pregnant."
+      detail: "concept: identity-progression | subject: Katia Grim Human Restoration | owner: katia | triggeredBy: action:consuming Orchid of Eileithyia's Grace | book: 7 | chapter: unstated | delivery: non-carl-recipient | Renders Katia ineligible to continue, bypassing the Crown of the Sepsis Whore succession lock."
+    evidence:
+      - sourceId: src-03
+        locator:
+          book: 7
+        relationship: supports
+        confidence: corroborated
+      - sourceId: src-12
+        locator:
+          book: 7
+        relationship: corroborates
+        confidence: corroborated
+  - id: F9-IDN-004
+    domain: other
+    kind: state
+    claim:
+      summary: "Mordecai shifts into his Floor 9 Canadian Human form in Book 7: Chapter 2."
+      detail: "concept: identity-progression | subject: Mordecai Floor 9 Canadian Human Form | owner: mordecai | triggeredBy: floor-rule:Floor 9 transition | book: 7 | chapter: 2 | delivery: timeline-event-only-unestablished | Brews Glory Bound potions in Ch 16 to cure Katia's addiction and let Carl seal Shi Maria."
+    evidence:
+      - sourceId: src-05
+        locator:
+          book: 7
+          chapter: 2
+        relationship: supports
+        confidence: corroborated
+      - sourceId: src-34
+        locator:
+          book: 7
+          chapter: 2
+        relationship: corroborates
+        confidence: corroborated
+    unknowns:
+      - notification_delivery_unestablished
+  - id: F9-GER-001
+    domain: equipment
+    kind: event
+    claim:
+      summary: "Princess Donut equips the Tiara of a Thousand Lights and Quan Ch's cloak in Book 7: Chapter 3."
+      detail: "concept: gear-loadout | subject: Tiara of a Thousand Lights and Quan Ch's Cloak | owner: donut | action: equipped | slot: Head / Cloak | equippedOn: donut | triggeredBy: box:Long Haul Celestial Benefactor Box | book: 7 | chapter: 3 | delivery: non-carl-recipient | Tiara inherits Hover from Dragonfly Tiara."
+    evidence:
+      - sourceId: src-02
+        locator:
+          book: 7
+          chapter: 3
+        relationship: supports
+        confidence: corroborated
+      - sourceId: src-34
+        locator:
+          book: 7
+          chapter: 3
+        relationship: corroborates
+        confidence: corroborated
+      - sourceId: src-35
+        locator:
+          book: 7
+          chapter: 3
+        relationship: corroborates
+        confidence: corroborated
+  - id: F9-GER-002
+    domain: equipment
+    kind: event
+    claim:
+      summary: "Katia Grim gifts her Spiked Knee Pads of the Munificent Goddess Kina and Crossbow of the Scavenger Mother to Princess Donut before exiting."
+      detail: "concept: gear-loadout | subject: Spiked Knee Pads of the Munificent Goddess Kina and Crossbow of the Scavenger Mother | owner: donut | action: equipped | slot: Legs / Weapon | equippedOn: donut | triggeredBy: action:Katia transfer before dungeon exit | book: 7 | chapter: unstated | delivery: non-carl-recipient | Katia retains Left Fang of the Green Sultan."
+    evidence:
+      - sourceId: src-03
+        locator:
+          book: 7
+        relationship: supports
+        confidence: corroborated
+      - sourceId: src-02
+        locator:
+          book: 7
+        relationship: corroborates
+        confidence: corroborated
+  - id: F9-GER-003
+    domain: equipment
+    kind: event
+    claim:
+      summary: "Princess Donut swallows and destroys Carl's Enchanted Night Wyrm's Ring of Divine Suffering via Iron Stomach at the end of Faction Wars."
+      detail: "concept: gear-loadout | subject: Enchanted Night Wyrm's Ring of Divine Suffering | owner: carl | action: destroyed | slot: Hands / Ring | equippedOn: carl | triggeredBy: action:Donut Iron Stomach consumption | book: 7 | chapter: unstated | delivery: timeline-event-only-unestablished | Exact kneepad equip state at consumption is flagged as unconfirmed in src-20."
+    evidence:
+      - sourceId: src-17
+        locator:
+          book: 7
+        relationship: supports
+        confidence: corroborated
+      - sourceId: src-20
+        locator:
+          book: 7
+        relationship: context
+        confidence: disputed
+    unknowns:
+      - notification_delivery_unestablished
+  - id: F9-TIT-001
+    domain: crawler
+    kind: event
+    claim:
+      summary: "Carl is named Mayor of Shanty Town in Book 7: Chapter 10 and has Eris make his Pied Piper benefit permanent in Chapter 76."
+      detail: "concept: title-deity-sponsor | subject: Mayor of Shanty Town and Pied Piper | owner: carl | triggeredBy: action:negotiation and Eris intervention | book: 7 | chapter: 10 | delivery: delivered-hud-notice | kind: progression | severity: info | Eris also reveals Carl is married in Ch 76."
+    evidence:
+      - sourceId: src-34
+        locator:
+          book: 7
+          chapter: 10
+        relationship: supports
+        confidence: corroborated
+      - sourceId: src-01
+        locator:
+          book: 7
+          chapter: 76
+        relationship: corroborates
+        confidence: corroborated
+    unknowns:
+      - verbatim_notice_text_unrecorded
+  - id: F9-AFF-001
+    domain: party
+    kind: event
+    claim:
+      summary: "Carl briefly overtakes Princess Donut's combined base stats to become Party Leader in Book 7: Chapter 27 before Donut regains leadership."
+      detail: "concept: affiliation-rank | subject: Royal Court Party Leadership Handoff | owner: carl | status: active | triggeredBy: level-up:base stat leadership rule | book: 7 | chapter: 27 | delivery: delivered-hud-notice | kind: system | severity: info | Donut regains Party Leadership after her Level 135 surge."
+    evidence:
+      - sourceId: src-34
+        locator:
+          book: 7
+          chapter: 27
+        relationship: supports
+        confidence: corroborated
+      - sourceId: src-08
+        locator:
+          book: 7
+          chapter: 27
+        relationship: corroborates
+        confidence: corroborated
+    unknowns:
+      - verbatim_notice_text_unrecorded
+  - id: F9-AFF-002
+    domain: party
+    kind: event
+    claim:
+      summary: "Katia Grim permanently exits the dungeon at the end of Floor 9."
+      detail: "concept: affiliation-rank | subject: Katia Grim Dungeon Exit | owner: katia | status: left | triggeredBy: action:Eileithyia pregnancy ineligibility | book: 7 | chapter: unstated | delivery: non-carl-recipient | Concludes Katia's active crawler status at Level 60."
+    evidence:
+      - sourceId: src-03
+        locator:
+          book: 7
+        relationship: supports
+        confidence: corroborated
+      - sourceId: src-12
+        locator:
+          book: 7
+        relationship: corroborates
+        confidence: corroborated
+    dependencies:
+      - F9-IDN-003
+  - id: F9-AFF-003
+    domain: broadcast
+    kind: observation
+    claim:
+      summary: "Prepotente holds Leaderboard Rank #3 on Floor 9 while serving as a Colonel in the Princess Posse army."
+      detail: "concept: affiliation-rank | subject: Prepotente Floor 9 Rank and Faction Role | owner: prepotente | rank: 3 | triggeredBy: floor-rule:Floor 9 Leaderboard | book: 7 | chapter: unstated | delivery: non-carl-recipient | Full Floor 9 Top-10 table is unstated in accessible sources."
+    evidence:
+      - sourceId: src-07
+        locator:
+          book: 7
+        relationship: supports
+        confidence: corroborated

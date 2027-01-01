@@ -1,0 +1,326 @@
+schemaVersion: crawler-research/v1
+storyId: dcc
+floor: 6
+sources:
+  - id: src-01
+    kind: wiki
+    trust: corroborating
+    title: "Carl | Dungeon Crawler Carl Wiki"
+    url: https://dungeon-crawler-carl.fandom.com/wiki/Carl
+  - id: src-02
+    kind: wiki
+    trust: corroborating
+    title: "Donut | Dungeon Crawler Carl Wiki"
+    url: https://dungeon-crawler-carl.fandom.com/wiki/Donut
+  - id: src-03
+    kind: wiki
+    trust: corroborating
+    title: "Katia Grim | Dungeon Crawler Carl Wiki"
+    url: https://dungeon-crawler-carl.fandom.com/wiki/Katia_Grim
+  - id: src-04
+    kind: wiki
+    trust: corroborating
+    title: "Mongo | Dungeon Crawler Carl Wiki"
+    url: https://dungeon-crawler-carl.fandom.com/wiki/Mongo
+  - id: src-05
+    kind: wiki
+    trust: corroborating
+    title: "Mordecai | Dungeon Crawler Carl Wiki"
+    url: https://dungeon-crawler-carl.fandom.com/wiki/Mordecai
+  - id: src-06
+    kind: wiki
+    trust: corroborating
+    title: "Samantha | Dungeon Crawler Carl Wiki"
+    url: https://dungeon-crawler-carl.fandom.com/wiki/Samantha
+  - id: src-07
+    kind: wiki
+    trust: corroborating
+    title: "Prepotente | Dungeon Crawler Carl Wiki"
+    url: https://dungeon-crawler-carl.fandom.com/wiki/Prepotente
+  - id: src-08
+    kind: wiki
+    trust: corroborating
+    title: "Royal Court of Princess Donut | Dungeon Crawler Carl Wiki"
+    url: https://dungeon-crawler-carl.fandom.com/wiki/Royal_Court_of_Princess_Donut
+  - id: src-10
+    kind: wiki
+    trust: corroborating
+    title: "Leaderboard | Dungeon Crawler Carl Wiki"
+    url: https://dungeon-crawler-carl.fandom.com/wiki/Leaderboard
+  - id: src-11
+    kind: wiki
+    trust: corroborating
+    title: "Player Stats | Dungeon Crawler Carl Wiki"
+    url: https://dungeon-crawler-carl.fandom.com/wiki/Player_Stats
+  - id: src-12
+    kind: wiki
+    trust: corroborating
+    title: "Safehome Yolanda | Dungeon Crawler Carl Wiki"
+    url: https://dungeon-crawler-carl.fandom.com/wiki/Safehome_Yolanda
+  - id: src-16
+    kind: wiki
+    trust: corroborating
+    title: "Enchanted Crown of the Sepsis Whore | Dungeon Crawler Carl Wiki"
+    url: https://dungeon-crawler-carl.fandom.com/wiki/Enchanted_Crown_of_the_Sepsis_Whore
+  - id: src-17
+    kind: wiki
+    trust: corroborating
+    title: "Enchanted Night Wyrm's Ring of Divine Suffering | Dungeon Crawler Carl Wiki"
+    url: https://dungeon-crawler-carl.fandom.com/wiki/Enchanted_Night_Wyrm%27s_Ring_of_Divine_Suffering
+  - id: src-19
+    kind: wiki
+    trust: corroborating
+    title: "You Crossed a Line You Didn't Even Know Was There Achievement | Dungeon Crawler Carl Wiki"
+    url: https://dungeon-crawler-carl.fandom.com/wiki/You_Crossed_a_Line_You_Didn%27t_Even_Know_Was_There_Achievement
+claims:
+  - id: F6-LVL-001
+    domain: crawler
+    kind: observation
+    claim:
+      summary: "Carl opens Floor 6 at Level 54 (exit level unstated)."
+      detail: "concept: level-milestone | subject: Carl Floor 6 Opening Level | owner: carl | level: 54 | previousLevel: 47 | triggeredBy: level-up:Floor 5-6 transition | book: 5 | chapter: unstated | delivery: viewer-broadcast | Exact Floor 6 exit level is unstated."
+    evidence:
+      - sourceId: src-10
+        locator:
+          book: 5
+        relationship: supports
+        confidence: corroborated
+  - id: F6-LVL-002
+    domain: crawler
+    kind: observation
+    claim:
+      summary: "Princess Donut climbs from Level 41 (Opening) to Level 55 by the end of Floor 6."
+      detail: "concept: level-milestone | subject: Princess Donut Floor 6 Progression | owner: donut | level: 55 | previousLevel: 41 | triggeredBy: level-up:Floor 6 combat xp | book: 5 | chapter: unstated | delivery: non-carl-recipient | Exact numeric attributes unstated."
+    evidence:
+      - sourceId: src-02
+        locator:
+          book: 5
+        relationship: supports
+        confidence: corroborated
+      - sourceId: src-10
+        locator:
+          book: 5
+        relationship: corroborates
+        confidence: corroborated
+  - id: F6-LVL-003
+    domain: crawler
+    kind: observation
+    claim:
+      summary: "Katia Grim advances through Level 52 and Level 55 to reach Level 60 on Floor 6."
+      detail: "concept: level-milestone | subject: Katia Grim Floor 6 Level 60 | owner: katia | level: 60 | previousLevel: 52 | triggeredBy: level-up:Floor 6 combat xp | book: 5 | chapter: unstated | delivery: non-carl-recipient | Remains at Level 60 through Floor 9."
+    evidence:
+      - sourceId: src-03
+        locator:
+          book: 5
+        relationship: supports
+        confidence: corroborated
+  - id: F6-LVL-004
+    domain: pet
+    kind: observation
+    claim:
+      summary: "Mongo stands at Level 33 (Book 5: Chapter 11) and reaches Level 34 (Book 5: Chapter 43) on Floor 6."
+      detail: "concept: level-milestone | subject: Mongo Floor 6 Progression | owner: mongo | level: 34 | previousLevel: 33 | triggeredBy: level-up:Floor 6 xp | book: 5 | chapter: 43 | delivery: non-carl-recipient | No gear changes on Floor 6."
+    evidence:
+      - sourceId: src-04
+        locator:
+          book: 5
+          chapter: 43
+        relationship: supports
+        confidence: corroborated
+  - id: F6-LVL-005
+    domain: crawler
+    kind: event
+    claim:
+      summary: "Prepotente enters Floor 6 at Level 55 and surges to Level 71 after receiving a ~10-level, 50-stat-point boost from The Plenty."
+      detail: "concept: level-milestone | subject: Prepotente Floor 6 Level 71 | owner: prepotente | level: 71 | previousLevel: 55 | triggeredBy: box:The Plenty post-Miriam boost | book: 5 | chapter: unstated | delivery: viewer-broadcast | Reaches Leaderboard #1."
+    evidence:
+      - sourceId: src-07
+        locator:
+          book: 5
+        relationship: supports
+        confidence: corroborated
+      - sourceId: src-10
+        locator:
+          book: 5
+        relationship: corroborates
+        confidence: corroborated
+  - id: F6-STA-001
+    domain: crawler
+    kind: event
+    claim:
+      summary: "Carl crosses 100 Base Strength on Floor 6 and selects Swole (doubling future allocated STR points)."
+      detail: "concept: stat-snapshot | subject: Carl 100 Base STR Milestone | owner: carl | statType: base | STR: 100 | triggeredBy: level-up:100-stat threshold | book: 5 | chapter: unstated | delivery: delivered-hud-notice | kind: progression | severity: info | Non-retroactive and excludes gear bonuses."
+    evidence:
+      - sourceId: src-11
+        locator:
+          book: 5
+        relationship: supports
+        confidence: corroborated
+    unknowns:
+      - verbatim_notice_text_unrecorded
+  - id: F6-STA-002
+    domain: crawler
+    kind: event
+    claim:
+      summary: "Katia Grim crosses 100 Base Constitution on Floor 6 and unlocks Steely Skin."
+      detail: "concept: stat-snapshot | subject: Katia Grim 100 Base CON Milestone | owner: katia | statType: base | CON: 100 | triggeredBy: level-up:100-stat threshold | book: 5 | chapter: unstated | delivery: non-carl-recipient | Thickens flesh as health drops."
+    evidence:
+      - sourceId: src-11
+        locator:
+          book: 5
+        relationship: supports
+        confidence: corroborated
+  - id: F6-IDN-001
+    domain: crawler
+    kind: event
+    claim:
+      summary: "Carl selects Agent Provocateur as his Floor 6 specialization, gaining +1 INT per level-up."
+      detail: "concept: identity-progression | subject: Carl Agent Provocateur Specialization | owner: carl | triggeredBy: class-selection:Floor 6 mandatory specialization | book: 5 | chapter: unstated | delivery: delivered-hud-notice | kind: progression | severity: info | Grants Bomb Maker's Workshop access."
+    evidence:
+      - sourceId: src-01
+        locator:
+          book: 5
+        relationship: supports
+        confidence: corroborated
+    unknowns:
+      - verbatim_notice_text_unrecorded
+  - id: F6-IDN-002
+    domain: crawler
+    kind: event
+    claim:
+      summary: "Princess Donut retains Former Child Actor and selects Legendary Diva as her Floor 6 specialty."
+      detail: "concept: identity-progression | subject: Princess Donut Legendary Diva Specialty | owner: donut | triggeredBy: class-selection:Floor 6 Character Actor specialty | book: 5 | chapter: unstated | delivery: non-carl-recipient | Bard specialty whose spells cost 0 mana when sung in key."
+    evidence:
+      - sourceId: src-02
+        locator:
+          book: 5
+        relationship: supports
+        confidence: corroborated
+  - id: F6-IDN-003
+    domain: crawler
+    kind: event
+    claim:
+      summary: "Katia Grim adds the HAZMAT endorsement to Monster Truck Driver, and Prepotente selects Profane Vitiate on Floor 6."
+      detail: "concept: identity-progression | subject: Katia HAZMAT and Prepotente Profane Vitiate | owner: party | triggeredBy: class-selection:Floor 6 specialization | book: 5 | chapter: unstated | delivery: non-carl-recipient | Mandatory Sixth Floor class evolutions."
+    evidence:
+      - sourceId: src-03
+        locator:
+          book: 5
+        relationship: supports
+        confidence: corroborated
+      - sourceId: src-07
+        locator:
+          book: 5
+        relationship: corroborates
+        confidence: corroborated
+  - id: F6-IDN-004
+    domain: other
+    kind: state
+    claim:
+      summary: "Mordecai shifts into his Floor 6 Pocket Kuma form, while Samantha loses her hair to fire and evolves to full self-powered flight."
+      detail: "concept: identity-progression | subject: Mordecai Pocket Kuma and Samantha Flight | owner: mordecai | triggeredBy: floor-rule:Floor 6 transition and combat | book: 5 | chapter: unstated | delivery: timeline-event-only-unestablished | Samantha flies off independently at floor's end."
+    evidence:
+      - sourceId: src-05
+        locator:
+          book: 5
+        relationship: supports
+        confidence: corroborated
+      - sourceId: src-06
+        locator:
+          book: 5
+        relationship: corroborates
+        confidence: corroborated
+    unknowns:
+      - notification_delivery_unestablished
+  - id: F6-GER-001
+    domain: equipment
+    kind: event
+    claim:
+      summary: "Carl re-equips and activates his Enchanted Night Wyrm's Ring of Divine Suffering against hunter Chin'Dua."
+      detail: "concept: gear-loadout | subject: Enchanted Night Wyrm's Ring of Divine Suffering | owner: carl | action: equipped | slot: Hands / Ring | equippedOn: carl | triggeredBy: action:marking hunter Chin'Dua | book: 5 | chapter: unstated | delivery: delivered-hud-notice | kind: achievement | severity: warning | Grants +5% all stats and +1 permanent highest-stat steal per marked kill; earns You Crossed a Line You Didn't Even Know Was There and Night Wyrm's Web tattoo."
+    evidence:
+      - sourceId: src-17
+        locator:
+          book: 5
+        relationship: supports
+        confidence: corroborated
+      - sourceId: src-19
+        locator:
+          book: 5
+        relationship: corroborates
+        confidence: corroborated
+    unknowns:
+      - verbatim_notice_text_unrecorded
+  - id: F6-GER-002
+    domain: equipment
+    kind: event
+    claim:
+      summary: "Dying Eva Sigrid forces the Enchanted Crown of the Sepsis Whore onto Katia Grim's head at the Butcher's Masquerade."
+      detail: "concept: gear-loadout | subject: Enchanted Crown of the Sepsis Whore | owner: katia | action: equipped | slot: Head | equippedOn: katia | triggeredBy: action:Eva Sigrid dying act | book: 5 | chapter: unstated | delivery: non-carl-recipient | Melds invisibly into Katia's Doppelganger form and locks her into the Floor 9 Blood Sultanate succession alongside Donut."
+    evidence:
+      - sourceId: src-03
+        locator:
+          book: 5
+        relationship: supports
+        confidence: corroborated
+      - sourceId: src-16
+        locator:
+          book: 5
+        relationship: corroborates
+        confidence: corroborated
+  - id: F6-GER-003
+    domain: equipment
+    kind: event
+    claim:
+      summary: "Prepotente acquires and swallows his own Ring of Divine Suffering via Iron Stomach after Miriam Dom's death."
+      detail: "concept: gear-loadout | subject: Prepotente Ring of Divine Suffering | owner: prepotente | action: destroyed | slot: Hands / Ring | equippedOn: prepotente | triggeredBy: action:Iron Stomach consumption | book: 5 | chapter: unstated | delivery: non-carl-recipient | Also equips Dark robe, Opposite Day Ring, Safe Space Wand, and Boots of Kiznet's Final Flight."
+    evidence:
+      - sourceId: src-07
+        locator:
+          book: 5
+        relationship: supports
+        confidence: corroborated
+  - id: F6-AFF-001
+    domain: party
+    kind: event
+    claim:
+      summary: "The Royal Court and Team Katia join the guild Safehome Yolanda in Book 5: Chapter 20, and Katia formally leaves the Royal Court."
+      detail: "concept: affiliation-rank | subject: Safehome Yolanda Guild and Royal Court Split | owner: katia | status: left | triggeredBy: party:guild formation and quest-duplication prevention | book: 5 | chapter: 20 | delivery: delivered-hud-notice | kind: system | severity: info | Katia leads Team Katia within Safehome Yolanda."
+    evidence:
+      - sourceId: src-12
+        locator:
+          book: 5
+          chapter: 20
+        relationship: supports
+        confidence: corroborated
+      - sourceId: src-03
+        locator:
+          book: 5
+        relationship: corroborates
+        confidence: corroborated
+      - sourceId: src-08
+        locator:
+          book: 5
+        relationship: corroborates
+        confidence: corroborated
+    unknowns:
+      - verbatim_notice_text_unrecorded
+  - id: F6-AFF-002
+    domain: party
+    kind: event
+    claim:
+      summary: "Prepotente temporarily joins the Royal Court as Party Leader for the Floor 6-7 descent."
+      detail: "concept: affiliation-rank | subject: Prepotente Royal Court Leadership | owner: prepotente | status: joined | triggeredBy: party:Floor 6-7 descent arrangement | book: 5 | chapter: unstated | delivery: delivered-hud-notice | kind: system | severity: info | Takes Party Leadership automatically due to higher combined base stats."
+    evidence:
+      - sourceId: src-07
+        locator:
+          book: 5
+        relationship: supports
+        confidence: corroborated
+      - sourceId: src-08
+        locator:
+          book: 5
+        relationship: corroborates
+        confidence: corroborated
+    unknowns:
+      - verbatim_notice_text_unrecorded

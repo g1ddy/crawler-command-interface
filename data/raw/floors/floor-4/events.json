@@ -2005,6 +2005,29 @@
     "causationId": "evt-f4-ring-divine-suffering-equipped"
   },
   {
+    "id": "evt-f4-ring-divine-suffering-unequipped",
+    "type": "ItemUnequipped",
+    "position": {
+      "floor": 4,
+      "book": 3,
+      "chapter": 19
+    },
+    "summary": "Carl unequips the Enchanted Night Wyrm's Ring of Divine Suffering on Mordecai's warning in Book 3, Chapter 19.",
+    "causationId": "evt-f4-ring-divine-suffering-equipped",
+    "itemInstanceId": "inst-f4-ring-divine-suffering",
+    "slot": "RING",
+    "evidence": [
+      {
+        "sourceId": "src-fandom-ring-divine-suffering",
+        "locator": {
+          "book": 3,
+          "chapter": 19
+        },
+        "confidence": "confirmed"
+      }
+    ]
+  },
+  {
     "id": "evt-f4-broadcast-planet-beautiful",
     "type": "NarrativeEvent",
     "kind": "episode-released",

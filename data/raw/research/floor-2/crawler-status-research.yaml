@@ -1,0 +1,153 @@
+schemaVersion: crawler-research/v1
+storyId: dcc
+floor: 2
+sources:
+  - id: src-01
+    kind: wiki
+    trust: corroborating
+    title: "Carl | Dungeon Crawler Carl Wiki"
+    url: https://dungeon-crawler-carl.fandom.com/wiki/Carl
+  - id: src-04
+    kind: wiki
+    trust: corroborating
+    title: "Mongo | Dungeon Crawler Carl Wiki"
+    url: https://dungeon-crawler-carl.fandom.com/wiki/Mongo
+  - id: src-05
+    kind: wiki
+    trust: corroborating
+    title: "Mordecai | Dungeon Crawler Carl Wiki"
+    url: https://dungeon-crawler-carl.fandom.com/wiki/Mordecai
+  - id: src-08
+    kind: wiki
+    trust: corroborating
+    title: "Royal Court of Princess Donut | Dungeon Crawler Carl Wiki"
+    url: https://dungeon-crawler-carl.fandom.com/wiki/Royal_Court_of_Princess_Donut
+  - id: src-21
+    kind: wiki
+    trust: corroborating
+    title: "Former Child Actor Class | Dungeon Crawler Carl Wiki"
+    url: https://dungeon-crawler-carl.fandom.com/wiki/Former_Child_Actor_Class
+  - id: src-26
+    kind: wiki
+    trust: corroborating
+    title: "Mongoliensis | Dungeon Crawler Carl Wiki"
+    url: https://dungeon-crawler-carl.fandom.com/wiki/Mongoliensis
+  - id: src-39
+    kind: fan-compendium
+    trust: candidate
+    title: "Dungeon Crawler Carl Quick Reference Guide | A Book Lover's Digest"
+    url: https://www.abookloversdigest.com/post/dungeon-crawler-carl-quick-reference-guide
+claims:
+  - id: F2-LVL-001
+    domain: pet
+    kind: event
+    claim:
+      summary: "Mongo is freed from a kobold pet reward room at Level 1 in Book 1: Chapter 46."
+      detail: "concept: level-milestone | subject: Mongo Level 1 | owner: mongo | level: 1 | triggeredBy: achievement:Menagerie! | book: 1 | chapter: 46 | delivery: delivered-hud-notice | kind: achievement | severity: info | Male Mongoliensis pet-class mob earning 0 XP while unbonded."
+    evidence:
+      - sourceId: src-04
+        locator:
+          book: 1
+          chapter: 46
+        relationship: supports
+        confidence: corroborated
+      - sourceId: src-26
+        locator:
+          book: 1
+          chapter: 46
+        relationship: corroborates
+        confidence: corroborated
+    unknowns:
+      - verbatim_notice_text_unrecorded
+  - id: F2-STA-001
+    domain: crawler
+    kind: observation
+    claim:
+      summary: "Candidate fan compendium lists Princess Donut's end-of-Book-1 stats as STR 20, INT 29, CON 6, DEX 21, and CHA 70."
+      detail: "concept: stat-snapshot | subject: Princess Donut End of Book 1 Stats | owner: donut | statType: base | STR: 20 | INT: 29 | CON: 6 | DEX: 21 | CHA: 70 | triggeredBy: level-up:Floor 2 progression | book: 1 | chapter: unstated | delivery: timeline-event-only-unestablished | Single candidate fan compendium snapshot unverified on wiki."
+    evidence:
+      - sourceId: src-39
+        locator:
+          book: 1
+        relationship: supports
+        confidence: candidate
+    unknowns:
+      - notification_delivery_unestablished
+  - id: F2-IDN-001
+    domain: other
+    kind: state
+    claim:
+      summary: "Mordecai shifts into his Floor 2 Bugaboo form."
+      detail: "concept: identity-progression | subject: Mordecai Floor 2 Form | owner: mordecai | triggeredBy: floor-rule:Floor 2 transition | book: 1 | chapter: unstated | delivery: timeline-event-only-unestablished | 7-foot hairy obsidian bear-like creature."
+    evidence:
+      - sourceId: src-05
+        locator:
+          book: 1
+        relationship: supports
+        confidence: corroborated
+    unknowns:
+      - notification_delivery_unestablished
+  - id: F2-GER-001
+    domain: equipment
+    kind: event
+    claim:
+      summary: "Carl acquires the Enchanted Pedicure Kit of the Sylph and receives the Desperado Pass Tattoo on his neck on Floor 2."
+      detail: "concept: gear-loadout | subject: Enchanted Pedicure Kit of the Sylph and Desperado Pass Tattoo | owner: carl | action: acquired | slot: Feet / Neck | equippedOn: carl | triggeredBy: achievement:Floor 2 achievements and loot | book: 1 | chapter: unstated | delivery: delivered-hud-notice | kind: reward | severity: info | Pedicure kit makes Carl's bare feet shiny and glittery."
+    evidence:
+      - sourceId: src-01
+        locator:
+          book: 1
+        relationship: supports
+        confidence: corroborated
+    unknowns:
+      - verbatim_notice_text_unrecorded
+  - id: F2-GER-002
+    domain: pet
+    kind: event
+    claim:
+      summary: "Mongo is carried in an unenchanted gerbil cage in Book 1: Chapter 47 to prevent teleporting away in safe rooms."
+      detail: "concept: gear-loadout | subject: Gerbil Cage | owner: mongo | action: equipped | slot: Carrier | equippedOn: mongo | triggeredBy: action:safe-room transport | book: 1 | chapter: 47 | delivery: timeline-event-only-unestablished | Used prior to and during initial Floor 2 safe-room entries."
+    evidence:
+      - sourceId: src-04
+        locator:
+          book: 1
+          chapter: 47
+        relationship: supports
+        confidence: corroborated
+    unknowns:
+      - notification_delivery_unestablished
+  - id: F2-AFF-001
+    domain: party
+    kind: event
+    claim:
+      summary: "Mongo bonds with Princess Donut and joins the Royal Court of Princess Donut as Royal Steed in Book 1: Chapter 47."
+      detail: "concept: affiliation-rank | subject: Mongo Royal Court Membership | owner: mongo | status: joined | triggeredBy: action:Donut rescues Mongo from brindled vespa | book: 1 | chapter: 47 | delivery: delivered-hud-notice | kind: system | severity: info | Enables Mongo to earn XP."
+    evidence:
+      - sourceId: src-04
+        locator:
+          book: 1
+          chapter: 47
+        relationship: supports
+        confidence: corroborated
+      - sourceId: src-08
+        locator:
+          book: 1
+          chapter: 47
+        relationship: corroborates
+        confidence: corroborated
+    dependencies:
+      - F2-LVL-001
+    unknowns:
+      - verbatim_notice_text_unrecorded
+  - id: F2-AFF-002
+    domain: broadcast
+    kind: event
+    claim:
+      summary: "Princess Donut crosses 1 trillion views during the Rage Elemental escape on Floor 2."
+      detail: "concept: affiliation-rank | subject: Princess Donut 1 Trillion Views Milestone | owner: donut | status: active | triggeredBy: action:Rage Elemental escape | book: 1 | chapter: unstated | delivery: viewer-broadcast | Fulfills broadcast threshold for Former Child Actor class on Floor 3."
+    evidence:
+      - sourceId: src-21
+        locator:
+          book: 1
+        relationship: supports
+        confidence: corroborated

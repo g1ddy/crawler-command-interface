@@ -1,0 +1,319 @@
+schemaVersion: crawler-research/v1
+storyId: dcc
+floor: 5
+sources:
+  - id: src-01
+    kind: wiki
+    trust: corroborating
+    title: "Carl | Dungeon Crawler Carl Wiki"
+    url: https://dungeon-crawler-carl.fandom.com/wiki/Carl
+  - id: src-02
+    kind: wiki
+    trust: corroborating
+    title: "Donut | Dungeon Crawler Carl Wiki"
+    url: https://dungeon-crawler-carl.fandom.com/wiki/Donut
+  - id: src-03
+    kind: wiki
+    trust: corroborating
+    title: "Katia Grim | Dungeon Crawler Carl Wiki"
+    url: https://dungeon-crawler-carl.fandom.com/wiki/Katia_Grim
+  - id: src-04
+    kind: wiki
+    trust: corroborating
+    title: "Mongo | Dungeon Crawler Carl Wiki"
+    url: https://dungeon-crawler-carl.fandom.com/wiki/Mongo
+  - id: src-05
+    kind: wiki
+    trust: corroborating
+    title: "Mordecai | Dungeon Crawler Carl Wiki"
+    url: https://dungeon-crawler-carl.fandom.com/wiki/Mordecai
+  - id: src-06
+    kind: wiki
+    trust: corroborating
+    title: "Samantha | Dungeon Crawler Carl Wiki"
+    url: https://dungeon-crawler-carl.fandom.com/wiki/Samantha
+  - id: src-07
+    kind: wiki
+    trust: corroborating
+    title: "Prepotente | Dungeon Crawler Carl Wiki"
+    url: https://dungeon-crawler-carl.fandom.com/wiki/Prepotente
+  - id: src-08
+    kind: wiki
+    trust: corroborating
+    title: "Royal Court of Princess Donut | Dungeon Crawler Carl Wiki"
+    url: https://dungeon-crawler-carl.fandom.com/wiki/Royal_Court_of_Princess_Donut
+  - id: src-09
+    kind: wiki
+    trust: corroborating
+    title: "Royal Palace of Princess Donut | Dungeon Crawler Carl Wiki"
+    url: https://dungeon-crawler-carl.fandom.com/wiki/Royal_Palace_of_Princess_Donut
+  - id: src-10
+    kind: wiki
+    trust: corroborating
+    title: "Leaderboard | Dungeon Crawler Carl Wiki"
+    url: https://dungeon-crawler-carl.fandom.com/wiki/Leaderboard
+  - id: src-11
+    kind: wiki
+    trust: corroborating
+    title: "Player Stats | Dungeon Crawler Carl Wiki"
+    url: https://dungeon-crawler-carl.fandom.com/wiki/Player_Stats
+  - id: src-18
+    kind: wiki
+    trust: corroborating
+    title: "Xistera | Dungeon Crawler Carl Wiki"
+    url: https://dungeon-crawler-carl.fandom.com/wiki/Xistera
+  - id: src-25
+    kind: wiki
+    trust: corroborating
+    title: "Robot Donut | Dungeon Crawler Carl Wiki"
+    url: https://dungeon-crawler-carl.fandom.com/wiki/Robot_Donut
+claims:
+  - id: F5-LVL-001
+    domain: crawler
+    kind: observation
+    claim:
+      summary: "Carl enters Floor 5 at Level 41, advances to Level 44 (Mid-Floor), and reaches Level 47 on the Final Floor 5 Leaderboard."
+      detail: "concept: level-milestone | subject: Carl Floor 5 Progression | owner: carl | level: 47 | previousLevel: 41 | triggeredBy: level-up:Floor 5 combat xp | book: 4 | chapter: unstated | delivery: viewer-broadcast | Reaches Level 54 by Floor 6 opening."
+    evidence:
+      - sourceId: src-10
+        locator:
+          book: 4
+        relationship: supports
+        confidence: corroborated
+  - id: F5-LVL-002
+    domain: crawler
+    kind: observation
+    claim:
+      summary: "Princess Donut progresses from Level 33 (Opening) to Level 36 (Mid-Floor) and Level 39 (Final Floor 5 Leaderboard)."
+      detail: "concept: level-milestone | subject: Princess Donut Floor 5 Progression | owner: donut | level: 39 | previousLevel: 33 | triggeredBy: level-up:Floor 5 combat xp | book: 4 | chapter: unstated | delivery: viewer-broadcast | Reaches Level 41 by Floor 6 opening."
+    evidence:
+      - sourceId: src-02
+        locator:
+          book: 4
+        relationship: supports
+        confidence: corroborated
+      - sourceId: src-10
+        locator:
+          book: 4
+        relationship: corroborates
+        confidence: corroborated
+  - id: F5-LVL-003
+    domain: crawler
+    kind: observation
+    claim:
+      summary: "Katia Grim advances from Level 41 to Level 44 on Floor 5."
+      detail: "concept: level-milestone | subject: Katia Grim Floor 5 Progression | owner: katia | level: 44 | previousLevel: 41 | triggeredBy: level-up:Floor 5 combat xp | book: 4 | chapter: unstated | delivery: non-carl-recipient | Numeric attributes unstated."
+    evidence:
+      - sourceId: src-03
+        locator:
+          book: 4
+        relationship: supports
+        confidence: corroborated
+  - id: F5-LVL-004
+    domain: pet
+    kind: observation
+    claim:
+      summary: "Mongo advances from Level 29 (Book 4: Chapter 31) to Level 33 (Book 4: Chapter 34) after defeating Denise, the Feral Goose Mother."
+      detail: "concept: level-milestone | subject: Mongo Floor 5 Progression | owner: mongo | level: 33 | previousLevel: 29 | triggeredBy: kill:Denise Feral Goose Mother | book: 4 | chapter: 34 | delivery: non-carl-recipient | Confirmed in Book 4 Chapters 31 and 34."
+    evidence:
+      - sourceId: src-04
+        locator:
+          book: 4
+          chapter: 34
+        relationship: supports
+        confidence: corroborated
+  - id: F5-LVL-005
+    domain: crawler
+    kind: event
+    claim:
+      summary: "Prepotente leaps from Level 38 to Level 55 on Floor 5 after slaying a Level 150 feral god."
+      detail: "concept: level-milestone | subject: Prepotente Feral God Kill Level Jump | owner: prepotente | level: 55 | previousLevel: 38 | triggeredBy: kill:Level 150 feral god | book: 4 | chapter: unstated | delivery: viewer-broadcast | Becomes the highest-level crawler in the dungeon; entered Floor 5 at Level 35."
+    evidence:
+      - sourceId: src-07
+        locator:
+          book: 4
+        relationship: supports
+        confidence: corroborated
+      - sourceId: src-10
+        locator:
+          book: 4
+        relationship: corroborates
+        confidence: corroborated
+  - id: F5-STA-001
+    domain: crawler
+    kind: observation
+    claim:
+      summary: "Princess Donut records CHA 120 in Book 4, extending a Scroll of Meat Hooks to nearly 3 km."
+      detail: "concept: stat-snapshot | subject: Princess Donut Floor 5 CHA 120 | owner: donut | statType: base | CHA: 120 | triggeredBy: level-up:Enhanced Growth Buff | book: 4 | chapter: unstated | delivery: non-carl-recipient | Other exact Floor 5 attributes unstated."
+    evidence:
+      - sourceId: src-11
+        locator:
+          book: 4
+        relationship: supports
+        confidence: corroborated
+  - id: F5-IDN-001
+    domain: crawler
+    kind: event
+    claim:
+      summary: "Princess Donut selects Glass Cannon as her Floor 5 specialty."
+      detail: "concept: identity-progression | subject: Princess Donut Glass Cannon Specialty | owner: donut | triggeredBy: class-selection:Floor 5 Character Actor specialty | book: 4 | chapter: unstated | delivery: non-carl-recipient | Amplifies spell output while missing its +15 CON bonus."
+    evidence:
+      - sourceId: src-02
+        locator:
+          book: 4
+        relationship: supports
+        confidence: corroborated
+  - id: F5-IDN-002
+    domain: other
+    kind: state
+    claim:
+      summary: "Mordecai shifts into his Floor 5 Skyfowl cleric form with clipped wings."
+      detail: "concept: identity-progression | subject: Mordecai Floor 5 Skyfowl Form | owner: mordecai | triggeredBy: floor-rule:Floor 5 transition | book: 4 | chapter: unstated | delivery: timeline-event-only-unestablished | Shelters ~40 dromedarian and changeling children in the Royal Palace."
+    evidence:
+      - sourceId: src-05
+        locator:
+          book: 4
+        relationship: supports
+        confidence: corroborated
+    unknowns:
+      - notification_delivery_unestablished
+  - id: F5-IDN-003
+    domain: other
+    kind: event
+    claim:
+      summary: "Samantha (Psamathe) is freed from her crystallized statue and reverts to the severed 1-HP latex head of a Lika doll."
+      detail: "concept: identity-progression | subject: Samantha Lika Doll Head Form | owner: samantha | triggeredBy: action:Mongo shatters statue in Mad Dune Mage castle | book: 4 | chapter: unstated | delivery: timeline-event-only-unestablished | Functionally indestructible, poison-immune; learns to roll and bite."
+    evidence:
+      - sourceId: src-06
+        locator:
+          book: 4
+        relationship: supports
+        confidence: corroborated
+    unknowns:
+      - notification_delivery_unestablished
+  - id: F5-GER-001
+    domain: equipment
+    kind: event
+    claim:
+      summary: "Carl equips the Enchanted Anarchist's Battle Rattle, Drakea's Enchanted Kerchief of Disorder, Enchanted Toe Ring of the Leprous Bandit, and Enchanted Xistera Extension Slot on Floor 5."
+      detail: "concept: gear-loadout | subject: Carl Floor 5 Core Loadout Overhaul | owner: carl | action: equipped | slot: Torso / Head / Feet / Weapon Attachment | equippedOn: carl | triggeredBy: box:Floor 5 loot and OIPAN benefactor gift | book: 4 | chapter: unstated | delivery: delivered-hud-notice | kind: reward | severity: info | Battle Rattle adds +1 to all stats per sewn patch; Xistera Extension throws withering spirit's head 500m x STR."
+    evidence:
+      - sourceId: src-01
+        locator:
+          book: 4
+        relationship: supports
+        confidence: corroborated
+      - sourceId: src-18
+        locator:
+          book: 4
+        relationship: corroborates
+        confidence: corroborated
+    unknowns:
+      - verbatim_notice_text_unrecorded
+  - id: F5-GER-002
+    domain: equipment
+    kind: event
+    claim:
+      summary: "Katia Grim equips the Left Fang of the Green Sultan (gifted by Carl) in her Weapon slot on Floor 5."
+      detail: "concept: gear-loadout | subject: Left Fang of the Green Sultan | owner: katia | action: equipped | slot: Weapon | equippedOn: katia | triggeredBy: action:Carl gift | book: 4 | chapter: unstated | delivery: non-carl-recipient | Half of Eva's lost weapon."
+    evidence:
+      - sourceId: src-03
+        locator:
+          book: 4
+        relationship: supports
+        confidence: corroborated
+  - id: F5-GER-003
+    domain: pet
+    kind: event
+    claim:
+      summary: "Mongo replaces his Floor 3 fang caps with Mongo's Teeth Caps (+15% movement speed, +15% STR) in Book 4: Chapter 31."
+      detail: "concept: gear-loadout | subject: Mongo's Teeth Caps | owner: mongo | action: upgraded | slot: Teeth | equippedOn: mongo | triggeredBy: action:equipping pet gear | book: 4 | chapter: 31 | delivery: non-carl-recipient | Replaces Enchanted Fang Caps of the Expectorating Tizheruk."
+    evidence:
+      - sourceId: src-04
+        locator:
+          book: 4
+          chapter: 31
+        relationship: supports
+        confidence: corroborated
+  - id: F5-TIT-001
+    domain: crawler
+    kind: event
+    claim:
+      summary: "Carl becomes an Acolyte / Adherent of Emberus, spawning a Sun Shrine in the Royal Palace and applying Emberus Tattoos to both hands."
+      detail: "concept: title-deity-sponsor | subject: Acolyte of Emberus | owner: carl | triggeredBy: achievement:Floor 4/5 deity quest | book: 4 | chapter: unstated | delivery: delivered-hud-notice | kind: quest | severity: info | Requires daily blood offering and 5% of looted gold."
+    evidence:
+      - sourceId: src-01
+        locator:
+          book: 4
+        relationship: supports
+        confidence: corroborated
+      - sourceId: src-09
+        locator:
+          book: 4
+        relationship: corroborates
+        confidence: corroborated
+    unknowns:
+      - verbatim_notice_text_unrecorded
+  - id: F5-TIT-002
+    domain: broadcast
+    kind: event
+    claim:
+      summary: "Princess Donut wins a record sponsorship from Veriluxx RealPet Companions (receiving Robot Donut), while Katia is sponsored by Squim Conglomerate."
+      detail: "concept: title-deity-sponsor | subject: Floor 5 Sponsor Contracts | owner: party | triggeredBy: patron-auction:Floor 5 sponsor bidding | book: 4 | chapter: unstated | delivery: viewer-broadcast | Carl sabotages Robot Donut on his Sapper's Table, mortally injuring Loita."
+    evidence:
+      - sourceId: src-02
+        locator:
+          book: 4
+        relationship: supports
+        confidence: corroborated
+      - sourceId: src-03
+        locator:
+          book: 4
+        relationship: corroborates
+        confidence: corroborated
+      - sourceId: src-25
+        locator:
+          book: 4
+        relationship: corroborates
+        confidence: corroborated
+  - id: F5-AFF-001
+    domain: party
+    kind: event
+    claim:
+      summary: "Princess Donut hires Samantha as Royal Palace Trainer via the personal space menu loophole on Floor 5."
+      detail: "concept: affiliation-rank | subject: Samantha Royal Palace Trainer Hire | owner: samantha | status: joined | triggeredBy: action:personal space menu loophole | book: 4 | chapter: unstated | delivery: non-carl-recipient | Non-crawler staff status allows Samantha to transfer between floors."
+    evidence:
+      - sourceId: src-06
+        locator:
+          book: 4
+        relationship: supports
+        confidence: corroborated
+      - sourceId: src-08
+        locator:
+          book: 4
+        relationship: corroborates
+        confidence: corroborated
+    dependencies:
+      - F5-IDN-003
+  - id: F5-AFF-002
+    domain: broadcast
+    kind: observation
+    claim:
+      summary: "Final Floor 5 Leaderboard ranks Carl #1 (Level 47), Prepotente #3 (Level 55), and Princess Donut #4 (Level 39); Carl and Donut are named Co-Warlords of the Princess Posse."
+      detail: "concept: affiliation-rank | subject: Final Floor 5 Leaderboard and Princess Posse Filing | owner: party | rank: 1 | triggeredBy: floor-rule:Final Floor 5 recap | book: 4 | chapter: unstated | delivery: viewer-broadcast | Katia's Floor 5 Leaderboard return is disputed between src-03 and src-10."
+    evidence:
+      - sourceId: src-10
+        locator:
+          book: 4
+        relationship: supports
+        confidence: corroborated
+      - sourceId: src-08
+        locator:
+          book: 4
+        relationship: corroborates
+        confidence: corroborated
+      - sourceId: src-03
+        locator:
+          book: 4
+        relationship: contradicts
+        confidence: disputed

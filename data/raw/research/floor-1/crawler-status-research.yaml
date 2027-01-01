@@ -1,0 +1,228 @@
+schemaVersion: crawler-research/v1
+storyId: dcc
+floor: 1
+sources:
+  - id: src-01
+    kind: wiki
+    trust: corroborating
+    title: "Carl | Dungeon Crawler Carl Wiki"
+    url: https://dungeon-crawler-carl.fandom.com/wiki/Carl
+  - id: src-02
+    kind: wiki
+    trust: corroborating
+    title: "Donut | Dungeon Crawler Carl Wiki"
+    url: https://dungeon-crawler-carl.fandom.com/wiki/Donut
+  - id: src-05
+    kind: wiki
+    trust: corroborating
+    title: "Mordecai | Dungeon Crawler Carl Wiki"
+    url: https://dungeon-crawler-carl.fandom.com/wiki/Mordecai
+  - id: src-08
+    kind: wiki
+    trust: corroborating
+    title: "Royal Court of Princess Donut | Dungeon Crawler Carl Wiki"
+    url: https://dungeon-crawler-carl.fandom.com/wiki/Royal_Court_of_Princess_Donut
+  - id: src-11
+    kind: wiki
+    trust: corroborating
+    title: "Player Stats | Dungeon Crawler Carl Wiki"
+    url: https://dungeon-crawler-carl.fandom.com/wiki/Player_Stats
+  - id: src-16
+    kind: wiki
+    trust: corroborating
+    title: "Enchanted Crown of the Sepsis Whore | Dungeon Crawler Carl Wiki"
+    url: https://dungeon-crawler-carl.fandom.com/wiki/Enchanted_Crown_of_the_Sepsis_Whore
+  - id: src-40
+    kind: discussion
+    trust: candidate
+    title: "Carl's Stats (r/DungeonCrawlerCarl thread)"
+    url: https://www.reddit.com/r/DungeonCrawlerCarl/comments/uzx6my/carls_stats/
+claims:
+  - id: F1-STA-001
+    domain: crawler
+    kind: observation
+    claim:
+      summary: "Carl starts Floor 1 with base attributes STR 6, INT 3, CON 5, DEX 5, CHA 4, and 3 MP."
+      detail: "concept: stat-snapshot | subject: Carl Starting Base Stats | owner: carl | statType: base | STR: 6 | INT: 3 | CON: 5 | DEX: 5 | CHA: 4 | MP: 3 | triggeredBy: floor-rule:dungeon entry | book: 1 | chapter: unstated | delivery: timeline-event-only-unestablished | Base stats yield ~15s potion cooldown and ~1 MP/hour regen; HP is unstated."
+    evidence:
+      - sourceId: src-11
+        locator:
+          book: 1
+        relationship: supports
+        confidence: corroborated
+    unknowns:
+      - notification_delivery_unestablished
+  - id: F1-STA-002
+    domain: crawler
+    kind: observation
+    claim:
+      summary: "Carl reaches modified STR 9 (+3 from Enchanted Toe Ring) and modified CON 9 (+4 from gear) on Floor 1."
+      detail: "concept: stat-snapshot | subject: Carl Floor 1 Modified Stats | owner: carl | statType: modified | STR: 9 | CON: 9 | triggeredBy: action:equipping gear | book: 1 | chapter: unstated | delivery: timeline-event-only-unestablished | Source src-11 attributes +4 CON to Nightgaunt Cloak while candidate src-40 attributes +4 CON to Trollskin Shirt."
+    evidence:
+      - sourceId: src-11
+        locator:
+          book: 1
+        relationship: supports
+        confidence: disputed
+      - sourceId: src-40
+        locator:
+          book: 1
+        relationship: contradicts
+        confidence: candidate
+    unknowns:
+      - notification_delivery_unestablished
+  - id: F1-STA-003
+    domain: crawler
+    kind: observation
+    claim:
+      summary: "Princess Donut records early Floor 1 snapshots of STR 18 and INT 17 (17 MP) with Enhanced Growth Buff active."
+      detail: "concept: stat-snapshot | subject: Princess Donut Floor 1 Stats | owner: donut | statType: base | STR: 18 | INT: 17 | CON: 2 | DEX: 8 | MP: 17 | triggeredBy: action:Enhanced Pet Biscuit | book: 1 | chapter: unstated | delivery: non-carl-recipient | Enhanced Growth Buff auto-assigns +1 STR, +1 INT, +2 CHA per level, leaving base CON 2 and DEX 8."
+    evidence:
+      - sourceId: src-02
+        locator:
+          book: 1
+        relationship: supports
+        confidence: corroborated
+      - sourceId: src-11
+        locator:
+          book: 1
+        relationship: corroborates
+        confidence: corroborated
+  - id: F1-IDN-001
+    domain: crawler
+    kind: event
+    claim:
+      summary: "Princess Donut consumes an Enhanced Pet Biscuit and transforms from a pet into a sapient Persian Cat crawler."
+      detail: "concept: identity-progression | subject: Princess Donut Sapience | owner: donut | triggeredBy: action:Enhanced Pet Biscuit | book: 1 | chapter: unstated | delivery: delivered-hud-notice | kind: progression | severity: info | Raises INT to at least 2 and activates Enhanced Growth Buff."
+    evidence:
+      - sourceId: src-02
+        locator:
+          book: 1
+        relationship: supports
+        confidence: corroborated
+      - sourceId: src-11
+        locator:
+          book: 1
+        relationship: corroborates
+        confidence: corroborated
+    unknowns:
+      - verbatim_notice_text_unrecorded
+  - id: F1-IDN-002
+    domain: other
+    kind: state
+    claim:
+      summary: "Mordecai occupies a Rat-kin (\"Rat Hooligan\") form as a Level 50 Tutorial Guild Game Guide on Floor 1."
+      detail: "concept: identity-progression | subject: Mordecai Floor 1 Form | owner: mordecai | triggeredBy: floor-rule:Tutorial Guild assignment | book: 1 | chapter: 3 | delivery: timeline-event-only-unestablished | Non-combatant NPC working off final indentureship."
+    evidence:
+      - sourceId: src-05
+        locator:
+          book: 1
+          chapter: 3
+        relationship: supports
+        confidence: corroborated
+    unknowns:
+      - notification_delivery_unestablished
+  - id: F1-GER-001
+    domain: equipment
+    kind: event
+    claim:
+      summary: "Carl equips the Enchanted Trollskin Shirt of Pummeling in his Torso slot on Floor 1."
+      detail: "concept: gear-loadout | subject: Enchanted Trollskin Shirt of Pummeling | owner: carl | action: equipped | slot: Torso | equippedOn: carl | triggeredBy: box:Floor 1 loot | book: 1 | chapter: unstated | delivery: delivered-hud-notice | kind: reward | severity: info | Worn beneath an unenchanted leather jacket."
+    evidence:
+      - sourceId: src-01
+        locator:
+          book: 1
+        relationship: supports
+        confidence: corroborated
+    unknowns:
+      - verbatim_notice_text_unrecorded
+  - id: F1-GER-002
+    domain: equipment
+    kind: event
+    claim:
+      summary: "Carl equips the Enchanted Nightgaunt Cloak of Stoutness in his Cloak slot on Floor 1."
+      detail: "concept: gear-loadout | subject: Enchanted Nightgaunt Cloak of Stoutness | owner: carl | action: equipped | slot: Cloak | equippedOn: carl | triggeredBy: box:Floor 1 loot | book: 1 | chapter: unstated | delivery: delivered-hud-notice | kind: reward | severity: info | Attributed +4 CON in src-11."
+    evidence:
+      - sourceId: src-01
+        locator:
+          book: 1
+        relationship: supports
+        confidence: corroborated
+      - sourceId: src-11
+        locator:
+          book: 1
+        relationship: corroborates
+        confidence: corroborated
+    unknowns:
+      - verbatim_notice_text_unrecorded
+  - id: F1-GER-003
+    domain: equipment
+    kind: event
+    claim:
+      summary: "Carl equips an Enchanted Toe Ring (+3 STR) in his Feet slot on Floor 1."
+      detail: "concept: gear-loadout | subject: Enchanted Toe Ring | owner: carl | action: equipped | slot: Feet | equippedOn: carl | triggeredBy: box:Floor 1 loot | book: 1 | chapter: unstated | delivery: delivered-hud-notice | kind: reward | severity: info | Grants +3 STR."
+    evidence:
+      - sourceId: src-01
+        locator:
+          book: 1
+        relationship: supports
+        confidence: corroborated
+      - sourceId: src-11
+        locator:
+          book: 1
+        relationship: corroborates
+        confidence: corroborated
+    unknowns:
+      - verbatim_notice_text_unrecorded
+  - id: F1-GER-004
+    domain: equipment
+    kind: event
+    claim:
+      summary: "Princess Donut equips the Enchanted Crown of the Sepsis Whore in her Head slot from a Legendary Quadruped Box."
+      detail: "concept: gear-loadout | subject: Enchanted Crown of the Sepsis Whore | owner: donut | action: equipped | slot: Head | equippedOn: donut | triggeredBy: box:Legendary Quadruped Box | book: 1 | chapter: unstated | delivery: non-carl-recipient | Unique Fleeting tiara granting +5 INT, +5 Good First Impression, 15% Sepsis chance, and binding Donut to the Floor 9 Blood Sultanate succession."
+    evidence:
+      - sourceId: src-02
+        locator:
+          book: 1
+        relationship: supports
+        confidence: corroborated
+      - sourceId: src-16
+        locator:
+          book: 1
+        relationship: corroborates
+        confidence: corroborated
+  - id: F1-TIT-001
+    domain: crawler
+    kind: event
+    claim:
+      summary: "Carl is assigned the party title Royal Bodyguard by Princess Donut on Floor 1."
+      detail: "concept: title-deity-sponsor | subject: Royal Bodyguard | owner: carl | triggeredBy: party:Donut title assignment | book: 1 | chapter: unstated | delivery: delivered-hud-notice | kind: system | severity: info | Assigned after Donut assumes Party Leadership."
+    evidence:
+      - sourceId: src-01
+        locator:
+          book: 1
+        relationship: supports
+        confidence: corroborated
+      - sourceId: src-08
+        locator:
+          book: 1
+        relationship: corroborates
+        confidence: corroborated
+    unknowns:
+      - verbatim_notice_text_unrecorded
+  - id: F1-AFF-001
+    domain: party
+    kind: event
+    claim:
+      summary: "Carl and Princess Donut found the Royal Court of Princess Donut, with Donut becoming Party Leader after her biscuit transformation."
+      detail: "concept: affiliation-rank | subject: Royal Court of Princess Donut | owner: party | status: active | triggeredBy: party:party founding and stat leadership rule | book: 1 | chapter: unstated | delivery: delivered-hud-notice | kind: system | severity: info | Donut automatically takes Party Leadership due to higher combined base stats."
+    evidence:
+      - sourceId: src-08
+        locator:
+          book: 1
+        relationship: supports
+        confidence: corroborated
+    dependencies:
+      - F1-IDN-001
+    unknowns:
+      - verbatim_notice_text_unrecorded

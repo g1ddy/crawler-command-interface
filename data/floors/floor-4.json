@@ -3482,6 +3482,30 @@
       "order": 59
     },
     {
+      "id": "evt-f4-ring-divine-suffering-unequipped",
+      "type": "ItemUnequipped",
+      "position": {
+        "floor": 4,
+        "book": 3,
+        "chapter": 19
+      },
+      "summary": "Carl unequips the Enchanted Night Wyrm's Ring of Divine Suffering on Mordecai's warning in Book 3, Chapter 19.",
+      "causationId": "evt-f4-ring-divine-suffering-equipped",
+      "itemInstanceId": "inst-f4-ring-divine-suffering",
+      "slot": "RING",
+      "evidence": [
+        {
+          "sourceId": "src-fandom-ring-divine-suffering",
+          "locator": {
+            "book": 3,
+            "chapter": 19
+          },
+          "confidence": "confirmed"
+        }
+      ],
+      "order": 60
+    },
+    {
       "id": "evt-f4-broadcast-planet-beautiful",
       "type": "NarrativeEvent",
       "kind": "episode-released",
@@ -3501,7 +3525,7 @@
           "confidence": "confirmed"
         }
       ],
-      "order": 60
+      "order": 61
     },
     {
       "id": "evt-f4-msg-sledge-chat",
@@ -3535,7 +3559,7 @@
           "confidence": "confirmed"
         }
       ],
-      "order": 61
+      "order": 62
     },
     {
       "id": "evt-f4-mongo-level-23",
@@ -3557,7 +3581,7 @@
           }
         }
       ],
-      "order": 62
+      "order": 63
     },
     {
       "id": "evt-f4-f4-awd-001",
@@ -3587,7 +3611,7 @@
           }
         }
       ],
-      "order": 63
+      "order": 64
     },
     {
       "id": "evt-f4-katia-permanent-member",
@@ -3617,7 +3641,7 @@
           }
         }
       ],
-      "order": 64
+      "order": 65
     },
     {
       "id": "evt-f4-f4-ach-010",
@@ -3651,7 +3675,7 @@
         "severity": "info",
         "title": "Achievement Unlocked: Mentally Unstable Clothing Hoarder"
       },
-      "order": 65
+      "order": 66
     },
     {
       "id": "evt-f4-leaderboard-ep21",
@@ -3741,7 +3765,7 @@
           "confidence": "confirmed"
         }
       ],
-      "order": 66
+      "order": 67
     },
     {
       "id": "evt-f4-carl-level-34",
@@ -3763,7 +3787,7 @@
           "confidence": "confirmed"
         }
       ],
-      "order": 67
+      "order": 68
     },
     {
       "id": "evt-f4-broadcast-ep21-telemetry",
@@ -3787,7 +3811,7 @@
           "confidence": "confirmed"
         }
       ],
-      "order": 68
+      "order": 69
     },
     {
       "id": "evt-f4-msg-zev-pr-warning",
@@ -3820,7 +3844,7 @@
           "confidence": "corroborated"
         }
       ],
-      "order": 69
+      "order": 70
     },
     {
       "id": "evt-f4-skill-carl-explosives-lvl11",
@@ -3862,7 +3886,7 @@
           }
         }
       ],
-      "order": 70
+      "order": 71
     },
     {
       "id": "evt-f4-msg-donita-grace-stop24",
@@ -3895,7 +3919,7 @@
           "confidence": "confirmed"
         }
       ],
-      "order": 71
+      "order": 72
     },
     {
       "id": "evt-f4-self-destruct",
@@ -3925,7 +3949,7 @@
           }
         }
       ],
-      "order": 72
+      "order": 73
     },
     {
       "id": "evt-f4-mordecai-chaco-timeout",
@@ -3968,7 +3992,7 @@
           }
         }
       ],
-      "order": 73
+      "order": 74
     },
     {
       "id": "evt-f4-auto-buckler-acquired",
@@ -3997,7 +4021,7 @@
           "confidence": "confirmed"
         }
       ],
-      "order": 74
+      "order": 75
     },
     {
       "id": "evt-f4-auto-buckler-equipped",
@@ -4021,7 +4045,7 @@
           "confidence": "confirmed"
         }
       ],
-      "order": 75
+      "order": 76
     },
     {
       "id": "evt-f4-mongo-level-26",
@@ -4043,7 +4067,7 @@
           }
         }
       ],
-      "order": 76
+      "order": 77
     },
     {
       "id": "evt-f4-spine-004",
@@ -4073,7 +4097,7 @@
           }
         }
       ],
-      "order": 77
+      "order": 78
     },
     {
       "id": "evt-f4-skill-donut-queasy-resistance",
@@ -4097,7 +4121,7 @@
           }
         }
       ],
-      "order": 78
+      "order": 79
     },
     {
       "id": "evt-f4-f4-ach-011",
@@ -4132,7 +4156,7 @@
         "severity": "info",
         "title": "Achievement Unlocked: Let There Be Chaos"
       },
-      "order": 79
+      "order": 80
     },
     {
       "id": "evt-f4-stairwells-unlocked",
@@ -4169,7 +4193,7 @@
           }
         }
       ],
-      "order": 80
+      "order": 81
     },
     {
       "id": "evt-f4-f4-ach-012",
@@ -4204,7 +4228,7 @@
         "severity": "info",
         "title": "Achievement Unlocked: Divine Epiphany"
       },
-      "order": 81
+      "order": 82
     },
     {
       "id": "evt-f4-f4-ach-014",
@@ -4239,7 +4263,7 @@
         "severity": "success",
         "title": "Achievement Unlocked: Smushed for Daddy"
       },
-      "order": 82
+      "order": 83
     },
     {
       "id": "evt-f4-broadcast-death-challenge",
@@ -4261,7 +4285,7 @@
           "confidence": "confirmed"
         }
       ],
-      "order": 83
+      "order": 84
     },
     {
       "id": "evt-f4-f4-ach-013",
@@ -4296,7 +4320,7 @@
         "severity": "success",
         "title": "Achievement Unlocked: Indomitable"
       },
-      "order": 84
+      "order": 85
     },
     {
       "id": "evt-f4-legendary-deity-box-acquired",
@@ -4326,7 +4350,7 @@
           "confidence": "confirmed"
         }
       ],
-      "order": 85
+      "order": 86
     },
     {
       "id": "evt-f4-f4-ach-015",
@@ -4361,7 +4385,7 @@
         "severity": "success",
         "title": "Achievement Unlocked: Hail Mary"
       },
-      "order": 86
+      "order": 87
     },
     {
       "id": "evt-f4-f4-ach-016",
@@ -4396,7 +4420,7 @@
         "severity": "success",
         "title": "Achievement Unlocked: Extinction Event"
       },
-      "order": 87
+      "order": 88
     },
     {
       "id": "evt-f4-carl-level-41",
@@ -4418,7 +4442,7 @@
           "confidence": "confirmed"
         }
       ],
-      "order": 88
+      "order": 89
     },
     {
       "id": "evt-f4-broadcast-odette-4",
@@ -4439,7 +4463,7 @@
           "confidence": "confirmed"
         }
       ],
-      "order": 89
+      "order": 90
     },
     {
       "id": "evt-f4-f4-ttl-003",
@@ -4466,7 +4490,7 @@
           }
         }
       ],
-      "order": 90
+      "order": 91
     },
     {
       "id": "evt-f4-descended",
@@ -4495,7 +4519,7 @@
           }
         }
       ],
-      "order": 91
+      "order": 92
     }
   ]
 }

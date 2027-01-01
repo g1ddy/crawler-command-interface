@@ -1065,6 +1065,20 @@
       "trust": "candidate",
       "title": "Bookworm AI — The Butcher's Masquerade Recap",
       "url": "https://wiki.bookwormai.app/dungeon-crawler-carl/books/the-butchers-masquerade-dungeon-crawler-carl-book-5"
+    },
+    {
+      "id": "src-fandom-ring-divine-suffering",
+      "kind": "wiki",
+      "trust": "corroborating",
+      "title": "Enchanted Night Wyrm's Ring of Divine Suffering",
+      "url": "https://dungeon-crawler-carl.fandom.com/wiki/Enchanted_Night_Wyrm%27s_Ring_of_Divine_Suffering"
+    },
+    {
+      "id": "src-fandom-player-stats",
+      "kind": "wiki",
+      "trust": "corroborating",
+      "title": "Player Stats | Dungeon Crawler Carl Wiki",
+      "url": "https://dungeon-crawler-carl.fandom.com/wiki/Player_Stats"
     }
   ],
   "catalog": {
@@ -1996,6 +2010,29 @@
       "order": 15
     },
     {
+      "id": "evt-f6-ring-divine-suffering-equipped",
+      "type": "ItemEquipped",
+      "position": {
+        "floor": 6,
+        "book": 5,
+        "chapter": 5
+      },
+      "summary": "Carl re-equips and activates his Enchanted Night Wyrm's Ring of Divine Suffering against hunter Chin'Dua on Floor 6.",
+      "itemInstanceId": "inst-f4-ring-divine-suffering",
+      "slot": "RING",
+      "evidence": [
+        {
+          "sourceId": "src-fandom-ring-divine-suffering",
+          "locator": {
+            "book": 5,
+            "chapter": 5
+          },
+          "confidence": "corroborated"
+        }
+      ],
+      "order": 16
+    },
+    {
       "id": "evt-f6-f6-ach-002",
       "type": "AchievementUnlocked",
       "achievementId": "achievement-f6-you-crossed-a-line-you-didn-t-even-know-was-ther",
@@ -2027,7 +2064,7 @@
         "severity": "warning",
         "title": "Achievement Unlocked: You Crossed a Line You Didn't Even Know Was There"
       },
-      "order": 16
+      "order": 17
     },
     {
       "id": "evt-f6-f6-ach-003",
@@ -2061,7 +2098,7 @@
         "severity": "success",
         "title": "Achievement Unlocked: The Hand that Claws the Master (x35)"
       },
-      "order": 17
+      "order": 18
     },
     {
       "id": "evt-f6-spell-donut-laundry-day-lvl1",
@@ -2101,7 +2138,7 @@
           }
         }
       ],
-      "order": 18
+      "order": 19
     },
     {
       "id": "evt-f6-mongo-mates-kiwi",
@@ -2131,7 +2168,7 @@
           }
         }
       ],
-      "order": 19
+      "order": 20
     },
     {
       "id": "evt-f6-f6-qst-001",
@@ -2171,7 +2208,7 @@
         "severity": "info",
         "title": "Quest Started: The Recital"
       },
-      "order": 20
+      "order": 21
     },
     {
       "id": "evt-f6-f6-ttl-001",
@@ -2201,7 +2238,7 @@
           }
         }
       ],
-      "order": 21
+      "order": 22
     },
     {
       "id": "evt-f6-f6-qst-003",
@@ -2239,7 +2276,7 @@
         "severity": "info",
         "title": "Quest Started: The Vengeance of the Daughter — Part One of Two"
       },
-      "order": 22
+      "order": 23
     },
     {
       "id": "evt-f6-sponsorship-carl-apothecary",
@@ -2289,7 +2326,7 @@
           }
         }
       ],
-      "order": 23
+      "order": 24
     },
     {
       "id": "evt-f6-sponsorship-donut-apothecary",
@@ -2332,7 +2369,7 @@
           }
         }
       ],
-      "order": 24
+      "order": 25
     },
     {
       "id": "evt-f6-sponsorship-katia-apothecary",
@@ -2374,7 +2411,7 @@
           }
         }
       ],
-      "order": 25
+      "order": 26
     },
     {
       "id": "evt-f6-spine-002",
@@ -2404,7 +2441,7 @@
           }
         }
       ],
-      "order": 26
+      "order": 27
     },
     {
       "id": "evt-f6-broadcast-odette-beatrice-show",
@@ -2426,7 +2463,7 @@
           }
         }
       ],
-      "order": 27
+      "order": 28
     },
     {
       "id": "evt-f6-sponsorship-carl-valtay-voided",
@@ -2477,7 +2514,7 @@
           }
         }
       ],
-      "order": 28
+      "order": 29
     },
     {
       "id": "evt-f6-safehome-yolanda-founded",
@@ -2507,7 +2544,7 @@
           }
         }
       ],
-      "order": 29
+      "order": 30
     },
     {
       "id": "evt-f6-royal-court-joins-guild",
@@ -2551,7 +2588,7 @@
         "severity": "info",
         "title": "The Royal Court of Princess Donut joins Safehome Yolanda in Book 5, Chapter 21."
       },
-      "order": 30
+      "order": 31
     },
     {
       "id": "evt-f6-katia-party-left",
@@ -2602,7 +2639,7 @@
         "severity": "warning",
         "title": "Katia Grim formally leaves The Royal Court of Princess Donut in Book 5, Chapter 21 to lead Team Katia."
       },
-      "order": 31
+      "order": 32
     },
     {
       "id": "evt-f6-chat-guild-safehome-yolanda-unlocked",
@@ -2639,7 +2676,7 @@
           }
         }
       ],
-      "order": 32
+      "order": 33
     },
     {
       "id": "evt-f6-f6-ach-016",
@@ -2674,7 +2711,7 @@
         "severity": "success",
         "title": "Achievement Unlocked: B'sieging"
       },
-      "order": 33
+      "order": 34
     },
     {
       "id": "evt-f6-spell-donut-fireball-lvl10",
@@ -2717,7 +2754,7 @@
           }
         }
       ],
-      "order": 34
+      "order": 35
     },
     {
       "id": "evt-f6-obsidian-bracelet-acquired",
@@ -2746,7 +2783,7 @@
           "confidence": "confirmed"
         }
       ],
-      "order": 35
+      "order": 36
     },
     {
       "id": "evt-f6-msg-katia-langley-wipeout",
@@ -2780,7 +2817,7 @@
           }
         }
       ],
-      "order": 36
+      "order": 37
     },
     {
       "id": "evt-f6-f6-qst-002",
@@ -2811,7 +2848,7 @@
         "severity": "info",
         "title": "Quest Updated: The Recital"
       },
-      "order": 37
+      "order": 38
     },
     {
       "id": "evt-f6-f6-qst-004",
@@ -2851,7 +2888,7 @@
         "severity": "success",
         "title": "Quest Completed: The Vengeance of the Daughter — Part One of Two"
       },
-      "order": 38
+      "order": 39
     },
     {
       "id": "evt-f6-f6-qst-005",
@@ -2883,7 +2920,7 @@
         "severity": "info",
         "title": "Quest Started: The Vengeance of the Daughter — Part Two of Two"
       },
-      "order": 39
+      "order": 40
     },
     {
       "id": "evt-f6-skill-carl-dangerous-explosives",
@@ -2918,7 +2955,7 @@
           }
         }
       ],
-      "order": 40
+      "order": 41
     },
     {
       "id": "evt-f6-broadcast-crawlcon-panel",
@@ -2940,7 +2977,7 @@
           }
         }
       ],
-      "order": 41
+      "order": 42
     },
     {
       "id": "evt-f6-f6-ach-009",
@@ -2974,7 +3011,7 @@
         "severity": "success",
         "title": "Achievement Unlocked: Bisected"
       },
-      "order": 42
+      "order": 43
     },
     {
       "id": "evt-f6-sponsorship-carl-plenty",
@@ -3025,7 +3062,7 @@
           }
         }
       ],
-      "order": 43
+      "order": 44
     },
     {
       "id": "evt-f6-spell-donut-laundry-day-lvl9",
@@ -3058,7 +3095,7 @@
           }
         }
       ],
-      "order": 44
+      "order": 45
     },
     {
       "id": "evt-f6-leaderboard-miriam-fallen",
@@ -3087,7 +3124,7 @@
           }
         }
       ],
-      "order": 45
+      "order": 46
     },
     {
       "id": "evt-f6-creeping-apocalypse",
@@ -3123,7 +3160,7 @@
         "severity": "critical",
         "title": "In Chapter 48, The Creeping Apocalypse mandatory world quest runs from dawn to sunset before failing."
       },
-      "order": 46
+      "order": 47
     },
     {
       "id": "evt-f6-rule-blood-bar",
@@ -3159,7 +3196,7 @@
         "severity": "critical",
         "title": "Failing The Creeping Apocalypse in Chapter 48 permanently activates 10-hour Blood Bar safe-area limits and 4.5 km/hr lethal Gehenna Bramble walls."
       },
-      "order": 47
+      "order": 48
     },
     {
       "id": "evt-f6-spine-003",
@@ -3189,7 +3226,7 @@
           }
         }
       ],
-      "order": 48
+      "order": 49
     },
     {
       "id": "evt-f6-f6-qst-007",
@@ -3227,7 +3264,7 @@
         "severity": "warning",
         "title": "Quest Started: The Creeping Apocalypse"
       },
-      "order": 49
+      "order": 50
     },
     {
       "id": "evt-f6-charm-animal-potion-acquired",
@@ -3256,7 +3293,7 @@
           "confidence": "confirmed"
         }
       ],
-      "order": 50
+      "order": 51
     },
     {
       "id": "evt-f6-charm-animal-potion-consumed",
@@ -3284,7 +3321,7 @@
           "confidence": "confirmed"
         }
       ],
-      "order": 51
+      "order": 52
     },
     {
       "id": "evt-f6-f6-qst-008",
@@ -3323,7 +3360,7 @@
         "title": "Quest Failed: The Creeping Apocalypse"
       },
       "causationId": "evt-f6-f6-qst-007",
-      "order": 52
+      "order": 53
     },
     {
       "id": "evt-f6-spell-donut-laundry-day-lvl12",
@@ -3371,7 +3408,7 @@
           }
         }
       ],
-      "order": 53
+      "order": 54
     },
     {
       "id": "evt-f6-katia-floor6-skills-spells",
@@ -3409,7 +3446,7 @@
           }
         }
       ],
-      "order": 54
+      "order": 55
     },
     {
       "id": "evt-f6-carl-str-100",
@@ -3430,7 +3467,7 @@
           "confidence": "confirmed"
         }
       ],
-      "order": 55
+      "order": 56
     },
     {
       "id": "evt-f6-f6-ach-015",
@@ -3465,7 +3502,7 @@
         "title": "Achievement Unlocked: What Big Muscles You Have!"
       },
       "causationId": "evt-f6-carl-str-100",
-      "order": 56
+      "order": 57
     },
     {
       "id": "evt-f6-cookbook-masquerade-plans",
@@ -3495,7 +3532,7 @@
           }
         }
       ],
-      "order": 57
+      "order": 58
     },
     {
       "id": "evt-f6-kiwi-charmed-minion",
@@ -3515,7 +3552,7 @@
           }
         }
       ],
-      "order": 58
+      "order": 59
     },
     {
       "id": "evt-f6-katia-crown-sepsis-whore",
@@ -3556,7 +3593,7 @@
           }
         }
       ],
-      "order": 59
+      "order": 60
     },
     {
       "id": "evt-f6-samantha-masquerade-flight",
@@ -3585,7 +3622,7 @@
           "note": "Samantha wiki erroneously cites Chapter 26 (Fort Freedom) for the Masquerade control-room climax."
         }
       ],
-      "order": 60
+      "order": 61
     },
     {
       "id": "evt-f6-f6-ach-004",
@@ -3618,7 +3655,7 @@
         "severity": "success",
         "title": "Achievement Unlocked: Mass Casualty Event"
       },
-      "order": 61
+      "order": 62
     },
     {
       "id": "evt-f6-f6-ach-005",
@@ -3651,7 +3688,7 @@
         "severity": "success",
         "title": "Achievement Unlocked: Insurgent"
       },
-      "order": 62
+      "order": 63
     },
     {
       "id": "evt-f6-f6-ach-006",
@@ -3684,7 +3721,7 @@
         "severity": "success",
         "title": "Achievement Unlocked: Double-Billed"
       },
-      "order": 63
+      "order": 64
     },
     {
       "id": "evt-f6-f6-ach-007",
@@ -3717,7 +3754,7 @@
         "severity": "info",
         "title": "Achievement Unlocked: Premature Questjaculation"
       },
-      "order": 64
+      "order": 65
     },
     {
       "id": "evt-f6-f6-ach-008",
@@ -3750,7 +3787,7 @@
         "severity": "info",
         "title": "Achievement Unlocked: Uprooted"
       },
-      "order": 65
+      "order": 66
     },
     {
       "id": "evt-f6-f6-ach-010",
@@ -3783,7 +3820,7 @@
         "severity": "info",
         "title": "Achievement Unlocked: Desecrated"
       },
-      "order": 66
+      "order": 67
     },
     {
       "id": "evt-f6-f6-ach-011",
@@ -3816,7 +3853,7 @@
         "severity": "success",
         "title": "Achievement Unlocked: Temple Defiler"
       },
-      "order": 67
+      "order": 68
     },
     {
       "id": "evt-f6-f6-ach-012",
@@ -3849,7 +3886,7 @@
         "severity": "success",
         "title": "Achievement Unlocked: That's not how you use arrows, dumbass"
       },
-      "order": 68
+      "order": 69
     },
     {
       "id": "evt-f6-f6-ach-013",
@@ -3882,7 +3919,7 @@
         "severity": "info",
         "title": "Achievement Unlocked: It itches when I pee!"
       },
-      "order": 69
+      "order": 70
     },
     {
       "id": "evt-f6-f6-ach-014",
@@ -3915,7 +3952,7 @@
         "severity": "success",
         "title": "Achievement Unlocked: This Little Piggy Made a Boom Boom!"
       },
-      "order": 70
+      "order": 71
     },
     {
       "id": "evt-f6-f6-ach-017",
@@ -3948,7 +3985,7 @@
         "severity": "info",
         "title": "Achievement Unlocked: Sex Pervert"
       },
-      "order": 71
+      "order": 72
     },
     {
       "id": "evt-f6-f6-ttl-003",
@@ -3981,7 +4018,7 @@
         "severity": "warning",
         "title": "Enemy of the Church (Diwata) / Marked for Death"
       },
-      "order": 72
+      "order": 73
     },
     {
       "id": "evt-f6-rule-masquerade",
@@ -4009,7 +4046,7 @@
           }
         }
       ],
-      "order": 73
+      "order": 74
     },
     {
       "id": "evt-f6-masquerade-start",
@@ -4038,7 +4075,7 @@
           }
         }
       ],
-      "order": 74
+      "order": 75
     },
     {
       "id": "evt-f6-sponsorship-donut-empress-dnadia",
@@ -4074,7 +4111,7 @@
           }
         }
       ],
-      "order": 75
+      "order": 76
     },
     {
       "id": "evt-f6-f6-ach-018",
@@ -4108,7 +4145,7 @@
         "severity": "info",
         "title": "Achievement Unlocked: Oh Shit! A Country Boss!"
       },
-      "order": 76
+      "order": 77
     },
     {
       "id": "evt-f6-f6-ach-019",
@@ -4142,7 +4179,7 @@
         "severity": "success",
         "title": "Achievement Unlocked: The Scourge"
       },
-      "order": 77
+      "order": 78
     },
     {
       "id": "evt-f6-msg-carl-mordecai-prize-counter",
@@ -4176,7 +4213,7 @@
           }
         }
       ],
-      "order": 78
+      "order": 79
     },
     {
       "id": "evt-f6-spine-004",
@@ -4214,7 +4251,7 @@
           }
         }
       ],
-      "order": 79
+      "order": 80
     },
     {
       "id": "evt-f6-mongo-level-34",
@@ -4245,7 +4282,7 @@
           }
         }
       ],
-      "order": 80
+      "order": 81
     },
     {
       "id": "evt-f6-spell-donut-all-eyes-on-me",
@@ -4286,7 +4323,7 @@
           }
         }
       ],
-      "order": 81
+      "order": 82
     },
     {
       "id": "evt-f6-ferdinand-charmed-minion",
@@ -4324,7 +4361,7 @@
           }
         }
       ],
-      "order": 82
+      "order": 83
     },
     {
       "id": "evt-f6-kiwi-reverted",
@@ -4366,7 +4403,7 @@
         "severity": "success",
         "title": "Donut reverts Kiwi to her Ursine form in Book 5, Chapter 75, ending her minion status, completing the Recital quest, and teleporting Kiwi and Big Tina via Zerzura."
       },
-      "order": 83
+      "order": 84
     },
     {
       "id": "evt-f6-f6-ach-020",
@@ -4400,7 +4437,7 @@
         "severity": "warning",
         "title": "Achievement Unlocked: Marked for Life"
       },
-      "order": 84
+      "order": 85
     },
     {
       "id": "evt-f6-f6-ach-022",
@@ -4434,7 +4471,7 @@
         "severity": "success",
         "title": "Achievement Unlocked: Ménage à Quatro"
       },
-      "order": 85
+      "order": 86
     },
     {
       "id": "evt-f6-f6-qst-006",
@@ -4472,7 +4509,7 @@
         "severity": "success",
         "title": "Quest Completed: The Vengeance of the Daughter — Part Two of Two"
       },
-      "order": 86
+      "order": 87
     },
     {
       "id": "evt-f6-pawnas-tears-consumed",
@@ -4500,7 +4537,7 @@
           "confidence": "confirmed"
         }
       ],
-      "order": 87
+      "order": 88
     },
     {
       "id": "evt-f6-spell-donut-laundry-day-lvl15",
@@ -4549,7 +4586,7 @@
         }
       ],
       "causationId": "evt-f6-pawnas-tears-consumed",
-      "order": 88
+      "order": 89
     },
     {
       "id": "evt-f6-f6-ach-021",
@@ -4583,7 +4620,7 @@
         "severity": "success",
         "title": "Achievement Unlocked: Apex Predator"
       },
-      "order": 89
+      "order": 90
     },
     {
       "id": "evt-f6-celestial-predator-box-acquired",
@@ -4613,7 +4650,7 @@
           "confidence": "confirmed"
         }
       ],
-      "order": 90
+      "order": 91
     },
     {
       "id": "evt-f6-f6-qst-009",
@@ -4643,7 +4680,7 @@
         "severity": "info",
         "title": "Quest Updated: Find Out Who Killed My Son"
       },
-      "order": 91
+      "order": 92
     },
     {
       "id": "evt-f6-f6-ttl-002",
@@ -4685,7 +4722,7 @@
           }
         }
       ],
-      "order": 92
+      "order": 93
     },
     {
       "id": "evt-f6-prepotente-party-joined",
@@ -4726,7 +4763,7 @@
         "severity": "info",
         "title": "Prepotente formally joins The Royal Court of Princess Donut in Book 5, Chapter 77 and automatically assumes Party Leader."
       },
-      "order": 93
+      "order": 94
     },
     {
       "id": "evt-f6-mongo-stowed-carrier",
@@ -4749,7 +4786,7 @@
           }
         }
       ],
-      "order": 94
+      "order": 95
     },
     {
       "id": "evt-f6-descended",
@@ -4771,7 +4808,7 @@
           }
         }
       ],
-      "order": 95
+      "order": 96
     }
   ]
 }

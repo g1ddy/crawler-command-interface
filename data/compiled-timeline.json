@@ -12,7 +12,7 @@
       }
     },
     "createdAt": "2026-09-28T00:55:16.404Z",
-    "updatedAt": "2026-12-31T06:12:18.495Z"
+    "updatedAt": "2027-01-01T07:12:59.546Z"
   },
   "floors": [
     {
@@ -49,7 +49,7 @@
       "book": 3,
       "bookTitle": "The Dungeon Anarchist's Cookbook",
       "startSequence": 223,
-      "endSequence": 313
+      "endSequence": 314
     },
     {
       "id": "floor-5",
@@ -57,8 +57,8 @@
       "title": "The Bubbles",
       "book": 4,
       "bookTitle": "The Gate of the Feral Gods",
-      "startSequence": 314,
-      "endSequence": 410
+      "startSequence": 315,
+      "endSequence": 412
     },
     {
       "id": "floor-6",
@@ -66,8 +66,8 @@
       "title": "The Hunting Grounds",
       "book": 5,
       "bookTitle": "The Butcher's Masquerade",
-      "startSequence": 411,
-      "endSequence": 505
+      "startSequence": 413,
+      "endSequence": 508
     },
     {
       "id": "floor-7",
@@ -75,8 +75,8 @@
       "title": "The Great Race",
       "book": 5,
       "bookTitle": "The Butcher's Masquerade",
-      "startSequence": 506,
-      "endSequence": 520
+      "startSequence": 509,
+      "endSequence": 523
     }
   ],
   "sources": [
@@ -11806,8 +11806,32 @@
       "description": "Active skill granted by the Ring of Divine Suffering; marks a target so killing them siphons stat points while inflicting severe left-to-fester debuffs."
     },
     {
-      "id": "evt-f4-broadcast-planet-beautiful",
+      "id": "evt-f4-ring-divine-suffering-unequipped",
       "sequence": 282,
+      "type": "ItemUnequipped",
+      "position": {
+        "floor": 4,
+        "book": 3,
+        "chapter": 19
+      },
+      "summary": "Carl unequips the Enchanted Night Wyrm's Ring of Divine Suffering on Mordecai's warning in Book 3, Chapter 19.",
+      "causationId": "evt-f4-ring-divine-suffering-equipped",
+      "evidence": [
+        {
+          "sourceId": "src-fandom-ring-divine-suffering",
+          "locator": {
+            "book": 3,
+            "chapter": 19
+          },
+          "confidence": "confirmed"
+        }
+      ],
+      "itemInstanceId": "inst-f4-ring-divine-suffering",
+      "slot": "RING"
+    },
+    {
+      "id": "evt-f4-broadcast-planet-beautiful",
+      "sequence": 283,
       "type": "NarrativeEvent",
       "position": {
         "floor": 4,
@@ -11829,7 +11853,7 @@
     },
     {
       "id": "evt-f4-msg-sledge-chat",
-      "sequence": 283,
+      "sequence": 284,
       "type": "MessageReceived",
       "position": {
         "floor": 4,
@@ -11863,7 +11887,7 @@
     },
     {
       "id": "evt-f4-mongo-level-23",
-      "sequence": 284,
+      "sequence": 285,
       "type": "PetUpdated",
       "position": {
         "floor": 4,
@@ -11885,7 +11909,7 @@
     },
     {
       "id": "evt-f4-f4-awd-001",
-      "sequence": 285,
+      "sequence": 286,
       "type": "NarrativeEvent",
       "position": {
         "floor": 4,
@@ -11915,7 +11939,7 @@
     },
     {
       "id": "evt-f4-katia-permanent-member",
-      "sequence": 286,
+      "sequence": 287,
       "type": "NarrativeEvent",
       "position": {
         "floor": 4,
@@ -11945,7 +11969,7 @@
     },
     {
       "id": "evt-f4-f4-ach-010",
-      "sequence": 287,
+      "sequence": 288,
       "type": "AchievementUnlocked",
       "position": {
         "floor": 4,
@@ -11985,7 +12009,7 @@
     },
     {
       "id": "evt-f4-leaderboard-ep21",
-      "sequence": 288,
+      "sequence": 289,
       "type": "LeaderboardPublished",
       "position": {
         "floor": 4,
@@ -12075,7 +12099,7 @@
     },
     {
       "id": "evt-f4-carl-level-34",
-      "sequence": 289,
+      "sequence": 290,
       "type": "LevelChanged",
       "position": {
         "floor": 4,
@@ -12097,7 +12121,7 @@
     },
     {
       "id": "evt-f4-broadcast-ep21-telemetry",
-      "sequence": 290,
+      "sequence": 291,
       "type": "BroadcastUpdated",
       "position": {
         "floor": 4,
@@ -12121,7 +12145,7 @@
     },
     {
       "id": "evt-f4-msg-zev-pr-warning",
-      "sequence": 291,
+      "sequence": 292,
       "type": "MessageReceived",
       "position": {
         "floor": 4,
@@ -12154,7 +12178,7 @@
     },
     {
       "id": "evt-f4-skill-carl-explosives-lvl11",
-      "sequence": 292,
+      "sequence": 293,
       "type": "SkillGranted",
       "position": {
         "floor": 4,
@@ -12196,7 +12220,7 @@
     },
     {
       "id": "evt-f4-msg-donita-grace-stop24",
-      "sequence": 293,
+      "sequence": 294,
       "type": "MessageReceived",
       "position": {
         "floor": 4,
@@ -12229,7 +12253,7 @@
     },
     {
       "id": "evt-f4-self-destruct",
-      "sequence": 294,
+      "sequence": 295,
       "type": "NarrativeEvent",
       "position": {
         "floor": 4,
@@ -12259,7 +12283,7 @@
     },
     {
       "id": "evt-f4-mordecai-chaco-timeout",
-      "sequence": 295,
+      "sequence": 296,
       "type": "NarrativeEvent",
       "position": {
         "floor": 4,
@@ -12302,7 +12326,7 @@
     },
     {
       "id": "evt-f4-auto-buckler-acquired",
-      "sequence": 296,
+      "sequence": 297,
       "type": "ItemAcquired",
       "position": {
         "floor": 4,
@@ -12337,7 +12361,7 @@
     },
     {
       "id": "evt-f4-auto-buckler-equipped",
-      "sequence": 297,
+      "sequence": 298,
       "type": "ItemEquipped",
       "position": {
         "floor": 4,
@@ -12361,7 +12385,7 @@
     },
     {
       "id": "evt-f4-mongo-level-26",
-      "sequence": 298,
+      "sequence": 299,
       "type": "PetUpdated",
       "position": {
         "floor": 4,
@@ -12383,7 +12407,7 @@
     },
     {
       "id": "evt-f4-spine-004",
-      "sequence": 299,
+      "sequence": 300,
       "type": "NarrativeEvent",
       "position": {
         "floor": 4,
@@ -12413,7 +12437,7 @@
     },
     {
       "id": "evt-f4-skill-donut-queasy-resistance",
-      "sequence": 300,
+      "sequence": 301,
       "type": "SkillGranted",
       "position": {
         "floor": 4,
@@ -12437,7 +12461,7 @@
     },
     {
       "id": "evt-f4-f4-ach-011",
-      "sequence": 301,
+      "sequence": 302,
       "type": "AchievementUnlocked",
       "position": {
         "floor": 4,
@@ -12478,7 +12502,7 @@
     },
     {
       "id": "evt-f4-stairwells-unlocked",
-      "sequence": 302,
+      "sequence": 303,
       "type": "NarrativeEvent",
       "position": {
         "floor": 4,
@@ -12515,7 +12539,7 @@
     },
     {
       "id": "evt-f4-f4-ach-012",
-      "sequence": 303,
+      "sequence": 304,
       "type": "AchievementUnlocked",
       "position": {
         "floor": 4,
@@ -12561,7 +12585,7 @@
     },
     {
       "id": "evt-f4-f4-ach-014",
-      "sequence": 304,
+      "sequence": 305,
       "type": "AchievementUnlocked",
       "position": {
         "floor": 4,
@@ -12609,7 +12633,7 @@
     },
     {
       "id": "evt-f4-broadcast-death-challenge",
-      "sequence": 305,
+      "sequence": 306,
       "type": "NarrativeEvent",
       "position": {
         "floor": 4,
@@ -12631,7 +12655,7 @@
     },
     {
       "id": "evt-f4-f4-ach-013",
-      "sequence": 306,
+      "sequence": 307,
       "type": "AchievementUnlocked",
       "position": {
         "floor": 4,
@@ -12679,7 +12703,7 @@
     },
     {
       "id": "evt-f4-legendary-deity-box-acquired",
-      "sequence": 307,
+      "sequence": 308,
       "type": "ItemAcquired",
       "position": {
         "floor": 4,
@@ -12714,7 +12738,7 @@
     },
     {
       "id": "evt-f4-f4-ach-015",
-      "sequence": 308,
+      "sequence": 309,
       "type": "AchievementUnlocked",
       "position": {
         "floor": 4,
@@ -12762,7 +12786,7 @@
     },
     {
       "id": "evt-f4-f4-ach-016",
-      "sequence": 309,
+      "sequence": 310,
       "type": "AchievementUnlocked",
       "position": {
         "floor": 4,
@@ -12810,7 +12834,7 @@
     },
     {
       "id": "evt-f4-carl-level-41",
-      "sequence": 310,
+      "sequence": 311,
       "type": "LevelChanged",
       "position": {
         "floor": 4,
@@ -12832,7 +12856,7 @@
     },
     {
       "id": "evt-f4-broadcast-odette-4",
-      "sequence": 311,
+      "sequence": 312,
       "type": "NarrativeEvent",
       "position": {
         "floor": 4,
@@ -12853,7 +12877,7 @@
     },
     {
       "id": "evt-f4-f4-ttl-003",
-      "sequence": 312,
+      "sequence": 313,
       "type": "NarrativeEvent",
       "position": {
         "floor": 4,
@@ -12880,7 +12904,7 @@
     },
     {
       "id": "evt-f4-descended",
-      "sequence": 313,
+      "sequence": 314,
       "type": "NarrativeEvent",
       "position": {
         "floor": 4,
@@ -12909,7 +12933,7 @@
     },
     {
       "id": "evt-f5-entered",
-      "sequence": 314,
+      "sequence": 315,
       "type": "NarrativeEvent",
       "position": {
         "floor": 5,
@@ -12953,7 +12977,7 @@
     },
     {
       "id": "evt-f5-mordecai-skyfowl",
-      "sequence": 315,
+      "sequence": 316,
       "type": "NarrativeEvent",
       "position": {
         "floor": 5,
@@ -12989,7 +13013,7 @@
     },
     {
       "id": "evt-f5-rule-bubbles",
-      "sequence": 316,
+      "sequence": 317,
       "type": "NarrativeEvent",
       "position": {
         "floor": 5,
@@ -13011,7 +13035,7 @@
     },
     {
       "id": "evt-f5-rule-bounty-multiplier",
-      "sequence": 317,
+      "sequence": 318,
       "type": "NarrativeEvent",
       "position": {
         "floor": 5,
@@ -13039,7 +13063,7 @@
     },
     {
       "id": "evt-f5-f5-qst-001",
-      "sequence": 318,
+      "sequence": 319,
       "type": "QuestUpdated",
       "position": {
         "floor": 5,
@@ -13078,7 +13102,7 @@
     },
     {
       "id": "evt-f5-broadcast-entry-telemetry",
-      "sequence": 319,
+      "sequence": 320,
       "type": "BroadcastUpdated",
       "position": {
         "floor": 5,
@@ -13117,7 +13141,7 @@
     },
     {
       "id": "evt-f5-chat-bubble-quadrant-unlocked",
-      "sequence": 320,
+      "sequence": 321,
       "type": "ChatChannelUnlocked",
       "position": {
         "floor": 5,
@@ -13150,7 +13174,7 @@
     },
     {
       "id": "evt-f5-f5-ach-001",
-      "sequence": 321,
+      "sequence": 322,
       "type": "AchievementUnlocked",
       "position": {
         "floor": 5,
@@ -13197,7 +13221,7 @@
     },
     {
       "id": "evt-f5-f5-qst-006",
-      "sequence": 322,
+      "sequence": 323,
       "type": "QuestUpdated",
       "position": {
         "floor": 5,
@@ -13228,7 +13252,7 @@
     },
     {
       "id": "evt-f5-crafting-surefire",
-      "sequence": 323,
+      "sequence": 324,
       "type": "NarrativeEvent",
       "position": {
         "floor": 5,
@@ -13258,7 +13282,7 @@
     },
     {
       "id": "evt-f5-msg-gwen-air-quadrant",
-      "sequence": 324,
+      "sequence": 325,
       "type": "MessageReceived",
       "position": {
         "floor": 5,
@@ -13292,7 +13316,7 @@
     },
     {
       "id": "evt-f5-toe-ring-leprous-acquired",
-      "sequence": 325,
+      "sequence": 326,
       "type": "ItemAcquired",
       "position": {
         "floor": 5,
@@ -13327,7 +13351,7 @@
     },
     {
       "id": "evt-f5-toe-ring-leprous-equipped",
-      "sequence": 326,
+      "sequence": 327,
       "type": "ItemEquipped",
       "position": {
         "floor": 5,
@@ -13351,7 +13375,7 @@
     },
     {
       "id": "evt-f5-skill-carl-sticky-feet",
-      "sequence": 327,
+      "sequence": 328,
       "type": "SkillGranted",
       "position": {
         "floor": 5,
@@ -13377,7 +13401,7 @@
     },
     {
       "id": "evt-f5-skill-carl-super-spreader",
-      "sequence": 328,
+      "sequence": 329,
       "type": "SkillGranted",
       "position": {
         "floor": 5,
@@ -13403,7 +13427,7 @@
     },
     {
       "id": "evt-f5-pawnas-tears-acquired",
-      "sequence": 329,
+      "sequence": 330,
       "type": "ItemAcquired",
       "position": {
         "floor": 5,
@@ -13437,7 +13461,7 @@
     },
     {
       "id": "evt-f5-leaderboard-opening",
-      "sequence": 330,
+      "sequence": 331,
       "type": "LeaderboardPublished",
       "position": {
         "floor": 5,
@@ -13526,7 +13550,7 @@
     },
     {
       "id": "evt-f5-spell-donut-astral-paw",
-      "sequence": 331,
+      "sequence": 332,
       "type": "SpellGranted",
       "position": {
         "floor": 5,
@@ -13573,7 +13597,7 @@
     },
     {
       "id": "evt-f5-f5-ach-002",
-      "sequence": 332,
+      "sequence": 333,
       "type": "AchievementUnlocked",
       "position": {
         "floor": 5,
@@ -13614,7 +13638,7 @@
     },
     {
       "id": "evt-f5-f5-ach-003",
-      "sequence": 333,
+      "sequence": 334,
       "type": "NarrativeEvent",
       "position": {
         "floor": 5,
@@ -13636,7 +13660,7 @@
     },
     {
       "id": "evt-f5-f5-qst-007",
-      "sequence": 334,
+      "sequence": 335,
       "type": "QuestUpdated",
       "position": {
         "floor": 5,
@@ -13675,7 +13699,7 @@
     },
     {
       "id": "evt-f5-f5-qst-008",
-      "sequence": 335,
+      "sequence": 336,
       "type": "QuestUpdated",
       "position": {
         "floor": 5,
@@ -13707,7 +13731,7 @@
     },
     {
       "id": "evt-f5-f5-qst-009",
-      "sequence": 336,
+      "sequence": 337,
       "type": "QuestUpdated",
       "position": {
         "floor": 5,
@@ -13746,7 +13770,7 @@
     },
     {
       "id": "evt-f5-sponsorship-carl-oipan",
-      "sequence": 337,
+      "sequence": 338,
       "type": "SponsorshipUpdated",
       "position": {
         "floor": 5,
@@ -13789,7 +13813,7 @@
     },
     {
       "id": "evt-f5-sponsorship-donut-veriluxx",
-      "sequence": 338,
+      "sequence": 339,
       "type": "SponsorshipUpdated",
       "position": {
         "floor": 5,
@@ -13826,7 +13850,7 @@
     },
     {
       "id": "evt-f5-spine-001",
-      "sequence": 339,
+      "sequence": 340,
       "type": "NarrativeEvent",
       "position": {
         "floor": 5,
@@ -13854,7 +13878,7 @@
     },
     {
       "id": "evt-f5-rule-gate-feral-gods",
-      "sequence": 340,
+      "sequence": 341,
       "type": "NarrativeEvent",
       "position": {
         "floor": 5,
@@ -13895,7 +13919,7 @@
     },
     {
       "id": "evt-f5-f5-qst-002",
-      "sequence": 341,
+      "sequence": 342,
       "type": "QuestUpdated",
       "position": {
         "floor": 5,
@@ -13933,7 +13957,7 @@
     },
     {
       "id": "evt-f5-rule-emberus-worship",
-      "sequence": 342,
+      "sequence": 343,
       "type": "NarrativeEvent",
       "position": {
         "floor": 5,
@@ -13961,7 +13985,7 @@
     },
     {
       "id": "evt-f5-spell-donut-wall-of-fire",
-      "sequence": 343,
+      "sequence": 344,
       "type": "SpellGranted",
       "position": {
         "floor": 5,
@@ -13995,7 +14019,7 @@
     },
     {
       "id": "evt-f5-f5-qst-010",
-      "sequence": 344,
+      "sequence": 345,
       "type": "QuestUpdated",
       "position": {
         "floor": 5,
@@ -14027,7 +14051,7 @@
     },
     {
       "id": "evt-f5-f5-qst-011",
-      "sequence": 345,
+      "sequence": 346,
       "type": "QuestUpdated",
       "position": {
         "floor": 5,
@@ -14066,7 +14090,7 @@
     },
     {
       "id": "evt-f5-crafting-coffee-shop-author-kit",
-      "sequence": 346,
+      "sequence": 347,
       "type": "NarrativeEvent",
       "position": {
         "floor": 5,
@@ -14096,7 +14120,7 @@
     },
     {
       "id": "evt-f5-f5-ach-005",
-      "sequence": 347,
+      "sequence": 348,
       "type": "AchievementUnlocked",
       "position": {
         "floor": 5,
@@ -14151,7 +14175,7 @@
     },
     {
       "id": "evt-f5-f5-ach-004",
-      "sequence": 348,
+      "sequence": 349,
       "type": "AchievementUnlocked",
       "position": {
         "floor": 5,
@@ -14198,7 +14222,7 @@
     },
     {
       "id": "evt-f5-sponsorship-katia-squim",
-      "sequence": 349,
+      "sequence": 350,
       "type": "SponsorshipUpdated",
       "position": {
         "floor": 5,
@@ -14233,7 +14257,7 @@
     },
     {
       "id": "evt-f5-battle-rattle-acquired",
-      "sequence": 350,
+      "sequence": 351,
       "type": "ItemAcquired",
       "position": {
         "floor": 5,
@@ -14267,7 +14291,7 @@
     },
     {
       "id": "evt-f5-battle-rattle-equipped",
-      "sequence": 351,
+      "sequence": 352,
       "type": "ItemEquipped",
       "position": {
         "floor": 5,
@@ -14290,7 +14314,7 @@
     },
     {
       "id": "evt-f5-f5-qst-012",
-      "sequence": 352,
+      "sequence": 353,
       "type": "QuestUpdated",
       "position": {
         "floor": 5,
@@ -14321,7 +14345,7 @@
     },
     {
       "id": "evt-f5-mongo-level-29",
-      "sequence": 353,
+      "sequence": 354,
       "type": "PetUpdated",
       "position": {
         "floor": 5,
@@ -14343,7 +14367,7 @@
     },
     {
       "id": "evt-f5-spine-002",
-      "sequence": 354,
+      "sequence": 355,
       "type": "NarrativeEvent",
       "position": {
         "floor": 5,
@@ -14365,7 +14389,7 @@
     },
     {
       "id": "evt-f5-f5-qst-003",
-      "sequence": 355,
+      "sequence": 356,
       "type": "QuestUpdated",
       "position": {
         "floor": 5,
@@ -14403,7 +14427,7 @@
     },
     {
       "id": "evt-f5-mongo-shrapnel-injury",
-      "sequence": 356,
+      "sequence": 357,
       "type": "PetUpdated",
       "position": {
         "floor": 5,
@@ -14425,7 +14449,7 @@
     },
     {
       "id": "evt-f5-mongo-level-33",
-      "sequence": 357,
+      "sequence": 358,
       "type": "PetUpdated",
       "position": {
         "floor": 5,
@@ -14449,7 +14473,7 @@
     },
     {
       "id": "evt-f5-f5-ach-006",
-      "sequence": 358,
+      "sequence": 359,
       "type": "AchievementUnlocked",
       "position": {
         "floor": 5,
@@ -14489,7 +14513,7 @@
     },
     {
       "id": "evt-f5-mongo-teeth-caps-2-acquired",
-      "sequence": 359,
+      "sequence": 360,
       "type": "ItemAcquired",
       "position": {
         "floor": 5,
@@ -14523,7 +14547,7 @@
     },
     {
       "id": "evt-f5-mongo-teeth-caps-2-equipped",
-      "sequence": 360,
+      "sequence": 361,
       "type": "PetItemEquipped",
       "position": {
         "floor": 5,
@@ -14547,8 +14571,31 @@
       "slot": "Fangs"
     },
     {
+      "id": "evt-f5-carl-level-44",
+      "sequence": 362,
+      "type": "LevelChanged",
+      "position": {
+        "floor": 5,
+        "book": 4
+      },
+      "summary": "Carl reaches Level 44 by the Floor 5 Mid-Floor Official Top-10 Leaderboard (#2).",
+      "evidence": [
+        {
+          "sourceId": "src-fandom-leaderboard-f5",
+          "locator": {
+            "book": 4,
+            "section": "Floor 5 Mid-Floor Leaderboard"
+          },
+          "confidence": "corroborated"
+        }
+      ],
+      "level": 44,
+      "previousLevel": 41,
+      "reason": "Floor 5 Mid-Floor Official Top-10 Leaderboard progression (F5-LVL-001)."
+    },
+    {
       "id": "evt-f5-leaderboard-midfloor",
-      "sequence": 361,
+      "sequence": 363,
       "type": "LeaderboardPublished",
       "position": {
         "floor": 5,
@@ -14635,7 +14682,7 @@
     },
     {
       "id": "evt-f5-crafting-robot-donut-trap",
-      "sequence": 362,
+      "sequence": 364,
       "type": "NarrativeEvent",
       "position": {
         "floor": 5,
@@ -14673,7 +14720,7 @@
     },
     {
       "id": "evt-f5-broadcast-veriluxx-infomercial",
-      "sequence": 363,
+      "sequence": 365,
       "type": "NarrativeEvent",
       "position": {
         "floor": 5,
@@ -14695,7 +14742,7 @@
     },
     {
       "id": "evt-f5-note-cookbook-loita-dedication",
-      "sequence": 364,
+      "sequence": 366,
       "type": "NarrativeEvent",
       "position": {
         "floor": 5,
@@ -14717,7 +14764,7 @@
     },
     {
       "id": "evt-f5-off-dungeon-gap",
-      "sequence": 365,
+      "sequence": 367,
       "type": "NarrativeEvent",
       "position": {
         "floor": 5,
@@ -14739,7 +14786,7 @@
     },
     {
       "id": "evt-f5-samantha-recovered",
-      "sequence": 366,
+      "sequence": 368,
       "type": "NarrativeEvent",
       "position": {
         "floor": 5,
@@ -14774,7 +14821,7 @@
     },
     {
       "id": "evt-f5-f5-qst-004",
-      "sequence": 367,
+      "sequence": 369,
       "type": "QuestUpdated",
       "position": {
         "floor": 5,
@@ -14812,7 +14859,7 @@
     },
     {
       "id": "evt-f5-f5-ach-007",
-      "sequence": 368,
+      "sequence": 370,
       "type": "AchievementUnlocked",
       "position": {
         "floor": 5,
@@ -14859,7 +14906,7 @@
     },
     {
       "id": "evt-f5-f5-ach-008",
-      "sequence": 369,
+      "sequence": 371,
       "type": "AchievementUnlocked",
       "position": {
         "floor": 5,
@@ -14906,7 +14953,7 @@
     },
     {
       "id": "evt-f5-spine-003",
-      "sequence": 370,
+      "sequence": 372,
       "type": "NarrativeEvent",
       "position": {
         "floor": 5,
@@ -14935,7 +14982,7 @@
     },
     {
       "id": "evt-f5-samantha-awakened",
-      "sequence": 371,
+      "sequence": 373,
       "type": "NarrativeEvent",
       "position": {
         "floor": 5,
@@ -14971,7 +15018,7 @@
     },
     {
       "id": "evt-f5-katia-hanzo-spell",
-      "sequence": 372,
+      "sequence": 374,
       "type": "NarrativeEvent",
       "position": {
         "floor": 5,
@@ -15001,7 +15048,7 @@
     },
     {
       "id": "evt-f5-f5-qst-013",
-      "sequence": 373,
+      "sequence": 375,
       "type": "QuestUpdated",
       "position": {
         "floor": 5,
@@ -15041,7 +15088,7 @@
     },
     {
       "id": "evt-f5-f5-ach-009",
-      "sequence": 374,
+      "sequence": 376,
       "type": "AchievementUnlocked",
       "position": {
         "floor": 5,
@@ -15082,7 +15129,7 @@
     },
     {
       "id": "evt-f5-samantha-hired-trainer",
-      "sequence": 375,
+      "sequence": 377,
       "type": "NarrativeEvent",
       "position": {
         "floor": 5,
@@ -15111,7 +15158,7 @@
     },
     {
       "id": "evt-f5-f5-ach-011",
-      "sequence": 376,
+      "sequence": 378,
       "type": "AchievementUnlocked",
       "position": {
         "floor": 5,
@@ -15160,7 +15207,7 @@
     },
     {
       "id": "evt-f5-msg-elle-emberus-alert",
-      "sequence": 377,
+      "sequence": 379,
       "type": "MessageReceived",
       "position": {
         "floor": 5,
@@ -15194,7 +15241,7 @@
     },
     {
       "id": "evt-f5-f5-ach-010",
-      "sequence": 378,
+      "sequence": 380,
       "type": "AchievementUnlocked",
       "position": {
         "floor": 5,
@@ -15241,7 +15288,7 @@
     },
     {
       "id": "evt-f5-f5-ach-012",
-      "sequence": 379,
+      "sequence": 381,
       "type": "AchievementUnlocked",
       "position": {
         "floor": 5,
@@ -15288,7 +15335,7 @@
     },
     {
       "id": "evt-f5-f5-ach-013",
-      "sequence": 380,
+      "sequence": 382,
       "type": "AchievementUnlocked",
       "position": {
         "floor": 5,
@@ -15335,7 +15382,7 @@
     },
     {
       "id": "evt-f5-f5-ach-014",
-      "sequence": 381,
+      "sequence": 383,
       "type": "AchievementUnlocked",
       "position": {
         "floor": 5,
@@ -15375,7 +15422,7 @@
     },
     {
       "id": "evt-f5-ring-water-breathing-acquired",
-      "sequence": 382,
+      "sequence": 384,
       "type": "ItemAcquired",
       "position": {
         "floor": 5,
@@ -15410,7 +15457,7 @@
     },
     {
       "id": "evt-f5-kerchief-disorder-acquired",
-      "sequence": 383,
+      "sequence": 385,
       "type": "ItemAcquired",
       "position": {
         "floor": 5,
@@ -15445,7 +15492,7 @@
     },
     {
       "id": "evt-f5-kerchief-disorder-equipped",
-      "sequence": 384,
+      "sequence": 386,
       "type": "ItemEquipped",
       "position": {
         "floor": 5,
@@ -15469,7 +15516,7 @@
     },
     {
       "id": "evt-f5-f5-qst-014",
-      "sequence": 385,
+      "sequence": 387,
       "type": "QuestUpdated",
       "position": {
         "floor": 5,
@@ -15501,7 +15548,7 @@
     },
     {
       "id": "evt-f5-f5-qst-005",
-      "sequence": 386,
+      "sequence": 388,
       "type": "QuestUpdated",
       "position": {
         "floor": 5,
@@ -15532,7 +15579,7 @@
     },
     {
       "id": "evt-f5-f5-qst-015",
-      "sequence": 387,
+      "sequence": 389,
       "type": "QuestUpdated",
       "position": {
         "floor": 5,
@@ -15564,7 +15611,7 @@
     },
     {
       "id": "evt-f5-f5-qst-016",
-      "sequence": 388,
+      "sequence": 390,
       "type": "QuestUpdated",
       "position": {
         "floor": 5,
@@ -15596,7 +15643,7 @@
     },
     {
       "id": "evt-f5-f5-qst-018",
-      "sequence": 389,
+      "sequence": 391,
       "type": "QuestUpdated",
       "position": {
         "floor": 5,
@@ -15628,7 +15675,7 @@
     },
     {
       "id": "evt-f5-skill-carl-emberus-worship",
-      "sequence": 390,
+      "sequence": 392,
       "type": "SkillGranted",
       "position": {
         "floor": 5,
@@ -15678,7 +15725,7 @@
     },
     {
       "id": "evt-f5-f5-qst-017",
-      "sequence": 391,
+      "sequence": 393,
       "type": "QuestUpdated",
       "position": {
         "floor": 5,
@@ -15718,7 +15765,7 @@
     },
     {
       "id": "evt-f5-f5-qst-019",
-      "sequence": 392,
+      "sequence": 394,
       "type": "QuestUpdated",
       "position": {
         "floor": 5,
@@ -15750,7 +15797,7 @@
     },
     {
       "id": "evt-f5-f5-ach-015",
-      "sequence": 393,
+      "sequence": 395,
       "type": "AchievementUnlocked",
       "position": {
         "floor": 5,
@@ -15790,7 +15837,7 @@
     },
     {
       "id": "evt-f5-f5-ach-016",
-      "sequence": 394,
+      "sequence": 396,
       "type": "AchievementUnlocked",
       "position": {
         "floor": 5,
@@ -15837,7 +15884,7 @@
     },
     {
       "id": "evt-f5-silver-ring-str-acquired",
-      "sequence": 395,
+      "sequence": 397,
       "type": "ItemAcquired",
       "position": {
         "floor": 5,
@@ -15872,7 +15919,7 @@
     },
     {
       "id": "evt-f5-silver-ring-str-equipped",
-      "sequence": 396,
+      "sequence": 398,
       "type": "ItemEquipped",
       "position": {
         "floor": 5,
@@ -15896,7 +15943,7 @@
     },
     {
       "id": "evt-f5-rockards-ring-acquired",
-      "sequence": 397,
+      "sequence": 399,
       "type": "ItemAcquired",
       "position": {
         "floor": 5,
@@ -15931,7 +15978,7 @@
     },
     {
       "id": "evt-f5-rockards-ring-equipped",
-      "sequence": 398,
+      "sequence": 400,
       "type": "ItemEquipped",
       "position": {
         "floor": 5,
@@ -15955,7 +16002,7 @@
     },
     {
       "id": "evt-f5-spine-004",
-      "sequence": 399,
+      "sequence": 401,
       "type": "NarrativeEvent",
       "position": {
         "floor": 5,
@@ -15990,7 +16037,7 @@
     },
     {
       "id": "evt-f5-f5-qst-020",
-      "sequence": 400,
+      "sequence": 402,
       "type": "QuestUpdated",
       "position": {
         "floor": 5,
@@ -16030,7 +16077,7 @@
     },
     {
       "id": "evt-f5-f5-qst-021",
-      "sequence": 401,
+      "sequence": 403,
       "type": "QuestUpdated",
       "position": {
         "floor": 5,
@@ -16070,7 +16117,7 @@
     },
     {
       "id": "evt-f5-f5-ttl-001",
-      "sequence": 402,
+      "sequence": 404,
       "type": "NarrativeEvent",
       "position": {
         "floor": 5,
@@ -16105,7 +16152,7 @@
     },
     {
       "id": "evt-f5-final-crystal",
-      "sequence": 403,
+      "sequence": 405,
       "type": "NarrativeEvent",
       "position": {
         "floor": 5,
@@ -16126,7 +16173,7 @@
     },
     {
       "id": "evt-f5-oipan-emergency-box-acquired",
-      "sequence": 404,
+      "sequence": 406,
       "type": "ItemAcquired",
       "position": {
         "floor": 5,
@@ -16160,7 +16207,7 @@
     },
     {
       "id": "evt-f5-xistera-extension-acquired",
-      "sequence": 405,
+      "sequence": 407,
       "type": "ItemAcquired",
       "position": {
         "floor": 5,
@@ -16196,7 +16243,7 @@
     },
     {
       "id": "evt-f5-xistera-extension-equipped",
-      "sequence": 406,
+      "sequence": 408,
       "type": "ItemEquipped",
       "position": {
         "floor": 5,
@@ -16220,7 +16267,7 @@
     },
     {
       "id": "evt-f5-samantha-launched-slit",
-      "sequence": 407,
+      "sequence": 409,
       "type": "NarrativeEvent",
       "position": {
         "floor": 5,
@@ -16250,7 +16297,7 @@
     },
     {
       "id": "evt-f5-carl-level-47",
-      "sequence": 408,
+      "sequence": 410,
       "type": "LevelChanged",
       "position": {
         "floor": 5,
@@ -16268,11 +16315,12 @@
           "confidence": "confirmed"
         }
       ],
-      "level": 47
+      "level": 47,
+      "previousLevel": 44
     },
     {
       "id": "evt-f5-leaderboard-final",
-      "sequence": 409,
+      "sequence": 411,
       "type": "LeaderboardPublished",
       "position": {
         "floor": 5,
@@ -16359,7 +16407,7 @@
     },
     {
       "id": "evt-f5-descended",
-      "sequence": 410,
+      "sequence": 412,
       "type": "NarrativeEvent",
       "position": {
         "floor": 5,
@@ -16388,7 +16436,7 @@
     },
     {
       "id": "evt-f6-entered",
-      "sequence": 411,
+      "sequence": 413,
       "type": "NarrativeEvent",
       "position": {
         "floor": 6,
@@ -16432,7 +16480,7 @@
     },
     {
       "id": "evt-f6-mordecai-pocket-kuma",
-      "sequence": 412,
+      "sequence": 414,
       "type": "NarrativeEvent",
       "position": {
         "floor": 6,
@@ -16462,7 +16510,7 @@
     },
     {
       "id": "evt-f6-skill-carl-explosives-agent-provocateur",
-      "sequence": 413,
+      "sequence": 415,
       "type": "SkillGranted",
       "position": {
         "floor": 6,
@@ -16505,7 +16553,7 @@
     },
     {
       "id": "evt-f6-spell-donut-standing-ovation",
-      "sequence": 414,
+      "sequence": 416,
       "type": "SpellGranted",
       "position": {
         "floor": 6,
@@ -16552,7 +16600,7 @@
     },
     {
       "id": "evt-f6-spell-donut-encore",
-      "sequence": 415,
+      "sequence": 417,
       "type": "SpellGranted",
       "position": {
         "floor": 6,
@@ -16599,7 +16647,7 @@
     },
     {
       "id": "evt-f6-crafting-sappers-table-lvl5",
-      "sequence": 416,
+      "sequence": 418,
       "type": "NarrativeEvent",
       "position": {
         "floor": 6,
@@ -16629,7 +16677,7 @@
     },
     {
       "id": "evt-f6-broadcast-opening-telemetry",
-      "sequence": 417,
+      "sequence": 419,
       "type": "BroadcastUpdated",
       "position": {
         "floor": 6,
@@ -16659,7 +16707,7 @@
     },
     {
       "id": "evt-f6-rule-hunters",
-      "sequence": 418,
+      "sequence": 420,
       "type": "NarrativeEvent",
       "position": {
         "floor": 6,
@@ -16693,7 +16741,7 @@
     },
     {
       "id": "evt-f6-rule-guild-marketplace",
-      "sequence": 419,
+      "sequence": 421,
       "type": "NarrativeEvent",
       "position": {
         "floor": 6,
@@ -16714,7 +16762,7 @@
     },
     {
       "id": "evt-f6-spine-001",
-      "sequence": 420,
+      "sequence": 422,
       "type": "NarrativeEvent",
       "position": {
         "floor": 6,
@@ -16736,7 +16784,7 @@
     },
     {
       "id": "evt-f6-carl-subclass-agent-provocateur",
-      "sequence": 421,
+      "sequence": 423,
       "type": "RaceClassSelected",
       "position": {
         "floor": 6,
@@ -16760,7 +16808,7 @@
     },
     {
       "id": "evt-f6-leaderboard-opening",
-      "sequence": 422,
+      "sequence": 424,
       "type": "LeaderboardPublished",
       "position": {
         "floor": 6,
@@ -16847,7 +16895,7 @@
     },
     {
       "id": "evt-f6-carl-level-54",
-      "sequence": 423,
+      "sequence": 425,
       "type": "LevelChanged",
       "position": {
         "floor": 6,
@@ -16868,7 +16916,7 @@
     },
     {
       "id": "evt-f6-cretin-mercenaries-hired",
-      "sequence": 424,
+      "sequence": 426,
       "type": "NarrativeEvent",
       "position": {
         "floor": 6,
@@ -16926,7 +16974,7 @@
     },
     {
       "id": "evt-f6-f6-ach-001",
-      "sequence": 425,
+      "sequence": 427,
       "type": "AchievementUnlocked",
       "position": {
         "floor": 6,
@@ -16965,8 +17013,31 @@
       }
     },
     {
+      "id": "evt-f6-ring-divine-suffering-equipped",
+      "sequence": 428,
+      "type": "ItemEquipped",
+      "position": {
+        "floor": 6,
+        "book": 5,
+        "chapter": 5
+      },
+      "summary": "Carl re-equips and activates his Enchanted Night Wyrm's Ring of Divine Suffering against hunter Chin'Dua on Floor 6.",
+      "evidence": [
+        {
+          "sourceId": "src-fandom-ring-divine-suffering",
+          "locator": {
+            "book": 5,
+            "chapter": 5
+          },
+          "confidence": "corroborated"
+        }
+      ],
+      "itemInstanceId": "inst-f4-ring-divine-suffering",
+      "slot": "RING"
+    },
+    {
       "id": "evt-f6-f6-ach-002",
-      "sequence": 426,
+      "sequence": 429,
       "type": "AchievementUnlocked",
       "position": {
         "floor": 6,
@@ -17013,7 +17084,7 @@
     },
     {
       "id": "evt-f6-f6-ach-003",
-      "sequence": 427,
+      "sequence": 430,
       "type": "AchievementUnlocked",
       "position": {
         "floor": 6,
@@ -17061,7 +17132,7 @@
     },
     {
       "id": "evt-f6-spell-donut-laundry-day-lvl1",
-      "sequence": 428,
+      "sequence": 431,
       "type": "SpellGranted",
       "position": {
         "floor": 6,
@@ -17101,7 +17172,7 @@
     },
     {
       "id": "evt-f6-mongo-mates-kiwi",
-      "sequence": 429,
+      "sequence": 432,
       "type": "NarrativeEvent",
       "position": {
         "floor": 6,
@@ -17131,7 +17202,7 @@
     },
     {
       "id": "evt-f6-f6-qst-001",
-      "sequence": 430,
+      "sequence": 433,
       "type": "QuestUpdated",
       "position": {
         "floor": 6,
@@ -17171,7 +17242,7 @@
     },
     {
       "id": "evt-f6-f6-ttl-001",
-      "sequence": 431,
+      "sequence": 434,
       "type": "NarrativeEvent",
       "position": {
         "floor": 6,
@@ -17201,7 +17272,7 @@
     },
     {
       "id": "evt-f6-f6-qst-003",
-      "sequence": 432,
+      "sequence": 435,
       "type": "QuestUpdated",
       "position": {
         "floor": 6,
@@ -17239,7 +17310,7 @@
     },
     {
       "id": "evt-f6-sponsorship-carl-apothecary",
-      "sequence": 433,
+      "sequence": 436,
       "type": "SponsorshipUpdated",
       "position": {
         "floor": 6,
@@ -17289,7 +17360,7 @@
     },
     {
       "id": "evt-f6-sponsorship-donut-apothecary",
-      "sequence": 434,
+      "sequence": 437,
       "type": "SponsorshipUpdated",
       "position": {
         "floor": 6,
@@ -17332,7 +17403,7 @@
     },
     {
       "id": "evt-f6-sponsorship-katia-apothecary",
-      "sequence": 435,
+      "sequence": 438,
       "type": "SponsorshipUpdated",
       "position": {
         "floor": 6,
@@ -17374,7 +17445,7 @@
     },
     {
       "id": "evt-f6-spine-002",
-      "sequence": 436,
+      "sequence": 439,
       "type": "NarrativeEvent",
       "position": {
         "floor": 6,
@@ -17404,7 +17475,7 @@
     },
     {
       "id": "evt-f6-broadcast-odette-beatrice-show",
-      "sequence": 437,
+      "sequence": 440,
       "type": "NarrativeEvent",
       "position": {
         "floor": 6,
@@ -17426,7 +17497,7 @@
     },
     {
       "id": "evt-f6-sponsorship-carl-valtay-voided",
-      "sequence": 438,
+      "sequence": 441,
       "type": "SponsorshipUpdated",
       "position": {
         "floor": 6,
@@ -17477,7 +17548,7 @@
     },
     {
       "id": "evt-f6-safehome-yolanda-founded",
-      "sequence": 439,
+      "sequence": 442,
       "type": "NarrativeEvent",
       "position": {
         "floor": 6,
@@ -17507,7 +17578,7 @@
     },
     {
       "id": "evt-f6-royal-court-joins-guild",
-      "sequence": 440,
+      "sequence": 443,
       "type": "NarrativeEvent",
       "position": {
         "floor": 6,
@@ -17551,7 +17622,7 @@
     },
     {
       "id": "evt-f6-katia-party-left",
-      "sequence": 441,
+      "sequence": 444,
       "type": "PartyMemberLeft",
       "position": {
         "floor": 6,
@@ -17602,7 +17673,7 @@
     },
     {
       "id": "evt-f6-chat-guild-safehome-yolanda-unlocked",
-      "sequence": 442,
+      "sequence": 445,
       "type": "ChatChannelUnlocked",
       "position": {
         "floor": 6,
@@ -17639,7 +17710,7 @@
     },
     {
       "id": "evt-f6-f6-ach-016",
-      "sequence": 443,
+      "sequence": 446,
       "type": "AchievementUnlocked",
       "position": {
         "floor": 6,
@@ -17687,7 +17758,7 @@
     },
     {
       "id": "evt-f6-spell-donut-fireball-lvl10",
-      "sequence": 444,
+      "sequence": 447,
       "type": "SpellGranted",
       "position": {
         "floor": 6,
@@ -17730,7 +17801,7 @@
     },
     {
       "id": "evt-f6-obsidian-bracelet-acquired",
-      "sequence": 445,
+      "sequence": 448,
       "type": "ItemAcquired",
       "position": {
         "floor": 6,
@@ -17765,7 +17836,7 @@
     },
     {
       "id": "evt-f6-msg-katia-langley-wipeout",
-      "sequence": 446,
+      "sequence": 449,
       "type": "MessageReceived",
       "position": {
         "floor": 6,
@@ -17799,7 +17870,7 @@
     },
     {
       "id": "evt-f6-f6-qst-002",
-      "sequence": 447,
+      "sequence": 450,
       "type": "QuestUpdated",
       "position": {
         "floor": 6,
@@ -17830,7 +17901,7 @@
     },
     {
       "id": "evt-f6-f6-qst-004",
-      "sequence": 448,
+      "sequence": 451,
       "type": "QuestUpdated",
       "position": {
         "floor": 6,
@@ -17870,7 +17941,7 @@
     },
     {
       "id": "evt-f6-f6-qst-005",
-      "sequence": 449,
+      "sequence": 452,
       "type": "QuestUpdated",
       "position": {
         "floor": 6,
@@ -17902,7 +17973,7 @@
     },
     {
       "id": "evt-f6-skill-carl-dangerous-explosives",
-      "sequence": 450,
+      "sequence": 453,
       "type": "SkillGranted",
       "position": {
         "floor": 6,
@@ -17937,7 +18008,7 @@
     },
     {
       "id": "evt-f6-broadcast-crawlcon-panel",
-      "sequence": 451,
+      "sequence": 454,
       "type": "NarrativeEvent",
       "position": {
         "floor": 6,
@@ -17959,7 +18030,7 @@
     },
     {
       "id": "evt-f6-f6-ach-009",
-      "sequence": 452,
+      "sequence": 455,
       "type": "AchievementUnlocked",
       "position": {
         "floor": 6,
@@ -18006,7 +18077,7 @@
     },
     {
       "id": "evt-f6-sponsorship-carl-plenty",
-      "sequence": 453,
+      "sequence": 456,
       "type": "SponsorshipUpdated",
       "position": {
         "floor": 6,
@@ -18057,7 +18128,7 @@
     },
     {
       "id": "evt-f6-spell-donut-laundry-day-lvl9",
-      "sequence": 454,
+      "sequence": 457,
       "type": "SpellGranted",
       "position": {
         "floor": 6,
@@ -18090,7 +18161,7 @@
     },
     {
       "id": "evt-f6-leaderboard-miriam-fallen",
-      "sequence": 455,
+      "sequence": 458,
       "type": "NarrativeEvent",
       "position": {
         "floor": 6,
@@ -18119,7 +18190,7 @@
     },
     {
       "id": "evt-f6-creeping-apocalypse",
-      "sequence": 456,
+      "sequence": 459,
       "type": "NarrativeEvent",
       "position": {
         "floor": 6,
@@ -18155,7 +18226,7 @@
     },
     {
       "id": "evt-f6-rule-blood-bar",
-      "sequence": 457,
+      "sequence": 460,
       "type": "NarrativeEvent",
       "position": {
         "floor": 6,
@@ -18191,7 +18262,7 @@
     },
     {
       "id": "evt-f6-spine-003",
-      "sequence": 458,
+      "sequence": 461,
       "type": "NarrativeEvent",
       "position": {
         "floor": 6,
@@ -18221,7 +18292,7 @@
     },
     {
       "id": "evt-f6-f6-qst-007",
-      "sequence": 459,
+      "sequence": 462,
       "type": "QuestUpdated",
       "position": {
         "floor": 6,
@@ -18259,7 +18330,7 @@
     },
     {
       "id": "evt-f6-charm-animal-potion-acquired",
-      "sequence": 460,
+      "sequence": 463,
       "type": "ItemAcquired",
       "position": {
         "floor": 6,
@@ -18293,7 +18364,7 @@
     },
     {
       "id": "evt-f6-charm-animal-potion-consumed",
-      "sequence": 461,
+      "sequence": 464,
       "type": "ItemConsumed",
       "position": {
         "floor": 6,
@@ -18321,7 +18392,7 @@
     },
     {
       "id": "evt-f6-f6-qst-008",
-      "sequence": 462,
+      "sequence": 465,
       "type": "QuestUpdated",
       "position": {
         "floor": 6,
@@ -18360,7 +18431,7 @@
     },
     {
       "id": "evt-f6-spell-donut-laundry-day-lvl12",
-      "sequence": 463,
+      "sequence": 466,
       "type": "SpellGranted",
       "position": {
         "floor": 6,
@@ -18408,7 +18479,7 @@
     },
     {
       "id": "evt-f6-katia-floor6-skills-spells",
-      "sequence": 464,
+      "sequence": 467,
       "type": "NarrativeEvent",
       "position": {
         "floor": 6,
@@ -18446,7 +18517,7 @@
     },
     {
       "id": "evt-f6-carl-str-100",
-      "sequence": 465,
+      "sequence": 468,
       "type": "NarrativeEvent",
       "position": {
         "floor": 6,
@@ -18467,7 +18538,7 @@
     },
     {
       "id": "evt-f6-f6-ach-015",
-      "sequence": 466,
+      "sequence": 469,
       "type": "AchievementUnlocked",
       "position": {
         "floor": 6,
@@ -18513,7 +18584,7 @@
     },
     {
       "id": "evt-f6-cookbook-masquerade-plans",
-      "sequence": 467,
+      "sequence": 470,
       "type": "NarrativeEvent",
       "position": {
         "floor": 6,
@@ -18543,7 +18614,7 @@
     },
     {
       "id": "evt-f6-kiwi-charmed-minion",
-      "sequence": 468,
+      "sequence": 471,
       "type": "NarrativeEvent",
       "position": {
         "floor": 6,
@@ -18563,7 +18634,7 @@
     },
     {
       "id": "evt-f6-katia-crown-sepsis-whore",
-      "sequence": 469,
+      "sequence": 472,
       "type": "NarrativeEvent",
       "position": {
         "floor": 6,
@@ -18604,7 +18675,7 @@
     },
     {
       "id": "evt-f6-samantha-masquerade-flight",
-      "sequence": 470,
+      "sequence": 473,
       "type": "NarrativeEvent",
       "position": {
         "floor": 6,
@@ -18633,7 +18704,7 @@
     },
     {
       "id": "evt-f6-f6-ach-004",
-      "sequence": 471,
+      "sequence": 474,
       "type": "AchievementUnlocked",
       "position": {
         "floor": 6,
@@ -18679,7 +18750,7 @@
     },
     {
       "id": "evt-f6-f6-ach-005",
-      "sequence": 472,
+      "sequence": 475,
       "type": "AchievementUnlocked",
       "position": {
         "floor": 6,
@@ -18725,7 +18796,7 @@
     },
     {
       "id": "evt-f6-f6-ach-006",
-      "sequence": 473,
+      "sequence": 476,
       "type": "AchievementUnlocked",
       "position": {
         "floor": 6,
@@ -18771,7 +18842,7 @@
     },
     {
       "id": "evt-f6-f6-ach-007",
-      "sequence": 474,
+      "sequence": 477,
       "type": "AchievementUnlocked",
       "position": {
         "floor": 6,
@@ -18810,7 +18881,7 @@
     },
     {
       "id": "evt-f6-f6-ach-008",
-      "sequence": 475,
+      "sequence": 478,
       "type": "AchievementUnlocked",
       "position": {
         "floor": 6,
@@ -18849,7 +18920,7 @@
     },
     {
       "id": "evt-f6-f6-ach-010",
-      "sequence": 476,
+      "sequence": 479,
       "type": "AchievementUnlocked",
       "position": {
         "floor": 6,
@@ -18888,7 +18959,7 @@
     },
     {
       "id": "evt-f6-f6-ach-011",
-      "sequence": 477,
+      "sequence": 480,
       "type": "AchievementUnlocked",
       "position": {
         "floor": 6,
@@ -18934,7 +19005,7 @@
     },
     {
       "id": "evt-f6-f6-ach-012",
-      "sequence": 478,
+      "sequence": 481,
       "type": "AchievementUnlocked",
       "position": {
         "floor": 6,
@@ -18980,7 +19051,7 @@
     },
     {
       "id": "evt-f6-f6-ach-013",
-      "sequence": 479,
+      "sequence": 482,
       "type": "AchievementUnlocked",
       "position": {
         "floor": 6,
@@ -19024,7 +19095,7 @@
     },
     {
       "id": "evt-f6-f6-ach-014",
-      "sequence": 480,
+      "sequence": 483,
       "type": "AchievementUnlocked",
       "position": {
         "floor": 6,
@@ -19070,7 +19141,7 @@
     },
     {
       "id": "evt-f6-f6-ach-017",
-      "sequence": 481,
+      "sequence": 484,
       "type": "AchievementUnlocked",
       "position": {
         "floor": 6,
@@ -19109,7 +19180,7 @@
     },
     {
       "id": "evt-f6-f6-ttl-003",
-      "sequence": 482,
+      "sequence": 485,
       "type": "NarrativeEvent",
       "position": {
         "floor": 6,
@@ -19142,7 +19213,7 @@
     },
     {
       "id": "evt-f6-rule-masquerade",
-      "sequence": 483,
+      "sequence": 486,
       "type": "NarrativeEvent",
       "position": {
         "floor": 6,
@@ -19170,7 +19241,7 @@
     },
     {
       "id": "evt-f6-masquerade-start",
-      "sequence": 484,
+      "sequence": 487,
       "type": "NarrativeEvent",
       "position": {
         "floor": 6,
@@ -19199,7 +19270,7 @@
     },
     {
       "id": "evt-f6-sponsorship-donut-empress-dnadia",
-      "sequence": 485,
+      "sequence": 488,
       "type": "SponsorshipUpdated",
       "position": {
         "floor": 6,
@@ -19235,7 +19306,7 @@
     },
     {
       "id": "evt-f6-f6-ach-018",
-      "sequence": 486,
+      "sequence": 489,
       "type": "AchievementUnlocked",
       "position": {
         "floor": 6,
@@ -19275,7 +19346,7 @@
     },
     {
       "id": "evt-f6-f6-ach-019",
-      "sequence": 487,
+      "sequence": 490,
       "type": "AchievementUnlocked",
       "position": {
         "floor": 6,
@@ -19322,7 +19393,7 @@
     },
     {
       "id": "evt-f6-msg-carl-mordecai-prize-counter",
-      "sequence": 488,
+      "sequence": 491,
       "type": "MessageReceived",
       "position": {
         "floor": 6,
@@ -19356,7 +19427,7 @@
     },
     {
       "id": "evt-f6-spine-004",
-      "sequence": 489,
+      "sequence": 492,
       "type": "NarrativeEvent",
       "position": {
         "floor": 6,
@@ -19394,7 +19465,7 @@
     },
     {
       "id": "evt-f6-mongo-level-34",
-      "sequence": 490,
+      "sequence": 493,
       "type": "PetUpdated",
       "position": {
         "floor": 6,
@@ -19425,7 +19496,7 @@
     },
     {
       "id": "evt-f6-spell-donut-all-eyes-on-me",
-      "sequence": 491,
+      "sequence": 494,
       "type": "SpellGranted",
       "position": {
         "floor": 6,
@@ -19466,7 +19537,7 @@
     },
     {
       "id": "evt-f6-ferdinand-charmed-minion",
-      "sequence": 492,
+      "sequence": 495,
       "type": "NarrativeEvent",
       "position": {
         "floor": 6,
@@ -19504,7 +19575,7 @@
     },
     {
       "id": "evt-f6-kiwi-reverted",
-      "sequence": 493,
+      "sequence": 496,
       "type": "NarrativeEvent",
       "position": {
         "floor": 6,
@@ -19546,7 +19617,7 @@
     },
     {
       "id": "evt-f6-f6-ach-020",
-      "sequence": 494,
+      "sequence": 497,
       "type": "AchievementUnlocked",
       "position": {
         "floor": 6,
@@ -19593,7 +19664,7 @@
     },
     {
       "id": "evt-f6-f6-ach-022",
-      "sequence": 495,
+      "sequence": 498,
       "type": "AchievementUnlocked",
       "position": {
         "floor": 6,
@@ -19640,7 +19711,7 @@
     },
     {
       "id": "evt-f6-f6-qst-006",
-      "sequence": 496,
+      "sequence": 499,
       "type": "QuestUpdated",
       "position": {
         "floor": 6,
@@ -19678,7 +19749,7 @@
     },
     {
       "id": "evt-f6-pawnas-tears-consumed",
-      "sequence": 497,
+      "sequence": 500,
       "type": "ItemConsumed",
       "position": {
         "floor": 6,
@@ -19706,7 +19777,7 @@
     },
     {
       "id": "evt-f6-spell-donut-laundry-day-lvl15",
-      "sequence": 498,
+      "sequence": 501,
       "type": "SpellGranted",
       "position": {
         "floor": 6,
@@ -19755,7 +19826,7 @@
     },
     {
       "id": "evt-f6-f6-ach-021",
-      "sequence": 499,
+      "sequence": 502,
       "type": "AchievementUnlocked",
       "position": {
         "floor": 6,
@@ -19802,7 +19873,7 @@
     },
     {
       "id": "evt-f6-celestial-predator-box-acquired",
-      "sequence": 500,
+      "sequence": 503,
       "type": "ItemAcquired",
       "position": {
         "floor": 6,
@@ -19837,7 +19908,7 @@
     },
     {
       "id": "evt-f6-f6-qst-009",
-      "sequence": 501,
+      "sequence": 504,
       "type": "QuestUpdated",
       "position": {
         "floor": 6,
@@ -19867,7 +19938,7 @@
     },
     {
       "id": "evt-f6-f6-ttl-002",
-      "sequence": 502,
+      "sequence": 505,
       "type": "NarrativeEvent",
       "position": {
         "floor": 6,
@@ -19909,7 +19980,7 @@
     },
     {
       "id": "evt-f6-prepotente-party-joined",
-      "sequence": 503,
+      "sequence": 506,
       "type": "PartyMemberJoined",
       "position": {
         "floor": 6,
@@ -19950,7 +20021,7 @@
     },
     {
       "id": "evt-f6-mongo-stowed-carrier",
-      "sequence": 504,
+      "sequence": 507,
       "type": "PetUpdated",
       "position": {
         "floor": 6,
@@ -19973,7 +20044,7 @@
     },
     {
       "id": "evt-f6-descended",
-      "sequence": 505,
+      "sequence": 508,
       "type": "NarrativeEvent",
       "position": {
         "floor": 6,
@@ -19995,7 +20066,7 @@
     },
     {
       "id": "evt-f7-entered",
-      "sequence": 506,
+      "sequence": 509,
       "type": "NarrativeEvent",
       "position": {
         "floor": 7,
@@ -20024,7 +20095,7 @@
     },
     {
       "id": "evt-f7-leaderboard-entry",
-      "sequence": 507,
+      "sequence": 510,
       "type": "LeaderboardPublished",
       "position": {
         "floor": 7,
@@ -20059,7 +20130,7 @@
     },
     {
       "id": "evt-f7-chat-pod-lockout",
-      "sequence": 508,
+      "sequence": 511,
       "type": "NarrativeEvent",
       "position": {
         "floor": 7,
@@ -20093,7 +20164,7 @@
     },
     {
       "id": "evt-f7-mordecai-slime",
-      "sequence": 509,
+      "sequence": 512,
       "type": "NarrativeEvent",
       "position": {
         "floor": 7,
@@ -20114,7 +20185,7 @@
     },
     {
       "id": "evt-f7-f7-awd-001",
-      "sequence": 510,
+      "sequence": 513,
       "type": "NarrativeEvent",
       "position": {
         "floor": 7,
@@ -20147,7 +20218,7 @@
     },
     {
       "id": "evt-f7-platinum-venison-box-acquired",
-      "sequence": 511,
+      "sequence": 514,
       "type": "ItemAcquired",
       "position": {
         "floor": 7,
@@ -20181,7 +20252,7 @@
     },
     {
       "id": "evt-f7-skill-donut-spit-poison",
-      "sequence": 512,
+      "sequence": 515,
       "type": "SkillGranted",
       "position": {
         "floor": 7,
@@ -20226,7 +20297,7 @@
     },
     {
       "id": "evt-f7-prepotente-party-left",
-      "sequence": 513,
+      "sequence": 516,
       "type": "PartyMemberLeft",
       "position": {
         "floor": 7,
@@ -20261,7 +20332,7 @@
     },
     {
       "id": "evt-f7-rule-great-race",
-      "sequence": 514,
+      "sequence": 517,
       "type": "NarrativeEvent",
       "position": {
         "floor": 7,
@@ -20289,7 +20360,7 @@
     },
     {
       "id": "evt-f7-rule-prepotente-exploit",
-      "sequence": 515,
+      "sequence": 518,
       "type": "NarrativeEvent",
       "position": {
         "floor": 7,
@@ -20318,7 +20389,7 @@
     },
     {
       "id": "evt-f7-spine-001",
-      "sequence": 516,
+      "sequence": 519,
       "type": "NarrativeEvent",
       "position": {
         "floor": 7,
@@ -20347,7 +20418,7 @@
     },
     {
       "id": "evt-f7-f7-ach-001",
-      "sequence": 517,
+      "sequence": 520,
       "type": "AchievementUnlocked",
       "position": {
         "floor": 7,
@@ -20400,7 +20471,7 @@
     },
     {
       "id": "evt-f7-f7-ach-002",
-      "sequence": 518,
+      "sequence": 521,
       "type": "AchievementUnlocked",
       "position": {
         "floor": 7,
@@ -20446,7 +20517,7 @@
     },
     {
       "id": "evt-f7-f7-ach-003",
-      "sequence": 519,
+      "sequence": 522,
       "type": "AchievementUnlocked",
       "position": {
         "floor": 7,
@@ -20494,7 +20565,7 @@
     },
     {
       "id": "evt-f7-collapsed",
-      "sequence": 520,
+      "sequence": 523,
       "type": "NarrativeEvent",
       "position": {
         "floor": 7,
@@ -21173,7 +21244,7 @@
           "note": "Fourth Floor opens with a 10-day (864,000s) collapse countdown."
         },
         {
-          "sequence": 294,
+          "sequence": 295,
           "remainingSeconds": 86400,
           "evidence": [
             {
@@ -21196,7 +21267,7 @@
           "note": "At 1 day (86,400s) remaining, management initiates the Floor 4 self-destruct sequence."
         },
         {
-          "sequence": 302,
+          "sequence": 303,
           "remainingSeconds": 21600,
           "evidence": [
             {
@@ -21234,7 +21305,7 @@
       "target": "floor-collapse",
       "references": [
         {
-          "sequence": 314,
+          "sequence": 315,
           "remainingSeconds": 1296000,
           "activationOffset": 0,
           "evidence": [
@@ -21266,7 +21337,7 @@
       "target": "floor-collapse",
       "references": [
         {
-          "sequence": 411,
+          "sequence": 413,
           "remainingSeconds": 1468800,
           "activationOffset": 0,
           "evidence": [
@@ -21299,7 +21370,7 @@
           "note": "Sixth Floor opens with a 17-day (1,468,800s) collapse countdown."
         },
         {
-          "sequence": 484,
+          "sequence": 487,
           "remainingSeconds": 108000,
           "evidence": [
             {
@@ -21329,7 +21400,7 @@
       "target": "floor-collapse",
       "references": [
         {
-          "sequence": 506,
+          "sequence": 509,
           "remainingSeconds": 1728000,
           "activationOffset": 0,
           "evidence": [
@@ -21345,7 +21416,7 @@
           "note": "Seventh Floor opens with a scheduled 20-day (1,728,000s) collapse countdown."
         },
         {
-          "sequence": 520,
+          "sequence": 523,
           "remainingSeconds": 0,
           "evidence": [
             {
@@ -22953,7 +23024,7 @@
           }
         }
       ],
-      "sequence": 294
+      "sequence": 295
     },
     {
       "id": "obs-countdown-floor-4-collapse-stairwells-unlocked",
@@ -22986,7 +23057,7 @@
           }
         }
       ],
-      "sequence": 302
+      "sequence": 303
     },
     {
       "id": "obs-f4-pop-exited",
@@ -23018,7 +23089,7 @@
           }
         }
       ],
-      "sequence": 313
+      "sequence": 314
     },
     {
       "id": "obs-f4-bc-ep16",
@@ -23056,7 +23127,7 @@
       "viewers": 974100000000000000,
       "followers": 5200000000000000,
       "favorites": 1900000000000000,
-      "sequence": 288
+      "sequence": 289
     },
     {
       "id": "obs-f4-bc-start",
@@ -23140,7 +23211,7 @@
           }
         }
       ],
-      "sequence": 314
+      "sequence": 315
     },
     {
       "id": "obs-f5-pop-entered",
@@ -23164,7 +23235,7 @@
           }
         }
       ],
-      "sequence": 314
+      "sequence": 315
     },
     {
       "id": "obs-f5-pop-exited",
@@ -23196,7 +23267,7 @@
           }
         }
       ],
-      "sequence": 410
+      "sequence": 412
     },
     {
       "id": "obs-countdown-floor-6-collapse-entered",
@@ -23232,7 +23303,7 @@
           "note": "Supplies verbatim tail 'They will be released in 30 hours. Run.'"
         }
       ],
-      "sequence": 411
+      "sequence": 413
     },
     {
       "id": "obs-f6-pop-entered",
@@ -23264,7 +23335,7 @@
           }
         }
       ],
-      "sequence": 411
+      "sequence": 413
     },
     {
       "id": "obs-countdown-floor-6-collapse-masquerade",
@@ -23289,7 +23360,7 @@
           }
         }
       ],
-      "sequence": 484
+      "sequence": 487
     },
     {
       "id": "obs-f6-pop-exited",
@@ -23320,7 +23391,34 @@
           }
         }
       ],
-      "sequence": 505
+      "sequence": 508
+    },
+    {
+      "id": "obs-f6-carl-attributes-str-100",
+      "kind": "crawler-attributes",
+      "attributes": {
+        "Strength": 100
+      },
+      "note": "Carl crosses 100 Base Strength on Floor 6 and selects the Swole 100-stat threshold benefit (F6-STA-001).",
+      "evidence": [
+        {
+          "sourceId": "src-fandom-player-stats",
+          "locator": {
+            "book": 5,
+            "section": "100-Stat Thresholds"
+          },
+          "confidence": "corroborated"
+        },
+        {
+          "sourceId": "src-fandom-book5-summaries",
+          "locator": {
+            "book": 5,
+            "chapter": 60
+          },
+          "confidence": "confirmed"
+        }
+      ],
+      "sequence": 468
     },
     {
       "id": "obs-countdown-floor-7-collapse-entered",
@@ -23339,7 +23437,7 @@
           }
         }
       ],
-      "sequence": 506
+      "sequence": 509
     },
     {
       "id": "obs-f7-pop-entered",
@@ -23363,7 +23461,7 @@
           }
         }
       ],
-      "sequence": 506
+      "sequence": 509
     },
     {
       "id": "obs-countdown-floor-7-collapse-broken",
@@ -23397,7 +23495,7 @@
           }
         }
       ],
-      "sequence": 520
+      "sequence": 523
     },
     {
       "id": "obs-f7-pop-exited",
@@ -23421,7 +23519,7 @@
           }
         }
       ],
-      "sequence": 520
+      "sequence": 523
     }
   ]
 }
