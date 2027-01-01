@@ -309,12 +309,57 @@ export function deriveCookbookPresentation({
     }
   }
 
+  // Precompute raw base sequences and enforce dependencies so no record reveals
+  // before its prerequisite unlock or parent entry (e.g., Floor 4 Ch. 8 entries
+  // depending on F4-CBK-UNL-002 / evt-f4-cookbook-secrecy-protocol).
+  const recordById = new Map<string, RawCookbookRecord>(
+    catalog.records.map((record) => [record.id, record]),
+  );
+  const baseSequenceById = new Map<string, number | null>();
+  for (const record of catalog.records) {
+    baseSequenceById.set(record.id, resolveRecordSequence(record, eventsByFloor, eventSeqById));
+  }
+
+  const effectiveSequenceCache = new Map<string, number | null>();
+  const resolving = new Set<string>();
+  const resolveEffectiveSequence = (id: string): number | null => {
+    if (effectiveSequenceCache.has(id)) {
+      return effectiveSequenceCache.get(id) ?? null;
+    }
+    if (resolving.has(id)) {
+      return baseSequenceById.get(id) ?? null;
+    }
+    const baseSeq = baseSequenceById.get(id) ?? null;
+    if (baseSeq === null) {
+      effectiveSequenceCache.set(id, null);
+      return null;
+    }
+    resolving.add(id);
+    let effectiveSeq = baseSeq;
+    const rec = recordById.get(id);
+    for (const depId of rec?.dependencies ?? []) {
+      if (!recordById.has(depId)) continue;
+      const depSeq = resolveEffectiveSequence(depId);
+      if (depSeq === null) {
+        resolving.delete(id);
+        effectiveSequenceCache.set(id, null);
+        return null;
+      }
+      if (depSeq > effectiveSeq) {
+        effectiveSeq = depSeq;
+      }
+    }
+    resolving.delete(id);
+    effectiveSequenceCache.set(id, effectiveSeq);
+    return effectiveSeq;
+  };
+
   // Strict Carl-POV firewall: exclude reader-only (non-carl-recipient) Epilogue spoilers
-  // and filter to records whose revealSequence <= current replay sequence.
+  // and filter to records whose dependency-gated revealSequence <= current replay sequence.
   const visibleRecords: Array<{ record: RawCookbookRecord; revealSequence: number }> = [];
   for (const record of catalog.records) {
     if (record.delivery === "non-carl-recipient") continue;
-    const revealSequence = resolveRecordSequence(record, eventsByFloor, eventSeqById);
+    const revealSequence = resolveEffectiveSequence(record.id);
     if (revealSequence === null || revealSequence > sequence) continue;
     visibleRecords.push({ record, revealSequence });
   }

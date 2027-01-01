@@ -93,3 +93,28 @@ test("deriveCookbookPresentation threads marginalia replies, excludes reader-onl
   assert.equal(atUnlock.carlEntries.length, 0);
   assert.equal(atUnlock.archiveEntries.some((e) => e.floor >= 5), false);
 });
+
+test("Floor 4 Chapter 8 Cookbook entries stay hidden until evt-f4-cookbook-secrecy-protocol", () => {
+  const secrecyEvent = compiledTimeline.events.find(
+    (e) => e.id === "evt-f4-cookbook-secrecy-protocol",
+  );
+  assert.ok(secrecyEvent, "Expected evt-f4-cookbook-secrecy-protocol");
+
+  const beforeSecrecy = deriveCookbookPresentation({
+    events: compiledTimeline.events,
+    sequence: secrecyEvent.sequence - 1,
+  });
+  assert.equal(beforeSecrecy.totalArchiveCount, 0);
+  assert.equal(beforeSecrecy.totalReplyCount, 0);
+
+  const atSecrecy = deriveCookbookPresentation({
+    events: compiledTimeline.events,
+    sequence: secrecyEvent.sequence,
+  });
+  assert.ok(atSecrecy.totalArchiveCount >= 3);
+  assert.equal(atSecrecy.archiveEntries[0].id, "F4-CBK-ENT-001");
+  assert.equal(atSecrecy.archiveEntries[0].revealSequence, secrecyEvent.sequence);
+  assert.ok(
+    atSecrecy.archiveEntries.every((entry) => entry.revealSequence >= secrecyEvent.sequence),
+  );
+});
