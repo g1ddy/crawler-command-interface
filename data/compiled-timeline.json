@@ -12,7 +12,7 @@
       }
     },
     "createdAt": "2026-09-28T00:55:16.404Z",
-    "updatedAt": "2027-01-01T17:45:12.172Z"
+    "updatedAt": "2027-01-01T20:40:26.212Z"
   },
   "floors": [
     {
@@ -12378,8 +12378,8 @@
       ],
       "message": {
         "messageId": "msg-f4-zev-pr-warning",
-        "channelId": "ch-admin-zev",
-        "channelKind": "external",
+        "channelId": "ch-admin-pr-zev",
+        "channelKind": "admin-pr",
         "sender": "Zev",
         "recipients": [
           "Carl",

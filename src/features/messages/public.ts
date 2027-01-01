@@ -4,5 +4,7 @@ export type {
   DerivedMessageCard,
   DerivedMessageFilterOption,
   DerivedMessagesPresentation,
+  DerivedThreadGroup,
   MessageChannelFilter,
+  ThreadGroupKey,
 } from "./messages-presentation.ts";
