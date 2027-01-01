@@ -3985,8 +3985,8 @@
       "summary": "Zev contacts the Royal Court via PR admin chat to warn of upcoming chat monetization and Borant scrutiny over Katia.",
       "message": {
         "messageId": "msg-f4-zev-pr-warning",
-        "channelId": "ch-admin-zev",
-        "channelKind": "external",
+        "channelId": "ch-admin-pr-zev",
+        "channelKind": "admin-pr",
         "sender": "Zev",
         "recipients": [
           "Carl",
