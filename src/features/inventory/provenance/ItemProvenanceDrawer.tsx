@@ -65,6 +65,21 @@ export function ItemProvenanceDrawer({
             <strong>STATS:</strong> {presentation.statsSummary}
           </p>
         )}
+        {presentation.crafting?.workstation && (
+          <p>
+            <strong>WORKSTATION:</strong> {presentation.crafting.workstation}
+          </p>
+        )}
+        {presentation.crafting?.recipeSource && (
+          <p>
+            <strong>RECIPE SOURCE:</strong> {presentation.crafting.recipeSource}
+          </p>
+        )}
+        {presentation.crafting?.inputsLabel && (
+          <p>
+            <strong>CRAFTING INPUTS:</strong> {presentation.crafting.inputsLabel}
+          </p>
+        )}
       </div>
       <div className="provenance-timeline">
         <h2>PERSONAL ITEM TIMELINE</h2>

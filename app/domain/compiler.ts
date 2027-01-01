@@ -131,6 +131,7 @@ function compileItemEvent(
     ...(rawEv.causationId !== undefined ? { causationId: rawEv.causationId } : {}),
     evidence: rawEv.evidence,
     ...(rawEv.notificationDelivery ? { notificationDelivery: rawEv.notificationDelivery } : {}),
+    ...(rawEv.crafting ? { crafting: rawEv.crafting } : {}),
     item: itemObj,
   } as TimelineEvent;
 }

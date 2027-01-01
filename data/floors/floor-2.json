@@ -1037,6 +1037,15 @@
           "confidence": "confirmed"
         }
       ],
+      "crafting": {
+        "workstation": "Field-crafted",
+        "inputs": [
+          "1 jug Rev-Up Toilet-Grade Moonshine",
+          "Goblin Oil",
+          "Standard Torch"
+        ],
+        "recipeSource": "Improvised (Dungeonpreneur original invention)"
+      },
       "order": 19
     },
     {

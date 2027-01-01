@@ -1638,7 +1638,15 @@
         "sourceId": "src-sparknotes-ch-f2a6829f",
         "confidence": "corroborated"
       }
-    ]
+    ],
+    "crafting": {
+      "workstation": "Field-crafted",
+      "inputs": [
+        "1 overloaded Soul Crystal (Remex blast)",
+        "1 Sheol Glass Reaper Case"
+      ],
+      "recipeSource": "Improvised emergency containment"
+    }
   },
   {
     "id": "evt-f3-wild-magic-potions-autodrunk",

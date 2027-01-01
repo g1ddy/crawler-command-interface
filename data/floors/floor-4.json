@@ -1065,6 +1065,27 @@
       "trust": "corroborating",
       "title": "Book 4 Chapter Summaries",
       "url": "https://dungeon-crawler-carl.fandom.com/wiki/Book_4_Chapter_Summaries"
+    },
+    {
+      "id": "src-wiki-sappers-table-crafting",
+      "kind": "wiki",
+      "trust": "corroborating",
+      "title": "Sapper's Table | Dungeon Crawler Carl Wiki",
+      "url": "https://dungeon-crawler-carl.fandom.com/wiki/Sapper%27s_Table"
+    },
+    {
+      "id": "src-wiki-anarchists-cookbook-crafting",
+      "kind": "wiki",
+      "trust": "corroborating",
+      "title": "Dungeon Anarchist's Cookbook | Dungeon Crawler Carl Wiki",
+      "url": "https://dungeon-crawler-carl.fandom.com/wiki/Dungeon_Anarchist%27s_Cookbook"
+    },
+    {
+      "id": "src-wiki-book3-summaries-crafting",
+      "kind": "wiki",
+      "trust": "corroborating",
+      "title": "Book 3 Chapter Summaries | Dungeon Crawler Carl Wiki",
+      "url": "https://dungeon-crawler-carl.fandom.com/wiki/Book_3_Chapter_Summaries"
     }
   ],
   "catalog": {
@@ -1128,6 +1149,27 @@
         "category": "consumable",
         "rarity": "gold",
         "description": "Benefactor Box reward from Carl's Floor 4 sponsor Valtay Corporation."
+      },
+      {
+        "id": "item-jelly-bomb",
+        "name": "Jelly Bomb",
+        "category": "crafting",
+        "rarity": "uncommon",
+        "description": "Spiked train-derailing landmine crafted by Carl at his Sapper's Table using Cookbook schematics and the Gorgon Marital Aid."
+      },
+      {
+        "id": "item-healing-smoke-curtain",
+        "name": "Healing-Potion-Infused Hobgoblin Smoke Curtain",
+        "category": "consumable",
+        "rarity": "rare",
+        "description": "Hobgoblin Smoke Curtain infused with a Healing Potion on Carl's Level-3 Sapper's Table using Sinjin's 15th Edition Cookbook entry."
+      },
+      {
+        "id": "item-charged-dwarven-battery",
+        "name": "Charged Dwarven Battery",
+        "category": "crafting",
+        "rarity": "rare",
+        "description": "Dwarven Battery charged using full mana potions in a Dwarven Battery Fabricator at Station #75."
       }
     ],
     "achievements": [
@@ -3144,6 +3186,96 @@
       "order": 49
     },
     {
+      "id": "evt-f4-jelly-bombs-crafted",
+      "type": "ItemCrafted",
+      "position": {
+        "floor": 4,
+        "book": 3,
+        "chapter": 13
+      },
+      "summary": "Carl crafts Jelly Bombs (spiked train-derailing landmines) at his Sapper's Table in Book 3, Chapter 13.",
+      "item": {
+        "instanceId": "inst-f4-jelly-bombs",
+        "itemId": "item-jelly-bomb",
+        "quantity": {
+          "known": true,
+          "value": 1
+        },
+        "owner": "carl"
+      },
+      "crafting": {
+        "workstation": "Sapper's Table + Gorgon Marital Aid",
+        "inputs": [
+          "Explosive charge",
+          "Scored metal casing",
+          "Molded plungers"
+        ],
+        "recipeSource": "Anarchist's Cookbook (Rosetta 9th / Allister 13th)"
+      },
+      "evidence": [
+        {
+          "sourceId": "src-wiki-sappers-table-crafting",
+          "locator": {
+            "book": 3,
+            "chapter": 13
+          },
+          "confidence": "corroborated"
+        },
+        {
+          "sourceId": "src-wiki-anarchists-cookbook-crafting",
+          "locator": {
+            "book": 3,
+            "chapter": 13
+          },
+          "confidence": "corroborated"
+        }
+      ],
+      "order": 50
+    },
+    {
+      "id": "evt-f4-healing-smoke-curtain-crafted",
+      "type": "ItemCrafted",
+      "position": {
+        "floor": 4,
+        "book": 3
+      },
+      "summary": "Carl crafts a Healing-Potion-Infused Hobgoblin Smoke Curtain on his Level-3 Sapper's Table on Floor 4.",
+      "item": {
+        "instanceId": "inst-f4-healing-smoke-curtain",
+        "itemId": "item-healing-smoke-curtain",
+        "quantity": {
+          "known": true,
+          "value": 1
+        },
+        "owner": "carl"
+      },
+      "crafting": {
+        "workstation": "Sapper's Table (Lvl 3)",
+        "inputs": [
+          "Hobgoblin Smoke Curtain",
+          "Healing Potion"
+        ],
+        "recipeSource": "Anarchist's Cookbook (Sinjin 15th Edition)"
+      },
+      "evidence": [
+        {
+          "sourceId": "src-wiki-sappers-table-crafting",
+          "locator": {
+            "book": 3
+          },
+          "confidence": "corroborated"
+        },
+        {
+          "sourceId": "src-wiki-anarchists-cookbook-crafting",
+          "locator": {
+            "book": 3
+          },
+          "confidence": "corroborated"
+        }
+      ],
+      "order": 51
+    },
+    {
       "id": "evt-f4-spell-hole-lvl3",
       "type": "SpellGranted",
       "spell": {
@@ -3181,7 +3313,7 @@
           }
         }
       ],
-      "order": 50
+      "order": 52
     },
     {
       "id": "evt-f4-f4-ach-009",
@@ -3216,7 +3348,7 @@
         "severity": "success",
         "title": "Achievement Unlocked: Three Cheers for Slaughter"
       },
-      "order": 51
+      "order": 53
     },
     {
       "id": "evt-f4-f4-ach-008",
@@ -3250,7 +3382,7 @@
         "severity": "info",
         "title": "Achievement Unlocked: Kept A Rollin'"
       },
-      "order": 52
+      "order": 54
     },
     {
       "id": "evt-f4-msg-elle-stranded",
@@ -3283,7 +3415,7 @@
           "confidence": "corroborated"
         }
       ],
-      "order": 53
+      "order": 55
     },
     {
       "id": "evt-f4-skill-donut-love-vampire",
@@ -3324,7 +3456,7 @@
           }
         }
       ],
-      "order": 54
+      "order": 56
     },
     {
       "id": "evt-f4-katia-skills-floor4",
@@ -3378,7 +3510,7 @@
           }
         }
       ],
-      "order": 55
+      "order": 57
     },
     {
       "id": "evt-f4-spine-003",
@@ -3400,7 +3532,7 @@
           }
         }
       ],
-      "order": 56
+      "order": 58
     },
     {
       "id": "evt-f4-ring-divine-suffering-acquired",
@@ -3429,7 +3561,7 @@
           "confidence": "confirmed"
         }
       ],
-      "order": 57
+      "order": 59
     },
     {
       "id": "evt-f4-ring-divine-suffering-equipped",
@@ -3453,7 +3585,7 @@
           "confidence": "confirmed"
         }
       ],
-      "order": 58
+      "order": 60
     },
     {
       "id": "evt-f4-skill-carl-marked-for-death",
@@ -3479,7 +3611,7 @@
         }
       ],
       "causationId": "evt-f4-ring-divine-suffering-equipped",
-      "order": 59
+      "order": 61
     },
     {
       "id": "evt-f4-ring-divine-suffering-unequipped",
@@ -3503,7 +3635,7 @@
           "confidence": "confirmed"
         }
       ],
-      "order": 60
+      "order": 62
     },
     {
       "id": "evt-f4-broadcast-planet-beautiful",
@@ -3525,7 +3657,7 @@
           "confidence": "confirmed"
         }
       ],
-      "order": 61
+      "order": 63
     },
     {
       "id": "evt-f4-msg-sledge-chat",
@@ -3559,7 +3691,7 @@
           "confidence": "confirmed"
         }
       ],
-      "order": 62
+      "order": 64
     },
     {
       "id": "evt-f4-mongo-level-23",
@@ -3581,7 +3713,7 @@
           }
         }
       ],
-      "order": 63
+      "order": 65
     },
     {
       "id": "evt-f4-f4-awd-001",
@@ -3611,7 +3743,7 @@
           }
         }
       ],
-      "order": 64
+      "order": 66
     },
     {
       "id": "evt-f4-katia-permanent-member",
@@ -3641,7 +3773,7 @@
           }
         }
       ],
-      "order": 65
+      "order": 67
     },
     {
       "id": "evt-f4-f4-ach-010",
@@ -3675,7 +3807,7 @@
         "severity": "info",
         "title": "Achievement Unlocked: Mentally Unstable Clothing Hoarder"
       },
-      "order": 66
+      "order": 68
     },
     {
       "id": "evt-f4-leaderboard-ep21",
@@ -3765,7 +3897,7 @@
           "confidence": "confirmed"
         }
       ],
-      "order": 67
+      "order": 69
     },
     {
       "id": "evt-f4-carl-level-34",
@@ -3787,7 +3919,7 @@
           "confidence": "confirmed"
         }
       ],
-      "order": 68
+      "order": 70
     },
     {
       "id": "evt-f4-broadcast-ep21-telemetry",
@@ -3811,7 +3943,7 @@
           "confidence": "confirmed"
         }
       ],
-      "order": 69
+      "order": 71
     },
     {
       "id": "evt-f4-msg-zev-pr-warning",
@@ -3844,7 +3976,53 @@
           "confidence": "corroborated"
         }
       ],
-      "order": 70
+      "order": 72
+    },
+    {
+      "id": "evt-f4-dwarven-batteries-crafted",
+      "type": "ItemCrafted",
+      "position": {
+        "floor": 4,
+        "book": 3,
+        "chapter": 26
+      },
+      "summary": "Carl charges 12 Dwarven Batteries using 48 full mana potions at Station #75 in Book 3, Chapter 26.",
+      "item": {
+        "instanceId": "inst-f4-dwarven-batteries",
+        "itemId": "item-charged-dwarven-battery",
+        "quantity": {
+          "known": true,
+          "value": 12
+        },
+        "owner": "carl"
+      },
+      "crafting": {
+        "workstation": "Dwarven Battery Fabricator",
+        "inputs": [
+          "12 blank battery blocks",
+          "48 full mana potions"
+        ],
+        "recipeSource": "Anarchist's Cookbook (Azin 17th Edition)"
+      },
+      "evidence": [
+        {
+          "sourceId": "src-wiki-book3-summaries-crafting",
+          "locator": {
+            "book": 3,
+            "chapter": 26
+          },
+          "confidence": "corroborated"
+        },
+        {
+          "sourceId": "src-wiki-anarchists-cookbook-crafting",
+          "locator": {
+            "book": 3,
+            "chapter": 26
+          },
+          "confidence": "corroborated"
+        }
+      ],
+      "order": 73
     },
     {
       "id": "evt-f4-skill-carl-explosives-lvl11",
@@ -3886,7 +4064,7 @@
           }
         }
       ],
-      "order": 71
+      "order": 74
     },
     {
       "id": "evt-f4-msg-donita-grace-stop24",
@@ -3919,7 +4097,7 @@
           "confidence": "confirmed"
         }
       ],
-      "order": 72
+      "order": 75
     },
     {
       "id": "evt-f4-self-destruct",
@@ -3949,7 +4127,7 @@
           }
         }
       ],
-      "order": 73
+      "order": 76
     },
     {
       "id": "evt-f4-mordecai-chaco-timeout",
@@ -3992,7 +4170,7 @@
           }
         }
       ],
-      "order": 74
+      "order": 77
     },
     {
       "id": "evt-f4-auto-buckler-acquired",
@@ -4021,7 +4199,7 @@
           "confidence": "confirmed"
         }
       ],
-      "order": 75
+      "order": 78
     },
     {
       "id": "evt-f4-auto-buckler-equipped",
@@ -4045,7 +4223,7 @@
           "confidence": "confirmed"
         }
       ],
-      "order": 76
+      "order": 79
     },
     {
       "id": "evt-f4-mongo-level-26",
@@ -4067,7 +4245,7 @@
           }
         }
       ],
-      "order": 77
+      "order": 80
     },
     {
       "id": "evt-f4-spine-004",
@@ -4097,7 +4275,7 @@
           }
         }
       ],
-      "order": 78
+      "order": 81
     },
     {
       "id": "evt-f4-skill-donut-queasy-resistance",
@@ -4121,7 +4299,7 @@
           }
         }
       ],
-      "order": 79
+      "order": 82
     },
     {
       "id": "evt-f4-f4-ach-011",
@@ -4156,7 +4334,7 @@
         "severity": "info",
         "title": "Achievement Unlocked: Let There Be Chaos"
       },
-      "order": 80
+      "order": 83
     },
     {
       "id": "evt-f4-stairwells-unlocked",
@@ -4193,7 +4371,7 @@
           }
         }
       ],
-      "order": 81
+      "order": 84
     },
     {
       "id": "evt-f4-f4-ach-012",
@@ -4228,7 +4406,7 @@
         "severity": "info",
         "title": "Achievement Unlocked: Divine Epiphany"
       },
-      "order": 82
+      "order": 85
     },
     {
       "id": "evt-f4-f4-ach-014",
@@ -4263,7 +4441,7 @@
         "severity": "success",
         "title": "Achievement Unlocked: Smushed for Daddy"
       },
-      "order": 83
+      "order": 86
     },
     {
       "id": "evt-f4-broadcast-death-challenge",
@@ -4285,7 +4463,7 @@
           "confidence": "confirmed"
         }
       ],
-      "order": 84
+      "order": 87
     },
     {
       "id": "evt-f4-f4-ach-013",
@@ -4320,7 +4498,7 @@
         "severity": "success",
         "title": "Achievement Unlocked: Indomitable"
       },
-      "order": 85
+      "order": 88
     },
     {
       "id": "evt-f4-legendary-deity-box-acquired",
@@ -4350,7 +4528,7 @@
           "confidence": "confirmed"
         }
       ],
-      "order": 86
+      "order": 89
     },
     {
       "id": "evt-f4-f4-ach-015",
@@ -4385,7 +4563,7 @@
         "severity": "success",
         "title": "Achievement Unlocked: Hail Mary"
       },
-      "order": 87
+      "order": 90
     },
     {
       "id": "evt-f4-f4-ach-016",
@@ -4420,7 +4598,7 @@
         "severity": "success",
         "title": "Achievement Unlocked: Extinction Event"
       },
-      "order": 88
+      "order": 91
     },
     {
       "id": "evt-f4-carl-level-41",
@@ -4442,7 +4620,7 @@
           "confidence": "confirmed"
         }
       ],
-      "order": 89
+      "order": 92
     },
     {
       "id": "evt-f4-broadcast-odette-4",
@@ -4463,7 +4641,7 @@
           "confidence": "confirmed"
         }
       ],
-      "order": 90
+      "order": 93
     },
     {
       "id": "evt-f4-f4-ttl-003",
@@ -4490,7 +4668,7 @@
           }
         }
       ],
-      "order": 91
+      "order": 94
     },
     {
       "id": "evt-f4-descended",
@@ -4519,7 +4697,7 @@
           }
         }
       ],
-      "order": 92
+      "order": 95
     }
   ]
 }

@@ -1014,6 +1014,27 @@
                   "type": "string"
                 }
               }
+            },
+            "crafting": {
+              "type": "object",
+              "additionalProperties": false,
+              "properties": {
+                "workstation": {
+                  "type": "string",
+                  "minLength": 1
+                },
+                "inputs": {
+                  "type": "array",
+                  "items": {
+                    "type": "string",
+                    "minLength": 1
+                  }
+                },
+                "recipeSource": {
+                  "type": "string",
+                  "minLength": 1
+                }
+              }
             }
           }
         },

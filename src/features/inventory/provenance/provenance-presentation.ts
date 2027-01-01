@@ -1,5 +1,11 @@
 import type { CrawlerEvent, InventoryItem, ItemHistoryEntry } from "../../../../app/domain/types.ts";
 
+export interface DerivedCraftingPresentation {
+  workstation?: string;
+  recipeSource?: string;
+  inputsLabel?: string;
+}
+
 export interface DerivedItemProvenancePresentation {
   titleUpper: string;
   categorySlotLabel: string;
@@ -7,6 +13,7 @@ export interface DerivedItemProvenancePresentation {
   durabilityLabel?: string;
   statusLabel: string;
   statsSummary?: string;
+  crafting?: DerivedCraftingPresentation;
   entries: ItemHistoryEntry[];
   emptyMessage: string;
 }
@@ -41,21 +48,39 @@ function formatSignedStat(key: string, value: number): string {
   return value >= 0 ? `+${value} ${key}` : `${value} ${key}`;
 }
 
+function extractCraftingPresentation(matchingEvents: CrawlerEvent[]): DerivedCraftingPresentation | undefined {
+  const crafted = matchingEvents.find((e) => e.type === "ItemCrafted") as
+    | (CrawlerEvent & {
+        crafting?: { workstation?: string; inputs?: string[]; recipeSource?: string };
+      })
+    | undefined;
+  const c = crafted?.crafting;
+  if (!c) return undefined;
+  const inputsLabel = Array.isArray(c.inputs) && c.inputs.length > 0 ? c.inputs.join(", ") : undefined;
+  if (!c.workstation && !c.recipeSource && !inputsLabel) return undefined;
+  return {
+    workstation: c.workstation,
+    recipeSource: c.recipeSource,
+    inputsLabel,
+  };
+}
+
 export function deriveItemProvenancePresentation(
   item: InventoryItem,
   events: CrawlerEvent[],
   options?: ItemProvenanceOptions,
 ): DerivedItemProvenancePresentation {
   const maxSeq = options?.selectedSequence;
-  const entries: ItemHistoryEntry[] = events
+  const matchingEvents = events
     .filter((event) => (maxSeq !== undefined ? event.sequence <= maxSeq : true))
-    .filter((event) => eventMatchesItemInstance(event, item.instanceId))
-    .map((event) => ({
-      sequence: event.sequence,
-      occurredAt: formatEventOccurredAt(event),
-      eventType: event.type,
-      description: event.summary,
-    }));
+    .filter((event) => eventMatchesItemInstance(event, item.instanceId));
+
+  const entries: ItemHistoryEntry[] = matchingEvents.map((event) => ({
+    sequence: event.sequence,
+    occurredAt: formatEventOccurredAt(event),
+    eventType: event.type,
+    description: event.summary,
+  }));
 
   const statusParts = [item.isEquipped ? "EQUIPPED" : "IN STORAGE"];
   if (item.isLocked) statusParts.push("🔒 LOCKED");
@@ -73,6 +98,7 @@ export function deriveItemProvenancePresentation(
     durabilityLabel: item.durability ? `${item.durability.current} / ${item.durability.max}` : undefined,
     statusLabel: statusParts.join(" · "),
     statsSummary,
+    crafting: extractCraftingPresentation(matchingEvents),
     entries,
     emptyMessage: "No recorded historical state changes for this item instance.",
   };

@@ -1,0 +1,143 @@
+schemaVersion: crawler-research/v1
+storyId: dcc
+floor: 3
+sources:
+  - id: src-wiki-crafting
+    kind: wiki
+    trust: corroborating
+    title: "Crafting | Dungeon Crawler Carl Wiki"
+    url: https://dungeon-crawler-carl.fandom.com/wiki/Crafting
+  - id: src-wiki-carls-doomsday-scenario
+    kind: wiki
+    trust: corroborating
+    title: "Carl's Doomsday Scenario (Item) | Dungeon Crawler Carl Wiki"
+    url: https://dungeon-crawler-carl.fandom.com/wiki/Carl%27s_Doomsday_Scenario_(Item)
+  - id: src-wiki-sheol-glass-case
+    kind: wiki
+    trust: corroborating
+    title: "Sheol Glass Reaper Case | Dungeon Crawler Carl Wiki"
+    url: https://dungeon-crawler-carl.fandom.com/wiki/Sheol_Glass_Reaper_Case
+  - id: src-wiki-hud
+    kind: wiki
+    trust: corroborating
+    title: "Heads-Up Display (HUD) | Dungeon Crawler Carl Wiki"
+    url: https://dungeon-crawler-carl.fandom.com/wiki/Heads-Up_Display_(HUD)
+  - id: src-wiki-book2-summaries
+    kind: wiki
+    trust: corroborating
+    title: "Book 2 Chapter Summaries | Dungeon Crawler Carl Wiki"
+    url: https://dungeon-crawler-carl.fandom.com/wiki/Book_2_Chapter_Summaries
+  - id: src-wiki-book-of-floor-club
+    kind: wiki
+    trust: corroborating
+    title: "Dungeon Book of the Floor Club | Dungeon Crawler Carl Wiki"
+    url: https://dungeon-crawler-carl.fandom.com/wiki/Dungeon_Book_of_the_Floor_Club
+  - id: src-wiki-marketplace
+    kind: wiki
+    trust: corroborating
+    title: "Marketplace | Dungeon Crawler Carl Wiki"
+    url: https://dungeon-crawler-carl.fandom.com/wiki/Marketplace
+  - id: src-wiki-gold
+    kind: wiki
+    trust: corroborating
+    title: "Gold | Dungeon Crawler Carl Wiki"
+    url: https://dungeon-crawler-carl.fandom.com/wiki/Gold
+claims:
+  - id: F3-CRF-001
+    domain: inventory
+    kind: event
+    claim:
+      summary: "Carl hand-brews Hair of the Dog Potion and basic starter potions on Floor 3 under Mordecai's instruction."
+      detail: "concept: crafted-item | subject: Hair of the Dog Potion | owner: carl | workstation: field-crafted | inputs: alchemy starter kit materials bought from Quint (unstated) | recipeSource: mordecai | output: simple alchemical potions | triggeredBy: action:beginner Alchemy skill training | book: 2 | chapter: unstated | delivery: timeline-event-only-unestablished | Executed without a placed Alchemy Table."
+    evidence:
+      - sourceId: src-wiki-crafting
+        locator:
+          book: 2
+        relationship: supports
+        confidence: corroborated
+      - sourceId: src-wiki-gold
+        locator:
+          book: 2
+        relationship: context
+        confidence: corroborated
+    unknowns:
+      - notification_delivery_unestablished
+      - inputs_unstated
+  - id: F3-CRF-002
+    domain: inventory
+    kind: event
+    claim:
+      summary: "Carl creates Carl's Doomsday Scenario by sealing an overloaded Soul Crystal inside a Sheol Glass Reaper Case in Book 2: Chapters 24-25."
+      detail: "concept: crafted-item | subject: Carl's Doomsday Scenario | owner: carl | workstation: field-crafted | inputs: 1 overloaded Soul Crystal (Remex blast), 1 Sheol Glass Reaper Case | recipeSource: improvised | output: 1 Pretty Damn Rare Unstable Custom Explosive (45 km detonation radius; time-locked in inventory) | triggeredBy: quest:Fools Who Broke the Glass emergency containment | book: 2 | chapter: 24 | delivery: delivered-hud-notice | kind: system | severity: critical | Verbatim excerpt: \"Carl's Doomsday Scenario. Type: Unstable custom explosive... Warning: This item can no longer be stabilized.\" Status: Explosion Imminent (3/1x10^7)."
+    evidence:
+      - sourceId: src-wiki-carls-doomsday-scenario
+        locator:
+          book: 2
+          chapter: 24
+        relationship: supports
+        confidence: corroborated
+      - sourceId: src-wiki-sheol-glass-case
+        locator:
+          book: 2
+          chapter: 24
+        relationship: corroborates
+        confidence: corroborated
+  - id: F3-EXT-001
+    domain: floor-system
+    kind: event
+    claim:
+      summary: "Carl unlocks the Quest Tab upon receiving The Show Must Go On quest in Book 2: Chapter 4."
+      detail: "concept: extension-interface | subject: Quest Tab | owner: carl | triggeredBy: quest:The Show Must Go On | book: 2 | chapter: 4 | delivery: delivered-hud-notice | kind: quest | severity: info | Adds persistent quest tracking to Carl's HUD."
+    evidence:
+      - sourceId: src-wiki-hud
+        locator:
+          book: 2
+          chapter: 4
+        relationship: supports
+        confidence: corroborated
+      - sourceId: src-wiki-book2-summaries
+        locator:
+          book: 2
+          chapter: 4
+        relationship: corroborates
+        confidence: corroborated
+    unknowns:
+      - verbatim_notice_text_unrecorded
+  - id: F3-EXT-002
+    domain: other
+    kind: event
+    claim:
+      summary: "Donut collects her Floor 3 Dungeon Book of the Floor Club tome (Clockwork Triplicate) in Book 2: Chapter 5."
+      detail: "concept: extension-interface | subject: Dungeon Book of the Floor Club (Floor 3 Delivery) | owner: donut | triggeredBy: floor-rule:Dungeon Book of the Floor Club Benefit | book: 2 | chapter: 5 | delivery: non-carl-recipient | Delivered via Safe Room Dungeon Mailbox; tested on Mongo."
+    evidence:
+      - sourceId: src-wiki-book-of-floor-club
+        locator:
+          book: 2
+          chapter: 5
+        relationship: supports
+        confidence: corroborated
+      - sourceId: src-wiki-book2-summaries
+        locator:
+          book: 2
+          chapter: 5
+        relationship: corroborates
+        confidence: corroborated
+  - id: F3-EXT-003
+    domain: floor-system
+    kind: observation
+    claim:
+      summary: "Gold-based physical settlement Marketplaces debut on Floor 3 without a remote System Marketplace terminal."
+      detail: "concept: extension-interface | subject: Physical Settlement Marketplaces | owner: all-crawlers | triggeredBy: floor-rule:Floor 3 settlement economy | book: 2 | chapter: unstated | delivery: timeline-event-only-unestablished | Includes Lucky's General Goods, Quint, and Pustule; shop labels are proprietor-written unless crawler Charisma exceeds shopkeeper level."
+    evidence:
+      - sourceId: src-wiki-marketplace
+        locator:
+          book: 2
+        relationship: supports
+        confidence: corroborated
+      - sourceId: src-wiki-gold
+        locator:
+          book: 2
+        relationship: corroborates
+        confidence: corroborated
+    unknowns:
+      - notification_delivery_unestablished

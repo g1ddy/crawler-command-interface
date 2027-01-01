@@ -2321,6 +2321,14 @@
           "confidence": "corroborated"
         }
       ],
+      "crafting": {
+        "workstation": "Field-crafted",
+        "inputs": [
+          "1 overloaded Soul Crystal (Remex blast)",
+          "1 Sheol Glass Reaper Case"
+        ],
+        "recipeSource": "Improvised emergency containment"
+      },
       "order": 68
     },
     {

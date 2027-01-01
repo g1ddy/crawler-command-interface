@@ -1,0 +1,278 @@
+schemaVersion: crawler-research/v1
+storyId: dcc
+floor: 9
+sources:
+  - id: src-wiki-crafting
+    kind: wiki
+    trust: corroborating
+    title: "Crafting | Dungeon Crawler Carl Wiki"
+    url: https://dungeon-crawler-carl.fandom.com/wiki/Crafting
+  - id: src-wiki-royal-palace
+    kind: wiki
+    trust: corroborating
+    title: "Royal Palace of Princess Donut | Dungeon Crawler Carl Wiki"
+    url: https://dungeon-crawler-carl.fandom.com/wiki/Royal_Palace_of_Princess_Donut
+  - id: src-wiki-personal-space
+    kind: wiki
+    trust: corroborating
+    title: "Personal Space | Dungeon Crawler Carl Wiki"
+    url: https://dungeon-crawler-carl.fandom.com/wiki/Personal_Space
+  - id: src-wiki-glory-bound
+    kind: wiki
+    trust: corroborating
+    title: "Glory Bound | Dungeon Crawler Carl Wiki"
+    url: https://dungeon-crawler-carl.fandom.com/wiki/Glory_Bound
+  - id: src-wiki-waffle-maker
+    kind: wiki
+    trust: corroborating
+    title: "Waffle Maker | Dungeon Crawler Carl Wiki"
+    url: https://dungeon-crawler-carl.fandom.com/wiki/Waffle_Maker
+  - id: src-wiki-liquified-achievement
+    kind: wiki
+    trust: corroborating
+    title: "Liquified Achievement | Dungeon Crawler Carl Wiki"
+    url: https://dungeon-crawler-carl.fandom.com/wiki/Liquified_Achievement
+  - id: src-wiki-cookbook
+    kind: wiki
+    trust: corroborating
+    title: "Dungeon Anarchist's Cookbook (Item) | Dungeon Crawler Carl Wiki"
+    url: https://dungeon-crawler-carl.fandom.com/wiki/Dungeon_Anarchist%27s_Cookbook_(Item)
+  - id: src-wiki-tipid
+    kind: wiki
+    trust: corroborating
+    title: "Tipid | Dungeon Crawler Carl Wiki"
+    url: https://dungeon-crawler-carl.fandom.com/wiki/Tipid
+  - id: src-wiki-justice-light
+    kind: wiki
+    trust: corroborating
+    title: "Justice Light | Dungeon Crawler Carl Wiki"
+    url: https://dungeon-crawler-carl.fandom.com/wiki/Justice_Light
+  - id: src-wiki-warlord
+    kind: wiki
+    trust: corroborating
+    title: "Warlord | Dungeon Crawler Carl Wiki"
+    url: https://dungeon-crawler-carl.fandom.com/wiki/Warlord
+  - id: src-wiki-faction-wars
+    kind: wiki
+    trust: corroborating
+    title: "Faction Wars (game) | Dungeon Crawler Carl Wiki"
+    url: https://dungeon-crawler-carl.fandom.com/wiki/Faction_Wars_(game)
+  - id: src-wiki-hud
+    kind: wiki
+    trust: corroborating
+    title: "Heads-Up Display (HUD) | Dungeon Crawler Carl Wiki"
+    url: https://dungeon-crawler-carl.fandom.com/wiki/Heads-Up_Display_(HUD)
+  - id: src-wiki-book-of-floor-club
+    kind: wiki
+    trust: corroborating
+    title: "Dungeon Book of the Floor Club | Dungeon Crawler Carl Wiki"
+    url: https://dungeon-crawler-carl.fandom.com/wiki/Dungeon_Book_of_the_Floor_Club
+  - id: src-wiki-midnight-market
+    kind: wiki
+    trust: corroborating
+    title: "Midnight Market | Dungeon Crawler Carl Wiki"
+    url: https://dungeon-crawler-carl.fandom.com/wiki/Midnight_Market
+  - id: src-wiki-book7-summaries
+    kind: wiki
+    trust: corroborating
+    title: "Book 7 Chapter Summaries | Dungeon Crawler Carl Wiki"
+    url: https://dungeon-crawler-carl.fandom.com/wiki/Book_7_Chapter_Summaries
+claims:
+  - id: F9-WRK-001
+    domain: equipment
+    kind: event
+    claim:
+      summary: "Mordecai's main Alchemy Table reaches Level 10 on Floor 9 (enabling Celestial potion formula inspection) and shared table access permissions are confirmed."
+      detail: "concept: workstation-unlock | subject: Alchemy Table (Main, Lvl 10) & Shared Table Access | owner: mordecai | workstationState: upgraded | tableLevel: 10 | triggeredBy: floor-rule:automatic +1 descent leveling | book: 7 | chapter: unstated | delivery: timeline-event-only-unestablished | Level 10 allows inspecting existing potions to reverse-engineer formulas (Celestial skill potion); table owners can grant operational access to allied crawlers."
+    evidence:
+      - sourceId: src-wiki-royal-palace
+        locator:
+          book: 7
+        relationship: supports
+        confidence: corroborated
+      - sourceId: src-wiki-crafting
+        locator:
+          book: 7
+        relationship: corroborates
+        confidence: corroborated
+    unknowns:
+      - notification_delivery_unestablished
+  - id: F9-CRF-001
+    domain: inventory
+    kind: event
+    claim:
+      summary: "Mordecai prepares therapeutic bad-trip Glory Bound Potions on the Level-10 Alchemy Table in Book 7: Chapter 16."
+      detail: "concept: crafted-item | subject: Glory Bound Potions (Therapeutic Bad-Trip Dose) | owner: party | workstation: Alchemy Table (Lvl 10) | inputs: Glory Bound drug base (other inputs unstated) | recipeSource: mordecai | output: coma-inducing memory dose curing addiction and isolating mental intruders | triggeredBy: action:treating Katia's addiction and confining Shi Maria | book: 7 | chapter: 16 | delivery: timeline-event-only-unestablished | Treats Katia and confines Shi Maria inside Carl's memories."
+    dependencies:
+      - F9-WRK-001
+    evidence:
+      - sourceId: src-wiki-book7-summaries
+        locator:
+          book: 7
+          chapter: 16
+        relationship: supports
+        confidence: corroborated
+      - sourceId: src-wiki-glory-bound
+        locator:
+          book: 7
+          chapter: 16
+        relationship: corroborates
+        confidence: corroborated
+    unknowns:
+      - notification_delivery_unestablished
+      - inputs_unstated
+  - id: F9-CRF-002
+    domain: equipment
+    kind: event
+    claim:
+      summary: "Katia Grim crafts a Crab-Legged Exoskeleton for Tran using shared studio Automaton Table access on Floor 9."
+      detail: "concept: crafted-item | subject: Crab-Legged Exoskeleton (for Tran) | owner: other:tran | workstation: Automaton Table (via shared table access) | inputs: automaton parts (unstated) | recipeSource: skill | output: 1 mechanical mobility rig | triggeredBy: action:adapting automaton recipe for Tran | book: 7 | chapter: unstated | delivery: timeline-event-only-unestablished | Restores locomotion to Tran during Floor 9 Faction Wars."
+    dependencies:
+      - F9-WRK-001
+    evidence:
+      - sourceId: src-wiki-crafting
+        locator:
+          book: 7
+        relationship: supports
+        confidence: corroborated
+    unknowns:
+      - notification_delivery_unestablished
+      - inputs_unstated
+  - id: F9-CRF-003
+    domain: inventory
+    kind: event
+    claim:
+      summary: "Carl crafts the Waffle Maker (miniaturized thermobaric bomb) and drops it during the Attack on Club Vanquisher in Book 7: Chapter 54."
+      detail: "concept: crafted-item | subject: Waffle Maker | owner: carl | workstation: Advanced Bomber's Studio / Sapper's Table | inputs: refined thermobaric components (unstated) | recipeSource: improvised | output: thermos-sized thermobaric bomb (150m incineration radius, no Fear effect) | triggeredBy: action:miniaturizing Just Wait Until Your Daddy Gets Home | book: 7 | chapter: 54 | delivery: delivered-hud-notice | kind: achievement | severity: success | Deployment under 90-second immortality earns Liquified Achievement and Legendary Lucky Bitch Box."
+    evidence:
+      - sourceId: src-wiki-waffle-maker
+        locator:
+          book: 7
+          chapter: 54
+        relationship: supports
+        confidence: corroborated
+      - sourceId: src-wiki-liquified-achievement
+        locator:
+          book: 7
+          chapter: 54
+        relationship: corroborates
+        confidence: corroborated
+      - sourceId: src-wiki-book7-summaries
+        locator:
+          book: 7
+          chapter: 54
+        relationship: corroborates
+        confidence: corroborated
+    unknowns:
+      - verbatim_notice_text_unrecorded
+      - inputs_unstated
+  - id: F9-CRF-004
+    domain: inventory
+    kind: event
+    claim:
+      summary: "Carl's No Disassembles siege explosives are dropped inside the Reaver castle and detonated in late Book 7."
+      detail: "concept: crafted-item | subject: No Disassembles (Siege Explosives) | owner: carl | workstation: unstated | inputs: unstated | recipeSource: unstated | output: massive remote-detonated fortress demolition charges | triggeredBy: action:siege of Reaver castle | book: 7 | chapter: unstated | delivery: timeline-event-only-unestablished | Dropped by Juice Box (possessing Louis) and detonated by Carl; aftermath noted in Ch. 82-83."
+    evidence:
+      - sourceId: src-wiki-book7-summaries
+        locator:
+          book: 7
+          chapter: 82
+        relationship: supports
+        confidence: corroborated
+    unknowns:
+      - notification_delivery_unestablished
+      - inputs_unstated
+  - id: F9-CBK-001
+    domain: other
+    kind: event
+    claim:
+      summary: "Five surviving Cookbook authors (Porthus 2nd, Tipid 4th, Milk 6th, Justice Light 8th, Rosetta 9th) reunite with Carl on Floor 9 and Milk gifts Stayfast Ink."
+      detail: "concept: cookbook-entry | subject: Surviving Authors Reunion & Stayfast Ink | owner: carl | edition: 25 | author: Milk (with Porthus 2nd, Tipid 4th, Justice Light 8th, Rosetta 9th) | triggeredBy: action:50,000 former crawlers entering Faction Wars | book: 7 | chapter: 11 | delivery: timeline-event-only-unestablished | Authors share dungeon lore for Carl's 25th Edition (Ch. 11, 20, 75); Stayfast Ink prevents Carl's writings from fading."
+    evidence:
+      - sourceId: src-wiki-cookbook
+        locator:
+          book: 7
+          chapter: 11
+        relationship: supports
+        confidence: corroborated
+      - sourceId: src-wiki-tipid
+        locator:
+          book: 7
+          chapter: 11
+        relationship: corroborates
+        confidence: corroborated
+      - sourceId: src-wiki-justice-light
+        locator:
+          book: 7
+        relationship: corroborates
+        confidence: corroborated
+    unknowns:
+      - notification_delivery_unestablished
+  - id: F9-EXT-001
+    domain: floor-system
+    kind: event
+    claim:
+      summary: "Faction Wars Warlord Menus and Warlord Chat activate in Book 7: Chapter 1, followed by the FUPA Flag Room multi-window command interface in Chapter 14."
+      detail: "concept: extension-interface | subject: Faction Wars Warlord Menus, Warlord Chat & FUPA Command Interface | owner: party | triggeredBy: floor-rule:Floor 9 Faction Wars onboarding | book: 7 | chapter: 1 | delivery: delivered-hud-notice | kind: floor | severity: critical | Verbatim excerpts: \"Faction Wars have officially begun.\" / \"This team currently has two active Warlords (Carl and Princess Donut). Both have full administrative and voting access.\" Ch. 14 flag room opens Game Guide-style multi-window HUD."
+    evidence:
+      - sourceId: src-wiki-warlord
+        locator:
+          book: 7
+          chapter: 1
+        relationship: supports
+        confidence: corroborated
+      - sourceId: src-wiki-faction-wars
+        locator:
+          book: 7
+          chapter: 1
+        relationship: corroborates
+        confidence: corroborated
+      - sourceId: src-wiki-hud
+        locator:
+          book: 7
+          chapter: 14
+        relationship: corroborates
+        confidence: corroborated
+  - id: F9-EXT-002
+    domain: floor-system
+    kind: event
+    claim:
+      summary: "Carl's illegal Containment Interface Tab activates in Book 7 Prologue, granting direct \"Disconnect Containment\" control."
+      detail: "concept: extension-interface | subject: Containment Interface Tab | owner: carl | triggeredBy: item:Paulie's illegal neural enhancement (Floor 8) | book: 7 | chapter: unstated | delivery: delivered-hud-notice | kind: system | severity: critical | Verbatim command: \"Disconnect Containment\" over the System AI's Containment Unit."
+    evidence:
+      - sourceId: src-wiki-hud
+        locator:
+          book: 7
+        relationship: supports
+        confidence: corroborated
+  - id: F9-EXT-003
+    domain: other
+    kind: event
+    claim:
+      summary: "Donut collects her Floor 9 Dungeon Book of the Floor Club tome (Flak) in Book 7: Chapter 2."
+      detail: "concept: extension-interface | subject: Dungeon Book of the Floor Club (Floor 9 Delivery) | owner: donut | triggeredBy: floor-rule:Dungeon Book of the Floor Club Benefit | book: 7 | chapter: 2 | delivery: non-carl-recipient | Delivered via Safe Room Dungeon Mailbox."
+    evidence:
+      - sourceId: src-wiki-book-of-floor-club
+        locator:
+          book: 7
+          chapter: 2
+        relationship: supports
+        confidence: corroborated
+  - id: F9-EXT-004
+    domain: floor-system
+    kind: event
+    claim:
+      summary: "Carl loots a Midnight Market Upgrade Patch in Book 7: Chapter 4, and Louis wins the Tier-3 Airship Portal guild upgrade."
+      detail: "concept: extension-interface | subject: Midnight Market Access & Tier-3 Airship Portal Guild Upgrade | owner: guild:safehome-yolanda | triggeredBy: box:Floor 8/9 loot boxes and Floor 9 guild reward | book: 7 | chapter: 4 | delivery: delivered-hud-notice | kind: system | severity: info | Verbatim patch text: \"Access to the Midnight Market. Safety or Sanity not guaranteed.\" Airship Portal converts up to 3 open-sky personal spaces into dimensional hangars."
+    evidence:
+      - sourceId: src-wiki-midnight-market
+        locator:
+          book: 7
+          chapter: 4
+        relationship: supports
+        confidence: corroborated
+      - sourceId: src-wiki-personal-space
+        locator:
+          book: 7
+        relationship: corroborates
+        confidence: corroborated

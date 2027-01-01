@@ -14,8 +14,9 @@ import { projectState, projectObservations, projectCountdownState } from "../../
 // Floor 1 crawler registration (PR #338), sourced Floor 1-2 broadcast & floor-population
 // observations/events (PR #340 / #322), sourced Floor 1-2 chat channel & message events (#127),
 // and audited Floor 1-2 notificationDelivery annotations (#323, including Carl attribution for Trailblazing Crazy Cat Lady),
-// and sourced Floor 1-2 ItemEquipped events for Carl's gear (#350).
-const SEMANTIC_TIMELINE_HASH = "87609c2a11228ef391de27407cd68822aa8ed2e073127187847feab050494fc2";
+// and sourced Floor 1-2 ItemEquipped events for Carl's gear (#350),
+// and sourced Floor 2 crafting provenance metadata on evt-f2-jug-o-boom-crafted (#128).
+const SEMANTIC_TIMELINE_HASH = "439c5aab98e190b689ced32add9e0036b24c6989a3f0b3034f5320c2e2031cd3";
 const REPLAY_PROJECTION_HASH = "8caead28055b76104acfa89ee7d13878b086aa6d68bd4f4045f87fb7b2e4ac64";
 
 function canonicalKeyOrder(key, value) {
