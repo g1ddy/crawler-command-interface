@@ -12,7 +12,7 @@
       }
     },
     "createdAt": "2026-09-28T00:55:16.404Z",
-    "updatedAt": "2027-01-01T11:26:47.870Z"
+    "updatedAt": "2027-01-01T11:41:46.186Z"
   },
   "floors": [
     {
@@ -11525,7 +11525,6 @@
       "crafting": {
         "workstation": "Sapper's Table + Gorgon Marital Aid",
         "inputs": [
-          "Explosive charge",
           "Scored metal casing",
           "Molded plungers"
         ],
@@ -14995,10 +14994,6 @@
       ],
       "crafting": {
         "workstation": "Sapper's Table (Lvl 4)",
-        "inputs": [
-          "Alarm modules",
-          "Sphere casings"
-        ],
         "recipeSource": "Sapper's Table trap schematic"
       },
       "item": {

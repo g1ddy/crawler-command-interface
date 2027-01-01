@@ -3011,10 +3011,6 @@
       },
       "crafting": {
         "workstation": "Sapper's Table (Lvl 4)",
-        "inputs": [
-          "Alarm modules",
-          "Sphere casings"
-        ],
         "recipeSource": "Sapper's Table trap schematic"
       },
       "evidence": [

@@ -3206,7 +3206,6 @@
       "crafting": {
         "workstation": "Sapper's Table + Gorgon Marital Aid",
         "inputs": [
-          "Explosive charge",
           "Scored metal casing",
           "Molded plungers"
         ],

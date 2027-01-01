@@ -37,15 +37,21 @@ test("compiled timeline preserves crafting provenance across Floors 2–6 ItemCr
       typeof evt.crafting.workstation === "string" && evt.crafting.workstation.length > 0,
       `${evt.id} should specify workstation`,
     );
-    assert.ok(
-      Array.isArray(evt.crafting.inputs) && evt.crafting.inputs.length > 0,
-      `${evt.id} should specify inputs`,
-    );
+    if (evt.crafting.inputs !== undefined) {
+      assert.ok(
+        Array.isArray(evt.crafting.inputs) && evt.crafting.inputs.length > 0,
+        `${evt.id} should specify non-empty inputs when present`,
+      );
+    }
     assert.ok(
       typeof evt.crafting.recipeSource === "string" && evt.crafting.recipeSource.length > 0,
       `${evt.id} should specify recipeSource`,
     );
   }
+
+  // F5-CRF-005 marks Banger Sphere inputs as unstated; keep crafting.inputs omitted
+  const bangerSpheres = timeline.events.find((e) => e.id === "evt-f5-banger-spheres-crafted");
+  assert.equal(bangerSpheres?.crafting?.inputs, undefined);
 
   // Verify Floor 6 Charm Animal Potion craft -> consume lifecycle
   const charmCrafted = timeline.events.find((e) => e.id === "evt-f6-charm-animal-potion-acquired");
