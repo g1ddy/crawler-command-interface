@@ -740,7 +740,7 @@
       "name": "Trap Engineer",
       "owner": "carl",
       "modifier": "+1",
-      "description": "Trap assembly and programming skill routed through the Demolitions Workshop (Proximity Triggers, Fear-imbued Alarm Modules at Lvl 1, and Summoning Traps at Sapper's Table Lvl 5).",
+      "description": "Trap assembly and improvised explosive handling skill granted (+1) by the Compensated Anarchist class.",
       "position": {
         "floor": 3,
         "book": 2,

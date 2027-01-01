@@ -12,7 +12,7 @@
       }
     },
     "createdAt": "2026-09-28T00:55:16.404Z",
-    "updatedAt": "2027-01-01T17:34:29.467Z"
+    "updatedAt": "2027-01-01T17:45:12.172Z"
   },
   "floors": [
     {
@@ -7625,7 +7625,7 @@
       "name": "Trap Engineer",
       "owner": "carl",
       "modifier": "+1",
-      "description": "Trap assembly and programming skill routed through the Demolitions Workshop (Proximity Triggers, Fear-imbued Alarm Modules at Lvl 1, and Summoning Traps at Sapper's Table Lvl 5)."
+      "description": "Trap assembly and improvised explosive handling skill granted (+1) by the Compensated Anarchist class."
     },
     {
       "id": "evt-f3-manager-benefit-activated",

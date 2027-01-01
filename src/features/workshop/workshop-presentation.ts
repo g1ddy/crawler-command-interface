@@ -80,7 +80,7 @@ const DEMOLITIONS_SKILL_PATTERN = /explosives handling|dangerous explosives hand
 
 const SKILL_FALLBACK_DESCRIPTIONS: Record<string, string> = {
   "Trap Engineer":
-    "Trap assembly and programming routed through the Demolitions Workshop (Proximity Triggers, Fear-imbued Alarm Modules, and Summoning Traps).",
+    "Trap assembly and improvised explosive handling skill routed through Carl's Demolitions Workshop.",
   "Find Trap":
     "Improves trap detection in the dungeon; folds into Carl's Demolitions Workshop trap toolkit.",
   Backfire:
