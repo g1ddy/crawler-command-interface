@@ -1,0 +1,340 @@
+schemaVersion: crawler-research/v1
+storyId: dcc
+floor: 4
+sources:
+  - id: src-01
+    kind: wiki
+    trust: corroborating
+    title: "Carl | Dungeon Crawler Carl Wiki"
+    url: https://dungeon-crawler-carl.fandom.com/wiki/Carl
+  - id: src-02
+    kind: wiki
+    trust: corroborating
+    title: "Donut | Dungeon Crawler Carl Wiki"
+    url: https://dungeon-crawler-carl.fandom.com/wiki/Donut
+  - id: src-03
+    kind: wiki
+    trust: corroborating
+    title: "Katia Grim | Dungeon Crawler Carl Wiki"
+    url: https://dungeon-crawler-carl.fandom.com/wiki/Katia_Grim
+  - id: src-04
+    kind: wiki
+    trust: corroborating
+    title: "Mongo | Dungeon Crawler Carl Wiki"
+    url: https://dungeon-crawler-carl.fandom.com/wiki/Mongo
+  - id: src-05
+    kind: wiki
+    trust: corroborating
+    title: "Mordecai | Dungeon Crawler Carl Wiki"
+    url: https://dungeon-crawler-carl.fandom.com/wiki/Mordecai
+  - id: src-07
+    kind: wiki
+    trust: corroborating
+    title: "Prepotente | Dungeon Crawler Carl Wiki"
+    url: https://dungeon-crawler-carl.fandom.com/wiki/Prepotente
+  - id: src-09
+    kind: wiki
+    trust: corroborating
+    title: "Royal Palace of Princess Donut | Dungeon Crawler Carl Wiki"
+    url: https://dungeon-crawler-carl.fandom.com/wiki/Royal_Palace_of_Princess_Donut
+  - id: src-10
+    kind: wiki
+    trust: corroborating
+    title: "Leaderboard | Dungeon Crawler Carl Wiki"
+    url: https://dungeon-crawler-carl.fandom.com/wiki/Leaderboard
+  - id: src-11
+    kind: wiki
+    trust: corroborating
+    title: "Player Stats | Dungeon Crawler Carl Wiki"
+    url: https://dungeon-crawler-carl.fandom.com/wiki/Player_Stats
+  - id: src-17
+    kind: wiki
+    trust: corroborating
+    title: "Enchanted Night Wyrm's Ring of Divine Suffering | Dungeon Crawler Carl Wiki"
+    url: https://dungeon-crawler-carl.fandom.com/wiki/Enchanted_Night_Wyrm%27s_Ring_of_Divine_Suffering
+  - id: src-22
+    kind: wiki
+    trust: corroborating
+    title: "Football Hooligan Class | Dungeon Crawler Carl Wiki"
+    url: https://dungeon-crawler-carl.fandom.com/wiki/Football_Hooligan_Class
+  - id: src-28
+    kind: wiki
+    trust: corroborating
+    title: "Earthquake Skill | Dungeon Crawler Carl Wiki"
+    url: https://dungeon-crawler-carl.fandom.com/wiki/Earthquake_Skill
+  - id: src-40
+    kind: discussion
+    trust: candidate
+    title: "Carl's Stats (r/DungeonCrawlerCarl thread)"
+    url: https://www.reddit.com/r/DungeonCrawlerCarl/comments/uzx6my/carls_stats/
+claims:
+  - id: F4-LVL-001
+    domain: crawler
+    kind: observation
+    claim:
+      summary: "Carl enters Floor 4 at Level 27, reaches Level 34 mid-floor, and exits at Level 41."
+      detail: "concept: level-milestone | subject: Carl Floor 4 Progression | owner: carl | level: 41 | previousLevel: 27 | triggeredBy: level-up:Floor 4 combat xp | book: 3 | chapter: unstated | delivery: viewer-broadcast | Level 34 recorded on Late-Floor Leaderboard."
+    evidence:
+      - sourceId: src-01
+        locator:
+          book: 3
+        relationship: supports
+        confidence: corroborated
+      - sourceId: src-10
+        locator:
+          book: 3
+        relationship: corroborates
+        confidence: corroborated
+  - id: F4-LVL-002
+    domain: crawler
+    kind: observation
+    claim:
+      summary: "Princess Donut progresses from Level 26 to Level 28 (sponsor gained) and Level 32 on the Late-Floor Leaderboard."
+      detail: "concept: level-milestone | subject: Princess Donut Floor 4 Progression | owner: donut | level: 32 | previousLevel: 26 | triggeredBy: level-up:Floor 4 combat xp | book: 3 | chapter: unstated | delivery: viewer-broadcast | Opens Floor 5 at Level 33."
+    evidence:
+      - sourceId: src-02
+        locator:
+          book: 3
+        relationship: supports
+        confidence: corroborated
+      - sourceId: src-10
+        locator:
+          book: 3
+        relationship: corroborates
+        confidence: corroborated
+  - id: F4-LVL-003
+    domain: crawler
+    kind: event
+    claim:
+      summary: "Katia Grim jumps from Level 24 to Level 37 after slaying #2-ranked Hekla for the 500,000-gold bounty."
+      detail: "concept: level-milestone | subject: Katia Grim Hekla Bounty Level Jump | owner: katia | level: 37 | previousLevel: 24 | triggeredBy: kill:Hekla 500,000-gold bounty | book: 3 | chapter: unstated | delivery: viewer-broadcast | First Leaderboard bounty kill of the season."
+    evidence:
+      - sourceId: src-03
+        locator:
+          book: 3
+        relationship: supports
+        confidence: corroborated
+      - sourceId: src-10
+        locator:
+          book: 3
+        relationship: corroborates
+        confidence: corroborated
+  - id: F4-LVL-004
+    domain: pet
+    kind: observation
+    claim:
+      summary: "Mongo advances from Level 14 to Level 15 (full physical growth and Earthquake skill), Level 23, and Level 26 on Floor 4."
+      detail: "concept: level-milestone | subject: Mongo Floor 4 Progression | owner: mongo | level: 26 | previousLevel: 14 | triggeredBy: level-up:Floor 4 combat xp | book: 3 | chapter: unstated | delivery: non-carl-recipient | Wiki chapter citations for Levels 14 and 15 are internally inverted and disputed."
+    evidence:
+      - sourceId: src-04
+        locator:
+          book: 3
+        relationship: supports
+        confidence: disputed
+      - sourceId: src-28
+        locator:
+          book: 3
+        relationship: corroborates
+        confidence: corroborated
+  - id: F4-LVL-005
+    domain: crawler
+    kind: observation
+    claim:
+      summary: "Prepotente climbs from Level 27 to Level 34 on Floor 4."
+      detail: "concept: level-milestone | subject: Prepotente Floor 4 Progression | owner: prepotente | level: 34 | previousLevel: 27 | triggeredBy: level-up:Floor 4 combat xp | book: 3 | chapter: unstated | delivery: viewer-broadcast | Recorded on Late-Floor Leaderboard."
+    evidence:
+      - sourceId: src-07
+        locator:
+          book: 3
+        relationship: supports
+        confidence: corroborated
+      - sourceId: src-10
+        locator:
+          book: 3
+        relationship: corroborates
+        confidence: corroborated
+  - id: F4-STA-001
+    domain: crawler
+    kind: observation
+    claim:
+      summary: "Princess Donut crosses 100 Base Charisma on Floor 4 and selects the Love Vampire Skill."
+      detail: "concept: stat-snapshot | subject: Princess Donut 100 Base CHA Milestone | owner: donut | statType: base | CHA: 100 | triggeredBy: level-up:100-stat threshold | book: 3 | chapter: unstated | delivery: non-carl-recipient | Redirects damage meant for Donut onto an enemy of her level or lower until it dies."
+    evidence:
+      - sourceId: src-11
+        locator:
+          book: 3
+        relationship: supports
+        confidence: corroborated
+  - id: F4-STA-002
+    domain: crawler
+    kind: observation
+    claim:
+      summary: "Katia Grim reaches modified CON 102 aboard a moving train via her Monster Truck Driver momentum bonus."
+      detail: "concept: stat-snapshot | subject: Katia Grim Modified CON 102 | owner: katia | statType: modified | CON: 102 | triggeredBy: action:train momentum bonus | book: 3 | chapter: unstated | delivery: non-carl-recipient | Bonus is lost when stationary; base attributes unstated."
+    evidence:
+      - sourceId: src-03
+        locator:
+          book: 3
+        relationship: supports
+        confidence: corroborated
+  - id: F4-STA-003
+    domain: crawler
+    kind: observation
+    claim:
+      summary: "Candidate Reddit snapshot lists Carl's Book 3 stats as STR 41 (+3 gauntlet), INT 15, CON 34, and DEX 23."
+      detail: "concept: stat-snapshot | subject: Carl Floor 4 Stat Snapshot | owner: carl | statType: base | STR: 41 | INT: 15 | CON: 34 | DEX: 23 | triggeredBy: level-up:Floor 4 progression | book: 3 | chapter: unstated | delivery: timeline-event-only-unestablished | Single candidate Reddit snapshot; src-11 independently notes base STR 30 milestone."
+    evidence:
+      - sourceId: src-40
+        locator:
+          book: 3
+        relationship: supports
+        confidence: candidate
+      - sourceId: src-11
+        locator:
+          book: 3
+        relationship: context
+        confidence: corroborated
+    unknowns:
+      - notification_delivery_unestablished
+  - id: F4-IDN-001
+    domain: crawler
+    kind: event
+    claim:
+      summary: "Princess Donut selects Football Hooligan as her Floor 4 specialty, gaining +10 CON, Mascot, and Guinness."
+      detail: "concept: identity-progression | subject: Princess Donut Football Hooligan Specialty | owner: donut | triggeredBy: class-selection:Floor 4 Character Actor specialty | book: 3 | chapter: unstated | delivery: non-carl-recipient | Does not receive Moving Riot or Group Chant."
+    evidence:
+      - sourceId: src-02
+        locator:
+          book: 3
+        relationship: supports
+        confidence: corroborated
+      - sourceId: src-22
+        locator:
+          book: 3
+        relationship: corroborates
+        confidence: corroborated
+  - id: F4-IDN-002
+    domain: other
+    kind: state
+    claim:
+      summary: "Mordecai shifts into his Floor 4 Grulke (\"Grulke Infantry\") toad form and receives a 7-day System timeout after attacking Chaco."
+      detail: "concept: identity-progression | subject: Mordecai Floor 4 Grulke Form and Timeout | owner: mordecai | triggeredBy: action:Prize Carousel assault on Chaco | book: 3 | chapter: unstated | delivery: viewer-broadcast | Satisfies Donut's core manager-contract threshold upon reaching Floor 4."
+    evidence:
+      - sourceId: src-05
+        locator:
+          book: 3
+        relationship: supports
+        confidence: corroborated
+  - id: F4-GER-001
+    domain: equipment
+    kind: event
+    claim:
+      summary: "Carl acquires the 24th edition of The Dungeon Anarchist's Cookbook from a Platinum Fan Box on Floor 4."
+      detail: "concept: gear-loadout | subject: The Dungeon Anarchist's Cookbook (24th ed.) | owner: carl | action: acquired | slot: Utility | equippedOn: carl | triggeredBy: box:Platinum Fan Box | book: 3 | chapter: unstated | delivery: delivered-hud-notice | kind: reward | severity: info | Retained in Carl's personal custody."
+    evidence:
+      - sourceId: src-01
+        locator:
+          book: 3
+        relationship: supports
+        confidence: corroborated
+    unknowns:
+      - verbatim_notice_text_unrecorded
+  - id: F4-GER-002
+    domain: equipment
+    kind: event
+    claim:
+      summary: "Carl receives the Enchanted Night Wyrm's Ring of Divine Suffering from Frank Q, briefly equips it, then unequips it on Mordecai's warning."
+      detail: "concept: gear-loadout | subject: Enchanted Night Wyrm's Ring of Divine Suffering | owner: carl | action: unequipped | slot: Hands / Ring | equippedOn: carl | triggeredBy: action:Frank Q gift in Desperado Club | book: 3 | chapter: unstated | delivery: delivered-hud-notice | kind: system | severity: warning | Grants +5% to all stats and Marked for Death; removed to avoid sixth-floor hunters."
+    evidence:
+      - sourceId: src-17
+        locator:
+          book: 3
+        relationship: supports
+        confidence: corroborated
+    unknowns:
+      - verbatim_notice_text_unrecorded
+  - id: F4-GER-003
+    domain: equipment
+    kind: event
+    claim:
+      summary: "Princess Donut equips Prism Industries Capacitating and Focusing Goggles from Princess D'nadia's benefactor box."
+      detail: "concept: gear-loadout | subject: Prism Industries Capacitating and Focusing Goggles | owner: donut | action: equipped | slot: Head / Eyes | equippedOn: donut | triggeredBy: box:D'nadia Benefactor Box | book: 3 | chapter: unstated | delivery: non-carl-recipient | Acquired after gaining D'nadia as sponsor."
+    evidence:
+      - sourceId: src-02
+        locator:
+          book: 3
+        relationship: supports
+        confidence: corroborated
+  - id: F4-GER-004
+    domain: equipment
+    kind: event
+    claim:
+      summary: "Katia Grim equips the Ugly Ass Backpack (crafted by Carl) and loots the Crossbow of the Scavenger Mother from Hekla."
+      detail: "concept: gear-loadout | subject: Ugly Ass Backpack and Crossbow of the Scavenger Mother | owner: katia | action: equipped | slot: Torso / Weapon | equippedOn: katia | triggeredBy: kill:Hekla kill and Carl crafting | book: 3 | chapter: unstated | delivery: non-carl-recipient | Backpack absorbs over a ton of metal."
+    evidence:
+      - sourceId: src-03
+        locator:
+          book: 3
+        relationship: supports
+        confidence: corroborated
+  - id: F4-GER-005
+    domain: pet
+    kind: event
+    claim:
+      summary: "Mongo equips the Enchanted Mongoliensis Saddle from a Floor 4 Fan Box in Book 3: Chapter 7."
+      detail: "concept: gear-loadout | subject: Enchanted Mongoliensis Saddle | owner: mongo | action: equipped | slot: Mount / Back | equippedOn: mongo | triggeredBy: box:Floor 4 Fan Box | book: 3 | chapter: 7 | delivery: non-carl-recipient | Grants Mongo +20% CON and +20% melee damage while occupied, plus +15% offensive spell damage to rider."
+    evidence:
+      - sourceId: src-04
+        locator:
+          book: 3
+          chapter: 7
+        relationship: supports
+        confidence: corroborated
+  - id: F4-TIT-001
+    domain: broadcast
+    kind: event
+    claim:
+      summary: "First Sponsor slots are awarded on Floor 4: Valtay Corporation (Carl), Princess D'nadia (Donut), and Princess Formidable (Katia)."
+      detail: "concept: title-deity-sponsor | subject: Floor 4 First Sponsor Contracts | owner: party | triggeredBy: patron-auction:Floor 4 Syndicate bids | book: 3 | chapter: unstated | delivery: viewer-broadcast | Donut sponsored at Level 28."
+    evidence:
+      - sourceId: src-01
+        locator:
+          book: 3
+        relationship: supports
+        confidence: corroborated
+      - sourceId: src-02
+        locator:
+          book: 3
+        relationship: corroborates
+        confidence: corroborated
+      - sourceId: src-03
+        locator:
+          book: 3
+        relationship: corroborates
+        confidence: corroborated
+  - id: F4-AFF-001
+    domain: broadcast
+    kind: observation
+    claim:
+      summary: "Late-Floor 4 Leaderboard ranks Prepotente #2 (Level 34), Carl #3 (Level 34), Donut #4 (Level 32), and Katia #8 (Level 37)."
+      detail: "concept: affiliation-rank | subject: Late-Floor 4 Leaderboard | owner: party | rank: 3 | triggeredBy: floor-rule:Late-Floor 4 broadcast update | book: 3 | chapter: unstated | delivery: viewer-broadcast | Carl rose from #6 to #3; Donut from #7 to #4; Prepotente from #3 to #2; Katia debuted at #8."
+    evidence:
+      - sourceId: src-10
+        locator:
+          book: 3
+        relationship: supports
+        confidence: corroborated
+  - id: F4-AFF-002
+    domain: party
+    kind: event
+    claim:
+      summary: "Carl, Donut, and Katia conjoin their personal spaces into the Level-5 Royal Palace of Princess Donut."
+      detail: "concept: affiliation-rank | subject: Royal Palace of Princess Donut | owner: party | status: active | triggeredBy: box:Cuck Aquaman Platinum Box + 10,000 gold | book: 3 | chapter: unstated | delivery: delivered-hud-notice | kind: system | severity: info | Establishes Katia as a permanent Royal Court member."
+    evidence:
+      - sourceId: src-09
+        locator:
+          book: 3
+        relationship: supports
+        confidence: corroborated
+    unknowns:
+      - verbatim_notice_text_unrecorded

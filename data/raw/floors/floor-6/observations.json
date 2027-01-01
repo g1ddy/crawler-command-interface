@@ -122,5 +122,32 @@
         }
       }
     ]
+  },
+  {
+    "id": "obs-f6-carl-attributes-str-100",
+    "kind": "crawler-attributes",
+    "eventId": "evt-f6-carl-str-100",
+    "attributes": {
+      "Strength": 100
+    },
+    "note": "Carl crosses 100 Base Strength on Floor 6 and selects the Swole 100-stat threshold benefit (F6-STA-001).",
+    "evidence": [
+      {
+        "sourceId": "src-fandom-player-stats",
+        "locator": {
+          "book": 5,
+          "section": "100-Stat Thresholds"
+        },
+        "confidence": "corroborated"
+      },
+      {
+        "sourceId": "src-fandom-book5-summaries",
+        "locator": {
+          "book": 5,
+          "chapter": 60
+        },
+        "confidence": "confirmed"
+      }
+    ]
   }
 ]

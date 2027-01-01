@@ -1048,5 +1048,19 @@
     "trust": "candidate",
     "title": "Bookworm AI — The Butcher's Masquerade Recap",
     "url": "https://wiki.bookwormai.app/dungeon-crawler-carl/books/the-butchers-masquerade-dungeon-crawler-carl-book-5"
+  },
+  {
+    "id": "src-fandom-ring-divine-suffering",
+    "kind": "wiki",
+    "trust": "corroborating",
+    "title": "Enchanted Night Wyrm's Ring of Divine Suffering",
+    "url": "https://dungeon-crawler-carl.fandom.com/wiki/Enchanted_Night_Wyrm%27s_Ring_of_Divine_Suffering"
+  },
+  {
+    "id": "src-fandom-player-stats",
+    "kind": "wiki",
+    "trust": "corroborating",
+    "title": "Player Stats | Dungeon Crawler Carl Wiki",
+    "url": "https://dungeon-crawler-carl.fandom.com/wiki/Player_Stats"
   }
 ]
