@@ -16,6 +16,8 @@ export interface DerivedChannelCard {
   groupLabel: string;
   glyph: string;
   label: string;
+  subtitleTag?: string;
+  composerStatusText: string;
   participants: string[];
   participantsLabel: string;
   directionLabel: string;
@@ -46,9 +48,11 @@ export interface DerivedMessageCard {
   channelGlyph: string;
   channelLabel: string;
   sender: string;
+  senderInitials: string;
   recipients: string[];
   routeLabel: string;
   directionLabel: string;
+  bubbleVariant: "sent" | "received";
   isOneWay: boolean;
   isEphemeral: boolean;
   isDeceased: boolean;
@@ -68,7 +72,7 @@ export interface DerivedMessageFilterOption {
 export interface DerivedMessagesPresentation {
   sequence: number;
   effectiveFilter: MessageChannelFilter;
-  effectiveChannelId: string;
+  effectiveChannelId: string | null;
   filterOptions: DerivedMessageFilterOption[];
   channels: DerivedChannelCard[];
   threadGroups: DerivedThreadGroup[];
@@ -115,11 +119,35 @@ function formatChannelKind(kind: ChatChannelKind): string {
   return CHANNEL_KIND_LABELS[kind] ?? kind.toUpperCase();
 }
 
+function formatDisplayLabel(rawLabel: string): string {
+  return rawLabel
+    .replace(/^(?:Admin\s+PR\s+Chat|Party\s+Chat|Group\s+Quest\s+Chat)\s*[—-]\s*/i, "")
+    .trim();
+}
+
 function resolveThreadGroup(kind: ChatChannelKind, isExplicitChannel: boolean): ThreadGroupKey {
   if (kind === "party" || kind === "manager") return "party";
   if (kind === "admin-pr") return "admin";
   if (kind === "quest") return "rooms";
   return isExplicitChannel ? "rooms" : "direct";
+}
+
+function resolveSubtitleTag(kind: ChatChannelKind, group: ThreadGroupKey): string | undefined {
+  // Only add a sub-tag when it disambiguates items inside the same sidebar group
+  if (group === "rooms" && kind === "quest") return "QUEST";
+  return undefined;
+}
+
+function resolveComposerStatusText(opts: {
+  isDeceased: boolean;
+  isOneWay: boolean;
+  isEphemeral: boolean;
+}): string {
+  if (opts.isDeceased) return "Deceased crawler — archived final thread (read-only)";
+  if (opts.isEphemeral || opts.isOneWay) {
+    return "Admin-initiated / one-way channel — replies disabled";
+  }
+  return "Mental composition locked — read-only canon replay";
 }
 
 function resolveChannelGlyph(kind: ChatChannelKind, group: ThreadGroupKey, isDeceased: boolean): string {
@@ -128,6 +156,20 @@ function resolveChannelGlyph(kind: ChatChannelKind, group: ThreadGroupKey, isDec
   if (kind === "admin-pr") return "▲";
   if (group === "rooms") return "#";
   return "◉";
+}
+
+function computeInitials(name: string): string {
+  const cleaned = name.replace(/\([^)]*\)/g, "").trim();
+  if (/^carl\s*&\s*princess\s*donut$/i.test(cleaned)) return "CD";
+  const words = cleaned.split(/\s+/).filter(Boolean);
+  if (words.length === 0) return "?";
+  if (words.length === 1) return words[0].slice(0, 2).toUpperCase();
+  return `${words[0][0]}${words[1][0]}`.toUpperCase();
+}
+
+function isOutgoingSender(sender: string): boolean {
+  const normalized = sender.trim().toLowerCase();
+  return normalized === "carl" || normalized.startsWith("carl &");
 }
 
 function isDeceasedMessage(entry: ProjectedMessageEntry): boolean {
@@ -158,7 +200,7 @@ export function deriveMessagesPresentation({
   messages,
   sequence,
   filterChannelKind = "all",
-  selectedChannelId = "all",
+  selectedChannelId,
 }: {
   messages?: {
     channels: readonly ProjectedChatChannel[];
@@ -166,7 +208,7 @@ export function deriveMessagesPresentation({
   };
   sequence: number;
   filterChannelKind?: MessageChannelFilter;
-  selectedChannelId?: string;
+  selectedChannelId?: string | null;
 }): DerivedMessagesPresentation {
   const rawChannels = messages?.channels ?? [];
   const rawEntries = messages?.entries ?? [];
@@ -190,6 +232,8 @@ export function deriveMessagesPresentation({
     const channelEntries = entriesByChannel.get(channel.channelId) ?? [];
     const group = resolveThreadGroup(channel.kind, true);
     const isDeceased = channelEntries.some(isDeceasedMessage);
+    const isOneWay = channel.direction === "one-way";
+    const isEphemeral = channel.ephemeral;
     const latestSeq =
       channelEntries.length > 0
         ? Math.max(channel.unlockedAtSequence, channelEntries[channelEntries.length - 1].sequence)
@@ -202,13 +246,15 @@ export function deriveMessagesPresentation({
       group,
       groupLabel: THREAD_GROUP_LABELS[group],
       glyph: resolveChannelGlyph(channel.kind, group, isDeceased),
-      label: channel.label,
+      label: formatDisplayLabel(channel.label),
+      subtitleTag: resolveSubtitleTag(channel.kind, group),
+      composerStatusText: resolveComposerStatusText({ isDeceased, isOneWay, isEphemeral }),
       participants: [...channel.participants],
       participantsLabel:
         channel.participants.length > 0 ? channel.participants.join(" · ") : "Participants unrecorded",
-      directionLabel: channel.direction === "one-way" ? "ONE-WAY" : "TWO-WAY",
-      isOneWay: channel.direction === "one-way",
-      isEphemeral: channel.ephemeral,
+      directionLabel: isOneWay ? "ONE-WAY" : "TWO-WAY",
+      isOneWay,
+      isEphemeral,
       isDeceased,
       isSynthesized: false,
       unlockedAtSequence: channel.unlockedAtSequence,
@@ -245,7 +291,9 @@ export function deriveMessagesPresentation({
       group,
       groupLabel: THREAD_GROUP_LABELS[group],
       glyph: resolveChannelGlyph(first.channelKind, group, isDeceased),
-      label: deriveSynthesizedLabel(channelEntries, first.channelKind),
+      label: formatDisplayLabel(deriveSynthesizedLabel(channelEntries, first.channelKind)),
+      subtitleTag: resolveSubtitleTag(first.channelKind, group),
+      composerStatusText: resolveComposerStatusText({ isDeceased, isOneWay, isEphemeral }),
       participants,
       participantsLabel:
         participants.length > 0 ? participants.join(" · ") : "Participants unrecorded",
@@ -273,6 +321,7 @@ export function deriveMessagesPresentation({
     const deceased = isDeceasedMessage(entry);
     const kind = entry.channelKind;
     const group = thread?.group ?? resolveThreadGroup(kind, explicitChannelIds.has(entry.channelId));
+    const fromCarl = isOutgoingSender(entry.sender);
     return {
       messageId: entry.messageId,
       sequence: entry.sequence,
@@ -282,16 +331,18 @@ export function deriveMessagesPresentation({
       channelGlyph: resolveChannelGlyph(kind, group, deceased),
       channelLabel: thread?.label ?? formatChannelKind(kind),
       sender: entry.sender,
+      senderInitials: computeInitials(entry.sender),
       recipients: [...entry.recipients],
       routeLabel:
         entry.recipients.length > 0
           ? `${entry.sender} → ${entry.recipients.join(", ")}`
           : entry.sender,
       directionLabel: entry.direction === "one-way" ? "ONE-WAY" : "TWO-WAY",
+      bubbleVariant: fromCarl ? "sent" : "received",
       isOneWay: entry.direction === "one-way",
       isEphemeral: entry.ephemeral,
       isDeceased: deceased,
-      isFromCarl: entry.sender.trim().toLowerCase() === "carl",
+      isFromCarl: fromCarl,
       summary: entry.summary,
       verbatimTextKnown: entry.verbatimTextKnown,
       verbatimText: entry.verbatimText,
@@ -334,16 +385,15 @@ export function deriveMessagesPresentation({
             ),
         );
 
-  const effectiveChannelId =
-    selectedChannelId !== "all" &&
-    filteredChannels.some((channel) => channel.channelId === selectedChannelId)
-      ? selectedChannelId
-      : "all";
-
+  // Thread-first: always resolve to an active thread when any channel is available
+  const defaultChannel =
+    filteredChannels.find((channel) => channel.messageCount > 0) ?? filteredChannels[0] ?? null;
   const activeChannel =
-    effectiveChannelId === "all"
-      ? null
-      : (filteredChannels.find((channel) => channel.channelId === effectiveChannelId) ?? null);
+    selectedChannelId &&
+    filteredChannels.find((channel) => channel.channelId === selectedChannelId)
+      ? (filteredChannels.find((channel) => channel.channelId === selectedChannelId) ?? null)
+      : defaultChannel;
+  const effectiveChannelId = activeChannel?.channelId ?? null;
 
   const threadGroups: DerivedThreadGroup[] = THREAD_GROUP_ORDER.map((key) => ({
     key,
@@ -351,11 +401,13 @@ export function deriveMessagesPresentation({
     channels: filteredChannels.filter((channel) => channel.group === key),
   })).filter((group) => group.channels.length > 0);
 
-  const entries = allEntries.filter((entry) => {
-    if (effectiveFilter !== "all" && entry.channelKind !== effectiveFilter) return false;
-    if (effectiveChannelId !== "all" && entry.channelId !== effectiveChannelId) return false;
-    return true;
-  });
+  const entries = activeChannel
+    ? allEntries.filter((entry) => {
+        if (entry.channelId !== activeChannel.channelId) return false;
+        if (effectiveFilter !== "all" && entry.channelKind !== effectiveFilter) return false;
+        return true;
+      })
+    : [];
 
   const channelWord = allChannels.length === 1 ? "THREAD" : "THREADS";
   const messageWord = allEntries.length === 1 ? "MESSAGE" : "MESSAGES";

@@ -1,5 +1,5 @@
 import { expect, test, type Page } from "@playwright/test";
-import { SCREENSHOTS, stagedScreenshotPath } from "./canonical-screenshots.ts";
+import { MOBILE_VIEWPORT, SCREENSHOTS, stagedScreenshotPath } from "./canonical-screenshots.ts";
 import { compiledTimeline } from "../../app/domain/fixtures/compiled-timeline.ts";
 import { enterReplayByScrubbing, openReplayContext } from "../helpers/replay";
 
@@ -122,6 +122,19 @@ test("export Ratings", async ({ page }) => { await selectTopLevelTab(page, "RATI
 test("export Party after the sourced formation sequence", async ({ page }) => { await selectTopLevelTab(page, "PARTY"); await expect(page.getByRole("heading", { name: "PARTY", exact: true })).toBeVisible(); await expect(page.getByLabel("The Royal Court of Princess Donut roster", { exact: true })).toContainText("Princess Donut"); await capture(page, "party"); });
 test("export Pet after the sourced bond sequence", async ({ page }) => { await selectTopLevelTab(page, "PET"); await expect(page.getByRole("heading", { name: "PETS", exact: true })).toBeVisible(); await expect(page.getByLabel("Pet Mongo", { exact: true })).toBeVisible(); await capture(page, "pet"); });
 test("export Messages", async ({ page }) => { await selectTopLevelTab(page, "MESSAGES"); await expect(page.getByRole("heading", { name: "MESSAGES", exact: true })).toBeVisible(); await expect(page.getByRole("heading", { name: "CHANNELS", exact: true })).toBeVisible(); await expect(page.getByTestId("messages-transcript")).toBeVisible(); await capture(page, "messages"); });
+test("export Messages on mobile viewport", async ({ page }) => {
+  await page.setViewportSize(MOBILE_VIEWPORT);
+  await selectTopLevelTab(page, "MESSAGES");
+  const messagesView = page.getByTestId("messages-view");
+  await expect(messagesView).toBeVisible();
+  await expect(messagesView.getByLabel("CHANNEL", { exact: true })).toBeVisible();
+  await expect(page.getByTestId("messages-transcript")).toContainText("Mordecai (Manager)");
+  const hasOverflow = await page.evaluate(
+    () => document.documentElement.scrollWidth > document.documentElement.clientWidth,
+  );
+  expect(hasOverflow).toBe(false);
+  await capture(page, "messagesMobile");
+});
 test("export Notifications", async ({ page }) => { await selectTopLevelTab(page, "NOTIFICATIONS"); await expect(page.getByRole("heading", { name: "NOTIFICATIONS", exact: true })).toBeVisible(); await capture(page, "notifications"); });
 test("export Floor Rules modal view", async ({ page }) => { await enterReplayByScrubbing(page); await openReplayContext(page); await page.getByRole("button", { name: "📜 FLOOR RULES", exact: true }).click(); await expect(page.getByRole("heading", { name: "FLOOR RULES", exact: true })).toBeVisible(); await capture(page, "floorRules"); });
 test("export Timeline History modal view", async ({ page }) => { await enterReplayByScrubbing(page); await openReplayContext(page); await page.getByRole("button", { name: "📜 HISTORY", exact: true }).click(); await expect(page.getByRole("heading", { name: "EVENT & NARRATIVE LOG", exact: true })).toBeVisible(); await capture(page, "timelineHistory"); });
