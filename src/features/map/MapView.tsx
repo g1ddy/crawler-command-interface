@@ -174,7 +174,7 @@ export function MapView({ events, sequence, onNavigateToSequence }: MapViewProps
       ) : (
         <Panel title="FLOOR MAP NOT YET CHARTED">
           <p className={styles.emptyNotice}>
-            Floor {presentation.selectedFloor} cartography is not yet loaded in this Floors 1–3 experiment. Select one of the charted Floors 1–3 buttons above to inspect their interactive maps.
+            Floor {presentation.selectedFloor} cartography is not yet loaded. Select one of the charted floor buttons above to inspect its interactive map.
           </p>
         </Panel>
       )}

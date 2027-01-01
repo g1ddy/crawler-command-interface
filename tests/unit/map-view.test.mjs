@@ -15,7 +15,8 @@ const compiledTimeline = JSON.parse(
   fs.readFileSync(path.join(REPO_ROOT, "data/compiled-timeline.json"), "utf8"),
 );
 
-test("every Floor 1–3 map node references a valid compiled event ID and base image exists in public/maps/", () => {
+test("every Floor 1–6 map node references a valid compiled event ID and base image exists in public/maps/", () => {
+  assert.equal(FLOOR_MAP_DEFINITIONS.length, 6);
   const eventIds = new Set(compiledTimeline.events.map((e) => e.id));
   for (const def of FLOOR_MAP_DEFINITIONS) {
     const imgPath = path.join(REPO_ROOT, "public", def.imagePath);
@@ -31,10 +32,12 @@ test("every Floor 1–3 map node references a valid compiled event ID and base i
   }
 });
 
-test("deriveMapPresentation enforces strict fog-of-war without leaking later floors or undiscovered locations", () => {
+test("deriveMapPresentation enforces explicit floor-entry gating and fog-of-war across Floors 1–6", () => {
   const enteredF1 = compiledTimeline.events.find((e) => e.id === "evt-f1-entered");
+  const earlyAccessF2 = compiledTimeline.events.find((e) => e.id === "evt-f2-early-access");
+  const enteredF2 = compiledTimeline.events.find((e) => e.id === "evt-f2-entered");
   const hoarderEvt = compiledTimeline.events.find((e) => e.id === "evt-f1-royal-court-hoarder");
-  const exitF3 = compiledTimeline.events.find((e) => e.id === "evt-f3-floor-4-transition");
+  const exitF6 = compiledTimeline.events.find((e) => e.id === "evt-f6-descended");
 
   const boundary = findCapabilityUnlockBoundary(compiledTimeline, "map");
   assert.equal(boundary?.sequence, enteredF1.sequence);
@@ -53,7 +56,31 @@ test("deriveMapPresentation enforces strict fog-of-war without leaking later flo
   assert.equal(atEntry.discoveredNodes[0].id, "f1-entrance");
   assert.equal(atEntry.discoveredRoutes.length, 0);
 
-  // At Hoarder fight, entrance + tutorial guild + hoarder vault are discovered, later Floor 1 pins remain hidden
+  // PR #384 regression: evt-f2-early-access must NOT expose Floor 2 before evt-f2-entered
+  const atF2EarlyAccess = deriveMapPresentation({
+    events: compiledTimeline.events,
+    sequence: earlyAccessF2.sequence,
+  });
+  assert.equal(atF2EarlyAccess.currentReplayFloor, 1);
+  assert.equal(atF2EarlyAccess.selectedFloor, 1);
+  assert.deepEqual(
+    atF2EarlyAccess.floorOptions.map((o) => o.floor),
+    [1],
+  );
+
+  // At evt-f2-entered, Floor 2 unlocks and auto-selects
+  const atF2Entry = deriveMapPresentation({
+    events: compiledTimeline.events,
+    sequence: enteredF2.sequence,
+  });
+  assert.equal(atF2Entry.currentReplayFloor, 2);
+  assert.equal(atF2Entry.selectedFloor, 2);
+  assert.deepEqual(
+    atF2Entry.floorOptions.map((o) => o.floor),
+    [1, 2],
+  );
+
+  // At Hoarder fight, entrance + tutorial guild + hoarder vault are discovered
   const atHoarder = deriveMapPresentation({
     events: compiledTimeline.events,
     sequence: hoarderEvt.sequence,
@@ -65,16 +92,16 @@ test("deriveMapPresentation enforces strict fog-of-war without leaking later flo
     "f1-hoarder-lair",
   );
 
-  // At Floor 3 exit, Floors 1, 2, and 3 are all charted and all 7 Floor 3 Over City landmarks are discovered
-  const atF3Exit = deriveMapPresentation({
+  // At Floor 6 exit, Floors 1–6 are all charted and Floor 6 has all 7 landmarks & 6 routes
+  const atF6Exit = deriveMapPresentation({
     events: compiledTimeline.events,
-    sequence: exitF3.sequence,
+    sequence: exitF6.sequence,
   });
-  assert.equal(atF3Exit.selectedFloor, 3);
+  assert.equal(atF6Exit.selectedFloor, 6);
   assert.deepEqual(
-    atF3Exit.floorOptions.map((o) => o.floor),
-    [1, 2, 3],
+    atF6Exit.floorOptions.map((o) => o.floor),
+    [1, 2, 3, 4, 5, 6],
   );
-  assert.equal(atF3Exit.discoveredNodes.length, 7);
-  assert.equal(atF3Exit.discoveredRoutes.length, 6);
+  assert.equal(atF6Exit.discoveredNodes.length, 7);
+  assert.equal(atF6Exit.discoveredRoutes.length, 6);
 });
