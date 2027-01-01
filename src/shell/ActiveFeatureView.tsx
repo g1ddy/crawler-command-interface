@@ -19,6 +19,7 @@ import { SkillsView } from "../features/skills/public.tsx";
 import { MessagesView } from "../features/messages/public.tsx";
 import { deriveWorkshopPresentation } from "../features/workshop/public.ts";
 import { WorkshopView } from "../features/workshop/public.tsx";
+import { MapView } from "../features/map/public.tsx";
 import type { RootView } from "./navigation/public";
 import type { CapabilityUnlockBoundary } from "../application/capabilities";
 import type { ApplicationActions, EquipmentSlot } from "../application/crawler-action-contracts";
@@ -128,5 +129,6 @@ export function ActiveFeatureView({ view, state, observations, projectedNotifica
     case "skills": return <SkillsView skills={state.skills} />;
     case "magic": return <MagicView spells={state.spells} events={events} selectedSequence={sequence} />;
     case "quests": return <QuestsView quests={state.quests} />;
+    case "map": return <MapView events={events} sequence={sequence} onNavigateToSequence={onNavigateToSequence} />;
   }
 }

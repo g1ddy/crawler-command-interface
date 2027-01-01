@@ -5,6 +5,7 @@ export const ROOT_NAVIGATION = [
   { id: "skills", label: "SKILLS" },
   { id: "magic", label: "MAGIC" },
   { id: "quests", label: "QUESTS" },
+  { id: "map", label: "MAP" },
   { id: "ratings", label: "RATINGS" },
   { id: "party", label: "PARTY" },
   { id: "pet", label: "PET" },

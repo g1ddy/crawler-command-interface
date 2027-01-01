@@ -12,6 +12,7 @@ export type CanonCapability =
   | "skills"
   | "magic"
   | "quests"
+  | "map"
   | "ratings"
   | "party"
   | "pet"
@@ -48,6 +49,10 @@ export function isWorkshopUnlockEvent(
   return false;
 }
 
+export function isMapUnlockEvent(event: Pick<CrawlerEvent, "id">): boolean {
+  return event.id === "evt-f1-entered";
+}
+
 export function evaluateCanonCapabilities(
   input: CapabilityEvaluationInput,
 ): CanonCapabilities {
@@ -61,6 +66,9 @@ export function evaluateCanonCapabilities(
     skills: true,
     magic: state.spells.length > 0,
     quests: state.quests.length > 0,
+    map: events.some(
+      (event) => event.sequence <= sequence && isMapUnlockEvent(event),
+    ),
     ratings: Object.keys(observations.broadcast).length > 0,
     party: Boolean(state.party && state.party.members.length >= 2),
     pet: Boolean(state.pets && state.pets.length > 0),
@@ -137,6 +145,8 @@ export function findCapabilityUnlockBoundary(
     switch (capability) {
       case "workshop":
         return (event) => isWorkshopUnlockEvent(event as Pick<CrawlerEvent, "id" | "type"> & { crafting?: { workstation?: string } });
+      case "map":
+        return (event) => isMapUnlockEvent(event);
       case "magic":
         return (event) => event.type === "SpellGranted";
       case "quests":
