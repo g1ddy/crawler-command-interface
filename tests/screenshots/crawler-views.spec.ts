@@ -106,14 +106,12 @@ test("root navigation follows the real Party capability boundary during replay",
 
 test("export Crawler Stats", async ({ page }) => { await selectCrawlerSubTab(page, "STATS"); await expect(page.getByText("AVAILABLE STAT POINTS", { exact: true })).toBeVisible(); await capture(page, "crawlerStats"); });
 test("export Crawler Health and Conditions", async ({ page }) => { await selectCrawlerSubTab(page, "HEALTH / CONDITIONS"); await expect(page.getByText("VITALS", { exact: true })).toBeVisible(); await capture(page, "crawlerHealth"); });
-test("export Map showcasing Floor 4 The Iron Tangle", async ({ page }) => {
+test("export Map showcasing latest available Floor 7 The Great Race", async ({ page }) => {
   await selectTopLevelTab(page, "MAP");
   const mapView = page.getByTestId("map-view");
   await expect(mapView).toBeVisible();
-  await mapView.getByRole("button", { name: /FLOOR 4/i }).click();
-  await expect(mapView.getByRole("heading", { level: 1 })).toContainText("Floor 4 · The Iron Tangle");
-  await mapView.getByTestId("map-stage").getByRole("button", { name: /The Abyss/i }).click();
-  await expect(mapView.getByTestId("map-location-inspector")).toContainText("The Abyss (Station 436)");
+  await expect(mapView.getByRole("heading", { level: 1 })).toContainText("Floor 7 · The Great Race");
+  await expect(mapView.getByTestId("map-location-inspector")).toContainText("Central Column");
   await page.waitForFunction(() => {
     const img = document.querySelector('[data-testid="map-stage"] img') as HTMLImageElement | null;
     return Boolean(img && img.complete && img.naturalWidth > 0);
