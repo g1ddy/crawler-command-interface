@@ -1,0 +1,332 @@
+schemaVersion: crawler-research/v1
+storyId: dcc
+floor: 5
+sources:
+  - id: src-wiki-crafting
+    kind: wiki
+    trust: corroborating
+    title: "Crafting | Dungeon Crawler Carl Wiki"
+    url: https://dungeon-crawler-carl.fandom.com/wiki/Crafting
+  - id: src-wiki-sappers-table
+    kind: wiki
+    trust: corroborating
+    title: "Sapper's Table | Dungeon Crawler Carl Wiki"
+    url: https://dungeon-crawler-carl.fandom.com/wiki/Sapper%27s_Table
+  - id: src-wiki-royal-palace
+    kind: wiki
+    trust: corroborating
+    title: "Royal Palace of Princess Donut | Dungeon Crawler Carl Wiki"
+    url: https://dungeon-crawler-carl.fandom.com/wiki/Royal_Palace_of_Princess_Donut
+  - id: src-wiki-personal-space
+    kind: wiki
+    trust: corroborating
+    title: "Personal Space | Dungeon Crawler Carl Wiki"
+    url: https://dungeon-crawler-carl.fandom.com/wiki/Personal_Space
+  - id: src-wiki-engineers-table
+    kind: wiki
+    trust: corroborating
+    title: "Engineer's Table | Dungeon Crawler Carl Wiki"
+    url: https://dungeon-crawler-carl.fandom.com/wiki/Engineer%27s_Table
+  - id: src-wiki-tomes
+    kind: wiki
+    trust: corroborating
+    title: "Tomes | Dungeon Crawler Carl Wiki"
+    url: https://dungeon-crawler-carl.fandom.com/wiki/Tomes
+  - id: src-wiki-royal-chariot
+    kind: wiki
+    trust: corroborating
+    title: "Tracked All-Terrain Suicide Machine. The Royal Chariot | Dungeon Crawler Carl Wiki"
+    url: https://dungeon-crawler-carl.fandom.com/wiki/Tracked_All-Terrain_Suicide_Machine._The_Royal_Chariot
+  - id: src-wiki-surefire
+    kind: wiki
+    trust: corroborating
+    title: "Surefire | Dungeon Crawler Carl Wiki"
+    url: https://dungeon-crawler-carl.fandom.com/wiki/Surefire
+  - id: src-wiki-hobgoblin-disco-ball
+    kind: wiki
+    trust: corroborating
+    title: "Hobgoblin Disco Ball | Dungeon Crawler Carl Wiki"
+    url: https://dungeon-crawler-carl.fandom.com/wiki/Hobgoblin_Disco_Ball
+  - id: src-wiki-book4-summaries
+    kind: wiki
+    trust: corroborating
+    title: "Book 4 Chapter Summaries | Dungeon Crawler Carl Wiki"
+    url: https://dungeon-crawler-carl.fandom.com/wiki/Book_4_Chapter_Summaries
+  - id: src-wiki-cookbook
+    kind: wiki
+    trust: corroborating
+    title: "Dungeon Anarchist's Cookbook (Item) | Dungeon Crawler Carl Wiki"
+    url: https://dungeon-crawler-carl.fandom.com/wiki/Dungeon_Anarchist%27s_Cookbook_(Item)
+  - id: src-wiki-carl-cookbook-entries
+    kind: wiki
+    trust: corroborating
+    title: "Carl/Cookbook Entries | Dungeon Crawler Carl Wiki"
+    url: https://dungeon-crawler-carl.fandom.com/wiki/Carl/Cookbook_Entries
+  - id: src-bookworm-coolie
+    kind: wiki
+    trust: corroborating
+    title: "Crawler Coolie — Dungeon Crawler Carl Wiki (Bookworm AI)"
+    url: https://wiki.bookwormai.app/dungeon-crawler-carl/characters/crawler-coolie
+  - id: src-wiki-justice-light
+    kind: wiki
+    trust: corroborating
+    title: "Justice Light | Dungeon Crawler Carl Wiki"
+    url: https://dungeon-crawler-carl.fandom.com/wiki/Justice_Light
+  - id: src-wiki-batbilge
+    kind: wiki
+    trust: corroborating
+    title: "Batbilge | Dungeon Crawler Carl Wiki"
+    url: https://dungeon-crawler-carl.fandom.com/wiki/Batbilge
+  - id: src-wiki-book-of-floor-club
+    kind: wiki
+    trust: corroborating
+    title: "Dungeon Book of the Floor Club | Dungeon Crawler Carl Wiki"
+    url: https://dungeon-crawler-carl.fandom.com/wiki/Dungeon_Book_of_the_Floor_Club
+  - id: src-wiki-hud
+    kind: wiki
+    trust: corroborating
+    title: "Heads-Up Display (HUD) | Dungeon Crawler Carl Wiki"
+    url: https://dungeon-crawler-carl.fandom.com/wiki/Heads-Up_Display_(HUD)
+claims:
+  - id: F5-WRK-001
+    domain: equipment
+    kind: event
+    claim:
+      summary: "Descending to Floor 5 auto-levels installed Royal Palace tables: Sapper's, Alchemy, and Makeup to Level 4; Engineer's to Level 2."
+      detail: "concept: workstation-unlock | subject: Installed Royal Palace Workbenches | owner: party | workstationState: upgraded | tableLevel: 4 | triggeredBy: floor-rule:automatic +1 table level on floor descent | book: 4 | chapter: unstated | delivery: timeline-event-only-unestablished | Level 4 Sapper's Table supports multi-component missiles and dual infusion stations; Level 2 Engineer's Table supports multi-part combination builds."
+    evidence:
+      - sourceId: src-wiki-royal-palace
+        locator:
+          book: 4
+        relationship: supports
+        confidence: corroborated
+      - sourceId: src-wiki-sappers-table
+        locator:
+          book: 4
+        relationship: corroborates
+        confidence: corroborated
+      - sourceId: src-wiki-engineers-table
+        locator:
+          book: 4
+        relationship: corroborates
+        confidence: corroborated
+    unknowns:
+      - notification_delivery_unestablished
+  - id: F5-WRK-002
+    domain: equipment
+    kind: event
+    claim:
+      summary: "Carl acquires a Coffee Shop Author Kit on Floor 5, enabling spell-to-scroll copying and shifting the Cookbook scratchpad to the third tab."
+      detail: "concept: workstation-unlock | subject: Coffee Shop Author Kit | owner: carl | workstationState: placed-operational | tableLevel: unstated | triggeredBy: unstated | book: 4 | chapter: unstated | delivery: timeline-event-only-unestablished | Portable magical writing kit that copies known spells onto magical paper as scrolls."
+    evidence:
+      - sourceId: src-wiki-tomes
+        locator:
+          book: 4
+        relationship: supports
+        confidence: corroborated
+      - sourceId: src-wiki-cookbook
+        locator:
+          book: 4
+        relationship: corroborates
+        confidence: corroborated
+    unknowns:
+      - notification_delivery_unestablished
+  - id: F5-CRF-001
+    domain: equipment
+    kind: event
+    claim:
+      summary: "Carl and Katia build Tracked All-Terrain Suicide Machine. The Royal Chariot on the Level-2 Engineer's Table."
+      detail: "concept: crafted-item | subject: Tracked All-Terrain Suicide Machine. The Royal Chariot | owner: party | workstation: Engineer's Table (Lvl 2) | inputs: looted vehicle/mechanical parts (unstated) | recipeSource: improvised | output: 1 portable tracked overland contraption | triggeredBy: action:multi-part vehicle fabrication | book: 4 | chapter: unstated | delivery: timeline-event-only-unestablished | Traverses sand and snow rapidly; no roll cage and unstable center of gravity."
+    dependencies:
+      - F5-WRK-001
+    evidence:
+      - sourceId: src-wiki-royal-chariot
+        locator:
+          book: 4
+        relationship: supports
+        confidence: corroborated
+      - sourceId: src-wiki-engineers-table
+        locator:
+          book: 4
+        relationship: corroborates
+        confidence: corroborated
+    unknowns:
+      - notification_delivery_unestablished
+      - inputs_unstated
+  - id: F5-CRF-002
+    domain: inventory
+    kind: event
+    claim:
+      summary: "Carl crafts 4 Modified Guided Missiles on his Level-4 Sapper's Table using Mordecai's reverse-engineered Dromedarian rockets and Surefires."
+      detail: "concept: crafted-item | subject: 4 Modified Guided Missiles | owner: carl | workstation: Sapper's Table (Lvl 4) | inputs: reverse-engineered Dromedarian rocket components, Surefires | recipeSource: mordecai | output: 4 high-altitude Guided rockets | triggeredBy: action:anti-air ordnance crafting | book: 4 | chapter: unstated | delivery: timeline-event-only-unestablished | Surefire grants seeking/Guided status (target locked at crafting or firing, not both) to strike Dirigible Gnome forces."
+    dependencies:
+      - F5-WRK-001
+    evidence:
+      - sourceId: src-wiki-sappers-table
+        locator:
+          book: 4
+        relationship: supports
+        confidence: corroborated
+      - sourceId: src-wiki-surefire
+        locator:
+          book: 4
+        relationship: corroborates
+        confidence: corroborated
+    unknowns:
+      - notification_delivery_unestablished
+  - id: F5-CRF-003
+    domain: inventory
+    kind: event
+    claim:
+      summary: "Carl crafts the Hobgoblin Disco Ball by infusing a Hobgoblin Smoke Curtain with a Potion of Invisibility in Book 4: Chapter 18."
+      detail: "concept: crafted-item | subject: Hobgoblin Disco Ball | owner: carl | workstation: Sapper's Table (Lvl 4) | inputs: Hobgoblin Smoke Curtain, Potion of Invisibility | recipeSource: improvised | output: Magically-infused Deflagrating Tossable (Status: 25. Unstable) | triggeredBy: action:infusion experimentation | book: 4 | chapter: 18 | delivery: delivered-hud-notice | kind: system | severity: info | Verbatim excerpt: \"Hobgoblin Disco Ball. Type: Magically-infused Deflagrating Tossable... Status: 25. Unstable.\" Emits concealing multi-hued smoke that also blinds the caster."
+    dependencies:
+      - F5-WRK-001
+    evidence:
+      - sourceId: src-wiki-hobgoblin-disco-ball
+        locator:
+          book: 4
+          chapter: 18
+        relationship: supports
+        confidence: corroborated
+  - id: F5-CRF-004
+    domain: inventory
+    kind: event
+    claim:
+      summary: "Carl modifies Robot Donut into an assassination bomb on his Level-4 Sapper's Table (yield boosted by AI) to kill Borant admin Loita in Book 4: Chapter 18."
+      detail: "concept: crafted-item | subject: Modified Robot Donut (Assassination Bomb) | owner: carl | workstation: Sapper's Table (Lvl 4) | inputs: Robot Donut construct, self-destruct explosive payload (unstated in full) | recipeSource: cookbook:Coolie (19th Edition) | output: 1 high-yield concealed assassination bomb | triggeredBy: cookbook:Coolie's off-world program and forcefield notes | book: 4 | chapter: 18 | delivery: viewer-broadcast | Detonates inside Veriluxx production trailer during infomercial, assassinating Loita."
+    dependencies:
+     - F5-WRK-001
+     - F5-CBK-001
+    evidence:
+      - sourceId: src-wiki-sappers-table
+        locator:
+          book: 4
+          chapter: 18
+        relationship: supports
+        confidence: corroborated
+      - sourceId: src-wiki-book4-summaries
+        locator:
+          book: 4
+          chapter: 18
+        relationship: corroborates
+        confidence: corroborated
+    unknowns:
+      - inputs_unstated
+  - id: F5-CRF-005
+    domain: inventory
+    kind: event
+    claim:
+      summary: "Carl crafts 5 Alarm-Trap \"Banger\" Spheres in under 3 minutes on his Level-4 Sapper's Table."
+      detail: "concept: crafted-item | subject: 5 Alarm-Trap \"Banger\" Spheres | owner: carl | workstation: Sapper's Table (Lvl 4) | inputs: alarm modules / sphere casings (unstated) | recipeSource: skill | output: 5 deployable musical alarm traps | triggeredBy: action:standard table programming | book: 4 | chapter: unstated | delivery: timeline-event-only-unestablished | Programmed with custom tracks for tactical distraction."
+    dependencies:
+     - F5-WRK-001
+    evidence:
+      - sourceId: src-wiki-sappers-table
+        locator:
+          book: 4
+        relationship: supports
+        confidence: corroborated
+    unknowns:
+      - notification_delivery_unestablished
+      - inputs_unstated
+  - id: F5-CBK-001
+    domain: other
+    kind: event
+    claim:
+      summary: "Carl applies Coolie's (19th Edition) Cookbook notes on off-world forcefields to assassinate Loita and writes a 25th Edition dedication in Book 4: Chapter 18."
+      detail: "concept: cookbook-entry | subject: Off-world programs/forcefields & Carl's \"One\" dedication | owner: carl | edition: 19 | author: Coolie (followed by carl 25th Edition dedication) | triggeredBy: cookbook:reading 19th Edition | book: 4 | chapter: 18 | delivery: timeline-event-only-unestablished | Carl dedicates his entry to Coolie and Bonnie, ending with \"One.\""
+    evidence:
+      - sourceId: src-wiki-cookbook
+        locator:
+          book: 4
+          chapter: 18
+        relationship: supports
+        confidence: corroborated
+      - sourceId: src-bookworm-coolie
+        locator:
+          book: 4
+          chapter: 18
+        relationship: corroborates
+        confidence: corroborated
+      - sourceId: src-wiki-carl-cookbook-entries
+        locator:
+          book: 4
+          chapter: 18
+        relationship: corroborates
+        confidence: corroborated
+    unknowns:
+      - notification_delivery_unestablished
+  - id: F5-CBK-002
+    domain: other
+    kind: event
+    claim:
+      summary: "Carl consults Priestly's (14th Edition) map of Larracos and first identifies Justice Light (8th Edition) in Book 4: Chapter 32."
+      detail: "concept: cookbook-entry | subject: Map of Larracos & Justice Light Identification | owner: carl | edition: 14 | author: Priestly (with Justice Light 8th Edition) | triggeredBy: cookbook:reading prior editions | book: 4 | chapter: 32 | delivery: timeline-event-only-unestablished | Establishes early Floor 9 Larracos cartography."
+    evidence:
+      - sourceId: src-wiki-cookbook
+        locator:
+          book: 4
+          chapter: 32
+        relationship: supports
+        confidence: corroborated
+      - sourceId: src-wiki-justice-light
+        locator:
+          book: 4
+          chapter: 32
+        relationship: corroborates
+        confidence: corroborated
+    unknowns:
+      - notification_delivery_unestablished
+  - id: F5-EXT-001
+    domain: floor-system
+    kind: event
+    claim:
+      summary: "The Royal Palace adds NPC trainer hiring (Samantha), a Tier-2 System Marketplace terminal, Food Synthesizers, and the Sun Shrine on Floor 5."
+      detail: "concept: extension-interface | subject: Personal Space NPC Hire Menu & Tier-2 System Marketplace | owner: party | triggeredBy: action:Floor 5 Personal Space upgrades | book: 4 | chapter: unstated | delivery: timeline-event-only-unestablished | Marketplace ties to Donut's account (blocks trades below 50% value); Batbilge (12th) and Allister (13th) warn it tags the Cookbook at 50,000,000 gold."
+    evidence:
+      - sourceId: src-wiki-royal-palace
+        locator:
+          book: 4
+        relationship: supports
+        confidence: corroborated
+      - sourceId: src-wiki-personal-space
+        locator:
+          book: 4
+        relationship: corroborates
+        confidence: corroborated
+      - sourceId: src-wiki-batbilge
+        locator:
+          book: 4
+        relationship: corroborates
+        confidence: corroborated
+    unknowns:
+      - notification_delivery_unestablished
+  - id: F5-EXT-002
+    domain: other
+    kind: event
+    claim:
+      summary: "Donut collects her Floor 5 Dungeon Book of the Floor Club tome (Astral Paw) in Book 4: Chapter 2."
+      detail: "concept: extension-interface | subject: Dungeon Book of the Floor Club (Floor 5 Delivery) | owner: donut | triggeredBy: floor-rule:Dungeon Book of the Floor Club Benefit | book: 4 | chapter: 2 | delivery: non-carl-recipient | Delivered via Safe Room Dungeon Mailbox; Ch. 32 confirms Tran has a parallel scroll club."
+    evidence:
+      - sourceId: src-wiki-book-of-floor-club
+        locator:
+          book: 4
+          chapter: 2
+        relationship: supports
+        confidence: corroborated
+  - id: F5-EXT-003
+    domain: floor-system
+    kind: event
+    claim:
+      summary: "Carl unlocks the Deity / Worship Tab (Book 4: Chapters 2, 31) and temporary Quest Chat (Chapter 29)."
+      detail: "concept: extension-interface | subject: Deity / Worship Tab & Quest Chat | owner: carl | triggeredBy: quest:deity adherence and multi-crawler bubble quest | book: 4 | chapter: 2 | delivery: delivered-hud-notice | kind: system | severity: info | Quest Chat displays real-time Possessed/Enslaved status flags during Ch. 29."
+    evidence:
+      - sourceId: src-wiki-hud
+        locator:
+          book: 4
+          chapter: 2
+        relationship: supports
+        confidence: corroborated
+    unknowns:
+      - verbatim_notice_text_unrecorded

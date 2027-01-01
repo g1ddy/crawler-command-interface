@@ -121,9 +121,16 @@ export interface ItemAcquiredEvent extends TimelineEventBase {
   item: TimelineItem;
 }
 
+export interface CraftingProvenance {
+  workstation?: string;
+  inputs?: string[];
+  recipeSource?: string;
+}
+
 export interface ItemCraftedEvent extends TimelineEventBase {
   type: 'ItemCrafted';
   item: TimelineItem;
+  crafting?: CraftingProvenance;
 }
 
 export interface ItemConsumedEvent extends TimelineEventBase {
@@ -581,6 +588,7 @@ interface FloorEventCommon {
   evidence: TimelineEvidence[];
   achievementId?: string;
   item?: FloorEventItemRef;
+  crafting?: CraftingProvenance;
   entitlement?: TimelineEntitlement;
   spell?: Spell;
   party?: Party;

@@ -1,0 +1,306 @@
+schemaVersion: crawler-research/v1
+storyId: dcc
+floor: 2
+sources:
+  - id: src-wiki-crafting
+    kind: wiki
+    trust: corroborating
+    title: "Crafting | Dungeon Crawler Carl Wiki"
+    url: https://dungeon-crawler-carl.fandom.com/wiki/Crafting
+  - id: src-wiki-sappers-table
+    kind: wiki
+    trust: corroborating
+    title: "Sapper's Table | Dungeon Crawler Carl Wiki"
+    url: https://dungeon-crawler-carl.fandom.com/wiki/Sapper%27s_Table
+  - id: src-wiki-royal-palace
+    kind: wiki
+    trust: corroborating
+    title: "Royal Palace of Princess Donut | Dungeon Crawler Carl Wiki"
+    url: https://dungeon-crawler-carl.fandom.com/wiki/Royal_Palace_of_Princess_Donut
+  - id: src-wiki-goo-inator
+    kind: wiki
+    trust: corroborating
+    title: "Goo-Inator 3000 | Dungeon Crawler Carl Wiki"
+    url: https://dungeon-crawler-carl.fandom.com/wiki/Goo-Inator_3000
+  - id: src-wiki-gorgon-marital-aid
+    kind: wiki
+    trust: corroborating
+    title: "Gorgon Marital Aid | Dungeon Crawler Carl Wiki"
+    url: https://dungeon-crawler-carl.fandom.com/wiki/Gorgon_Marital_Aid
+  - id: src-wiki-battlefield-construction
+    kind: wiki
+    trust: corroborating
+    title: "Battlefield Construction Achievement | Dungeon Crawler Carl Wiki"
+    url: https://dungeon-crawler-carl.fandom.com/wiki/Battlefield_Construction_Achievement
+  - id: src-wiki-grease-monkey
+    kind: wiki
+    trust: corroborating
+    title: "Grease Monkey Achievement | Dungeon Crawler Carl Wiki"
+    url: https://dungeon-crawler-carl.fandom.com/wiki/Grease_Monkey_Achievement
+  - id: src-wiki-you-call-that-a-trap
+    kind: wiki
+    trust: corroborating
+    title: "You Call That a Trap? Achievement | Dungeon Crawler Carl Wiki"
+    url: https://dungeon-crawler-carl.fandom.com/wiki/You_Call_That_a_Trap%3F_Achievement
+  - id: src-wiki-proximity-trigger
+    kind: wiki
+    trust: corroborating
+    title: "Proximity Trigger | Dungeon Crawler Carl Wiki"
+    url: https://dungeon-crawler-carl.fandom.com/wiki/Proximity_Trigger
+  - id: src-wiki-jug-o-boom
+    kind: wiki
+    trust: corroborating
+    title: "Carl's Jug O'Boom | Dungeon Crawler Carl Wiki"
+    url: https://dungeon-crawler-carl.fandom.com/wiki/Carl%27s_Jug_O%27Boom
+  - id: src-wiki-dungeonpreneur
+    kind: wiki
+    trust: corroborating
+    title: "Dungeonpreneur Achievement | Dungeon Crawler Carl Wiki"
+    url: https://dungeon-crawler-carl.fandom.com/wiki/Dungeonpreneur_Achievement
+  - id: src-wiki-accounts-tab
+    kind: wiki
+    trust: corroborating
+    title: "Accounts Tab | Dungeon Crawler Carl Wiki"
+    url: https://dungeon-crawler-carl.fandom.com/wiki/Accounts_Tab
+  - id: src-wiki-laminak
+    kind: wiki
+    trust: corroborating
+    title: "Laminak | Dungeon Crawler Carl Wiki"
+    url: https://dungeon-crawler-carl.fandom.com/wiki/Laminak
+  - id: src-wiki-meadow-lark
+    kind: wiki
+    trust: corroborating
+    title: "Meadow Lark | Dungeon Crawler Carl Wiki"
+    url: https://dungeon-crawler-carl.fandom.com/wiki/Meadow_Lark
+  - id: src-wiki-book-of-floor-club
+    kind: wiki
+    trust: corroborating
+    title: "Dungeon Book of the Floor Club | Dungeon Crawler Carl Wiki"
+    url: https://dungeon-crawler-carl.fandom.com/wiki/Dungeon_Book_of_the_Floor_Club
+  - id: src-wiki-second-floor
+    kind: wiki
+    trust: corroborating
+    title: "Second Floor | Dungeon Crawler Carl Wiki"
+    url: https://dungeon-crawler-carl.fandom.com/wiki/Second_Floor
+  - id: src-wiki-hud
+    kind: wiki
+    trust: corroborating
+    title: "Heads-Up Display (HUD) | Dungeon Crawler Carl Wiki"
+    url: https://dungeon-crawler-carl.fandom.com/wiki/Heads-Up_Display_(HUD)
+  - id: src-wiki-book1-summaries
+    kind: wiki
+    trust: corroborating
+    title: "Book 1 Chapter Summaries | Dungeon Crawler Carl Wiki"
+    url: https://dungeon-crawler-carl.fandom.com/wiki/Book_1_Chapter_Summaries
+claims:
+  - id: F2-WRK-001
+    domain: equipment
+    kind: event
+    claim:
+      summary: "Carl acquires the Goo-Inator 3000 from his Silver Mechanic's Box in Book 1: Chapter 30 and stores it unplaced."
+      detail: "concept: workstation-unlock | subject: Goo-Inator 3000 | owner: carl | workstationState: inventory-only | tableLevel: unstated | triggeredBy: achievement:Battlefield Construction! Silver Mechanic's Box | book: 1 | chapter: 30 | delivery: delivered-hud-notice | kind: achievement | severity: success | Verbatim excerpt: \"New achievement! Battlefield Construction! You built a structure and deployed it in battle... Reward: You've received a Silver Mechanic's Box!\" Usable only at a placed workbench (e.g., Engineer's Table)."
+    evidence:
+      - sourceId: src-wiki-goo-inator
+        locator:
+          book: 1
+          chapter: 30
+        relationship: supports
+        confidence: corroborated
+      - sourceId: src-wiki-battlefield-construction
+        locator:
+          book: 1
+          chapter: 30
+        relationship: corroborates
+        confidence: corroborated
+  - id: F2-WRK-002
+    domain: equipment
+    kind: event
+    claim:
+      summary: "Carl loots an Alchemy Table from a Laminak Rev-Up moonshine filling room on Floor 2 and stores it unplaced."
+      detail: "concept: workstation-unlock | subject: Alchemy Table | owner: carl | workstationState: inventory-only | tableLevel: unstated | triggeredBy: action:looting Laminak Rev-Up filling room | book: 1 | chapter: unstated | delivery: timeline-event-only-unestablished | Designed for Personal Space installation; remains unplaced until Floor 4."
+    evidence:
+      - sourceId: src-wiki-crafting
+        locator:
+          book: 1
+        relationship: supports
+        confidence: corroborated
+      - sourceId: src-wiki-royal-palace
+        locator:
+          book: 1
+        relationship: corroborates
+        confidence: corroborated
+    unknowns:
+      - notification_delivery_unestablished
+  - id: F2-WRK-003
+    domain: equipment
+    kind: event
+    claim:
+      summary: "Carl acquires the Gorgon Marital Aid from a Silver Mechanic's Box in Book 1: Chapter 41 and stores it unplaced."
+      detail: "concept: workstation-unlock | subject: Gorgon Marital Aid | owner: carl | workstationState: inventory-only | tableLevel: unstated | triggeredBy: achievement:Grease Monkey! Silver Mechanic's Box | book: 1 | chapter: 41 | delivery: delivered-hud-notice | kind: achievement | severity: success | Verbatim excerpt: \"New achievement! Grease Monkey! Don't get ahead of yourself, Dale. You built and deployed a wheeled device... Reward: You've received a Silver Mechanic's Box!\" Workbench-only hardening/de-hardening tool."
+    evidence:
+      - sourceId: src-wiki-gorgon-marital-aid
+        locator:
+          book: 1
+          chapter: 41
+        relationship: supports
+        confidence: corroborated
+      - sourceId: src-wiki-grease-monkey
+        locator:
+          book: 1
+          chapter: 41
+        relationship: corroborates
+        confidence: corroborated
+  - id: F2-WRK-004
+    domain: equipment
+    kind: event
+    claim:
+      summary: "Carl acquires his Sapper's Table and ten Proximity Triggers from a Gold Sapper's Box in Book 1: Chapter 41."
+      detail: "concept: workstation-unlock | subject: Sapper's Table | owner: carl | workstationState: inventory-only | tableLevel: 1 | triggeredBy: achievement:You Call That a Trap? Gold Sapper's Box | book: 1 | chapter: 41 | delivery: delivered-hud-notice | kind: achievement | severity: success | Verbatim excerpt: \"New achievement! You call that a trap? A mob has been injured because of something you purposely left lying around the dungeon... Reward: You've received a Gold Sapper's Box!\" Stored in inventory until Floor 4; Donut receives Spike and Alarm Modules."
+    evidence:
+      - sourceId: src-wiki-sappers-table
+        locator:
+          book: 1
+          chapter: 41
+        relationship: supports
+        confidence: corroborated
+      - sourceId: src-wiki-you-call-that-a-trap
+        locator:
+          book: 1
+          chapter: 41
+        relationship: corroborates
+        confidence: corroborated
+      - sourceId: src-wiki-proximity-trigger
+        locator:
+          book: 1
+          chapter: 41
+        relationship: corroborates
+        confidence: corroborated
+  - id: F2-CRF-001
+    domain: inventory
+    kind: event
+    claim:
+      summary: "Carl field-crafts Carl's Jug O' Boom in Book 1: Chapter 35, codifying his first stackable invention."
+      detail: "concept: crafted-item | subject: Carl's Jug O' Boom | owner: carl | workstation: field-crafted | inputs: 1 jug Rev-Up Toilet-Grade Moonshine, Goblin Oil, standard Torch | recipeSource: improvised | output: stackable (999) Incendiary Tossable | triggeredBy: action:hand-assembling incendiary jug | book: 1 | chapter: 35 | delivery: timeline-event-only-unestablished | Enters Dungeon Codex and elevates Incendiary Device Handling to Level 5; wide burning splash lasts 15 seconds per skill level."
+    evidence:
+      - sourceId: src-wiki-jug-o-boom
+        locator:
+          book: 1
+          chapter: 35
+        relationship: supports
+        confidence: corroborated
+      - sourceId: src-wiki-dungeonpreneur
+        locator:
+          book: 1
+          chapter: 35
+        relationship: corroborates
+        confidence: corroborated
+    unknowns:
+      - notification_delivery_unestablished
+  - id: F2-CRF-002
+    domain: inventory
+    kind: event
+    claim:
+      summary: "Carl field-crafts Rev-Up Immunity Smoothie on Floor 2 using a bicycle-powered blender."
+      detail: "concept: crafted-item | subject: Rev-Up Immunity Smoothie | owner: carl | workstation: field-crafted | inputs: Rev-Up Toilet-Grade Moonshine, 1 Laminak Rev-Up Consultant Elite Corpse | recipeSource: unstated | output: 10-dose immunity concoction | triggeredBy: action:blending dungeon-found alchemy recipe | book: 1 | chapter: unstated | delivery: timeline-event-only-unestablished | Grants temporary immunity to health-seeping conditions (e.g., The Taint) and communicable diseases."
+    evidence:
+      - sourceId: src-wiki-crafting
+        locator:
+          book: 1
+        relationship: supports
+        confidence: corroborated
+      - sourceId: src-wiki-laminak
+        locator:
+          book: 1
+        relationship: corroborates
+        confidence: corroborated
+    unknowns:
+      - notification_delivery_unestablished
+  - id: F2-CRF-003
+    domain: equipment
+    kind: event
+    claim:
+      summary: "Carl and Donut field-craft the Mother of All Bombs (MOAB) bomb-laden trailer to kill the Level 93 Rage Elemental in Book 1: Chapter 41."
+      detail: "concept: crafted-item | subject: Mother of All Bombs (MOAB) / Bomb-Laden Trailer | owner: party | workstation: field-crafted | inputs: wheeled trailer, bundled explosives (unstated in full), Yog's Special Chain, Goblin Oil | recipeSource: improvised | output: 1 wheeled heavy explosive contraption | triggeredBy: action:building wheeled boss trap | book: 1 | chapter: 41 | delivery: timeline-event-only-unestablished | Lures Rage Elemental into stairwell and destroys it, triggering Grease Monkey! and You Call That a Trap? achievements."
+    evidence:
+      - sourceId: src-wiki-grease-monkey
+        locator:
+          book: 1
+          chapter: 41
+        relationship: supports
+        confidence: corroborated
+      - sourceId: src-wiki-meadow-lark
+        locator:
+          book: 1
+          chapter: 41
+        relationship: corroborates
+        confidence: corroborated
+    unknowns:
+      - notification_delivery_unestablished
+      - inputs_unstated
+  - id: F2-EXT-001
+    domain: other
+    kind: event
+    claim:
+      summary: "Donut receives her Floor 2 Dungeon Book of the Floor Club tome (Second Chance) while Carl gets a non-member mailbox error in Book 1: Chapter 30."
+      detail: "concept: extension-interface | subject: Dungeon Book of the Floor Club (Floor 2 Delivery) | owner: donut | triggeredBy: floor-rule:Dungeon Book of the Floor Club Benefit | book: 1 | chapter: 30 | delivery: non-carl-recipient | Delivered via Safe Room Dungeon Mailbox; Carl's inspection returns verbatim HUD error: \"Why would someone send you mail?\""
+    evidence:
+      - sourceId: src-wiki-book-of-floor-club
+        locator:
+          book: 1
+          chapter: 30
+        relationship: supports
+        confidence: corroborated
+      - sourceId: src-wiki-second-floor
+        locator:
+          book: 1
+          chapter: 30
+        relationship: corroborates
+        confidence: corroborated
+  - id: F2-EXT-002
+    domain: floor-system
+    kind: event
+    claim:
+      summary: "Inventing Carl's Jug O' Boom triggers the Dungeonpreneur Achievement and unlocks Carl's Accounts Tab in Book 1: Chapters 35 and 44."
+      detail: "concept: extension-interface | subject: Accounts Tab | owner: carl | triggeredBy: achievement:Dungeonpreneur | book: 1 | chapter: 35 | delivery: delivered-hud-notice | kind: achievement | severity: success | Verbatim excerpt: \"New achievement! Dungeonpreneur. You have invented a stackable weapon, device, or potion... Reward: For every kill made with this device by other crawlers, you will receive a single gold coin.\" Verified in Ch. 44 with 4 initial kills and 2 gold + 25% withdrawal fee."
+    dependencies:
+      - F2-CRF-001
+    evidence:
+      - sourceId: src-wiki-dungeonpreneur
+        locator:
+          book: 1
+          chapter: 35
+        relationship: supports
+        confidence: corroborated
+      - sourceId: src-wiki-accounts-tab
+        locator:
+          book: 1
+          chapter: 44
+        relationship: corroborates
+        confidence: corroborated
+      - sourceId: src-wiki-hud
+        locator:
+          book: 1
+          chapter: 44
+        relationship: corroborates
+        confidence: corroborated
+  - id: F2-EXT-003
+    domain: floor-system
+    kind: event
+    claim:
+      summary: "Carl unlocks the Inventory History Tab in Book 1: Chapter 47."
+      detail: "concept: extension-interface | subject: Inventory History Tab | owner: carl | triggeredBy: other:Floor 2 progression prior to descent | book: 1 | chapter: 47 | delivery: delivered-hud-notice | kind: system | severity: info | Allows auditing historical item transactions."
+    evidence:
+      - sourceId: src-wiki-hud
+        locator:
+          book: 1
+          chapter: 47
+        relationship: supports
+        confidence: corroborated
+      - sourceId: src-wiki-book1-summaries
+        locator:
+          book: 1
+          chapter: 47
+        relationship: corroborates
+        confidence: corroborated
+    unknowns:
+      - verbatim_notice_text_unrecorded

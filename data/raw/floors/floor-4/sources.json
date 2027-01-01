@@ -1048,5 +1048,26 @@
     "trust": "corroborating",
     "title": "Book 4 Chapter Summaries",
     "url": "https://dungeon-crawler-carl.fandom.com/wiki/Book_4_Chapter_Summaries"
+  },
+  {
+    "id": "src-wiki-sappers-table-crafting",
+    "kind": "wiki",
+    "trust": "corroborating",
+    "title": "Sapper's Table | Dungeon Crawler Carl Wiki",
+    "url": "https://dungeon-crawler-carl.fandom.com/wiki/Sapper%27s_Table"
+  },
+  {
+    "id": "src-wiki-anarchists-cookbook-crafting",
+    "kind": "wiki",
+    "trust": "corroborating",
+    "title": "Dungeon Anarchist's Cookbook | Dungeon Crawler Carl Wiki",
+    "url": "https://dungeon-crawler-carl.fandom.com/wiki/Dungeon_Anarchist%27s_Cookbook"
+  },
+  {
+    "id": "src-wiki-book3-summaries-crafting",
+    "kind": "wiki",
+    "trust": "corroborating",
+    "title": "Book 3 Chapter Summaries | Dungeon Crawler Carl Wiki",
+    "url": "https://dungeon-crawler-carl.fandom.com/wiki/Book_3_Chapter_Summaries"
   }
 ]

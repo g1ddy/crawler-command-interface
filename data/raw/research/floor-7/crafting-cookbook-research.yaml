@@ -1,0 +1,54 @@
+schemaVersion: crawler-research/v1
+storyId: dcc
+floor: 7
+sources:
+  - id: src-wiki-royal-palace
+    kind: wiki
+    trust: corroborating
+    title: "Royal Palace of Princess Donut | Dungeon Crawler Carl Wiki"
+    url: https://dungeon-crawler-carl.fandom.com/wiki/Royal_Palace_of_Princess_Donut
+  - id: src-wiki-book-of-floor-club
+    kind: wiki
+    trust: corroborating
+    title: "Dungeon Book of the Floor Club | Dungeon Crawler Carl Wiki"
+    url: https://dungeon-crawler-carl.fandom.com/wiki/Dungeon_Book_of_the_Floor_Club
+  - id: src-wiki-seventh-floor
+    kind: wiki
+    trust: corroborating
+    title: "Seventh Floor | Dungeon Crawler Carl Wiki"
+    url: https://dungeon-crawler-carl.fandom.com/wiki/Seventh_Floor
+claims:
+  - id: F7-WRK-001
+    domain: equipment
+    kind: event
+    claim:
+      summary: "Mordecai's main Alchemy Table auto-levels from Level 5 to Level 6 upon descending through skipped Floor 7."
+      detail: "concept: workstation-unlock | subject: Alchemy Table (Main) | owner: mordecai | workstationState: upgraded | tableLevel: 6 | triggeredBy: floor-rule:automatic +1 descent leveling | book: 5 | chapter: unstated | delivery: timeline-event-only-unestablished | Confirms workbench auto-leveling triggers even when a floor is bypassed."
+    evidence:
+      - sourceId: src-wiki-royal-palace
+        locator:
+          book: 5
+          section: Epilogue
+        relationship: supports
+        confidence: corroborated
+    unknowns:
+      - notification_delivery_unestablished
+  - id: F7-EXT-001
+    domain: other
+    kind: event
+    claim:
+      summary: "Donut forfeits her Floor 7 Dungeon Book of the Floor Club tome because Floor 7 is skipped without opening a mailbox."
+      detail: "concept: extension-interface | subject: Dungeon Book of the Floor Club (Floor 7 Forfeiture) | owner: donut | triggeredBy: floor-rule:skipping Floor 7 without accessing Safe Room mailbox | book: 5 | chapter: unstated | delivery: non-carl-recipient | Mordecai confirms missed deliveries are never retroactively compensated."
+    evidence:
+      - sourceId: src-wiki-book-of-floor-club
+        locator:
+          book: 5
+          section: Epilogue
+        relationship: supports
+        confidence: corroborated
+      - sourceId: src-wiki-seventh-floor
+        locator:
+          book: 5
+          section: Epilogue
+        relationship: corroborates
+        confidence: corroborated

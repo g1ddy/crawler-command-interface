@@ -525,5 +525,61 @@
     "slot": "SPECIAL",
     "rarity": "gold",
     "description": "Second pair of enchanted teeth caps equipped onto Mongo on Floor 5, granting +15% movement speed and +15% Strength."
+  },
+  {
+    "id": "item-jelly-bomb",
+    "name": "Jelly Bomb",
+    "category": "crafting",
+    "rarity": "uncommon",
+    "description": "Spiked train-derailing landmine crafted by Carl at his Sapper's Table using Cookbook schematics and the Gorgon Marital Aid."
+  },
+  {
+    "id": "item-healing-smoke-curtain",
+    "name": "Healing-Potion-Infused Hobgoblin Smoke Curtain",
+    "category": "consumable",
+    "rarity": "rare",
+    "description": "Hobgoblin Smoke Curtain infused with a Healing Potion on Carl's Level-3 Sapper's Table using Sinjin's 15th Edition Cookbook entry."
+  },
+  {
+    "id": "item-charged-dwarven-battery",
+    "name": "Charged Dwarven Battery",
+    "category": "crafting",
+    "rarity": "rare",
+    "description": "Dwarven Battery charged using full mana potions in a Dwarven Battery Fabricator at Station #75."
+  },
+  {
+    "id": "item-modified-guided-missile",
+    "name": "Modified Guided Missile",
+    "category": "weapon",
+    "rarity": "rare",
+    "description": "Seeking explosive missile crafted on Carl's Level-4 Sapper's Table from reverse-engineered Dromedarian rockets and Surefires."
+  },
+  {
+    "id": "item-hobgoblin-disco-ball",
+    "name": "Hobgoblin Disco Ball",
+    "category": "consumable",
+    "rarity": "rare",
+    "description": "Hobgoblin Smoke Curtain infused with a Potion of Invisibility on Carl's Level-4 Sapper's Table."
+  },
+  {
+    "id": "item-alarm-trap-banger-sphere",
+    "name": "Alarm-Trap \"Banger\" Sphere",
+    "category": "crafting",
+    "rarity": "uncommon",
+    "description": "Rapid-crafted proximity alarm explosive sphere built on Carl's Level-4 Sapper's Table."
+  },
+  {
+    "id": "item-bomos-nitro-sludge-bomb",
+    "name": "Bomo's Nitro Sludge Bomb",
+    "category": "weapon",
+    "rarity": "rare",
+    "description": "Heavy explosive crafted by Carl on his Level-5 Sapper's Table using blocks of Nitro Sludge."
+  },
+  {
+    "id": "item-just-wait-until-your-daddy-gets-home",
+    "name": "Just Wait Until Your Daddy Gets Home",
+    "category": "weapon",
+    "rarity": "epic",
+    "description": "Wheeled thermobaric Fear bomb crafted by Carl in his Advanced Bomber's Studio on Floor 6."
   }
 ]

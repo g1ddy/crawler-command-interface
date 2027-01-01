@@ -1062,5 +1062,19 @@
     "trust": "corroborating",
     "title": "Player Stats | Dungeon Crawler Carl Wiki",
     "url": "https://dungeon-crawler-carl.fandom.com/wiki/Player_Stats"
+  },
+  {
+    "id": "src-wiki-sappers-table-crafting",
+    "kind": "wiki",
+    "trust": "corroborating",
+    "title": "Sapper's Table | Dungeon Crawler Carl Wiki",
+    "url": "https://dungeon-crawler-carl.fandom.com/wiki/Sapper%27s_Table"
+  },
+  {
+    "id": "src-wiki-book5-summaries-crafting",
+    "kind": "wiki",
+    "trust": "corroborating",
+    "title": "Book 5 Chapter Summaries | Dungeon Crawler Carl Wiki",
+    "url": "https://dungeon-crawler-carl.fandom.com/wiki/Book_5_Chapter_Summaries"
   }
 ]

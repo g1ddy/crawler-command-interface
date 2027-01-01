@@ -1,0 +1,242 @@
+schemaVersion: crawler-research/v1
+storyId: dcc
+floor: 8
+sources:
+  - id: src-wiki-royal-palace
+    kind: wiki
+    trust: corroborating
+    title: "Royal Palace of Princess Donut | Dungeon Crawler Carl Wiki"
+    url: https://dungeon-crawler-carl.fandom.com/wiki/Royal_Palace_of_Princess_Donut
+  - id: src-wiki-personal-space
+    kind: wiki
+    trust: corroborating
+    title: "Personal Space | Dungeon Crawler Carl Wiki"
+    url: https://dungeon-crawler-carl.fandom.com/wiki/Personal_Space
+  - id: src-wiki-crafting
+    kind: wiki
+    trust: corroborating
+    title: "Crafting | Dungeon Crawler Carl Wiki"
+    url: https://dungeon-crawler-carl.fandom.com/wiki/Crafting
+  - id: src-wiki-liquid-therapy
+    kind: wiki
+    trust: corroborating
+    title: "Liquid Therapy | Dungeon Crawler Carl Wiki"
+    url: https://dungeon-crawler-carl.fandom.com/wiki/Liquid_Therapy
+  - id: src-wiki-cookbook
+    kind: wiki
+    trust: corroborating
+    title: "Dungeon Anarchist's Cookbook (Item) | Dungeon Crawler Carl Wiki"
+    url: https://dungeon-crawler-carl.fandom.com/wiki/Dungeon_Anarchist%27s_Cookbook_(Item)
+  - id: src-wiki-tghee-card
+    kind: wiki
+    trust: corroborating
+    title: "T'Ghee Card | Dungeon Crawler Carl Wiki"
+    url: https://dungeon-crawler-carl.fandom.com/wiki/T%27Ghee_Card
+  - id: src-wiki-tghee-game
+    kind: wiki
+    trust: corroborating
+    title: "T'Ghee (game) | Dungeon Crawler Carl Wiki"
+    url: https://dungeon-crawler-carl.fandom.com/wiki/T%27Ghee_(game)
+  - id: src-wiki-book-of-floor-club
+    kind: wiki
+    trust: corroborating
+    title: "Dungeon Book of the Floor Club | Dungeon Crawler Carl Wiki"
+    url: https://dungeon-crawler-carl.fandom.com/wiki/Dungeon_Book_of_the_Floor_Club
+  - id: src-wiki-hud
+    kind: wiki
+    trust: corroborating
+    title: "Heads-Up Display (HUD) | Dungeon Crawler Carl Wiki"
+    url: https://dungeon-crawler-carl.fandom.com/wiki/Heads-Up_Display_(HUD)
+  - id: src-wiki-book6-summaries
+    kind: wiki
+    trust: corroborating
+    title: "Book 6 Chapter Summaries | Dungeon Crawler Carl Wiki"
+    url: https://dungeon-crawler-carl.fandom.com/wiki/Book_6_Chapter_Summaries
+claims:
+  - id: F8-WRK-001
+    domain: equipment
+    kind: event
+    claim:
+      summary: "Carl spends two Legendary Scourge Box coupons on Floor 8 to upgrade Mordecai's main Alchemy Table from Level 7 to Level 9."
+      detail: "concept: workstation-unlock | subject: Alchemy Table (Main) | owner: mordecai | workstationState: upgraded | tableLevel: 9 | triggeredBy: item:two Legendary Scourge Box crafting table upgrade coupons | book: 6 | chapter: unstated | delivery: timeline-event-only-unestablished | Enables guild-scale brewing of Liquid Therapy."
+    evidence:
+      - sourceId: src-wiki-royal-palace
+        locator:
+          book: 6
+        relationship: supports
+        confidence: corroborated
+    unknowns:
+      - notification_delivery_unestablished
+  - id: F8-WRK-002
+    domain: equipment
+    kind: event
+    claim:
+      summary: "Carl acquires Dr. Ratchet's Automaton Build-It Kit in Book 6: Chapter 3."
+      detail: "concept: workstation-unlock | subject: Dr. Ratchet's Automaton Build-It Kit | owner: carl | workstationState: placed-operational | tableLevel: unstated | triggeredBy: unstated | book: 6 | chapter: 3 | delivery: timeline-event-only-unestablished | Contains components for 15+ modular automatons with swappable payloads (teleport traps, holy grenades, healing potions)."
+    evidence:
+      - sourceId: src-wiki-book6-summaries
+        locator:
+          book: 6
+          chapter: 3
+        relationship: supports
+        confidence: corroborated
+      - sourceId: src-wiki-crafting
+        locator:
+          book: 6
+        relationship: corroborates
+        confidence: corroborated
+    unknowns:
+      - notification_delivery_unestablished
+  - id: F8-CRF-001
+    domain: inventory
+    kind: event
+    claim:
+      summary: "Mordecai brews a guild-scale batch of Liquid Therapy Potions on the Level-9 Alchemy Table on Floor 8."
+      detail: "concept: crafted-item | subject: Liquid Therapy Potions | owner: guild:safehome-yolanda | workstation: Alchemy Table (Lvl 9) | inputs: unstated | recipeSource: mordecai | output: guild-scale batch of mental-protection potions | triggeredBy: action:countering Shi Maria's mental afflictions | book: 6 | chapter: unstated | delivery: timeline-event-only-unestablished | Protects against fear, insanity, blindness, and mental afflictions until next sleep."
+    dependencies:
+      - F8-WRK-001
+    evidence:
+      - sourceId: src-wiki-royal-palace
+        locator:
+          book: 6
+        relationship: supports
+        confidence: corroborated
+      - sourceId: src-wiki-liquid-therapy
+        locator:
+          book: 6
+        relationship: corroborates
+        confidence: corroborated
+    unknowns:
+      - notification_delivery_unestablished
+      - inputs_unstated
+  - id: F8-CRF-002
+    domain: inventory
+    kind: event
+    claim:
+      summary: "Carl builds and deploys a Teleport-Trap Automaton to teleport demon prince Amayon in Book 6: Chapter 66."
+      detail: "concept: crafted-item | subject: Teleport-Trap Automaton | owner: carl | workstation: Automaton Table / Dr. Ratchet's Automaton Build-It Kit | inputs: automaton kit components, Teleport Trap payload | recipeSource: skill | output: 1 target-programmed delivery automaton | triggeredBy: action:modular automaton assembly | book: 6 | chapter: 66 | delivery: timeline-event-only-unestablished | Used against Amayon during Floor 8 combat."
+    dependencies:
+      - F8-WRK-002
+    evidence:
+      - sourceId: src-wiki-book6-summaries
+        locator:
+          book: 6
+          chapter: 66
+        relationship: supports
+        confidence: corroborated
+      - sourceId: src-wiki-crafting
+        locator:
+          book: 6
+        relationship: corroborates
+        confidence: corroborated
+    unknowns:
+      - notification_delivery_unestablished
+  - id: F8-CRF-003
+    domain: equipment
+    kind: event
+    claim:
+      summary: "Merged Shi-Maria-Carl applies the Eye of the Bedlam Bride Chest Tattoo using a Stick and Poke Kit in Book 6: Chapter 71."
+      detail: "concept: crafted-item | subject: Eye of the Bedlam Bride Chest Tattoo | owner: carl | workstation: Stick and Poke Kit | inputs: tattoo ink / divine infusion (unstated) | recipeSource: unstated | output: 1 permanent chest tattoo binding Bedlam Bride power | triggeredBy: action:Floor 8 finale tattoo application | book: 6 | chapter: 71 | delivery: timeline-event-only-unestablished | Applied during Floor 8 finale."
+    evidence:
+      - sourceId: src-wiki-book6-summaries
+        locator:
+          book: 6
+          chapter: 71
+        relationship: supports
+        confidence: corroborated
+    unknowns:
+      - notification_delivery_unestablished
+      - inputs_unstated
+  - id: F8-CBK-001
+    domain: other
+    kind: event
+    claim:
+      summary: "Carl and Rosetta Thagra (9th Edition) exchange coded references to Milk's (6th Edition) Cookbook entries on Shadow Boxer in Book 6: Chapters 12-13."
+      detail: "concept: cookbook-entry | subject: Coded Shadow Boxer Reference to Milk's Entries | owner: carl | edition: 6 | author: Milk (referenced by Rosetta Thagra 9th Edition) | triggeredBy: action:live Shadow Boxer interview | book: 6 | chapter: 12 | delivery: viewer-broadcast | Liaison Harbinger cuts the broadcast over suspected cheating."
+    evidence:
+      - sourceId: src-wiki-cookbook
+        locator:
+          book: 6
+          chapter: 12
+        relationship: supports
+        confidence: corroborated
+      - sourceId: src-wiki-book6-summaries
+        locator:
+          book: 6
+          chapter: 12
+        relationship: corroborates
+        confidence: corroborated
+  - id: F8-EXT-001
+    domain: floor-system
+    kind: event
+    claim:
+      summary: "Floor 8 imposes the T'Ghee Card / Deckmaster Interface (Squad Details / Deck Tab) in Book 6: Chapters 1, 6, and 8, terminating at floor collapse."
+      detail: "concept: extension-interface | subject: T'Ghee Card / Deckmaster Interface (Squad Details / Deck Tab) | owner: all-crawlers | triggeredBy: floor-rule:Floor 8 T'Ghee Card World | book: 6 | chapter: 1 | delivery: delivered-hud-notice | kind: floor | severity: info | Governs 6 active totem slots (+2 reserve via Champion Pack), 5 card classes, Mock Battle Arenas, and card fusions (Lazarus-A-Bang-Bang); each surviving squad retains 1 card after collapse (Donut keeps Raul)."
+    evidence:
+      - sourceId: src-wiki-hud
+        locator:
+          book: 6
+          chapter: 1
+        relationship: supports
+        confidence: corroborated
+      - sourceId: src-wiki-tghee-card
+        locator:
+          book: 6
+        relationship: corroborates
+        confidence: corroborated
+      - sourceId: src-wiki-tghee-game
+        locator:
+          book: 6
+        relationship: corroborates
+        confidence: corroborated
+    unknowns:
+      - verbatim_notice_text_unrecorded
+  - id: F8-EXT-002
+    domain: other
+    kind: event
+    claim:
+      summary: "Donut collects her Floor 8 Dungeon Book of the Floor Club tome (Mute) in Book 6: Chapter 2."
+      detail: "concept: extension-interface | subject: Dungeon Book of the Floor Club (Floor 8 Delivery) | owner: donut | triggeredBy: floor-rule:Dungeon Book of the Floor Club Benefit | book: 6 | chapter: 2 | delivery: non-carl-recipient | Delivered via Safe Room Dungeon Mailbox."
+    evidence:
+      - sourceId: src-wiki-book-of-floor-club
+        locator:
+          book: 6
+          chapter: 2
+        relationship: supports
+        confidence: corroborated
+  - id: F8-EXT-003
+    domain: floor-system
+    kind: event
+    claim:
+      summary: "Carl unlocks the Guild Jobs Sub-Tab under Quests in Book 6: Chapter 19."
+      detail: "concept: extension-interface | subject: Guild Jobs Sub-Tab | owner: carl | triggeredBy: quest:accepting Guild of Suffering contract | book: 6 | chapter: 19 | delivery: delivered-hud-notice | kind: quest | severity: info | Adds guild contract tracking under the Quest Tab."
+    evidence:
+      - sourceId: src-wiki-hud
+        locator:
+          book: 6
+          chapter: 19
+        relationship: supports
+        confidence: corroborated
+    unknowns:
+      - verbatim_notice_text_unrecorded
+  - id: F8-EXT-004
+    domain: floor-system
+    kind: event
+    claim:
+      summary: "Lucia Mar shares five Tier-3 Doggie Door fast-travel modules in Book 6: Chapter 63, while Imani adds the Barracks and Mercenary Arcade to Safehome Yolanda."
+      detail: "concept: extension-interface | subject: Tier-3 Doggie Door Modules & Barracks/Mercenary Arcade | owner: guild:safehome-yolanda | triggeredBy: item:Lucia Mar gifting 5 Doggie Door modules | book: 6 | chapter: 63 | delivery: timeline-event-only-unestablished | Converts Personal Space entrances into waypoints to previously entered doors on the floor."
+    evidence:
+      - sourceId: src-wiki-personal-space
+        locator:
+          book: 6
+          chapter: 63
+        relationship: supports
+        confidence: corroborated
+      - sourceId: src-wiki-book6-summaries
+        locator:
+          book: 6
+          chapter: 63
+        relationship: corroborates
+        confidence: corroborated
+    unknowns:
+      - notification_delivery_unestablished

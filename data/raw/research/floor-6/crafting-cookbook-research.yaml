@@ -1,0 +1,331 @@
+schemaVersion: crawler-research/v1
+storyId: dcc
+floor: 6
+sources:
+  - id: src-wiki-crafting
+    kind: wiki
+    trust: corroborating
+    title: "Crafting | Dungeon Crawler Carl Wiki"
+    url: https://dungeon-crawler-carl.fandom.com/wiki/Crafting
+  - id: src-wiki-sappers-table
+    kind: wiki
+    trust: corroborating
+    title: "Sapper's Table | Dungeon Crawler Carl Wiki"
+    url: https://dungeon-crawler-carl.fandom.com/wiki/Sapper%27s_Table
+  - id: src-wiki-royal-palace
+    kind: wiki
+    trust: corroborating
+    title: "Royal Palace of Princess Donut | Dungeon Crawler Carl Wiki"
+    url: https://dungeon-crawler-carl.fandom.com/wiki/Royal_Palace_of_Princess_Donut
+  - id: src-wiki-personal-space
+    kind: wiki
+    trust: corroborating
+    title: "Personal Space | Dungeon Crawler Carl Wiki"
+    url: https://dungeon-crawler-carl.fandom.com/wiki/Personal_Space
+  - id: src-wiki-automaton-table
+    kind: wiki
+    trust: candidate
+    title: "Automaton Table | Dungeon Crawler Carl Wiki"
+    url: https://dungeon-crawler-carl.fandom.com/wiki/Automaton_Table
+  - id: src-wiki-engineering-box
+    kind: wiki
+    trust: candidate
+    title: "Engineering Box | Dungeon Crawler Carl Wiki"
+    url: https://dungeon-crawler-carl.fandom.com/wiki/Engineering_Box
+  - id: src-wiki-just-wait-daddy
+    kind: wiki
+    trust: corroborating
+    title: "Just Wait Until Your Daddy Gets Home | Dungeon Crawler Carl Wiki"
+    url: https://dungeon-crawler-carl.fandom.com/wiki/Just_Wait_Until_Your_Daddy_Gets_Home
+  - id: src-wiki-charm-animal-potion
+    kind: wiki
+    trust: corroborating
+    title: "Charm Animal Potion | Dungeon Crawler Carl Wiki"
+    url: https://dungeon-crawler-carl.fandom.com/wiki/Charm_Animal_Potion
+  - id: src-wiki-apothecary
+    kind: wiki
+    trust: corroborating
+    title: "Apothecary | Dungeon Crawler Carl Wiki"
+    url: https://dungeon-crawler-carl.fandom.com/wiki/Apothecary
+  - id: src-wiki-cookbook
+    kind: wiki
+    trust: corroborating
+    title: "Dungeon Anarchist's Cookbook (Item) | Dungeon Crawler Carl Wiki"
+    url: https://dungeon-crawler-carl.fandom.com/wiki/Dungeon_Anarchist%27s_Cookbook_(Item)
+  - id: src-wiki-safehome-yolanda
+    kind: wiki
+    trust: corroborating
+    title: "Safehome Yolanda | Dungeon Crawler Carl Wiki"
+    url: https://dungeon-crawler-carl.fandom.com/wiki/Safehome_Yolanda
+  - id: src-wiki-sixth-floor
+    kind: wiki
+    trust: corroborating
+    title: "Sixth Floor | Dungeon Crawler Carl Wiki"
+    url: https://dungeon-crawler-carl.fandom.com/wiki/Sixth_Floor
+  - id: src-wiki-instacot-60
+    kind: wiki
+    trust: corroborating
+    title: "Instacot 60 | Dungeon Crawler Carl Wiki"
+    url: https://dungeon-crawler-carl.fandom.com/wiki/Instacot_60
+  - id: src-wiki-book-of-floor-club
+    kind: wiki
+    trust: corroborating
+    title: "Dungeon Book of the Floor Club | Dungeon Crawler Carl Wiki"
+    url: https://dungeon-crawler-carl.fandom.com/wiki/Dungeon_Book_of_the_Floor_Club
+  - id: src-wiki-princess-posse
+    kind: wiki
+    trust: corroborating
+    title: "Princess Posse | Dungeon Crawler Carl Wiki"
+    url: https://dungeon-crawler-carl.fandom.com/wiki/Princess_Posse
+  - id: src-wiki-hud
+    kind: wiki
+    trust: corroborating
+    title: "Heads-Up Display (HUD) | Dungeon Crawler Carl Wiki"
+    url: https://dungeon-crawler-carl.fandom.com/wiki/Heads-Up_Display_(HUD)
+  - id: src-wiki-book5-summaries
+    kind: wiki
+    trust: corroborating
+    title: "Book 5 Chapter Summaries | Dungeon Crawler Carl Wiki"
+    url: https://dungeon-crawler-carl.fandom.com/wiki/Book_5_Chapter_Summaries
+claims:
+  - id: F6-WRK-001
+    domain: equipment
+    kind: event
+    claim:
+      summary: "Carl selects the Agent Provocateur subclass in Book 5: Chapter 1 (+1 Sapper's Table skill) and upgrades the studio with the Advanced Bomber's Studio and Magic Workshop."
+      detail: "concept: workstation-unlock | subject: Sapper's Table (Lvl 5), Advanced Bomber's Studio & Magic Workshop | owner: carl | workstationState: upgraded | tableLevel: 5 | triggeredBy: class-selection:Agent Provocateur subclass & Tier-2 studio upgrades | book: 5 | chapter: 1 | delivery: delivered-hud-notice | kind: progression | severity: success | Unlocks Advanced Bomb Maker's and Trap Maker's Workshops, virtual explosive simulator, and specialty dissection bench; Alchemy Table also reaches Lvl 5."
+    evidence:
+      - sourceId: src-wiki-sappers-table
+        locator:
+          book: 5
+          chapter: 1
+        relationship: supports
+        confidence: corroborated
+      - sourceId: src-wiki-royal-palace
+        locator:
+          book: 5
+        relationship: corroborates
+        confidence: corroborated
+      - sourceId: src-wiki-book5-summaries
+        locator:
+          book: 5
+          chapter: 1
+        relationship: corroborates
+        confidence: corroborated
+    unknowns:
+      - verbatim_notice_text_unrecorded
+  - id: F6-WRK-002
+    domain: equipment
+    kind: event
+    claim:
+      summary: "Carl loots a Level-5 Automaton Table from a Floor 6 production facility and installs it in the Royal Palace studio."
+      detail: "concept: workstation-unlock | subject: Automaton Table | owner: carl | workstationState: placed-operational | tableLevel: 5 | triggeredBy: action:looting production facility | book: 5 | chapter: unstated | delivery: timeline-event-only-unestablished | Unlocks Automaton Inventory & Programming Menu; contradicted by candidate stubs citing bribery or a Book 7 Engineering Box."
+    evidence:
+      - sourceId: src-wiki-royal-palace
+        locator:
+          book: 5
+        relationship: supports
+        confidence: disputed
+      - sourceId: src-wiki-crafting
+        locator:
+          book: 5
+        relationship: corroborates
+        confidence: disputed
+      - sourceId: src-wiki-automaton-table
+        locator:
+          book: 5
+        relationship: contradicts
+        confidence: candidate
+      - sourceId: src-wiki-engineering-box
+        locator:
+          book: 7
+        relationship: contradicts
+        confidence: candidate
+    unknowns:
+      - notification_delivery_unestablished
+  - id: F6-WRK-003
+    domain: equipment
+    kind: event
+    claim:
+      summary: "Carl trains on virtual copies of his studio crafting tables inside a CrawlCon Tier-Four Training Room."
+      detail: "concept: workstation-unlock | subject: CrawlCon Tier-Four Virtual Crafting Tables | owner: carl | workstationState: placed-operational | tableLevel: unstated | triggeredBy: action:entering CrawlCon Tier-Four Training Room | book: 5 | chapter: unstated | delivery: timeline-event-only-unestablished | Staffed by an AI badger trainer teaching bomb, trap-disarming, and poison recipes in timed modules."
+    evidence:
+      - sourceId: src-wiki-crafting
+        locator:
+          book: 5
+        relationship: supports
+        confidence: corroborated
+      - sourceId: src-wiki-sappers-table
+        locator:
+          book: 5
+        relationship: corroborates
+        confidence: corroborated
+    unknowns:
+      - notification_delivery_unestablished
+  - id: F6-CRF-001
+    domain: inventory
+    kind: event
+    claim:
+      summary: "Carl crafts Bomo's Nitro Sludge Bomb on his Level-5 Sapper's Table in Book 5: Chapters 9-10."
+      detail: "concept: crafted-item | subject: Bomo's Nitro Sludge Bomb | owner: carl | workstation: Sapper's Table (Lvl 5) | inputs: blocks of Nitro Sludge (other inputs unstated) | recipeSource: improvised | output: 1 large portable demolition charge | triggeredBy: action:custom packing for Zockau raid | book: 5 | chapter: 9 | delivery: timeline-event-only-unestablished | Delivery into Zockau aborted in Ch. 10 after Vrah's warning."
+    dependencies:
+      - F6-WRK-001
+    evidence:
+      - sourceId: src-wiki-sappers-table
+        locator:
+          book: 5
+          chapter: 9
+        relationship: supports
+        confidence: corroborated
+      - sourceId: src-wiki-book5-summaries
+        locator:
+          book: 5
+          chapter: 10
+        relationship: corroborates
+        confidence: corroborated
+    unknowns:
+      - notification_delivery_unestablished
+      - inputs_unstated
+  - id: F6-CRF-002
+    domain: inventory
+    kind: event
+    claim:
+      summary: "Carl crafts Just Wait Until Your Daddy Gets Home, a wheeled thermobaric Fear bomb, in Book 5: Chapter 9."
+      detail: "concept: crafted-item | subject: Just Wait Until Your Daddy Gets Home | owner: carl | workstation: Advanced Bomber's Studio / Sapper's Table | inputs: thermobaric charge, Fear imbuement, wheeled chassis (unstated in full) | recipeSource: improvised | output: 1 Wheeled High-Yield Thermobaric Explosive (Status: 250. Fortified) | triggeredBy: action:high-yield bomb design | book: 5 | chapter: 9 | delivery: delivered-hud-notice | kind: system | severity: warning | Verbatim: \"Just Wait Until Your Daddy Gets Home – Wheeled Bomb. Type: High Yield Thermobaric Explosive. Also imbues Fear within blast radius... Status: 250. Fortified. Boom.\" Kills 3 Mantis hunters."
+    dependencies:
+     - F6-WRK-001
+    evidence:
+      - sourceId: src-wiki-just-wait-daddy
+        locator:
+          book: 5
+          chapter: 9
+        relationship: supports
+        confidence: corroborated
+    unknowns:
+      - inputs_unstated
+  - id: F6-CRF-003
+    domain: inventory
+    kind: event
+    claim:
+      summary: "Carl crafts Exploding Spider Automatons (Spider Stalkers) on his Level-5 Automaton Table to hunt Syndicate Hunters."
+      detail: "concept: crafted-item | subject: Exploding Spider Automatons (Spider Stalkers) | owner: carl | workstation: Automaton Table (Lvl 5) | inputs: rare automaton parts (e.g., Spider Stalker driveshafts), explosive payloads (unstated in full) | recipeSource: skill | output: swarm of autonomous explosive robotic spiders | triggeredBy: action:programming hunter-seeking automatons | book: 5 | chapter: unstated | delivery: timeline-event-only-unestablished | Programmed via Automaton Inventory & Programming Menu."
+    dependencies:
+     - F6-WRK-002
+    evidence:
+      - sourceId: src-wiki-crafting
+        locator:
+          book: 5
+        relationship: supports
+        confidence: corroborated
+    unknowns:
+      - notification_delivery_unestablished
+      - inputs_unstated
+  - id: F6-CRF-004
+    domain: inventory
+    kind: event
+    claim:
+      summary: "Mordecai brews a Charm Animal Potion on the Level-5 Alchemy Table in Book 5: Chapters 43-49 using an Apothecary Silver Benefactor Box recipe."
+      detail: "concept: crafted-item | subject: Charm Animal Potion | owner: party | workstation: Alchemy Table (Lvl 5) | inputs: 1 liter of Mongo's blood, Thorn Sap Tips | recipeSource: mordecai | output: 1 species-specific taming potion | triggeredBy: box:Apothecary Silver Benefactor Box (Ch. 43) | book: 5 | chapter: 45 | delivery: timeline-event-only-unestablished | Used by Donut in Ch. 49 to tame Kiwi for the floor's duration."
+    evidence:
+      - sourceId: src-wiki-charm-animal-potion
+        locator:
+          book: 5
+          chapter: 45
+        relationship: supports
+        confidence: corroborated
+      - sourceId: src-wiki-apothecary
+        locator:
+          book: 5
+          chapter: 43
+        relationship: corroborates
+        confidence: corroborated
+    unknowns:
+      - notification_delivery_unestablished
+  - id: F6-CBK-001
+    domain: other
+    kind: event
+    claim:
+      summary: "Carl discovers how to split the Cookbook scratchpad tab into drafts and writes his Butcher's Masquerade warning in Book 5: Chapter 64."
+      detail: "concept: cookbook-entry | subject: Butcher's Masquerade Warning & Scratchpad Splitting | owner: carl | edition: 25 | author: carl | triggeredBy: action:preparing operational plans for Butcher's Masquerade | book: 5 | chapter: 64 | delivery: timeline-event-only-unestablished | Allows sharing sensitive plans with allies out of Syndicate view before transcribing into the 25th Edition."
+    evidence:
+      - sourceId: src-wiki-cookbook
+        locator:
+          book: 5
+          chapter: 64
+        relationship: supports
+        confidence: corroborated
+    unknowns:
+      - notification_delivery_unestablished
+  - id: F6-EXT-001
+    domain: floor-system
+    kind: event
+    claim:
+      summary: "The Guild System launches in Book 5: Chapter 8 and the Royal Court joins Safehome Yolanda in Chapter 21, unlocking Guild Common Area, Instacot 60, Pet Stables, and 10-hour blood bar rules."
+      detail: "concept: extension-interface | subject: Guild Space (Safehome Yolanda) & Blood Bar Rule | owner: guild:safehome-yolanda | triggeredBy: floor-rule:Floor 6 Guild launch and charter joining | book: 5 | chapter: 21 | delivery: delivered-hud-notice | kind: floor | severity: info | Upgrades beds to Instacot 60 (+15% Great Rest); Pet Stables block god eavesdropping; 10-hour blood bar drains in safe rooms. Party cap disputed (5 vs 6)."
+    evidence:
+      - sourceId: src-wiki-safehome-yolanda
+        locator:
+          book: 5
+          chapter: 21
+        relationship: supports
+        confidence: corroborated
+      - sourceId: src-wiki-instacot-60
+        locator:
+          book: 5
+        relationship: corroborates
+        confidence: corroborated
+      - sourceId: src-wiki-sixth-floor
+        locator:
+          book: 5
+        relationship: corroborates
+        confidence: disputed
+    unknowns:
+      - verbatim_notice_text_unrecorded
+  - id: F6-EXT-002
+    domain: floor-system
+    kind: observation
+    claim:
+      summary: "The System Marketplace opens to off-world tourists and Faction Wars armies on Floor 6."
+      detail: "concept: extension-interface | subject: System Marketplace (Off-World Expansion) | owner: all-crawlers | triggeredBy: floor-rule:Floor 6 tourist and faction access | book: 5 | chapter: unstated | delivery: timeline-event-only-unestablished | Makes Floors 6-8 the highest-margin floors for selling crawler gear."
+    evidence:
+      - sourceId: src-wiki-sixth-floor
+        locator:
+          book: 5
+        relationship: supports
+        confidence: corroborated
+    unknowns:
+      - notification_delivery_unestablished
+  - id: F6-EXT-003
+    domain: other
+    kind: event
+    claim:
+      summary: "Donut collects her Floor 6 Dungeon Book of the Floor Club tome (Laundry Day) in Book 5: Chapter 4."
+      detail: "concept: extension-interface | subject: Dungeon Book of the Floor Club (Floor 6 Delivery) | owner: donut | triggeredBy: floor-rule:Dungeon Book of the Floor Club Benefit | book: 5 | chapter: 4 | delivery: non-carl-recipient | Delivered via Safe Room Dungeon Mailbox."
+    evidence:
+      - sourceId: src-wiki-book-of-floor-club
+        locator:
+          book: 5
+          chapter: 4
+        relationship: supports
+        confidence: corroborated
+  - id: F6-EXT-004
+    domain: floor-system
+    kind: event
+    claim:
+      summary: "Carl and Donut unlock the Faction Wars Warlord Tab at the end of Floor 6 in Book 5: Chapter 77."
+      detail: "concept: extension-interface | subject: Faction Wars Warlord Tab | owner: party | triggeredBy: action:Princess Posse securing Spot #3 and fielding troops | book: 5 | chapter: 77 | delivery: delivered-hud-notice | kind: system | severity: critical | Initializes Warlord administrative interface ahead of Floor 9."
+    evidence:
+      - sourceId: src-wiki-princess-posse
+        locator:
+          book: 5
+          chapter: 77
+        relationship: supports
+        confidence: corroborated
+      - sourceId: src-wiki-hud
+        locator:
+          book: 5
+          chapter: 77
+        relationship: corroborates
+        confidence: corroborated
+    unknowns:
+      - verbatim_notice_text_unrecorded

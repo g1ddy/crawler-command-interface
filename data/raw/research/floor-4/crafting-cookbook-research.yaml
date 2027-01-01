@@ -1,0 +1,471 @@
+schemaVersion: crawler-research/v1
+storyId: dcc
+floor: 4
+sources:
+  - id: src-wiki-crafting
+    kind: wiki
+    trust: corroborating
+    title: "Crafting | Dungeon Crawler Carl Wiki"
+    url: https://dungeon-crawler-carl.fandom.com/wiki/Crafting
+  - id: src-wiki-sappers-table
+    kind: wiki
+    trust: corroborating
+    title: "Sapper's Table | Dungeon Crawler Carl Wiki"
+    url: https://dungeon-crawler-carl.fandom.com/wiki/Sapper%27s_Table
+  - id: src-wiki-personal-space
+    kind: wiki
+    trust: corroborating
+    title: "Personal Space | Dungeon Crawler Carl Wiki"
+    url: https://dungeon-crawler-carl.fandom.com/wiki/Personal_Space
+  - id: src-wiki-royal-palace
+    kind: wiki
+    trust: corroborating
+    title: "Royal Palace of Princess Donut | Dungeon Crawler Carl Wiki"
+    url: https://dungeon-crawler-carl.fandom.com/wiki/Royal_Palace_of_Princess_Donut
+  - id: src-wiki-enhanced-crafting-studio
+    kind: wiki
+    trust: corroborating
+    title: "Enhanced Crafting Studio | Dungeon Crawler Carl Wiki"
+    url: https://dungeon-crawler-carl.fandom.com/wiki/Enhanced_Crafting_Studio
+  - id: src-wiki-martha-stewart
+    kind: wiki
+    trust: corroborating
+    title: "Martha Stewart Achievement | Dungeon Crawler Carl Wiki"
+    url: https://dungeon-crawler-carl.fandom.com/wiki/Martha_Stewart_Achievement
+  - id: src-wiki-goo-inator
+    kind: wiki
+    trust: corroborating
+    title: "Goo-Inator 3000 | Dungeon Crawler Carl Wiki"
+    url: https://dungeon-crawler-carl.fandom.com/wiki/Goo-Inator_3000
+  - id: src-wiki-dwarven-battery
+    kind: wiki
+    trust: corroborating
+    title: "Dwarven Battery Fabricator | Dungeon Crawler Carl Wiki"
+    url: https://dungeon-crawler-carl.fandom.com/wiki/Dwarven_Battery_Fabricator
+  - id: src-wiki-jelly-bomb
+    kind: wiki
+    trust: corroborating
+    title: "Jelly Bomb | Dungeon Crawler Carl Wiki"
+    url: https://dungeon-crawler-carl.fandom.com/wiki/Jelly_Bomb
+  - id: src-wiki-bolt-throwers-workshop
+    kind: wiki
+    trust: corroborating
+    title: "Bolt-Thrower's Workshop | Dungeon Crawler Carl Wiki"
+    url: https://dungeon-crawler-carl.fandom.com/wiki/Bolt-Thrower%27s_Workshop
+  - id: src-wiki-cookbook
+    kind: wiki
+    trust: corroborating
+    title: "Dungeon Anarchist's Cookbook (Item) | Dungeon Crawler Carl Wiki"
+    url: https://dungeon-crawler-carl.fandom.com/wiki/Dungeon_Anarchist%27s_Cookbook_(Item)
+  - id: src-wiki-carl-cookbook-entries
+    kind: wiki
+    trust: corroborating
+    title: "Carl/Cookbook Entries | Dungeon Crawler Carl Wiki"
+    url: https://dungeon-crawler-carl.fandom.com/wiki/Carl/Cookbook_Entries
+  - id: src-wiki-cuck-aquaman
+    kind: wiki
+    trust: corroborating
+    title: "Cuck Aquaman Achievement | Dungeon Crawler Carl Wiki"
+    url: https://dungeon-crawler-carl.fandom.com/wiki/Cuck_Aquaman_Achievement
+  - id: src-wiki-welcome-to-neighborhood
+    kind: wiki
+    trust: corroborating
+    title: "Welcome to the Neighborhood! Achievement | Dungeon Crawler Carl Wiki"
+    url: https://dungeon-crawler-carl.fandom.com/wiki/Welcome_to_the_Neighborhood!_Achievement
+  - id: src-wiki-hud
+    kind: wiki
+    trust: corroborating
+    title: "Heads-Up Display (HUD) | Dungeon Crawler Carl Wiki"
+    url: https://dungeon-crawler-carl.fandom.com/wiki/Heads-Up_Display_(HUD)
+  - id: src-wiki-book-of-floor-club
+    kind: wiki
+    trust: corroborating
+    title: "Dungeon Book of the Floor Club | Dungeon Crawler Carl Wiki"
+    url: https://dungeon-crawler-carl.fandom.com/wiki/Dungeon_Book_of_the_Floor_Club
+  - id: src-wiki-hole-spell
+    kind: wiki
+    trust: corroborating
+    title: "Hole Spell | Dungeon Crawler Carl Wiki"
+    url: https://dungeon-crawler-carl.fandom.com/wiki/Hole_Spell
+  - id: src-wiki-book3-summaries
+    kind: wiki
+    trust: corroborating
+    title: "Book 3 Chapter Summaries | Dungeon Crawler Carl Wiki"
+    url: https://dungeon-crawler-carl.fandom.com/wiki/Book_3_Chapter_Summaries
+  - id: src-parapith-book3
+    kind: fan-compendium
+    trust: corroborating
+    title: "Dungeon Anarchist's Cookbook — Book Summary (Parapith)"
+    url: https://parapith.weebly.com/book-summaries/dungeon-anarchists-cookbook
+claims:
+  - id: F4-WRK-001
+    domain: equipment
+    kind: event
+    claim:
+      summary: "Carl places his Engineer's Table in the Royal Palace Enhanced Crafting Studio and earns the Martha Stewart Achievement in Book 3: Chapter 4."
+      detail: "concept: workstation-unlock | subject: Engineer's Table & Enhanced Crafting Studio | owner: carl | workstationState: placed-operational | tableLevel: 1 | triggeredBy: action:placing workbench and crafting with Goo-Inator 3000 | book: 3 | chapter: 4 | delivery: delivered-hud-notice | kind: achievement | severity: success | Verbatim excerpt: \"You used a workbench to craft for the first time... Reward: You've received a Bronze Crafter's Box!\" Crosses operational studio boundary from Floors 1-3 inventory-only storage."
+    dependencies:
+     - F4-EXT-001
+    evidence:
+      - sourceId: src-wiki-goo-inator
+        locator:
+          book: 3
+          chapter: 4
+        relationship: supports
+        confidence: corroborated
+      - sourceId: src-wiki-martha-stewart
+        locator:
+          book: 3
+          chapter: 4
+        relationship: corroborates
+        confidence: corroborated
+      - sourceId: src-wiki-enhanced-crafting-studio
+        locator:
+          book: 3
+        relationship: corroborates
+        confidence: corroborated
+  - id: F4-WRK-002
+    domain: equipment
+    kind: event
+    claim:
+      summary: "Carl places his Sapper's Table in Book 3: Chapter 4 (unlocking the Demolitions Workshop Tab) and upgrades it to Level 3 in Chapter 13."
+      detail: "concept: workstation-unlock | subject: Sapper's Table | owner: carl | workstationState: upgraded | tableLevel: 3 | triggeredBy: item:two Cuck Aquaman crafting table upgrade coupons | book: 3 | chapter: 13 | delivery: timeline-event-only-unestablished | Placed at Level 1 in Ch. 4 (acquired Floor 2, Ch. 41); Level 3 unlocks potion-to-bomb Infusion."
+    dependencies:
+     - F4-EXT-001
+    evidence:
+      - sourceId: src-wiki-sappers-table
+        locator:
+          book: 3
+          chapter: 13
+        relationship: supports
+        confidence: corroborated
+      - sourceId: src-wiki-royal-palace
+        locator:
+          book: 3
+        relationship: corroborates
+        confidence: corroborated
+      - sourceId: src-parapith-book3
+        locator:
+          book: 3
+          chapter: 13
+        relationship: corroborates
+        confidence: corroborated
+    unknowns:
+      - notification_delivery_unestablished
+  - id: F4-WRK-003
+    domain: equipment
+    kind: event
+    claim:
+      summary: "The Royal Court installs and upgrades its Floor 4 studio tables including Alchemy (Lvl 3), Makeup (Lvl 3), Metal Working (Lvl 2), Bolt-Thrower's Workshop, Repair Bench, and Armorer's Table (Lvl 1)."
+      detail: "concept: workstation-unlock | subject: Royal Palace Crafting Tables (Alchemy, Makeup, Metal Working, Bolt-Thrower's Workshop, Repair Bench, Armorer's Table) | owner: party | workstationState: upgraded | tableLevel: 3 | triggeredBy: item:Cuck Aquaman coupons and marketplace purchases | book: 3 | chapter: 13 | delivery: timeline-event-only-unestablished | Donut's coupons lift main Alchemy Table to Lvl 3; Mordecai buys a 2nd Alchemy Table; Carl adds Lvl 1 Armorer's Table in Ch. 13."
+    dependencies:
+      - F4-EXT-001
+    evidence:
+      - sourceId: src-wiki-royal-palace
+        locator:
+          book: 3
+        relationship: supports
+        confidence: corroborated
+      - sourceId: src-wiki-crafting
+        locator:
+          book: 3
+        relationship: corroborates
+        confidence: corroborated
+      - sourceId: src-wiki-bolt-throwers-workshop
+        locator:
+          book: 3
+        relationship: corroborates
+        confidence: corroborated
+    unknowns:
+      - notification_delivery_unestablished
+  - id: F4-WRK-004
+    domain: equipment
+    kind: event
+    claim:
+      summary: "Carl trades for a Dwarven Battery Fabricator at Limp Richard's Station #83 in Book 3: Chapter 4."
+      detail: "concept: workstation-unlock | subject: Dwarven Battery Fabricator | owner: carl | workstationState: placed-operational | tableLevel: unstated | triggeredBy: action:bartering books and moonshine at general store | book: 3 | chapter: 4 | delivery: timeline-event-only-unestablished | Listed at 75,000 gold, bundled with 50 blank batteries; charges 1 battery in 5 minutes from 4 full mana potions."
+    evidence:
+      - sourceId: src-wiki-dwarven-battery
+        locator:
+          book: 3
+          chapter: 4
+        relationship: supports
+        confidence: corroborated
+    unknowns:
+      - notification_delivery_unestablished
+  - id: F4-CRF-001
+    domain: equipment
+    kind: event
+    claim:
+      summary: "Carl crafts gangway chocks and exterior door wedges on his Engineer's Table in Book 3: Chapter 4."
+      detail: "concept: crafted-item | subject: Gangway Chocks & Exterior Door Blocks / Wedges | owner: carl | workstation: Engineer's Table (Lvl 1) + Goo-Inator 3000 | inputs: salvaged breastplate metal | recipeSource: improvised | output: custom-shaped metal door wedges and chocks | triggeredBy: action:first workbench craft | book: 3 | chapter: 4 | delivery: timeline-event-only-unestablished | Used for Iron Tangle train defense."
+    dependencies:
+      - F4-WRK-001
+    evidence:
+      - sourceId: src-wiki-goo-inator
+        locator:
+          book: 3
+          chapter: 4
+        relationship: supports
+        confidence: corroborated
+    unknowns:
+      - notification_delivery_unestablished
+  - id: F4-CRF-002
+    domain: inventory
+    kind: event
+    claim:
+      summary: "Carl crafts Jelly Bombs (spiked train-derailing landmines) at his Sapper's Table in Book 3: Chapter 13."
+      detail: "concept: crafted-item | subject: Jelly Bombs | owner: carl | workstation: Sapper's Table + Gorgon Marital Aid | inputs: unstated explosive charge, scored metal casing, molded plungers | recipeSource: cookbook:Anarchist's Cookbook explosives entries | output: heavy-impact pressure landmines | triggeredBy: cookbook:explosives entries | book: 3 | chapter: 13 | delivery: timeline-event-only-unestablished | Lowered onto Ochre Line rails (2 charges) to derail a train; System names them without granting inventor credit."
+    dependencies:
+      - F4-WRK-002
+      - F4-CBK-001
+    evidence:
+      - sourceId: src-wiki-jelly-bomb
+        locator:
+          book: 3
+          chapter: 13
+        relationship: supports
+        confidence: corroborated
+      - sourceId: src-parapith-book3
+        locator:
+          book: 3
+          chapter: 13
+        relationship: corroborates
+        confidence: corroborated
+    unknowns:
+      - notification_delivery_unestablished
+      - inputs_unstated
+  - id: F4-CRF-003
+    domain: equipment
+    kind: event
+    claim:
+      summary: "Carl crafts Katia's equippable mass-storage backpack using Cookbook schematics and his Armorer's Table in Book 3: Chapter 13."
+      detail: "concept: crafted-item | subject: Katia's Equippable Mass-Storage Backpack | owner: katia | workstation: Engineer's/Sapper's Table (Lvl 3) + Armorer's Table | inputs: over 1 ton of metal mass, backpack framing (unstated in full) | recipeSource: cookbook:Rosetta (9th), Allister (13th), Forkith (20th) | output: 1 System-recognized equippable mass backpack | triggeredBy: cookbook:backpack schematics | book: 3 | chapter: 13 | delivery: timeline-event-only-unestablished | Enables Katia to absorb over 1 ton of metal into her Doppelganger mass."
+    dependencies:
+      - F4-WRK-003
+      - F4-CBK-002
+    evidence:
+      - sourceId: src-wiki-crafting
+        locator:
+          book: 3
+          chapter: 13
+        relationship: supports
+        confidence: corroborated
+      - sourceId: src-wiki-cookbook
+        locator:
+          book: 3
+          chapter: 13
+        relationship: corroborates
+        confidence: corroborated
+    unknowns:
+      - notification_delivery_unestablished
+      - inputs_unstated
+  - id: F4-CRF-004
+    domain: inventory
+    kind: event
+    claim:
+      summary: "Carl crafts a Healing-Potion-Infused Hobgoblin Smoke Curtain on his Level-3 Sapper's Table on Floor 4."
+      detail: "concept: crafted-item | subject: Healing-Potion-Infused Hobgoblin Smoke Curtain | owner: carl | workstation: Sapper's Table (Lvl 3) | inputs: Hobgoblin Smoke Curtain, Healing Potion | recipeSource: cookbook:Sinjin (15th Edition) | output: infused smoke bomb that wipes out low-level undead | triggeredBy: cookbook:Sinjin infusion entry | book: 3 | chapter: unstated | delivery: timeline-event-only-unestablished | First demonstration of Level-3 Sapper's Table bomb infusion."
+    dependencies:
+      - F4-WRK-002
+      - F4-CBK-003
+    evidence:
+      - sourceId: src-wiki-crafting
+        locator:
+          book: 3
+        relationship: supports
+        confidence: corroborated
+      - sourceId: src-wiki-cookbook
+        locator:
+          book: 3
+        relationship: corroborates
+        confidence: corroborated
+    unknowns:
+      - notification_delivery_unestablished
+  - id: F4-CRF-005
+    domain: inventory
+    kind: event
+    claim:
+      summary: "Carl charges 12 Dwarven Batteries using 48 full mana potions at Station #75 in Book 3: Chapter 26."
+      detail: "concept: crafted-item | subject: Charged Dwarven Batteries | owner: carl | workstation: Dwarven Battery Fabricator | inputs: 12 blank battery blocks, 48 full mana potions | recipeSource: cookbook:Azin (17th Edition) | output: 12 charged Dwarven Batteries | triggeredBy: action:operating Dwarven Battery Fabricator | book: 3 | chapter: 26 | delivery: timeline-event-only-unestablished | High-efficiency power bricks outperforming Soul Crystals."
+    dependencies:
+      - F4-WRK-004
+      - F4-CBK-004
+    evidence:
+      - sourceId: src-wiki-dwarven-battery
+        locator:
+          book: 3
+          chapter: 26
+        relationship: supports
+        confidence: corroborated
+    unknowns:
+      - notification_delivery_unestablished
+  - id: F4-CBK-001
+    domain: other
+    kind: event
+    claim:
+      summary: "Carl selects The Dungeon Anarchist's Cookbook (24th Edition) from the Prize Carousel in Book 3: Chapters 7-8, unlocking its hidden archive and scratchpad tab."
+      detail: "concept: cookbook-unlock | subject: The Dungeon Anarchist's Cookbook (24th/25th Edition) | owner: carl | triggeredBy: box:Platinum Fan Box Prize Carousel selection | book: 3 | chapter: 7 | delivery: delivered-hud-notice | kind: system | severity: critical | Disguised as a novelty recipe book; Escape Plan skill reveals true archive and appends a hidden second scratchpad tab in Messaging Menu (Ch. 8); revealing existence to non-authors erases text permanently."
+    evidence:
+      - sourceId: src-wiki-cookbook
+        locator:
+          book: 3
+          chapter: 7
+        relationship: supports
+        confidence: corroborated
+      - sourceId: src-wiki-hud
+        locator:
+          book: 3
+          chapter: 8
+        relationship: corroborates
+        confidence: corroborated
+      - sourceId: src-wiki-book3-summaries
+        locator:
+          book: 3
+          chapter: 7
+        relationship: corroborates
+        confidence: corroborated
+    unknowns:
+      - verbatim_notice_text_unrecorded
+  - id: F4-CBK-002
+    domain: other
+    kind: event
+    claim:
+      summary: "Carl applies Cookbook entries by Rosetta (9th), Allister (13th), and Forkith (20th) for explosives and equippable backpack schematics in Book 3: Chapter 13."
+      detail: "concept: cookbook-entry | subject: Explosives & Equippable Backpack Schematics | owner: carl | edition: 9 | author: Rosetta Thagra (with Allister 13th and Forkith 20th) | triggeredBy: cookbook:reading prior editions | book: 3 | chapter: 13 | delivery: timeline-event-only-unestablished | Directly enables Katia's one-ton mass-storage backpack."
+    dependencies:
+      - F4-CBK-001
+    evidence:
+      - sourceId: src-wiki-cookbook
+        locator:
+          book: 3
+          chapter: 13
+        relationship: supports
+        confidence: corroborated
+    unknowns:
+      - notification_delivery_unestablished
+  - id: F4-CBK-003
+    domain: other
+    kind: event
+    claim:
+      summary: "Carl applies Sinjin's (15th Edition) Cookbook entry on Level-3 Sapper's Table bomb infusion on Floor 4."
+      detail: "concept: cookbook-entry | subject: Level-3 Sapper's Table Bomb Infusion | owner: carl | edition: 15 | author: Sinjin | triggeredBy: cookbook:reading 15th Edition | book: 3 | chapter: unstated | delivery: timeline-event-only-unestablished | Teaches healing-potion-soaked Hobgoblin Smoke Curtain infusion."
+    dependencies:
+     - F4-CBK-001
+    evidence:
+      - sourceId: src-wiki-cookbook
+        locator:
+          book: 3
+        relationship: supports
+        confidence: corroborated
+      - sourceId: src-wiki-sappers-table
+        locator:
+          book: 3
+        relationship: corroborates
+        confidence: corroborated
+    unknowns:
+      - notification_delivery_unestablished
+  - id: F4-CBK-004
+    domain: other
+    kind: event
+    claim:
+      summary: "Carl consults Azin's (17th Edition) Cookbook notes on indestructible NPCs and Dwarven Batteries in Book 3: Chapter 26."
+      detail: "concept: cookbook-entry | subject: Indestructible NPCs & Dwarven Batteries | owner: carl | edition: 17 | author: Azin | triggeredBy: cookbook:reading 17th Edition | book: 3 | chapter: 26 | delivery: timeline-event-only-unestablished | Guides Floor 4 Dwarven Battery charging."
+    dependencies:
+     - F4-CBK-001
+    evidence:
+      - sourceId: src-wiki-cookbook
+        locator:
+          book: 3
+          chapter: 26
+        relationship: supports
+        confidence: corroborated
+    unknowns:
+      - notification_delivery_unestablished
+  - id: F4-CBK-005
+    domain: other
+    kind: event
+    claim:
+      summary: "Carl writes his inaugural 25th Edition Cookbook entry in Book 3: Chapter 34."
+      detail: "concept: cookbook-entry | subject: Carl's Inaugural 25th Edition Entry | owner: carl | edition: 25 | author: carl | triggeredBy: action:writing in hidden scratchpad before Floor 5 descent | book: 3 | chapter: 34 | delivery: timeline-event-only-unestablished | Declares mobs and NPCs are fellow victims and vows \"They will not break me... I will break them all.\""
+    dependencies:
+      - F4-CBK-001
+    evidence:
+      - sourceId: src-wiki-cookbook
+        locator:
+          book: 3
+          chapter: 34
+        relationship: supports
+        confidence: corroborated
+      - sourceId: src-wiki-carl-cookbook-entries
+        locator:
+          book: 3
+          chapter: 34
+        relationship: corroborates
+        confidence: corroborated
+    unknowns:
+      - notification_delivery_unestablished
+  - id: F4-EXT-001
+    domain: floor-system
+    kind: event
+    claim:
+      summary: "Carl, Donut, and Katia redeem Cuck Aquaman coupons to conjoin the Level-5 Royal Palace of Princess Donut and unlock the Personal Spaces Tab in Book 3: Chapters 2-3."
+      detail: "concept: extension-interface | subject: Personal Spaces Tab & Royal Palace of Princess Donut | owner: party | triggeredBy: achievement:Cuck Aquaman & Welcome to the Neighborhood! | book: 3 | chapter: 2 | delivery: delivered-hud-notice | kind: achievement | severity: success | Verbatim excerpt: \"You have bought a home!... Reward: You're a homeowner now.\" Includes Enhanced Crafting Studio, Training Room, Ultra-Stabilized Sleep Apparatus, Upgraded Shower, and Mordecai's persistent Manager's Room."
+    evidence:
+      - sourceId: src-wiki-cuck-aquaman
+        locator:
+          book: 3
+          chapter: 2
+        relationship: supports
+        confidence: corroborated
+      - sourceId: src-wiki-welcome-to-neighborhood
+        locator:
+          book: 3
+          chapter: 2
+        relationship: corroborates
+        confidence: corroborated
+      - sourceId: src-wiki-royal-palace
+        locator:
+          book: 3
+        relationship: corroborates
+        confidence: corroborated
+  - id: F4-EXT-002
+    domain: other
+    kind: event
+    claim:
+      summary: "Donut collects her Floor 4 Dungeon Book of the Floor Club tome (Hole) in Book 3: Chapter 2."
+      detail: "concept: extension-interface | subject: Dungeon Book of the Floor Club (Floor 4 Delivery) | owner: donut | triggeredBy: floor-rule:Dungeon Book of the Floor Club Benefit | book: 3 | chapter: 2 | delivery: non-carl-recipient | Delivered via Safe Room Dungeon Mailbox."
+    evidence:
+      - sourceId: src-wiki-book-of-floor-club
+        locator:
+          book: 3
+          chapter: 2
+        relationship: supports
+        confidence: corroborated
+      - sourceId: src-wiki-hole-spell
+        locator:
+          book: 3
+          chapter: 2
+        relationship: corroborates
+        confidence: corroborated
+  - id: F4-EXT-003
+    domain: floor-system
+    kind: event
+    claim:
+      summary: "Carl unlocks the Sponsorship Tab and Third-Party Upgrades Tab in Book 3: Chapters 8, 11, and 13."
+      detail: "concept: extension-interface | subject: Sponsorship Tab & Third-Party Upgrades Tab | owner: carl | triggeredBy: other:Valtay sponsorship and neural enhancer installation | book: 3 | chapter: 8 | delivery: delivered-hud-notice | kind: system | severity: info | Provides one-way sponsor messaging and houses Valtay's subspace portal neural enhancer."
+    evidence:
+      - sourceId: src-wiki-hud
+        locator:
+          book: 3
+          chapter: 8
+        relationship: supports
+        confidence: corroborated
+      - sourceId: src-parapith-book3
+        locator:
+          book: 3
+          chapter: 13
+        relationship: corroborates
+        confidence: corroborated
+    unknowns:
+      - verbatim_notice_text_unrecorded

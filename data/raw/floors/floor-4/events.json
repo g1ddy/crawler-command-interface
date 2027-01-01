@@ -1677,6 +1677,93 @@
     }
   },
   {
+    "id": "evt-f4-jelly-bombs-crafted",
+    "type": "ItemCrafted",
+    "position": {
+      "floor": 4,
+      "book": 3,
+      "chapter": 13
+    },
+    "summary": "Carl crafts Jelly Bombs (spiked train-derailing landmines) at his Sapper's Table in Book 3, Chapter 13.",
+    "item": {
+      "instanceId": "inst-f4-jelly-bombs",
+      "itemId": "item-jelly-bomb",
+      "quantity": {
+        "known": true,
+        "value": 1
+      },
+      "owner": "carl"
+    },
+    "crafting": {
+      "workstation": "Sapper's Table + Gorgon Marital Aid",
+      "inputs": [
+        "Scored metal casing",
+        "Molded plungers"
+      ],
+      "recipeSource": "Anarchist's Cookbook (Rosetta 9th / Allister 13th)"
+    },
+    "evidence": [
+      {
+        "sourceId": "src-wiki-sappers-table-crafting",
+        "locator": {
+          "book": 3,
+          "chapter": 13
+        },
+        "confidence": "corroborated"
+      },
+      {
+        "sourceId": "src-wiki-anarchists-cookbook-crafting",
+        "locator": {
+          "book": 3,
+          "chapter": 13
+        },
+        "confidence": "corroborated"
+      }
+    ]
+  },
+  {
+    "id": "evt-f4-healing-smoke-curtain-crafted",
+    "type": "ItemCrafted",
+    "position": {
+      "floor": 4,
+      "book": 3
+    },
+    "summary": "Carl crafts a Healing-Potion-Infused Hobgoblin Smoke Curtain on his Level-3 Sapper's Table on Floor 4.",
+    "item": {
+      "instanceId": "inst-f4-healing-smoke-curtain",
+      "itemId": "item-healing-smoke-curtain",
+      "quantity": {
+        "known": true,
+        "value": 1
+      },
+      "owner": "carl"
+    },
+    "crafting": {
+      "workstation": "Sapper's Table (Lvl 3)",
+      "inputs": [
+        "Hobgoblin Smoke Curtain",
+        "Healing Potion"
+      ],
+      "recipeSource": "Anarchist's Cookbook (Sinjin 15th Edition)"
+    },
+    "evidence": [
+      {
+        "sourceId": "src-wiki-sappers-table-crafting",
+        "locator": {
+          "book": 3
+        },
+        "confidence": "corroborated"
+      },
+      {
+        "sourceId": "src-wiki-anarchists-cookbook-crafting",
+        "locator": {
+          "book": 3
+        },
+        "confidence": "corroborated"
+      }
+    ]
+  },
+  {
     "id": "evt-f4-spell-hole-lvl3",
     "type": "SpellGranted",
     "spell": {
@@ -2353,6 +2440,51 @@
         "sourceId": "src-fandom-book3-summaries",
         "locator": {
           "book": 3
+        },
+        "confidence": "corroborated"
+      }
+    ]
+  },
+  {
+    "id": "evt-f4-dwarven-batteries-crafted",
+    "type": "ItemCrafted",
+    "position": {
+      "floor": 4,
+      "book": 3,
+      "chapter": 26
+    },
+    "summary": "Carl charges 12 Dwarven Batteries using 48 full mana potions at Station #75 in Book 3, Chapter 26.",
+    "item": {
+      "instanceId": "inst-f4-dwarven-batteries",
+      "itemId": "item-charged-dwarven-battery",
+      "quantity": {
+        "known": true,
+        "value": 12
+      },
+      "owner": "carl"
+    },
+    "crafting": {
+      "workstation": "Dwarven Battery Fabricator",
+      "inputs": [
+        "12 blank battery blocks",
+        "48 full mana potions"
+      ],
+      "recipeSource": "Anarchist's Cookbook (Azin 17th Edition)"
+    },
+    "evidence": [
+      {
+        "sourceId": "src-wiki-book3-summaries-crafting",
+        "locator": {
+          "book": 3,
+          "chapter": 26
+        },
+        "confidence": "corroborated"
+      },
+      {
+        "sourceId": "src-wiki-anarchists-cookbook-crafting",
+        "locator": {
+          "book": 3,
+          "chapter": 26
         },
         "confidence": "corroborated"
       }

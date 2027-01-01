@@ -1626,6 +1626,117 @@
     ]
   },
   {
+    "id": "evt-f5-guided-missiles-crafted",
+    "type": "ItemCrafted",
+    "position": {
+      "floor": 5,
+      "book": 4
+    },
+    "summary": "Carl crafts 4 Modified Guided Missiles on his Level-4 Sapper's Table using Mordecai's reverse-engineered Dromedarian rockets and Surefires.",
+    "item": {
+      "instanceId": "inst-f5-guided-missiles",
+      "itemId": "item-modified-guided-missile",
+      "quantity": {
+        "known": true,
+        "value": 4
+      },
+      "owner": "carl"
+    },
+    "crafting": {
+      "workstation": "Sapper's Table (Lvl 4)",
+      "inputs": [
+        "Reverse-engineered Dromedarian rocket components",
+        "Surefires"
+      ],
+      "recipeSource": "Mordecai reverse-engineering + Sniper's Box Surefires"
+    },
+    "evidence": [
+      {
+        "sourceId": "src-wiki-sappers-table-crafting",
+        "locator": {
+          "book": 4
+        },
+        "confidence": "corroborated"
+      }
+    ]
+  },
+  {
+    "id": "evt-f5-hobgoblin-disco-ball-crafted",
+    "type": "ItemCrafted",
+    "position": {
+      "floor": 5,
+      "book": 4,
+      "chapter": 18
+    },
+    "summary": "Carl crafts the Hobgoblin Disco Ball by infusing a Hobgoblin Smoke Curtain with a Potion of Invisibility in Book 4, Chapter 18.",
+    "item": {
+      "instanceId": "inst-f5-hobgoblin-disco-ball",
+      "itemId": "item-hobgoblin-disco-ball",
+      "quantity": {
+        "known": true,
+        "value": 1
+      },
+      "owner": "carl"
+    },
+    "crafting": {
+      "workstation": "Sapper's Table (Lvl 4)",
+      "inputs": [
+        "Hobgoblin Smoke Curtain",
+        "Potion of Invisibility"
+      ],
+      "recipeSource": "Sapper's Table infusion"
+    },
+    "evidence": [
+      {
+        "sourceId": "src-wiki-book4-summaries-crafting",
+        "locator": {
+          "book": 4,
+          "chapter": 18
+        },
+        "confidence": "corroborated"
+      },
+      {
+        "sourceId": "src-wiki-sappers-table-crafting",
+        "locator": {
+          "book": 4,
+          "chapter": 18
+        },
+        "confidence": "corroborated"
+      }
+    ]
+  },
+  {
+    "id": "evt-f5-banger-spheres-crafted",
+    "type": "ItemCrafted",
+    "position": {
+      "floor": 5,
+      "book": 4
+    },
+    "summary": "Carl crafts 5 Alarm-Trap \"Banger\" Spheres in under 3 minutes on his Level-4 Sapper's Table.",
+    "item": {
+      "instanceId": "inst-f5-banger-spheres",
+      "itemId": "item-alarm-trap-banger-sphere",
+      "quantity": {
+        "known": true,
+        "value": 5
+      },
+      "owner": "carl"
+    },
+    "crafting": {
+      "workstation": "Sapper's Table (Lvl 4)",
+      "recipeSource": "Sapper's Table trap schematic"
+    },
+    "evidence": [
+      {
+        "sourceId": "src-wiki-sappers-table-crafting",
+        "locator": {
+          "book": 4
+        },
+        "confidence": "corroborated"
+      }
+    ]
+  },
+  {
     "id": "evt-f5-crafting-robot-donut-trap",
     "type": "NarrativeEvent",
     "kind": "other",

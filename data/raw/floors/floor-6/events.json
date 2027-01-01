@@ -645,6 +645,96 @@
     }
   },
   {
+    "id": "evt-f6-nitro-sludge-bomb-crafted",
+    "type": "ItemCrafted",
+    "position": {
+      "floor": 6,
+      "book": 5,
+      "chapter": 9
+    },
+    "summary": "Carl crafts Bomo's Nitro Sludge Bomb on his Level-5 Sapper's Table in Book 5, Chapter 9.",
+    "item": {
+      "instanceId": "inst-f6-nitro-sludge-bomb",
+      "itemId": "item-bomos-nitro-sludge-bomb",
+      "quantity": {
+        "known": true,
+        "value": 1
+      },
+      "owner": "carl"
+    },
+    "crafting": {
+      "workstation": "Sapper's Table (Lvl 5)",
+      "inputs": [
+        "Blocks of Nitro Sludge"
+      ],
+      "recipeSource": "Sapper's Table (Lvl 5) ordnance schematic"
+    },
+    "evidence": [
+      {
+        "sourceId": "src-wiki-book5-summaries-crafting",
+        "locator": {
+          "book": 5,
+          "chapter": 9
+        },
+        "confidence": "corroborated"
+      },
+      {
+        "sourceId": "src-wiki-sappers-table-crafting",
+        "locator": {
+          "book": 5,
+          "chapter": 9
+        },
+        "confidence": "corroborated"
+      }
+    ]
+  },
+  {
+    "id": "evt-f6-daddy-gets-home-crafted",
+    "type": "ItemCrafted",
+    "position": {
+      "floor": 6,
+      "book": 5,
+      "chapter": 9
+    },
+    "summary": "Carl crafts Just Wait Until Your Daddy Gets Home, a wheeled thermobaric Fear bomb, in Book 5, Chapter 9.",
+    "item": {
+      "instanceId": "inst-f6-daddy-gets-home",
+      "itemId": "item-just-wait-until-your-daddy-gets-home",
+      "quantity": {
+        "known": true,
+        "value": 1
+      },
+      "owner": "carl"
+    },
+    "crafting": {
+      "workstation": "Advanced Bomber's Studio / Sapper's Table (Lvl 5)",
+      "inputs": [
+        "Thermobaric charge",
+        "Fear imbuement",
+        "Wheeled chassis"
+      ],
+      "recipeSource": "Advanced Bomber's Studio schematic"
+    },
+    "evidence": [
+      {
+        "sourceId": "src-wiki-book5-summaries-crafting",
+        "locator": {
+          "book": 5,
+          "chapter": 9
+        },
+        "confidence": "corroborated"
+      },
+      {
+        "sourceId": "src-wiki-sappers-table-crafting",
+        "locator": {
+          "book": 5,
+          "chapter": 9
+        },
+        "confidence": "corroborated"
+      }
+    ]
+  },
+  {
     "id": "evt-f6-spell-donut-laundry-day-lvl1",
     "type": "SpellGranted",
     "spell": {
@@ -1780,7 +1870,7 @@
   },
   {
     "id": "evt-f6-charm-animal-potion-acquired",
-    "type": "ItemAcquired",
+    "type": "ItemCrafted",
     "position": {
       "floor": 6,
       "book": 5,
@@ -1804,7 +1894,15 @@
         },
         "confidence": "confirmed"
       }
-    ]
+    ],
+    "crafting": {
+      "workstation": "Alchemy Table (Lvl 5)",
+      "inputs": [
+        "1 liter of Mongo's blood",
+        "Thorn Sap Tips"
+      ],
+      "recipeSource": "Apothecary Silver Benefactor Box recipe (brewed by Mordecai)"
+    }
   },
   {
     "id": "evt-f6-charm-animal-potion-consumed",
