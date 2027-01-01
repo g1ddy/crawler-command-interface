@@ -1,7 +1,7 @@
 import { expect, test } from "@playwright/test";
 
-test.describe("Messages two-pane chat interface", () => {
-  test("navigates grouped channels and chronological transcripts on desktop and mobile", async ({
+test.describe("Messages thread-first shadcn-chat interface", () => {
+  test("navigates grouped channels and renders chat bubbles on desktop and mobile", async ({
     page,
     isMobile,
   }) => {
@@ -16,16 +16,23 @@ test.describe("Messages two-pane chat interface", () => {
     const transcript = page.getByTestId("messages-transcript");
     await expect(transcript).toBeVisible();
 
+    // Thread-first default opens directly on Party Chat (no redundant "Party Chat —" prefix)
+    await expect(transcript.getByRole("heading", { level: 2 })).toContainText(
+      "The Royal Court of Princess Donut",
+    );
+
     if (isMobile) {
       const channelSelect = messagesView.getByLabel("CHANNEL", { exact: true });
       await expect(channelSelect).toBeVisible();
 
       await channelSelect.selectOption("ch-admin-pr-zev");
-      await expect(transcript).toContainText("Admin PR Chat — Zev");
+      await expect(transcript.getByRole("heading", { level: 2 })).toContainText(
+        "Zev (Borant Outreach)",
+      );
       await expect(transcript).toContainText("Borant scrutiny over Katia");
 
       await channelSelect.selectOption("ch-external-brandon");
-      await expect(transcript).toContainText("Brandon");
+      await expect(transcript.getByRole("heading", { level: 2 })).toContainText("Brandon");
       await expect(transcript).toContainText("DECEASED");
 
       const hasOverflow = await page.evaluate(
@@ -35,15 +42,25 @@ test.describe("Messages two-pane chat interface", () => {
     } else {
       const channelRail = messagesView.getByRole("complementary", { name: "Chat channels" });
       await expect(channelRail).toBeVisible();
-      await expect(channelRail.getByRole("heading", { name: "PARTY & MANAGER", exact: true })).toBeVisible();
-      await expect(channelRail.getByRole("heading", { name: "GROUP & QUEST ROOMS", exact: true })).toBeVisible();
-      await expect(channelRail.getByRole("heading", { name: "DIRECT MESSAGES", exact: true })).toBeVisible();
-      await expect(channelRail.getByRole("heading", { name: "ADMIN / PR", exact: true })).toBeVisible();
+      // No redundant "ALL MESSAGES" item in the channel rail
+      await expect(channelRail.getByRole("button", { name: /ALL MESSAGES/i })).toHaveCount(0);
+      await expect(
+        channelRail.getByRole("heading", { name: "PARTY & MANAGER", exact: true }),
+      ).toBeVisible();
+      await expect(
+        channelRail.getByRole("heading", { name: "GROUP & QUEST ROOMS", exact: true }),
+      ).toBeVisible();
+      await expect(
+        channelRail.getByRole("heading", { name: "DIRECT MESSAGES", exact: true }),
+      ).toBeVisible();
+      await expect(
+        channelRail.getByRole("heading", { name: "ADMIN / PR", exact: true }),
+      ).toBeVisible();
 
-      // Switch to Zev Admin PR thread (unified across Floors 2 and 4)
-      await channelRail.getByRole("button", { name: /Admin PR Chat — Zev/i }).click();
+      // Switch to Zev Admin PR thread (clean prefix-free label)
+      await channelRail.getByRole("button", { name: /Zev \(Borant Outreach\)/i }).click();
       await expect(transcript.getByRole("heading", { level: 2 })).toContainText(
-        "Admin PR Chat — Zev",
+        "Zev (Borant Outreach)",
       );
       await expect(transcript).toContainText("Borant scrutiny over Katia");
 
@@ -51,10 +68,16 @@ test.describe("Messages two-pane chat interface", () => {
       await channelRail.getByRole("button", { name: /Brandon/i }).click();
       await expect(transcript.getByRole("heading", { level: 2 })).toContainText("Brandon");
       await expect(transcript).toContainText("DECEASED");
+      await expect(transcript).toContainText("archived final thread");
 
-      // Return to All Messages feed
-      await channelRail.getByRole("button", { name: /ALL MESSAGES/i }).click();
-      await expect(transcript.getByRole("heading", { level: 2 })).toContainText("All Messages");
+      // Top-right category filter narrows rail and auto-selects first matching thread
+      const filterGroup = messagesView.getByRole("group", {
+        name: "Filter messages by channel type",
+      });
+      await filterGroup.getByRole("button", { name: /^ADMIN \/ PR/i }).click();
+      await expect(transcript.getByRole("heading", { level: 2 })).toContainText(
+        "Zev (Borant Outreach)",
+      );
     }
   });
 });

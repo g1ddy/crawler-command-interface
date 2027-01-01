@@ -3,6 +3,13 @@ import { useId, useMemo, useState } from "react";
 import type { ProjectedChatChannel, ProjectedMessageEntry } from "../../../app/domain/types";
 import { FeatureHeader } from "../../shared/ui/FeatureHeader.tsx";
 import {
+  ChatBubble,
+  ChatBubbleAvatar,
+  ChatBubbleMessage,
+  ChatBubbleTimestamp,
+} from "./chat/ChatBubble.tsx";
+import { ChatMessageList } from "./chat/ChatMessageList.tsx";
+import {
   deriveMessagesPresentation,
   type MessageChannelFilter,
 } from "./messages-presentation";
@@ -23,7 +30,7 @@ export function MessagesView({
   onNavigateToSequence,
 }: MessagesViewProps) {
   const [filter, setFilter] = useState<MessageChannelFilter>("all");
-  const [selectedChannelId, setSelectedChannelId] = useState<string>("all");
+  const [selectedChannelId, setSelectedChannelId] = useState<string | null>(null);
   const mobileSelectId = useId();
 
   const presentation = useMemo(
@@ -43,16 +50,11 @@ export function MessagesView({
     active: presentation.effectiveFilter === option.id,
     onSelect: () => {
       setFilter(option.id);
-      setSelectedChannelId("all");
+      setSelectedChannelId(null);
     },
   }));
 
   const activeChannel = presentation.activeChannel;
-  const transcriptHeading = activeChannel
-    ? activeChannel.label
-    : presentation.effectiveFilter === "all"
-      ? "All Messages"
-      : `${presentation.filterOptions.find((f) => f.id === presentation.effectiveFilter)?.label ?? "Filtered"} Feed`;
 
   return (
     <section
@@ -68,7 +70,7 @@ export function MessagesView({
         trailing={<b className={styles.countBadge}>{presentation.badgeLabel}</b>}
       />
 
-      {!presentation.hasChannels ? (
+      {!presentation.hasChannels || !activeChannel ? (
         <div className={styles.emptyShell}>
           <p className={styles.emptyText}>
             No chat channels have unlocked up to sequence #{presentation.sequence}.
@@ -83,12 +85,9 @@ export function MessagesView({
             <select
               id={mobileSelectId}
               className={styles.mobileSelect}
-              value={presentation.effectiveChannelId}
+              value={presentation.effectiveChannelId ?? ""}
               onChange={(event) => setSelectedChannelId(event.target.value)}
             >
-              <option value="all">
-                All Messages ({presentation.totalMessageCount})
-              </option>
               {presentation.threadGroups.map((group) => (
                 <optgroup key={group.key} label={group.label}>
                   {group.channels.map((channel) => (
@@ -109,64 +108,62 @@ export function MessagesView({
               </div>
 
               <div className={styles.railBody}>
-                <button
-                  type="button"
-                  className={styles.channelButton}
-                  data-kind="all"
-                  aria-pressed={presentation.effectiveChannelId === "all"}
-                  onClick={() => setSelectedChannelId("all")}
-                >
-                  <span className={styles.channelGlyph} aria-hidden="true">
-                    ≡
-                  </span>
-                  <span className={styles.channelButtonText}>
-                    <span className={styles.channelName}>ALL MESSAGES</span>
-                    <span className={styles.channelSub}>Unified chronological feed</span>
-                  </span>
-                  <span className={styles.channelCount}>{presentation.totalMessageCount}</span>
-                </button>
-
                 {presentation.threadGroups.map((group) => (
                   <div key={group.key} className={styles.threadGroup}>
                     <h3 className={styles.groupHeading}>{group.label}</h3>
                     <ul className={styles.channelList} role="list">
-                      {group.channels.map((channel) => (
-                        <li key={channel.channelId}>
-                          <button
-                            type="button"
-                            className={`${styles.channelButton} ${
-                              channel.hasActivityAtCurrentSequence ? styles.channelCurrent : ""
-                            }`}
-                            data-kind={channel.kind}
-                            data-deceased={channel.isDeceased ? "true" : undefined}
-                            aria-pressed={presentation.effectiveChannelId === channel.channelId}
-                            onClick={() => setSelectedChannelId(channel.channelId)}
-                          >
-                            <span className={styles.channelGlyph} aria-hidden="true">
-                              {channel.glyph}
-                            </span>
-                            <span className={styles.channelButtonText}>
-                              <span
-                                className={`${styles.channelName} ${
-                                  channel.isDeceased ? styles.deceasedName : ""
-                                }`}
-                              >
-                                {channel.label}
+                      {group.channels.map((channel) => {
+                        const hasMetaTags = Boolean(
+                          channel.subtitleTag ||
+                            channel.isEphemeral ||
+                            channel.isOneWay ||
+                            channel.isDeceased,
+                        );
+                        return (
+                          <li key={channel.channelId}>
+                            <button
+                              type="button"
+                              className={`${styles.channelButton} ${
+                                channel.hasActivityAtCurrentSequence ? styles.channelCurrent : ""
+                              }`}
+                              data-kind={channel.kind}
+                              data-deceased={channel.isDeceased ? "true" : undefined}
+                              aria-pressed={presentation.effectiveChannelId === channel.channelId}
+                              onClick={() => setSelectedChannelId(channel.channelId)}
+                            >
+                              <span className={styles.channelGlyph} aria-hidden="true">
+                                {channel.glyph}
                               </span>
-                              <span className={styles.channelMetaLine}>
-                                <span>{channel.kindLabel}</span>
-                                {channel.isEphemeral && (
-                                  <span className={styles.miniTag}>EPHEMERAL</span>
-                                )}
-                                {channel.isDeceased && (
-                                  <span className={styles.miniTag}>DECEASED</span>
+                              <span className={styles.channelButtonText}>
+                                <span
+                                  className={`${styles.channelName} ${
+                                    channel.isDeceased ? styles.deceasedName : ""
+                                  }`}
+                                >
+                                  {channel.label}
+                                </span>
+                                {hasMetaTags && (
+                                  <span className={styles.channelMetaLine}>
+                                    {channel.subtitleTag && (
+                                      <span className={styles.miniTag}>{channel.subtitleTag}</span>
+                                    )}
+                                    {channel.isOneWay && (
+                                      <span className={styles.miniTag}>ONE-WAY</span>
+                                    )}
+                                    {channel.isEphemeral && (
+                                      <span className={styles.miniTag}>EPHEMERAL</span>
+                                    )}
+                                    {channel.isDeceased && (
+                                      <span className={styles.miniTag}>DECEASED</span>
+                                    )}
+                                  </span>
                                 )}
                               </span>
-                            </span>
-                            <span className={styles.channelCount}>{channel.messageCount}</span>
-                          </button>
-                        </li>
-                      ))}
+                              <span className={styles.channelCount}>{channel.messageCount}</span>
+                            </button>
+                          </li>
+                        );
+                      })}
                     </ul>
                   </div>
                 ))}
@@ -176,147 +173,122 @@ export function MessagesView({
             <div
               className={styles.transcriptPane}
               data-testid="messages-transcript"
-              data-kind={activeChannel?.kind ?? "all"}
-              data-deceased={activeChannel?.isDeceased ? "true" : undefined}
+              data-kind={activeChannel.kind}
+              data-deceased={activeChannel.isDeceased ? "true" : undefined}
             >
               <header className={styles.transcriptHeader}>
                 <div className={styles.transcriptTitleRow}>
                   <h2
                     className={`${styles.transcriptTitle} ${
-                      activeChannel?.isDeceased ? styles.deceasedName : ""
+                      activeChannel.isDeceased ? styles.deceasedName : ""
                     }`}
                   >
-                    {activeChannel && (
-                      <span className={styles.headerGlyph} aria-hidden="true">
-                        {activeChannel.glyph}
-                      </span>
-                    )}
-                    {transcriptHeading}
+                    <span className={styles.headerGlyph} aria-hidden="true">
+                      {activeChannel.glyph}
+                    </span>
+                    {activeChannel.label}
                   </h2>
                   <div className={styles.badgeGroup}>
-                    {activeChannel ? (
-                      <>
-                        <span
-                          className={styles.kindPill}
-                          data-kind={activeChannel.kind}
-                          data-deceased={activeChannel.isDeceased ? "true" : undefined}
-                        >
-                          {activeChannel.kindLabel}
-                        </span>
-                        {activeChannel.isOneWay && (
-                          <span className={styles.semanticBadge}>ONE-WAY</span>
-                        )}
-                        {activeChannel.isEphemeral && (
-                          <span className={styles.semanticBadge}>EPHEMERAL</span>
-                        )}
-                        {activeChannel.isDeceased && (
-                          <span className={styles.semanticBadge}>DECEASED</span>
-                        )}
-                        <button
-                          type="button"
-                          className={styles.sequenceLink}
-                          onClick={() => onNavigateToSequence(activeChannel.unlockedAtSequence)}
-                          aria-label={`Jump to channel unlock at sequence #${activeChannel.unlockedAtSequence}`}
-                        >
-                          UNLOCKED SEQ #{activeChannel.unlockedAtSequence}
-                        </button>
-                      </>
-                    ) : (
-                      <span className={styles.streamHint}>
-                        OLDEST → NEWEST · {presentation.entries.length} SOURCED
-                      </span>
+                    <span
+                      className={styles.kindPill}
+                      data-kind={activeChannel.kind}
+                      data-deceased={activeChannel.isDeceased ? "true" : undefined}
+                    >
+                      {activeChannel.kindLabel}
+                    </span>
+                    {activeChannel.isOneWay && (
+                      <span className={styles.semanticBadge}>ONE-WAY</span>
                     )}
+                    {activeChannel.isEphemeral && (
+                      <span className={styles.semanticBadge}>EPHEMERAL</span>
+                    )}
+                    {activeChannel.isDeceased && (
+                      <span className={styles.semanticBadge}>DECEASED</span>
+                    )}
+                    <button
+                      type="button"
+                      className={styles.sequenceLink}
+                      onClick={() => onNavigateToSequence(activeChannel.unlockedAtSequence)}
+                      aria-label={`Jump to channel unlock at sequence #${activeChannel.unlockedAtSequence}`}
+                    >
+                      UNLOCKED SEQ #{activeChannel.unlockedAtSequence}
+                    </button>
                   </div>
                 </div>
 
-                {activeChannel ? (
-                  <>
-                    <p className={styles.participants}>{activeChannel.participantsLabel}</p>
-                    {activeChannel.note && <p className={styles.noteText}>{activeChannel.note}</p>}
-                  </>
-                ) : (
-                  <p className={styles.participants}>
-                    Select any thread in the channel rail to inspect its dedicated transcript and
-                    participants.
-                  </p>
-                )}
+                <p className={styles.participants}>{activeChannel.participantsLabel}</p>
+                {activeChannel.note && <p className={styles.noteText}>{activeChannel.note}</p>}
               </header>
 
               {!presentation.hasEntries ? (
                 <div className={styles.emptyTranscript}>
                   <p className={styles.emptyText}>
-                    {activeChannel
-                      ? `Channel unlocked at SEQ #${activeChannel.unlockedAtSequence}, with no sourced messages recorded up to SEQ #${presentation.sequence}.`
-                      : `No sourced messages recorded for this filter up to sequence #${presentation.sequence}.`}
+                    Channel unlocked at SEQ #{activeChannel.unlockedAtSequence}, with no sourced
+                    messages recorded up to SEQ #{presentation.sequence}.
                   </p>
                 </div>
               ) : (
-                <ol
-                  className={styles.messageList}
-                  role="list"
-                  aria-label={`${transcriptHeading} chronological transcript`}
-                >
+                <ChatMessageList ariaLabel={`${activeChannel.label} chronological transcript`}>
                   {presentation.entries.map((entry) => (
-                    <li
+                    <ChatBubble
                       key={entry.messageId}
-                      className={`${styles.messageCard} ${
-                        entry.isAuthoredAtCurrentSequence ? styles.currentDelivery : ""
-                      }`}
+                      variant={entry.bubbleVariant}
+                      isCurrent={entry.isAuthoredAtCurrentSequence}
                       data-kind={entry.channelKind}
                       data-deceased={entry.isDeceased ? "true" : undefined}
-                      data-self={entry.isFromCarl ? "true" : undefined}
                     >
-                      <div className={styles.cardMetaRow}>
-                        <div className={styles.senderGroup}>
+                      <ChatBubbleAvatar
+                        fallback={entry.senderInitials}
+                        isDeceased={entry.isDeceased}
+                      />
+                      <ChatBubbleMessage variant={entry.bubbleVariant}>
+                        <div className={styles.bubbleHeader}>
                           <span
-                            className={styles.kindPill}
-                            data-kind={entry.channelKind}
-                            data-deceased={entry.isDeceased ? "true" : undefined}
-                          >
-                            <span aria-hidden="true">{entry.channelGlyph}</span>{" "}
-                            {activeChannel ? entry.channelKindLabel : entry.channelLabel}
-                          </span>
-                          <span
-                            className={`${styles.routeLabel} ${
+                            className={`${styles.senderName} ${
                               entry.isDeceased ? styles.deceasedName : ""
                             }`}
                           >
-                            {entry.routeLabel}
+                            {entry.sender}
                           </span>
+                          <div className={styles.badgeGroup}>
+                            {entry.isOneWay && (
+                              <span className={styles.semanticBadge}>ONE-WAY</span>
+                            )}
+                            {entry.isEphemeral && (
+                              <span className={styles.semanticBadge}>EPHEMERAL</span>
+                            )}
+                            {entry.isDeceased && (
+                              <span className={styles.semanticBadge}>DECEASED</span>
+                            )}
+                            <ChatBubbleTimestamp
+                              sequence={entry.sequence}
+                              onJump={onNavigateToSequence}
+                            />
+                          </div>
                         </div>
-                        <div className={styles.badgeGroup}>
-                          {entry.isOneWay && <span className={styles.semanticBadge}>ONE-WAY</span>}
-                          {entry.isEphemeral && (
-                            <span className={styles.semanticBadge}>EPHEMERAL</span>
-                          )}
-                          {entry.isDeceased && (
-                            <span className={styles.semanticBadge}>DECEASED</span>
-                          )}
-                          <button
-                            type="button"
-                            className={styles.sequenceLink}
-                            onClick={() => onNavigateToSequence(entry.sequence)}
-                            aria-label={`Jump to sequence #${entry.sequence}`}
-                          >
-                            SEQ #{entry.sequence}
-                          </button>
-                        </div>
-                      </div>
 
-                      <p className={styles.summaryText}>{entry.summary}</p>
-                      {entry.verbatimTextKnown && entry.verbatimText ? (
-                        <blockquote className={styles.verbatimQuote}>
-                          {entry.verbatimText}
-                        </blockquote>
-                      ) : (
-                        <p className={styles.provenanceNote}>
-                          Verbatim text unrecorded in source
-                        </p>
-                      )}
-                    </li>
+                        {entry.verbatimTextKnown && entry.verbatimText ? (
+                          <blockquote className={styles.verbatimQuote}>
+                            {entry.verbatimText}
+                          </blockquote>
+                        ) : (
+                          <>
+                            <p className={styles.summaryText}>{entry.summary}</p>
+                            <p className={styles.provenanceNote}>
+                              Summary only · verbatim text unrecorded
+                            </p>
+                          </>
+                        )}
+                      </ChatBubbleMessage>
+                    </ChatBubble>
                   ))}
-                </ol>
+                </ChatMessageList>
               )}
+
+              <footer className={styles.composerBar} aria-label="Chat channel status">
+                <span className={styles.composerDot} aria-hidden="true" />
+                <span className={styles.composerStatus}>{activeChannel.composerStatusText}</span>
+              </footer>
             </div>
           </div>
         </>
