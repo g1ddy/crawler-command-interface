@@ -876,6 +876,35 @@
     ]
   },
   {
+    "id": "evt-f4-sappers-table-placed",
+    "type": "NarrativeEvent",
+    "kind": "choice-made",
+    "position": {
+      "floor": 4,
+      "book": 3,
+      "chapter": 4
+    },
+    "summary": "Carl places his Sapper's Table and Engineer's Table in the Royal Palace Enhanced Crafting Studio in Book 3, Chapter 4, unlocking the Demolitions Workshop tab.",
+    "evidence": [
+      {
+        "sourceId": "src-wiki-sappers-table-crafting",
+        "locator": {
+          "book": 3,
+          "chapter": 4
+        },
+        "confidence": "corroborated"
+      },
+      {
+        "sourceId": "src-wiki-book3-summaries-crafting",
+        "locator": {
+          "book": 3,
+          "chapter": 4
+        },
+        "confidence": "corroborated"
+      }
+    ]
+  },
+  {
     "id": "evt-f4-f4-ach-006",
     "type": "AchievementUnlocked",
     "achievementId": "achievement-f4-martha-stewart",

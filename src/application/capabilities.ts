@@ -8,6 +8,7 @@ import type {
 export type CanonCapability =
   | "crawler"
   | "inventory"
+  | "workshop"
   | "skills"
   | "magic"
   | "quests"
@@ -34,6 +35,19 @@ export interface CapabilityUnlockBoundary {
   summary?: string;
 }
 
+export function isWorkshopUnlockEvent(
+  event: Pick<CrawlerEvent, "id" | "type"> & { crafting?: { workstation?: string } },
+): boolean {
+  if (event.id === "evt-f4-sappers-table-placed") return true;
+  if (event.type === "ItemCrafted") {
+    const workstation = event.crafting?.workstation?.trim();
+    if (workstation && !/^field-crafted$/i.test(workstation)) {
+      return true;
+    }
+  }
+  return false;
+}
+
 export function evaluateCanonCapabilities(
   input: CapabilityEvaluationInput,
 ): CanonCapabilities {
@@ -41,6 +55,9 @@ export function evaluateCanonCapabilities(
   return {
     crawler: true,
     inventory: true,
+    workshop: events.some(
+      (event) => event.sequence <= sequence && isWorkshopUnlockEvent(event),
+    ),
     skills: true,
     magic: state.spells.length > 0,
     quests: state.quests.length > 0,
@@ -118,6 +135,8 @@ export function findCapabilityUnlockBoundary(
 
   const matcher: ((event: CrawlerTimelineDocument["events"][number]) => boolean) | null = (() => {
     switch (capability) {
+      case "workshop":
+        return (event) => isWorkshopUnlockEvent(event as Pick<CrawlerEvent, "id" | "type"> & { crafting?: { workstation?: string } });
       case "magic":
         return (event) => event.type === "SpellGranted";
       case "quests":

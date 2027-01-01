@@ -2911,6 +2911,26 @@
       "order": 49
     },
     {
+      "id": "evt-f5-crafting-sappers-table-lvl4",
+      "type": "NarrativeEvent",
+      "kind": "rule-changed",
+      "position": {
+        "floor": 5,
+        "book": 4
+      },
+      "summary": "Carl's Sapper's Table auto-upgrades to Level 4 on Floor 5, expanding guided-ordnance, infusion, and trap crafting options.",
+      "evidence": [
+        {
+          "sourceId": "src-wiki-sappers-table-crafting",
+          "locator": {
+            "book": 4
+          },
+          "confidence": "corroborated"
+        }
+      ],
+      "order": 50
+    },
+    {
       "id": "evt-f5-guided-missiles-crafted",
       "type": "ItemCrafted",
       "position": {
@@ -2944,7 +2964,7 @@
           "confidence": "corroborated"
         }
       ],
-      "order": 50
+      "order": 51
     },
     {
       "id": "evt-f5-hobgoblin-disco-ball-crafted",
@@ -2990,7 +3010,7 @@
           "confidence": "corroborated"
         }
       ],
-      "order": 51
+      "order": 52
     },
     {
       "id": "evt-f5-banger-spheres-crafted",
@@ -3022,7 +3042,7 @@
           "confidence": "corroborated"
         }
       ],
-      "order": 52
+      "order": 53
     },
     {
       "id": "evt-f5-crafting-robot-donut-trap",
@@ -3060,7 +3080,7 @@
           }
         }
       ],
-      "order": 53
+      "order": 54
     },
     {
       "id": "evt-f5-broadcast-veriluxx-infomercial",
@@ -3082,7 +3102,7 @@
           }
         }
       ],
-      "order": 54
+      "order": 55
     },
     {
       "id": "evt-f5-note-cookbook-loita-dedication",
@@ -3104,7 +3124,7 @@
           }
         }
       ],
-      "order": 55
+      "order": 56
     },
     {
       "id": "evt-f5-off-dungeon-gap",
@@ -3126,7 +3146,7 @@
           }
         }
       ],
-      "order": 56
+      "order": 57
     },
     {
       "id": "evt-f5-samantha-recovered",
@@ -3161,7 +3181,7 @@
         "severity": "info",
         "title": "Carl recovers the crystallized Lika doll head in Ghazi's castle in Book 4, Chapter 21."
       },
-      "order": 57
+      "order": 58
     },
     {
       "id": "evt-f5-f5-qst-004",
@@ -3199,7 +3219,7 @@
         "severity": "info",
         "title": "Quest Updated: Bubble 543 Quadrant Conquest"
       },
-      "order": 58
+      "order": 59
     },
     {
       "id": "evt-f5-f5-ach-007",
@@ -3233,7 +3253,7 @@
         "severity": "success",
         "title": "Achievement Unlocked: Milquetoast"
       },
-      "order": 59
+      "order": 60
     },
     {
       "id": "evt-f5-f5-ach-008",
@@ -3267,7 +3287,7 @@
         "severity": "success",
         "title": "Achievement Unlocked: I was in the Pool!"
       },
-      "order": 60
+      "order": 61
     },
     {
       "id": "evt-f5-spine-003",
@@ -3296,7 +3316,7 @@
           }
         }
       ],
-      "order": 61
+      "order": 62
     },
     {
       "id": "evt-f5-samantha-awakened",
@@ -3332,7 +3352,7 @@
         "severity": "info",
         "title": "The Lika doll head awakens as the Withering Spirit of Psamathe and is renamed Samantha in Book 4, Chapter 24."
       },
-      "order": 62
+      "order": 63
     },
     {
       "id": "evt-f5-katia-hanzo-spell",
@@ -3362,7 +3382,7 @@
           }
         }
       ],
-      "order": 63
+      "order": 64
     },
     {
       "id": "evt-f5-f5-qst-013",
@@ -3402,7 +3422,7 @@
         "title": "Quest Completed: The Gate of the Feral Gods"
       },
       "causationId": "evt-f5-f5-qst-012",
-      "order": 64
+      "order": 65
     },
     {
       "id": "evt-f5-f5-ach-009",
@@ -3437,7 +3457,7 @@
         "severity": "warning",
         "title": "Achievement Unlocked: Who Let the Gods Out?"
       },
-      "order": 65
+      "order": 66
     },
     {
       "id": "evt-f5-samantha-hired-trainer",
@@ -3466,7 +3486,7 @@
           }
         }
       ],
-      "order": 66
+      "order": 67
     },
     {
       "id": "evt-f5-f5-ach-011",
@@ -3501,7 +3521,7 @@
         "severity": "success",
         "title": "Achievement Unlocked: Fight the Power! (x7)"
       },
-      "order": 67
+      "order": 68
     },
     {
       "id": "evt-f5-msg-elle-emberus-alert",
@@ -3535,7 +3555,7 @@
           }
         }
       ],
-      "order": 68
+      "order": 69
     },
     {
       "id": "evt-f5-f5-ach-010",
@@ -3569,7 +3589,7 @@
         "severity": "success",
         "title": "Achievement Unlocked: Rock Bottom"
       },
-      "order": 69
+      "order": 70
     },
     {
       "id": "evt-f5-f5-ach-012",
@@ -3603,7 +3623,7 @@
         "severity": "success",
         "title": "Achievement Unlocked: Janet Jackson's Nipple"
       },
-      "order": 70
+      "order": 71
     },
     {
       "id": "evt-f5-f5-ach-013",
@@ -3637,7 +3657,7 @@
         "severity": "success",
         "title": "Achievement Unlocked: Soft Vore"
       },
-      "order": 71
+      "order": 72
     },
     {
       "id": "evt-f5-f5-ach-014",
@@ -3671,7 +3691,7 @@
         "severity": "info",
         "title": "Achievement Unlocked: Flex in the City"
       },
-      "order": 72
+      "order": 73
     },
     {
       "id": "evt-f5-ring-water-breathing-acquired",
@@ -3700,7 +3720,7 @@
           "confidence": "confirmed"
         }
       ],
-      "order": 73
+      "order": 74
     },
     {
       "id": "evt-f5-kerchief-disorder-acquired",
@@ -3729,7 +3749,7 @@
           "confidence": "confirmed"
         }
       ],
-      "order": 74
+      "order": 75
     },
     {
       "id": "evt-f5-kerchief-disorder-equipped",
@@ -3753,7 +3773,7 @@
           "confidence": "confirmed"
         }
       ],
-      "order": 75
+      "order": 76
     },
     {
       "id": "evt-f5-f5-qst-014",
@@ -3785,7 +3805,7 @@
         "severity": "warning",
         "title": "Quest Started: Where the Red God Glows"
       },
-      "order": 76
+      "order": 77
     },
     {
       "id": "evt-f5-f5-qst-005",
@@ -3816,7 +3836,7 @@
         "severity": "success",
         "title": "Quest Completed: Bubble 543 Quadrant Conquest"
       },
-      "order": 77
+      "order": 78
     },
     {
       "id": "evt-f5-f5-qst-015",
@@ -3848,7 +3868,7 @@
         "severity": "success",
         "title": "Quest Completed: Where the Red God Glows"
       },
-      "order": 78
+      "order": 79
     },
     {
       "id": "evt-f5-f5-qst-016",
@@ -3880,7 +3900,7 @@
         "severity": "warning",
         "title": "Quest Started: The Dumber of the Flunkies"
       },
-      "order": 79
+      "order": 80
     },
     {
       "id": "evt-f5-f5-qst-018",
@@ -3912,7 +3932,7 @@
         "severity": "warning",
         "title": "Quest Started: Get Orthrus"
       },
-      "order": 80
+      "order": 81
     },
     {
       "id": "evt-f5-skill-carl-emberus-worship",
@@ -3962,7 +3982,7 @@
           }
         }
       ],
-      "order": 81
+      "order": 82
     },
     {
       "id": "evt-f5-f5-qst-017",
@@ -4002,7 +4022,7 @@
         "severity": "success",
         "title": "Quest Completed: The Dumber of the Flunkies"
       },
-      "order": 82
+      "order": 83
     },
     {
       "id": "evt-f5-f5-qst-019",
@@ -4034,7 +4054,7 @@
         "severity": "warning",
         "title": "Quest Failed: Get Orthrus"
       },
-      "order": 83
+      "order": 84
     },
     {
       "id": "evt-f5-f5-ach-015",
@@ -4068,7 +4088,7 @@
         "severity": "info",
         "title": "Achievement Unlocked: Man of God"
       },
-      "order": 84
+      "order": 85
     },
     {
       "id": "evt-f5-f5-ach-016",
@@ -4102,7 +4122,7 @@
         "severity": "success",
         "title": "Achievement Unlocked: Disarming Personality"
       },
-      "order": 85
+      "order": 86
     },
     {
       "id": "evt-f5-silver-ring-str-acquired",
@@ -4131,7 +4151,7 @@
           "confidence": "confirmed"
         }
       ],
-      "order": 86
+      "order": 87
     },
     {
       "id": "evt-f5-silver-ring-str-equipped",
@@ -4155,7 +4175,7 @@
           "confidence": "confirmed"
         }
       ],
-      "order": 87
+      "order": 88
     },
     {
       "id": "evt-f5-rockards-ring-acquired",
@@ -4184,7 +4204,7 @@
           "confidence": "confirmed"
         }
       ],
-      "order": 88
+      "order": 89
     },
     {
       "id": "evt-f5-rockards-ring-equipped",
@@ -4208,7 +4228,7 @@
           "confidence": "confirmed"
         }
       ],
-      "order": 89
+      "order": 90
     },
     {
       "id": "evt-f5-spine-004",
@@ -4243,7 +4263,7 @@
           }
         }
       ],
-      "order": 90
+      "order": 91
     },
     {
       "id": "evt-f5-f5-qst-020",
@@ -4283,7 +4303,7 @@
         "severity": "warning",
         "title": "Quest Started: Find Out Who Killed My Son"
       },
-      "order": 91
+      "order": 92
     },
     {
       "id": "evt-f5-f5-qst-021",
@@ -4323,7 +4343,7 @@
         "severity": "warning",
         "title": "Quest Started: Kill Hellik"
       },
-      "order": 92
+      "order": 93
     },
     {
       "id": "evt-f5-f5-ttl-001",
@@ -4358,7 +4378,7 @@
         "severity": "info",
         "title": "Adherent of Emberus"
       },
-      "order": 93
+      "order": 94
     },
     {
       "id": "evt-f5-final-crystal",
@@ -4379,7 +4399,7 @@
           }
         }
       ],
-      "order": 94
+      "order": 95
     },
     {
       "id": "evt-f5-oipan-emergency-box-acquired",
@@ -4408,7 +4428,7 @@
           "confidence": "corroborated"
         }
       ],
-      "order": 95
+      "order": 96
     },
     {
       "id": "evt-f5-xistera-extension-acquired",
@@ -4438,7 +4458,7 @@
           "confidence": "corroborated"
         }
       ],
-      "order": 96
+      "order": 97
     },
     {
       "id": "evt-f5-xistera-extension-equipped",
@@ -4462,7 +4482,7 @@
           "confidence": "corroborated"
         }
       ],
-      "order": 97
+      "order": 98
     },
     {
       "id": "evt-f5-samantha-launched-slit",
@@ -4492,7 +4512,7 @@
           }
         }
       ],
-      "order": 98
+      "order": 99
     },
     {
       "id": "evt-f5-carl-level-47",
@@ -4515,7 +4535,7 @@
         }
       ],
       "previousLevel": 44,
-      "order": 99
+      "order": 100
     },
     {
       "id": "evt-f5-leaderboard-final",
@@ -4602,7 +4622,7 @@
           }
         }
       ],
-      "order": 100
+      "order": 101
     },
     {
       "id": "evt-f5-descended",
@@ -4631,7 +4651,7 @@
           }
         }
       ],
-      "order": 101
+      "order": 102
     }
   ]
 }

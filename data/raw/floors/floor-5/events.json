@@ -1626,6 +1626,25 @@
     ]
   },
   {
+    "id": "evt-f5-crafting-sappers-table-lvl4",
+    "type": "NarrativeEvent",
+    "kind": "rule-changed",
+    "position": {
+      "floor": 5,
+      "book": 4
+    },
+    "summary": "Carl's Sapper's Table auto-upgrades to Level 4 on Floor 5, expanding guided-ordnance, infusion, and trap crafting options.",
+    "evidence": [
+      {
+        "sourceId": "src-wiki-sappers-table-crafting",
+        "locator": {
+          "book": 4
+        },
+        "confidence": "corroborated"
+      }
+    ]
+  },
+  {
     "id": "evt-f5-guided-missiles-crafted",
     "type": "ItemCrafted",
     "position": {

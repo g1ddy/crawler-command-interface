@@ -1,0 +1,172 @@
+.wrapper {
+  display: grid;
+  gap: var(--hud-space-md);
+  align-content: start;
+  container: workshop / inline-size;
+}
+
+.stationGrid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 16rem), 1fr));
+  gap: var(--hud-space-sm);
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.stationCard,
+.toolCard,
+.recipeCard {
+  display: grid;
+  gap: var(--hud-space-xs);
+  padding: var(--hud-space-sm);
+  border-radius: var(--hud-radius-xs);
+  background: var(--hud-panel-sunken-bg);
+  border: 1px solid var(--hud-border-subtle);
+  align-content: start;
+}
+
+.cardHeader {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: safe center;
+  justify-content: space-between;
+  gap: var(--hud-space-xs);
+}
+
+.cardTitle {
+  margin: 0;
+  color: var(--hud-text-primary);
+  font-size: var(--text-sm);
+  font-weight: 700;
+  min-inline-size: 0;
+}
+
+.levelBadge {
+  font-family: var(--hud-font-mono);
+  font-size: var(--text-xs);
+  font-weight: 700;
+  letter-spacing: 0.05em;
+  color: var(--hud-text-author);
+  background: var(--color-accent-surface);
+  border: 1px solid var(--color-accent-border);
+  border-radius: var(--hud-radius-xs);
+  padding: 0.15rem 0.45rem;
+}
+
+.description {
+  margin: 0;
+  color: var(--hud-text-secondary);
+  font-size: var(--text-xs);
+  line-height: 1.5;
+}
+
+.metaRow {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: safe center;
+  justify-content: space-between;
+  gap: var(--hud-space-xs);
+  padding-block-start: var(--hud-space-2xs, 0.25rem);
+}
+
+.floorTag {
+  font-family: var(--hud-font-mono);
+  font-size: var(--text-xs);
+  color: var(--hud-text-muted);
+}
+
+.seqButton {
+  min-block-size: var(--hud-touch-target-min);
+  padding: 0.25rem 0.65rem;
+  border-radius: var(--hud-radius-xs);
+  border: 1px solid var(--hud-border-subtle);
+  background: var(--hud-panel-raised-bg);
+  color: var(--hud-text-secondary);
+  font-family: var(--hud-font-mono);
+  font-size: var(--text-xs);
+  font-weight: 700;
+  letter-spacing: 0.05em;
+  cursor: pointer;
+}
+
+.seqButton:hover {
+  border-color: var(--hud-text-author);
+  color: var(--hud-text-primary);
+}
+
+.seqButton:focus-visible,
+.filterChip:focus-visible {
+  outline: var(--hud-focus-ring);
+  outline-offset: 2px;
+}
+
+.filterRow {
+  display: flex;
+  flex-wrap: wrap;
+  flex-wrap: balance;
+  gap: var(--hud-space-xs);
+  margin-block-end: var(--hud-space-sm);
+}
+
+.filterChip {
+  min-block-size: var(--hud-touch-target-min);
+  padding: var(--hud-space-xs) var(--hud-space-sm);
+  border-radius: var(--hud-radius-xs);
+  border: 1px solid var(--hud-border-subtle);
+  background: var(--hud-panel-sunken-bg);
+  color: var(--hud-text-secondary);
+  font-family: var(--hud-font-mono);
+  font-size: var(--text-xs);
+  font-weight: 700;
+  letter-spacing: 0.05em;
+  text-transform: uppercase;
+  cursor: pointer;
+}
+
+.filterChip[aria-pressed="true"] {
+  background: var(--color-accent-surface);
+  border-color: var(--color-accent-border);
+  color: var(--hud-text-author);
+}
+
+.recipeList {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 20rem), 1fr));
+  gap: var(--hud-space-sm);
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.recipeDetails {
+  display: grid;
+  gap: 0.35rem;
+  margin: 0;
+  font-size: var(--text-xs);
+}
+
+.recipeDetails div {
+  display: grid;
+  gap: 0.1rem;
+}
+
+.recipeDetails dt {
+  font-family: var(--hud-font-mono);
+  font-size: 0.7rem;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  color: var(--hud-text-muted);
+}
+
+.recipeDetails dd {
+  margin: 0;
+  color: var(--hud-text-primary);
+  line-height: 1.4;
+}
+
+.emptyNotice {
+  margin: 0;
+  color: var(--hud-text-muted);
+  font-size: var(--text-sm);
+}
