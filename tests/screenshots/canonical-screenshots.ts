@@ -10,6 +10,7 @@ export const MOBILE_VIEWPORT = Object.freeze({ width: 390, height: 844 });
 export const SCREENSHOTS = {
   crawler: "screenshot-crawler.png",
   inventory: "screenshot-inventory.png",
+  equipment: "screenshot-equipment.png",
   awards: "screenshot-awards.png",
   skills: "screenshot-skills.png",
   magic: "screenshot-magic.png",

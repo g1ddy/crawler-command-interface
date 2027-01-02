@@ -4,6 +4,8 @@ import type {
   CrawlerEvent,
   EquippedSlotMap,
   InventoryItem,
+  Party,
+  Pet,
   ProjectedEquipmentObservation,
   ProjectedItemObservation,
   ProjectedObservationValue,
@@ -30,6 +32,9 @@ export function InventoryView({
   equippedSlots,
   observations,
   awards,
+  events,
+  pets,
+  party,
   selectedSequence,
   isLive = true,
   crawler,
@@ -38,6 +43,7 @@ export function InventoryView({
   setFilter,
   slot,
   setSlot,
+  onNavigateToSequence,
   actions,
   onInspectObservation,
 }: {
@@ -49,6 +55,8 @@ export function InventoryView({
   };
   awards: AwardHistoryEntry[];
   events?: CrawlerEvent[];
+  pets?: Pet[];
+  party?: Party;
   selectedSequence?: number;
   isLive?: boolean;
   crawler: { attributes?: Partial<Record<AttributeName, number>>; level?: number | null; class?: string; race?: string };
@@ -149,8 +157,13 @@ export function InventoryView({
             />
             <div className={styles.rightCol}>
               <EquippedGearSummary
+                slots={equipmentPresentation.paperDollSlots}
                 equippedSummary={inventoryPresentation.equippedSummary}
                 setFilter={setFilter}
+                setSlot={(nextSlot) => {
+                  setSlot(nextSlot);
+                  setSelectedCandidateId(null);
+                }}
               />
 
               {selectedItem && (
@@ -170,6 +183,13 @@ export function InventoryView({
         ) : (
           <EquipmentView
             presentation={equipmentPresentation}
+            inventory={inventory}
+            equippedSlots={equippedSlots}
+            crawler={crawler}
+            isLive={isLive}
+            pets={pets}
+            party={party}
+            events={events}
             selectedSequence={selectedSequence}
             slot={slot}
             setSlot={setSlot}
@@ -177,6 +197,7 @@ export function InventoryView({
             actions={actions}
             onOpenProvenance={(item) => setProvenanceItem(item)}
             onInspectObservation={onInspectObservation}
+            onNavigateToSequence={onNavigateToSequence}
           />
         )}
       </div>

@@ -1,9 +1,87 @@
-import type { CrawlerEvent, Party, Pet, TimelineEvent } from "../../../app/domain/types.ts";
+import type { CrawlerEvent, Party, Pet, PetEquippedItem, TimelineEvent } from "../../../app/domain/types.ts";
 import type {
   PresentationChange,
   PresentationMotionIntent,
   PresentationSemantics,
 } from "../../presentation/semantic/public.ts";
+import type {
+  PaperDollAnatomy,
+  PaperDollSlotNode,
+} from "../../shared/ui/paper-doll-types.ts";
+
+export interface RaptorSlotDefinition {
+  id: "FANGS" | "NECK" | "BACK" | "CLAWS";
+  codeLabel: string;
+  partLabel: string;
+  side: "left" | "right";
+  anchor: { x: number; y: number };
+}
+
+export const RAPTOR_SLOTS: readonly RaptorSlotDefinition[] = [
+  { id: "FANGS", codeLabel: "FANGS", partLabel: "Jaws / Teeth", side: "left", anchor: { x: 42, y: 74 } },
+  { id: "NECK", codeLabel: "NECK", partLabel: "Collar / Neck", side: "left", anchor: { x: 74, y: 102 } },
+  { id: "BACK", codeLabel: "BACK", partLabel: "Saddle / Back", side: "right", anchor: { x: 124, y: 114 } },
+  { id: "CLAWS", codeLabel: "CLAWS", partLabel: "Hindlegs / Talons", side: "right", anchor: { x: 118, y: 218 } },
+];
+
+export function resolveRaptorSlotId(rawSlot?: string): RaptorSlotDefinition["id"] | null {
+  const normalized = rawSlot?.trim().toLowerCase() ?? "";
+  if (normalized === "fangs" || normalized === "teeth" || normalized === "mouth" || normalized === "jaw") {
+    return "FANGS";
+  }
+  if (normalized === "neck" || normalized === "collar") {
+    return "NECK";
+  }
+  if (normalized === "back" || normalized === "saddle") {
+    return "BACK";
+  }
+  if (normalized === "claws" || normalized === "feet" || normalized === "talons") {
+    return "CLAWS";
+  }
+  return null;
+}
+
+export function buildRaptorPaperDollSlots(
+  equippedItems: readonly PetEquippedItem[],
+): {
+  slots: PaperDollSlotNode[];
+  itemsBySlot: Record<RaptorSlotDefinition["id"], PetEquippedItem[]>;
+} {
+  const itemsBySlot: Record<RaptorSlotDefinition["id"], PetEquippedItem[]> = {
+    FANGS: [],
+    NECK: [],
+    BACK: [],
+    CLAWS: [],
+  };
+
+  for (const gear of equippedItems) {
+    const slotId = resolveRaptorSlotId(gear.slot);
+    if (slotId) {
+      itemsBySlot[slotId].push(gear);
+    }
+  }
+
+  for (const key of Object.keys(itemsBySlot) as RaptorSlotDefinition["id"][]) {
+    itemsBySlot[key].sort((a, b) => (a.equippedAtSequence ?? 0) - (b.equippedAtSequence ?? 0));
+  }
+
+  const slots: PaperDollSlotNode[] = RAPTOR_SLOTS.map((def) => {
+    const entries = itemsBySlot[def.id];
+    const latest = entries.length > 0 ? entries[entries.length - 1] : undefined;
+    return {
+      id: def.id,
+      codeLabel: def.codeLabel,
+      partLabel: def.partLabel,
+      itemName: latest?.name,
+      extraCount: entries.length > 1 ? entries.length - 1 : undefined,
+      isOccupied: entries.length > 0,
+      side: def.side,
+      anchor: def.anchor,
+    };
+  });
+
+  return { slots, itemsBySlot };
+}
 
 const KNOWN_CRAWLER_NAMES: Record<string, string> = {
   "crawler-carl": "Carl",
@@ -55,7 +133,9 @@ export interface DerivedPetItem {
   deployment?: string;
   formattedDeployment?: string;
   conditionStatus?: string;
-  equippedItems: Array<{ instanceId?: string; name: string; slot?: string }>;
+  equippedItems: Array<{ instanceId?: string; name: string; slot?: string; equippedAtSequence?: number }>;
+  paperDollAnatomy?: PaperDollAnatomy;
+  paperDollSlots?: PaperDollSlotNode[];
 }
 
 export interface DerivedPetPresentation {
@@ -159,6 +239,11 @@ export function derivePetPresentation({
     const classification = pet.classification ?? "unknown";
     const classificationValueFormatted = typeof pet.classification === "string" && pet.classification.trim() ? formatHumanSlug(pet.classification) : "Unknown";
 
+    const equippedItems = pet.equippedItems ? [...pet.equippedItems] : [];
+    const isRaptor = (pet.species ?? "").toLowerCase().includes("mongoliensis") || pet.petId === "pet-mongo";
+    const paperDollAnatomy: PaperDollAnatomy | undefined = isRaptor ? "raptor" : undefined;
+    const paperDollSlots = isRaptor ? buildRaptorPaperDollSlots(equippedItems).slots : undefined;
+
     return {
       petId: pet.petId,
       panelTitle,
@@ -184,7 +269,9 @@ export function derivePetPresentation({
       deployment: pet.deployment,
       formattedDeployment: typeof pet.deployment === "string" && pet.deployment.trim() ? formatHumanSlug(pet.deployment) : undefined,
       conditionStatus: pet.condition?.status,
-      equippedItems: pet.equippedItems ? [...pet.equippedItems] : [],
+      equippedItems,
+      paperDollAnatomy,
+      paperDollSlots,
     };
   });
 

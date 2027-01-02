@@ -114,6 +114,8 @@ export function ActiveFeatureView({ view, state, observations, projectedNotifica
         }}
         awards={awards}
         events={events}
+        pets={state.pets}
+        party={state.party}
         selectedSequence={sequence}
         isLive={isLive}
         crawler={state.crawler}

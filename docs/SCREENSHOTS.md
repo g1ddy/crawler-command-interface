@@ -25,6 +25,10 @@ Root navigation and feature availability are strictly capability-driven based on
 ### Inventory
 ![Inventory view](images/screenshot-inventory.png)
 
+### Equipment & Loadouts
+Multi-anatomy tactical paper-doll view (humanoid, velociraptor, and feline) with orthogonal leader lines, 1-click quick swaps, and saved/built-in loadout presets.
+![Equipment paper-doll and loadouts view](images/screenshot-equipment.png)
+
 ### Awards / Boxes
 Awards and Boxes appear only after an explicit, source-backed award-to-inventory transition. The ledger preserves award history after a box is opened without claiming that it remains in inventory.
 ![Awards and Boxes view](images/screenshot-awards.png)

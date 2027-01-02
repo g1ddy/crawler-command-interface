@@ -8,6 +8,10 @@ export interface CrawlerActions { allocateAttribute(attribute: AttributeName): A
 export interface InventoryActions {
   equipItem(instanceId: string, requestedSlot?: EquipmentSlot): ActionResult;
   unequipItem(instanceId: string): ActionResult;
+  applyLoadout?(
+    slots: Partial<Record<EquipmentSlot, string | null>>,
+    loadoutName?: string,
+  ): ActionResult;
   consumeItem(instanceId: string, quantity?: number): ActionResult;
   repairItem(instanceId: string): ActionResult;
   toggleItemLock(instanceId: string): ActionResult;
