@@ -5,6 +5,8 @@ import { cn } from "../../../lib/utils.ts";
 import { Avatar, AvatarFallback, AvatarImage } from "../avatar.tsx";
 import { Button } from "../button.tsx";
 
+export type ChatTone = "default" | "emerald" | "teal" | "amber" | "violet" | "sky" | "slate";
+
 const chatBubbleVariant = cva(
   "flex items-end gap-2.5 max-w-[min(100%,44rem)] min-w-0 group",
   {
@@ -52,32 +54,49 @@ export function ChatBubble({
   );
 }
 
+const avatarToneVariants = cva("", {
+  variants: {
+    tone: {
+      default: "border-primary/45 bg-primary/15 text-primary",
+      emerald: "border-emerald-400/45 bg-emerald-400/15 text-emerald-400",
+      teal: "border-teal-400/45 bg-teal-400/15 text-teal-400",
+      amber: "border-amber-400/45 bg-amber-400/15 text-amber-400",
+      violet: "border-violet-400/45 bg-violet-400/15 text-violet-400",
+      sky: "border-sky-400/45 bg-sky-400/15 text-sky-400",
+      slate: "border-slate-400/45 bg-slate-400/15 text-slate-400",
+    },
+  },
+  defaultVariants: {
+    tone: "default",
+  },
+});
+
 export interface ChatBubbleAvatarProps {
   src?: string;
   fallback?: string;
+  tone?: ChatTone;
   className?: string;
-  isDeceased?: boolean;
+  isMuted?: boolean;
 }
 
 export function ChatBubbleAvatar({
   src,
   fallback,
+  tone = "default",
   className,
-  isDeceased = false,
+  isMuted = false,
 }: ChatBubbleAvatarProps) {
   return (
     <Avatar
       aria-hidden="true"
       className={cn(
-        "border-[color-mix(in_srgb,var(--tone,var(--hud-text-author))_45%,transparent)] bg-[color-mix(in_srgb,var(--tone,var(--hud-text-author))_16%,var(--hud-panel-raised-bg))]",
-        isDeceased && "border-dashed opacity-70",
+        avatarToneVariants({ tone }),
+        isMuted && "border-dashed opacity-70",
         className,
       )}
     >
       {src && <AvatarImage src={src} alt="" />}
-      <AvatarFallback className="bg-transparent text-[var(--tone,var(--hud-text-author))]">
-        {fallback}
-      </AvatarFallback>
+      <AvatarFallback className="bg-transparent text-current">{fallback}</AvatarFallback>
     </Avatar>
   );
 }
@@ -87,18 +106,35 @@ const chatBubbleMessageVariants = cva(
   {
     variants: {
       variant: {
-        received:
-          "rounded-bl-sm border-s-[3px] border-s-[var(--tone,var(--hud-border-accent))]",
-        sent:
-          "rounded-br-sm border-e-[3px] border-e-[var(--tone,var(--hud-text-author))] bg-[color-mix(in_srgb,var(--tone,var(--hud-text-author))_10%,var(--hud-panel-sunken-bg))]",
+        received: "rounded-bl-sm border-s-[3px]",
+        sent: "rounded-br-sm border-e-[3px]",
+      },
+      tone: {
+        default: "border-s-primary border-e-primary",
+        emerald: "border-s-emerald-400 border-e-emerald-400",
+        teal: "border-s-teal-400 border-e-teal-400",
+        amber: "border-s-amber-400 border-e-amber-400",
+        violet: "border-s-violet-400 border-e-violet-400",
+        sky: "border-s-sky-400 border-e-sky-400",
+        slate: "border-s-slate-400 border-e-slate-400",
       },
       layout: {
         default: "",
         ai: "w-full rounded-none border-x-0 bg-transparent px-0",
       },
     },
+    compoundVariants: [
+      { variant: "sent", tone: "emerald", className: "bg-emerald-400/10" },
+      { variant: "sent", tone: "teal", className: "bg-teal-400/10" },
+      { variant: "sent", tone: "amber", className: "bg-amber-400/10" },
+      { variant: "sent", tone: "violet", className: "bg-violet-400/10" },
+      { variant: "sent", tone: "sky", className: "bg-sky-400/10" },
+      { variant: "sent", tone: "slate", className: "bg-slate-400/10" },
+      { variant: "received", tone: "amber", className: "bg-amber-400/5" },
+    ],
     defaultVariants: {
       variant: "received",
+      tone: "default",
       layout: "default",
     },
   },
@@ -113,6 +149,7 @@ export interface ChatBubbleMessageProps
 export function ChatBubbleMessage({
   className,
   variant,
+  tone,
   layout,
   isCurrent = false,
   children,
@@ -121,8 +158,8 @@ export function ChatBubbleMessage({
   return (
     <div
       className={cn(
-        chatBubbleMessageVariants({ variant, layout }),
-        isCurrent && "border-[var(--tone,var(--hud-text-author))] bg-[var(--hud-evidence-current-bg)]",
+        chatBubbleMessageVariants({ variant, tone, layout }),
+        isCurrent && "border-primary bg-[var(--hud-evidence-current-bg)]",
         className,
       )}
       {...props}
