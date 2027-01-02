@@ -107,6 +107,83 @@ export function executeCrawlerCommand(
   return { ok: true, document: nextDocument, event, message: event.summary };
 }
 
+/** Atomically applies multiple slot equip/unequip updates against the live endpoint. */
+export function executeLoadoutCommand(
+  document: CrawlerTimelineDocument,
+  slots: Partial<Record<EquipmentSlot, string | null>>,
+  loadoutName?: string,
+  createId: () => string = () => `evt-user-${Date.now()}`,
+): ActionResult {
+  const baseId = createId();
+  let workingDoc = document;
+  let lastEvent: TimelineEvent | null = null;
+  let changedCount = 0;
+  let step = 0;
+
+  for (const slot of EQUIPMENT_SLOTS) {
+    if (!Object.hasOwn(slots, slot)) continue;
+    const events = workingDoc.events as unknown as CrawlerEvent[];
+    const workingSeq = events[events.length - 1]?.sequence ?? 0;
+    const currentState = projectState(workingDoc, workingSeq);
+    const legacyTorsoId =
+      slot === "TORSO" ? (currentState.equippedSlots.UNDERSHIRT ?? null) : null;
+    const currentId = currentState.equippedSlots[slot] ?? legacyTorsoId ?? null;
+    const desiredId = slots[slot] ?? null;
+
+    if (desiredId === currentId) continue;
+
+    if (desiredId === null && currentId !== null) {
+      const res = executeCrawlerCommand(
+        workingDoc,
+        { type: "unequip-item", instanceId: currentId },
+        () => `${baseId}-${++step}`,
+      );
+      if (!res.ok) return res;
+      workingDoc = res.document;
+      lastEvent = res.event;
+      changedCount++;
+      continue;
+    }
+
+    if (desiredId !== null) {
+      if (slot === "TORSO" && legacyTorsoId && legacyTorsoId !== desiredId) {
+        const unequipLegacy = executeCrawlerCommand(
+          workingDoc,
+          { type: "unequip-item", instanceId: legacyTorsoId },
+          () => `${baseId}-${++step}`,
+        );
+        if (!unequipLegacy.ok) return unequipLegacy;
+        workingDoc = unequipLegacy.document;
+        lastEvent = unequipLegacy.event;
+        changedCount++;
+      }
+
+      const res = executeCrawlerCommand(
+        workingDoc,
+        { type: "equip-item", instanceId: desiredId, requestedSlot: slot },
+        () => `${baseId}-${++step}`,
+      );
+      if (!res.ok) return res;
+      workingDoc = res.document;
+      lastEvent = res.event;
+      changedCount++;
+    }
+  }
+
+  if (changedCount === 0 || !lastEvent) {
+    return failure("Loadout already matches equipped gear.");
+  }
+
+  return {
+    ok: true,
+    document: workingDoc,
+    event: lastEvent,
+    message: loadoutName
+      ? `Applied loadout "${loadoutName}" (${changedCount} slot${changedCount === 1 ? "" : "s"} updated)`
+      : lastEvent.summary,
+  };
+}
+
 export function createApplicationActions(document: CrawlerTimelineDocument, apply: (result: ActionResult) => void): ApplicationActions {
   const run = (command: CrawlerCommand) => { const result = executeCrawlerCommand(document, command); apply(result); return result; };
   return {
@@ -114,6 +191,11 @@ export function createApplicationActions(document: CrawlerTimelineDocument, appl
     inventory: {
       equipItem: (instanceId, requestedSlot) => run({ type: "equip-item", instanceId, requestedSlot }),
       unequipItem: (instanceId) => run({ type: "unequip-item", instanceId }),
+      applyLoadout: (slots, loadoutName) => {
+        const result = executeLoadoutCommand(document, slots, loadoutName);
+        apply(result);
+        return result;
+      },
       consumeItem: (instanceId, quantity) => run({ type: "consume-item", instanceId, quantity }),
       repairItem: (instanceId) => run({ type: "repair-item", instanceId }),
       toggleItemLock: (instanceId) => run({ type: "toggle-item-lock", instanceId }),

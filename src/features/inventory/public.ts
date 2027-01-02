@@ -14,16 +14,30 @@ export {
   type EquippedGearSummaryItem,
 } from "./inventory-presentation.ts";
 export {
+  deriveCompanionEquipmentPresentation,
   deriveEquipmentPresentation,
   deriveStatDeltaTone,
   formatEquipmentSlotLabel,
   formatUnmetRequirementLines,
+  matchesEquipmentSlot,
+  type CompanionGearEntry,
+  type DerivedCompanionEquipmentPresentation,
   type DerivedEquipmentPresentation,
   type DeriveEquipmentPresentationInput,
   type DerivedEquipmentSlotPresentation,
   type EquipmentActionCapabilities,
   EQUIPMENT_SLOTS,
 } from "./equipment/equipment-presentation.ts";
+export {
+  deriveCanonBaselineSlots,
+  deriveStatMaxLoadoutSlots,
+  evaluateLoadoutPresets,
+  LOADOUT_STORAGE_KEY,
+  loadCustomLoadouts,
+  saveCustomLoadouts,
+  type EvaluatedLoadoutPreset,
+  type LoadoutPreset,
+} from "./equipment/loadout-presets.ts";
 export {
   deriveAwardHistory,
   getAwardLedgerDetail,
