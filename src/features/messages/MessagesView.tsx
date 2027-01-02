@@ -253,7 +253,7 @@ export function MessagesView({
                       variant="link"
                       size="sm"
                       onClick={() => onNavigateToSequence(activeChannel.unlockedAtSequence)}
-                      aria-label={`Jump to channel unlock at sequence #${activeChannel.unlockedAtSequence}`}
+                      aria-label={`UNLOCKED SEQ #${activeChannel.unlockedAtSequence}, jump to channel unlock`}
                       className="tabular-nums"
                     >
                       UNLOCKED SEQ #{activeChannel.unlockedAtSequence}

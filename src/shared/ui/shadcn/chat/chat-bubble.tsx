@@ -2,7 +2,7 @@
 import { cva, type VariantProps } from "class-variance-authority";
 import type { HTMLAttributes, ReactNode } from "react";
 import { cn } from "../../../lib/utils.ts";
-import { Avatar, AvatarFallback, AvatarImage } from "../avatar.tsx";
+import { Avatar, AvatarFallback } from "../avatar.tsx";
 import { Button } from "../button.tsx";
 
 const chatBubbleVariant = cva(
@@ -28,26 +28,20 @@ export interface ChatBubbleProps
 
 export function ChatBubble({ className, variant, children, ...props }: ChatBubbleProps) {
   return (
-    <li
-      className={cn(chatBubbleVariant({ variant }), className)}
-      data-variant={variant ?? "received"}
-      {...props}
-    >
+    <li className={cn(chatBubbleVariant({ variant }), className)} {...props}>
       {children}
     </li>
   );
 }
 
 export interface ChatBubbleAvatarProps {
-  src?: string;
   fallback?: string;
   className?: string;
 }
 
-export function ChatBubbleAvatar({ src, fallback, className }: ChatBubbleAvatarProps) {
+export function ChatBubbleAvatar({ fallback, className }: ChatBubbleAvatarProps) {
   return (
     <Avatar aria-hidden="true" className={className}>
-      {src && <AvatarImage src={src} alt="" />}
       <AvatarFallback>{fallback}</AvatarFallback>
     </Avatar>
   );
@@ -107,7 +101,7 @@ export function ChatBubbleTimestamp({ sequence, onJump, className }: ChatBubbleT
       variant="link"
       size="sm"
       onClick={() => onJump(sequence)}
-      aria-label={`Jump to sequence #${sequence}`}
+      aria-label={`SEQ #${sequence}, jump to sequence`}
       className={cn("tabular-nums", className)}
     >
       SEQ #{sequence}

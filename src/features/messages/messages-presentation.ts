@@ -13,14 +13,12 @@ export interface DerivedChannelCard {
   kind: ChatChannelKind;
   kindLabel: string;
   group: ThreadGroupKey;
-  groupLabel: string;
   glyph: string;
   label: string;
   subtitleTag?: string;
   composerStatusText: string;
   participants: string[];
   participantsLabel: string;
-  directionLabel: string;
   isOneWay: boolean;
   isEphemeral: boolean;
   isDeceased: boolean;
@@ -29,7 +27,6 @@ export interface DerivedChannelCard {
   latestSequence: number;
   messageCount: number;
   isUnlockedAtCurrentSequence: boolean;
-  hasActivityAtCurrentSequence: boolean;
   note?: string;
 }
 
@@ -44,19 +41,13 @@ export interface DerivedMessageCard {
   sequence: number;
   channelId: string;
   channelKind: ChatChannelKind;
-  channelKindLabel: string;
-  channelGlyph: string;
-  channelLabel: string;
   sender: string;
   senderInitials: string;
   recipients: string[];
-  routeLabel: string;
-  directionLabel: string;
   bubbleVariant: "sent" | "received";
   isOneWay: boolean;
   isEphemeral: boolean;
   isDeceased: boolean;
-  isFromCarl: boolean;
   summary: string;
   verbatimTextKnown: boolean;
   verbatimText?: string;
@@ -244,7 +235,6 @@ export function deriveMessagesPresentation({
       kind: channel.kind,
       kindLabel: formatChannelKind(channel.kind),
       group,
-      groupLabel: THREAD_GROUP_LABELS[group],
       glyph: resolveChannelGlyph(channel.kind, group, isDeceased),
       label: formatDisplayLabel(channel.label),
       subtitleTag: resolveSubtitleTag(channel.kind, group),
@@ -252,7 +242,6 @@ export function deriveMessagesPresentation({
       participants: [...channel.participants],
       participantsLabel:
         channel.participants.length > 0 ? channel.participants.join(" · ") : "Participants unrecorded",
-      directionLabel: isOneWay ? "ONE-WAY" : "TWO-WAY",
       isOneWay,
       isEphemeral,
       isDeceased,
@@ -261,9 +250,6 @@ export function deriveMessagesPresentation({
       latestSequence: latestSeq,
       messageCount: channelEntries.length,
       isUnlockedAtCurrentSequence: channel.unlockedAtSequence === sequence,
-      hasActivityAtCurrentSequence:
-        channel.unlockedAtSequence === sequence ||
-        channelEntries.some((entry) => entry.sequence === sequence),
       note: channel.note,
     });
   }
@@ -289,7 +275,6 @@ export function deriveMessagesPresentation({
       kind: first.channelKind,
       kindLabel: formatChannelKind(first.channelKind),
       group,
-      groupLabel: THREAD_GROUP_LABELS[group],
       glyph: resolveChannelGlyph(first.channelKind, group, isDeceased),
       label: formatDisplayLabel(deriveSynthesizedLabel(channelEntries, first.channelKind)),
       subtitleTag: resolveSubtitleTag(first.channelKind, group),
@@ -297,7 +282,6 @@ export function deriveMessagesPresentation({
       participants,
       participantsLabel:
         participants.length > 0 ? participants.join(" · ") : "Participants unrecorded",
-      directionLabel: isOneWay ? "ONE-WAY" : "TWO-WAY",
       isOneWay,
       isEphemeral,
       isDeceased,
@@ -306,7 +290,6 @@ export function deriveMessagesPresentation({
       latestSequence: last.sequence,
       messageCount: channelEntries.length,
       isUnlockedAtCurrentSequence: first.sequence === sequence,
-      hasActivityAtCurrentSequence: channelEntries.some((entry) => entry.sequence === sequence),
     });
   }
 
@@ -316,39 +299,23 @@ export function deriveMessagesPresentation({
     return b.latestSequence - a.latestSequence;
   });
 
-  const allEntries: DerivedMessageCard[] = chronologicalRawEntries.map((entry) => {
-    const thread = channelMap.get(entry.channelId);
-    const deceased = isDeceasedMessage(entry);
-    const kind = entry.channelKind;
-    const group = thread?.group ?? resolveThreadGroup(kind, explicitChannelIds.has(entry.channelId));
-    const fromCarl = isOutgoingSender(entry.sender);
-    return {
-      messageId: entry.messageId,
-      sequence: entry.sequence,
-      channelId: entry.channelId,
-      channelKind: kind,
-      channelKindLabel: formatChannelKind(kind),
-      channelGlyph: resolveChannelGlyph(kind, group, deceased),
-      channelLabel: thread?.label ?? formatChannelKind(kind),
-      sender: entry.sender,
-      senderInitials: computeInitials(entry.sender),
-      recipients: [...entry.recipients],
-      routeLabel:
-        entry.recipients.length > 0
-          ? `${entry.sender} → ${entry.recipients.join(", ")}`
-          : entry.sender,
-      directionLabel: entry.direction === "one-way" ? "ONE-WAY" : "TWO-WAY",
-      bubbleVariant: fromCarl ? "sent" : "received",
-      isOneWay: entry.direction === "one-way",
-      isEphemeral: entry.ephemeral,
-      isDeceased: deceased,
-      isFromCarl: fromCarl,
-      summary: entry.summary,
-      verbatimTextKnown: entry.verbatimTextKnown,
-      verbatimText: entry.verbatimText,
-      isAuthoredAtCurrentSequence: entry.sequence === sequence,
-    };
-  });
+  const allEntries: DerivedMessageCard[] = chronologicalRawEntries.map((entry) => ({
+    messageId: entry.messageId,
+    sequence: entry.sequence,
+    channelId: entry.channelId,
+    channelKind: entry.channelKind,
+    sender: entry.sender,
+    senderInitials: computeInitials(entry.sender),
+    recipients: [...entry.recipients],
+    bubbleVariant: isOutgoingSender(entry.sender) ? "sent" : "received",
+    isOneWay: entry.direction === "one-way",
+    isEphemeral: entry.ephemeral,
+    isDeceased: isDeceasedMessage(entry),
+    summary: entry.summary,
+    verbatimTextKnown: entry.verbatimTextKnown,
+    verbatimText: entry.verbatimText,
+    isAuthoredAtCurrentSequence: entry.sequence === sequence,
+  }));
 
   const presentKinds = CHANNEL_KIND_ORDER.filter(
     (kind) =>
