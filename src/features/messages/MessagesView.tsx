@@ -27,6 +27,27 @@ export interface MessagesViewProps {
   onNavigateToSequence: (sequence: number) => void;
 }
 
+function ChannelFlags({
+  subtitleTag,
+  isOneWay,
+  isEphemeral,
+  isDeceased,
+}: {
+  subtitleTag?: string;
+  isOneWay: boolean;
+  isEphemeral: boolean;
+  isDeceased: boolean;
+}) {
+  return (
+    <>
+      {subtitleTag && <Badge variant="outline">{subtitleTag}</Badge>}
+      {isOneWay && <Badge variant="destructive">ONE-WAY</Badge>}
+      {isEphemeral && <Badge variant="destructive">EPHEMERAL</Badge>}
+      {isDeceased && <Badge variant="outline">DECEASED</Badge>}
+    </>
+  );
+}
+
 export function MessagesView({
   messages,
   sequence,
@@ -134,6 +155,12 @@ export function MessagesView({
                       {group.channels.map((channel) => {
                         const isSelected = presentation.effectiveChannelId === channel.channelId;
                         const isAlert = channel.kind === "admin-pr";
+                        const hasFlags = Boolean(
+                          channel.subtitleTag ||
+                            channel.isOneWay ||
+                            channel.isEphemeral ||
+                            channel.isDeceased,
+                        );
                         return (
                           <li key={channel.channelId}>
                             <button
@@ -165,23 +192,14 @@ export function MessagesView({
                                 >
                                   {channel.label}
                                 </span>
-                                {(channel.subtitleTag ||
-                                  channel.isOneWay ||
-                                  channel.isEphemeral ||
-                                  channel.isDeceased) && (
+                                {hasFlags && (
                                   <span className="flex flex-wrap items-center gap-1">
-                                    {channel.subtitleTag && (
-                                      <Badge variant="outline">{channel.subtitleTag}</Badge>
-                                    )}
-                                    {channel.isOneWay && (
-                                      <Badge variant="destructive">ONE-WAY</Badge>
-                                    )}
-                                    {channel.isEphemeral && (
-                                      <Badge variant="destructive">EPHEMERAL</Badge>
-                                    )}
-                                    {channel.isDeceased && (
-                                      <Badge variant="outline">DECEASED</Badge>
-                                    )}
+                                    <ChannelFlags
+                                      subtitleTag={channel.subtitleTag}
+                                      isOneWay={channel.isOneWay}
+                                      isEphemeral={channel.isEphemeral}
+                                      isDeceased={channel.isDeceased}
+                                    />
                                   </span>
                                 )}
                               </span>
@@ -226,9 +244,11 @@ export function MessagesView({
                     >
                       {activeChannel.kindLabel}
                     </Badge>
-                    {activeChannel.isOneWay && <Badge variant="destructive">ONE-WAY</Badge>}
-                    {activeChannel.isEphemeral && <Badge variant="destructive">EPHEMERAL</Badge>}
-                    {activeChannel.isDeceased && <Badge variant="outline">DECEASED</Badge>}
+                    <ChannelFlags
+                      isOneWay={activeChannel.isOneWay}
+                      isEphemeral={activeChannel.isEphemeral}
+                      isDeceased={activeChannel.isDeceased}
+                    />
                     <Button
                       variant="link"
                       size="sm"
@@ -287,9 +307,11 @@ export function MessagesView({
                             )}
                           </span>
                           <div className="inline-flex flex-wrap items-center gap-1.5">
-                            {entry.isOneWay && <Badge variant="destructive">ONE-WAY</Badge>}
-                            {entry.isEphemeral && <Badge variant="destructive">EPHEMERAL</Badge>}
-                            {entry.isDeceased && <Badge variant="outline">DECEASED</Badge>}
+                            <ChannelFlags
+                              isOneWay={entry.isOneWay}
+                              isEphemeral={entry.isEphemeral}
+                              isDeceased={entry.isDeceased}
+                            />
                             <ChatBubbleTimestamp
                               sequence={entry.sequence}
                               onJump={onNavigateToSequence}
