@@ -1,6 +1,27 @@
-@layer reset, tokens, base, layout, components, utilities;
+@layer reset, theme, tokens, base, layout, components, utilities;
 
+@import "tailwindcss/theme.css" layer(theme);
+@import "tailwindcss/utilities.css" layer(utilities);
 @import "./hud-tokens.css";
+
+@theme inline {
+  --color-background: var(--hud-canvas-bg);
+  --color-foreground: var(--hud-text-primary);
+  --color-card: var(--hud-panel-bg);
+  --color-card-foreground: var(--hud-text-primary);
+  --color-muted: var(--hud-panel-sunken-bg);
+  --color-muted-foreground: var(--hud-text-secondary);
+  --color-accent: var(--hud-panel-raised-bg);
+  --color-accent-foreground: var(--hud-text-primary);
+  --color-primary: var(--hud-text-author);
+  --color-primary-foreground: var(--hud-canvas-bg);
+  --color-secondary: var(--hud-panel-raised-bg);
+  --color-secondary-foreground: var(--hud-text-secondary);
+  --color-border: var(--hud-border-subtle);
+  --color-ring: var(--hud-border-active);
+  --font-sans: var(--hud-font-sans);
+  --font-mono: var(--hud-font-mono);
+}
 
 /* ── Reset Layer (element-targeted only; NO global * reset) ──────────── */
 @layer reset {
