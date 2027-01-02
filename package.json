@@ -36,7 +36,6 @@
     "generate:graph": "npx --yes --package=@dependency-maritime/cli@0.1.0-beta.4 maritime graph --input .maritime --output docs/images/dependency-graph.svg"
   },
   "dependencies": {
-    "@radix-ui/react-avatar": "^1.3.7",
     "ajv": "^8.20.0",
     "ajv-formats": "^3.0.1",
     "class-variance-authority": "^0.7.1",

@@ -2,7 +2,6 @@
 import { cva, type VariantProps } from "class-variance-authority";
 import type { HTMLAttributes, ReactNode } from "react";
 import { cn } from "../../../lib/utils.ts";
-import { Avatar, AvatarFallback } from "../avatar.tsx";
 import { Button } from "../button.tsx";
 
 const chatBubbleVariant = cva(
@@ -41,9 +40,15 @@ export interface ChatBubbleAvatarProps {
 
 export function ChatBubbleAvatar({ fallback, className }: ChatBubbleAvatarProps) {
   return (
-    <Avatar aria-hidden="true" className={className}>
-      <AvatarFallback>{fallback}</AvatarFallback>
-    </Avatar>
+    <span
+      aria-hidden="true"
+      className={cn(
+        "flex size-8 shrink-0 items-center justify-center rounded-full border border-border bg-secondary font-mono text-xs font-bold tracking-wide text-primary",
+        className,
+      )}
+    >
+      {fallback}
+    </span>
   );
 }
 

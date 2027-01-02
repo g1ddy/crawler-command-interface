@@ -1,5 +1,7 @@
 "use client";
-import { Lock, ShieldAlert, Skull } from "lucide-react";
+import Lock from "lucide-react/icons/lock";
+import ShieldAlert from "lucide-react/icons/shield-alert";
+import Skull from "lucide-react/icons/skull";
 import { useId, useMemo, useState } from "react";
 import type { ProjectedChatChannel, ProjectedMessageEntry } from "../../../app/domain/types";
 import { cn } from "../../shared/lib/utils.ts";
@@ -145,7 +147,7 @@ export function MessagesView({
                 </span>
               </div>
 
-              <div className="grid max-h-[42rem] content-start gap-4 overflow-y-auto overscroll-contain pe-1 [scrollbar-gutter:stable]">
+              <div className="grid max-h-[36rem] content-start gap-4 overflow-y-auto overscroll-contain pe-1 [scrollbar-gutter:stable]">
                 {presentation.threadGroups.map((group) => (
                   <div key={group.key} className="grid gap-1">
                     <h3 className="m-0 px-1.5 font-mono text-[0.6875rem] tracking-wider text-muted-foreground">
