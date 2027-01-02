@@ -1,11 +1,7 @@
 "use client";
 import { Lock, ShieldAlert, Skull } from "lucide-react";
 import { useId, useMemo, useState } from "react";
-import type {
-  ChatChannelKind,
-  ProjectedChatChannel,
-  ProjectedMessageEntry,
-} from "../../../app/domain/types";
+import type { ProjectedChatChannel, ProjectedMessageEntry } from "../../../app/domain/types";
 import { cn } from "../../shared/lib/utils.ts";
 import { FeatureHeader } from "../../shared/ui/FeatureHeader.tsx";
 import { Badge } from "../../shared/ui/shadcn/badge.tsx";
@@ -15,7 +11,6 @@ import {
   ChatBubbleAvatar,
   ChatBubbleMessage,
   ChatBubbleTimestamp,
-  type ChatTone,
 } from "../../shared/ui/shadcn/chat/chat-bubble.tsx";
 import { ChatMessageList } from "../../shared/ui/shadcn/chat/chat-message-list.tsx";
 import {
@@ -30,72 +25,6 @@ export interface MessagesViewProps {
   };
   sequence: number;
   onNavigateToSequence: (sequence: number) => void;
-}
-
-const TONE_CLASSES: Record<
-  ChatTone,
-  { text: string; borderStart: string; borderTop: string; selected: string }
-> = {
-  default: {
-    text: "text-primary",
-    borderStart: "border-s-primary",
-    borderTop: "border-t-primary",
-    selected: "border-primary bg-accent",
-  },
-  emerald: {
-    text: "text-emerald-400",
-    borderStart: "border-s-emerald-400",
-    borderTop: "border-t-emerald-400",
-    selected: "border-emerald-400 bg-accent ring-1 ring-inset ring-emerald-400/30",
-  },
-  teal: {
-    text: "text-teal-400",
-    borderStart: "border-s-teal-400",
-    borderTop: "border-t-teal-400",
-    selected: "border-teal-400 bg-accent ring-1 ring-inset ring-teal-400/30",
-  },
-  amber: {
-    text: "text-amber-400",
-    borderStart: "border-s-amber-400",
-    borderTop: "border-t-amber-400",
-    selected: "border-amber-400 bg-accent ring-1 ring-inset ring-amber-400/30",
-  },
-  violet: {
-    text: "text-violet-400",
-    borderStart: "border-s-violet-400",
-    borderTop: "border-t-violet-400",
-    selected: "border-violet-400 bg-accent ring-1 ring-inset ring-violet-400/30",
-  },
-  sky: {
-    text: "text-sky-400",
-    borderStart: "border-s-sky-400",
-    borderTop: "border-t-sky-400",
-    selected: "border-sky-400 bg-accent ring-1 ring-inset ring-sky-400/30",
-  },
-  slate: {
-    text: "text-slate-400",
-    borderStart: "border-s-slate-400",
-    borderTop: "border-t-slate-400",
-    selected: "border-slate-400 bg-accent ring-1 ring-inset ring-slate-400/30",
-  },
-};
-
-function resolveChannelTone(kind: ChatChannelKind, isDeceased: boolean): ChatTone {
-  if (isDeceased) return "slate";
-  switch (kind) {
-    case "party":
-      return "emerald";
-    case "manager":
-      return "teal";
-    case "admin-pr":
-      return "amber";
-    case "quest":
-      return "violet";
-    case "external":
-      return "sky";
-    default:
-      return "default";
-  }
 }
 
 export function MessagesView({
@@ -129,10 +58,6 @@ export function MessagesView({
   }));
 
   const activeChannel = presentation.activeChannel;
-  const activeTone = activeChannel
-    ? resolveChannelTone(activeChannel.kind, activeChannel.isDeceased)
-    : "default";
-  const activeToneStyles = TONE_CLASSES[activeTone];
 
   return (
     <section
@@ -207,32 +132,26 @@ export function MessagesView({
                     </h3>
                     <ul className="m-0 grid list-none gap-1 p-0" role="list">
                       {group.channels.map((channel) => {
-                        const tone = resolveChannelTone(channel.kind, channel.isDeceased);
-                        const toneStyles = TONE_CLASSES[tone];
                         const isSelected = presentation.effectiveChannelId === channel.channelId;
-                        const metaTags = [
-                          channel.subtitleTag,
-                          channel.isOneWay ? "ONE-WAY" : undefined,
-                          channel.isEphemeral ? "EPHEMERAL" : undefined,
-                          channel.isDeceased ? "DECEASED" : undefined,
-                        ].filter((tag): tag is string => Boolean(tag));
-
+                        const isAlert = channel.kind === "admin-pr";
                         return (
                           <li key={channel.channelId}>
                             <button
                               type="button"
                               className={cn(
-                                "grid min-h-11 w-full cursor-pointer grid-cols-[auto_minmax(0,1fr)_auto] items-center gap-2 rounded border border-border border-s-[3px] bg-muted px-2.5 py-1.5 text-start text-foreground transition-colors hover:border-ring hover:bg-accent focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-ring",
-                                toneStyles.borderStart,
-                                isSelected && toneStyles.selected,
-                                channel.hasActivityAtCurrentSequence &&
-                                  "bg-[var(--hud-evidence-current-bg)]",
+                                "grid min-h-11 w-full cursor-pointer grid-cols-[auto_minmax(0,1fr)_auto] items-center gap-2 rounded border border-border bg-muted px-2.5 py-1.5 text-start text-foreground transition-colors hover:border-ring hover:bg-accent focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-ring",
+                                isSelected && "border-primary bg-accent",
+                                isAlert && "border-s-2 border-s-destructive",
                               )}
                               aria-pressed={isSelected}
                               onClick={() => setSelectedChannelId(channel.channelId)}
                             >
                               <span
-                                className={cn("text-sm leading-none", toneStyles.text)}
+                                className={cn(
+                                  "text-sm leading-none",
+                                  isAlert ? "text-destructive" : "text-primary",
+                                  channel.isDeceased && "text-muted-foreground",
+                                )}
                                 aria-hidden="true"
                               >
                                 {channel.glyph}
@@ -241,23 +160,28 @@ export function MessagesView({
                                 <span
                                   className={cn(
                                     "break-words text-xs font-semibold leading-snug text-foreground",
-                                    channel.isDeceased &&
-                                      "text-muted-foreground line-through decoration-slate-400",
+                                    channel.isDeceased && "text-muted-foreground line-through",
                                   )}
                                 >
                                   {channel.label}
                                 </span>
-                                {metaTags.length > 0 && (
+                                {(channel.subtitleTag ||
+                                  channel.isOneWay ||
+                                  channel.isEphemeral ||
+                                  channel.isDeceased) && (
                                   <span className="flex flex-wrap items-center gap-1">
-                                    {metaTags.map((tag) => (
-                                      <Badge
-                                        key={tag}
-                                        tone={tone}
-                                        className="bg-transparent px-1 py-0 text-[0.625rem]"
-                                      >
-                                        {tag}
-                                      </Badge>
-                                    ))}
+                                    {channel.subtitleTag && (
+                                      <Badge variant="outline">{channel.subtitleTag}</Badge>
+                                    )}
+                                    {channel.isOneWay && (
+                                      <Badge variant="destructive">ONE-WAY</Badge>
+                                    )}
+                                    {channel.isEphemeral && (
+                                      <Badge variant="destructive">EPHEMERAL</Badge>
+                                    )}
+                                    {channel.isDeceased && (
+                                      <Badge variant="outline">DECEASED</Badge>
+                                    )}
                                   </span>
                                 )}
                               </span>
@@ -275,10 +199,7 @@ export function MessagesView({
             </aside>
 
             <div
-              className={cn(
-                "grid min-w-0 grid-rows-[auto_minmax(0,1fr)_auto] gap-4 rounded-md border border-border border-t-2 bg-card p-4 @max-[820px]/workspace:p-3",
-                activeToneStyles.borderTop,
-              )}
+              className="grid min-w-0 grid-rows-[auto_minmax(0,1fr)_auto] gap-4 rounded-md border border-border bg-card p-4 @max-[820px]/workspace:p-3"
               data-testid="messages-transcript"
             >
               <header className="grid gap-1.5 border-b border-border pb-3">
@@ -286,20 +207,28 @@ export function MessagesView({
                   <h2
                     className={cn(
                       "m-0 inline-flex items-center gap-2 break-words text-base font-semibold text-foreground",
-                      activeChannel.isDeceased &&
-                        "text-muted-foreground line-through decoration-slate-400",
+                      activeChannel.isDeceased && "text-muted-foreground line-through",
                     )}
                   >
-                    <span className={activeToneStyles.text} aria-hidden="true">
+                    <span
+                      className={
+                        activeChannel.kind === "admin-pr" ? "text-destructive" : "text-primary"
+                      }
+                      aria-hidden="true"
+                    >
                       {activeChannel.glyph}
                     </span>
                     {activeChannel.label}
                   </h2>
                   <div className="inline-flex flex-wrap items-center gap-1.5">
-                    <Badge tone={activeTone}>{activeChannel.kindLabel}</Badge>
-                    {activeChannel.isOneWay && <Badge>ONE-WAY</Badge>}
-                    {activeChannel.isEphemeral && <Badge>EPHEMERAL</Badge>}
-                    {activeChannel.isDeceased && <Badge>DECEASED</Badge>}
+                    <Badge
+                      variant={activeChannel.kind === "admin-pr" ? "destructive" : "default"}
+                    >
+                      {activeChannel.kindLabel}
+                    </Badge>
+                    {activeChannel.isOneWay && <Badge variant="destructive">ONE-WAY</Badge>}
+                    {activeChannel.isEphemeral && <Badge variant="destructive">EPHEMERAL</Badge>}
+                    {activeChannel.isDeceased && <Badge variant="outline">DECEASED</Badge>}
                     <Button
                       variant="link"
                       size="sm"
@@ -331,76 +260,60 @@ export function MessagesView({
                 </div>
               ) : (
                 <ChatMessageList ariaLabel={`${activeChannel.label} chronological transcript`}>
-                  {presentation.entries.map((entry) => {
-                    const entryTone = resolveChannelTone(entry.channelKind, entry.isDeceased);
-                    const entryToneStyles = TONE_CLASSES[entryTone];
-                    return (
-                      <ChatBubble
-                        key={entry.messageId}
+                  {presentation.entries.map((entry) => (
+                    <ChatBubble key={entry.messageId} variant={entry.bubbleVariant}>
+                      <ChatBubbleAvatar
+                        fallback={entry.senderInitials}
+                        className={entry.isDeceased ? "border-dashed opacity-70" : undefined}
+                      />
+                      <ChatBubbleMessage
                         variant={entry.bubbleVariant}
                         isCurrent={entry.isAuthoredAtCurrentSequence}
                       >
-                        <ChatBubbleAvatar
-                          fallback={entry.senderInitials}
-                          tone={entryTone}
-                          isMuted={entry.isDeceased}
-                        />
-                        <ChatBubbleMessage
-                          variant={entry.bubbleVariant}
-                          tone={entryTone}
-                          isCurrent={entry.isAuthoredAtCurrentSequence}
-                        >
-                          <div className="flex min-w-0 flex-wrap items-center justify-between gap-2">
-                            <span className="inline-flex min-w-0 flex-wrap items-baseline gap-1.5">
-                              <span
-                                className={cn(
-                                  "break-words text-sm font-semibold text-foreground",
-                                  entry.isDeceased &&
-                                    "text-muted-foreground line-through decoration-slate-400",
-                                )}
-                              >
-                                {entry.sender}
-                              </span>
-                              {entry.recipients.length > 0 && (
-                                <span className="break-words font-mono text-xs text-muted-foreground">
-                                  → {entry.recipients.join(", ")}
-                                </span>
-                              )}
-                            </span>
-                            <div className="inline-flex flex-wrap items-center gap-1.5">
-                              {entry.isOneWay && <Badge>ONE-WAY</Badge>}
-                              {entry.isEphemeral && <Badge>EPHEMERAL</Badge>}
-                              {entry.isDeceased && <Badge>DECEASED</Badge>}
-                              <ChatBubbleTimestamp
-                                sequence={entry.sequence}
-                                onJump={onNavigateToSequence}
-                              />
-                            </div>
-                          </div>
-
-                          {entry.verbatimTextKnown && entry.verbatimText ? (
-                            <blockquote
+                        <div className="flex min-w-0 flex-wrap items-center justify-between gap-2">
+                          <span className="inline-flex min-w-0 flex-wrap items-baseline gap-1.5">
+                            <span
                               className={cn(
-                                "m-0 break-words border-s-2 bg-card px-3 py-2 text-sm leading-relaxed text-foreground",
-                                entryToneStyles.borderStart,
+                                "break-words text-sm font-semibold text-foreground",
+                                entry.isDeceased && "text-muted-foreground line-through",
                               )}
                             >
-                              {entry.verbatimText}
-                            </blockquote>
-                          ) : (
-                            <>
-                              <p className="m-0 break-words text-sm leading-relaxed text-muted-foreground">
-                                {entry.summary}
-                              </p>
-                              <p className="m-0 font-mono text-[0.6875rem] text-muted-foreground/75">
-                                Summary only · verbatim text unrecorded
-                              </p>
-                            </>
-                          )}
-                        </ChatBubbleMessage>
-                      </ChatBubble>
-                    );
-                  })}
+                              {entry.sender}
+                            </span>
+                            {entry.recipients.length > 0 && (
+                              <span className="break-words font-mono text-xs text-muted-foreground">
+                                → {entry.recipients.join(", ")}
+                              </span>
+                            )}
+                          </span>
+                          <div className="inline-flex flex-wrap items-center gap-1.5">
+                            {entry.isOneWay && <Badge variant="destructive">ONE-WAY</Badge>}
+                            {entry.isEphemeral && <Badge variant="destructive">EPHEMERAL</Badge>}
+                            {entry.isDeceased && <Badge variant="outline">DECEASED</Badge>}
+                            <ChatBubbleTimestamp
+                              sequence={entry.sequence}
+                              onJump={onNavigateToSequence}
+                            />
+                          </div>
+                        </div>
+
+                        {entry.verbatimTextKnown && entry.verbatimText ? (
+                          <blockquote className="m-0 break-words border-s-2 border-s-primary bg-card px-3 py-2 text-sm leading-relaxed text-foreground">
+                            {entry.verbatimText}
+                          </blockquote>
+                        ) : (
+                          <>
+                            <p className="m-0 break-words text-sm leading-relaxed text-muted-foreground">
+                              {entry.summary}
+                            </p>
+                            <p className="m-0 font-mono text-[0.6875rem] text-muted-foreground/75">
+                              Summary only · verbatim text unrecorded
+                            </p>
+                          </>
+                        )}
+                      </ChatBubbleMessage>
+                    </ChatBubble>
+                  ))}
                 </ChatMessageList>
               )}
 
@@ -409,14 +322,11 @@ export function MessagesView({
                 aria-label="Chat channel status"
               >
                 {activeChannel.isDeceased ? (
-                  <Skull className={cn("size-3.5 shrink-0", activeToneStyles.text)} aria-hidden="true" />
+                  <Skull className="size-3.5 shrink-0 text-muted-foreground" aria-hidden="true" />
                 ) : activeChannel.isEphemeral || activeChannel.isOneWay ? (
-                  <ShieldAlert
-                    className={cn("size-3.5 shrink-0", activeToneStyles.text)}
-                    aria-hidden="true"
-                  />
+                  <ShieldAlert className="size-3.5 shrink-0 text-destructive" aria-hidden="true" />
                 ) : (
-                  <Lock className={cn("size-3.5 shrink-0", activeToneStyles.text)} aria-hidden="true" />
+                  <Lock className="size-3.5 shrink-0 text-primary" aria-hidden="true" />
                 )}
                 <span className="break-words font-mono text-xs text-muted-foreground">
                   {activeChannel.composerStatusText}

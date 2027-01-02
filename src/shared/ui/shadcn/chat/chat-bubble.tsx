@@ -5,24 +5,17 @@ import { cn } from "../../../lib/utils.ts";
 import { Avatar, AvatarFallback, AvatarImage } from "../avatar.tsx";
 import { Button } from "../button.tsx";
 
-export type ChatTone = "default" | "emerald" | "teal" | "amber" | "violet" | "sky" | "slate";
-
 const chatBubbleVariant = cva(
-  "flex items-end gap-2.5 max-w-[min(100%,44rem)] min-w-0 group",
+  "flex items-end gap-2.5 max-w-[min(100%,44rem)] min-w-0",
   {
     variants: {
       variant: {
         received: "self-start flex-row",
         sent: "self-end flex-row-reverse",
       },
-      layout: {
-        default: "",
-        ai: "max-w-full w-full items-center",
-      },
     },
     defaultVariants: {
       variant: "received",
-      layout: "default",
     },
   },
 );
@@ -30,23 +23,14 @@ const chatBubbleVariant = cva(
 export interface ChatBubbleProps
   extends HTMLAttributes<HTMLLIElement>,
     VariantProps<typeof chatBubbleVariant> {
-  isCurrent?: boolean;
   children: ReactNode;
 }
 
-export function ChatBubble({
-  className,
-  variant,
-  layout,
-  isCurrent = false,
-  children,
-  ...props
-}: ChatBubbleProps) {
+export function ChatBubble({ className, variant, children, ...props }: ChatBubbleProps) {
   return (
     <li
-      className={cn(chatBubbleVariant({ variant, layout }), className)}
+      className={cn(chatBubbleVariant({ variant }), className)}
       data-variant={variant ?? "received"}
-      data-current={isCurrent ? "true" : undefined}
       {...props}
     >
       {children}
@@ -54,88 +38,32 @@ export function ChatBubble({
   );
 }
 
-const avatarToneVariants = cva("", {
-  variants: {
-    tone: {
-      default: "border-primary/45 bg-primary/15 text-primary",
-      emerald: "border-emerald-400/45 bg-emerald-400/15 text-emerald-400",
-      teal: "border-teal-400/45 bg-teal-400/15 text-teal-400",
-      amber: "border-amber-400/45 bg-amber-400/15 text-amber-400",
-      violet: "border-violet-400/45 bg-violet-400/15 text-violet-400",
-      sky: "border-sky-400/45 bg-sky-400/15 text-sky-400",
-      slate: "border-slate-400/45 bg-slate-400/15 text-slate-400",
-    },
-  },
-  defaultVariants: {
-    tone: "default",
-  },
-});
-
 export interface ChatBubbleAvatarProps {
   src?: string;
   fallback?: string;
-  tone?: ChatTone;
   className?: string;
-  isMuted?: boolean;
 }
 
-export function ChatBubbleAvatar({
-  src,
-  fallback,
-  tone = "default",
-  className,
-  isMuted = false,
-}: ChatBubbleAvatarProps) {
+export function ChatBubbleAvatar({ src, fallback, className }: ChatBubbleAvatarProps) {
   return (
-    <Avatar
-      aria-hidden="true"
-      className={cn(
-        avatarToneVariants({ tone }),
-        isMuted && "border-dashed opacity-70",
-        className,
-      )}
-    >
+    <Avatar aria-hidden="true" className={className}>
       {src && <AvatarImage src={src} alt="" />}
-      <AvatarFallback className="bg-transparent text-current">{fallback}</AvatarFallback>
+      <AvatarFallback>{fallback}</AvatarFallback>
     </Avatar>
   );
 }
 
 const chatBubbleMessageVariants = cva(
-  "grid gap-1.5 min-w-0 rounded-2xl border border-border bg-muted px-4 py-2.5 transition-colors",
+  "grid gap-1.5 min-w-0 rounded-2xl border px-4 py-2.5 transition-colors",
   {
     variants: {
       variant: {
-        received: "rounded-bl-sm border-s-[3px]",
-        sent: "rounded-br-sm border-e-[3px]",
-      },
-      tone: {
-        default: "border-s-primary border-e-primary",
-        emerald: "border-s-emerald-400 border-e-emerald-400",
-        teal: "border-s-teal-400 border-e-teal-400",
-        amber: "border-s-amber-400 border-e-amber-400",
-        violet: "border-s-violet-400 border-e-violet-400",
-        sky: "border-s-sky-400 border-e-sky-400",
-        slate: "border-s-slate-400 border-e-slate-400",
-      },
-      layout: {
-        default: "",
-        ai: "w-full rounded-none border-x-0 bg-transparent px-0",
+        received: "rounded-bl-sm border-border bg-muted text-foreground",
+        sent: "rounded-br-sm border-primary/40 bg-primary/10 text-foreground",
       },
     },
-    compoundVariants: [
-      { variant: "sent", tone: "emerald", className: "bg-emerald-400/10" },
-      { variant: "sent", tone: "teal", className: "bg-teal-400/10" },
-      { variant: "sent", tone: "amber", className: "bg-amber-400/10" },
-      { variant: "sent", tone: "violet", className: "bg-violet-400/10" },
-      { variant: "sent", tone: "sky", className: "bg-sky-400/10" },
-      { variant: "sent", tone: "slate", className: "bg-slate-400/10" },
-      { variant: "received", tone: "amber", className: "bg-amber-400/5" },
-    ],
     defaultVariants: {
       variant: "received",
-      tone: "default",
-      layout: "default",
     },
   },
 );
@@ -149,8 +77,6 @@ export interface ChatBubbleMessageProps
 export function ChatBubbleMessage({
   className,
   variant,
-  tone,
-  layout,
   isCurrent = false,
   children,
   ...props
@@ -158,8 +84,8 @@ export function ChatBubbleMessage({
   return (
     <div
       className={cn(
-        chatBubbleMessageVariants({ variant, tone, layout }),
-        isCurrent && "border-primary bg-[var(--hud-evidence-current-bg)]",
+        chatBubbleMessageVariants({ variant }),
+        isCurrent && "border-primary bg-accent",
         className,
       )}
       {...props}
@@ -175,11 +101,7 @@ export interface ChatBubbleTimestampProps {
   className?: string;
 }
 
-export function ChatBubbleTimestamp({
-  sequence,
-  onJump,
-  className,
-}: ChatBubbleTimestampProps) {
+export function ChatBubbleTimestamp({ sequence, onJump, className }: ChatBubbleTimestampProps) {
   return (
     <Button
       variant="link"

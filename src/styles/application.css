@@ -17,6 +17,8 @@
   --color-primary-foreground: var(--hud-canvas-bg);
   --color-secondary: var(--hud-panel-raised-bg);
   --color-secondary-foreground: var(--hud-text-secondary);
+  --color-destructive: #f59e0b;
+  --color-destructive-foreground: var(--hud-canvas-bg);
   --color-border: var(--hud-border-subtle);
   --color-ring: var(--hud-border-active);
   --font-sans: var(--hud-font-sans);
